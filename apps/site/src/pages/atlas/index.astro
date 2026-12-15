@@ -42,8 +42,23 @@ const grouped = countries
     坐标与档案按字段级核验（逐产区「核验状态」见详情页），分级与数字带口径标注。
   </p>
 
-  <section class="mt-8" aria-label="产区地图">
-    <AtlasMap regions={regions} wineries={wineries} countries={countries} client:load />
+  <ul class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-ink/75" aria-label="地图图例">
+    <li class="flex items-center gap-1.5">
+      <span class="inline-block h-3.5 w-5 rounded-sm border border-dashed border-vine-dark bg-vine/30" aria-hidden="true"></span>
+      示意范围（非官方边界）
+    </li>
+    <li class="flex items-center gap-1.5">
+      <span class="inline-block h-2.5 w-2.5 rounded-full border-2 border-ink bg-sun" aria-hidden="true"></span>
+      酒庄样板（县级近似）
+    </li>
+    <li class="flex items-center gap-1.5">
+      <span class="inline-block rounded bg-ink px-1.5 py-0.5 text-[10px] font-semibold text-ivory" aria-hidden="true">法国</span>
+      国家 / 产区标签（可点）
+    </li>
+  </ul>
+
+  <section class="mt-4" aria-label="产区地图">
+    <AtlasMap regions={regions} wineries={wineries} countries={countries} client:visible />
     <p class="mt-1 text-xs text-ink/60">金色点为酒庄样板层（放大至产区级别可见，县级近似位置，待逐条核验）。</p>
   </section>
 

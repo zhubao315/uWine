@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SignalCard from '../components/SignalCard.astro';
 import SectionHeading from '../components/SectionHeading.astro';
+import BrandMark from '../components/BrandMark.astro';
 import { getSignals, getVariables } from '../lib/data';
 
 const signals = getSignals();
@@ -36,28 +37,33 @@ const roles = [
 ---
 
 <BaseLayout title="葡萄酒知识与产业情报平台" description="uWine 以专业知识为基础、持续情报监测为引擎，连接爱好者、商家与酒庄。让好酒被看见，让懂酒的人获利。">
-  <section class="rounded-2xl bg-ink px-6 py-14 text-ivory sm:px-12">
-    <p class="text-xs font-bold uppercase tracking-[0.3em] text-sun">Wine Intelligence &amp; Industry Network</p>
-    <h1 class="mt-4 font-display text-4xl font-bold leading-tight sm:text-5xl">
+  <section class="hero-sunrise relative overflow-hidden rounded-2xl px-6 py-14 text-ivory sm:px-12">
+    <BrandMark
+      size={360}
+      tone="reversed"
+      class="pointer-events-none absolute -right-16 top-1/2 hidden -translate-y-1/2 rotate-[-8deg] opacity-[0.08] lg:block"
+    />
+    <p class="relative text-xs font-bold uppercase tracking-[0.3em] text-sun">Wine Intelligence &amp; Industry Network</p>
+    <h1 class="relative mt-4 font-display text-4xl font-bold leading-tight sm:text-5xl">
       让好酒被看见，<br />让懂酒的人获利。
     </h1>
-    <p class="mt-5 max-w-2xl text-ivory/85">
+    <p class="relative mt-5 max-w-2xl text-ivory/85">
       探索全球葡萄酒知识，追踪行业情报，发现值得关注的酒庄与产区，连接产业的每一个参与者。
       一条已核验事实，生成爱好者、商家、酒庄三个决策视角——而不是一句替所有人做的推荐。
     </p>
-    <div class="mt-8 flex flex-wrap gap-3">
+    <div class="relative mt-8 flex flex-wrap gap-3">
       <a href={href('radar/')} class="rounded bg-sun px-5 py-2.5 font-semibold text-ink hover:bg-sun-dark">查看 Wine Radar</a>
       <a href={href('framework/')} class="rounded border border-ivory/60 px-5 py-2.5 font-semibold hover:border-ivory">12 变量框架</a>
       <a href={href('atlas/')} class="rounded border border-ivory/60 px-5 py-2.5 font-semibold hover:border-ivory">世界产区地图</a>
     </div>
-    <p class="mt-6 text-xs text-ivory/60">Built on Knowledge. Powered by Intelligence. Connected by Value. · v0.0.1</p>
+    <p class="relative mt-6 text-xs text-ivory/60">Built on Knowledge. Powered by Intelligence. Connected by Value. · v0.0.1</p>
   </section>
 
   <section class="mt-12" aria-labelledby="layers-heading">
     <SectionHeading id="layers-heading" title="四层产品架构" />
     <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {layers.map((l) => (
-        <a href={href(l.path)} class="group rounded-lg border border-sun/70 bg-white/70 p-5 hover:border-vine">
+        <a href={href(l.path)} class="card card-hover group block">
           <p class="text-xs font-bold tracking-widest text-vine-dark">{l.no} · {l.en}{'note' in l && l.note ? ` · ${l.note}` : ''}</p>
           <p class="mt-2 text-ink/85 group-hover:text-vine-dark">{l.zh}</p>
         </a>
@@ -86,7 +92,7 @@ const roles = [
     <SectionHeading id="roles-heading" title="一个事实，三个视角，多方结果" />
     <div class="mt-5 grid gap-4 md:grid-cols-3">
       {roles.map((r) => (
-        <article class="rounded-lg border border-sun/70 bg-white/70 p-5">
+        <article class="card card-hover">
           <h3 class="font-display text-lg font-bold text-vine-dark">{r.title}</h3>
           <p class="mt-2 text-sm text-ink/70"><span class="font-semibold text-ink">痛点：</span>{r.pain}</p>
           <p class="mt-2 text-sm text-ink/85"><span class="font-semibold text-ink">价值：</span>{r.gain}</p>

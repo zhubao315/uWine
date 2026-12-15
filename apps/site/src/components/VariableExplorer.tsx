@@ -29,7 +29,7 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
         <label className="text-sm">
           <span className="mr-2 font-semibold text-ink">概念抽屉</span>
           <select
-            className="rounded border border-sun bg-white px-2 py-1"
+            className="min-h-[44px] rounded border border-sun bg-white px-2 py-2.5"
             value={concept}
             onChange={(e) => setConcept(e.target.value)}
           >
@@ -41,7 +41,7 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
         <label className="text-sm">
           <span className="mr-2 font-semibold text-ink">可控层级</span>
           <select
-            className="rounded border border-sun bg-white px-2 py-1"
+            className="min-h-[44px] rounded border border-sun bg-white px-2 py-2.5"
             value={layer}
             onChange={(e) => setLayer(e.target.value)}
           >
@@ -61,7 +61,7 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
                 type="button"
                 onClick={() => setSelectedId(v.id)}
                 aria-pressed={selected?.id === v.id}
-                className={`w-full rounded border p-3 text-left transition ${
+                className={`min-h-[44px] w-full rounded border p-3 text-left transition hover:-translate-y-px ${
                   selected?.id === v.id
                     ? 'border-vine-dark bg-vine-dark text-ivory shadow'
                     : 'border-sun/70 bg-white/80 hover:border-vine-dark'
