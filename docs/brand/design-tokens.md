@@ -47,7 +47,7 @@
 
 - `npm run build`（apps/site）：129 页构建成功；`python3 scripts/check_links.py`：3170 条内链无断链；`python3 -m unittest discover -s tests`：全绿（含 Round-02 内容规范测试）。
 - 首页产物含 Fraunces/Inter 字体链接 ×1、内联 BrandMark SVG ×2（Header+Footer）；`public/favicon.svg` 已替换为 A 方向绿底版（旧酒杯图标下线）。
-- 浏览器截图回归未做（本环境无截图通道）——Round 05 首批须补桌面/移动截图对比后才算视觉验收关闭（诚实标注：构建通过 ≠ 视觉验收通过）。
+- 浏览器截图回归已补（2026-12-15，桌面 1440 + 移动 390 共 6 页实拍）：**Round 04 第一批视觉验收通过**，发现项 R1（AtlasMap 硬编码旧酒红 ×4）、R2（Radar 移动端表格盒内横滚）、R3（地图归因贴边裁切）转 Round 05/06，详见 `docs/brand/visual-regression-2026-12-15.md` 与截图目录 `docs/brand/regression-2026-12-15/`。
 
 ## 5. 迁移债（Round 05 清单，删除别名前置条件）
 
