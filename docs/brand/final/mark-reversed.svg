@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="uWine mark reversed for dark backgrounds">
+  <title>uWine mark — reversed (for dark backgrounds)</title>
+  <line x1="8" y1="36" x2="56" y2="36" stroke="#FFF8EC" stroke-width="4" stroke-linecap="round"/>
+  <path d="M21 36 A11 11 0 0 1 43 36 Z" fill="#F2B544"/>
+  <path d="M15 16 V39 a17 17 0 0 0 34 0 V16" fill="none" stroke="#FFF8EC" stroke-width="7" stroke-linecap="round"/>
+</svg>
