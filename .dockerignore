@@ -1,0 +1,12 @@
+.git
+node_modules
+apps/site/node_modules
+apps/site/dist
+apps/site/.astro
+.runtime
+pipelines/state
+data/candidates
+__pycache__
+*.log
+.env
+.env.*
