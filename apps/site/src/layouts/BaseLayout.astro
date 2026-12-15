@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import BrandMark from '../components/BrandMark.astro';
+import MobileNav from '../components/MobileNav.astro';
 
 interface Props {
   title: string;
@@ -47,7 +48,7 @@ const nav = [
     />
     <meta name="generator" content={Astro.generator} />
   </head>
-  <body class="font-sans antialiased">
+  <body class="pb-16 font-sans antialiased md:pb-0">
     <header class="border-b border-sun/40 bg-ivory">
       <div class="mx-auto flex max-w-site flex-wrap items-center gap-x-6 gap-y-2 px-4 py-4 sm:px-6">
         <a href={href('')} class="flex items-center gap-2.5" aria-label="uWine 首页">
@@ -104,5 +105,7 @@ const nav = [
         uWine v0.0.1 · 内容与数据为样例/待核验部分已明确标注 · 未成年人保护：本站不向未成年人销售酒类，不发布诱导性饮酒内容。
       </p>
     </footer>
+
+    <MobileNav base={base} pathname={Astro.url.pathname} />
   </body>
 </html>

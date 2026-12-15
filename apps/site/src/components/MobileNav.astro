@@ -1,0 +1,78 @@
+---
+// Mobile bottom navigation (Round-06). Five thumb-friendly destinations;
+// hidden at md+ where the header nav takes over. The "我的" entry points to
+// the honest preview page (/me/) — no account features exist yet.
+interface Props {
+  base: string;
+  pathname: string;
+}
+
+const { base, pathname } = Astro.props;
+const href = (p: string) => `${base}${p}`;
+
+const items = [
+  { label: '首页', path: '', match: (p: string) => p === base || p === `${base}index.html` },
+  { label: '情报', path: 'radar/', match: (p: string) => p.startsWith(`${base}radar/`) },
+  { label: '地图', path: 'atlas/', match: (p: string) => p.startsWith(`${base}atlas/`) },
+  { label: '知识', path: 'knowledge/', match: (p: string) => p.startsWith(`${base}knowledge/`) },
+  { label: '我的', path: 'me/', match: (p: string) => p.startsWith(`${base}me/`) },
+] as const;
+
+const iconCls = 'h-[22px] w-[22px]';
+---
+
+<nav
+  class="fixed inset-x-0 bottom-0 z-40 border-t border-sun/60 bg-ivory/95 backdrop-blur md:hidden"
+  style="padding-bottom: env(safe-area-inset-bottom)"
+  aria-label="移动端导航"
+>
+  <div class="grid grid-cols-5">
+    {items.map((item) => {
+      const active = item.match(pathname);
+      return (
+        <a
+          href={href(item.path)}
+          aria-current={active ? 'page' : undefined}
+          class:list={[
+            'flex min-h-[52px] flex-col items-center justify-center gap-0.5 py-1.5 text-[11px] leading-tight',
+            active ? 'font-semibold text-vine-dark' : 'text-ink/70',
+          ]}
+        >
+          {item.label === '首页' && (
+            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5" />
+              <path d="M5 9v11h14V9" />
+              <path d="M10 20v-6h4v6" />
+            </svg>
+          )}
+          {item.label === '情报' && (
+            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="4.5" />
+              <path d="M12 12 16.5 7.5" />
+            </svg>
+          )}
+          {item.label === '地图' && (
+            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21s-6.5-5.2-6.5-10A6.5 6.5 0 0 1 12 4.5a6.5 6.5 0 0 1 6.5 6.5c0 4.8-6.5 10-6.5 10Z" />
+              <circle cx="12" cy="11" r="2.3" />
+            </svg>
+          )}
+          {item.label === '知识' && (
+            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 6C10 4.5 7.5 4 4 4v14c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2V4c-3.5 0-6 .5-8 2Z" />
+              <path d="M12 6v14" />
+            </svg>
+          )}
+          {item.label === '我的' && (
+            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="8" r="3.6" />
+              <path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5" />
+            </svg>
+          )}
+          <span>{item.label}</span>
+        </a>
+      );
+    })}
+  </div>
+</nav>

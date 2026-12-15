@@ -15,18 +15,18 @@ const signals = getSignals();
 
   <section class="mt-8" aria-labelledby="tiers-heading">
     <h2 id="tiers-heading" class="font-display text-xl font-bold">信号分级</h2>
-    <div class="mt-3 overflow-x-auto">
-      <table class="w-full min-w-[640px] border-collapse text-left text-sm">
-        <thead>
+    <div class="mt-3">
+      <table class="w-full border-collapse text-left text-sm">
+        <thead class="hidden sm:table-header-group">
           <tr class="border-b-2 border-vine-dark text-vine-dark">
             <th class="py-2 pr-4">等级</th><th class="py-2 pr-4">名称</th><th class="py-2">含义与门槛</th>
           </tr>
         </thead>
         <tbody class="divide-y divide-sun/60">
-          <tr><td class="py-2 pr-4 font-bold">S1</td><td class="py-2 pr-4">信息动态</td><td class="py-2">新闻、公告、获奖、上市；来源可溯即可，状态如实标注。</td></tr>
-          <tr><td class="py-2 pr-4 font-bold">S2</td><td class="py-2 pr-4">趋势观察</td><td class="py-2">产区热度、年份与评价趋势；口径与时间窗必须写明。</td></tr>
-          <tr><td class="py-2 pr-4 font-bold">S3</td><td class="py-2 pr-4">数据异常</td><td class="py-2">价格差异、供需变化；需可比口径（酒款/年份/规格/币种/税费/渠道/市场/日期全匹配）与至少两条已核验观察，并附风险提示。</td></tr>
-          <tr><td class="py-2 pr-4 font-bold">S4</td><td class="py-2 pr-4">行动机会</td><td class="py-2">有证据支持的选品、合作、推广或采购线索；需 ≥2 条已核验证据、高置信与利益披露。v0.0.1 无 S4 样例。</td></tr>
+          <tr class="block py-3 sm:table-row sm:py-0"><td class="block py-0.5 pr-4 font-bold sm:table-cell sm:py-2">S1</td><td class="block py-0.5 pr-4 sm:table-cell sm:py-2"><span class="font-semibold text-vine-dark sm:hidden">名称：</span>信息动态</td><td class="block py-0.5 sm:table-cell sm:py-2"><span class="font-semibold text-vine-dark sm:hidden">含义与门槛：</span>新闻、公告、获奖、上市；来源可溯即可，状态如实标注。</td></tr>
+          <tr class="block py-3 sm:table-row sm:py-0"><td class="block py-0.5 pr-4 font-bold sm:table-cell sm:py-2">S2</td><td class="block py-0.5 pr-4 sm:table-cell sm:py-2"><span class="font-semibold text-vine-dark sm:hidden">名称：</span>趋势观察</td><td class="block py-0.5 sm:table-cell sm:py-2"><span class="font-semibold text-vine-dark sm:hidden">含义与门槛：</span>产区热度、年份与评价趋势；口径与时间窗必须写明。</td></tr>
+          <tr class="block py-3 sm:table-row sm:py-0"><td class="block py-0.5 pr-4 font-bold sm:table-cell sm:py-2">S3</td><td class="block py-0.5 pr-4 sm:table-cell sm:py-2"><span class="font-semibold text-vine-dark sm:hidden">名称：</span>数据异常</td><td class="block py-0.5 sm:table-cell sm:py-2"><span class="font-semibold text-vine-dark sm:hidden">含义与门槛：</span>价格差异、供需变化；需可比口径（酒款/年份/规格/币种/税费/渠道/市场/日期全匹配）与至少两条已核验观察，并附风险提示。</td></tr>
+          <tr class="block py-3 sm:table-row sm:py-0"><td class="block py-0.5 pr-4 font-bold sm:table-cell sm:py-2">S4</td><td class="block py-0.5 pr-4 sm:table-cell sm:py-2"><span class="font-semibold text-vine-dark sm:hidden">名称：</span>行动机会</td><td class="block py-0.5 sm:table-cell sm:py-2"><span class="font-semibold text-vine-dark sm:hidden">含义与门槛：</span>有证据支持的选品、合作、推广或采购线索；需 ≥2 条已核验证据、高置信与利益披露。v0.0.1 无 S4 样例。</td></tr>
         </tbody>
       </table>
     </div>

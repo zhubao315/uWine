@@ -53,4 +53,5 @@
 
 - ✅ 旧类名 `burgundy/champagne/olive/graphite` 已全量迁移至 canonical Token（`src` 内 grep 计数 0，仅 config 注释提及旧名），`tailwind.config.mjs` 的 legacy 别名段已删除；映射规则见 git 提交 `feat(design-system)`（Round 05）：文字/边框→vine-dark、填充→vine-dark、chips→vine/10、champagne→sun、olive→vine-dark、graphite→ink。
 - ✅ R1 关闭：`AtlasMap.tsx` 硬编码旧酒红 `#722F37`×4、`#4A1F26`、`#A8883F` 等 11 处色值已收编（色块 vine 32%、边线 vine-dark、标签 ink 底/象牙字、酒庄点 sun 底墨边、底图 parchment），截图 regression-2026-12-15/atlas2-d.png 实证标签已由酒红变墨绿。
-- ⏳ 剩余债务（非类名）：R2 Radar 移动端表格横滚、R3 地图归因贴边裁切、R5 移动底部导航与首页摄影位——Round 06；SiteHeader/SiteFooter 拆分与新卡片组件（RegionCard 等）未建，按页批在 Round 05 后续/06 推进；CJK 子集字体决策未定（§2）。
+- ✅ Round 06 已关闭：R2 三张宽表（radar/business/framework）移动端卡片化（表头移动隐藏+行内标签，桌面不变）；R3 地图归因 compact + CSS 盒内省略截断（截图 atlas-attribution-fixed.png）；R5 前半——移动底部导航 MobileNav（首页/情报/地图/知识/我的，active 态、安全区 padding）+「我的」预览页 `/me/`（无假登录）。截图证据：`docs/brand/regression-2026-12-15/{home-mobile-nav,radar-mobile-cards,atlas-mobile,me-preview-mobile,atlas-attribution-fixed}.png`。
+- ⏳ 剩余债务（非类名）：R5 后半——首页摄影主视觉（仓内无授权图片，须先建图源授权登记）、移动端顶部导航折行（与底部导航并存，过渡可接受，隐藏顶栏链接待搜索功能落地后评估）；SiteHeader/SiteFooter 拆分与新卡片组件（RegionCard 等）未建；CJK 子集字体决策未定（§2）。

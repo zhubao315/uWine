@@ -164,6 +164,8 @@ export default function AtlasMap({
       style: INLINE_STYLE,
       center: [12, 24],
       zoom: 1.25,
+      // Compact attribution (R3): full credits on tap instead of clipping at the edge.
+      attributionControl: { compact: true },
     });
     mapRef.current = map;
     map.addControl(new maplibregl.NavigationControl(), 'top-right');
