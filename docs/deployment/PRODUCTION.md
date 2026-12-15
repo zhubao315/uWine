@@ -16,6 +16,15 @@ curl -I http://127.0.0.1:9989/
 
 关键文件：`Dockerfile`、`scripts/serve.mjs`（含 MIME、缓存策略、路径穿越防护、404 回退）、`.env.example`。
 
+**当前线上（2026-12-15 切换）**：镜像 `uwine:v0.0.1-b`（Round 04–06 视觉升级：Sunny Token、A 方向 Logo/Favicon、底部导航等；9999 预检实例验证后切换，`http://111.119.195.51:9989` 公网实测 200）。回滚：
+
+```bash
+docker stop uwine && docker rm uwine
+docker run -d --name uwine --restart unless-stopped -p 9989:9989 uwine:v0.0.1-a
+```
+
+注：镜像构建取工作树快照（`apps/site` + `data`）。内容补充进程的后续数据增量在下一次构建部署前不在线上生效。
+
 ## 无 Docker 时的等价方式（systemd 示例，仅供采用时改路径）
 
 ```ini
