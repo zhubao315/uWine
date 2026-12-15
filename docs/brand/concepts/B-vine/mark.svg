@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="uWine mark B v2: u with vine leaf">
+  <!-- Concept B v2: larger leaf with vein, short stem. v1 hook read as snake head; enlarged leaf. -->
+  <path d="M15 20 V39 a17 17 0 0 0 34 0 V20" fill="none" stroke="#4F8066" stroke-width="7" stroke-linecap="round"/>
+  <path d="M49 20 C51 15 53 12 56 10" fill="none" stroke="#4F8066" stroke-width="4" stroke-linecap="round"/>
+  <path d="M50 16 C46 7 51 1 60 3 C61 11 57 17 50 16 Z" fill="#6FA287"/>
+  <path d="M51 15 C54 10 57 7 59 5" fill="none" stroke="#FFF8EC" stroke-width="2" stroke-linecap="round"/>
+</svg>

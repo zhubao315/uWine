@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 64" role="img" aria-label="uWine horizontal lockup concept C v2">
+  <g>
+    <path d="M12 12 h12 v26 c0 6 2 8 8 8 s8 -2 8 -8 V12 h12 v26 c0 14 -10 20 -20 20 s-20 -6 -20 -20 Z" fill="#4F8066"/>
+    <path d="M25 28 A7 7 0 0 1 39 28 Z" fill="#F2B544"/>
+    <rect x="6" y="28" width="52" height="6" rx="3" fill="#F2B544"/>
+  </g>
+  <text x="74" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#263A34">uWine</text>
+  <text x="76" y="57" font-family="Georgia, serif" font-size="9.5" letter-spacing="3.2" fill="#4F8066">WINE INTELLIGENCE</text>
+</svg>

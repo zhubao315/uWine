@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="uWine mark C v2 monochrome">
+  <path d="M12 12 h12 v26 c0 6 2 8 8 8 s8 -2 8 -8 V12 h12 v26 c0 14 -10 20 -20 20 s-20 -6 -20 -20 Z" fill="#263A34"/>
+  <path d="M25 28 A7 7 0 0 1 39 28 Z" fill="#263A34"/>
+  <rect x="6" y="28" width="52" height="6" rx="3" fill="#263A34"/>
+</svg>
