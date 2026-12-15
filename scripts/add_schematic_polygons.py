@@ -47,24 +47,31 @@ def ring(centroid, entity_id: str, radius_km: float, n: int = 11):
 
 
 def main() -> int:
-    data = json.loads(TARGET.read_text(encoding="utf-8"))
     count = 0
-    for ent in data.get("entities", []):
-        attrs = ent.get("attributes") or {}
-        centroid = attrs.get("centroid")
-        if not centroid or ent.get("entity_type") == "country":
+    targets = [TARGET] + sorted(
+        p for p in (ROOT / "data" / "seed").glob("*.json")
+        if p.name not in ("wineries.json", "images.json") and p != TARGET
+    )
+    for target in targets:
+        if not target.exists():
             continue
-        size = attrs.get("size_class", "M")
-        attrs["schematic_extent"] = {
-            "kind": "schematic_not_official_boundary",
-            "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
-            "size_class": size,
-            "approx_radius_km": RADIUS_KM.get(size, 95.0),
-            "polygon": ring(centroid, ent["id"], RADIUS_KM.get(size, 95.0)),
-        }
-        count += 1
-    TARGET.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Added schematic polygons to {count} entities in {TARGET.relative_to(ROOT)}")
+        data = json.loads(target.read_text(encoding="utf-8"))
+        for ent in data.get("entities", []):
+            attrs = ent.get("attributes") or {}
+            centroid = attrs.get("centroid")
+            if not centroid or ent.get("entity_type") == "country":
+                continue
+            size = attrs.get("size_class", "M")
+            attrs["schematic_extent"] = {
+                "kind": "schematic_not_official_boundary",
+                "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+                "size_class": size,
+                "approx_radius_km": RADIUS_KM.get(size, 95.0),
+                "polygon": ring(centroid, ent["id"], RADIUS_KM.get(size, 95.0)),
+            }
+            count += 1
+        target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Added schematic polygons to {count} entities")
     return 0
 
 

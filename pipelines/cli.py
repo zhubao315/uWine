@@ -129,8 +129,9 @@ def cmd_validate(_args) -> int:
         if v.get("status") != "sourced":
             errors.append(f"variables {v.get('id')}: status must be 'sourced'")
 
-    # 5) Seed entities (Atlas sample regions + wineries)
-    for seed_name in ("regions.json", "wineries.json"):
+    # 5) Seed entities (Atlas regions/appellations + wineries)
+    seed_names = sorted(p.name for p in (ROOT / "data" / "seed").glob("*.json"))
+    for seed_name in seed_names:
         seed_path = ROOT / "data" / "seed" / seed_name
         if seed_path.exists():
             for ent in json.loads(seed_path.read_text(encoding="utf-8")).get("entities", []):

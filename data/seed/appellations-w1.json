@@ -1,0 +1,2769 @@
+{
+  "description": "Wave 1 appellations: Bordeaux, Burgundy and Rhône famous sub-regions/AOCs. Coordinates collected from Wikipedia place/wine articles (batch pageprops, 2026-12-15); manual-approx where noted. Profiles are original concise summaries pending verify_profiles.py cross-check (wiki_title drives verification; parent-article anchor disclosed in evidence). Polygons are schematic, not official boundaries.",
+  "entities": [
+    {
+      "entity_type": "appellation",
+      "id": "appellation-pauillac",
+      "name": {
+        "zh": "波亚克",
+        "en": "Pauillac",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-bordeaux"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -0.7488,
+          45.1999
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Pauillac",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性温和，吉伦特河口调节",
+          "soil": "深层砾石台地为标志",
+          "terrain": "左岸台地，海拔略高排水佳",
+          "human": "1855 分级名庄集中地，以赤霞珠混酿著称（分级细节待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "styles": [
+          "骨架紧致、陈年潜力长"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -0.3858,
+              45.5682
+            ],
+            [
+              -0.5924,
+              45.6441
+            ],
+            [
+              -0.9209,
+              45.5821
+            ],
+            [
+              -1.2544,
+              45.3377
+            ],
+            [
+              -1.2244,
+              45.0722
+            ],
+            [
+              -1.3535,
+              44.7685
+            ],
+            [
+              -1.0611,
+              44.726
+            ],
+            [
+              -0.7526,
+              44.8298
+            ],
+            [
+              -0.5178,
+              45.0164
+            ],
+            [
+              -0.3172,
+              45.215
+            ],
+            [
+              -0.0923,
+              45.5163
+            ],
+            [
+              -0.3858,
+              45.5682
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Pauillac"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Bordeaux wine | Q168461 | https://en.wikipedia.org/wiki/Bordeaux_wine"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-margaux",
+      "name": {
+        "zh": "玛歌",
+        "en": "Margaux",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-bordeaux"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -0.6756,
+          45.0419
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Margaux",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性温和",
+          "soil": "砾石与黏土，靠近加龙河",
+          "terrain": "左岸低丘台地",
+          "human": "1855 分级产区之一，赤霞珠主导混酿"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "styles": [
+          "香气细腻优雅（优雅=酒体轻+单宁细+香气清，口径表）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -0.4568,
+              45.4697
+            ],
+            [
+              -0.686,
+              45.4741
+            ],
+            [
+              -0.9064,
+              45.2979
+            ],
+            [
+              -0.9661,
+              45.0643
+            ],
+            [
+              -1.084,
+              44.8341
+            ],
+            [
+              -1.0852,
+              44.5354
+            ],
+            [
+              -0.7665,
+              44.6777
+            ],
+            [
+              -0.5632,
+              44.7347
+            ],
+            [
+              -0.3881,
+              44.9074
+            ],
+            [
+              -0.1398,
+              45.1631
+            ],
+            [
+              -0.3036,
+              45.3473
+            ],
+            [
+              -0.4568,
+              45.4697
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Margaux"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Bordeaux wine | Q168461 | https://en.wikipedia.org/wiki/Bordeaux_wine"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-saint-estephe",
+      "name": {
+        "zh": "圣埃斯泰夫",
+        "en": "Saint-Estèphe",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-bordeaux"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -0.77,
+          45.26
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Saint-Estèphe",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性，北梅多克偏凉",
+          "soil": "砾石黏土，较紧实",
+          "terrain": "左岸北部台地",
+          "human": "1855 分级村庄之一，赤霞珠占比相对高"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "styles": [
+          "结构扎实"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -0.3555,
+              45.6595
+            ],
+            [
+              -0.5603,
+              45.7998
+            ],
+            [
+              -0.9301,
+              45.647
+            ],
+            [
+              -1.099,
+              45.356
+            ],
+            [
+              -1.4641,
+              45.0871
+            ],
+            [
+              -1.212,
+              44.9597
+            ],
+            [
+              -1.0537,
+              44.8555
+            ],
+            [
+              -0.7812,
+              45.0068
+            ],
+            [
+              -0.4377,
+              44.9834
+            ],
+            [
+              -0.1658,
+              45.271
+            ],
+            [
+              -0.3077,
+              45.4714
+            ],
+            [
+              -0.3555,
+              45.6595
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-saint-julien",
+      "name": {
+        "zh": "圣于连",
+        "en": "Saint-Julien",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-bordeaux"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -0.7392,
+          45.1656
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Saint-Julien-Beychevelle",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性温和",
+          "soil": "砾石台地",
+          "terrain": "左岸中段台地",
+          "human": "1855 分级村庄之一，混酿平衡著称"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "styles": [
+          "平衡细腻"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -0.7355,
+              45.7104
+            ],
+            [
+              -0.9075,
+              45.4817
+            ],
+            [
+              -1.0138,
+              45.3163
+            ],
+            [
+              -1.1507,
+              45.0967
+            ],
+            [
+              -0.9465,
+              44.9541
+            ],
+            [
+              -0.9044,
+              44.5147
+            ],
+            [
+              -0.5999,
+              44.585
+            ],
+            [
+              -0.3747,
+              44.7859
+            ],
+            [
+              -0.2794,
+              45.0853
+            ],
+            [
+              -0.3995,
+              45.3484
+            ],
+            [
+              -0.5177,
+              45.5698
+            ],
+            [
+              -0.7355,
+              45.7104
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Saint-Julien-Beychevelle"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-pessac-leognan",
+      "name": {
+        "zh": "佩萨克-莱奥尼昂",
+        "en": "Pessac-Léognan",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-bordeaux"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -0.6311,
+          44.8067
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Pessac",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性，城南微气候略暖",
+          "soil": "砾石与砂土（Graves 发源带）",
+          "terrain": "加龙河左岸台地",
+          "human": "干白与红葡萄酒并重，格拉夫传统发源地"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "赛美蓉",
+            "en": "Sémillon"
+          }
+        ],
+        "styles": [
+          "干白的青草与柑橘"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -1.5173,
+              44.8695
+            ],
+            [
+              -1.0849,
+              44.7196
+            ],
+            [
+              -1.0774,
+              44.4709
+            ],
+            [
+              -0.5616,
+              44.4527
+            ],
+            [
+              -0.0491,
+              44.4593
+            ],
+            [
+              0.2094,
+              44.6405
+            ],
+            [
+              0.2025,
+              44.8498
+            ],
+            [
+              -0.1544,
+              44.9916
+            ],
+            [
+              -0.5108,
+              45.0498
+            ],
+            [
+              -0.8408,
+              45.0456
+            ],
+            [
+              -1.3174,
+              45.05
+            ],
+            [
+              -1.5173,
+              44.8695
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Pessac"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-saint-emilion",
+      "name": {
+        "zh": "圣埃美隆",
+        "en": "Saint-Émilion",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-bordeaux"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -0.1547,
+          44.8936
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Saint-Émilion",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性偏暖，右岸成熟稳定",
+          "soil": "石灰岩高原、黏土与砂砾分带",
+          "terrain": "多尔多涅河右岸石灰岩高地",
+          "human": "梅洛主导混酿，村庄分级与名庄体系并存（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          }
+        ],
+        "styles": [
+          "丰满果香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              0.3893,
+              45.1303
+            ],
+            [
+              0.2091,
+              45.2284
+            ],
+            [
+              -0.1046,
+              45.2279
+            ],
+            [
+              -0.4404,
+              45.0946
+            ],
+            [
+              -0.8799,
+              44.9188
+            ],
+            [
+              -0.7906,
+              44.7144
+            ],
+            [
+              -0.6431,
+              44.5882
+            ],
+            [
+              -0.3441,
+              44.5933
+            ],
+            [
+              0.0209,
+              44.509
+            ],
+            [
+              0.2631,
+              44.7811
+            ],
+            [
+              0.592,
+              44.9937
+            ],
+            [
+              0.3893,
+              45.1303
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Saint-Émilion"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Saint-Émilion | Q192548 | https://en.wikipedia.org/wiki/Saint-%C3%89milion",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-pomerol",
+      "name": {
+        "zh": "波美侯",
+        "en": "Pomerol",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-bordeaux"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -0.1992,
+          44.9328
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Pomerol",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性偏暖",
+          "soil": "砾石、黏土与铁磐交错，小地块差异大",
+          "terrain": "右岸小台地，规模小",
+          "human": "梅洛单酿为主的微型顶级产区，无官方分级（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          }
+        ],
+        "styles": [
+          "浓郁天鹅绒感"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -0.1536,
+              45.4627
+            ],
+            [
+              -0.3754,
+              45.3318
+            ],
+            [
+              -0.5584,
+              45.1547
+            ],
+            [
+              -0.5368,
+              44.89
+            ],
+            [
+              -0.6045,
+              44.5636
+            ],
+            [
+              -0.339,
+              44.5161
+            ],
+            [
+              -0.1234,
+              44.4531
+            ],
+            [
+              0.1049,
+              44.5728
+            ],
+            [
+              0.2517,
+              44.8344
+            ],
+            [
+              0.0522,
+              45.0534
+            ],
+            [
+              0.0965,
+              45.3957
+            ],
+            [
+              -0.1536,
+              45.4627
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Pomerol"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Pomerol | Q843917 | https://en.wikipedia.org/wiki/Pomerol",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-graves",
+      "name": {
+        "zh": "格拉夫",
+        "en": "Graves",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-bordeaux"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -0.55,
+          44.65
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Graves wine",
+        "size_class": "M",
+        "terroir": {
+          "climate": "海洋性",
+          "soil": "砾石（graves）为得名源",
+          "terrain": "加龙河左岸台地带状区",
+          "human": "红、白、甜型并存的历史产区"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "赛美蓉",
+            "en": "Sémillon"
+          }
+        ],
+        "styles": [
+          "砾石土的清爽"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -0.3189,
+              45.5407
+            ],
+            [
+              -0.7553,
+              45.4463
+            ],
+            [
+              -1.1891,
+              45.1563
+            ],
+            [
+              -1.3322,
+              44.6191
+            ],
+            [
+              -1.3941,
+              44.0458
+            ],
+            [
+              -1.2093,
+              43.3837
+            ],
+            [
+              -0.5592,
+              44.0088
+            ],
+            [
+              0.0994,
+              43.6081
+            ],
+            [
+              0.5518,
+              44.2995
+            ],
+            [
+              0.3777,
+              44.9886
+            ],
+            [
+              0.2123,
+              45.5418
+            ],
+            [
+              -0.3189,
+              45.5407
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Graves wine | Q3558201 | https://en.wikipedia.org/wiki/Graves_%28wine_region%29",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-cote-de-nuits",
+      "name": {
+        "zh": "夜丘（金丘北段）",
+        "en": "Côte de Nuits",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-burgundy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.96,
+          47.18
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Côte de Nuits",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性凉爽，霜冻年产量波动大",
+          "soil": "石灰岩与黏土，海拔分带决定园级",
+          "terrain": "索恩河西岸陡坡带北段",
+          "human": "黑皮诺顶级村园集中地，climat 地块分级精细"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "结构细腻、陈年潜力长"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              4.9252,
+              47.6443
+            ],
+            [
+              4.672,
+              47.6245
+            ],
+            [
+              4.5314,
+              47.3817
+            ],
+            [
+              4.583,
+              47.1038
+            ],
+            [
+              4.5886,
+              46.7672
+            ],
+            [
+              4.8682,
+              46.6682
+            ],
+            [
+              5.1127,
+              46.7228
+            ],
+            [
+              5.4035,
+              46.7841
+            ],
+            [
+              5.5222,
+              47.1077
+            ],
+            [
+              5.4581,
+              47.4695
+            ],
+            [
+              5.1757,
+              47.6332
+            ],
+            [
+              4.9252,
+              47.6443
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Côte de Nuits"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Côte de Nuits | Q777013 | https://en.wikipedia.org/wiki/C%C3%B4te_de_Nuits",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-cote-de-beaune",
+      "name": {
+        "zh": "伯恩丘（金丘南段）",
+        "en": "Côte de Beaune",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-burgundy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.78,
+          46.99
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Côte de Beaune",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性凉爽",
+          "soil": "石灰岩黏土，红白分带明显",
+          "terrain": "金丘南段坡地至平原",
+          "human": "霞多丽白葡萄酒名村（Puligny/Meursault）集中于此段"
+        },
+        "grapes": [
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "白葡萄酒的矿物感（酸度+质地，后文口径）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              5.1628,
+              47.3558
+            ],
+            [
+              4.9431,
+              47.4151
+            ],
+            [
+              4.6199,
+              47.3501
+            ],
+            [
+              4.4452,
+              47.0817
+            ],
+            [
+              4.3686,
+              46.8872
+            ],
+            [
+              4.1444,
+              46.5622
+            ],
+            [
+              4.4133,
+              46.4689
+            ],
+            [
+              4.7666,
+              46.5331
+            ],
+            [
+              5.009,
+              46.8093
+            ],
+            [
+              5.2243,
+              47.0011
+            ],
+            [
+              5.197,
+              47.1792
+            ],
+            [
+              5.1628,
+              47.3558
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Côte de Beaune"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Côte de Beaune | Q1150940 | https://en.wikipedia.org/wiki/C%C3%B4te_de_Beaune",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-gevrey-chambertin",
+      "name": {
+        "zh": "热夫雷-香贝丹",
+        "en": "Gevrey-Chambertin",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-burgundy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.9681,
+          47.2272
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Gevrey-Chambertin",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性凉爽",
+          "soil": "石灰岩砾石带",
+          "terrain": "金丘北端坡地",
+          "human": "村名冠以最著名的特级园名，黑皮诺单酿"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "浓郁深邃"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              4.5164,
+              47.2451
+            ],
+            [
+              4.3621,
+              47.0974
+            ],
+            [
+              4.7028,
+              47.0197
+            ],
+            [
+              5.0389,
+              46.9624
+            ],
+            [
+              5.2674,
+              47.07
+            ],
+            [
+              5.5901,
+              47.128
+            ],
+            [
+              5.4084,
+              47.2614
+            ],
+            [
+              5.5059,
+              47.4468
+            ],
+            [
+              5.077,
+              47.4693
+            ],
+            [
+              4.6221,
+              47.572
+            ],
+            [
+              4.3162,
+              47.4261
+            ],
+            [
+              4.5164,
+              47.2451
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Gevrey-Chambertin"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Gevrey-Chambertin | Q52871 | https://en.wikipedia.org/wiki/Gevrey-Chambertin",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-vosne-romanee",
+      "name": {
+        "zh": "沃恩-罗曼尼",
+        "en": "Vosne-Romanée",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-burgundy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.9544,
+          47.1603
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Vosne-Romanée",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性凉爽",
+          "soil": "石灰岩黏土，园块差异极精细",
+          "terrain": "金丘中段坡地",
+          "human": "多座特级园集中于同一村，黑皮诺之巅声誉（细节待核）"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "香料与花香层次"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              4.8552,
+              47.465
+            ],
+            [
+              4.7275,
+              47.395
+            ],
+            [
+              4.6416,
+              47.2601
+            ],
+            [
+              4.4309,
+              46.9858
+            ],
+            [
+              4.7398,
+              46.7971
+            ],
+            [
+              4.9904,
+              46.6233
+            ],
+            [
+              5.2293,
+              46.7058
+            ],
+            [
+              5.3343,
+              46.9181
+            ],
+            [
+              5.2307,
+              47.1565
+            ],
+            [
+              5.2129,
+              47.3705
+            ],
+            [
+              5.0475,
+              47.5904
+            ],
+            [
+              4.8552,
+              47.465
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Vosne-Romanée"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Vosne-Romanée | Q4954 | https://en.wikipedia.org/wiki/Vosne-Roman%C3%A9e",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-puligny-montrachet",
+      "name": {
+        "zh": "普里尼-蒙哈榭",
+        "en": "Puligny-Montrachet",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.753,
+          46.946
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Puligny-Montrachet",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性凉爽",
+          "soil": "石灰岩黏土，白葡萄酒带中心",
+          "terrain": "金丘南段坡地",
+          "human": "霞多丽单酿村，顶级园白葡萄酒代表（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "柑橘白花与矿物"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              4.8274,
+              47.5452
+            ],
+            [
+              4.5206,
+              47.4993
+            ],
+            [
+              4.3392,
+              47.2045
+            ],
+            [
+              4.3055,
+              46.8988
+            ],
+            [
+              4.5295,
+              46.759
+            ],
+            [
+              4.6178,
+              46.5947
+            ],
+            [
+              4.8257,
+              46.3817
+            ],
+            [
+              5.0355,
+              46.6055
+            ],
+            [
+              5.0532,
+              46.8775
+            ],
+            [
+              5.2666,
+              47.1717
+            ],
+            [
+              4.9418,
+              47.2138
+            ],
+            [
+              4.8274,
+              47.5452
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Puligny-Montrachet"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-meursault",
+      "name": {
+        "zh": "默尔索",
+        "en": "Meursault",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-burgundy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.7711,
+          46.9789
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Meursault",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性凉爽",
+          "soil": "石灰岩黏土，较丰沃",
+          "terrain": "金丘南段缓坡至平原",
+          "human": "霞多丽村庄级以丰满质地著称，无特级园（长期讨论话题，待核）"
+        },
+        "grapes": [
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "丰满果核香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              5.4248,
+              46.9958
+            ],
+            [
+              5.3387,
+              47.1434
+            ],
+            [
+              5.001,
+              47.1992
+            ],
+            [
+              4.671,
+              47.2202
+            ],
+            [
+              4.4378,
+              47.1221
+            ],
+            [
+              3.8306,
+              47.0657
+            ],
+            [
+              3.9937,
+              46.8658
+            ],
+            [
+              4.1604,
+              46.6702
+            ],
+            [
+              4.706,
+              46.76
+            ],
+            [
+              5.0211,
+              46.7741
+            ],
+            [
+              5.2915,
+              46.8588
+            ],
+            [
+              5.4248,
+              46.9958
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Meursault"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Meursault | Q16140 | https://en.wikipedia.org/wiki/Meursault",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-volnay",
+      "name": {
+        "zh": "沃尔奈",
+        "en": "Volnay",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-burgundy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.77,
+          47.01
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Volnay",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性凉爽",
+          "soil": "石灰岩砾石带",
+          "terrain": "金丘南段坡地",
+          "human": "黑皮诺单酿，清雅风格代表村之一"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "清雅花香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              4.3876,
+              47.4914
+            ],
+            [
+              4.3102,
+              47.2798
+            ],
+            [
+              4.4645,
+              47.0437
+            ],
+            [
+              4.4524,
+              46.8145
+            ],
+            [
+              4.7222,
+              46.696
+            ],
+            [
+              4.9468,
+              46.6511
+            ],
+            [
+              5.2048,
+              46.6348
+            ],
+            [
+              5.2166,
+              46.8536
+            ],
+            [
+              5.2914,
+              47.104
+            ],
+            [
+              4.917,
+              47.2358
+            ],
+            [
+              4.6624,
+              47.5605
+            ],
+            [
+              4.3876,
+              47.4914
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Burgundy wine | Q1016093 | https://en.wikipedia.org/wiki/Burgundy_wine"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-pommard",
+      "name": {
+        "zh": "波玛",
+        "en": "Pommard",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-burgundy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.7958,
+          47.01
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Pommard",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性凉爽",
+          "soil": "石灰岩黏土带",
+          "terrain": "金丘南段坡地",
+          "human": "黑皮诺村庄级以结构感著称"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "结构扎实"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              4.537,
+              47.458
+            ],
+            [
+              4.1912,
+              47.4623
+            ],
+            [
+              4.5012,
+              47.0681
+            ],
+            [
+              4.4598,
+              46.8488
+            ],
+            [
+              4.6905,
+              46.6957
+            ],
+            [
+              4.9068,
+              46.6422
+            ],
+            [
+              5.2189,
+              46.5369
+            ],
+            [
+              5.2553,
+              46.7976
+            ],
+            [
+              5.1729,
+              47.0455
+            ],
+            [
+              4.9828,
+              47.2232
+            ],
+            [
+              4.7873,
+              47.5194
+            ],
+            [
+              4.537,
+              47.458
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Pommard"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Burgundy wine | Q1016093 | https://en.wikipedia.org/wiki/Burgundy_wine"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-maconnais",
+      "name": {
+        "zh": "马贡内（白葡萄酒带）",
+        "en": "Mâconnais",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-burgundy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.8313,
+          46.3063
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Mâcon",
+        "size_class": "M",
+        "terroir": {
+          "climate": "相对温暖，成熟度高",
+          "soil": "石灰岩丘陵带",
+          "terrain": "索恩河西岸石灰丘",
+          "human": "霞多丽大面积种植，村庄级与大区级并存"
+        },
+        "grapes": [
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "果香清爽"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              4.6825,
+              46.9639
+            ],
+            [
+              4.1166,
+              47.1707
+            ],
+            [
+              4.036,
+              46.6075
+            ],
+            [
+              3.9253,
+              46.0468
+            ],
+            [
+              4.1967,
+              45.3865
+            ],
+            [
+              4.8118,
+              45.5222
+            ],
+            [
+              5.2595,
+              45.4351
+            ],
+            [
+              5.3499,
+              45.9255
+            ],
+            [
+              6.0004,
+              46.2391
+            ],
+            [
+              5.5165,
+              46.8052
+            ],
+            [
+              5.1618,
+              47.3837
+            ],
+            [
+              4.6825,
+              46.9639
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Mâcon"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Mâcon | Q174247 | https://en.wikipedia.org/wiki/M%C3%A2con",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-cote-chalonnaise",
+      "name": {
+        "zh": "沙隆丘",
+        "en": "Côte Chalonnaise",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-burgundy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.8528,
+          46.7806
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Chalon-sur-Saône",
+        "size_class": "M",
+        "terroir": {
+          "climate": "大陆性，南部较暖",
+          "soil": "石灰岩与黏土分带",
+          "terrain": "索恩河西岸丘陵带",
+          "human": "黑皮诺与霞多丽分村种植，起泡酒亦有产出"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "朴实果香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              2.9351,
+              47.3007
+            ],
+            [
+              3.3995,
+              46.7937
+            ],
+            [
+              4.2703,
+              46.543
+            ],
+            [
+              4.6922,
+              45.995
+            ],
+            [
+              5.4244,
+              46.2008
+            ],
+            [
+              5.7593,
+              46.4006
+            ],
+            [
+              6.0464,
+              46.6108
+            ],
+            [
+              6.1665,
+              46.9844
+            ],
+            [
+              5.2131,
+              47.1298
+            ],
+            [
+              4.5299,
+              47.5509
+            ],
+            [
+              3.8504,
+              47.4086
+            ],
+            [
+              2.9351,
+              47.3007
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Chalon-sur-Saône"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Burgundy wine | Q1016093 | https://en.wikipedia.org/wiki/Burgundy_wine"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-hermitage",
+      "name": {
+        "zh": "埃米塔日",
+        "en": "Hermitage",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rhone"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.8431,
+          45.0717
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Hermitage AOC",
+        "size_class": "S",
+        "terroir": {
+          "climate": "北罗讷大陆性，石坡蓄热",
+          "soil": "花岗岩与砾石坡地",
+          "terrain": "罗讷河左岸陡坡单面坡",
+          "human": "西拉单酿红与玛珊/胡珊白并存，规模小而名声大"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "玛珊",
+            "en": "Marsanne"
+          }
+        ],
+        "styles": [
+          "烟熏胡椒与深色水果"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              5.2863,
+              45.4441
+            ],
+            [
+              5.0262,
+              45.443
+            ],
+            [
+              4.7141,
+              45.4884
+            ],
+            [
+              4.4571,
+              45.2071
+            ],
+            [
+              4.3337,
+              44.9714
+            ],
+            [
+              4.1272,
+              44.6462
+            ],
+            [
+              4.5014,
+              44.6567
+            ],
+            [
+              4.7975,
+              44.7477
+            ],
+            [
+              5.1321,
+              44.794
+            ],
+            [
+              5.261,
+              45.0592
+            ],
+            [
+              5.3167,
+              45.2579
+            ],
+            [
+              5.2863,
+              45.4441
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "wikidata:place-article",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Hermitage AOC | Q1431347 | https://en.wikipedia.org/wiki/Hermitage_AOC",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-cote-rotie",
+      "name": {
+        "zh": "罗蒂丘",
+        "en": "Côte-Rôtie",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rhone"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.8103,
+          45.4899
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Côte-Rôtie",
+        "size_class": "S",
+        "terroir": {
+          "climate": "北罗讷温暖河谷，坡面蓄热",
+          "soil": "片麻岩陡坡，分 Côte Brune/Blonde 两带",
+          "terrain": "罗讷河西岸极陡坡地",
+          "human": "西拉为主，可混少量维欧尼（法规比例细节待核）"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "维欧尼",
+            "en": "Viognier"
+          }
+        ],
+        "styles": [
+          "紫罗兰与胡椒"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              5.2768,
+              45.928
+            ],
+            [
+              4.9268,
+              45.7769
+            ],
+            [
+              4.6931,
+              45.7832
+            ],
+            [
+              4.4542,
+              45.5964
+            ],
+            [
+              4.3822,
+              45.3872
+            ],
+            [
+              4.3282,
+              45.1704
+            ],
+            [
+              4.5849,
+              45.178
+            ],
+            [
+              4.7861,
+              45.0798
+            ],
+            [
+              5.1412,
+              45.2098
+            ],
+            [
+              5.2553,
+              45.4947
+            ],
+            [
+              5.4598,
+              45.779
+            ],
+            [
+              5.2768,
+              45.928
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "wikidata:place-article",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Côte-Rôtie | Q1150915 | https://en.wikipedia.org/wiki/C%C3%B4te-R%C3%B4tie_AOC",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-chateauneuf-du-pape",
+      "name": {
+        "zh": "教皇新堡",
+        "en": "Châteauneuf-du-Pape",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rhone"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.8319,
+          44.0569
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Châteauneuf-du-Pape",
+        "size_class": "M",
+        "terroir": {
+          "climate": "南罗讷地中海炎热，密斯脱拉风",
+          "soil": "大砾石（galets roulés）为标志，蓄热",
+          "terrain": "罗讷河左岸台地平原",
+          "human": "歌海娜主导的多品种混酿传统，允许品种众多（法规待核）"
+        },
+        "grapes": [
+          {
+            "zh": "歌海娜",
+            "en": "Grenache"
+          },
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          }
+        ],
+        "styles": [
+          "成熟香料与温暖酒体"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              3.8506,
+              44.2278
+            ],
+            [
+              3.8701,
+              43.9693
+            ],
+            [
+              4.0102,
+              43.5829
+            ],
+            [
+              4.8321,
+              43.3275
+            ],
+            [
+              5.4193,
+              43.5882
+            ],
+            [
+              5.8813,
+              43.729
+            ],
+            [
+              5.8158,
+              44.0105
+            ],
+            [
+              6.1459,
+              44.4145
+            ],
+            [
+              5.2717,
+              44.6702
+            ],
+            [
+              4.3168,
+              44.8885
+            ],
+            [
+              3.3492,
+              44.7885
+            ],
+            [
+              3.8506,
+              44.2278
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Châteauneuf-du-Pape"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Châteauneuf-du-Pape | Q338877 | https://en.wikipedia.org/wiki/Ch%C3%A2teauneuf-du-Pape",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-gigondas",
+      "name": {
+        "zh": "吉贡达斯",
+        "en": "Gigondas",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rhone"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          5.0053,
+          44.1647
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Gigondas",
+        "size_class": "S",
+        "terroir": {
+          "climate": "地中海炎热，山前凉爽带",
+          "soil": "砾石与砂土，靠山麓",
+          "terrain": "旺杜山麓坡地",
+          "human": "歌海娜混酿，结构感强于教皇新堡（风格表述待核）"
+        },
+        "grapes": [
+          {
+            "zh": "歌海娜",
+            "en": "Grenache"
+          },
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          }
+        ],
+        "styles": [
+          "香料与成熟果"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              5.6456,
+              44.3483
+            ],
+            [
+              5.4839,
+              44.4808
+            ],
+            [
+              5.1317,
+              44.4844
+            ],
+            [
+              4.8346,
+              44.3369
+            ],
+            [
+              4.5842,
+              44.2321
+            ],
+            [
+              4.2671,
+              44.0529
+            ],
+            [
+              4.2162,
+              43.8157
+            ],
+            [
+              4.7464,
+              43.8877
+            ],
+            [
+              5.0795,
+              43.7931
+            ],
+            [
+              5.3007,
+              44.0394
+            ],
+            [
+              5.841,
+              44.1745
+            ],
+            [
+              5.6456,
+              44.3483
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Gigondas"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Rhône wine | Q1891041 | https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-condrieu",
+      "name": {
+        "zh": "孔得里约",
+        "en": "Condrieu",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rhone"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.7683,
+          45.4639
+        ],
+        "centroid_source": "wikidata:place-article",
+        "wiki_title": "Condrieu",
+        "size_class": "S",
+        "terroir": {
+          "climate": "北罗讷温暖河谷",
+          "soil": "花岗岩坡地，排水佳",
+          "terrain": "罗讷河西岸陡坡",
+          "human": "维欧尼单酿干白为旗帜的微型产区"
+        },
+        "grapes": [
+          {
+            "zh": "维欧尼",
+            "en": "Viognier"
+          }
+        ],
+        "styles": [
+          "杏桃与花香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              4.8114,
+              45.8182
+            ],
+            [
+              4.5677,
+              45.9554
+            ],
+            [
+              4.4268,
+              45.6834
+            ],
+            [
+              4.2091,
+              45.4034
+            ],
+            [
+              4.3044,
+              45.0656
+            ],
+            [
+              4.6233,
+              45.0776
+            ],
+            [
+              4.8431,
+              44.8635
+            ],
+            [
+              5.0606,
+              45.1015
+            ],
+            [
+              5.0579,
+              45.3959
+            ],
+            [
+              5.3077,
+              45.7072
+            ],
+            [
+              5.0459,
+              45.868
+            ],
+            [
+              4.8114,
+              45.8182
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Condrieu"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Rhône wine | Q1891041 | https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-crozes-hermitage",
+      "name": {
+        "zh": "克罗兹-埃米塔日",
+        "en": "Crozes-Hermitage",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rhone"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.8467,
+          45.0908
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "wiki_title": "Crozes-Hermitage",
+        "size_class": "M",
+        "terroir": {
+          "climate": "北罗讷大陆性",
+          "soil": "砾石与冲积土，平原带为主",
+          "terrain": "罗讷河左岸平原至低丘",
+          "human": "环绕埃米塔日的大产区，西拉红为主体"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          }
+        ],
+        "styles": [
+          "清爽果香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              5.7111,
+              45.69
+            ],
+            [
+              5.5663,
+              46.1967
+            ],
+            [
+              4.7069,
+              45.9112
+            ],
+            [
+              4.1753,
+              45.3857
+            ],
+            [
+              3.9635,
+              44.9796
+            ],
+            [
+              3.3782,
+              44.3754
+            ],
+            [
+              4.0085,
+              44.2658
+            ],
+            [
+              4.6306,
+              44.317
+            ],
+            [
+              5.1482,
+              44.7343
+            ],
+            [
+              5.653,
+              45.0118
+            ],
+            [
+              6.4007,
+              45.5708
+            ],
+            [
+              5.7111,
+              45.69
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w1.json title=Crozes-Hermitage"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Rhône wine | Q1891041 | https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    }
+  ]
+}

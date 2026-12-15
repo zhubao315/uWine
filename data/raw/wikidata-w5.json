@@ -1,0 +1,217 @@
+{
+  "source": "wikipedia/wikidata bulk pageprops",
+  "license": "coordinates CC0 (Wikidata). No article prose stored.",
+  "count": 23,
+  "with_coordinates": 16,
+  "records": [
+    {
+      "title": "Paarl",
+      "resolved_title": "Paarl",
+      "qid": "Q1018144",
+      "coordinate": [
+        18.9558,
+        -33.7242
+      ],
+      "missing": false
+    },
+    {
+      "title": "Hemel-en-Aarde",
+      "resolved_title": "Hemel-en-Aarde",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Elgin, Western Cape",
+      "resolved_title": "Elgin, South Africa",
+      "qid": "Q2263903",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Nemea (wine)",
+      "resolved_title": "Nemea (town)",
+      "qid": "Q15261586",
+      "coordinate": [
+        22.6667,
+        37.8167
+      ],
+      "missing": false
+    },
+    {
+      "title": "Cretan wine",
+      "resolved_title": "Cretan wine",
+      "qid": "Q782390",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Szekszárd",
+      "resolved_title": "Szekszárd",
+      "qid": "Q189761",
+      "coordinate": [
+        18.7038,
+        46.356
+      ],
+      "missing": false
+    },
+    {
+      "title": "Dingač",
+      "resolved_title": "Dingač",
+      "qid": "Q1226362",
+      "coordinate": [
+        17.3698,
+        42.9178
+      ],
+      "missing": false
+    },
+    {
+      "title": "Niagara-on-the-Lake",
+      "resolved_title": "Niagara-on-the-Lake",
+      "qid": "Q448372",
+      "coordinate": [
+        -79.0717,
+        43.2553
+      ],
+      "missing": false
+    },
+    {
+      "title": "Naramata Bench",
+      "resolved_title": "Naramata Bench",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Yantai",
+      "resolved_title": "Yantai",
+      "qid": "Q210493",
+      "coordinate": [
+        121.4478,
+        37.4646
+      ],
+      "missing": false
+    },
+    {
+      "title": "Manas County",
+      "resolved_title": "Manas County",
+      "qid": "Q1023162",
+      "coordinate": [
+        86.2167,
+        44.3
+      ],
+      "missing": false
+    },
+    {
+      "title": "Qingxu County",
+      "resolved_title": "Qingxu County",
+      "qid": "Q1318786",
+      "coordinate": [
+        112.3586,
+        37.6072
+      ],
+      "missing": false
+    },
+    {
+      "title": "Ili Valley",
+      "resolved_title": "Ili River",
+      "qid": "Q192567",
+      "coordinate": [
+        74.1333,
+        45.4
+      ],
+      "missing": false
+    },
+    {
+      "title": "Katsunuma",
+      "resolved_title": "Katsunuma",
+      "qid": "Q6378164",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Zahlé",
+      "resolved_title": "Zahlé",
+      "qid": "Q26569",
+      "coordinate": [
+        35.9167,
+        33.8333
+      ],
+      "missing": false
+    },
+    {
+      "title": "Goriška brda",
+      "resolved_title": "Gorizia Hills",
+      "qid": "Q1109872",
+      "coordinate": [
+        13.4925,
+        45.9864
+      ],
+      "missing": false
+    },
+    {
+      "title": "Moscato d'Asti",
+      "resolved_title": "Moscato d'Asti",
+      "qid": "Q1198126",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Côtes de Provence",
+      "resolved_title": "Provence wine",
+      "qid": "Q815934",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Douro DOC",
+      "resolved_title": "Douro DOC",
+      "qid": "Q140379672",
+      "coordinate": [
+        -7.7989,
+        41.1017
+      ],
+      "missing": false
+    },
+    {
+      "title": "Los Carneros AVA",
+      "resolved_title": "Los Carneros AVA",
+      "qid": "Q1870486",
+      "coordinate": [
+        -122.403,
+        38.2535
+      ],
+      "missing": false
+    },
+    {
+      "title": "King Valley",
+      "resolved_title": "King Valley",
+      "qid": "Q6412131",
+      "coordinate": [
+        146.4017,
+        -36.6947
+      ],
+      "missing": false
+    },
+    {
+      "title": "Nelson, New Zealand",
+      "resolved_title": "Nelson, New Zealand",
+      "qid": "Q206687",
+      "coordinate": [
+        173.2839,
+        -41.2708
+      ],
+      "missing": false
+    },
+    {
+      "title": "Aconcagua Valley",
+      "resolved_title": "Aconcagua River",
+      "qid": "Q738745",
+      "coordinate": [
+        -71.5083,
+        -32.915
+      ],
+      "missing": false
+    }
+  ]
+}

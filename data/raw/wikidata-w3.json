@@ -1,0 +1,196 @@
+{
+  "source": "wikipedia/wikidata bulk pageprops",
+  "license": "coordinates CC0 (Wikidata). No article prose stored.",
+  "count": 23,
+  "with_coordinates": 9,
+  "records": [
+    {
+      "title": "Rioja Alta",
+      "resolved_title": "La Rioja",
+      "qid": "Q5727",
+      "coordinate": [
+        -2.5,
+        42.25
+      ],
+      "missing": false
+    },
+    {
+      "title": "Rioja Oriental",
+      "resolved_title": "Rioja Oriental",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Bierzo",
+      "resolved_title": "El Bierzo",
+      "qid": "Q780060",
+      "coordinate": [
+        -6.75,
+        42.6667
+      ],
+      "missing": false
+    },
+    {
+      "title": "Montilla-Moriles",
+      "resolved_title": "Montilla-Moriles",
+      "qid": "Q13157",
+      "coordinate": [
+        -4.6395,
+        37.5854
+      ],
+      "missing": false
+    },
+    {
+      "title": "Cava (wine)",
+      "resolved_title": "Cava",
+      "qid": "Q41124",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Sherry",
+      "resolved_title": "Sherry",
+      "qid": "Q16398",
+      "coordinate": [
+        -6.1262,
+        36.6839
+      ],
+      "missing": false
+    },
+    {
+      "title": "Navarre (wine)",
+      "resolved_title": "Navarre (wine)",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Campo de Borja",
+      "resolved_title": "Campo de Borja",
+      "qid": "Q1031442",
+      "coordinate": [
+        -1.5333,
+        41.8167
+      ],
+      "missing": false
+    },
+    {
+      "title": "Calatayud (wine)",
+      "resolved_title": "Calatayud (wine)",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Somontano",
+      "resolved_title": "Somontano",
+      "qid": "Q1938017",
+      "coordinate": [
+        0.1264,
+        42.0361
+      ],
+      "missing": false
+    },
+    {
+      "title": "Val do Salnés",
+      "resolved_title": "Val do Salnés",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Port wine",
+      "resolved_title": "Port wine",
+      "qid": "Q191034",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Setúbal wine",
+      "resolved_title": "Setúbal wine",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Monção e Melgaço",
+      "resolved_title": "Monção e Melgaço",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Ahr wine region",
+      "resolved_title": "Ahr (wine region)",
+      "qid": "Q402640",
+      "coordinate": [
+        7.04,
+        50.54
+      ],
+      "missing": false
+    },
+    {
+      "title": "Middle Rhine wine region",
+      "resolved_title": "Middle Rhine wine region",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Saale-Unstrut wine region",
+      "resolved_title": "Saale-Unstrut wine region",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Hessische Bergstraße",
+      "resolved_title": "Hessische Bergstraße",
+      "qid": "Q323855",
+      "coordinate": [
+        8.617,
+        49.717
+      ],
+      "missing": false
+    },
+    {
+      "title": "Kamptal",
+      "resolved_title": "Kamptal",
+      "qid": "Q55615631",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Kremstal",
+      "resolved_title": "Kremstal",
+      "qid": "Q1787949",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Wagram wine region",
+      "resolved_title": "Wagram wine region",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Neusiedlersee wine region",
+      "resolved_title": "Neusiedlersee wine region",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Rust, Burgenland",
+      "resolved_title": "Rust, Burgenland",
+      "qid": "Q259214",
+      "coordinate": [
+        16.6667,
+        47.8
+      ],
+      "missing": false
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "source": "wikipedia/wikidata bulk pageprops",
+  "license": "coordinates CC0 (Wikidata). No article prose stored.",
+  "count": 24,
+  "with_coordinates": 19,
+  "records": [
+    {
+      "title": "Pauillac",
+      "resolved_title": "Pauillac",
+      "qid": "Q272528",
+      "coordinate": [
+        -0.7488,
+        45.1999
+      ],
+      "missing": false
+    },
+    {
+      "title": "Margaux",
+      "resolved_title": "Margaux",
+      "qid": "Q274884",
+      "coordinate": [
+        -0.6756,
+        45.0419
+      ],
+      "missing": false
+    },
+    {
+      "title": "Saint-Estèphe",
+      "resolved_title": "Saint-Estèphe",
+      "qid": "Q293140",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Saint-Julien-Beychevelle",
+      "resolved_title": "Saint-Julien-Beychevelle",
+      "qid": "Q467113",
+      "coordinate": [
+        -0.7392,
+        45.1656
+      ],
+      "missing": false
+    },
+    {
+      "title": "Pessac",
+      "resolved_title": "Pessac",
+      "qid": "Q207156",
+      "coordinate": [
+        -0.6311,
+        44.8067
+      ],
+      "missing": false
+    },
+    {
+      "title": "Saint-Émilion",
+      "resolved_title": "Saint-Émilion",
+      "qid": "Q192548",
+      "coordinate": [
+        -0.1547,
+        44.8936
+      ],
+      "missing": false
+    },
+    {
+      "title": "Pomerol",
+      "resolved_title": "Pomerol",
+      "qid": "Q843917",
+      "coordinate": [
+        -0.1992,
+        44.9328
+      ],
+      "missing": false
+    },
+    {
+      "title": "Graves wine",
+      "resolved_title": "Graves (wine region)",
+      "qid": "Q3558201",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Côte de Nuits",
+      "resolved_title": "Côte de Nuits",
+      "qid": "Q777013",
+      "coordinate": [
+        4.96,
+        47.18
+      ],
+      "missing": false
+    },
+    {
+      "title": "Côte de Beaune",
+      "resolved_title": "Côte de Beaune",
+      "qid": "Q1150940",
+      "coordinate": [
+        4.78,
+        46.99
+      ],
+      "missing": false
+    },
+    {
+      "title": "Gevrey-Chambertin",
+      "resolved_title": "Gevrey-Chambertin",
+      "qid": "Q52871",
+      "coordinate": [
+        4.9681,
+        47.2272
+      ],
+      "missing": false
+    },
+    {
+      "title": "Vosne-Romanée",
+      "resolved_title": "Vosne-Romanée",
+      "qid": "Q4954",
+      "coordinate": [
+        4.9544,
+        47.1603
+      ],
+      "missing": false
+    },
+    {
+      "title": "Puligny-Montrachet",
+      "resolved_title": "Puligny-Montrachet",
+      "qid": "Q16309",
+      "coordinate": [
+        4.753,
+        46.946
+      ],
+      "missing": false
+    },
+    {
+      "title": "Meursault",
+      "resolved_title": "Meursault",
+      "qid": "Q16140",
+      "coordinate": [
+        4.7711,
+        46.9789
+      ],
+      "missing": false
+    },
+    {
+      "title": "Volnay",
+      "resolved_title": "Volnay",
+      "qid": "Q251477",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Pommard",
+      "resolved_title": "Pommard",
+      "qid": "Q16155",
+      "coordinate": [
+        4.7958,
+        47.01
+      ],
+      "missing": false
+    },
+    {
+      "title": "Mâcon",
+      "resolved_title": "Mâcon",
+      "qid": "Q174247",
+      "coordinate": [
+        4.8313,
+        46.3063
+      ],
+      "missing": false
+    },
+    {
+      "title": "Chalon-sur-Saône",
+      "resolved_title": "Chalon-sur-Saône",
+      "qid": "Q203645",
+      "coordinate": [
+        4.8528,
+        46.7806
+      ],
+      "missing": false
+    },
+    {
+      "title": "Hermitage AOC",
+      "resolved_title": "Hermitage AOC",
+      "qid": "Q1431347",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Côte-Rôtie",
+      "resolved_title": "Côte-Rôtie AOC",
+      "qid": "Q1150915",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Châteauneuf-du-Pape",
+      "resolved_title": "Châteauneuf-du-Pape",
+      "qid": "Q338877",
+      "coordinate": [
+        4.8319,
+        44.0569
+      ],
+      "missing": false
+    },
+    {
+      "title": "Gigondas",
+      "resolved_title": "Gigondas",
+      "qid": "Q334400",
+      "coordinate": [
+        5.0053,
+        44.1647
+      ],
+      "missing": false
+    },
+    {
+      "title": "Condrieu",
+      "resolved_title": "Condrieu",
+      "qid": "Q828612",
+      "coordinate": [
+        4.7683,
+        45.4639
+      ],
+      "missing": false
+    },
+    {
+      "title": "Crozes-Hermitage",
+      "resolved_title": "Crozes-Hermitage",
+      "qid": "Q860165",
+      "coordinate": [
+        4.8467,
+        45.0908
+      ],
+      "missing": false
+    }
+  ]
+}

@@ -69,8 +69,27 @@ def main() -> int:
             if rec.get("coordinate") and rec["key"] not in collected:
                 collected[rec["key"]] = (rec["coordinate"], fname)
 
+    # Title-keyed evidence from expansion collections (wikidata-more.json, wikidata-w*.json).
+    title_coords: dict = {}
+    title_evidence_file: dict = {}
+    for more_path in sorted((ROOT / "data" / "raw").glob("wikidata-w*.json")) + (
+        [ROOT / "data" / "raw" / "wikidata-more.json"] if (ROOT / "data" / "raw" / "wikidata-more.json").exists() else []
+    ):
+        more = json.loads(more_path.read_text(encoding="utf-8"))
+        for rec in more.get("records", []):
+            if rec.get("coordinate") and rec.get("title"):
+                title_coords[rec["title"]] = rec["coordinate"]
+                title_evidence_file[rec["title"]] = more_path.name
+                if rec.get("resolved_title"):
+                    title_coords[rec["resolved_title"]] = rec["coordinate"]
+                    title_evidence_file[rec["resolved_title"]] = more_path.name
+
     total = verified = 0
-    for fname in ("regions.json", "wineries.json"):
+    seed_files = sorted(
+        p.name for p in (ROOT / "data" / "seed").glob("*.json")
+        if p.name not in ("images.json",)
+    )
+    for fname in seed_files:
         path = ROOT / "data" / "seed" / fname
         data = json.loads(path.read_text(encoding="utf-8"))
         for ent in data.get("entities", []):
@@ -87,16 +106,24 @@ def main() -> int:
                         if abs(raw_coord[0] - centroid[0]) <= 0.01 and abs(raw_coord[1] - centroid[1]) <= 0.01:
                             status, evidence = "verified", f"data/raw/{raw_file} key={key}"
                             break
+                if status != "verified":
+                    wt = attrs.get("wiki_title")
+                    if wt and wt in title_coords:
+                        raw_coord = title_coords[wt]
+                        if abs(raw_coord[0] - centroid[0]) <= 0.01 and abs(raw_coord[1] - centroid[1]) <= 0.01:
+                            status, evidence = "verified", f"data/raw/{title_evidence_file.get(wt, 'wikidata-more.json')} title={wt}"
+            existing_profile = (attrs.get("verification") or {}).get("profile")
+            profile = existing_profile or {
+                "status": "pending",
+                "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            }
             attrs["verification"] = {
                 "coordinates": {
                     "status": status,
                     "source": "src-wikidata" if evidence else attrs.get("centroid_source", "manual-approx"),
                     "evidence": evidence,
                 },
-                "profile": {
-                    "status": "pending",
-                    "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
-                },
+                "profile": profile,
             }
             total += 1
             verified += 1 if status == "verified" else 0

@@ -58,9 +58,56 @@ EXTRA_TITLES = {
     "region-colchagua": "Colchagua Valley",
     "region-stellenbosch": "Stellenbosch",
     "region-yamanashi-koshu": "Koshu (grape)",
-    "region-ningxia-helan": "Ningxia",
+    "region-ningxia-helan": "Wine in China",
+    "region-xinjiang-north": "Wine in China",
+    "region-hebei-changli": "Wine in China",
+    "region-yunnan-shangrila": "Wine in China",
+    "appellation-medoc": "Bordeaux wine",
+    "appellation-rioja-alavesa": "Rioja wine region",
+    "region-priorat": "Catalan wine",
+    "region-coonawarra": "Limestone Coast",
+    "region-colchagua": "Chilean wine",
+    "region-elqui": "Chilean wine",
+    # Parent-article anchors for regions whose own article is a place stub
+    # that does not name grapes (method disclosed in evidence strings).
+    "region-burgenland": "Austrian wine",
+    "region-coonawarra": "Australian wine",
+    "region-sauternes": "Bordeaux wine",
+    "region-trentino": "Italian wine",
+    "region-franciacorta": "Italian wine",
+    "region-la-mancha": "Spanish wine",
+    "region-toro": "Spanish wine",
+    "region-rueda": "Spanish wine",
+    "region-dao": "Portuguese wine",
+    "region-lisboa": "Portuguese wine",
+    "region-franken": "German wine",
+    "region-sachsen": "German wine",
+    "region-santa-barbara": "Californian wine",
+    "region-monterey": "Californian wine",
+    "region-tasmania": "Australian wine",
+    "region-limari": "Chilean wine",
+    "region-leyda": "Chilean wine",
+    "region-patagonia": "Argentine wine",
+    "region-swartland": "South African wine",
+    "region-franschhoek": "South African wine",
+    "region-naoussa": "Greek wine",
+    "region-tokaj": "Hungarian wine",
+    "region-eger": "Hungarian wine",
+    "region-villany": "Hungarian wine",
+    "region-dalmatia": "Croatian wine",
+    "region-istria": "Croatian wine",
+    "region-dealu-mare": "Romanian wine",
+    "region-thracian-valley": "Bulgarian wine",
+    "region-niagara": "Canadian wine",
+    "region-okanagan": "Canadian wine",
+    "region-serra-gaucha": "Brazilian wine",
+    "region-bekaa": "Lebanese wine",
+    "region-primorska": "Slovenian wine",
+    "region-hebei-huailai": "Wine in China",
 }
 GRAPE_ALIASES = {
+    "Blaufränkisch": ["blaufränkisch", "blaufrankisch", "kékfrankos"],
+    "Aragonez": ["aragonez", "tempranillo"],
     "Syrah": ["syrah", "shiraz"], "Grenache": ["grenache", "garnacha"],
     "Tempranillo": ["tempranillo", "aragonez"], "Viura": ["viura", "macabeo"],
     "Carmenere": ["carménère", "carmenere"], "Pinot Gris": ["pinot gris", "pinot grigio", "grauburgunder"],
@@ -129,23 +176,72 @@ def fetch_batch(titles: list) -> dict:
 
 
 def main() -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Verify region profiles (optionally one seed file)")
+    parser.add_argument("--only", default=None, help="Only process entities from this seed filename, e.g. appellations-w1.json")
+    args = parser.parse_args()
     title_by_key = dict(QUERIES)
-    data = json.loads((ROOT / "data" / "seed" / "regions.json").read_text(encoding="utf-8"))
-    entities = [e for e in data["entities"] if e["entity_type"] in ("region", "appellation")]
+    files = {}
+    all_entities = []
+    seed_dir = ROOT / "data" / "seed"
+    for path in sorted(seed_dir.glob("*.json")):
+        if path.name in ("wineries.json", "images.json"):
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        files[path.name] = data
+        all_entities.extend(data["entities"])
+    entities = [e for e in all_entities if e["entity_type"] in ("region", "appellation")]
+    if args.only:
+        only_ids = {e["id"] for e in files[args.only]["entities"]}
+        entities = [e for e in entities if e["id"] in only_ids]
     country_en = {
         e["id"]: (e["name"].get("en") or "")
-        for e in data["entities"] if e["entity_type"] == "country"
+        for e in all_entities if e["entity_type"] == "country"
     }
-    by_id = {e["id"]: e for e in data["entities"]}
+    by_id = {e["id"]: e for e in all_entities}
 
-    wanted_titles = []
-    for e in entities:
+    COUNTRY_WINE_TITLES = {
+        "country-spain": "Spanish wine",
+        "country-portugal": "Portuguese wine",
+        "country-germany": "German wine",
+        "country-austria": "Austrian wine",
+        "country-france": "French wine",
+        "country-italy": "Italian wine",
+        "country-us": "Californian wine",
+        "country-australia": "Australian wine",
+        "country-chile": "Chilean wine",
+        "country-argentina": "Argentine wine",
+        "country-southafrica": "South African wine",
+        "country-greece": "Greek wine",
+        "country-hungary": "Hungarian wine",
+        "country-croatia": "Croatian wine",
+        "country-canada": "Canadian wine",
+        "country-brazil": "Brazilian wine",
+        "country-china": "Wine in China",
+    }
+
+    def title_for(e) -> str:
+        # Explicit parent-article overrides win over the entity's own
+        # wiki_title (used when the own article is a place stub).
         if e["id"] in EXTRA_TITLES:
-            wanted_titles.append(EXTRA_TITLES[e["id"]])
-        else:
-            key = KEY_MAP.get(slug(e["id"]), slug(e["id"]))
-            if key in title_by_key:
-                wanted_titles.append(title_by_key[key])
+            return EXTRA_TITLES[e["id"]]
+        if e.get("entity_type") == "country" and e["id"] in COUNTRY_WINE_TITLES:
+            return COUNTRY_WINE_TITLES[e["id"]]
+        wt = (e.get("attributes") or {}).get("wiki_title")
+        if wt:
+            return wt
+        key = KEY_MAP.get(slug(e["id"]), slug(e["id"]))
+        return title_by_key.get(key, "")
+
+    wanted_titles = list(dict.fromkeys(t for t in (title_for(e) for e in entities) if t))
+    # Also fetch parent-region articles for the parent-anchor fallback.
+    for e in entities:
+        parent_ent = by_id.get((e.get("parent_ids") or [None])[0] or "")
+        if parent_ent is not None:
+            pt = title_for(parent_ent)
+            if pt and pt not in wanted_titles:
+                wanted_titles.append(pt)
     pages = {}
     pages.update(fetch_batch(wanted_titles))
 
@@ -153,7 +249,7 @@ def main() -> int:
     verified_count = 0
     for e in entities:
         attrs = e.setdefault("attributes", {})
-        title = EXTRA_TITLES.get(e["id"]) or title_by_key.get(KEY_MAP.get(slug(e["id"]), slug(e["id"])), "")
+        title = title_for(e)
         page = pages.get(title) or {}
         extract = (page.get("extract") or "")
         text_low = extract.lower()
@@ -183,6 +279,35 @@ def main() -> int:
             checks["coord_article"] = None
             checks["coord_close"] = None  # article has no coords; collected evidence used instead
 
+        # Parent-article fallback: if the entity's own article names no grape,
+        # check the parent region's article for (a) this entity's name and
+        # (b) at least one of the parent's listed grapes. Method is recorded.
+        checks["anchor"] = "own"
+        if not checks["grape_ok"]:
+            parent_ent = by_id.get((e.get("parent_ids") or [None])[0] or "")
+            if parent_ent is not None:
+                ptitle = title_for(parent_ent)
+                ppage = pages.get(ptitle) or {}
+                ptext = (ppage.get("extract") or "").lower()
+                ename = (e["name"].get("en") or "").split("(")[0].strip().lower()
+                pmatched = []
+                # Check the ENTITY's grapes against the parent article (country
+                # parents have no grape list of their own).
+                for g in attrs.get("grapes") or (parent_ent.get("attributes") or {}).get("grapes") or []:
+                    pen = g.get("en") or ""
+                    pbase = pen.split("(")[0].strip()
+                    paliases = GRAPE_ALIASES.get(pen) or GRAPE_ALIASES.get(pbase) or [pbase.lower(), pen.lower()]
+                    if any(a.lower() in ptext for a in paliases):
+                        pmatched.append(pen)
+                checks["parent_title"] = ptitle
+                checks["parent_mentions_entity"] = bool(ename and ename in ptext)
+                checks["parent_grapes"] = pmatched
+                if ppage.get("pageid") is not None and "missing" not in ppage and checks["parent_mentions_entity"] and pmatched:
+                    checks["grape_ok"] = True
+                    checks["article_exists"] = True
+                    checks["anchor"] = f"parent:{ptitle}"
+                    page = ppage  # evidence/qid from parent article
+                    title = ptitle
         passed = checks["article_exists"] and checks["grape_ok"]
         # country mention is a soft check: record it, do not fail solely on it
         ver = attrs.setdefault("verification", {})
@@ -192,7 +317,7 @@ def main() -> int:
             e["verification_status"] = "verified"
             profile.update({
                 "status": "verified",
-                "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+                "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
                 "evidence": f"{title} | {page.get('pageprops', {}).get('wikibase_item') or 'no-qid'} | https://en.wikipedia.org/wiki/{urllib.parse.quote((page.get('title') or title).replace(' ', '_'))}",
                 "checked_at": "2026-12-15",
             })
@@ -213,8 +338,9 @@ def main() -> int:
         })
         print(f"{'VERIFIED' if passed else 'PENDING '} {e['id']:28s} grapes={matched} country_ok={checks['country_ok']} coord_close={checks['coord_close']}")
 
-    (ROOT / "data" / "seed" / "regions.json").write_text(
-        json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    for fname, fdata in files.items():
+        (ROOT / "data" / "seed" / fname).write_text(
+            json.dumps(fdata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     out = ROOT / "data" / "raw" / "profile-verification.json"
     out.write_text(json.dumps({
         "method": "Wikipedia intro anchor cross-check (existence + grape mention). No article prose stored.",

@@ -1,0 +1,3474 @@
+{
+  "description": "Wave 4 appellations: US AVAs, Australian GIs, New Zealand sub-regions, Chilean and Argentine sub-regions. Centroids auto-filled by collect_more.py where Wikipedia articles carry coordinates, otherwise manual-approx. Verification via verify_profiles.py --only (own or parent article anchor, disclosed).",
+  "entities": [
+    {
+      "entity_type": "appellation",
+      "id": "appellation-oakville",
+      "name": {
+        "zh": "奥克维尔",
+        "en": "Oakville",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-napa-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -122.4033,
+          38.4375
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Oakville AVA",
+        "size_class": "S",
+        "terroir": {
+          "climate": "纳帕中谷，山麓与谷底温差",
+          "soil": "冲积扇砾石与火山残积",
+          "terrain": "梅亚卡马斯山麓至谷底",
+          "human": "赤霞珠单酿与混酿的经典子产区（细节待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "黑加仑与雪松"
+        ],
+        "qid": "Q1748339",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -121.7082,
+              38.5955
+            ],
+            [
+              -121.7961,
+              38.7963
+            ],
+            [
+              -122.1882,
+              38.8665
+            ],
+            [
+              -122.5398,
+              38.6241
+            ],
+            [
+              -123.0058,
+              38.5925
+            ],
+            [
+              -123.1727,
+              38.3708
+            ],
+            [
+              -122.8398,
+              38.2703
+            ],
+            [
+              -122.7538,
+              38.1039
+            ],
+            [
+              -122.383,
+              38.0797
+            ],
+            [
+              -122.1798,
+              38.3094
+            ],
+            [
+              -121.7008,
+              38.3926
+            ],
+            [
+              -121.7082,
+              38.5955
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Oakville AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Napa Valley AVA | Q1151105 | https://en.wikipedia.org/wiki/Napa_Valley_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-rutherford",
+      "name": {
+        "zh": "卢瑟福",
+        "en": "Rutherford",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-napa-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -122.4233,
+          38.4587
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Rutherford AVA",
+        "size_class": "S",
+        "terroir": {
+          "climate": "纳帕中谷暖段",
+          "soil": "冲积扇砾石土，排水佳",
+          "terrain": "山麓至河谷台地",
+          "human": "赤霞珠‘卢瑟福土’（Rutherford dust）风格概念为产区叙事（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "红土与香料"
+        ],
+        "qid": "Q1512490",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -122.1948,
+              38.7524
+            ],
+            [
+              -122.3134,
+              38.9231
+            ],
+            [
+              -122.5563,
+              38.7297
+            ],
+            [
+              -122.776,
+              38.5469
+            ],
+            [
+              -122.8837,
+              38.296
+            ],
+            [
+              -122.8668,
+              38.0623
+            ],
+            [
+              -122.642,
+              38.0235
+            ],
+            [
+              -122.4061,
+              38.2034
+            ],
+            [
+              -122.119,
+              38.2205
+            ],
+            [
+              -122.0654,
+              38.4895
+            ],
+            [
+              -121.8645,
+              38.7981
+            ],
+            [
+              -122.1948,
+              38.7524
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Rutherford AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Rutherford AVA | Q1512490 | https://en.wikipedia.org/wiki/Rutherford_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-howell-mountain",
+      "name": {
+        "zh": "豪厄尔山",
+        "en": "Howell Mountain",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-napa-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -122.4604,
+          38.6004
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Howell Mountain AVA",
+        "size_class": "S",
+        "terroir": {
+          "climate": "高海拔高于谷底雾，花期与成熟期另成窗口",
+          "soil": "火山红土与砾石，贫瘠",
+          "terrain": "维德山高原坡地",
+          "human": "赤霞珠高海拔单酿，小产区高价位带（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "浓缩黑果与高单宁"
+        ],
+        "qid": "Q1631986",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -123.0065,
+              38.9603
+            ],
+            [
+              -123.1041,
+              38.7765
+            ],
+            [
+              -122.8165,
+              38.54
+            ],
+            [
+              -122.6675,
+              38.2759
+            ],
+            [
+              -122.3105,
+              38.1778
+            ],
+            [
+              -122.0512,
+              38.2192
+            ],
+            [
+              -121.7673,
+              38.2843
+            ],
+            [
+              -121.8693,
+              38.5537
+            ],
+            [
+              -122.0397,
+              38.8412
+            ],
+            [
+              -122.4477,
+              38.8255
+            ],
+            [
+              -122.7658,
+              39.0307
+            ],
+            [
+              -123.0065,
+              38.9603
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Howell Mountain AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Howell Mountain AVA | Q1631986 | https://en.wikipedia.org/wiki/Howell_Mountain_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-stags-leap",
+      "name": {
+        "zh": "鹿跃区（雄鹿飞跃）",
+        "en": "Stags Leap District",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-napa-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -122.3236,
+          38.3997
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Stags Leap District AVA",
+        "size_class": "S",
+        "terroir": {
+          "climate": "南部谷底，凉爽夜间形成",
+          "soil": "火山岩砾石，排水极佳",
+          "terrain": "东麓岩壁至谷底",
+          "human": "赤霞珠优雅型代表子产区（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "紫罗兰与细腻单宁"
+        ],
+        "qid": "Q2328901",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -122.2729,
+              39.0116
+            ],
+            [
+              -122.4678,
+              38.7663
+            ],
+            [
+              -122.6184,
+              38.6029
+            ],
+            [
+              -122.6451,
+              38.3556
+            ],
+            [
+              -122.6875,
+              38.0358
+            ],
+            [
+              -122.5084,
+              37.8004
+            ],
+            [
+              -122.2713,
+              38.0195
+            ],
+            [
+              -122.0005,
+              37.9724
+            ],
+            [
+              -122.0185,
+              38.325
+            ],
+            [
+              -121.8552,
+              38.6464
+            ],
+            [
+              -122.1683,
+              38.6661
+            ],
+            [
+              -122.2729,
+              39.0116
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Stags Leap District AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Stags Leap District AVA | Q2328901 | https://en.wikipedia.org/wiki/Stags_Leap_District_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-russian-river-valley",
+      "name": {
+        "zh": "俄国河谷",
+        "en": "Russian River Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-sonoma"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -122.8441,
+          38.5193
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Russian River Valley AVA",
+        "size_class": "M",
+        "terroir": {
+          "climate": "太平洋雾长驱，凉爽漫长生长季",
+          "soil": "砂壤、砾石与凉爽谷底土",
+          "terrain": "俄国河下游谷地至海岸山前",
+          "human": "黑皮诺与霞多丽凉爽旗帜，起泡酒基酒亦重要"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "红果与柑橘"
+        ],
+        "qid": "Q2177011",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -124.1619,
+              38.8642
+            ],
+            [
+              -124.1922,
+              38.4759
+            ],
+            [
+              -123.4134,
+              38.2202
+            ],
+            [
+              -122.925,
+              37.7744
+            ],
+            [
+              -122.034,
+              37.6824
+            ],
+            [
+              -121.5377,
+              37.9675
+            ],
+            [
+              -121.3274,
+              38.3393
+            ],
+            [
+              -121.9574,
+              38.7166
+            ],
+            [
+              -122.3493,
+              39.1357
+            ],
+            [
+              -123.1494,
+              39.2081
+            ],
+            [
+              -123.6584,
+              39.0416
+            ],
+            [
+              -124.1619,
+              38.8642
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Russian River Valley AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Russian River Valley AVA | Q2177011 | https://en.wikipedia.org/wiki/Russian_River_Valley_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-dry-creek-valley",
+      "name": {
+        "zh": "干溪谷",
+        "en": "Dry Creek Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-sonoma"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -122.928,
+          38.6655
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Dry Creek Valley AVA",
+        "size_class": "M",
+        "terroir": {
+          "climate": "内陆暖区，昼夜温差大",
+          "soil": "砾石与砂壤，河谷底更肥",
+          "terrain": "干溪河谷至山坡",
+          "human": "仙粉黛（Zinfandel）老藤传统为标志（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "金粉黛",
+            "en": "Zinfandel"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "黑莓与香料"
+        ],
+        "qid": "Q1261546",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -122.8693,
+              39.932
+            ],
+            [
+              -123.317,
+              39.5591
+            ],
+            [
+              -123.4902,
+              39.0299
+            ],
+            [
+              -123.5205,
+              38.5708
+            ],
+            [
+              -123.7656,
+              37.7798
+            ],
+            [
+              -123.1486,
+              37.8514
+            ],
+            [
+              -122.8172,
+              38.0336
+            ],
+            [
+              -122.4706,
+              38.1005
+            ],
+            [
+              -122.2595,
+              38.5187
+            ],
+            [
+              -122.2441,
+              39.047
+            ],
+            [
+              -122.3017,
+              39.8219
+            ],
+            [
+              -122.8693,
+              39.932
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Dry Creek Valley AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Dry Creek Valley AVA | Q1261546 | https://en.wikipedia.org/wiki/Dry_Creek_Valley_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "译名锁：Zinfandel 用金粉黛（口径表）；干溪谷以金粉黛老藤著称（待核）。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-alexander-valley",
+      "name": {
+        "zh": "亚历山大谷",
+        "en": "Alexander Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-sonoma"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -122.8762,
+          38.6894
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Alexander Valley AVA",
+        "size_class": "M",
+        "terroir": {
+          "climate": "温暖内陆，昼夜温差",
+          "soil": "冲积砾石与砂壤",
+          "terrain": "俄国河上游宽谷",
+          "human": "赤霞珠与霞多丽大面积种植，风格偏成熟（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "成熟果香"
+        ],
+        "qid": "Q1669449",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -122.358,
+              39.8563
+            ],
+            [
+              -122.9143,
+              39.6729
+            ],
+            [
+              -123.4807,
+              39.4087
+            ],
+            [
+              -123.8898,
+              38.7653
+            ],
+            [
+              -124.0408,
+              38.0164
+            ],
+            [
+              -123.3608,
+              38.0067
+            ],
+            [
+              -123.0888,
+              37.67
+            ],
+            [
+              -122.5041,
+              37.6242
+            ],
+            [
+              -122.009,
+              38.2539
+            ],
+            [
+              -122.1435,
+              38.8808
+            ],
+            [
+              -121.8511,
+              39.6442
+            ],
+            [
+              -122.358,
+              39.8563
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Alexander Valley AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Alexander Valley AVA | Q1669449 | https://en.wikipedia.org/wiki/Alexander_Valley_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-santa-lucia-highlands",
+      "name": {
+        "zh": "圣卢西亚高地",
+        "en": "Santa Lucia Highlands",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-monterey"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -121.4202,
+          36.4336
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Santa Lucia Highlands AVA",
+        "size_class": "S",
+        "terroir": {
+          "climate": "萨利纳斯谷南段强风凉爽",
+          "soil": "砂砾与花岗岩风化，排水佳",
+          "terrain": "圣卢西亚山麓高坡带",
+          "human": "黑皮诺与霞多丽，风土被强风塑造（产区叙事，待核）"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "浓缩红果"
+        ],
+        "qid": "Q2222992",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -121.1037,
+              36.6339
+            ],
+            [
+              -121.2289,
+              36.6902
+            ],
+            [
+              -121.4251,
+              36.8302
+            ],
+            [
+              -121.7359,
+              36.6333
+            ],
+            [
+              -121.8006,
+              36.4132
+            ],
+            [
+              -122.1409,
+              36.1211
+            ],
+            [
+              -121.8549,
+              36.0443
+            ],
+            [
+              -121.5406,
+              36.1254
+            ],
+            [
+              -121.2507,
+              36.1351
+            ],
+            [
+              -120.9254,
+              36.3329
+            ],
+            [
+              -120.7401,
+              36.6045
+            ],
+            [
+              -121.1037,
+              36.6339
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Santa Lucia Highlands AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Santa Lucia Highlands AVA | Q2222992 | https://en.wikipedia.org/wiki/Santa_Lucia_Highlands_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-walla-walla",
+      "name": {
+        "zh": "沃拉沃拉谷",
+        "en": "Walla Walla Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-columbia-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -118.2027,
+          46.1727
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Walla Walla Valley AVA",
+        "size_class": "M",
+        "terroir": {
+          "climate": "干旱大陆性，风成黄土与火山灰土",
+          "soil": "风成黄土（loess）深厚，保水",
+          "terrain": "哥伦比亚盆地东南缘山前",
+          "human": "西拉与赤霞珠的凉爽表达，跨境俄勒冈一侧同名（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "胡椒与黑果"
+        ],
+        "qid": "Q7962694",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -116.9537,
+              46.2011
+            ],
+            [
+              -117.4278,
+              46.3975
+            ],
+            [
+              -117.8091,
+              46.5515
+            ],
+            [
+              -118.5172,
+              46.9569
+            ],
+            [
+              -119.4436,
+              46.7198
+            ],
+            [
+              -119.6015,
+              46.3086
+            ],
+            [
+              -119.1474,
+              46.0366
+            ],
+            [
+              -119.5353,
+              45.4961
+            ],
+            [
+              -118.4355,
+              45.3982
+            ],
+            [
+              -117.3772,
+              45.4793
+            ],
+            [
+              -116.7403,
+              45.8246
+            ],
+            [
+              -116.9537,
+              46.2011
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Walla Walla Valley AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Walla Walla Valley AVA | Q7962694 | https://en.wikipedia.org/wiki/Walla_Walla_Valley_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-dundee-hills",
+      "name": {
+        "zh": "邓迪山",
+        "en": "Dundee Hills",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-willamette"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -123.0634,
+          45.2804
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Dundee Hills AVA",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性凉爽，火山红土带",
+          "soil": "Jory 火山红土为标志",
+          "terrain": "邓迪山南坡至山麓",
+          "human": "黑皮诺发源地叙事核心带（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "红樱桃与泥土"
+        ],
+        "qid": "Q251411",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -123.5717,
+              45.6364
+            ],
+            [
+              -123.7418,
+              45.4931
+            ],
+            [
+              -123.3813,
+              45.2509
+            ],
+            [
+              -123.2615,
+              45.0504
+            ],
+            [
+              -122.9548,
+              44.8788
+            ],
+            [
+              -122.7015,
+              44.9203
+            ],
+            [
+              -122.5041,
+              45.0049
+            ],
+            [
+              -122.5088,
+              45.2081
+            ],
+            [
+              -122.8399,
+              45.3768
+            ],
+            [
+              -123.0007,
+              45.6273
+            ],
+            [
+              -123.2854,
+              45.6266
+            ],
+            [
+              -123.5717,
+              45.6364
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Dundee Hills AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Dundee Hills AVA | Q251411 | https://en.wikipedia.org/wiki/Dundee_Hills_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-north-fork-long-island",
+      "name": {
+        "zh": "长岛北岔",
+        "en": "North Fork of Long Island",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-us"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -72.5043,
+          41.0364
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "North Fork of Long Island AVA",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性凉爽漫长，长生长季保酸",
+          "soil": "砂壤与砾石，海湾调节",
+          "terrain": "长岛东端窄半岛平原",
+          "human": "梅洛与品丽珠混酿、起泡酒探索并行（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          }
+        ],
+        "styles": [
+          "草本清爽"
+        ],
+        "qid": "Q2000670",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -73.0283,
+              41.4558
+            ],
+            [
+              -73.0878,
+              41.2496
+            ],
+            [
+              -73.0474,
+              40.9956
+            ],
+            [
+              -72.6527,
+              40.8644
+            ],
+            [
+              -72.4147,
+              40.6068
+            ],
+            [
+              -72.2612,
+              40.7586
+            ],
+            [
+              -72.1661,
+              40.8454
+            ],
+            [
+              -71.8678,
+              40.9315
+            ],
+            [
+              -72.2327,
+              41.1531
+            ],
+            [
+              -72.4315,
+              41.3801
+            ],
+            [
+              -72.6824,
+              41.3614
+            ],
+            [
+              -73.0283,
+              41.4558
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=North Fork of Long Island AVA"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "North Fork of Long Island AVA | Q2000670 | https://en.wikipedia.org/wiki/North_Fork_of_Long_Island_AVA",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-eden-valley",
+      "name": {
+        "zh": "伊甸谷",
+        "en": "Eden Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          140.78,
+          -34.55
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Eden Valley (wine region)",
+        "size_class": "S",
+        "terroir": {
+          "climate": "高海拔凉爽（海拔数字待核）",
+          "soil": "砂壤与石灰岩，高地雨养园",
+          "terrain": "巴罗萨以东高地谷底",
+          "human": "雷司令与设拉子高地表达（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          },
+          {
+            "zh": "设拉子",
+            "en": "Shiraz"
+          }
+        ],
+        "styles": [
+          "青柠高酸"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              140.3336,
+              -34.246
+            ],
+            [
+              140.0738,
+              -34.3528
+            ],
+            [
+              140.4643,
+              -34.6091
+            ],
+            [
+              140.6203,
+              -34.8204
+            ],
+            [
+              140.8712,
+              -34.8111
+            ],
+            [
+              141.163,
+              -34.9187
+            ],
+            [
+              141.1277,
+              -34.7134
+            ],
+            [
+              141.2643,
+              -34.5864
+            ],
+            [
+              141.0864,
+              -34.3613
+            ],
+            [
+              140.7903,
+              -34.3022
+            ],
+            [
+              140.4922,
+              -34.1322
+            ],
+            [
+              140.3336,
+              -34.246
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-mornington-peninsula",
+      "name": {
+        "zh": "莫宁顿半岛",
+        "en": "Mornington Peninsula",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          145.064,
+          -38.351
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Mornington Peninsula wine region",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性凉爽，霜冻与海风并存",
+          "soil": "火山红土与砂壤分带",
+          "terrain": "半岛丘陵至海岸",
+          "human": "黑皮诺凉爽单酿为代表（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "红果细腻"
+        ],
+        "qid": "Q6913026",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              145.656,
+              -38.0341
+            ],
+            [
+              145.4711,
+              -37.8923
+            ],
+            [
+              145.0886,
+              -38.0171
+            ],
+            [
+              144.6925,
+              -38.0882
+            ],
+            [
+              144.586,
+              -38.3507
+            ],
+            [
+              144.6794,
+              -38.4881
+            ],
+            [
+              144.6821,
+              -38.6421
+            ],
+            [
+              144.8473,
+              -38.7864
+            ],
+            [
+              145.2405,
+              -38.7177
+            ],
+            [
+              145.621,
+              -38.4935
+            ],
+            [
+              145.5479,
+              -38.2601
+            ],
+            [
+              145.656,
+              -38.0341
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Mornington Peninsula wine region"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Mornington Peninsula wine region | Q6913026 | https://en.wikipedia.org/wiki/Mornington_Peninsula_wine_region",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-mount-barker",
+      "name": {
+        "zh": "巴克山（大南部）",
+        "en": "Mount Barker (Great Southern)",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          117.65,
+          -34.6
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Mount Barker (wine region)",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性凉爽多雨，成熟晚",
+          "soil": "砾质砂壤与花岗岩基底",
+          "terrain": "波兰山麓高原带",
+          "human": "雷司令与黑皮诺为大南部凉爽代表（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "清瘦高酸"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              117.2378,
+              -34.4394
+            ],
+            [
+              116.9515,
+              -34.5549
+            ],
+            [
+              117.4234,
+              -34.6953
+            ],
+            [
+              117.5675,
+              -34.9283
+            ],
+            [
+              117.8004,
+              -34.8119
+            ],
+            [
+              118.111,
+              -34.8677
+            ],
+            [
+              118.3635,
+              -34.7624
+            ],
+            [
+              118.2969,
+              -34.5153
+            ],
+            [
+              117.8199,
+              -34.4271
+            ],
+            [
+              117.5353,
+              -34.1665
+            ],
+            [
+              117.1969,
+              -34.2114
+            ],
+            [
+              117.2378,
+              -34.4394
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Australian wine | Q2129654 | https://en.wikipedia.org/wiki/Australian_wine",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-padthaway",
+      "name": {
+        "zh": "帕德斯韦",
+        "en": "Padthaway",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          140.52,
+          -36.53
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Padthaway",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性凉爽，生长季漫长",
+          "soil": "石灰岩上薄砂土（terra rossa 类似带，待核）",
+          "terrain": "石灰岩台地平坦带",
+          "human": "霞多丽与设拉子为大宗（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "设拉子",
+            "en": "Shiraz"
+          }
+        ],
+        "styles": [
+          "清爽"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              139.9948,
+              -36.2003
+            ],
+            [
+              140.1149,
+              -36.4296
+            ],
+            [
+              140.0943,
+              -36.6177
+            ],
+            [
+              140.4092,
+              -36.7267
+            ],
+            [
+              140.6468,
+              -36.8505
+            ],
+            [
+              141.0295,
+              -36.9826
+            ],
+            [
+              141.1232,
+              -36.7891
+            ],
+            [
+              140.8827,
+              -36.5485
+            ],
+            [
+              140.8258,
+              -36.3355
+            ],
+            [
+              140.5229,
+              -36.1698
+            ],
+            [
+              140.2309,
+              -36.1458
+            ],
+            [
+              139.9948,
+              -36.2003
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-langhorne-creek",
+      "name": {
+        "zh": "兰霍恩溪",
+        "en": "Langhorne Creek",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          138.95,
+          -35.3
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Langhorne Creek",
+        "size_class": "S",
+        "terroir": {
+          "climate": "临亚历山大湖，夜凉保酸",
+          "soil": "冲积砂壤与老藤园",
+          "terrain": "布雷默河冲积平原",
+          "human": "老藤设拉子与赤霞珠混酿传统（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "设拉子",
+            "en": "Shiraz"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "黑莓香料"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              138.474,
+              -35.2228
+            ],
+            [
+              138.3846,
+              -35.3781
+            ],
+            [
+              138.7278,
+              -35.4585
+            ],
+            [
+              138.971,
+              -35.7089
+            ],
+            [
+              139.3675,
+              -35.648
+            ],
+            [
+              139.4187,
+              -35.4476
+            ],
+            [
+              139.3105,
+              -35.307
+            ],
+            [
+              139.5006,
+              -35.108
+            ],
+            [
+              139.1383,
+              -34.9685
+            ],
+            [
+              138.7784,
+              -35.0177
+            ],
+            [
+              138.3949,
+              -35.016
+            ],
+            [
+              138.474,
+              -35.2228
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-heathcote",
+      "name": {
+        "zh": "希思科特",
+        "en": "Heathcote",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          144.67,
+          -36.92
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Heathcote (wine region)",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性偏暖，昼夜温差",
+          "soil": "深色玄武岩/坎贝尔土（Cambrian）为标志（待核）",
+          "terrain": "山前冲积坡地",
+          "human": "设拉子单酿深色浓缩风格（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "设拉子",
+            "en": "Shiraz"
+          }
+        ],
+        "styles": [
+          "深浓黑果"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              144.3321,
+              -36.4319
+            ],
+            [
+              144.1176,
+              -36.547
+            ],
+            [
+              144.1228,
+              -36.8534
+            ],
+            [
+              144.4673,
+              -37.069
+            ],
+            [
+              144.6115,
+              -37.4147
+            ],
+            [
+              144.7964,
+              -37.2119
+            ],
+            [
+              145.1031,
+              -37.3501
+            ],
+            [
+              145.2376,
+              -37.1479
+            ],
+            [
+              144.8989,
+              -36.8699
+            ],
+            [
+              144.8657,
+              -36.5588
+            ],
+            [
+              144.5816,
+              -36.4245
+            ],
+            [
+              144.3321,
+              -36.4319
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-rutherglen",
+      "name": {
+        "zh": "拉瑟格伦",
+        "en": "Rutherglen",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          146.4667,
+          -36.05
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Rutherglen wine region",
+        "size_class": "S",
+        "terroir": {
+          "climate": "墨累河 warm 内陆，成熟度高",
+          "soil": "砂壤与砾石，洪泛平原分带",
+          "terrain": "墨累河上游谷地",
+          "human": "麝香（Muscat）与托卡尔（Tokay/Mus­cadelle）加烈甜型传统为旗帜（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "麝香葡萄",
+            "en": "Muscat"
+          },
+          {
+            "zh": "马斯卡黛",
+            "en": "Muscadelle"
+          }
+        ],
+        "styles": [
+          "葡萄干蜂蜜甜"
+        ],
+        "qid": "Q7383371",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              145.6263,
+              -36.0257
+            ],
+            [
+              145.7876,
+              -36.2369
+            ],
+            [
+              146.1453,
+              -36.3634
+            ],
+            [
+              146.5521,
+              -36.3867
+            ],
+            [
+              146.9227,
+              -36.322
+            ],
+            [
+              147.093,
+              -36.1569
+            ],
+            [
+              147.2639,
+              -35.9614
+            ],
+            [
+              146.7591,
+              -35.9004
+            ],
+            [
+              146.5611,
+              -35.7781
+            ],
+            [
+              146.1637,
+              -35.7075
+            ],
+            [
+              145.925,
+              -35.865
+            ],
+            [
+              145.6263,
+              -36.0257
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Rutherglen wine region"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Rutherglen wine region | Q7383371 | https://en.wikipedia.org/wiki/Rutherglen_wine_region",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-awatere-valley",
+      "name": {
+        "zh": "阿瓦特雷谷（马尔堡）",
+        "en": "Awatere Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-marlborough"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          174.167,
+          -41.608
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Awatere Valley",
+        "size_class": "S",
+        "terroir": {
+          "climate": "更干更凉，风力强",
+          "soil": "砾石与砂土，排水佳",
+          "terrain": "怀劳河支流谷地",
+          "human": "长相思的矿物带表达（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          }
+        ],
+        "styles": [
+          "矿物感（酸度+质地）"
+        ],
+        "qid": "Q791642",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              173.6628,
+              -41.3438
+            ],
+            [
+              173.3932,
+              -41.4619
+            ],
+            [
+              173.678,
+              -41.7223
+            ],
+            [
+              174.0327,
+              -41.8645
+            ],
+            [
+              174.2855,
+              -41.8436
+            ],
+            [
+              174.5251,
+              -41.8747
+            ],
+            [
+              174.634,
+              -41.7719
+            ],
+            [
+              174.5081,
+              -41.6109
+            ],
+            [
+              174.4081,
+              -41.4494
+            ],
+            [
+              174.149,
+              -41.3123
+            ],
+            [
+              173.7487,
+              -41.1465
+            ],
+            [
+              173.6628,
+              -41.3438
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Awatere Valley"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Marlborough wine region | Q85783963 | https://en.wikipedia.org/wiki/Marlborough_wine_region",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-gibbston",
+      "name": {
+        "zh": "吉布斯顿（中奥塔哥）",
+        "en": "Gibbston",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-central-otago"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          168.9567,
+          -45.0257
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Gibbston",
+        "size_class": "S",
+        "terroir": {
+          "climate": "高山盆地极端温差，晚霜风险",
+          "soil": "砾石与页岩，蓄热排水",
+          "terrain": "卡瓦劳河谷陡坡带",
+          "human": "黑皮诺单酿，采收窗口短（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "深色樱桃"
+        ],
+        "qid": "Q4068924",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              169.5697,
+              -44.9146
+            ],
+            [
+              169.3344,
+              -44.8372
+            ],
+            [
+              169.148,
+              -44.7108
+            ],
+            [
+              168.778,
+              -44.7884
+            ],
+            [
+              168.5488,
+              -44.9208
+            ],
+            [
+              168.1233,
+              -45.0721
+            ],
+            [
+              168.176,
+              -45.2743
+            ],
+            [
+              168.5465,
+              -45.3563
+            ],
+            [
+              168.9611,
+              -45.2652
+            ],
+            [
+              169.3253,
+              -45.2292
+            ],
+            [
+              169.7353,
+              -45.0881
+            ],
+            [
+              169.5697,
+              -44.9146
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Gibbston"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Gibbston | Q4068924 | https://en.wikipedia.org/wiki/Gibbston",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-gimblett-gravels",
+      "name": {
+        "zh": "金布利特砾石带（霍克湾）",
+        "en": "Gimblett Gravels",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-hawkes-bay"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          176.88,
+          -39.6
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Gimblett Gravels",
+        "size_class": "S",
+        "terroir": {
+          "climate": "温暖干热带，砾石蓄热",
+          "soil": "旧河床砾石为绝对标志",
+          "terrain": "恩盖塔河冲积平原砾石床",
+          "human": "波尔多混酿（赤霞珠/梅洛）与西拉，法定子区（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          }
+        ],
+        "styles": [
+          "浓郁结构"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              177.4631,
+              -39.2703
+            ],
+            [
+              177.1554,
+              -39.2718
+            ],
+            [
+              176.8881,
+              -39.3345
+            ],
+            [
+              176.5556,
+              -39.3896
+            ],
+            [
+              176.4123,
+              -39.612
+            ],
+            [
+              176.2236,
+              -39.8511
+            ],
+            [
+              176.4939,
+              -39.9096
+            ],
+            [
+              176.7416,
+              -39.9034
+            ],
+            [
+              176.9978,
+              -39.8178
+            ],
+            [
+              177.2188,
+              -39.6754
+            ],
+            [
+              177.5375,
+              -39.4602
+            ],
+            [
+              177.4631,
+              -39.2703
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Gimblett Gravels | Q85765961 | https://en.wikipedia.org/wiki/Hawke%27s_Bay_wine_region",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-waipara-valley",
+      "name": {
+        "zh": "怀帕拉谷",
+        "en": "Waipara Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-newzealand"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          172.75,
+          -43.05
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Waipara Valley",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海岸凉爽干爽，石灰岩带",
+          "soil": "石灰岩、黏土与砾石",
+          "terrain": "坎特伯雷北部谷地至山前",
+          "human": "黑皮诺与雷司令、霞多丽并重（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          }
+        ],
+        "styles": [
+          "清爽红果"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              172.3372,
+              -43.0443
+            ],
+            [
+              172.1144,
+              -43.2169
+            ],
+            [
+              172.4047,
+              -43.3649
+            ],
+            [
+              172.8725,
+              -43.4517
+            ],
+            [
+              173.2141,
+              -43.2914
+            ],
+            [
+              173.2265,
+              -43.1174
+            ],
+            [
+              173.5689,
+              -42.9575
+            ],
+            [
+              173.1922,
+              -42.8378
+            ],
+            [
+              172.8851,
+              -42.6743
+            ],
+            [
+              172.4256,
+              -42.7301
+            ],
+            [
+              172.1233,
+              -42.8656
+            ],
+            [
+              172.3372,
+              -43.0443
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-martinborough",
+      "name": {
+        "zh": "马丁堡（怀拉拉帕）",
+        "en": "Martinborough",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-newzealand"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          175.4592,
+          -41.2189
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Martinborough",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性凉爽多风，霜冻年波动",
+          "soil": "河床砾石汇总土，排水佳",
+          "terrain": "怀拉拉帕谷地平原至低丘",
+          "human": "黑皮诺与霞多丽精品带（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "细腻红果"
+        ],
+        "qid": "Q1905554",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              175.0146,
+              -40.655
+            ],
+            [
+              174.8283,
+              -40.8417
+            ],
+            [
+              174.9365,
+              -41.171
+            ],
+            [
+              175.2326,
+              -41.3853
+            ],
+            [
+              175.419,
+              -41.6871
+            ],
+            [
+              175.6382,
+              -41.5734
+            ],
+            [
+              175.7375,
+              -41.4636
+            ],
+            [
+              176.0565,
+              -41.428
+            ],
+            [
+              175.7985,
+              -41.1407
+            ],
+            [
+              175.6,
+              -40.9528
+            ],
+            [
+              175.3613,
+              -40.7936
+            ],
+            [
+              175.0146,
+              -40.655
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Martinborough"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Martinborough | Q1905554 | https://en.wikipedia.org/wiki/Martinborough",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-alto-maipo",
+      "name": {
+        "zh": "上麦波",
+        "en": "Alto Maipo",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-maipo"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -70.7667,
+          -33.75
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Alto Maipo",
+        "size_class": "M",
+        "terroir": {
+          "climate": "安第斯山前高海拔凉爽，昼夜温差大",
+          "soil": "石灰冲积砾石，海拔分带",
+          "terrain": "麦波河上游山麓坡地",
+          "human": "赤霞珠高海拔单酿带（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "高酸黑果"
+        ],
+        "qid": "Q721450",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -69.4693,
+              -33.1292
+            ],
+            [
+              -70.1482,
+              -33.1202
+            ],
+            [
+              -70.6439,
+              -32.9953
+            ],
+            [
+              -71.146,
+              -33.4183
+            ],
+            [
+              -71.7231,
+              -33.6881
+            ],
+            [
+              -72.1234,
+              -34.1616
+            ],
+            [
+              -71.8658,
+              -34.5111
+            ],
+            [
+              -71.2855,
+              -34.6457
+            ],
+            [
+              -70.6318,
+              -34.134
+            ],
+            [
+              -70.0999,
+              -33.9792
+            ],
+            [
+              -69.6189,
+              -33.5977
+            ],
+            [
+              -69.4693,
+              -33.1292
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Alto Maipo"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Alto Maipo | Q721450 | https://en.wikipedia.org/wiki/Maipo_Province",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-apalta",
+      "name": {
+        "zh": "阿帕尔塔（科尔查瓜）",
+        "en": "Apalta",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-colchagua"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -71.4,
+          -34.6
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Apalta",
+        "size_class": "S",
+        "terroir": {
+          "climate": "温暖干热，山前冷空气夜入",
+          "soil": "花岗岩与黏土，坡地分带",
+          "terrain": "科尔查瓜谷山麓坡地",
+          "human": "赤霞珠与佳美娜混酿精品带（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "佳美娜",
+            "en": "Carménère"
+          }
+        ],
+        "styles": [
+          "浓郁香料"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -71.7997,
+              -34.3394
+            ],
+            [
+              -72.0847,
+              -34.422
+            ],
+            [
+              -71.6906,
+              -34.6596
+            ],
+            [
+              -71.5611,
+              -34.8878
+            ],
+            [
+              -71.2285,
+              -35.0546
+            ],
+            [
+              -71.0111,
+              -34.9586
+            ],
+            [
+              -70.7912,
+              -34.8722
+            ],
+            [
+              -70.8088,
+              -34.6341
+            ],
+            [
+              -71.1994,
+              -34.4711
+            ],
+            [
+              -71.3949,
+              -34.2818
+            ],
+            [
+              -71.5749,
+              -34.3582
+            ],
+            [
+              -71.7997,
+              -34.3394
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Chilean wine | Q1896262 | https://en.wikipedia.org/wiki/Chilean_wine",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-itata",
+      "name": {
+        "zh": "伊塔塔（比奥比奥）",
+        "en": "Itata",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-chile"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -72.3,
+          -36.6
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Itata Valley",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性凉爽多雨，旱作老藤",
+          "soil": "花岗岩砂土，百年老藤园多",
+          "terrain": "海岸山脉谷地至高原",
+          "human": "Pais（Country）与辛索（Cinsault）老藤干作复兴（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "派斯",
+            "en": "Pais (Country)"
+          },
+          {
+            "zh": "神索",
+            "en": "Cinsault"
+          }
+        ],
+        "styles": [
+          "清爽老藤红"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -72.3562,
+              -36.1618
+            ],
+            [
+              -72.5623,
+              -36.1817
+            ],
+            [
+              -72.6935,
+              -36.4045
+            ],
+            [
+              -72.5669,
+              -36.6759
+            ],
+            [
+              -72.5866,
+              -37.0239
+            ],
+            [
+              -72.3467,
+              -37.1368
+            ],
+            [
+              -72.1604,
+              -36.9975
+            ],
+            [
+              -71.9094,
+              -36.9705
+            ],
+            [
+              -72.0727,
+              -36.6249
+            ],
+            [
+              -72.0568,
+              -36.4147
+            ],
+            [
+              -72.1764,
+              -36.2291
+            ],
+            [
+              -72.3562,
+              -36.1618
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Chilean wine | Q1896262 | https://en.wikipedia.org/wiki/Chilean_wine",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-biobio",
+      "name": {
+        "zh": "比奥比奥",
+        "en": "Biobío",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-chile"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -71.8,
+          -37.0
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Biobío Valley",
+        "size_class": "S",
+        "terroir": {
+          "climate": "凉爽多雨，大陆向海洋过渡",
+          "soil": "砾石与砂壤，河谷分带",
+          "terrain": "比奥比奥河谷至山前",
+          "human": "老藤派斯与霞多丽、黑皮诺并存探索（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "派斯",
+            "en": "Pais (Country)"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "清爽"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -72.2875,
+              -36.8512
+            ],
+            [
+              -72.1733,
+              -36.9996
+            ],
+            [
+              -72.0668,
+              -37.1304
+            ],
+            [
+              -71.8476,
+              -37.2975
+            ],
+            [
+              -71.4632,
+              -37.3883
+            ],
+            [
+              -71.27,
+              -37.2522
+            ],
+            [
+              -71.1544,
+              -37.1007
+            ],
+            [
+              -71.5088,
+              -36.9444
+            ],
+            [
+              -71.5293,
+              -36.6861
+            ],
+            [
+              -71.945,
+              -36.6141
+            ],
+            [
+              -72.2129,
+              -36.7055
+            ],
+            [
+              -72.2875,
+              -36.8512
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-lujan-de-cuyo",
+      "name": {
+        "zh": "卢汉德库约",
+        "en": "Luján de Cuyo",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-mendoza"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -68.873,
+          -32.998
+        ],
+        "centroid_source": "wikidata:article",
+        "wiki_title": "Luján de Cuyo",
+        "size_class": "M",
+        "terroir": {
+          "climate": "高原干旱，春季霜冻与冰雹风险",
+          "soil": "砾石冲积与石灰土，海拔分带",
+          "terrain": "门多萨城南山前冲积扇",
+          "human": "马尔贝克法定产区化发源地叙事（原产地制度细节待核）"
+        },
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "styles": [
+          "李子与紫罗兰"
+        ],
+        "qid": "Q583524",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -68.9913,
+              -31.7484
+            ],
+            [
+              -69.4626,
+              -31.9559
+            ],
+            [
+              -69.5276,
+              -32.6404
+            ],
+            [
+              -69.4961,
+              -33.1696
+            ],
+            [
+              -69.215,
+              -33.4982
+            ],
+            [
+              -69.0174,
+              -34.2956
+            ],
+            [
+              -68.6496,
+              -33.7271
+            ],
+            [
+              -68.2247,
+              -33.6716
+            ],
+            [
+              -68.0741,
+              -33.1053
+            ],
+            [
+              -68.3459,
+              -32.5978
+            ],
+            [
+              -68.5792,
+              -32.1558
+            ],
+            [
+              -68.9913,
+              -31.7484
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-w4.json title=Luján de Cuyo"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Luján de Cuyo | Q583524 | https://en.wikipedia.org/wiki/Luj%C3%A1n_de_Cuyo",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-gualtallary",
+      "name": {
+        "zh": "瓜尔塔利亚里（乌科谷）",
+        "en": "Gualtallary",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-uco-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.2,
+          -33.5
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Gualtallary",
+        "size_class": "S",
+        "terroir": {
+          "climate": "高海拔凉爽（海拔数字待核），长生长季",
+          "soil": "石灰岩与冲积砾石，钙质突出",
+          "terrain": "图蓬加托山麓高坡带",
+          "human": "马尔贝克单园表达，地理标志（IG）制度中子区（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "styles": [
+          "高酸矿物"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -69.1258,
+              -32.9129
+            ],
+            [
+              -69.3686,
+              -32.9691
+            ],
+            [
+              -69.5598,
+              -33.2139
+            ],
+            [
+              -69.5182,
+              -33.5355
+            ],
+            [
+              -69.425,
+              -33.7206
+            ],
+            [
+              -69.313,
+              -33.831
+            ],
+            [
+              -69.1614,
+              -33.9777
+            ],
+            [
+              -69.0111,
+              -33.7919
+            ],
+            [
+              -68.8819,
+              -33.5948
+            ],
+            [
+              -68.8375,
+              -33.314
+            ],
+            [
+              -68.9003,
+              -33.0068
+            ],
+            [
+              -69.1258,
+              -32.9129
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-altamira",
+      "name": {
+        "zh": "阿尔塔米拉（乌科谷）",
+        "en": "Altamira",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-uco-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.1,
+          -33.6
+        ],
+        "centroid_source": "manual-approx",
+        "wiki_title": "Altamira (Mendoza)",
+        "size_class": "S",
+        "terroir": {
+          "climate": "高海拔凉爽干旱",
+          "soil": "石灰岩覆盖冲积土",
+          "terrain": "乌科谷中段台地",
+          "human": "马尔贝克子区地理标志（IG）表达（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "styles": [
+          "紧致酸度"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -68.8493,
+              -33.2766
+            ],
+            [
+              -69.0241,
+              -33.3027
+            ],
+            [
+              -69.2849,
+              -33.1659
+            ],
+            [
+              -69.4169,
+              -33.508
+            ],
+            [
+              -69.4096,
+              -33.7083
+            ],
+            [
+              -69.5435,
+              -34.0
+            ],
+            [
+              -69.3202,
+              -34.0326
+            ],
+            [
+              -69.0894,
+              -33.9325
+            ],
+            [
+              -68.7675,
+              -33.8917
+            ],
+            [
+              -68.7505,
+              -33.5757
+            ],
+            [
+              -68.8116,
+              -33.4235
+            ],
+            [
+              -68.8493,
+              -33.2766
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    }
+  ]
+}

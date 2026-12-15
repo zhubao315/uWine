@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
 import StatusPill from '../../components/StatusPill.astro';
-import { getRegions, getWineries, type RegionEntity } from '../../lib/data';
+import { getRegions, getWineries, getImages, type RegionEntity } from '../../lib/data';
 
 export function getStaticPaths() {
   const all = [...getRegions(), ...getWineries()];
@@ -52,6 +52,7 @@ const coordStatus = a.verification?.coordinates?.status ?? 'unverified';
 const typeLabel =
   entity.entity_type === 'region' ? '产区' : entity.entity_type === 'appellation' ? '法定产区' : '酒庄';
 const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter(Boolean) as RegionEntity[];
+const image = getImages()[entity.id];
 ---
 
 <BaseLayout
@@ -88,6 +89,23 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
       法定边界与法规细节待各产区官方来源复核后更新。
     </p>
   </header>
+
+  {image && (
+    <figure class="mt-8">
+      <img
+        src={image.thumb_url}
+        alt={`${entity.name.zh}（${entity.name.en ?? ''}）${typeLabel}示意图`}
+        loading="lazy"
+        class="max-h-[420px] w-full rounded-lg border border-champagne object-cover"
+      />
+      <figcaption class="mt-2 text-xs text-graphite/60">
+        图片：Wikimedia Commons ·
+        {image.page_url && <a class="underline hover:text-burgundy" href={image.page_url} target="_blank" rel="noopener noreferrer">原图页</a>}
+        {' · '}{image.license} · 作者/来源：{image.credit}
+        {image.source_page && <> · 条目来源：<a class="underline hover:text-burgundy" href={image.source_page} target="_blank" rel="noopener noreferrer">Wikipedia</a></>}
+      </figcaption>
+    </figure>
+  )}
 
   <section class="mt-8" aria-label={`${entity.name.zh}地图`}>
     <AtlasMap regions={mapRegions} wineries={mapWineries} focusId={entity.id} client:load />

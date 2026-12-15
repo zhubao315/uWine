@@ -1,0 +1,462 @@
+{
+  "source": "wikipedia/wikidata bulk pageprops",
+  "license": "coordinates CC0 (Wikidata). No article prose stored.",
+  "count": 52,
+  "with_coordinates": 30,
+  "records": [
+    {
+      "title": "Chablis",
+      "resolved_title": "Chablis",
+      "qid": "Q331232",
+      "coordinate": [
+        3.7975,
+        47.8156
+      ],
+      "missing": false
+    },
+    {
+      "title": "Sancerre",
+      "resolved_title": "Sancerre",
+      "qid": "Q459683",
+      "coordinate": [
+        2.84,
+        47.332
+      ],
+      "missing": false
+    },
+    {
+      "title": "Sauternes",
+      "resolved_title": "Sauternes",
+      "qid": "Q1176430",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Campania",
+      "resolved_title": "Campania",
+      "qid": "Q1438",
+      "coordinate": [
+        14.95,
+        40.75
+      ],
+      "missing": false
+    },
+    {
+      "title": "Emilia-Romagna",
+      "resolved_title": "Emilia-Romagna",
+      "qid": "Q1263",
+      "coordinate": [
+        10.9569,
+        44.5106
+      ],
+      "missing": false
+    },
+    {
+      "title": "Sardinia",
+      "resolved_title": "Sardinia",
+      "qid": "Q1462",
+      "coordinate": [
+        9.0,
+        40.0
+      ],
+      "missing": false
+    },
+    {
+      "title": "Trentino-Alto Adige/South Tyrol",
+      "resolved_title": "Trentino-Alto Adige/Südtirol",
+      "qid": "Q1237",
+      "coordinate": [
+        11.1167,
+        46.0667
+      ],
+      "missing": false
+    },
+    {
+      "title": "Abruzzo",
+      "resolved_title": "Abruzzo",
+      "qid": "Q1284",
+      "coordinate": [
+        12.3944,
+        42.3661
+      ],
+      "missing": false
+    },
+    {
+      "title": "Franciacorta",
+      "resolved_title": "Franciacorta",
+      "qid": "Q142101668",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "La Mancha",
+      "resolved_title": "La Mancha",
+      "qid": "Q844209",
+      "coordinate": [
+        -3.015,
+        39.4011
+      ],
+      "missing": false
+    },
+    {
+      "title": "Tinta de Toro",
+      "resolved_title": "Tinta de Toro",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Rueda",
+      "resolved_title": "Rueda",
+      "qid": "Q421168",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Sherry",
+      "resolved_title": "Sherry",
+      "qid": "Q16398",
+      "coordinate": [
+        -6.1262,
+        36.6839
+      ],
+      "missing": false
+    },
+    {
+      "title": "Dão (wine region)",
+      "resolved_title": "Dão (wine region)",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Lisboa VR",
+      "resolved_title": "Lisboa VR",
+      "qid": "Q3242467",
+      "coordinate": [
+        -9.4478,
+        38.715
+      ],
+      "missing": false
+    },
+    {
+      "title": "Bairrada",
+      "resolved_title": "Bairrada DOC",
+      "qid": "Q2879982",
+      "coordinate": [
+        -8.452,
+        40.4819
+      ],
+      "missing": false
+    },
+    {
+      "title": "Franconia",
+      "resolved_title": "Franconia",
+      "qid": "Q150907",
+      "coordinate": [
+        10.865,
+        49.816
+      ],
+      "missing": false
+    },
+    {
+      "title": "Rheinhessen",
+      "resolved_title": "Rhenish Hesse",
+      "qid": "Q707297",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Nahe wine region",
+      "resolved_title": "Nahe (wine region)",
+      "qid": "Q315052",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Württemberg wine region",
+      "resolved_title": "Württemberg (wine region)",
+      "qid": "Q166387",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Saxony wine region",
+      "resolved_title": "Saxony wine region",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Paso Robles AVA",
+      "resolved_title": "Paso Robles AVA",
+      "qid": "Q2055633",
+      "coordinate": [
+        -120.6081,
+        35.6072
+      ],
+      "missing": false
+    },
+    {
+      "title": "Santa Barbara County wine region",
+      "resolved_title": "Santa Barbara County wine region",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Monterey County wine region",
+      "resolved_title": "Monterey County wine region",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Yakima Valley AVA",
+      "resolved_title": "Yakima Valley AVA",
+      "qid": "Q1570385",
+      "coordinate": [
+        -120.2861,
+        46.4527
+      ],
+      "missing": false
+    },
+    {
+      "title": "Hunter Valley wine region",
+      "resolved_title": "Hunter Valley wine region",
+      "qid": "Q5944605",
+      "coordinate": [
+        151.2975,
+        -32.7825
+      ],
+      "missing": false
+    },
+    {
+      "title": "McLaren Vale",
+      "resolved_title": "McLaren Vale",
+      "qid": "Q6802082",
+      "coordinate": [
+        138.5436,
+        -35.2194
+      ],
+      "missing": false
+    },
+    {
+      "title": "Tasmania",
+      "resolved_title": "Tasmania",
+      "qid": "Q34366",
+      "coordinate": [
+        147.0,
+        -42.0
+      ],
+      "missing": false
+    },
+    {
+      "title": "Maule Valley",
+      "resolved_title": "Maule Valley",
+      "qid": "Q17078441",
+      "coordinate": [
+        -71.6872,
+        -35.5255
+      ],
+      "missing": false
+    },
+    {
+      "title": "Limarí Valley wine region",
+      "resolved_title": "Limarí Valley wine region",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Leyda Valley",
+      "resolved_title": "Leyda Valley",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Cafayate",
+      "resolved_title": "Cafayate",
+      "qid": "Q1025501",
+      "coordinate": [
+        -65.9667,
+        -26.0833
+      ],
+      "missing": false
+    },
+    {
+      "title": "Neuquén",
+      "resolved_title": "Neuquén",
+      "qid": "Q44239",
+      "coordinate": [
+        -68.0642,
+        -38.9525
+      ],
+      "missing": false
+    },
+    {
+      "title": "Swartland wine region",
+      "resolved_title": "Swartland wine region",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Franschhoek",
+      "resolved_title": "Franschhoek",
+      "qid": "Q1025086",
+      "coordinate": [
+        19.1333,
+        -33.9167
+      ],
+      "missing": false
+    },
+    {
+      "title": "Naoussa",
+      "resolved_title": "Naousa",
+      "qid": "Q402975",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Tokaj",
+      "resolved_title": "Tokaj",
+      "qid": "Q582209",
+      "coordinate": [
+        21.4167,
+        48.1167
+      ],
+      "missing": false
+    },
+    {
+      "title": "Eger",
+      "resolved_title": "Eger",
+      "qid": "Q167109",
+      "coordinate": [
+        20.3747,
+        47.899
+      ],
+      "missing": false
+    },
+    {
+      "title": "Villány",
+      "resolved_title": "Villány",
+      "qid": "Q657642",
+      "coordinate": [
+        18.4556,
+        45.8695
+      ],
+      "missing": false
+    },
+    {
+      "title": "Kakheti",
+      "resolved_title": "Kakheti",
+      "qid": "Q169674",
+      "coordinate": [
+        45.7167,
+        41.75
+      ],
+      "missing": false
+    },
+    {
+      "title": "Dalmatian wine",
+      "resolved_title": "Dalmatian wine",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Istrian wine",
+      "resolved_title": "Istrian wine",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Dealu Mare",
+      "resolved_title": "Dealu Mare",
+      "qid": "Q362309",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Thracian Valley",
+      "resolved_title": "Thracian Valley",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Niagara Peninsula",
+      "resolved_title": "Niagara Peninsula",
+      "qid": "Q1147919",
+      "coordinate": [
+        -79.5,
+        43.0
+      ],
+      "missing": false
+    },
+    {
+      "title": "Okanagan Valley",
+      "resolved_title": "Okanagan",
+      "qid": "Q1812222",
+      "coordinate": [
+        -119.7172,
+        49.7478
+      ],
+      "missing": false
+    },
+    {
+      "title": "Uruguayan wine",
+      "resolved_title": "Uruguayan wine",
+      "qid": "Q682082",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Serra Gaúcha",
+      "resolved_title": "Serra Gaúcha",
+      "qid": "Q177231",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "English sparkling wine",
+      "resolved_title": "English sparkling wine",
+      "qid": "Q65118351",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Beqaa Valley",
+      "resolved_title": "Beqaa Valley",
+      "qid": "Q202322",
+      "coordinate": [
+        36.1453,
+        34.0089
+      ],
+      "missing": false
+    },
+    {
+      "title": "Slovene Littoral",
+      "resolved_title": "Slovene Littoral",
+      "qid": "Q125323",
+      "coordinate": [
+        13.8098,
+        45.9893
+      ],
+      "missing": false
+    },
+    {
+      "title": "Huailai County",
+      "resolved_title": "Huailai County",
+      "qid": "Q1197061",
+      "coordinate": [
+        115.5167,
+        40.4167
+      ],
+      "missing": false
+    }
+  ]
+}

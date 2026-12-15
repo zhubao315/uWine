@@ -54,6 +54,11 @@ const base = import.meta.env.BASE_URL.endsWith('/')
   const empty = document.querySelector<HTMLElement>('[data-search-empty]');
   const closeBtn = document.querySelector<HTMLButtonElement>('[data-search-close]');
   if (!openBtn || !dialog || !input || !list || !empty) throw new Error('search elements missing');
+  // Non-null aliases: TS does not preserve narrowing inside closures.
+  const dialogEl = dialog;
+  const inputEl = input;
+  const listEl = list;
+  const emptyEl = empty;
 
   type Entry = { title: string; sub: string; type: string; url: string; hay: string };
   let index: Entry[] | null = null;
@@ -62,14 +67,14 @@ const base = import.meta.env.BASE_URL.endsWith('/')
 
   async function loadIndex() {
     if (index) return index;
-    const res = await fetch(dialog.dataset.indexUrl ?? 'search-index.json');
+    const res = await fetch(dialogEl.dataset.indexUrl ?? 'search-index.json');
     index = (await res.json()) as Entry[];
     return index;
   }
 
   function render() {
-    list.innerHTML = '';
-    empty.classList.toggle('hidden', shown.length > 0);
+    listEl.innerHTML = '';
+    emptyEl.classList.toggle('hidden', shown.length > 0);
     shown.slice(0, 24).forEach((e, i) => {
       const li = document.createElement('li');
       const a = document.createElement('a');
@@ -86,13 +91,13 @@ const base = import.meta.env.BASE_URL.endsWith('/')
         `<span class="block truncate text-xs text-ink/60">${e.sub}</span></span>`;
       a.addEventListener('mouseenter', () => { active = i; render(); });
       li.appendChild(a);
-      list.appendChild(li);
+      listEl.appendChild(li);
     });
-    input.setAttribute('aria-activedescendant', shown.length ? `search-opt-${active}` : '');
+    inputEl.setAttribute('aria-activedescendant', shown.length ? `search-opt-${active}` : '');
   }
 
   async function runQuery() {
-    const q = input.value.trim().toLowerCase();
+    const q = inputEl.value.trim().toLowerCase();
     const all = await loadIndex();
     shown = q ? all.filter((e) => e.hay.includes(q)) : all.slice(0, 12);
     active = 0;
@@ -100,20 +105,20 @@ const base = import.meta.env.BASE_URL.endsWith('/')
   }
 
   async function open() {
-    if (typeof dialog.showModal === 'function') dialog.showModal();
-    else dialog.setAttribute('open', '');
+    if (typeof dialogEl.showModal === 'function') dialogEl.showModal();
+    else dialogEl.setAttribute('open', '');
     await runQuery();
-    input.focus();
-    input.select();
+    inputEl.focus();
+    inputEl.select();
   }
 
   openBtn.addEventListener('click', open);
-  closeBtn?.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', (ev) => {
-    if (ev.target === dialog) dialog.close();
+  closeBtn?.addEventListener('click', () => dialogEl.close());
+  dialogEl.addEventListener('click', (ev) => {
+    if (ev.target === dialog) dialogEl.close();
   });
-  input.addEventListener('input', runQuery);
-  input.addEventListener('keydown', (ev) => {
+  inputEl.addEventListener('input', runQuery);
+  inputEl.addEventListener('keydown', (ev) => {
     if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
       ev.preventDefault();
       if (!shown.length) return;
@@ -129,7 +134,7 @@ const base = import.meta.env.BASE_URL.endsWith('/')
   });
   document.addEventListener('keydown', (ev) => {
     const tag = (ev.target as HTMLElement)?.tagName;
-    if (ev.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT' && !dialog.open) {
+    if (ev.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT' && !dialogEl.open) {
       ev.preventDefault();
       void open();
     }

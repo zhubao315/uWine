@@ -1,0 +1,204 @@
+{
+  "source": "wikipedia/wikidata bulk pageprops",
+  "license": "coordinates CC0 (Wikidata). No article prose stored.",
+  "count": 25,
+  "with_coordinates": 7,
+  "records": [
+    {
+      "title": "Pouilly-Fumé",
+      "resolved_title": "Pouilly-Fumé",
+      "qid": "Q2106740",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Vouvray",
+      "resolved_title": "Vouvray",
+      "qid": "Q504953",
+      "coordinate": [
+        0.8,
+        47.4128
+      ],
+      "missing": false
+    },
+    {
+      "title": "Muscadet",
+      "resolved_title": "Muscadet",
+      "qid": "Q1954034",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Saumur",
+      "resolved_title": "Saumur",
+      "qid": "Q193821",
+      "coordinate": [
+        -0.0769,
+        47.26
+      ],
+      "missing": false
+    },
+    {
+      "title": "Anjou wine",
+      "resolved_title": "Anjou wine",
+      "qid": "Q551484",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Morgon (wine)",
+      "resolved_title": "Morgon (wine)",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Montagne de Reims",
+      "resolved_title": "Montagne de Reims",
+      "qid": "Q3322288",
+      "coordinate": [
+        4.1484,
+        49.1421
+      ],
+      "missing": false
+    },
+    {
+      "title": "Côte des Blancs",
+      "resolved_title": "Côte des Blancs",
+      "qid": "Q3010689",
+      "coordinate": [
+        4.02,
+        48.96
+      ],
+      "missing": false
+    },
+    {
+      "title": "Vallée de la Marne",
+      "resolved_title": "Vallée de la Marne",
+      "qid": "Q3554035",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Picpoul de Pinet",
+      "resolved_title": "Piquepoul",
+      "qid": "Q443679",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Corbières wine",
+      "resolved_title": "Corbières AOC",
+      "qid": "Q650077",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Minervois wine",
+      "resolved_title": "Minervois wine",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Pic Saint-Loup",
+      "resolved_title": "Pic Saint-Loup",
+      "qid": "Q1307926",
+      "coordinate": [
+        3.8114,
+        43.7786
+      ],
+      "missing": false
+    },
+    {
+      "title": "Tavel wine",
+      "resolved_title": "Tavel wine",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Barbaresco",
+      "resolved_title": "Barbaresco",
+      "qid": "Q590461",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Brunello di Montalcino",
+      "resolved_title": "Brunello di Montalcino",
+      "qid": "Q26667",
+      "coordinate": [
+        11.4217,
+        43.0352
+      ],
+      "missing": false
+    },
+    {
+      "title": "Bolgheri",
+      "resolved_title": "Bolgheri",
+      "qid": "Q891340",
+      "coordinate": [
+        10.6172,
+        43.2339
+      ],
+      "missing": false
+    },
+    {
+      "title": "Amarone",
+      "resolved_title": "Amarone",
+      "qid": "Q455219",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Prosecco",
+      "resolved_title": "Prosecco",
+      "qid": "Q1069954",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Etna (wine)",
+      "resolved_title": "Etna DOC",
+      "qid": "Q3733809",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Montepulciano d'Abruzzo",
+      "resolved_title": "Montepulciano d'Abruzzo",
+      "qid": "Q1946117",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Soave",
+      "resolved_title": "Soave",
+      "qid": "Q1217871",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Gavi DOCG",
+      "resolved_title": "Gavi DOCG",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Verdicchio dei Castelli di Jesi",
+      "resolved_title": "Verdicchio",
+      "qid": "Q1937755",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Barbera d'Asti",
+      "resolved_title": "Barbera d'Asti",
+      "qid": "Q391703",
+      "coordinate": null,
+      "missing": false
+    }
+  ]
+}

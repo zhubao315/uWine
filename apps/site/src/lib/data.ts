@@ -99,9 +99,35 @@ export function getSignals(): Signal[] {
   return [...merged.values()];
 }
 
+const REGION_SEED_FILES = [
+  'data/seed/regions.json',
+  'data/seed/regions-more.json',
+  'data/seed/appellations-w1.json',
+  'data/seed/appellations-w2.json',
+  'data/seed/appellations-w3.json',
+  'data/seed/appellations-w4.json',
+  'data/seed/appellations-w5.json',
+];
+
 export function getRegions(): RegionEntity[] {
-  const data = readJson<{ entities: RegionEntity[] }>('data/seed/regions.json', { entities: [] });
-  return data.entities;
+  const out: RegionEntity[] = [];
+  for (const f of REGION_SEED_FILES) {
+    out.push(...readJson<{ entities: RegionEntity[] }>(f, { entities: [] }).entities);
+  }
+  return out;
+}
+
+export interface RegionImage {
+  thumb_url: string;
+  page_url?: string;
+  license: string;
+  credit: string;
+  source_page?: string;
+}
+
+export function getImages(): Record<string, RegionImage> {
+  const data = readJson<Record<string, RegionImage>>('data/seed/images.json', {});
+  return data ?? {};
 }
 
 export function getWineries(): RegionEntity[] {

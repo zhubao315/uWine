@@ -1,0 +1,272 @@
+{
+  "source": "wikipedia/wikidata bulk pageprops",
+  "license": "coordinates CC0 (Wikidata). No article prose stored.",
+  "count": 30,
+  "with_coordinates": 18,
+  "records": [
+    {
+      "title": "Oakville AVA",
+      "resolved_title": "Oakville AVA",
+      "qid": "Q1748339",
+      "coordinate": [
+        -122.4033,
+        38.4375
+      ],
+      "missing": false
+    },
+    {
+      "title": "Rutherford AVA",
+      "resolved_title": "Rutherford AVA",
+      "qid": "Q1512490",
+      "coordinate": [
+        -122.4233,
+        38.4587
+      ],
+      "missing": false
+    },
+    {
+      "title": "Howell Mountain AVA",
+      "resolved_title": "Howell Mountain AVA",
+      "qid": "Q1631986",
+      "coordinate": [
+        -122.4604,
+        38.6004
+      ],
+      "missing": false
+    },
+    {
+      "title": "Stags Leap District AVA",
+      "resolved_title": "Stags Leap District AVA",
+      "qid": "Q2328901",
+      "coordinate": [
+        -122.3236,
+        38.3997
+      ],
+      "missing": false
+    },
+    {
+      "title": "Russian River Valley AVA",
+      "resolved_title": "Russian River Valley AVA",
+      "qid": "Q2177011",
+      "coordinate": [
+        -122.8441,
+        38.5193
+      ],
+      "missing": false
+    },
+    {
+      "title": "Dry Creek Valley AVA",
+      "resolved_title": "Dry Creek Valley AVA",
+      "qid": "Q1261546",
+      "coordinate": [
+        -122.928,
+        38.6655
+      ],
+      "missing": false
+    },
+    {
+      "title": "Alexander Valley AVA",
+      "resolved_title": "Alexander Valley AVA",
+      "qid": "Q1669449",
+      "coordinate": [
+        -122.8762,
+        38.6894
+      ],
+      "missing": false
+    },
+    {
+      "title": "Santa Lucia Highlands AVA",
+      "resolved_title": "Santa Lucia Highlands AVA",
+      "qid": "Q2222992",
+      "coordinate": [
+        -121.4202,
+        36.4336
+      ],
+      "missing": false
+    },
+    {
+      "title": "Walla Walla Valley AVA",
+      "resolved_title": "Walla Walla Valley AVA",
+      "qid": "Q7962694",
+      "coordinate": [
+        -118.2027,
+        46.1727
+      ],
+      "missing": false
+    },
+    {
+      "title": "Dundee Hills AVA",
+      "resolved_title": "Dundee Hills AVA",
+      "qid": "Q251411",
+      "coordinate": [
+        -123.0634,
+        45.2804
+      ],
+      "missing": false
+    },
+    {
+      "title": "North Fork of Long Island AVA",
+      "resolved_title": "North Fork of Long Island AVA",
+      "qid": "Q2000670",
+      "coordinate": [
+        -72.5043,
+        41.0364
+      ],
+      "missing": false
+    },
+    {
+      "title": "Eden Valley (wine region)",
+      "resolved_title": "Eden Valley (wine region)",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Mornington Peninsula wine region",
+      "resolved_title": "Mornington Peninsula wine region",
+      "qid": "Q6913026",
+      "coordinate": [
+        145.064,
+        -38.351
+      ],
+      "missing": false
+    },
+    {
+      "title": "Mount Barker (wine region)",
+      "resolved_title": "Mount Barker (wine region)",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Padthaway",
+      "resolved_title": "Padthaway",
+      "qid": "Q59660731",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Langhorne Creek",
+      "resolved_title": "Langhorne Creek",
+      "qid": "Q111119104",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Heathcote (wine region)",
+      "resolved_title": "Heathcote (wine region)",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Rutherglen wine region",
+      "resolved_title": "Rutherglen wine region",
+      "qid": "Q7383371",
+      "coordinate": [
+        146.4667,
+        -36.05
+      ],
+      "missing": false
+    },
+    {
+      "title": "Awatere Valley",
+      "resolved_title": "Awatere River",
+      "qid": "Q791642",
+      "coordinate": [
+        174.167,
+        -41.608
+      ],
+      "missing": false
+    },
+    {
+      "title": "Gibbston",
+      "resolved_title": "Gibbston",
+      "qid": "Q4068924",
+      "coordinate": [
+        168.9567,
+        -45.0257
+      ],
+      "missing": false
+    },
+    {
+      "title": "Gimblett Gravels",
+      "resolved_title": "Hawke's Bay wine region",
+      "qid": "Q85765961",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Waipara Valley",
+      "resolved_title": "Waipara Valley",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Martinborough",
+      "resolved_title": "Martinborough",
+      "qid": "Q1905554",
+      "coordinate": [
+        175.4592,
+        -41.2189
+      ],
+      "missing": false
+    },
+    {
+      "title": "Alto Maipo",
+      "resolved_title": "Maipo Province",
+      "qid": "Q721450",
+      "coordinate": [
+        -70.7667,
+        -33.75
+      ],
+      "missing": false
+    },
+    {
+      "title": "Apalta",
+      "resolved_title": "Apalta",
+      "qid": "Q4779016",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Itata Valley",
+      "resolved_title": "Itata Province",
+      "qid": "Q25916660",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Biobío Valley",
+      "resolved_title": "Biobío Valley",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Luján de Cuyo",
+      "resolved_title": "Luján de Cuyo",
+      "qid": "Q583524",
+      "coordinate": [
+        -68.873,
+        -32.998
+      ],
+      "missing": false
+    },
+    {
+      "title": "Gualtallary",
+      "resolved_title": "Gualtallary",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Altamira (Mendoza)",
+      "resolved_title": "Altamira (Mendoza)",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    }
+  ]
+}

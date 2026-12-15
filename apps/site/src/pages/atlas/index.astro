@@ -2,10 +2,11 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
 import StatusPill from '../../components/StatusPill.astro';
-import { getRegions, getWineries, type RegionEntity } from '../../lib/data';
+import { getRegions, getWineries, getImages, type RegionEntity } from '../../lib/data';
 
 const all = getRegions();
 const wineries = getWineries();
+const images = getImages();
 const countries = all.filter((e) => e.entity_type === 'country');
 const regions = all.filter((e) => e.entity_type === 'region' || e.entity_type === 'appellation');
 const entityName = new Map(all.map((e) => [e.id, e.name.zh]));
@@ -57,6 +58,33 @@ const grouped = countries
     </li>
   </ul>
 
+  <section class="mt-8 rounded-lg bg-parchment p-6" aria-labelledby="scale-heading">
+    <h2 id="scale-heading" class="font-display text-xl font-bold">产区规模：三级口径（不是只有一个数字）</h2>
+    <p class="mt-2 max-w-3xl text-sm text-graphite/80">
+      世界葡萄酒产区没有单一固定总数——统计颗粒度不同，结果差出几十倍。按常用口径分三级理解：
+      <strong>国家级</strong>：有葡萄种植/酿酒记录的国家与地区约 70–90 多个，其中核心产酒国约 29 个（OIV 重点追踪）；
+      <strong>大区级</strong>：WSET/CMS 等教学体系中常用的知名大产区约 100–150 个（本站当前收录 {regions.length} 个产区/法定产区，含下钻层）；
+      <strong>法定地理标志（GI/AOC/DOC/AVA）级</strong>：全球注册名称数千个。
+    </p>
+    <div class="mt-4 overflow-x-auto">
+      <table class="w-full min-w-[640px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b-2 border-burgundy text-burgundy"><th class="py-2 pr-4">国家</th><th class="py-2 pr-4">制度名称</th><th class="py-2">大致数量*（动态）</th></tr>
+        </thead>
+        <tbody class="divide-y divide-champagne/60">
+          <tr><td class="py-2 pr-4 font-bold">意大利</td><td class="py-2 pr-4">DOCG + DOC + IGT</td><td class="py-2">约 500+（DOCG 70 余、DOC 330 余）</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">法国</td><td class="py-2 pr-4">AOP/AOC + IGP</td><td class="py-2">约 400+（仅 AOP/AOC 360 余；勃艮第另有上千 Climat 地块）</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">美国</td><td class="py-2 pr-4">AVA</td><td class="py-2">约 270+（加州占一半以上）</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">西班牙</td><td class="py-2 pr-4">DOCa/DO + Vino de Pago</td><td class="py-2">约 100+（DOCa 2 个：里奥哈、普里奥拉特）</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">澳大利亚</td><td class="py-2 pr-4">GI</td><td class="py-2">约 65 个核心产区（归属 20 余大区）</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">德国</td><td class="py-2 pr-4">Qualitätswein 特定产区</td><td class="py-2">13 个 Anbaugebiete（本站已补全）</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">中国</td><td class="py-2 pr-4">地理标志/产区</td><td class="py-2">约 10+ 主流大产区（宁夏、新疆、山东、河北、云南等）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-2 text-xs text-graphite/60">* 行业常用口径估算，数量随新产区获批与层级细分动态变化；正式引用请以 OIV 及各国官方名录逐项复核。本站逐家收录的是大区与重点法定产区样板（持续扩充中），并非数千条 GI 全量清单。</p>
+  </section>
+
   <section class="mt-4" aria-label="产区地图">
     <AtlasMap regions={regions} wineries={wineries} countries={countries} client:visible />
     <p class="mt-1 text-xs text-ink/60">金色点为酒庄样板层（放大至产区级别可见，县级近似位置，待逐条核验）。</p>
@@ -75,6 +103,9 @@ const grouped = countries
             const t = a.terroir;
             return (
               <article class="rounded-lg border border-sun/70 bg-white/70 p-5" id={r.id}>
+                {images[r.id] && (
+                  <img src={images[r.id].thumb_url} alt={`${r.name.zh}示意图`} loading="lazy" class="mb-3 h-44 w-full rounded object-cover" />
+                )}
                 <div class="flex flex-wrap items-start justify-between gap-2">
                   <h4 class="font-display text-xl font-bold text-ink">
                     <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`atlas/${r.id}/`)}>{r.name.zh}</a> <span class="text-sm font-sans font-normal text-ink/55">{r.name.en}</span>
@@ -132,6 +163,9 @@ const grouped = countries
         <div class="mt-4 grid gap-4 sm:grid-cols-2">
           {nestedItems.map((r) => (
             <article class="rounded-lg border border-sun/70 bg-white/70 p-4" id={r.id}>
+              {images[r.id] && (
+                <img src={images[r.id].thumb_url} alt={`${r.name.zh}示意图`} loading="lazy" class="mb-3 h-32 w-full rounded object-cover" />
+              )}
               <div class="flex flex-wrap items-start justify-between gap-2">
                 <h3 class="font-display text-lg font-bold text-ink"><a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`atlas/${r.id}/`)}>{r.name.zh}</a> <span class="text-sm font-sans font-normal text-ink/55">{r.name.en}</span></h3>
                 <StatusPill status={r.verification_status} tier={r.entity_type} />

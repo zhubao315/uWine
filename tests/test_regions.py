@@ -10,7 +10,12 @@ from pipelines.verification.checker import find_forbidden  # noqa: E402
 
 
 def load_regions():
-    return json.loads((ROOT / "data" / "seed" / "regions.json").read_text(encoding="utf-8"))["entities"]
+    ents = []
+    for path in sorted((ROOT / "data" / "seed").glob("*.json")):
+        if path.name in ("wineries.json", "images.json"):
+            continue
+        ents.extend(json.loads(path.read_text(encoding="utf-8"))["entities"])
+    return ents
 
 
 class TestRegionsData(unittest.TestCase):
@@ -18,8 +23,8 @@ class TestRegionsData(unittest.TestCase):
         ents = load_regions()
         regions = [e for e in ents if e["entity_type"] in ("region", "appellation")]
         countries = [e for e in ents if e["entity_type"] == "country"]
-        self.assertGreaterEqual(len(regions), 50, f"expected >=50 regions/appellations, got {len(regions)}")
-        self.assertGreaterEqual(len(countries), 12)
+        self.assertGreaterEqual(len(regions), 100, f"expected >=100 regions/appellations, got {len(regions)}")
+        self.assertGreaterEqual(len(countries), 25)
 
     def test_every_region_has_map_data(self):
         for e in load_regions():
@@ -57,8 +62,11 @@ class TestRegionsData(unittest.TestCase):
                 self.assertIn(pid, ids, f"{e['id']} parent {pid} not found")
 
     def test_no_forbidden_claims(self):
-        text = (ROOT / "data" / "seed" / "regions.json").read_text(encoding="utf-8")
-        self.assertEqual(find_forbidden(text), [])
+        for path in sorted((ROOT / "data" / "seed").glob("*.json")):
+            if path.name == "images.json":
+                continue
+            text = path.read_text(encoding="utf-8")
+            self.assertEqual(find_forbidden(text), [], path.name)
 
     def test_collected_coordinates_present(self):
         raw = json.loads((ROOT / "data" / "raw" / "wikidata-regions.json").read_text(encoding="utf-8"))
@@ -90,6 +98,20 @@ class TestVerificationAndDetailPages(unittest.TestCase):
                 self.assertTrue(ver["coordinates"].get("evidence"), f"{e['id']} verified without evidence")
         self.assertGreaterEqual(verified, 50, f"expected >=50 coordinate-verified regions, got {verified}")
         self.assertGreaterEqual(profile_verified, 40, f"expected >=40 profile-verified regions, got {profile_verified}")
+
+    def test_images_are_licensed(self):
+        path = ROOT / "data" / "seed" / "images.json"
+        if not path.exists():
+            self.skipTest("images.json not collected yet")
+        images = json.loads(path.read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(images), 100)
+        for eid, img in images.items():
+            lic = img.get("license") or ""
+            self.assertTrue(
+                lic.startswith(("CC BY", "CC0", "Public domain")),
+                f"{eid} non-free license: {lic}",
+            )
+            self.assertTrue((img.get("thumb_url") or "").startswith("https://"), eid)
 
     def test_detail_route_exists(self):
         route = ROOT / "apps" / "site" / "src" / "pages" / "atlas" / "[id].astro"
