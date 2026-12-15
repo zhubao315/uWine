@@ -69,6 +69,10 @@ export interface RegionEntity {
       approx_radius_km?: number;
       polygon?: [number, number][];
     };
+    verification?: {
+      coordinates?: { status: string; source?: string; evidence?: string | null };
+      profile?: { status: string; note?: string };
+    };
   };
   verification_status: string;
   source_ids: string[];

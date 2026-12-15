@@ -68,5 +68,28 @@ class TestRegionsData(unittest.TestCase):
         self.assertEqual(ents["region-burgundy"]["attributes"]["centroid"], [4.8644, 47.0581])
 
 
+class TestVerificationAndDetailPages(unittest.TestCase):
+    def test_field_level_verification_present(self):
+        ents = load_regions()
+        regions = [e for e in ents if e["entity_type"] in ("region", "appellation")]
+        verified = 0
+        for e in regions:
+            ver = (e.get("attributes") or {}).get("verification") or {}
+            self.assertIn("coordinates", ver, f"{e['id']} missing coordinate verification")
+            self.assertIn("profile", ver, f"{e['id']} missing profile verification")
+            self.assertEqual(ver["profile"]["status"], "pending", f"{e['id']} profile must not be falsely verified")
+            if ver["coordinates"]["status"] == "verified":
+                verified += 1
+                self.assertTrue(ver["coordinates"].get("evidence"), f"{e['id']} verified without evidence")
+        self.assertGreaterEqual(verified, 50, f"expected >=50 coordinate-verified regions, got {verified}")
+
+    def test_detail_route_exists(self):
+        route = ROOT / "apps" / "site" / "src" / "pages" / "atlas" / "[id].astro"
+        self.assertTrue(route.exists())
+        text = route.read_text(encoding="utf-8")
+        self.assertIn("getStaticPaths", text)
+        self.assertIn("AtlasMap", text)
+
+
 if __name__ == "__main__":
     unittest.main()

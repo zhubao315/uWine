@@ -471,6 +471,17 @@
               44.9202
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=bordeaux"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -565,6 +576,17 @@
               45.2349
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -669,6 +691,17 @@
               47.6883
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=burgundy"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -772,6 +805,17 @@
               46.5065
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=rhone"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -879,6 +923,17 @@
               49.4391
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=loire"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -985,6 +1040,17 @@
               49.8993
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=champagne"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -1092,6 +1158,17 @@
               49.8853
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=alsace"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -1198,6 +1275,17 @@
               45.0618
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=languedoc"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -1304,6 +1392,17 @@
               43.8618
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=provence"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -1407,6 +1506,17 @@
               46.9021
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=jura"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -1505,6 +1615,17 @@
               46.5413
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=beaujolais"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -1614,6 +1735,17 @@
               44.8237
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=tuscany"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -1704,6 +1836,17 @@
               43.627
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -1812,6 +1955,17 @@
               45.7796
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=piedmont"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -1902,6 +2056,17 @@
               44.9846
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2008,6 +2173,17 @@
               46.058
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=veneto"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2110,6 +2286,17 @@
               38.9583
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=sicily"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2216,6 +2403,17 @@
               42.0736
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=puglia"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2319,6 +2517,17 @@
               45.9558
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=friuli"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2427,6 +2636,17 @@
               42.6584
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=rioja"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2517,6 +2737,17 @@
               42.6463
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2616,6 +2847,17 @@
               42.2064
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=ribera"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2719,6 +2961,17 @@
               41.1996
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=priorat"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2817,6 +3070,17 @@
               42.9989
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=rias-baixas"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -2920,6 +3184,17 @@
               41.6097
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=douro"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3022,6 +3297,17 @@
               39.1605
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=alentejo"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3124,6 +3410,17 @@
               32.716
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=madeira"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3226,6 +3523,17 @@
               41.7828
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=vinho-verde"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3324,6 +3632,17 @@
               50.2761
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=mosel"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3426,6 +3745,17 @@
               50.2404
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=rheingau"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3532,6 +3862,17 @@
               49.9701
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=pfalz"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3634,6 +3975,17 @@
               48.8927
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=baden"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3738,6 +4090,17 @@
               48.8993
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=wachau"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3840,6 +4203,17 @@
               48.5107
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=burgenland"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -3943,6 +4317,17 @@
               38.8909
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=napa"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4045,6 +4430,17 @@
               39.5826
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=sonoma"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4152,6 +4548,17 @@
               46.8511
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=columbia"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4255,6 +4662,17 @@
               45.849
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=willamette"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4354,6 +4772,17 @@
               43.7685
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=finger-lakes"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4461,6 +4890,17 @@
               -33.7773
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=barossa"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4568,6 +5008,17 @@
               -33.046
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=margaret-river"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4671,6 +5122,17 @@
               -36.8376
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=yarra"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4769,6 +5231,17 @@
               -37.2707
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=coonawarra"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4872,6 +5345,17 @@
               -33.3907
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=clare"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -4974,6 +5458,17 @@
               -40.6253
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=marlborough"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -5073,6 +5568,17 @@
               -44.7945
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=central-otago"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -5179,6 +5685,17 @@
               -38.6966
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=hawkes-bay"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -5281,6 +5798,17 @@
               -32.5125
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=maipo"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -5383,6 +5911,17 @@
               -33.5621
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=colchagua"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -5489,6 +6028,17 @@
               -33.0598
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=casablanca"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -5595,6 +6145,17 @@
               -29.8883
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "wikidata:place-article (Vicuña)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -5699,6 +6260,17 @@
               -31.6872
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=mendoza"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -5803,6 +6375,17 @@
               -33.0176
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-regions.json key=uco"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -5909,6 +6492,17 @@
               -32.7701
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=stellenbosch"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -6011,6 +6605,17 @@
               -33.9144
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=constantia"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -6109,6 +6714,17 @@
               36.4793
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=santorini"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -6222,6 +6838,17 @@
               39.4981
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=ningxia"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -6327,6 +6954,17 @@
               45.6509
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=xinjiang-wine"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -6432,6 +7070,17 @@
               38.3269
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Penglai)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -6535,6 +7184,17 @@
               40.6958
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=hebei-wine"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -6637,6 +7297,17 @@
               29.1863
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Shangri-La)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",
@@ -6738,6 +7409,17 @@
               36.1641
             ]
           ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-fallback.json key=koshu"
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
         }
       },
       "verification_status": "pending",

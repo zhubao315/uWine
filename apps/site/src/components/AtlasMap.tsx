@@ -1,7 +1,16 @@
 import { useEffect, useRef } from 'react';
 import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import type { RegionEntity } from '../lib/data';
+
+// CRITICAL: without registering the bundled worker, MapLibre falls back to a
+// default worker URL that 404s in this Astro/Vite build. GeoJSON sources are
+// processed in the worker, so every polygon layer silently never renders
+// (raster tiles + HTML markers still show, which made the map look "points only").
+if (typeof window !== 'undefined') {
+  maplibregl.setWorkerUrl(maplibreWorkerUrl);
+}
 
 function esc(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -17,6 +26,7 @@ function popupHtml(r: RegionEntity): string {
     climate ? `<br/><span style="color:#444">${esc(climate)}</span>` : '',
     `<br/><small>状态：${esc(r.verification_status)} · 中心点来源：${esc(a.centroid_source ?? '—')}</small>`,
     `<br/><small style="color:#8a6d1d">面状范围为示意轮廓，非官方/法定边界</small>`,
+    `<br/><a href="${esc(r.id)}/" style="color:#722F37;font-weight:600">查看${esc(r.name.zh)}详情 →</a>`,
   ].join('');
 }
 
@@ -166,6 +176,13 @@ export default function AtlasMap({ regions, wineries = [] }: { regions: RegionEn
       map.on('mouseleave', 'uwine-regions-fill', () => {
         map.getCanvas().style.cursor = '';
       });
+
+      // Detail-page mode: single region -> fly to it so the schematic
+      // extent is actually visible (world view would shrink it to pixels).
+      if (regions.length === 1) {
+        const c = regions[0].attributes?.centroid;
+        if (c) map.flyTo({ center: c, zoom: 5.5, duration: 0 });
+      }
     });
 
     return () => map.remove();

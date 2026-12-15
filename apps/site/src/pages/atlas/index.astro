@@ -14,6 +14,9 @@ function parentLabel(r: RegionEntity): string {
   return r.parent_ids.map((p) => entityName.get(p) ?? p).join(' › ') || '—';
 }
 
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+
 const grouped = countries
   .map((c) => ({
     country: c,
@@ -58,7 +61,7 @@ const grouped = countries
               <article class="rounded-lg border border-champagne/70 bg-white/70 p-5" id={r.id}>
                 <div class="flex flex-wrap items-start justify-between gap-2">
                   <h4 class="font-display text-xl font-bold text-graphite">
-                    {r.name.zh} <span class="text-sm font-sans font-normal text-graphite/55">{r.name.en}</span>
+                    <a class="underline-offset-4 hover:text-burgundy hover:underline" href={href(`atlas/${r.id}/`)}>{r.name.zh}</a> <span class="text-sm font-sans font-normal text-graphite/55">{r.name.en}</span>
                   </h4>
                   <StatusPill status={r.verification_status} tier={r.entity_type === 'appellation' ? '法定产区' : '产区'} />
                 </div>
@@ -114,7 +117,7 @@ const grouped = countries
           {nestedItems.map((r) => (
             <article class="rounded-lg border border-champagne/70 bg-white/70 p-4" id={r.id}>
               <div class="flex flex-wrap items-start justify-between gap-2">
-                <h3 class="font-display text-lg font-bold text-graphite">{r.name.zh} <span class="text-sm font-sans font-normal text-graphite/55">{r.name.en}</span></h3>
+                <h3 class="font-display text-lg font-bold text-graphite"><a class="underline-offset-4 hover:text-burgundy hover:underline" href={href(`atlas/${r.id}/`)}>{r.name.zh}</a> <span class="text-sm font-sans font-normal text-graphite/55">{r.name.en}</span></h3>
                 <StatusPill status={r.verification_status} tier={r.entity_type} />
               </div>
               <p class="mt-1 font-mono text-xs text-graphite/50">{r.id} · 上级：{parentLabel(r)}</p>
@@ -139,7 +142,7 @@ const grouped = countries
       {wineries.map((w) => (
         <article class="rounded-lg border border-champagne/70 bg-white/70 p-4" id={w.id}>
           <div class="flex flex-wrap items-start justify-between gap-2">
-            <h3 class="font-display text-lg font-bold text-graphite">{w.name.zh}</h3>
+            <h3 class="font-display text-lg font-bold text-graphite"><a class="underline-offset-4 hover:text-burgundy hover:underline" href={href(`atlas/${w.id}/`)}>{w.name.zh}</a></h3>
             <StatusPill status={w.verification_status} tier="酒庄" />
           </div>
           <p class="text-sm text-graphite/55">{w.name.en}</p>

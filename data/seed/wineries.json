@@ -1,11 +1,307 @@
 {
   "description": "uWine Atlas winery sample layer (Ningxia + Xinjiang). Existence/name are widely reported in international wine press; NO winery-specific claims (founding, scores, parcels) are asserted. Coordinates are county-seat approximations collected from Wikipedia/Wikidata place articles (see data/raw/wikidata-fallback.json) with small manual offsets to avoid marker stacking - they are NOT winery street addresses. Grapes list region-typical plantings only. Every record: verification_status=pending until checked against the winery's official materials.",
   "entities": [
-    {"entity_type":"winery","id":"winery-silver-heights","name":{"zh":"银色高地","en":"Silver Heights","aliases":["银色高地酒庄"]},"parent_ids":["region-ningxia-helan"],"related_ids":[],"attributes":{"centroid":[106.3,38.45],"centroid_source":"wikidata:place-article (Helan County/Yinchuan area, approx)","size_class":"S","grapes":[{"zh":"赤霞珠","en":"Cabernet Sauvignon"},{"zh":"梅洛","en":"Merlot"}]},"verification_status":"pending","source_ids":["src-wikidata"],"license_status":"open","updated_at":"2026-12-15T00:00:00Z","notes":"样板条目：县级近似位置，待酒庄官方地址与档案核验。"},
-    {"entity_type":"winery","id":"winery-zhangyu-moser-xv","name":{"zh":"张裕摩塞尔十五世酒庄","en":"Zhangyu Moser XV","aliases":["张裕摩塞尔十五世"]},"parent_ids":["region-ningxia-helan"],"related_ids":[],"attributes":{"centroid":[105.9908,37.885],"centroid_source":"wikidata:place-article (Qingtongxia)","size_class":"S","grapes":[{"zh":"赤霞珠","en":"Cabernet Sauvignon"},{"zh":"品丽珠","en":"Cabernet Franc"}]},"verification_status":"pending","source_ids":["src-wikidata"],"license_status":"open","updated_at":"2026-12-15T00:00:00Z","notes":"样板条目：青铜峡近似位置，待官方档案核验。"},
-    {"entity_type":"winery","id":"winery-personage","name":{"zh":"类人首酒庄","en":"Personage Winery","aliases":["类人首"]},"parent_ids":["region-ningxia-helan"],"related_ids":[],"attributes":{"centroid":[106.02,37.93],"centroid_source":"wikidata:place-article (Qingtongxia area, approx)","size_class":"S","grapes":[{"zh":"赤霞珠","en":"Cabernet Sauvignon"},{"zh":"梅洛","en":"Merlot"}]},"verification_status":"pending","source_ids":["src-wikidata"],"license_status":"open","updated_at":"2026-12-15T00:00:00Z","notes":"样板条目：青铜峡近似位置（手动微偏移防标记重叠），待核验。"},
-    {"entity_type":"winery","id":"winery-xixia-wang","name":{"zh":"西夏王酒庄","en":"Xixia Wang Winery","aliases":["西夏王"]},"parent_ids":["region-ningxia-helan"],"related_ids":[],"attributes":{"centroid":[106.28,38.52],"centroid_source":"wikidata:place-article (Helan County, approx)","size_class":"S","grapes":[{"zh":"赤霞珠","en":"Cabernet Sauvignon"}]},"verification_status":"pending","source_ids":["src-wikidata"],"license_status":"open","updated_at":"2026-12-15T00:00:00Z","notes":"样板条目：贺兰县近似位置，待核验。"},
-    {"entity_type":"winery","id":"winery-jiadi","name":{"zh":"嘉地酒园","en":"Jiadi (Jia Di) Winery","aliases":["嘉地"]},"parent_ids":["region-ningxia-helan"],"related_ids":[],"attributes":{"centroid":[105.96,37.86],"centroid_source":"wikidata:place-article (Qingtongxia area, approx)","size_class":"S","grapes":[{"zh":"赤霞珠","en":"Cabernet Sauvignon"},{"zh":"马尔贝克","en":"Malbec"}]},"verification_status":"pending","source_ids":["src-wikidata"],"license_status":"open","updated_at":"2026-12-15T00:00:00Z","notes":"样板条目：青铜峡近似位置，待核验。"},
-    {"entity_type":"winery","id":"winery-tiansai","name":{"zh":"天塞酒庄","en":"Tiansai Vineyard","aliases":["天塞"]},"parent_ids":["region-xinjiang-north"],"related_ids":[],"attributes":{"centroid":[86.2167,44.3],"centroid_source":"wikidata:place-article (Manas County)","size_class":"S","grapes":[{"zh":"赤霞珠","en":"Cabernet Sauvignon"},{"zh":"马尔贝克","en":"Malbec"}]},"verification_status":"pending","source_ids":["src-wikidata"],"license_status":"open","updated_at":"2026-12-15T00:00:00Z","notes":"样板条目：玛纳斯近似位置，待官方档案核验。"}
+    {
+      "entity_type": "winery",
+      "id": "winery-silver-heights",
+      "name": {
+        "zh": "银色高地",
+        "en": "Silver Heights",
+        "aliases": [
+          "银色高地酒庄"
+        ]
+      },
+      "parent_ids": [
+        "region-ningxia-helan"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          106.3,
+          38.45
+        ],
+        "centroid_source": "wikidata:place-article (Helan County/Yinchuan area, approx)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "wikidata:place-article (Helan County/Yinchuan area, approx)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "样板条目：县级近似位置，待酒庄官方地址与档案核验。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-zhangyu-moser-xv",
+      "name": {
+        "zh": "张裕摩塞尔十五世酒庄",
+        "en": "Zhangyu Moser XV",
+        "aliases": [
+          "张裕摩塞尔十五世"
+        ]
+      },
+      "parent_ids": [
+        "region-ningxia-helan"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          105.9908,
+          37.885
+        ],
+        "centroid_source": "wikidata:place-article (Qingtongxia)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "wikidata:place-article (Qingtongxia)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "样板条目：青铜峡近似位置，待官方档案核验。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-personage",
+      "name": {
+        "zh": "类人首酒庄",
+        "en": "Personage Winery",
+        "aliases": [
+          "类人首"
+        ]
+      },
+      "parent_ids": [
+        "region-ningxia-helan"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          106.02,
+          37.93
+        ],
+        "centroid_source": "wikidata:place-article (Qingtongxia area, approx)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "wikidata:place-article (Qingtongxia area, approx)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "样板条目：青铜峡近似位置（手动微偏移防标记重叠），待核验。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-xixia-wang",
+      "name": {
+        "zh": "西夏王酒庄",
+        "en": "Xixia Wang Winery",
+        "aliases": [
+          "西夏王"
+        ]
+      },
+      "parent_ids": [
+        "region-ningxia-helan"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          106.28,
+          38.52
+        ],
+        "centroid_source": "wikidata:place-article (Helan County, approx)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "wikidata:place-article (Helan County, approx)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "样板条目：贺兰县近似位置，待核验。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-jiadi",
+      "name": {
+        "zh": "嘉地酒园",
+        "en": "Jiadi (Jia Di) Winery",
+        "aliases": [
+          "嘉地"
+        ]
+      },
+      "parent_ids": [
+        "region-ningxia-helan"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          105.96,
+          37.86
+        ],
+        "centroid_source": "wikidata:place-article (Qingtongxia area, approx)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "wikidata:place-article (Qingtongxia area, approx)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "样板条目：青铜峡近似位置，待核验。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-tiansai",
+      "name": {
+        "zh": "天塞酒庄",
+        "en": "Tiansai Vineyard",
+        "aliases": [
+          "天塞"
+        ]
+      },
+      "parent_ids": [
+        "region-xinjiang-north"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          86.2167,
+          44.3
+        ],
+        "centroid_source": "wikidata:place-article (Manas County)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "wikidata:place-article (Manas County)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "样板条目：玛纳斯近似位置，待官方档案核验。"
+    }
   ]
 }
