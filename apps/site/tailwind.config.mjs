@@ -1,9 +1,7 @@
 /** @type {import('tailwindcss').Config} */
-// Round-04 Sunny Wine Intelligence tokens (docs/brand/design-tokens.md).
-// Legacy keys (burgundy/champagne/olive/graphite) are temporary aliases mapped
-// to the new palette so unmigrated pages recolor immediately; remove them in
-// Round 05 once `grep -r "burgundy\|champagne\|olive\|graphite" src` reaches 0
-// outside this file.
+// Sunny Wine Intelligence tokens (docs/brand/design-tokens.md). Round-05:
+// legacy aliases (burgundy/champagne/olive/graphite) removed after full
+// class-name migration to the canonical palette below.
 export default {
   content: ['./src/**/*.{astro,html,js,jsx,ts,tsx,md,mdx}'],
   theme: {
@@ -21,11 +19,6 @@ export default {
         // Usage contrast verified in design-tokens.md (all >= 4.5 on their paired text).
         success: '#1F7A4D',
         danger: '#B3261E',
-        // Legacy aliases (Round-05 removal)
-        burgundy: { DEFAULT: '#3E6350', dark: '#263A34', light: '#4F8066' },
-        champagne: { DEFAULT: '#F2B544', dark: '#D99A26' },
-        olive: { DEFAULT: '#3E6350', dark: '#2F4F3F' },
-        graphite: '#263A34',
       },
       fontFamily: {
         // Latin webfonts load via <link> in BaseLayout; CJK stacks fall back to

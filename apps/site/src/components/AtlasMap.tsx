@@ -25,8 +25,8 @@ function popupHtml(r: RegionEntity): string {
     grapes ? `<br/>主要品种：${esc(grapes)}` : '',
     climate ? `<br/><span style="color:#444">${esc(climate)}</span>` : '',
     `<br/><small>状态：${esc(r.verification_status)} · 中心点来源：${esc(a.centroid_source ?? '—')}</small>`,
-    `<br/><small style="color:#8a6d1d">面状范围为示意轮廓，非官方/法定边界</small>`,
-    `<br/><a href="${esc(r.id)}/" style="color:#722F37;font-weight:600">查看${esc(r.name.zh)}详情 →</a>`,
+    `<br/><small style="color:#3E6350">面状范围为示意轮廓，非官方/法定边界</small>`,
+    `<br/><a href="${esc(r.id)}/" style="color:#3E6350;font-weight:600">查看${esc(r.name.zh)}详情 →</a>`,
   ].join('');
 }
 
@@ -55,7 +55,7 @@ const INLINE_STYLE: maplibregl.StyleSpecification = {
     },
   },
   layers: [
-    { id: 'bg', type: 'background', paint: { 'background-color': '#e8ede6' } },
+    { id: 'bg', type: 'background', paint: { 'background-color': '#F7EEDD' } },
     { id: 'osm', type: 'raster', source: 'osm' },
   ],
 };
@@ -209,7 +209,7 @@ export default function AtlasMap({
           source: 'uwine-regions',
           minzoom: g.minzoom,
           filter,
-          paint: { 'fill-color': '#722F37', 'fill-opacity': 0.32 },
+          paint: { 'fill-color': '#4F8066', 'fill-opacity': 0.32 },
         });
         map.addLayer({
           id: `uwine-line-${g.key}`,
@@ -218,7 +218,7 @@ export default function AtlasMap({
           minzoom: g.minzoom,
           filter,
           paint: {
-            'line-color': '#722F37',
+            'line-color': '#3E6350',
             'line-width': 2,
             'line-dasharray': [3, 2],
             'line-opacity': 1,
@@ -235,7 +235,7 @@ export default function AtlasMap({
         el.textContent = country.name.zh;
         el.setAttribute('aria-label', `展开${country.name.zh}产区`);
         el.style.cssText =
-          'background:rgba(74,31,38,.92);border:1px solid rgba(250,246,239,.7);color:#FAF6EF;' +
+          'background:rgba(38,58,52,.92);border:1px solid rgba(255,248,236,.7);color:#FFF8EC;' +
           'font-size:12px;font-weight:700;line-height:1;padding:5px 10px;border-radius:9999px;cursor:pointer;white-space:nowrap;letter-spacing:.05em';
         el.addEventListener('click', (ev) => {
           ev.stopPropagation();
@@ -244,7 +244,7 @@ export default function AtlasMap({
             .setHTML(
               `<strong>${esc(country.name.zh)}</strong> <span style="color:#666">${esc(country.name.en ?? '')}</span>` +
                 `<br/><small>放大后展开该国大产区；下方档案按国家分组。</small>` +
-                `<br/><a href="#country-${esc(country.id)}" style="color:#722F37;font-weight:600">查看${esc(country.name.zh)}产区档案 ↓</a>`,
+                `<br/><a href="#country-${esc(country.id)}" style="color:#3E6350;font-weight:600">查看${esc(country.name.zh)}产区档案 ↓</a>`,
             )
             .addTo(map);
           map.flyTo({ center: c, zoom: 3.6 });
@@ -274,7 +274,7 @@ export default function AtlasMap({
         el.textContent = region.name.zh;
         el.setAttribute('aria-label', `查看${region.name.zh}资料`);
         el.style.cssText =
-          'background:rgba(250,246,239,.88);border:1px solid rgba(114,47,55,.5);color:#4A1F26;' +
+          'background:rgba(255,248,236,.88);border:1px solid rgba(79,128,102,.55);color:#263A34;' +
           'font-size:11px;font-weight:600;line-height:1;padding:3px 6px;border-radius:9999px;cursor:pointer;white-space:nowrap';
         el.addEventListener('click', (ev) => {
           ev.stopPropagation();
@@ -295,11 +295,11 @@ export default function AtlasMap({
         dot.type = 'button';
         dot.setAttribute('aria-label', `查看${winery.name.zh}资料`);
         dot.style.cssText =
-          'width:12px;height:12px;border-radius:9999px;border:2px solid #FAF6EF;background:#A8883F;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.35);padding:0';
+          'width:12px;height:12px;border-radius:9999px;border:2px solid #263A34;background:#F2B544;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.35);padding:0';
         const label = document.createElement('span');
         label.textContent = winery.name.zh;
         label.style.cssText =
-          'background:rgba(250,246,239,.9);border:1px solid rgba(168,136,63,.6);color:#6B5410;' +
+          'background:rgba(255,248,236,.9);border:1px solid rgba(79,128,102,.6);color:#3E6350;' +
           'font-size:10px;font-weight:600;line-height:1;padding:2px 5px;border-radius:9999px;white-space:nowrap';
         dot.addEventListener('click', () => {
           new maplibregl.Popup({ offset: 14, maxWidth: '300px' })
@@ -356,7 +356,7 @@ export default function AtlasMap({
   return (
     <div>
       <div className="mb-2 flex flex-wrap items-center gap-2" role="group" aria-label="地图层级开关">
-        <span className="text-xs font-bold uppercase tracking-widest text-olive">分级展开</span>
+        <span className="text-xs font-bold uppercase tracking-widest text-vine-dark">分级展开</span>
         {MODE_BUTTONS.map((b) => (
           <button
             key={b.key}
@@ -366,24 +366,24 @@ export default function AtlasMap({
             onClick={() => changeMode(b.key)}
             className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
               levelMode === b.key
-                ? 'bg-burgundy text-ivory'
-                : 'border border-burgundy/40 bg-white/80 text-burgundy hover:bg-burgundy/10'
+                ? 'bg-vine-dark text-ivory'
+                : 'border border-vine-dark/40 bg-white/80 text-vine-dark hover:bg-vine/10'
             }`}
           >
             {b.label}
           </button>
         ))}
-        <span className="text-xs text-graphite/60">
+        <span className="text-xs text-ink/60">
           {MODE_BUTTONS.find((b) => b.key === levelMode)?.hint}；也可直接滚动放大展开
         </span>
       </div>
       <div
         ref={containerRef}
-        className="h-[520px] w-full overflow-hidden rounded-lg border border-champagne shadow-sm"
+        className="h-[520px] w-full overflow-hidden rounded-lg border border-sun shadow-sm"
         role="img"
         aria-label="世界葡萄酒产区示意图：分级显示国家、大区、子产区与酒庄，点击标签查看详情"
       />
-      <p className="mt-2 text-xs text-graphite/60">
+      <p className="mt-2 text-xs text-ink/60">
         底图 © OpenStreetMap contributors（瓦片不可达时仅显示纯色底，产区色块与标签不受影响）。
         葡萄酒色块为<b>示意范围</b>（虚线边框，非官方边界），金色点为酒庄样板（县级近似位置）。点击色块或标签查看主要品种与气候摘要；点击国家标签放大展开其大产区。
       </p>

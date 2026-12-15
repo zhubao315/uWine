@@ -58,32 +58,32 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
   title={`${entity.name.zh}（${entity.name.en ?? ''}）${typeLabel}档案`}
   description={`${entity.name.zh}产区/酒庄档案：地图、风土四维、主要品种、风格与分级口径。坐标来源 ${a.centroid_source ?? '—'}，档案待官方复核。`}
 >
-  <nav class="text-sm text-graphite/60" aria-label="面包屑">
-    <a class="hover:text-burgundy" href={href('atlas/')}>Wine Atlas</a>
+  <nav class="text-sm text-ink/60" aria-label="面包屑">
+    <a class="hover:text-vine-dark" href={href('atlas/')}>Wine Atlas</a>
     {parentChain.map((p) => (
-      <span> › <a class="hover:text-burgundy" href={p.entity_type === 'country' ? href(`atlas/#country-${p.id}`) : href(`atlas/${p.id}/`)}>{p.name.zh}</a></span>
+      <span> › <a class="hover:text-vine-dark" href={p.entity_type === 'country' ? href(`atlas/#country-${p.id}`) : href(`atlas/${p.id}/`)}>{p.name.zh}</a></span>
     ))}
-    <span> › <span class="text-graphite">{entity.name.zh}</span></span>
+    <span> › <span class="text-ink">{entity.name.zh}</span></span>
   </nav>
 
   <header class="mt-4">
     <div class="flex flex-wrap items-start justify-between gap-3">
       <div>
-        <p class="text-xs font-bold uppercase tracking-[0.25em] text-olive">{typeLabel}档案 · {entity.id}</p>
-        <h1 class="mt-1 font-display text-4xl font-bold text-graphite">
-          {entity.name.zh} <span class="text-xl font-sans font-normal text-graphite/55">{entity.name.en}</span>
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-vine-dark">{typeLabel}档案 · {entity.id}</p>
+        <h1 class="mt-1 font-display text-4xl font-bold text-ink">
+          {entity.name.zh} <span class="text-xl font-sans font-normal text-ink/55">{entity.name.en}</span>
         </h1>
       </div>
       <div class="flex flex-wrap gap-2">
         <StatusPill status={entity.verification_status} tier={typeLabel} />
         {coordStatus === 'verified' ? (
-          <span class="rounded bg-olive px-2 py-0.5 text-xs font-semibold text-ivory">坐标已核验（Wikidata）</span>
+          <span class="rounded bg-vine-dark px-2 py-0.5 text-xs font-semibold text-ivory">坐标已核验（Wikidata）</span>
         ) : (
-          <span class="rounded bg-champagne/70 px-2 py-0.5 text-xs font-semibold text-graphite">坐标为近似中心</span>
+          <span class="rounded bg-sun/70 px-2 py-0.5 text-xs font-semibold text-ink">坐标为近似中心</span>
         )}
       </div>
     </div>
-    <p class="mt-2 max-w-3xl text-graphite/75">
+    <p class="mt-2 max-w-3xl text-ink/75">
       本页为本站原创档案摘要：地图色块为示意范围（非官方边界），中心点来源与核验状态见下方「核验状态」。
       法定边界与法规细节待各产区官方来源复核后更新。
     </p>
@@ -96,7 +96,7 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
   {(a.styles?.length ?? 0) > 0 && (
     <section class="mt-10" aria-labelledby="intro-heading">
       <h2 id="intro-heading" class="font-display text-2xl font-bold">简介与风格</h2>
-      <ul class="mt-3 list-disc space-y-1 pl-5 text-graphite/85">
+      <ul class="mt-3 list-disc space-y-1 pl-5 text-ink/85">
         {(a.styles ?? []).map((s) => <li>{s}</li>)}
       </ul>
     </section>
@@ -107,9 +107,9 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
       <h2 id="terroir-heading" class="font-display text-2xl font-bold">风土四维（气候 / 土壤 / 地形 / 人文）</h2>
       <div class="mt-4 grid gap-4 md:grid-cols-2">
         {([['climate', '气候'], ['soil', '土壤'], ['terrain', '地形'], ['human', '人文']] as const).map(([k, label]) => a.terroir?.[k] && (
-          <article class="rounded-lg border border-champagne/70 bg-white/70 p-5">
-            <h3 class="font-bold text-burgundy">{label}</h3>
-            <p class="mt-1 text-graphite/85">{a.terroir[k]}</p>
+          <article class="rounded-lg border border-sun/70 bg-white/70 p-5">
+            <h3 class="font-bold text-vine-dark">{label}</h3>
+            <p class="mt-1 text-ink/85">{a.terroir[k]}</p>
           </article>
         ))}
       </div>
@@ -121,19 +121,19 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
       <h2 id="grapes-heading" class="font-display text-2xl font-bold">主要品种</h2>
       <div class="mt-3 flex flex-wrap gap-2">
         {(a.grapes ?? []).map((g) => (
-          <span class="rounded bg-burgundy/10 px-3 py-1 text-sm font-semibold text-burgundy-dark">{g.zh}{g.en ? ` · ${g.en}` : ''}</span>
+          <span class="rounded bg-vine/10 px-3 py-1 text-sm font-semibold text-ink">{g.zh}{g.en ? ` · ${g.en}` : ''}</span>
         ))}
       </div>
-      <p class="mt-2 text-xs text-graphite/60">译名遵循《一杯酒的变量》统一口径表（赤霞珠、梅洛、黑皮诺、霞多丽、长相思、雷司令、西拉/设拉子、丹魄、歌海娜、桑娇维塞、内比奥罗、马尔贝克、佳美娜、金粉黛等）。</p>
+      <p class="mt-2 text-xs text-ink/60">译名遵循《一杯酒的变量》统一口径表（赤霞珠、梅洛、黑皮诺、霞多丽、长相思、雷司令、西拉/设拉子、丹魄、歌海娜、桑娇维塞、内比奥罗、马尔贝克、佳美娜、金粉黛等）。</p>
     </section>
   )}
 
   {a.classification && (
     <section class="mt-10" aria-labelledby="class-heading">
       <h2 id="class-heading" class="font-display text-2xl font-bold">分级与口径</h2>
-      <p class="mt-2 max-w-3xl text-graphite/85">
+      <p class="mt-2 max-w-3xl text-ink/85">
         {a.classification.summary}
-        {a.classification.qualifier && <span class="text-graphite/60">（{a.classification.qualifier}）</span>}
+        {a.classification.qualifier && <span class="text-ink/60">（{a.classification.qualifier}）</span>}
       </p>
     </section>
   )}
@@ -141,14 +141,14 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
   <section class="mt-10 rounded-lg bg-parchment p-6" aria-labelledby="verify-heading">
     <h2 id="verify-heading" class="font-display text-xl font-bold">核验状态与来源</h2>
     <dl class="mt-3 grid gap-x-8 gap-y-2 text-sm sm:grid-cols-2">
-      <div><dt class="inline font-semibold text-graphite">中心点坐标：</dt><dd class="inline">{a.centroid ? `${a.centroid[1].toFixed(4)}°, ${a.centroid[0].toFixed(4)}°` : '—'}</dd></div>
-      <div><dt class="inline font-semibold text-graphite">坐标来源：</dt><dd class="inline">{a.centroid_source ?? '—'}{a.qid ? ` · Wikidata ${a.qid}` : ''}</dd></div>
-      <div><dt class="inline font-semibold text-graphite">坐标核验：</dt><dd class="inline">{coordStatus === 'verified' ? `已核验（${a.verification?.coordinates?.evidence ?? 'Wikidata'}）` : '近似中心，未核验'}</dd></div>
-      <div><dt class="inline font-semibold text-graphite">档案状态：</dt><dd class="inline">{(a.verification?.profile?.status ?? entity.verification_status) === 'verified' ? '已核验（对照维基百科条目交叉核验，二级来源）' : `待复核（${a.verification?.profile?.note ?? '待各产区官方来源逐条复核'}）`}</dd></div>
-      <div><dt class="inline font-semibold text-graphite">示意范围：</dt><dd class="inline">{a.schematic_extent ? `近似轮廓（约 ${a.schematic_extent.approx_radius_km} km 半径量级，非官方边界）` : '国家级条目无色块'}</dd></div>
-      <div><dt class="inline font-semibold text-graphite">数据来源：</dt><dd class="inline font-mono text-xs">{entity.source_ids.join(', ')}</dd></div>
+      <div><dt class="inline font-semibold text-ink">中心点坐标：</dt><dd class="inline">{a.centroid ? `${a.centroid[1].toFixed(4)}°, ${a.centroid[0].toFixed(4)}°` : '—'}</dd></div>
+      <div><dt class="inline font-semibold text-ink">坐标来源：</dt><dd class="inline">{a.centroid_source ?? '—'}{a.qid ? ` · Wikidata ${a.qid}` : ''}</dd></div>
+      <div><dt class="inline font-semibold text-ink">坐标核验：</dt><dd class="inline">{coordStatus === 'verified' ? `已核验（${a.verification?.coordinates?.evidence ?? 'Wikidata'}）` : '近似中心，未核验'}</dd></div>
+      <div><dt class="inline font-semibold text-ink">档案状态：</dt><dd class="inline">{(a.verification?.profile?.status ?? entity.verification_status) === 'verified' ? '已核验（对照维基百科条目交叉核验，二级来源）' : `待复核（${a.verification?.profile?.note ?? '待各产区官方来源逐条复核'}）`}</dd></div>
+      <div><dt class="inline font-semibold text-ink">示意范围：</dt><dd class="inline">{a.schematic_extent ? `近似轮廓（约 ${a.schematic_extent.approx_radius_km} km 半径量级，非官方边界）` : '国家级条目无色块'}</dd></div>
+      <div><dt class="inline font-semibold text-ink">数据来源：</dt><dd class="inline font-mono text-xs">{entity.source_ids.join(', ')}</dd></div>
     </dl>
-    {entity.notes && <p class="mt-3 text-sm text-graphite/70">{entity.notes}</p>}
+    {entity.notes && <p class="mt-3 text-sm text-ink/70">{entity.notes}</p>}
   </section>
 
   {children.length > 0 && (
@@ -156,7 +156,7 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
       <h2 id="children-heading" class="font-display text-2xl font-bold">下属产区/法定产区</h2>
       <div class="mt-3 flex flex-wrap gap-2">
         {children.map((c) => (
-          <a class="rounded border border-burgundy/40 bg-white/70 px-3 py-1.5 text-sm font-semibold text-burgundy hover:bg-burgundy hover:text-ivory" href={href(`atlas/${c.id}/`)}>{c.name.zh}</a>
+          <a class="rounded border border-vine-dark/40 bg-white/70 px-3 py-1.5 text-sm font-semibold text-vine-dark hover:bg-vine-dark hover:text-ivory" href={href(`atlas/${c.id}/`)}>{c.name.zh}</a>
         ))}
       </div>
     </section>
@@ -167,10 +167,10 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
       <h2 id="wineries-heading" class="font-display text-2xl font-bold">酒庄样板</h2>
       <div class="mt-3 grid gap-3 sm:grid-cols-2">
         {childWineries.map((w) => (
-          <a class="rounded-lg border border-champagne/70 bg-white/70 p-4 hover:border-burgundy" href={href(`atlas/${w.id}/`)}>
-            <span class="font-display text-lg font-bold text-graphite">{w.name.zh}</span>
-            <span class="ml-2 text-sm text-graphite/55">{w.name.en}</span>
-            <span class="mt-1 block text-xs text-graphite/60">县级近似位置 · 待官方档案核验 →</span>
+          <a class="rounded-lg border border-sun/70 bg-white/70 p-4 hover:border-vine-dark" href={href(`atlas/${w.id}/`)}>
+            <span class="font-display text-lg font-bold text-ink">{w.name.zh}</span>
+            <span class="ml-2 text-sm text-ink/55">{w.name.en}</span>
+            <span class="mt-1 block text-xs text-ink/60">县级近似位置 · 待官方档案核验 →</span>
           </a>
         ))}
       </div>
@@ -182,16 +182,16 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
       <h2 id="neighbors-heading" class="font-display text-2xl font-bold">邻近产区（按中心点距离计算）</h2>
       <div class="mt-3 flex flex-wrap gap-2">
         {neighbors.map(({ e, km }) => (
-          <a class="rounded border border-champagne bg-white/70 px-3 py-1.5 text-sm text-graphite hover:border-burgundy hover:text-burgundy" href={href(`atlas/${e.id}/`)}>
-            {e.name.zh} <span class="text-graphite/50">约 {Math.round(km)} km</span>
+          <a class="rounded border border-sun bg-white/70 px-3 py-1.5 text-sm text-ink hover:border-vine-dark hover:text-vine-dark" href={href(`atlas/${e.id}/`)}>
+            {e.name.zh} <span class="text-ink/50">约 {Math.round(km)} km</span>
           </a>
         ))}
       </div>
-      <p class="mt-2 text-xs text-graphite/55">距离为两条目中心点球面距离的计算值，非产区边界间距。</p>
+      <p class="mt-2 text-xs text-ink/55">距离为两条目中心点球面距离的计算值，非产区边界间距。</p>
     </section>
   )}
 
   <p class="mt-10 text-sm">
-    <a class="font-semibold text-burgundy underline-offset-4 hover:underline" href={href('atlas/')}>← 返回世界产区地图</a>
+    <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('atlas/')}>← 返回世界产区地图</a>
   </p>
 </BaseLayout>

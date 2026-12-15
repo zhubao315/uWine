@@ -27,9 +27,9 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
     <div>
       <div className="flex flex-wrap gap-3" role="group" aria-label="按概念筛选">
         <label className="text-sm">
-          <span className="mr-2 font-semibold text-graphite">概念抽屉</span>
+          <span className="mr-2 font-semibold text-ink">概念抽屉</span>
           <select
-            className="rounded border border-champagne bg-white px-2 py-1"
+            className="rounded border border-sun bg-white px-2 py-1"
             value={concept}
             onChange={(e) => setConcept(e.target.value)}
           >
@@ -39,9 +39,9 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
           </select>
         </label>
         <label className="text-sm">
-          <span className="mr-2 font-semibold text-graphite">可控层级</span>
+          <span className="mr-2 font-semibold text-ink">可控层级</span>
           <select
-            className="rounded border border-champagne bg-white px-2 py-1"
+            className="rounded border border-sun bg-white px-2 py-1"
             value={layer}
             onChange={(e) => setLayer(e.target.value)}
           >
@@ -50,7 +50,7 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
             ))}
           </select>
         </label>
-        <span className="ml-auto text-sm text-graphite/70">显示 {filtered.length} / 12 个章节变量</span>
+        <span className="ml-auto text-sm text-ink/70">显示 {filtered.length} / 12 个章节变量</span>
       </div>
 
       <div className="mt-5 grid gap-6 lg:grid-cols-5">
@@ -63,8 +63,8 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
                 aria-pressed={selected?.id === v.id}
                 className={`w-full rounded border p-3 text-left transition ${
                   selected?.id === v.id
-                    ? 'border-burgundy bg-burgundy text-ivory shadow'
-                    : 'border-champagne/70 bg-white/80 hover:border-burgundy'
+                    ? 'border-vine-dark bg-vine-dark text-ivory shadow'
+                    : 'border-sun/70 bg-white/80 hover:border-vine-dark'
                 }`}
               >
                 <span className="block text-xs font-bold uppercase tracking-wider opacity-70">
@@ -77,41 +77,41 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
             </li>
           ))}
           {filtered.length === 0 && (
-            <li className="text-sm text-graphite/70">该组合下没有变量。方法与场景不应冒充变量，请放宽筛选。</li>
+            <li className="text-sm text-ink/70">该组合下没有变量。方法与场景不应冒充变量，请放宽筛选。</li>
           )}
         </ol>
 
         {selected && (
-          <section className="rounded-lg border border-champagne bg-white/80 p-5 lg:col-span-2" aria-live="polite">
-            <p className="text-xs font-bold uppercase tracking-widest text-olive">
+          <section className="rounded-lg border border-sun bg-white/80 p-5 lg:col-span-2" aria-live="polite">
+            <p className="text-xs font-bold uppercase tracking-widest text-vine-dark">
               第 {selected.chapter} 章 · {selected.concept} · {selected.control} 层
             </p>
-            <h3 className="mt-1 font-display text-2xl font-bold text-graphite">{selected.zh}</h3>
-            <p className="text-sm text-graphite/60">{selected.en}</p>
+            <h3 className="mt-1 font-display text-2xl font-bold text-ink">{selected.zh}</h3>
+            <p className="text-sm text-ink/60">{selected.en}</p>
             <dl className="mt-4 space-y-3 text-sm">
               <div>
-                <dt className="font-semibold text-burgundy">严谨定义</dt>
-                <dd className="text-graphite/85">{selected.definition}</dd>
+                <dt className="font-semibold text-vine-dark">严谨定义</dt>
+                <dd className="text-ink/85">{selected.definition}</dd>
               </div>
               <div>
-                <dt className="font-semibold text-burgundy">通俗解释</dt>
-                <dd className="text-graphite/85">{selected.plain}</dd>
+                <dt className="font-semibold text-vine-dark">通俗解释</dt>
+                <dd className="text-ink/85">{selected.plain}</dd>
               </div>
               <div>
-                <dt className="font-semibold text-burgundy">观察与记录</dt>
-                <dd className="text-graphite/85">{selected.observation}</dd>
+                <dt className="font-semibold text-vine-dark">观察与记录</dt>
+                <dd className="text-ink/85">{selected.observation}</dd>
               </div>
               <div>
-                <dt className="font-semibold text-burgundy">对照实验</dt>
-                <dd className="text-graphite/85">{selected.experiment}</dd>
+                <dt className="font-semibold text-vine-dark">对照实验</dt>
+                <dd className="text-ink/85">{selected.experiment}</dd>
               </div>
               <div>
-                <dt className="font-semibold text-burgundy">生活场景</dt>
-                <dd className="text-graphite/85">{selected.scene}</dd>
+                <dt className="font-semibold text-vine-dark">生活场景</dt>
+                <dd className="text-ink/85">{selected.scene}</dd>
               </div>
               <div>
-                <dt className="font-semibold text-burgundy">出处</dt>
-                <dd className="text-xs text-graphite/60">{selected.source_note}（状态：{selected.status}）</dd>
+                <dt className="font-semibold text-vine-dark">出处</dt>
+                <dd className="text-xs text-ink/60">{selected.source_note}（状态：{selected.status}）</dd>
               </div>
             </dl>
           </section>

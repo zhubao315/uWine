@@ -49,8 +49,8 @@
 - 首页产物含 Fraunces/Inter 字体链接 ×1、内联 BrandMark SVG ×2（Header+Footer）；`public/favicon.svg` 已替换为 A 方向绿底版（旧酒杯图标下线）。
 - 浏览器截图回归已补（2026-12-15，桌面 1440 + 移动 390 共 6 页实拍）：**Round 04 第一批视觉验收通过**，发现项 R1（AtlasMap 硬编码旧酒红 ×4）、R2（Radar 移动端表格盒内横滚）、R3（地图归因贴边裁切）转 Round 05/06，详见 `docs/brand/visual-regression-2026-12-15.md` 与截图目录 `docs/brand/regression-2026-12-15/`。
 
-## 5. 迁移债（Round 05 清单，删除别名前置条件）
+## 5. 迁移状态（Round 05 第二批已关闭类名债）
 
-- 旧类名 `burgundy/champagne/olive/graphite` 在 `src` 仍有 **183 行**（`grep -rc` 合计，集中在 atlas 两页、framework、business、docs、about、404 与 `AtlasMap.tsx`/`VariableExplorer.tsx`）。别名映射保证其渲染已切换 Sunny 色值，债仅为命名。
-- 删除 `tailwind.config.mjs` 中 legacy 别名段的条件：全仓上述类名计数归零 + 逐页截图回归通过。
-- 顺序建议：framework/knowledge（知识域）→ atlas 两页（密度最高）→ business/docs/about/404 → React 岛屿（AtlasMap 配色多为内联，现行地图填充色另行收编为 sky/vine 映射表）。
+- ✅ 旧类名 `burgundy/champagne/olive/graphite` 已全量迁移至 canonical Token（`src` 内 grep 计数 0，仅 config 注释提及旧名），`tailwind.config.mjs` 的 legacy 别名段已删除；映射规则见 git 提交 `feat(design-system)`（Round 05）：文字/边框→vine-dark、填充→vine-dark、chips→vine/10、champagne→sun、olive→vine-dark、graphite→ink。
+- ✅ R1 关闭：`AtlasMap.tsx` 硬编码旧酒红 `#722F37`×4、`#4A1F26`、`#A8883F` 等 11 处色值已收编（色块 vine 32%、边线 vine-dark、标签 ink 底/象牙字、酒庄点 sun 底墨边、底图 parchment），截图 regression-2026-12-15/atlas2-d.png 实证标签已由酒红变墨绿。
+- ⏳ 剩余债务（非类名）：R2 Radar 移动端表格横滚、R3 地图归因贴边裁切、R5 移动底部导航与首页摄影位——Round 06；SiteHeader/SiteFooter 拆分与新卡片组件（RegionCard 等）未建，按页批在 Round 05 后续/06 推进；CJK 子集字体决策未定（§2）。

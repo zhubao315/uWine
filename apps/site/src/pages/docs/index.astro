@@ -3,40 +3,40 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout title="开发者文档" description="架构、Schema、数据来源规范、管线命令与贡献指南的入口索引。">
-  <h1 class="font-display text-3xl font-bold text-graphite">Docs <span class="text-lg font-sans font-normal text-graphite/60">开发者文档</span></h1>
-  <p class="mt-3 max-w-3xl text-graphite/80">
+  <h1 class="font-display text-3xl font-bold text-ink">Docs <span class="text-lg font-sans font-normal text-ink/60">开发者文档</span></h1>
+  <p class="mt-3 max-w-3xl text-ink/80">
     本页是仓库文档的索引。完整规范以仓库内的 Markdown 与 JSON Schema 为准（`docs/`、`schemas/`），站点页面为其公开呈现。
   </p>
 
   <div class="mt-8 grid gap-4 md:grid-cols-2">
-    <article class="rounded-lg border border-champagne/70 bg-white/70 p-6 text-sm">
-      <h2 class="font-display text-lg font-bold text-burgundy">产品与架构</h2>
-      <ul class="mt-2 list-disc space-y-1 pl-5 text-graphite/85">
+    <article class="rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
+      <h2 class="font-display text-lg font-bold text-vine-dark">产品与架构</h2>
+      <ul class="mt-2 list-disc space-y-1 pl-5 text-ink/85">
         <li><code class="font-mono">docs/product/PRD.md</code> — 定位、四层架构、指标与商业化顺序</li>
         <li><code class="font-mono">docs/architecture/overview.md</code> — 模块图、技术选型与发布链路</li>
         <li><code class="font-mono">ROADMAP.md</code> — 90 天路线、验收目标与商标预审</li>
       </ul>
     </article>
-    <article class="rounded-lg border border-champagne/70 bg-white/70 p-6 text-sm">
-      <h2 class="font-display text-lg font-bold text-burgundy">数据与信号</h2>
-      <ul class="mt-2 list-disc space-y-1 pl-5 text-graphite/85">
+    <article class="rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
+      <h2 class="font-display text-lg font-bold text-vine-dark">数据与信号</h2>
+      <ul class="mt-2 list-disc space-y-1 pl-5 text-ink/85">
         <li><code class="font-mono">schemas/</code> — 实体、Source、Evidence、Signal、PriceObservation 契约</li>
         <li><code class="font-mono">data/sources/registry.yaml</code> — 来源登记（权威级与授权）</li>
         <li><code class="font-mono">docs/radar/signals.md</code> — S1–S4 分级、价格口径与核验清单</li>
         <li><code class="font-mono">docs/data-governance/</code> — 来源与版权治理</li>
       </ul>
     </article>
-    <article class="rounded-lg border border-champagne/70 bg-white/70 p-6 text-sm">
-      <h2 class="font-display text-lg font-bold text-burgundy">方法论</h2>
-      <ul class="mt-2 list-disc space-y-1 pl-5 text-graphite/85">
+    <article class="rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
+      <h2 class="font-display text-lg font-bold text-vine-dark">方法论</h2>
+      <ul class="mt-2 list-disc space-y-1 pl-5 text-ink/85">
         <li><code class="font-mono">docs/methodology/12-variables.md</code> — 概念宪法与术语锁</li>
         <li><code class="font-mono">data/curated/variables.json</code> — 12 变量结构化数据（逐条溯源）</li>
         <li><code class="font-mono">integrations/ulife/</code> — 私有知识导出契约（不含 vault 原文）</li>
       </ul>
     </article>
-    <article class="rounded-lg border border-champagne/70 bg-white/70 p-6 text-sm">
-      <h2 class="font-display text-lg font-bold text-burgundy">开发命令</h2>
-      <pre class="mt-2 overflow-x-auto rounded bg-graphite p-3 font-mono text-xs text-ivory">python3 -m pipelines.cli validate
+    <article class="rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
+      <h2 class="font-display text-lg font-bold text-vine-dark">开发命令</h2>
+      <pre class="mt-2 overflow-x-auto rounded bg-ink p-3 font-mono text-xs text-ivory">python3 -m pipelines.cli validate
 python3 -m pipelines.cli run --dry-run
 python3 -m pipelines.cli report --dry-run
 python3 -m unittest discover -s tests -v
@@ -47,7 +47,7 @@ npm run build  # SITE_BASE=/&lt;repo&gt; npm run build（Pages 项目站点）</
     </article>
   </div>
 
-  <p class="mt-6 text-sm text-graphite/70">
+  <p class="mt-6 text-sm text-ink/70">
     数据变更须过校验与测试后经 PR 合并；样例保持 <code class="font-mono">*_example</code> 与待核验状态；
     自动化只产生候选，不直发首页。详见 <code class="font-mono">CONTRIBUTING.md</code> 与 <code class="font-mono">docs/development/setup.md</code>。
   </p>

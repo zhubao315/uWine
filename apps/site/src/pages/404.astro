@@ -6,14 +6,14 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 
 <BaseLayout title="页面未找到" description="该页面不存在。返回首页或查看 Wine Radar、12 变量框架。">
   <section class="rounded-lg bg-parchment p-10 text-center">
-    <p class="font-display text-6xl font-bold text-burgundy">404</p>
-    <h1 class="mt-3 font-display text-2xl font-bold text-graphite">这一杯还没找到</h1>
-    <p class="mx-auto mt-2 max-w-md text-graphite/75">
+    <p class="font-display text-6xl font-bold text-vine-dark">404</p>
+    <h1 class="mt-3 font-display text-2xl font-bold text-ink">这一杯还没找到</h1>
+    <p class="mx-auto mt-2 max-w-md text-ink/75">
       页面可能已被移动或尚未开放。v0.0.1 已开放：首页、Radar、Atlas、Knowledge、12 变量框架、Business、Docs、About。
     </p>
     <div class="mt-6 flex flex-wrap justify-center gap-3">
-      <a href={`${base}`} class="rounded bg-burgundy px-5 py-2.5 font-semibold text-ivory hover:bg-burgundy-light">返回首页</a>
-      <a href={`${base}radar/`} class="rounded border border-burgundy px-5 py-2.5 font-semibold text-burgundy hover:bg-burgundy hover:text-ivory">查看 Radar</a>
+      <a href={`${base}`} class="rounded bg-vine-dark px-5 py-2.5 font-semibold text-ivory hover:bg-ink">返回首页</a>
+      <a href={`${base}radar/`} class="rounded border border-vine-dark px-5 py-2.5 font-semibold text-vine-dark hover:bg-vine-dark hover:text-ivory">查看 Radar</a>
     </div>
   </section>
 </BaseLayout>
