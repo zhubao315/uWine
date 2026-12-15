@@ -1,14 +1,6751 @@
 {
-  "description": "Atlas sample regions (country level). Names and approximate centroids are common geographic facts; all detailed attributes are intentionally absent pending source verification. verification_status=pending for every entry.",
+  "description": "uWine Atlas regions. Coordinates collected from Wikipedia/Wikidata (scripts/collect_wikidata.py + collect_fallback.py, raw evidence in data/raw/), see centroid_source per entity. Polygons are SCHEMATIC extents generated around centroids (scripts/add_schematic_polygons.py) - NOT official boundaries. Profiles are original summaries written for uWine; classification/statistics carry source-time qualifiers per 《04-统一口径表》. verification_status=pending until checked against each appellation authority.",
   "entities": [
-    {"entity_type": "country", "id": "country-france", "name": {"zh": "法国", "en": "France", "aliases": []}, "parent_ids": [], "related_ids": [], "attributes": {"centroid": [2.2, 46.8]}, "verification_status": "pending", "source_ids": ["src-synthetic-sample"], "license_status": "pending", "updated_at": "2026-12-15T00:00:00Z", "notes": "样板条目：仅含国名与近似质心；产区、法规与统计须溯源后补充。"},
-    {"entity_type": "country", "id": "country-italy", "name": {"zh": "意大利", "en": "Italy", "aliases": []}, "parent_ids": [], "related_ids": [], "attributes": {"centroid": [12.5, 42.8]}, "verification_status": "pending", "source_ids": ["src-synthetic-sample"], "license_status": "pending", "updated_at": "2026-12-15T00:00:00Z", "notes": "样板条目：仅含国名与近似质心；DOCG/DOC/IGT 数量须按口径表标‘来源时点数据（待核）’。"},
-    {"entity_type": "country", "id": "country-spain", "name": {"zh": "西班牙", "en": "Spain", "aliases": []}, "parent_ids": [], "related_ids": [], "attributes": {"centroid": [-3.6, 40.2]}, "verification_status": "pending", "source_ids": ["src-synthetic-sample"], "license_status": "pending", "updated_at": "2026-12-15T00:00:00Z", "notes": "样板条目：里奥哈子产区口径见《04-统一口径表.md》译名锁。"},
-    {"entity_type": "country", "id": "country-germany", "name": {"zh": "德国", "en": "Germany", "aliases": []}, "parent_ids": [], "related_ids": [], "attributes": {"centroid": [10.4, 51.1]}, "verification_status": "pending", "source_ids": ["src-synthetic-sample"], "license_status": "pending", "updated_at": "2026-12-15T00:00:00Z", "notes": "样板条目：仅含国名与近似质心。"},
-    {"entity_type": "country", "id": "country-us", "name": {"zh": "美国", "en": "United States", "aliases": []}, "parent_ids": [], "related_ids": [], "attributes": {"centroid": [-98.6, 39.8]}, "verification_status": "pending", "source_ids": ["src-synthetic-sample"], "license_status": "pending", "updated_at": "2026-12-15T00:00:00Z", "notes": "样板条目：仅含国名与近似质心。"},
-    {"entity_type": "country", "id": "country-australia", "name": {"zh": "澳大利亚", "en": "Australia", "aliases": []}, "parent_ids": [], "related_ids": [], "attributes": {"centroid": [133.8, -25.3]}, "verification_status": "pending", "source_ids": ["src-synthetic-sample"], "license_status": "pending", "updated_at": "2026-12-15T00:00:00Z", "notes": "样板条目：西拉/设拉子译名规则见口径表（澳洲语境写‘设拉子’）。"},
-    {"entity_type": "country", "id": "country-chile", "name": {"zh": "智利", "en": "Chile", "aliases": []}, "parent_ids": [], "related_ids": [], "attributes": {"centroid": [-71.5, -35.7]}, "verification_status": "pending", "source_ids": ["src-synthetic-sample"], "license_status": "pending", "updated_at": "2026-12-15T00:00:00Z", "notes": "样板条目：智利降雨/海拔数字须标‘来源报告口径，待核’。"},
-    {"entity_type": "country", "id": "country-china", "name": {"zh": "中国", "en": "China", "aliases": []}, "parent_ids": [], "related_ids": [], "attributes": {"centroid": [104.2, 35.9]}, "verification_status": "pending", "source_ids": ["src-synthetic-sample"], "license_status": "pending", "updated_at": "2026-12-15T00:00:00Z", "notes": "样板条目：中国产区数字须标‘来源报告，待核’，不写‘官方认证/唯一’。"},
-    {"entity_type": "region", "id": "region-ningxia-helan", "name": {"zh": "贺兰山东麓（宁夏）", "en": "Helan Mountain East Foothills (Ningxia)", "aliases": ["宁夏", "贺兰山东麓"]}, "parent_ids": ["country-china"], "related_ids": [], "attributes": {"centroid": [106.1, 38.3]}, "verification_status": "pending", "source_ids": ["src-synthetic-sample"], "license_status": "pending", "updated_at": "2026-12-15T00:00:00Z", "notes": "首发样板产区（V2.0 策略）：仅含名称与近似质心；酒庄档案与年份研究须逐项溯源，详见 docs/radar/ 。"}
+    {
+      "entity_type": "country",
+      "id": "country-france",
+      "name": {
+        "zh": "法国",
+        "en": "France",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          2.2,
+          46.8
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "国家级条目，仅作上级容器。"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-italy",
+      "name": {
+        "zh": "意大利",
+        "en": "Italy",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          12.5,
+          42.8
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "DOCG/DOC/IGT 数量为来源时点数据（待核），不写永久数字（口径表）。"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-spain",
+      "name": {
+        "zh": "西班牙",
+        "en": "Spain",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -3.6,
+          40.2
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-portugal",
+      "name": {
+        "zh": "葡萄牙",
+        "en": "Portugal",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -8.5,
+          39.6
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-germany",
+      "name": {
+        "zh": "德国",
+        "en": "Germany",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          10.4,
+          51.1
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-austria",
+      "name": {
+        "zh": "奥地利",
+        "en": "Austria",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          14.1,
+          47.6
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-us",
+      "name": {
+        "zh": "美国",
+        "en": "United States",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -98.6,
+          39.8
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-australia",
+      "name": {
+        "zh": "澳大利亚",
+        "en": "Australia",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          133.8,
+          -25.3
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "澳洲语境西拉写‘设拉子’（口径表）。"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-newzealand",
+      "name": {
+        "zh": "新西兰",
+        "en": "New Zealand",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          172.8,
+          -41.8
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-chile",
+      "name": {
+        "zh": "智利",
+        "en": "Chile",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -71.5,
+          -35.7
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "智利海拔/降雨等数字须标‘来源报告口径，待核’（口径表）。"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-argentina",
+      "name": {
+        "zh": "阿根廷",
+        "en": "Argentina",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -64.5,
+          -35.4
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-southafrica",
+      "name": {
+        "zh": "南非",
+        "en": "South Africa",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          25.0,
+          -29.0
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-greece",
+      "name": {
+        "zh": "希腊",
+        "en": "Greece",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          22.0,
+          39.0
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-china",
+      "name": {
+        "zh": "中国",
+        "en": "China",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          104.2,
+          35.9
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "中国产区数据须标‘来源报告，待核’，不写‘官方认证/唯一’（口径表）。"
+    },
+    {
+      "entity_type": "country",
+      "id": "country-japan",
+      "name": {
+        "zh": "日本",
+        "en": "Japan",
+        "aliases": []
+      },
+      "parent_ids": [],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          138.2,
+          36.2
+        ],
+        "centroid_source": "manual-approx"
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-bordeaux",
+      "name": {
+        "zh": "波尔多",
+        "en": "Bordeaux",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [
+        "appellation-medoc"
+      ],
+      "attributes": {
+        "centroid": [
+          -0.58,
+          44.84
+        ],
+        "centroid_source": "wikidata:place-article",
+        "qid": "Q168461",
+        "size_class": "L",
+        "terroir": {
+          "climate": "海洋性温和，受大西洋与吉伦特河口调节，左右岸气候有别",
+          "soil": "左岸砾石台地，右岸黏土石灰石",
+          "terrain": "吉伦特河与多尔多涅河冲积平原，低缓起伏",
+          "human": "1855 分级等历史分级体系；混酿传统以赤霞珠、梅洛为主"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          }
+        ],
+        "styles": [
+          "左岸以赤霞珠骨架见长",
+          "右岸以梅洛丰满见长"
+        ],
+        "classification": {
+          "summary": "AOC 体系与历史分级并存",
+          "qualifier": "分级细节待产区组织核验"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              -4.0549,
+              44.9202
+            ],
+            [
+              -2.4664,
+              44.3799
+            ],
+            [
+              -1.7587,
+              43.8255
+            ],
+            [
+              -0.2136,
+              43.5936
+            ],
+            [
+              0.933,
+              44.0539
+            ],
+            [
+              2.9725,
+              44.3167
+            ],
+            [
+              2.8362,
+              45.1807
+            ],
+            [
+              1.5386,
+              45.7972
+            ],
+            [
+              -0.1257,
+              46.0013
+            ],
+            [
+              -1.8727,
+              46.113
+            ],
+            [
+              -2.3492,
+              45.3651
+            ],
+            [
+              -4.0549,
+              44.9202
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "坐标为波尔多城地点条目近似中心，非产区官方范围。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-medoc",
+      "name": {
+        "zh": "梅多克（波尔多左岸）",
+        "en": "Médoc",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-bordeaux"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -0.8,
+          45.1
+        ],
+        "centroid_source": "manual-approx",
+        "size_class": "M",
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              0.2522,
+              45.2349
+            ],
+            [
+              0.1698,
+              45.5137
+            ],
+            [
+              -0.4934,
+              45.5188
+            ],
+            [
+              -1.2784,
+              45.8608
+            ],
+            [
+              -1.9957,
+              45.477
+            ],
+            [
+              -1.9821,
+              45.0938
+            ],
+            [
+              -2.4591,
+              44.6699
+            ],
+            [
+              -1.759,
+              44.431
+            ],
+            [
+              -0.8501,
+              44.4944
+            ],
+            [
+              0.0536,
+              44.5559
+            ],
+            [
+              0.3441,
+              44.9496
+            ],
+            [
+              0.2522,
+              45.2349
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-burgundy",
+      "name": {
+        "zh": "勃艮第",
+        "en": "Burgundy",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.8644,
+          47.0581
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q1016093",
+        "size_class": "M",
+        "terroir": {
+          "climate": "大陆性，霜冻风险显著，采收年份波动大",
+          "soil": "石灰岩与黏土斑块状分布，金丘以石灰岩著称",
+          "terrain": "索恩河西岸陡坡带（金丘）是核心葡萄园带",
+          "human": "克洛园（climat）精细切分与地块级分级传统"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "红以黑皮诺细腻见长",
+          "白以霞多丽矿物感见长（矿物感=酸度+还原味+质地）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              3.8075,
+              47.6883
+            ],
+            [
+              3.4876,
+              47.4059
+            ],
+            [
+              3.7491,
+              46.9078
+            ],
+            [
+              4.5327,
+              46.6251
+            ],
+            [
+              5.0512,
+              46.5639
+            ],
+            [
+              6.0994,
+              46.0168
+            ],
+            [
+              5.982,
+              46.5948
+            ],
+            [
+              6.0413,
+              46.9621
+            ],
+            [
+              5.4685,
+              47.3481
+            ],
+            [
+              4.9415,
+              47.8995
+            ],
+            [
+              4.092,
+              48.0495
+            ],
+            [
+              3.8075,
+              47.6883
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-rhone",
+      "name": {
+        "zh": "罗讷河谷",
+        "en": "Rhône Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.835,
+          45.7675
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "L",
+        "terroir": {
+          "climate": "南北差异：北罗讷大陆性，南罗讷地中海性、多风",
+          "soil": "北岸花岗岩片麻岩，南岸冲积砾石与 limestone",
+          "terrain": "罗讷河峡谷纵贯，北窄南宽",
+          "human": "南北风格分化：北单酿西拉，南以歌海娜混酿为骨"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "歌海娜",
+            "en": "Grenache"
+          }
+        ],
+        "styles": [
+          "北罗讷西拉的胡椒与烟熏感",
+          "南罗讷的丰满与香料感"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              7.1274,
+              46.5065
+            ],
+            [
+              6.5805,
+              47.0132
+            ],
+            [
+              5.161,
+              46.767
+            ],
+            [
+              3.9757,
+              46.5226
+            ],
+            [
+              2.4715,
+              46.0453
+            ],
+            [
+              2.1956,
+              45.2765
+            ],
+            [
+              2.0865,
+              44.4412
+            ],
+            [
+              3.8648,
+              44.6335
+            ],
+            [
+              5.1451,
+              44.6716
+            ],
+            [
+              6.5701,
+              45.1354
+            ],
+            [
+              6.96,
+              45.87
+            ],
+            [
+              7.1274,
+              46.5065
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-loire",
+      "name": {
+        "zh": "卢瓦尔河谷",
+        "en": "Loire Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -1.5528,
+          47.2181
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "L",
+        "terroir": {
+          "climate": "从海洋性（下游）到大陆性（上游），风格跨度大",
+          "soil": "下游砂质与燧石，中游凝灰岩，上游花岗岩火山土",
+          "terrain": "卢瓦尔河长距离蜿蜒，支流众多",
+          "human": "白葡萄酒与桃红、起泡传统并存，品类谱系宽"
+        },
+        "grapes": [
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "白诗南",
+            "en": "Chenin Blanc"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          }
+        ],
+        "styles": [
+          "长相思的青草与柑橘香",
+          "白诗南的蜂蜜与梨香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              0.1009,
+              49.4391
+            ],
+            [
+              -1.334,
+              48.6374
+            ],
+            [
+              -2.6059,
+              48.7141
+            ],
+            [
+              -2.7363,
+              47.4065
+            ],
+            [
+              -3.3799,
+              46.5357
+            ],
+            [
+              -2.7087,
+              46.1647
+            ],
+            [
+              -2.4168,
+              45.2934
+            ],
+            [
+              -1.22,
+              45.5108
+            ],
+            [
+              -0.1849,
+              46.4256
+            ],
+            [
+              0.3622,
+              47.4661
+            ],
+            [
+              -0.3246,
+              47.9779
+            ],
+            [
+              0.1009,
+              49.4391
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-champagne",
+      "name": {
+        "zh": "香槟",
+        "en": "Champagne",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.0347,
+          49.2628
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "北部凉爽边缘气候，酸度保持是核心命题",
+          "soil": "白垩土为标志，保水且排水佳",
+          "terrain": "马恩河与塞纳河支流环绕的缓坡地",
+          "human": "瓶中二次发酵与陈年传统；法定品种与年份规则以产区组织为准（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "莫尼耶皮诺",
+            "en": "Pinot Meunier"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "气泡细腻、酸度骨架清晰"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              3.286,
+              49.8993
+            ],
+            [
+              2.4662,
+              49.8935
+            ],
+            [
+              3.3467,
+              49.2636
+            ],
+            [
+              3.4293,
+              48.7723
+            ],
+            [
+              4.1193,
+              48.2573
+            ],
+            [
+              4.7991,
+              48.3103
+            ],
+            [
+              5.0221,
+              48.6699
+            ],
+            [
+              5.0533,
+              49.0453
+            ],
+            [
+              4.9535,
+              49.5282
+            ],
+            [
+              4.3599,
+              50.0623
+            ],
+            [
+              3.6914,
+              50.0114
+            ],
+            [
+              3.286,
+              49.8993
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-alsace",
+      "name": {
+        "zh": "阿尔萨斯",
+        "en": "Alsace",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          7.7458,
+          48.5833
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "孚日山挡雨，干燥少雨利于贵腐与迟采",
+          "soil": "花岗岩、石灰岩、砂岩多土共存于窄带",
+          "terrain": "孚日山东麓狭长坡地",
+          "human": "以品种名标注酒款的传统；迟采与贵腐等级有法规（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          },
+          {
+            "zh": "琼瑶浆",
+            "en": "Gewürztraminer"
+          },
+          {
+            "zh": "灰皮诺",
+            "en": "Pinot Gris"
+          }
+        ],
+        "styles": [
+          "雷司令的青柠与矿感",
+          "琼瑶浆的荔枝香料感"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              7.0728,
+              49.8853
+            ],
+            [
+              6.874,
+              49.2773
+            ],
+            [
+              6.5906,
+              48.8426
+            ],
+            [
+              7.0844,
+              48.3044
+            ],
+            [
+              7.4797,
+              47.9481
+            ],
+            [
+              7.972,
+              47.6391
+            ],
+            [
+              8.4316,
+              47.7563
+            ],
+            [
+              8.764,
+              48.0802
+            ],
+            [
+              8.4629,
+              48.6268
+            ],
+            [
+              8.2501,
+              49.0872
+            ],
+            [
+              7.7789,
+              49.2205
+            ],
+            [
+              7.0728,
+              49.8853
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-languedoc",
+      "name": {
+        "zh": "朗格多克-鲁西荣",
+        "en": "Languedoc-Roussillon",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          3.8772,
+          43.6119
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "L",
+        "terroir": {
+          "climate": "地中海炎热干燥，灌溉与产量管理是变量",
+          "soil": "片岩、石灰岩、砾石与盐碱近海土",
+          "terrain": "沿海平原至山前丘陵的宽阔过渡带",
+          "human": "新派酒庄以单酿与混酿并行探索风格，法规相对灵活"
+        },
+        "grapes": [
+          {
+            "zh": "歌海娜",
+            "en": "Grenache"
+          },
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "慕合怀特",
+            "en": "Mourvèdre"
+          }
+        ],
+        "styles": [
+          "成熟丰满、香料感突出"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              2.5001,
+              45.0618
+            ],
+            [
+              1.9481,
+              44.5768
+            ],
+            [
+              1.5311,
+              43.7041
+            ],
+            [
+              3.1233,
+              43.0024
+            ],
+            [
+              3.8837,
+              41.7574
+            ],
+            [
+              4.7092,
+              42.2988
+            ],
+            [
+              6.0638,
+              41.9944
+            ],
+            [
+              5.2192,
+              43.2366
+            ],
+            [
+              5.9585,
+              44.1866
+            ],
+            [
+              4.3643,
+              44.706
+            ],
+            [
+              3.3641,
+              45.1399
+            ],
+            [
+              2.5001,
+              45.0618
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-provence",
+      "name": {
+        "zh": "普罗旺斯",
+        "en": "Provence",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          5.37,
+          43.2964
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "地中海炎热，密斯脱拉风带来凉爽与干燥",
+          "soil": "石灰岩、片岩与红土混杂",
+          "terrain": "滨海丘陵与内陆山地相间",
+          "human": "淡色桃红是标志品类，酿造强调冷浸与清爽收尾"
+        },
+        "grapes": [
+          {
+            "zh": "歌海娜",
+            "en": "Grenache"
+          },
+          {
+            "zh": "神索",
+            "en": "Cinsault"
+          },
+          {
+            "zh": "罗勒",
+            "en": "Rolle (Vermentino)"
+          }
+        ],
+        "styles": [
+          "浅色桃红、红果与草本香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              4.0401,
+              43.8618
+            ],
+            [
+              4.3541,
+              43.4194
+            ],
+            [
+              4.2995,
+              42.9802
+            ],
+            [
+              5.1745,
+              42.8206
+            ],
+            [
+              5.906,
+              42.4727
+            ],
+            [
+              6.1514,
+              42.8165
+            ],
+            [
+              7.0121,
+              42.8515
+            ],
+            [
+              6.7269,
+              43.3668
+            ],
+            [
+              6.1894,
+              43.9155
+            ],
+            [
+              5.2493,
+              43.9792
+            ],
+            [
+              4.5989,
+              43.9929
+            ],
+            [
+              4.0401,
+              43.8618
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-jura",
+      "name": {
+        "zh": "汝拉",
+        "en": "Jura",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          5.9134,
+          46.8715
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q1713793",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性凉爽，昼夜温差利于酸度",
+          "soil": "石灰岩与黏土，蓝土（marne）见长",
+          "terrain": "汝拉山前坡地，规模小而带状",
+          "human": "氧化陈年黄酒（vin jaune）与花酒传统，木塞封存时间长"
+        },
+        "grapes": [
+          {
+            "zh": "萨瓦涅",
+            "en": "Savagnin"
+          },
+          {
+            "zh": "普尔萨",
+            "en": "Poulsard"
+          }
+        ],
+        "styles": [
+          "坚果氧化香与咸鲜收尾"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              4.9257,
+              46.9021
+            ],
+            [
+              5.2988,
+              46.7329
+            ],
+            [
+              5.587,
+              46.6076
+            ],
+            [
+              5.9675,
+              46.6819
+            ],
+            [
+              6.3392,
+              46.6524
+            ],
+            [
+              6.7165,
+              46.7502
+            ],
+            [
+              6.6984,
+              46.94
+            ],
+            [
+              6.4127,
+              47.0829
+            ],
+            [
+              6.0696,
+              47.2384
+            ],
+            [
+              5.5808,
+              47.1959
+            ],
+            [
+              5.1596,
+              47.0949
+            ],
+            [
+              4.9257,
+              46.9021
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-beaujolais",
+      "name": {
+        "zh": "博若莱",
+        "en": "Beaujolais",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-france"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.7167,
+          45.9833
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "温暖大陆性，成熟易但需控产护酸",
+          "soil": "花岗岩与金石（ pierres dorées ）南北分化",
+          "terrain": "索恩河西岸丘陵带",
+          "human": "新酒（primeur）与村庄级产区并存，教学价值在风格谱系"
+        },
+        "grapes": [
+          {
+            "zh": "佳美",
+            "en": "Gamay"
+          }
+        ],
+        "styles": [
+          "红果清新、单宁柔顺（佳美典型）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              3.0259,
+              46.5413
+            ],
+            [
+              2.9795,
+              46.0795
+            ],
+            [
+              3.8015,
+              45.6596
+            ],
+            [
+              4.465,
+              45.1437
+            ],
+            [
+              5.3183,
+              45.2659
+            ],
+            [
+              6.334,
+              45.1883
+            ],
+            [
+              6.579,
+              45.6236
+            ],
+            [
+              5.8882,
+              46.1117
+            ],
+            [
+              5.3462,
+              46.5227
+            ],
+            [
+              4.4909,
+              46.7082
+            ],
+            [
+              3.8171,
+              46.6363
+            ],
+            [
+              3.0259,
+              46.5413
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-tuscany",
+      "name": {
+        "zh": "托斯卡纳",
+        "en": "Tuscany",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-italy"
+      ],
+      "related_ids": [
+        "appellation-chianti-classico"
+      ],
+      "attributes": {
+        "centroid": [
+          11.2542,
+          43.7714
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q30889522",
+        "size_class": "L",
+        "terroir": {
+          "climate": "地中海至大陆过渡，内陆昼夜温差明显",
+          "soil": "galestro 片岩与石灰黏土并存，子产区差异大",
+          "terrain": "亚平宁山前丘陵与阿诺河谷地",
+          "human": "桑娇维塞为骨的混酿传统，DOCG/DOC/IGT 体系（数量待核）"
+        },
+        "grapes": [
+          {
+            "zh": "桑娇维塞",
+            "en": "Sangiovese"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "styles": [
+          "酸度骨架与红樱桃香（桑娇维塞）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              12.6938,
+              44.8237
+            ],
+            [
+              11.9298,
+              44.8773
+            ],
+            [
+              10.9735,
+              45.2651
+            ],
+            [
+              10.2795,
+              44.1946
+            ],
+            [
+              8.6723,
+              43.4097
+            ],
+            [
+              8.5056,
+              42.3569
+            ],
+            [
+              10.0443,
+              42.5135
+            ],
+            [
+              11.0167,
+              42.8262
+            ],
+            [
+              11.8497,
+              43.0754
+            ],
+            [
+              12.7169,
+              43.6411
+            ],
+            [
+              13.3006,
+              44.4448
+            ],
+            [
+              12.6938,
+              44.8237
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "子产区译名用托斯卡纳、基安蒂经典、蒙塔奇诺、保格利（口径表）。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-chianti-classico",
+      "name": {
+        "zh": "基安蒂经典",
+        "en": "Chianti Classico",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-tuscany"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          11.35,
+          43.45
+        ],
+        "centroid_source": "manual-approx",
+        "size_class": "M",
+        "grapes": [
+          {
+            "zh": "桑娇维塞",
+            "en": "Sangiovese"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              13.2184,
+              43.627
+            ],
+            [
+              12.1386,
+              43.7581
+            ],
+            [
+              11.9882,
+              44.2466
+            ],
+            [
+              11.1378,
+              43.8499
+            ],
+            [
+              10.0047,
+              43.9462
+            ],
+            [
+              10.4521,
+              43.4777
+            ],
+            [
+              10.502,
+              43.2582
+            ],
+            [
+              10.4988,
+              42.8974
+            ],
+            [
+              11.2395,
+              42.712
+            ],
+            [
+              12.1234,
+              42.8896
+            ],
+            [
+              12.6194,
+              43.2302
+            ],
+            [
+              13.2184,
+              43.627
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-piedmont",
+      "name": {
+        "zh": "皮埃蒙特",
+        "en": "Piedmont",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-italy"
+      ],
+      "related_ids": [
+        "appellation-barolo"
+      ],
+      "attributes": {
+        "centroid": [
+          7.6761,
+          45.0792
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "大陆性，阿尔卑斯与亚平宁围合，雾气与昼夜温差",
+          "soil": "石灰黏土与砂土交错，朗格产区以钙质土著称",
+          "terrain": "塔纳罗河谷与朗格丘陵",
+          "human": "内比奥罗单酿陈年传统，产区众多小而精"
+        },
+        "grapes": [
+          {
+            "zh": "内比奥罗",
+            "en": "Nebbiolo"
+          },
+          {
+            "zh": "巴贝拉",
+            "en": "Barbera"
+          },
+          {
+            "zh": "多姿桃",
+            "en": "Dolcetto"
+          }
+        ],
+        "styles": [
+          "内比奥罗的玫瑰与紧致单宁"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              7.5536,
+              45.7796
+            ],
+            [
+              7.1512,
+              45.7796
+            ],
+            [
+              6.7528,
+              45.4645
+            ],
+            [
+              7.1416,
+              44.9367
+            ],
+            [
+              7.0668,
+              44.2467
+            ],
+            [
+              7.5832,
+              43.7527
+            ],
+            [
+              8.1835,
+              43.9007
+            ],
+            [
+              8.671,
+              44.2825
+            ],
+            [
+              8.7101,
+              44.9947
+            ],
+            [
+              8.4807,
+              45.6407
+            ],
+            [
+              8.0297,
+              46.0951
+            ],
+            [
+              7.5536,
+              45.7796
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "产区译名用皮埃蒙特（口径表）。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-barolo",
+      "name": {
+        "zh": "巴罗洛",
+        "en": "Barolo",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-piedmont"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          7.94,
+          44.61
+        ],
+        "centroid_source": "manual-approx",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "内比奥罗",
+            "en": "Nebbiolo"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              7.8339,
+              44.9846
+            ],
+            [
+              7.562,
+              45.0365
+            ],
+            [
+              7.3805,
+              44.8062
+            ],
+            [
+              7.5675,
+              44.4861
+            ],
+            [
+              7.7176,
+              44.2363
+            ],
+            [
+              7.9568,
+              44.1631
+            ],
+            [
+              8.2424,
+              44.0571
+            ],
+            [
+              8.3416,
+              44.3317
+            ],
+            [
+              8.4932,
+              44.5946
+            ],
+            [
+              8.1955,
+              44.8194
+            ],
+            [
+              8.0473,
+              45.0688
+            ],
+            [
+              7.8339,
+              44.9846
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-veneto",
+      "name": {
+        "zh": "威尼托",
+        "en": "Veneto",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-italy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          10.9928,
+          45.4386
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "从加尔达湖畔到亚得里亚海沿岸，温差大",
+          "soil": "火山土、砾石与冲积土并存",
+          "terrain": "湖畔、丘陵与平原三段式",
+          "human": "阿玛罗尼风干法与普罗塞克起泡并存，品类跨度大"
+        },
+        "grapes": [
+          {
+            "zh": "科维娜",
+            "en": "Corvina"
+          },
+          {
+            "zh": "加尔加内加",
+            "en": "Garganega"
+          },
+          {
+            "zh": "普罗塞克葡萄（格拉雷）",
+            "en": "Glera (Prosecco)"
+          }
+        ],
+        "styles": [
+          "风干浓缩的阿玛罗尼风格"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              12.2432,
+              46.058
+            ],
+            [
+              11.9599,
+              46.4473
+            ],
+            [
+              11.0273,
+              46.017
+            ],
+            [
+              10.4304,
+              45.7834
+            ],
+            [
+              9.8852,
+              45.427
+            ],
+            [
+              9.2462,
+              44.858
+            ],
+            [
+              10.2077,
+              44.886
+            ],
+            [
+              10.7096,
+              44.9046
+            ],
+            [
+              11.3653,
+              44.7779
+            ],
+            [
+              11.7748,
+              45.2692
+            ],
+            [
+              12.6612,
+              45.7386
+            ],
+            [
+              12.2432,
+              46.058
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-sicily",
+      "name": {
+        "zh": "西西里",
+        "en": "Sicily",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-italy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          13.3517,
+          38.1111
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "地中海炎热，埃特纳火山斜坡另成微气候",
+          "soil": "火山灰土与石灰土并存",
+          "terrain": "海岛山地与火山锥体",
+          "human": "本土品种与国际品种并行，火山型产区近年受关注"
+        },
+        "grapes": [
+          {
+            "zh": "埃特纳品种（内雷洛）",
+            "en": "Nerello Mascalese"
+          },
+          {
+            "zh": "卡塔拉托",
+            "en": "Catarratto"
+          }
+        ],
+        "styles": [
+          "火山土的咸鲜与紧致酸度（埃特纳红）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              12.9877,
+              38.9583
+            ],
+            [
+              12.6052,
+              38.823
+            ],
+            [
+              12.1923,
+              38.4242
+            ],
+            [
+              12.5506,
+              37.7124
+            ],
+            [
+              13.102,
+              37.4117
+            ],
+            [
+              13.5011,
+              37.3523
+            ],
+            [
+              14.0605,
+              37.0859
+            ],
+            [
+              14.286,
+              37.558
+            ],
+            [
+              14.0079,
+              38.1566
+            ],
+            [
+              14.0245,
+              38.9047
+            ],
+            [
+              13.3846,
+              38.7925
+            ],
+            [
+              12.9877,
+              38.9583
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-puglia",
+      "name": {
+        "zh": "普利亚",
+        "en": "Puglia",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-italy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          16.8667,
+          41.1253
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "炎热干燥，昼夜温差靠海风与高原调节",
+          "soil": "红土（terra rossa）与石灰岩",
+          "terrain": "半岛平原至内陆高原",
+          "human": "老藤普里米蒂沃与混酿传统，产量与浓度的平衡是变量"
+        },
+        "grapes": [
+          {
+            "zh": "普里米蒂沃",
+            "en": "Primitivo"
+          },
+          {
+            "zh": "黑曼罗",
+            "en": "Negroamaro"
+          }
+        ],
+        "styles": [
+          "成熟果香与温暖酒体"
+        ],
+        "classification": {
+          "summary": "普里米蒂沃与金粉黛同源说法标‘待核/二手’",
+          "qualifier": "口径表：提及同源时标待核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              16.9118,
+              42.0736
+            ],
+            [
+              16.3147,
+              42.3471
+            ],
+            [
+              16.318,
+              41.4681
+            ],
+            [
+              15.74,
+              40.9513
+            ],
+            [
+              16.1925,
+              40.437
+            ],
+            [
+              16.5047,
+              39.8341
+            ],
+            [
+              17.0983,
+              39.8547
+            ],
+            [
+              17.3744,
+              40.5207
+            ],
+            [
+              17.8082,
+              40.9261
+            ],
+            [
+              17.5655,
+              41.5017
+            ],
+            [
+              17.2125,
+              41.7419
+            ],
+            [
+              16.9118,
+              42.0736
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-friuli",
+      "name": {
+        "zh": "弗留利-威尼斯朱利亚",
+        "en": "Friuli-Venezia Giulia",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-italy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          13.807,
+          45.641
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q443118",
+        "size_class": "S",
+        "terroir": {
+          "climate": "亚得里亚海暖湿与阿尔卑斯冷空气交锋",
+          "soil": "奥波卡（ponka）沉积岩土为特色",
+          "terrain": "山麓至沿海的窄过渡带",
+          "human": "白葡萄酒传统强，橘酒（橙酒）工艺受关注"
+        },
+        "grapes": [
+          {
+            "zh": "弗留拉诺",
+            "en": "Friulano"
+          },
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          }
+        ],
+        "styles": [
+          "白花与杏果香、质地清爽"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              14.1067,
+              45.9558
+            ],
+            [
+              13.9698,
+              46.1418
+            ],
+            [
+              13.652,
+              45.9606
+            ],
+            [
+              13.275,
+              45.7765
+            ],
+            [
+              13.1682,
+              45.4608
+            ],
+            [
+              13.4782,
+              45.399
+            ],
+            [
+              13.4894,
+              45.1371
+            ],
+            [
+              13.8161,
+              45.131
+            ],
+            [
+              14.1904,
+              45.3506
+            ],
+            [
+              14.2165,
+              45.6608
+            ],
+            [
+              14.3187,
+              45.8962
+            ],
+            [
+              14.1067,
+              45.9558
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-rioja",
+      "name": {
+        "zh": "里奥哈",
+        "en": "Rioja",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-spain"
+      ],
+      "related_ids": [
+        "appellation-rioja-alavesa"
+      ],
+      "attributes": {
+        "centroid": [
+          -2.4456,
+          42.465
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "大陆性为主，大西洋影响自北向南渐弱",
+          "soil": "石灰黏土、铁土与冲积土三色带谐（子产区差异）",
+          "terrain": "埃布罗河上游河谷与山前台地",
+          "human": "丹魄为骨、橡木陈年分级（Crianza/Reserva/Gran Reserva 为法规最低年限，来源时点待核）"
+        },
+        "grapes": [
+          {
+            "zh": "丹魄",
+            "en": "Tempranillo"
+          },
+          {
+            "zh": "歌海娜",
+            "en": "Garnacha"
+          },
+          {
+            "zh": "维尤拉",
+            "en": "Viura"
+          }
+        ],
+        "styles": [
+          "陈年后的皮革与香料感"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -1.3989,
+              42.6584
+            ],
+            [
+              -1.2942,
+              43.0577
+            ],
+            [
+              -1.9693,
+              43.2708
+            ],
+            [
+              -2.7067,
+              42.8319
+            ],
+            [
+              -3.2395,
+              42.6817
+            ],
+            [
+              -3.48,
+              42.4091
+            ],
+            [
+              -3.8854,
+              41.9937
+            ],
+            [
+              -3.2238,
+              41.8178
+            ],
+            [
+              -2.4406,
+              41.9652
+            ],
+            [
+              -1.7654,
+              42.0684
+            ],
+            [
+              -1.6034,
+              42.391
+            ],
+            [
+              -1.3989,
+              42.6584
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "译名锁：里奥哈；子产区用里奥哈阿拉维萨/上里奥哈/东里奥哈（口径表）。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-rioja-alavesa",
+      "name": {
+        "zh": "里奥哈阿拉维萨",
+        "en": "Rioja Alavesa",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rioja"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -2.6,
+          42.6
+        ],
+        "centroid_source": "manual-approx",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "丹魄",
+            "en": "Tempranillo"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -2.1924,
+              42.6463
+            ],
+            [
+              -2.2572,
+              42.7435
+            ],
+            [
+              -2.3976,
+              42.8706
+            ],
+            [
+              -2.7577,
+              42.8815
+            ],
+            [
+              -2.9652,
+              42.7288
+            ],
+            [
+              -3.1606,
+              42.6079
+            ],
+            [
+              -3.3637,
+              42.4103
+            ],
+            [
+              -2.8859,
+              42.4027
+            ],
+            [
+              -2.6364,
+              42.2855
+            ],
+            [
+              -2.3493,
+              42.4242
+            ],
+            [
+              -1.9379,
+              42.4957
+            ],
+            [
+              -2.1924,
+              42.6463
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-ribera-del-duero",
+      "name": {
+        "zh": "杜罗河岸",
+        "en": "Ribera del Duero",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-spain"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -3.6833,
+          41.6833
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q2167338",
+        "size_class": "M",
+        "terroir": {
+          "climate": "高原大陆性，昼夜温差大，霜冻与高温并存",
+          "soil": "石灰、砂土与砾石，河谷分层明显",
+          "terrain": "杜罗河中游高原河谷，海拔整体偏高",
+          "human": "丹魄单酿为主的浓缩风格探索，橡木使用强度两极"
+        },
+        "grapes": [
+          {
+            "zh": "丹魄",
+            "en": "Tempranillo"
+          }
+        ],
+        "styles": [
+          "黑色水果与紧致单宁"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -2.5473,
+              42.2064
+            ],
+            [
+              -3.062,
+              42.2881
+            ],
+            [
+              -3.6129,
+              42.1865
+            ],
+            [
+              -4.2471,
+              42.1001
+            ],
+            [
+              -4.5652,
+              41.7145
+            ],
+            [
+              -4.5155,
+              41.4349
+            ],
+            [
+              -5.0411,
+              40.7853
+            ],
+            [
+              -4.1115,
+              40.9643
+            ],
+            [
+              -3.4196,
+              41.0777
+            ],
+            [
+              -2.7985,
+              41.4333
+            ],
+            [
+              -2.7328,
+              41.8188
+            ],
+            [
+              -2.5473,
+              42.2064
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-priorat",
+      "name": {
+        "zh": "普里奥拉特",
+        "en": "Priorat",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-spain"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          0.8167,
+          41.1333
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q15377",
+        "size_class": "S",
+        "terroir": {
+          "climate": "地中海山地炎热，昼夜温差靠海拔调节",
+          "soil": "片岩（llicorella）为标志，排水极佳",
+          "terrain": "蒙桑特山环抱的陡坡梯田带",
+          "human": "小农复兴运动后以老藤低产著称，产量极低"
+        },
+        "grapes": [
+          {
+            "zh": "歌海娜",
+            "en": "Garnacha"
+          },
+          {
+            "zh": "佳丽酿",
+            "en": "Cariñena"
+          }
+        ],
+        "styles": [
+          "片岩土壤的矿物感（酸度+质地综合感受）与浓缩果味"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              0.096,
+              41.1996
+            ],
+            [
+              0.3917,
+              41.0542
+            ],
+            [
+              0.5781,
+              40.951
+            ],
+            [
+              0.8616,
+              40.8445
+            ],
+            [
+              1.2216,
+              40.8651
+            ],
+            [
+              1.2859,
+              41.0264
+            ],
+            [
+              1.4825,
+              41.1588
+            ],
+            [
+              1.2378,
+              41.2977
+            ],
+            [
+              0.9906,
+              41.4818
+            ],
+            [
+              0.5668,
+              41.4509
+            ],
+            [
+              0.4426,
+              41.2819
+            ],
+            [
+              0.096,
+              41.1996
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-rias-baixas",
+      "name": {
+        "zh": "下海湾（里亚斯-拜沙斯）",
+        "en": "Rías Baixas",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-spain"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -8.6333,
+          42.4333
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大西洋湿润多雨，需以棚架通风防病",
+          "soil": "花岗岩砂土，酸性偏高",
+          "terrain": "里亚斯入海湾口的滨海谷地",
+          "human": "阿尔巴利诺单酿白葡萄酒为旗帜"
+        },
+        "grapes": [
+          {
+            "zh": "阿尔巴利诺",
+            "en": "Albariño"
+          }
+        ],
+        "styles": [
+          "柑橘白花香与高爽酸度"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -8.5986,
+              42.9989
+            ],
+            [
+              -8.8627,
+              42.9464
+            ],
+            [
+              -9.0579,
+              42.6982
+            ],
+            [
+              -8.9557,
+              42.3868
+            ],
+            [
+              -8.8524,
+              42.2183
+            ],
+            [
+              -8.8228,
+              41.8004
+            ],
+            [
+              -8.5751,
+              42.0972
+            ],
+            [
+              -8.2671,
+              41.997
+            ],
+            [
+              -8.3682,
+              42.3764
+            ],
+            [
+              -8.1985,
+              42.6582
+            ],
+            [
+              -8.3722,
+              42.8778
+            ],
+            [
+              -8.5986,
+              42.9989
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-douro",
+      "name": {
+        "zh": "杜罗河谷",
+        "en": "Douro Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-portugal"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -7.7989,
+          41.1017
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q140379672",
+        "size_class": "M",
+        "terroir": {
+          "climate": "内陆炎热干燥，河谷底与高原温差大",
+          "soil": "片岩与花岗岩，梯田石墙改写微气候",
+          "terrain": "杜罗河深切峡谷，梯田沿坡层叠",
+          "human": "波特酒加酒精工艺与干型红并存，梯田改造改变坡面微气候"
+        },
+        "grapes": [
+          {
+            "zh": "国产多瑞加",
+            "en": "Touriga Nacional"
+          },
+          {
+            "zh": "罗丽红",
+            "en": "Touriga Franca"
+          }
+        ],
+        "styles": [
+          "深色水果与片岩的洪实感"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -8.7741,
+              41.6097
+            ],
+            [
+              -8.9377,
+              41.3126
+            ],
+            [
+              -8.9329,
+              40.8285
+            ],
+            [
+              -8.0332,
+              40.6422
+            ],
+            [
+              -7.2715,
+              40.0653
+            ],
+            [
+              -7.0334,
+              40.5344
+            ],
+            [
+              -6.3847,
+              40.6097
+            ],
+            [
+              -6.5299,
+              41.0969
+            ],
+            [
+              -7.2071,
+              41.4991
+            ],
+            [
+              -7.8576,
+              41.9555
+            ],
+            [
+              -8.647,
+              42.0316
+            ],
+            [
+              -8.7741,
+              41.6097
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-alentejo",
+      "name": {
+        "zh": "阿连特茹",
+        "en": "Alentejo",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-portugal"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -7.9,
+          38.5667
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "内陆炎热，昼夜温差靠高原调节",
+          "soil": "花岗岩、片岩与黏土红土",
+          "terrain": "广阔平原至低丘",
+          "human": "本土品种混酿与橡木传统结合，陶罐发酵亦有存续"
+        },
+        "grapes": [
+          {
+            "zh": "图林加-纳西奥纳尔",
+            "en": "Touriga Nacional"
+          },
+          {
+            "zh": "阿拉贡尼斯（丹魄）",
+            "en": "Aragonez (Tempranillo)"
+          }
+        ],
+        "styles": [
+          "温暖果香与柔和单宁"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -7.2568,
+              39.1605
+            ],
+            [
+              -7.6177,
+              39.193
+            ],
+            [
+              -8.0436,
+              39.0899
+            ],
+            [
+              -8.5483,
+              38.8208
+            ],
+            [
+              -8.9042,
+              38.3509
+            ],
+            [
+              -8.712,
+              38.0365
+            ],
+            [
+              -8.6901,
+              37.5135
+            ],
+            [
+              -8.0201,
+              37.6572
+            ],
+            [
+              -7.5113,
+              38.1499
+            ],
+            [
+              -7.1395,
+              38.5392
+            ],
+            [
+              -7.0221,
+              38.9454
+            ],
+            [
+              -7.2568,
+              39.1605
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-madeira",
+      "name": {
+        "zh": "马德拉群岛",
+        "en": "Madeira",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-portugal"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -16.9167,
+          32.65
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大西洋亚热带，云雾与海拔造就垂直气候带",
+          "soil": "火山土与玄武岩",
+          "terrain": "火山岛屿陡坡，梯田耕作",
+          "human": "加热陈年（estufagem）与氧化风格传统；甜度分级以葡萄品种命名（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "马姆齐",
+            "en": "Malmsey (Malvasia)"
+          },
+          {
+            "zh": "布尔",
+            "en": "Bual"
+          }
+        ],
+        "styles": [
+          "氧化坚果香与极长余味"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -16.211,
+              32.716
+            ],
+            [
+              -16.4181,
+              32.8657
+            ],
+            [
+              -16.718,
+              32.9254
+            ],
+            [
+              -17.038,
+              32.931
+            ],
+            [
+              -17.4692,
+              32.8976
+            ],
+            [
+              -17.2794,
+              32.6688
+            ],
+            [
+              -17.3962,
+              32.5326
+            ],
+            [
+              -17.2963,
+              32.375
+            ],
+            [
+              -16.9753,
+              32.2649
+            ],
+            [
+              -16.5767,
+              32.3532
+            ],
+            [
+              -16.2928,
+              32.5141
+            ],
+            [
+              -16.211,
+              32.716
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-vinho-verde",
+      "name": {
+        "zh": "绿酒产区",
+        "en": "Vinho Verde",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-portugal"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -8.6108,
+          41.15
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "大西洋湿润凉爽，雨量充沛",
+          "soil": "花岗岩酸性土",
+          "terrain": "米纽河下游滨海丘陵",
+          "human": "以轻盈微起泡白葡萄酒为标志，传统田间混栽正被单酿替代"
+        },
+        "grapes": [
+          {
+            "zh": "阿林托",
+            "en": "Arinto"
+          },
+          {
+            "zh": "阿尔韦利诺",
+            "en": "Alvarinho (Albariño)"
+          }
+        ],
+        "styles": [
+          "低酒精度、高酸、青苹果香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -7.7788,
+              41.7828
+            ],
+            [
+              -8.2194,
+              41.8163
+            ],
+            [
+              -8.7151,
+              41.7329
+            ],
+            [
+              -9.5345,
+              41.5691
+            ],
+            [
+              -9.4475,
+              41.0284
+            ],
+            [
+              -9.7841,
+              40.5217
+            ],
+            [
+              -9.1722,
+              40.5426
+            ],
+            [
+              -8.8618,
+              40.1142
+            ],
+            [
+              -8.253,
+              40.713
+            ],
+            [
+              -7.7703,
+              41.0713
+            ],
+            [
+              -7.9096,
+              41.39
+            ],
+            [
+              -7.7788,
+              41.7828
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-mosel",
+      "name": {
+        "zh": "摩泽尔",
+        "en": "Mosel",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-germany"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          6.6414,
+          49.7567
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "北部凉爽边缘，河谷保温与反射热量是成熟关键",
+          "soil": "蓝片岩、红片岩与灰片岩随河段变化（来源报告口径，待核）",
+          "terrain": "摩泽尔河深切弯曲河谷，陡坡梯田",
+          "human": "雷司令单酿与迟采分级传统；海拔/温差数字须带来源待核（口径表黄档）"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          }
+        ],
+        "styles": [
+          "青柠、青苹果与湿石般质地（矿物感译法见口径表）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              4.843,
+              50.2761
+            ],
+            [
+              5.3536,
+              49.8038
+            ],
+            [
+              5.881,
+              49.4923
+            ],
+            [
+              6.4106,
+              48.9482
+            ],
+            [
+              7.2845,
+              49.0799
+            ],
+            [
+              8.1571,
+              49.0972
+            ],
+            [
+              7.9954,
+              49.5351
+            ],
+            [
+              7.6481,
+              49.8746
+            ],
+            [
+              7.1131,
+              50.1506
+            ],
+            [
+              6.2871,
+              50.7078
+            ],
+            [
+              5.3128,
+              50.6131
+            ],
+            [
+              4.843,
+              50.2761
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-rheingau",
+      "name": {
+        "zh": "莱茵高",
+        "en": "Rheingau",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-germany"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          8.24,
+          50.0825
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "S",
+        "terroir": {
+          "climate": "莱茵河朝南河段吸热，相对温和",
+          "soil": "石英岩、石灰岩与黄土",
+          "terrain": "陶努斯山南麓临河坡带",
+          "human": "贵腐甜型传统发源地之一；种植面积小而分级细"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "成熟度更高的雷司令果香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              7.7428,
+              50.2404
+            ],
+            [
+              7.5023,
+              50.128
+            ],
+            [
+              7.9516,
+              49.9921
+            ],
+            [
+              8.1071,
+              49.704
+            ],
+            [
+              8.4512,
+              49.841
+            ],
+            [
+              8.7914,
+              49.8235
+            ],
+            [
+              9.073,
+              49.9245
+            ],
+            [
+              8.7244,
+              50.1264
+            ],
+            [
+              8.6471,
+              50.3941
+            ],
+            [
+              8.1571,
+              50.3491
+            ],
+            [
+              7.874,
+              50.336
+            ],
+            [
+              7.7428,
+              50.2404
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-pfalz",
+      "name": {
+        "zh": "普法尔茨",
+        "en": "Palatinate (Pfalz)",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-germany"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          8.15,
+          49.35
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "温暖少雨，葡萄成熟度在德国居前列",
+          "soil": "石灰岩、砂岩与火山土并存",
+          "terrain": "哈尔特山脚至莱茵平原过渡带",
+          "human": "干型风格转向与品种多样化并行"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "灰皮诺",
+            "en": "Pinot Gris"
+          }
+        ],
+        "styles": [
+          "饱满果香与柔和酸度"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              8.4624,
+              49.9701
+            ],
+            [
+              8.0897,
+              50.1886
+            ],
+            [
+              7.5974,
+              49.8794
+            ],
+            [
+              7.3245,
+              49.3926
+            ],
+            [
+              7.0236,
+              48.7876
+            ],
+            [
+              7.4954,
+              48.5493
+            ],
+            [
+              7.9218,
+              48.3303
+            ],
+            [
+              8.5373,
+              48.4816
+            ],
+            [
+              9.1366,
+              48.9514
+            ],
+            [
+              8.8076,
+              49.5013
+            ],
+            [
+              9.3738,
+              50.334
+            ],
+            [
+              8.4624,
+              49.9701
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-baden",
+      "name": {
+        "zh": "巴登",
+        "en": "Baden",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-germany"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          7.85,
+          47.995
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "德国最温暖产区之一，火山湖区微气候独特",
+          "soil": "火山岩、黄土与石灰岩分异",
+          "terrain": "由北向南跨度大，从平原到火山口坡",
+          "human": "黑皮诺与灰皮诺为大宗，风格自北向南变化"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "灰皮诺",
+            "en": "Pinot Gris"
+          }
+        ],
+        "styles": [
+          "温暖产区的成熟果香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              9.4494,
+              48.8927
+            ],
+            [
+              8.7936,
+              49.1265
+            ],
+            [
+              7.8189,
+              48.4991
+            ],
+            [
+              7.3071,
+              48.2626
+            ],
+            [
+              6.4095,
+              47.9002
+            ],
+            [
+              6.0352,
+              47.2906
+            ],
+            [
+              6.7228,
+              47.1006
+            ],
+            [
+              7.499,
+              47.1562
+            ],
+            [
+              8.1181,
+              47.6328
+            ],
+            [
+              8.8509,
+              47.8478
+            ],
+            [
+              9.3451,
+              48.3422
+            ],
+            [
+              9.4494,
+              48.8927
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-wachau",
+      "name": {
+        "zh": "瓦豪",
+        "en": "Wachau",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-austria"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          15.4342,
+          48.3644
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q192201",
+        "size_class": "S",
+        "terroir": {
+          "climate": "多瑙河凉爽，昼夜温差利于香气保持",
+          "soil": "片麻岩与黄土，河谷梯田",
+          "terrain": "多瑙河峡谷陡坡梯田带",
+          "human": "产区内部按成熟度分级（Federspiel/Smaragd 等为传统，细节待核）"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          },
+          {
+            "zh": "绿维特利纳",
+            "en": "Grüner Veltliner"
+          }
+        ],
+        "styles": [
+          "雷司令的柑橘与石果",
+          "绿维特利纳的胡椒感"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              15.3458,
+              48.8993
+            ],
+            [
+              15.0381,
+              48.8784
+            ],
+            [
+              15.0847,
+              48.5059
+            ],
+            [
+              15.0388,
+              48.2693
+            ],
+            [
+              15.2404,
+              48.1233
+            ],
+            [
+              15.3928,
+              47.9275
+            ],
+            [
+              15.644,
+              47.8825
+            ],
+            [
+              15.694,
+              48.1632
+            ],
+            [
+              15.8055,
+              48.3325
+            ],
+            [
+              15.8334,
+              48.6195
+            ],
+            [
+              15.6479,
+              48.9101
+            ],
+            [
+              15.3458,
+              48.8993
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-burgenland",
+      "name": {
+        "zh": "布尔根兰",
+        "en": "Burgenland",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-austria"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          16.5167,
+          47.85
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "潘诺尼亚平原温暖，诺伊湖调节湿度",
+          "soil": "砂土、黏土与火山坡共存",
+          "terrain": "平原至火山山麓的宽阔带状区",
+          "human": "贵腐甜型与干型红并存，湖区贵腐是标志"
+        },
+        "grapes": [
+          {
+            "zh": "蓝弗兰克",
+            "en": "Blaufränkisch"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "贵腐甜型的蜂蜜杏香（干型另论）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              17.8027,
+              48.5107
+            ],
+            [
+              17.1556,
+              48.5438
+            ],
+            [
+              16.5204,
+              48.6168
+            ],
+            [
+              15.8568,
+              48.2076
+            ],
+            [
+              14.9124,
+              47.7923
+            ],
+            [
+              15.6725,
+              47.5543
+            ],
+            [
+              15.1805,
+              46.878
+            ],
+            [
+              16.1751,
+              47.1525
+            ],
+            [
+              16.9316,
+              47.2187
+            ],
+            [
+              17.7366,
+              47.6315
+            ],
+            [
+              17.6152,
+              48.0696
+            ],
+            [
+              17.8027,
+              48.5107
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-napa-valley",
+      "name": {
+        "zh": "纳帕谷",
+        "en": "Napa Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-us"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -122.3302,
+          38.4012
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q1151105",
+        "size_class": "M",
+        "terroir": {
+          "climate": "地中海气候，山谷南北温差与海湾雾气造就多微气候",
+          "soil": "火山土、山麓冲积土与河谷土分异明显",
+          "terrain": "梅亚卡马斯山与纳帕河谷构成狭长走廊",
+          "human": "AVA 子产区按山谷/山坡细分；赤霞珠单酿与混酿并行"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "成熟黑果与橡木整合（风格随子产区与年份）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -121.4304,
+              38.8909
+            ],
+            [
+              -121.3958,
+              39.4718
+            ],
+            [
+              -122.2972,
+              38.9223
+            ],
+            [
+              -123.0746,
+              38.9188
+            ],
+            [
+              -123.5734,
+              38.3942
+            ],
+            [
+              -123.2864,
+              38.0532
+            ],
+            [
+              -123.4592,
+              37.5271
+            ],
+            [
+              -122.7895,
+              37.4562
+            ],
+            [
+              -122.0327,
+              37.7983
+            ],
+            [
+              -121.3054,
+              38.1465
+            ],
+            [
+              -121.5613,
+              38.5507
+            ],
+            [
+              -121.4304,
+              38.8909
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-sonoma",
+      "name": {
+        "zh": "索诺玛",
+        "en": "Sonoma County",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-us"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -122.7047,
+          38.4486
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "太平洋雾与内陆暖谷并存，子产区气候差异大于纳帕",
+          "soil": "火山土、砂土与河谷土",
+          "terrain": "俄国河与海岸山脉围合的多山谷体系",
+          "human": "子产区（AVA）众多，黑皮诺凉爽风格与霞多丽并重"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "凉爽产区的红果与酸度骨架"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -123.6888,
+              39.5826
+            ],
+            [
+              -123.3784,
+              38.8173
+            ],
+            [
+              -123.3179,
+              38.4773
+            ],
+            [
+              -123.4251,
+              37.8255
+            ],
+            [
+              -122.7088,
+              37.3505
+            ],
+            [
+              -122.0909,
+              37.3854
+            ],
+            [
+              -121.603,
+              37.5574
+            ],
+            [
+              -121.4037,
+              38.0487
+            ],
+            [
+              -121.8391,
+              38.7029
+            ],
+            [
+              -122.4851,
+              38.9724
+            ],
+            [
+              -122.9365,
+              39.2133
+            ],
+            [
+              -123.6888,
+              39.5826
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-columbia-valley",
+      "name": {
+        "zh": "哥伦比亚谷",
+        "en": "Columbia Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-us"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -119.9067,
+          46.3556
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q2984578",
+        "size_class": "L",
+        "terroir": {
+          "climate": "干旱大陆性高原，灌溉是前提，长日照利成熟",
+          "soil": "风成黄土与火山灰土，排水佳",
+          "terrain": "哥伦比亚河与斯内克河高原谷地",
+          "human": "灌溉农业与品种适应性试验并行；杂草与病害压力低"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          }
+        ],
+        "styles": [
+          "浓郁果味与柔和单宁"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              -117.4113,
+              46.8511
+            ],
+            [
+              -117.4151,
+              47.6467
+            ],
+            [
+              -118.9808,
+              47.9721
+            ],
+            [
+              -120.6688,
+              47.2782
+            ],
+            [
+              -122.3006,
+              46.9026
+            ],
+            [
+              -122.707,
+              46.1463
+            ],
+            [
+              -123.3472,
+              45.2015
+            ],
+            [
+              -120.9555,
+              45.48
+            ],
+            [
+              -119.8326,
+              45.1416
+            ],
+            [
+              -118.9101,
+              45.8498
+            ],
+            [
+              -117.1612,
+              46.1965
+            ],
+            [
+              -117.4113,
+              46.8511
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-willamette",
+      "name": {
+        "zh": "威拉米特谷",
+        "en": "Willamette Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-us"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -123.0696,
+          45.3513
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q919057",
+        "size_class": "M",
+        "terroir": {
+          "climate": "海洋性凉爽湿润，生长季热量靠夏季晴空积累",
+          "soil": "火山红土（Jory）为代表，排水与微量元素独特",
+          "terrain": "海岸山脉与卡斯卡特山之间的河谷丘陵",
+          "human": "黑皮诺单酿传统，小农庄与大酒庄共存，子产区按土壤山系分"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "灰皮诺",
+            "en": "Pinot Gris"
+          }
+        ],
+        "styles": [
+          "酸度明亮、红果细腻"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -121.9622,
+              45.849
+            ],
+            [
+              -122.3031,
+              46.0779
+            ],
+            [
+              -122.9586,
+              46.2393
+            ],
+            [
+              -123.5608,
+              45.6819
+            ],
+            [
+              -124.5953,
+              45.3844
+            ],
+            [
+              -124.1786,
+              45.0248
+            ],
+            [
+              -123.866,
+              44.8389
+            ],
+            [
+              -123.408,
+              44.7918
+            ],
+            [
+              -122.6762,
+              44.5468
+            ],
+            [
+              -122.2604,
+              45.1468
+            ],
+            [
+              -121.3949,
+              45.5961
+            ],
+            [
+              -121.9622,
+              45.849
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-finger-lakes",
+      "name": {
+        "zh": "指湖区",
+        "en": "Finger Lakes",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-us"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -77.1312,
+          42.4865
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q5450198",
+        "size_class": "M",
+        "terroir": {
+          "climate": "大陆性寒冷，湖泊延缓霜冻并延长成熟期",
+          "soil": "页岩、砂岩与冰川冲积土",
+          "terrain": "长指湖陡岸与湖畔坡地",
+          "human": "雷司令迟收与冰酒传统；冬季抗寒是年度变量"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          }
+        ],
+        "styles": [
+          "极致酸度与青柠柑橘香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -77.3016,
+              43.7685
+            ],
+            [
+              -77.8505,
+              43.5529
+            ],
+            [
+              -78.1244,
+              42.9445
+            ],
+            [
+              -78.2083,
+              42.2093
+            ],
+            [
+              -77.7558,
+              41.6476
+            ],
+            [
+              -77.1969,
+              41.8383
+            ],
+            [
+              -76.639,
+              41.175
+            ],
+            [
+              -76.2516,
+              41.7125
+            ],
+            [
+              -75.9822,
+              42.3668
+            ],
+            [
+              -76.5084,
+              42.9181
+            ],
+            [
+              -76.9224,
+              43.0512
+            ],
+            [
+              -77.3016,
+              43.7685
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-barossa",
+      "name": {
+        "zh": "巴罗萨",
+        "en": "Barossa Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          138.95,
+          -34.5333
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q698920",
+        "size_class": "M",
+        "terroir": {
+          "climate": "温暖地中海至半干旱，昼夜温差靠山脊调节",
+          "soil": "砂土、红壤与石灰岩，铁矿红土著称",
+          "terrain": "山脊围合的宽谷与老藤园",
+          "human": "老藤设拉子单酿与混酿传统；子产区按土壤带分（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "设拉子",
+            "en": "Shiraz"
+          },
+          {
+            "zh": "歌海娜",
+            "en": "Grenache"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "浓缩黑莓与香料（设拉子）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              137.7302,
+              -33.7773
+            ],
+            [
+              137.6992,
+              -34.2357
+            ],
+            [
+              138.0897,
+              -34.7288
+            ],
+            [
+              138.6949,
+              -35.0208
+            ],
+            [
+              139.3947,
+              -35.6171
+            ],
+            [
+              139.8277,
+              -35.304
+            ],
+            [
+              139.8383,
+              -34.9075
+            ],
+            [
+              139.9018,
+              -34.5688
+            ],
+            [
+              139.5819,
+              -34.1056
+            ],
+            [
+              138.9432,
+              -34.0499
+            ],
+            [
+              138.2889,
+              -33.6682
+            ],
+            [
+              137.7302,
+              -33.7773
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "译名锁：巴罗萨；澳洲语境西拉写‘设拉子’。"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-margaret-river",
+      "name": {
+        "zh": "玛格丽特河",
+        "en": "Margaret River",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          115.075,
+          -33.955
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "海洋性凉爽，海风利酸度与香气保持",
+          "soil": "砾质砂壤与花岗岩基底",
+          "terrain": "滨海高原与河谷",
+          "human": "赤霞珠与卡本尼混酿、长相思-赛美蓉混酿是标志；产区相对年轻"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "赛美蓉",
+            "en": "Sémillon"
+          }
+        ],
+        "styles": [
+          "草本果香与细致单宁（赤霞珠）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              114.522,
+              -33.046
+            ],
+            [
+              114.1787,
+              -33.2767
+            ],
+            [
+              114.3556,
+              -33.8407
+            ],
+            [
+              114.3459,
+              -34.47
+            ],
+            [
+              114.9624,
+              -34.6557
+            ],
+            [
+              115.4288,
+              -34.9205
+            ],
+            [
+              115.8722,
+              -34.8439
+            ],
+            [
+              116.0142,
+              -34.3843
+            ],
+            [
+              115.5822,
+              -33.8568
+            ],
+            [
+              115.537,
+              -33.1554
+            ],
+            [
+              114.9446,
+              -32.913
+            ],
+            [
+              114.522,
+              -33.046
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-yarra-valley",
+      "name": {
+        "zh": "雅拉谷",
+        "en": "Yarra Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          145.5228,
+          -37.7547
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q1400563",
+        "size_class": "M",
+        "terroir": {
+          "climate": "墨尔本以东凉爽多变，子产区高度分化",
+          "soil": "火山土与沉积土并存",
+          "terrain": "山麓至谷底的海拔梯度",
+          "human": "黑皮诺与霞多丽的凉爽风格探索；起泡酒基酒亦重要"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "细腻红果与矿物酸"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              145.0494,
+              -36.8376
+            ],
+            [
+              144.7669,
+              -37.1149
+            ],
+            [
+              144.8461,
+              -37.6071
+            ],
+            [
+              145.0833,
+              -38.0056
+            ],
+            [
+              145.2664,
+              -38.6949
+            ],
+            [
+              145.7869,
+              -38.7102
+            ],
+            [
+              146.3079,
+              -38.7454
+            ],
+            [
+              146.1952,
+              -38.1057
+            ],
+            [
+              146.3244,
+              -37.6593
+            ],
+            [
+              145.8594,
+              -37.2971
+            ],
+            [
+              145.4956,
+              -36.8417
+            ],
+            [
+              145.0494,
+              -36.8376
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-coonawarra",
+      "name": {
+        "zh": "库纳瓦拉",
+        "en": "Coonawarra",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          140.833,
+          -37.2921
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "S",
+        "terroir": {
+          "climate": "凉爽海洋性，生长季漫长缓慢",
+          "soil": "著名的 terra rossa 红土带（石灰岩上薄层红土）",
+          "terrain": "石灰岩台地平坦带",
+          "human": "赤霞珠单酿的标志性产区，排水与根系深度是核心变量"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "薄荷凉感与黑加仑香（赤霞珠的表现方式）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              141.2306,
+              -37.2707
+            ],
+            [
+              141.4505,
+              -37.066
+            ],
+            [
+              141.0962,
+              -36.9788
+            ],
+            [
+              140.6834,
+              -36.9148
+            ],
+            [
+              140.5172,
+              -37.1441
+            ],
+            [
+              140.1401,
+              -37.2341
+            ],
+            [
+              140.4013,
+              -37.3761
+            ],
+            [
+              140.526,
+              -37.4846
+            ],
+            [
+              140.7714,
+              -37.5765
+            ],
+            [
+              141.0471,
+              -37.4847
+            ],
+            [
+              141.4221,
+              -37.4352
+            ],
+            [
+              141.2306,
+              -37.2707
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-clare-valley",
+      "name": {
+        "zh": "克莱尔谷",
+        "en": "Clare Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          138.6,
+          -33.8833
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q1612687",
+        "size_class": "S",
+        "terroir": {
+          "climate": "高地凉爽干旱，昼夜温差大",
+          "soil": "石灰岩、页岩与砂土，海拔分带明显",
+          "terrain": "山谷至高原的坡地梯度",
+          "human": "雷司令干型传统与老藤设拉子并存；子产区按海拔村庄分"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          },
+          {
+            "zh": "设拉子",
+            "en": "Shiraz"
+          }
+        ],
+        "styles": [
+          "雷司令的青柠与高酸（干型）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              138.3345,
+              -33.3907
+            ],
+            [
+              138.2643,
+              -33.6042
+            ],
+            [
+              138.1198,
+              -33.7875
+            ],
+            [
+              138.2346,
+              -34.1182
+            ],
+            [
+              138.5004,
+              -34.3402
+            ],
+            [
+              138.7067,
+              -34.2325
+            ],
+            [
+              138.9155,
+              -34.272
+            ],
+            [
+              139.0872,
+              -34.1314
+            ],
+            [
+              139.0811,
+              -33.8095
+            ],
+            [
+              138.7482,
+              -33.6546
+            ],
+            [
+              138.559,
+              -33.2861
+            ],
+            [
+              138.3345,
+              -33.3907
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-marlborough",
+      "name": {
+        "zh": "马尔堡",
+        "en": "Marlborough",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-newzealand"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          173.96,
+          -41.514
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "海洋性凉爽 sunny，强日照与凉夜保酸",
+          "soil": "河谷砾石土与黏土，子谷差异显著",
+          "terrain": "怀劳河谷平原与滨海丘陵",
+          "human": "长相思爆发式风格确立了产区全球定位；子产区按河流分带"
+        },
+        "grapes": [
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "百香果与青椒的高香气（长相思）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              172.9665,
+              -40.6253
+            ],
+            [
+              172.7451,
+              -41.0052
+            ],
+            [
+              172.955,
+              -41.5444
+            ],
+            [
+              173.5875,
+              -41.8919
+            ],
+            [
+              174.0296,
+              -42.049
+            ],
+            [
+              174.621,
+              -42.3692
+            ],
+            [
+              175.3237,
+              -42.3769
+            ],
+            [
+              174.9025,
+              -41.7124
+            ],
+            [
+              174.7655,
+              -41.216
+            ],
+            [
+              174.1346,
+              -40.9218
+            ],
+            [
+              173.6189,
+              -40.7757
+            ],
+            [
+              172.9665,
+              -40.6253
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "译名锁：马尔堡；夏日白葡萄温度‘马尔堡长相思 6–8℃’为场景口径（口径表）。"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-central-otago",
+      "name": {
+        "zh": "中奥塔哥",
+        "en": "Central Otago",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-newzealand"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          169.3797,
+          -45.2492
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "S",
+        "terroir": {
+          "climate": "大陆性极端干旱，晚霜与高温并存，产量靠灌溉",
+          "soil": "页岩与砾石，保暖排水",
+          "terrain": "高山环抱的内陆盆地，海拔为南半球葡萄园之高者（待核表述）",
+          "human": "黑皮诺单酿，采收窗口短而集中"
+        },
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "深色樱桃与香料"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              169.1713,
+              -44.7945
+            ],
+            [
+              169.1025,
+              -45.0059
+            ],
+            [
+              168.9659,
+              -45.1447
+            ],
+            [
+              169.0154,
+              -45.4065
+            ],
+            [
+              169.1645,
+              -45.7611
+            ],
+            [
+              169.5058,
+              -45.8801
+            ],
+            [
+              169.5874,
+              -45.5272
+            ],
+            [
+              169.8931,
+              -45.5291
+            ],
+            [
+              169.7647,
+              -45.2291
+            ],
+            [
+              169.7357,
+              -44.8845
+            ],
+            [
+              169.4053,
+              -44.901
+            ],
+            [
+              169.1713,
+              -44.7945
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-hawkes-bay",
+      "name": {
+        "zh": "霍克湾",
+        "en": "Hawke's Bay",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-newzealand"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          176.9178,
+          -39.4903
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "北岛东岸温暖，隆冬与夏秋温差分明",
+          "soil": "砾石河床土与火山灰土并存",
+          "terrain": "滨海平原至内陆丘陵",
+          "human": "波尔多混酿（赤霞珠/梅洛）为红葡萄主体，另有西拉"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          }
+        ],
+        "styles": [
+          "温暖产区的波尔多混酿"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              178.073,
+              -38.6966
+            ],
+            [
+              177.6129,
+              -38.4588
+            ],
+            [
+              176.8475,
+              -38.7253
+            ],
+            [
+              176.228,
+              -39.1219
+            ],
+            [
+              176.0843,
+              -39.5728
+            ],
+            [
+              175.9397,
+              -39.9584
+            ],
+            [
+              175.795,
+              -40.5815
+            ],
+            [
+              176.5974,
+              -40.4854
+            ],
+            [
+              177.1981,
+              -39.8964
+            ],
+            [
+              177.8149,
+              -39.6212
+            ],
+            [
+              178.1419,
+              -39.1309
+            ],
+            [
+              178.073,
+              -38.6966
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-maipo",
+      "name": {
+        "zh": "麦波",
+        "en": "Maipo Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-chile"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -70.65,
+          -33.4375
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "地中海气候，太平洋雾与安第斯雪山温差调节",
+          "soil": "河谷砾石与安第斯冲积土，海拔分带",
+          "terrain": "圣地亚哥南郊河谷向山前攀升",
+          "human": "赤霞珠为标志；上麦波（Alto Maipo）高海拔园近年受关注"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "佳美娜",
+            "en": "Carménère"
+          }
+        ],
+        "styles": [
+          "黑加仑与杉木香"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -69.9467,
+              -32.5125
+            ],
+            [
+              -70.4319,
+              -32.5469
+            ],
+            [
+              -70.9475,
+              -32.7548
+            ],
+            [
+              -71.1091,
+              -33.3074
+            ],
+            [
+              -71.7006,
+              -33.8139
+            ],
+            [
+              -71.1529,
+              -33.8993
+            ],
+            [
+              -71.0703,
+              -34.2832
+            ],
+            [
+              -70.6047,
+              -34.5354
+            ],
+            [
+              -70.1799,
+              -33.8442
+            ],
+            [
+              -69.7071,
+              -33.3656
+            ],
+            [
+              -69.6923,
+              -32.8406
+            ],
+            [
+              -69.9467,
+              -32.5125
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-colchagua",
+      "name": {
+        "zh": "科尔查瓜谷",
+        "en": "Colchagua Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-chile"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -71.3631,
+          -34.6372
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "温暖干燥，昼夜温差靠海风与山脉冷空气",
+          "soil": "花岗岩与黏土，河谷分层",
+          "terrain": "圣地亚哥以南的宽谷至内陆高原",
+          "human": "赤霞珠与佳美娜混酿传统；部分酒庄以山坡园区分打"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "佳美娜",
+            "en": "Carménère"
+          }
+        ],
+        "styles": [
+          "丰满果味与柔和单宁"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -71.5836,
+              -33.5621
+            ],
+            [
+              -72.1256,
+              -33.569
+            ],
+            [
+              -72.3971,
+              -34.184
+            ],
+            [
+              -71.8781,
+              -34.8189
+            ],
+            [
+              -71.8615,
+              -35.5251
+            ],
+            [
+              -71.3681,
+              -35.4408
+            ],
+            [
+              -70.9732,
+              -35.5456
+            ],
+            [
+              -70.8941,
+              -35.0375
+            ],
+            [
+              -70.8157,
+              -34.6692
+            ],
+            [
+              -70.7086,
+              -34.0558
+            ],
+            [
+              -71.2142,
+              -34.0225
+            ],
+            [
+              -71.5836,
+              -33.5621
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-casablanca",
+      "name": {
+        "zh": "卡萨布兰卡谷",
+        "en": "Casablanca Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-chile"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -71.4167,
+          -33.3167
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "S",
+        "terroir": {
+          "climate": "滨海凉爽多雾，白天晴夜海雾，成熟缓慢",
+          "soil": "花岗岩砂土，排水佳",
+          "terrain": "太平洋沿岸谷地，海拔中等",
+          "human": "霞多丽与长相思的冷凉风格；黑皮诺亦有表现"
+        },
+        "grapes": [
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "styles": [
+          "柑橘与海盐感（霞多丽）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -71.2092,
+              -33.0598
+            ],
+            [
+              -71.3399,
+              -33.0424
+            ],
+            [
+              -71.56,
+              -32.9559
+            ],
+            [
+              -71.6377,
+              -33.2481
+            ],
+            [
+              -72.0131,
+              -33.5142
+            ],
+            [
+              -71.9071,
+              -33.7427
+            ],
+            [
+              -71.6954,
+              -33.8361
+            ],
+            [
+              -71.4137,
+              -33.7327
+            ],
+            [
+              -71.1239,
+              -33.5852
+            ],
+            [
+              -71.0441,
+              -33.2971
+            ],
+            [
+              -70.8446,
+              -32.9803
+            ],
+            [
+              -71.2092,
+              -33.0598
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-elqui",
+      "name": {
+        "zh": "埃尔基谷",
+        "en": "Elqui Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-chile"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -70.7167,
+          -30.0333
+        ],
+        "centroid_source": "wikidata:place-article (Vicuña)",
+        "size_class": "S",
+        "terroir": {
+          "climate": "极端干旱高原荒漠，灌溉水源决定边界；强日照、高紫外",
+          "soil": "花岗岩与冲积砾石",
+          "terrain": "安第斯山前深谷，海拔落差大",
+          "human": "匹斯科（pisco）蒸馏传统与葡萄酒并存；海拔/降雨数字须标来源待核"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "高海拔的浓缩果香与酸度"
+        ],
+        "classification": {
+          "summary": "智利沙漠<100mm等数字为来源报告口径，待核",
+          "qualifier": "口径表黄档：来源报告口径，待核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -70.2726,
+              -29.8883
+            ],
+            [
+              -70.4288,
+              -29.8127
+            ],
+            [
+              -70.5777,
+              -29.6387
+            ],
+            [
+              -70.9347,
+              -29.7567
+            ],
+            [
+              -71.3153,
+              -29.9069
+            ],
+            [
+              -71.3481,
+              -30.1375
+            ],
+            [
+              -71.0559,
+              -30.2065
+            ],
+            [
+              -70.9038,
+              -30.2649
+            ],
+            [
+              -70.6908,
+              -30.2152
+            ],
+            [
+              -70.5,
+              -30.1492
+            ],
+            [
+              -70.1159,
+              -30.035
+            ],
+            [
+              -70.2726,
+              -29.8883
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-mendoza",
+      "name": {
+        "zh": "门多萨",
+        "en": "Mendoza",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-argentina"
+      ],
+      "related_ids": [
+        "region-uco-valley"
+      ],
+      "attributes": {
+        "centroid": [
+          -68.8444,
+          -32.8897
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "L",
+        "terroir": {
+          "climate": "高原干旱，灌溉依赖雪山融水，昼夜温差大",
+          "soil": "冲积砾石与砂土，海拔带分异",
+          "terrain": "安第斯山前冲积扇平原，海拔由东向西上升",
+          "human": "马尔贝克为旗帜品种，与法国同源不同表达（口径表译名：马尔贝克）"
+        },
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "styles": [
+          "深色李子与可可香（马尔贝克）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              -68.3463,
+              -31.6872
+            ],
+            [
+              -68.9168,
+              -30.8063
+            ],
+            [
+              -69.9161,
+              -31.5146
+            ],
+            [
+              -70.3477,
+              -32.7673
+            ],
+            [
+              -70.0422,
+              -33.6327
+            ],
+            [
+              -70.3632,
+              -35.186
+            ],
+            [
+              -69.2179,
+              -34.8035
+            ],
+            [
+              -68.2406,
+              -34.7571
+            ],
+            [
+              -67.6806,
+              -33.5199
+            ],
+            [
+              -66.8622,
+              -32.3346
+            ],
+            [
+              -67.6912,
+              -31.7367
+            ],
+            [
+              -68.3463,
+              -31.6872
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "译名锁：门多萨、马尔贝克。"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-uco-valley",
+      "name": {
+        "zh": "乌科谷",
+        "en": "Uco Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-mendoza"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.1333,
+          -33.6167
+        ],
+        "centroid_source": "wikidata:wine-article",
+        "qid": "Q7876801",
+        "size_class": "M",
+        "terroir": {
+          "climate": "高海拔凉爽（海拔数字待核），长生长季保留酸度",
+          "soil": "石灰岩与冲积砾石，钙质突出",
+          "terrain": "图蓬加托火山山麓的扇形坡地带",
+          "human": "单园与子区表达的探索前沿；马尔贝克与霞多丽并重"
+        },
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "高酸骨架与矿物感（钙质土表达）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -69.5548,
+              -33.0176
+            ],
+            [
+              -69.8006,
+              -33.1701
+            ],
+            [
+              -70.2043,
+              -33.5032
+            ],
+            [
+              -69.8245,
+              -34.1726
+            ],
+            [
+              -69.2044,
+              -34.4628
+            ],
+            [
+              -68.6903,
+              -34.6036
+            ],
+            [
+              -68.3104,
+              -34.4266
+            ],
+            [
+              -68.327,
+              -33.9336
+            ],
+            [
+              -68.3358,
+              -33.4171
+            ],
+            [
+              -68.8565,
+              -33.0465
+            ],
+            [
+              -69.3532,
+              -32.5243
+            ],
+            [
+              -69.5548,
+              -33.0176
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-stellenbosch",
+      "name": {
+        "zh": "斯泰伦博斯",
+        "en": "Stellenbosch",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-southafrica"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          18.8614,
+          -33.9367
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "M",
+        "terroir": {
+          "climate": "地中海气候，海湾凉风与山地冷空气分层",
+          "soil": "花岗岩、砂岩与红土，海拔带土壤分异",
+          "terrain": "山谷至山坡的多园带",
+          "human": "品乐塔（Pinotage）本土品种与波尔多混酿并行；白葡萄亦强"
+        },
+        "grapes": [
+          {
+            "zh": "品乐塔",
+            "en": "Pinotage"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "白诗南",
+            "en": "Chenin Blanc"
+          }
+        ],
+        "styles": [
+          "品乐塔的深色果香与烟熏感"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              18.1983,
+              -32.7701
+            ],
+            [
+              17.9603,
+              -33.2172
+            ],
+            [
+              17.8206,
+              -33.7473
+            ],
+            [
+              18.2027,
+              -34.3774
+            ],
+            [
+              18.6556,
+              -35.0001
+            ],
+            [
+              19.0651,
+              -34.5514
+            ],
+            [
+              19.7179,
+              -34.9471
+            ],
+            [
+              19.694,
+              -34.3417
+            ],
+            [
+              19.6632,
+              -33.8
+            ],
+            [
+              19.3005,
+              -33.2259
+            ],
+            [
+              18.7458,
+              -32.6893
+            ],
+            [
+              18.1983,
+              -32.7701
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-constantia",
+      "name": {
+        "zh": "康斯坦西亚",
+        "en": "Constantia",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-southafrica"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          18.4183,
+          -34.0314
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "S",
+        "terroir": {
+          "climate": "开普半岛南端，海雾频发，成熟缓慢",
+          "soil": "分解花岗岩与砂砾土",
+          "terrain": "桌山南麓至海岸的短坡带",
+          "human": "历史名园传统；长相思与甜型 muscat 酒并存"
+        },
+        "grapes": [
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "麝香葡萄",
+            "en": "Muscat"
+          }
+        ],
+        "styles": [
+          "高香气长相思与海盐感"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              19.1345,
+              -33.9144
+            ],
+            [
+              18.8828,
+              -33.7909
+            ],
+            [
+              18.6109,
+              -33.7109
+            ],
+            [
+              18.2135,
+              -33.6639
+            ],
+            [
+              18.0893,
+              -33.9144
+            ],
+            [
+              17.7568,
+              -34.0436
+            ],
+            [
+              17.7907,
+              -34.2313
+            ],
+            [
+              18.084,
+              -34.3135
+            ],
+            [
+              18.4079,
+              -34.2289
+            ],
+            [
+              18.785,
+              -34.2978
+            ],
+            [
+              18.9757,
+              -34.1103
+            ],
+            [
+              19.1345,
+              -33.9144
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-santorini",
+      "name": {
+        "zh": "圣托里尼",
+        "en": "Santorini",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-greece"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          25.4325,
+          36.415
+        ],
+        "centroid_source": "wikidata:place-article",
+        "size_class": "S",
+        "terroir": {
+          "climate": "爱琴海风大、水分稀缺，篮状整枝抵御强风",
+          "soil": "火山灰与浮石，保水差、矿质突出",
+          "terrain": "火山口环岛陡坡与环礁平原",
+          "human": "古老藤龄与篮状藤型传统；阿斯提克白葡萄酒为标志"
+        },
+        "grapes": [
+          {
+            "zh": "阿斯提克",
+            "en": "Assyrtiko"
+          }
+        ],
+        "styles": [
+          "咸鲜、海盐感与高酸（矿物感译法见口径表） "
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              25.8499,
+              36.4793
+            ],
+            [
+              26.0346,
+              36.7141
+            ],
+            [
+              25.6014,
+              36.6842
+            ],
+            [
+              25.2557,
+              36.7276
+            ],
+            [
+              25.0958,
+              36.533
+            ],
+            [
+              24.6058,
+              36.4038
+            ],
+            [
+              24.9939,
+              36.2816
+            ],
+            [
+              25.147,
+              36.1836
+            ],
+            [
+              25.4085,
+              36.0204
+            ],
+            [
+              25.8242,
+              36.1357
+            ],
+            [
+              25.9908,
+              36.3357
+            ],
+            [
+              25.8499,
+              36.4793
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-ningxia-helan",
+      "name": {
+        "zh": "贺兰山东麓（宁夏）",
+        "en": "Helan Mountain East Foothills (Ningxia)",
+        "aliases": [
+          "宁夏",
+          "贺兰山东麓"
+        ]
+      },
+      "parent_ids": [
+        "country-china"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          106.225,
+          38.485
+        ],
+        "centroid_source": "wikidata:place-article (Yinchuan)",
+        "size_class": "M",
+        "terroir": {
+          "climate": "大陆性干旱，日照长、昼夜温差大，冬季需埋土防寒",
+          "soil": "贺兰山冲积扇砾石与砂壤土，排水佳",
+          "terrain": "贺兰山东麓冲积平原，海拔带分异明显",
+          "human": "中国精品酒标志产区之一；酒庄档案建设中，产量与面积数字须标来源待核"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "styles": [
+          "浓郁成熟果香（风格随酒庄与子区，需逐庄核验）"
+        ],
+        "classification": {
+          "summary": "中国产区数据为来源报告口径",
+          "qualifier": "口径表：写‘来源报告，待核’，不写官方认证/唯一"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              106.2111,
+              39.4981
+            ],
+            [
+              105.7452,
+              39.4402
+            ],
+            [
+              105.5235,
+              38.8988
+            ],
+            [
+              105.5455,
+              38.3499
+            ],
+            [
+              105.7779,
+              37.9613
+            ],
+            [
+              105.9987,
+              37.3982
+            ],
+            [
+              106.5419,
+              37.1446
+            ],
+            [
+              106.8532,
+              37.7823
+            ],
+            [
+              106.7239,
+              38.3947
+            ],
+            [
+              107.1746,
+              39.0707
+            ],
+            [
+              106.5303,
+              39.1334
+            ],
+            [
+              106.2111,
+              39.4981
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "首发样板产区。坐标为银川地点条目近似中心；酒庄/酒款档案须逐条溯源后补充。"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-xinjiang-north",
+      "name": {
+        "zh": "新疆天山北麓",
+        "en": "Xinjiang (Northern Tianshan Foothills)",
+        "aliases": [
+          "新疆葡萄产区"
+        ]
+      },
+      "parent_ids": [
+        "country-china"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          86.0804,
+          44.3054
+        ],
+        "centroid_source": "wikidata:place-article (Shihezi)",
+        "size_class": "L",
+        "terroir": {
+          "climate": "温带干旱大陆性，灌溉农业，水源依赖天山融雪",
+          "soil": "山前冲积土与砂砾土",
+          "terrain": "天山山前洪积扇与河谷绿洲",
+          "human": "鲜食与酿酒葡萄并存；玛纳斯等子产区资料须逐项核验"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "styles": [
+          "干热产区的成熟风（需子产区数据核验）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              87.6532,
+              45.6509
+            ],
+            [
+              86.7208,
+              45.6316
+            ],
+            [
+              85.7872,
+              45.2544
+            ],
+            [
+              84.3779,
+              44.9069
+            ],
+            [
+              84.6569,
+              44.0187
+            ],
+            [
+              84.4105,
+              43.2949
+            ],
+            [
+              84.2705,
+              42.0657
+            ],
+            [
+              85.8989,
+              42.9674
+            ],
+            [
+              87.1419,
+              43.2769
+            ],
+            [
+              87.4021,
+              44.2675
+            ],
+            [
+              88.8936,
+              45.4324
+            ],
+            [
+              87.6532,
+              45.6509
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "中国产区数字须标来源待核（口径表）。"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-shandong-jiaodong",
+      "name": {
+        "zh": "山东胶东半岛",
+        "en": "Shandong Jiaodong Peninsula",
+        "aliases": [
+          "蓬莱产区"
+        ]
+      },
+      "parent_ids": [
+        "country-china"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          120.75,
+          37.81
+        ],
+        "centroid_source": "manual-approx (Penglai)",
+        "size_class": "M",
+        "terroir": {
+          "climate": "季风海洋性，夏季多雨，采收季压力大",
+          "soil": "砂砾土与石灰岩（蓬莱一带）",
+          "terrain": "半岛丘陵与滨海带",
+          "human": "蓬莱为核心子产区探索区；湿度与病害管理是关键变量"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "styles": [
+          "海洋气候的清爽风格取向（待子区实测）"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              119.6341,
+              38.3269
+            ],
+            [
+              119.9053,
+              37.9221
+            ],
+            [
+              119.7915,
+              37.5041
+            ],
+            [
+              120.4356,
+              36.9844
+            ],
+            [
+              121.0983,
+              37.2265
+            ],
+            [
+              121.3841,
+              37.3859
+            ],
+            [
+              121.8531,
+              37.484
+            ],
+            [
+              121.7302,
+              37.864
+            ],
+            [
+              121.3531,
+              38.303
+            ],
+            [
+              120.6071,
+              38.6991
+            ],
+            [
+              120.0339,
+              38.5145
+            ],
+            [
+              119.6341,
+              38.3269
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "坐标为蓬莱近似中心（人工），维基地点条目无坐标。中国产区数字待核。"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-hebei-changli",
+      "name": {
+        "zh": "河北昌黎",
+        "en": "Changli (Hebei)",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-china"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          119.1667,
+          39.7167
+        ],
+        "centroid_source": "wikidata:place-article (Changli County)",
+        "size_class": "M",
+        "terroir": {
+          "climate": "暖温带半湿润，夏季多雨",
+          "soil": "山前冲积土与砂壤",
+          "terrain": "碣石山山前平原过渡带",
+          "human": "中国葡萄酒早期产区之一，资料以来源报告口径为准（待核）"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "styles": [
+          "待子区档案核验后细化"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              118.3796,
+              40.6958
+            ],
+            [
+              118.3382,
+              40.2043
+            ],
+            [
+              118.0212,
+              39.8076
+            ],
+            [
+              118.4093,
+              39.1265
+            ],
+            [
+              119.102,
+              38.6348
+            ],
+            [
+              119.5786,
+              38.927
+            ],
+            [
+              120.2916,
+              38.7422
+            ],
+            [
+              119.8111,
+              39.4971
+            ],
+            [
+              120.0111,
+              39.9289
+            ],
+            [
+              119.4653,
+              40.3262
+            ],
+            [
+              118.8841,
+              40.8474
+            ],
+            [
+              118.3796,
+              40.6958
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-yunnan-shangrila",
+      "name": {
+        "zh": "香格里拉（云南）",
+        "en": "Shangri-La (Yunnan)",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-china"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          99.71,
+          27.92
+        ],
+        "centroid_source": "manual-approx (Shangri-La)",
+        "size_class": "M",
+        "terroir": {
+          "climate": "高原河谷，深切河谷造就局部暖湿微气候",
+          "soil": "河谷冲积土与山地土",
+          "terrain": "金沙江河谷峡谷型地貌",
+          "human": "本土资源与引种并存，资料须逐项核验；不写未经证实的海拔结论"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "styles": [
+          "高原河谷风格待完整档案"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              99.0344,
+              29.1863
+            ],
+            [
+              98.8843,
+              28.6223
+            ],
+            [
+              98.9247,
+              28.0723
+            ],
+            [
+              99.0575,
+              27.4552
+            ],
+            [
+              99.5059,
+              26.7977
+            ],
+            [
+              99.9483,
+              27.154
+            ],
+            [
+              100.2184,
+              27.2811
+            ],
+            [
+              100.5601,
+              27.4795
+            ],
+            [
+              100.2173,
+              28.012
+            ],
+            [
+              99.9736,
+              28.3745
+            ],
+            [
+              99.6223,
+              28.9286
+            ],
+            [
+              99.0344,
+              29.1863
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "notes": "译名锁：香格里拉（云南）。坐标为香格里拉市近似中心（人工）。"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-yamanashi-koshu",
+      "name": {
+        "zh": "山梨（甲州）",
+        "en": "Yamanashi (Koshu)",
+        "aliases": [
+          "甲州"
+        ]
+      },
+      "parent_ids": [
+        "country-japan"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          138.5682,
+          35.6621
+        ],
+        "centroid_source": "wikidata:place-article (Kōfu)",
+        "size_class": "S",
+        "terroir": {
+          "climate": "盆地内陆昼夜温差，梅雨与台风季需防病疏果",
+          "soil": "火山灰土与河谷冲积土",
+          "terrain": "富士川水系盆地与山麓坡地",
+          "human": "甲州（Koshu）本土葡萄品种酿干白是标志；棚架栽培适应多雨"
+        },
+        "grapes": [
+          {
+            "zh": "甲州",
+            "en": "Koshu"
+          }
+        ],
+        "styles": [
+          "清爽柑橘与白花香，低酒精度取向"
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              138.3181,
+              36.1641
+            ],
+            [
+              138.3221,
+              35.8774
+            ],
+            [
+              138.3081,
+              35.721
+            ],
+            [
+              138.2978,
+              35.5044
+            ],
+            [
+              138.4321,
+              35.1565
+            ],
+            [
+              138.7309,
+              35.0487
+            ],
+            [
+              138.8786,
+              35.2571
+            ],
+            [
+              138.9301,
+              35.4668
+            ],
+            [
+              138.8522,
+              35.6962
+            ],
+            [
+              138.7976,
+              35.9805
+            ],
+            [
+              138.5605,
+              35.9659
+            ],
+            [
+              138.3181,
+              36.1641
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-15T00:00:00Z"
+    }
   ]
 }

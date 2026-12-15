@@ -107,6 +107,43 @@ sources:
     last_error: null
     notes: Official domain and publication rules must be confirmed before use.
 
+  - source_id: src-wikidata
+    name: Wikidata (icon/place coordinates via Wikipedia API)
+    domain: wikidata.org
+    type: unknown
+    authority_level: B
+    license_status: open
+    allowed_use: [fact, link]
+    collection_method: official_api
+    update_frequency: irregular
+    registered_at: 2026-12-15
+    last_verified_at: 2026-12-15
+    last_success_at: 2026-12-15T09:30:00Z
+    last_error: null
+    notes: >-
+      Coordinates/QIDs collected via scripts/collect_wikidata.py and
+      collect_fallback.py (bulk MediaWiki API, CC0 data). Raw evidence in
+      data/raw/wikidata-*.json. Community-edited: coordinates only, status
+      stays pending until checked against appellation authorities.
+
+  - source_id: src-wikipedia
+    name: Wikipedia (article titles/links only)
+    domain: en.wikipedia.org
+    type: unknown
+    authority_level: B
+    license_status: licensed
+    allowed_use: [link, summary]
+    collection_method: official_api
+    update_frequency: irregular
+    registered_at: 2026-12-15
+    last_verified_at: 2026-12-15
+    last_success_at: 2026-12-15T09:30:00Z
+    last_error: null
+    notes: >-
+      CC BY-SA. Used for titles/QIDs/links and fallback place coordinates.
+      Article prose is NOT copied into uWine data; profiles are original
+      summaries with source links retained.
+
   - source_id: src-synthetic-sample
     name: Synthetic sample source (local only)
     domain: local

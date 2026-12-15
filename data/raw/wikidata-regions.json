@@ -1,0 +1,590 @@
+{
+  "source": "wikipedia/wikidata",
+  "license": "coordinates CC0 (Wikidata); titles CC BY-SA (Wikipedia). No article text copied.",
+  "count": 58,
+  "with_coordinates": 20,
+  "records": [
+    {
+      "key": "bordeaux",
+      "query_title": "Bordeaux wine",
+      "resolved": true,
+      "wikipedia_title": "Bordeaux wine",
+      "qid": "Q168461",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bordeaux_wine"
+    },
+    {
+      "key": "burgundy",
+      "query_title": "Burgundy wine",
+      "resolved": true,
+      "wikipedia_title": "Burgundy wine",
+      "qid": "Q1016093",
+      "coordinate": [
+        4.8644,
+        47.0581
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Burgundy_wine"
+    },
+    {
+      "key": "rhone",
+      "query_title": "Rhône wine",
+      "resolved": true,
+      "wikipedia_title": "Rhône wine",
+      "qid": "Q1891041",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine"
+    },
+    {
+      "key": "loire",
+      "query_title": "Loire Valley wine region",
+      "resolved": false,
+      "wikipedia_title": "Loire Valley wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Loire_Valley_wine_region"
+    },
+    {
+      "key": "champagne",
+      "query_title": "Champagne (wine region)",
+      "resolved": true,
+      "wikipedia_title": "Champagne (wine region)",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Champagne_%28wine_region%29"
+    },
+    {
+      "key": "alsace",
+      "query_title": "Alsace wine",
+      "resolved": true,
+      "wikipedia_title": "Alsace wine",
+      "qid": "Q80114014",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alsace_wine"
+    },
+    {
+      "key": "languedoc",
+      "query_title": "Languedoc-Roussillon wine",
+      "resolved": true,
+      "wikipedia_title": "Languedoc-Roussillon wine",
+      "qid": "Q1805438",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Languedoc-Roussillon_wine"
+    },
+    {
+      "key": "provence",
+      "query_title": "Provence wine",
+      "resolved": true,
+      "wikipedia_title": "Provence wine",
+      "qid": "Q815934",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Provence_wine"
+    },
+    {
+      "key": "jura",
+      "query_title": "Jura wine",
+      "resolved": true,
+      "wikipedia_title": "Jura wine",
+      "qid": "Q1713793",
+      "coordinate": [
+        5.9134,
+        46.8715
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jura_wine"
+    },
+    {
+      "key": "beaujolais",
+      "query_title": "Beaujolais wine",
+      "resolved": true,
+      "wikipedia_title": "Beaujolais wine",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Beaujolais_wine"
+    },
+    {
+      "key": "tuscany",
+      "query_title": "Tuscan wine",
+      "resolved": true,
+      "wikipedia_title": "Tuscan wine",
+      "qid": "Q30889522",
+      "coordinate": [
+        11.2542,
+        43.7714
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tuscan_wine"
+    },
+    {
+      "key": "piedmont",
+      "query_title": "Piedmont wine",
+      "resolved": true,
+      "wikipedia_title": "Piedmont wine",
+      "qid": "Q16590178",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Piedmont_wine"
+    },
+    {
+      "key": "veneto",
+      "query_title": "Veneto wine",
+      "resolved": true,
+      "wikipedia_title": "Veneto wine",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Veneto_wine"
+    },
+    {
+      "key": "sicily",
+      "query_title": "Sicily wine",
+      "resolved": false,
+      "wikipedia_title": "Sicily wine",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sicily_wine"
+    },
+    {
+      "key": "puglia",
+      "query_title": "Puglia wine",
+      "resolved": false,
+      "wikipedia_title": "Puglia wine",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Puglia_wine"
+    },
+    {
+      "key": "friuli",
+      "query_title": "Friuli-Venezia Giulia wine",
+      "resolved": true,
+      "wikipedia_title": "Friuli-Venezia Giulia wine",
+      "qid": "Q443118",
+      "coordinate": [
+        13.807,
+        45.641
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Friuli-Venezia_Giulia_wine"
+    },
+    {
+      "key": "rioja",
+      "query_title": "Rioja wine region",
+      "resolved": true,
+      "wikipedia_title": "Rioja wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rioja_wine_region"
+    },
+    {
+      "key": "ribera",
+      "query_title": "Ribera del Duero",
+      "resolved": true,
+      "wikipedia_title": "Ribera del Duero",
+      "qid": "Q2167338",
+      "coordinate": [
+        -3.6833,
+        41.6833
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ribera_del_Duero"
+    },
+    {
+      "key": "priorat",
+      "query_title": "Priorat",
+      "resolved": true,
+      "wikipedia_title": "Priorat",
+      "qid": "Q15377",
+      "coordinate": [
+        0.8167,
+        41.1333
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Priorat"
+    },
+    {
+      "key": "rias-baixas",
+      "query_title": "Rías Baixas",
+      "resolved": true,
+      "wikipedia_title": "Rías Baixas",
+      "qid": "Q1482982",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/R%C3%ADas_Baixas"
+    },
+    {
+      "key": "douro",
+      "query_title": "Douro DOC",
+      "resolved": true,
+      "wikipedia_title": "Douro DOC",
+      "qid": "Q140379672",
+      "coordinate": [
+        -7.7989,
+        41.1017
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Douro_DOC"
+    },
+    {
+      "key": "alentejo",
+      "query_title": "Alentejo wine region",
+      "resolved": false,
+      "wikipedia_title": "Alentejo wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alentejo_wine_region"
+    },
+    {
+      "key": "madeira",
+      "query_title": "Madeira wine",
+      "resolved": true,
+      "wikipedia_title": "Madeira wine",
+      "qid": "Q27697",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Madeira_wine"
+    },
+    {
+      "key": "vinho-verde",
+      "query_title": "Vinho Verde",
+      "resolved": true,
+      "wikipedia_title": "Vinho Verde",
+      "qid": "Q1067753",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vinho_Verde"
+    },
+    {
+      "key": "mosel",
+      "query_title": "Mosel wine",
+      "resolved": true,
+      "wikipedia_title": "Mosel wine",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mosel_wine"
+    },
+    {
+      "key": "rheingau",
+      "query_title": "Rheingau wine region",
+      "resolved": false,
+      "wikipedia_title": "Rheingau wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rheingau_wine_region"
+    },
+    {
+      "key": "pfalz",
+      "query_title": "Palatinate wine region",
+      "resolved": true,
+      "wikipedia_title": "Palatinate wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Palatinate_wine_region"
+    },
+    {
+      "key": "baden",
+      "query_title": "Baden wine region",
+      "resolved": false,
+      "wikipedia_title": "Baden wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Baden_wine_region"
+    },
+    {
+      "key": "wachau",
+      "query_title": "Wachau",
+      "resolved": true,
+      "wikipedia_title": "Wachau",
+      "qid": "Q192201",
+      "coordinate": [
+        15.4342,
+        48.3644
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wachau"
+    },
+    {
+      "key": "burgenland",
+      "query_title": "Burgenland wine region",
+      "resolved": false,
+      "wikipedia_title": "Burgenland wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Burgenland_wine_region"
+    },
+    {
+      "key": "napa",
+      "query_title": "Napa Valley AVA",
+      "resolved": true,
+      "wikipedia_title": "Napa Valley AVA",
+      "qid": "Q1151105",
+      "coordinate": [
+        -122.3302,
+        38.4012
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Napa_Valley_AVA"
+    },
+    {
+      "key": "sonoma",
+      "query_title": "Sonoma County wine region",
+      "resolved": false,
+      "wikipedia_title": "Sonoma County wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sonoma_County_wine_region"
+    },
+    {
+      "key": "columbia",
+      "query_title": "Columbia Valley AVA",
+      "resolved": true,
+      "wikipedia_title": "Columbia Valley AVA",
+      "qid": "Q2984578",
+      "coordinate": [
+        -119.9067,
+        46.3556
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Columbia_Valley_AVA"
+    },
+    {
+      "key": "willamette",
+      "query_title": "Willamette Valley AVA",
+      "resolved": true,
+      "wikipedia_title": "Willamette Valley AVA",
+      "qid": "Q919057",
+      "coordinate": [
+        -123.0696,
+        45.3513
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Willamette_Valley_AVA"
+    },
+    {
+      "key": "finger-lakes",
+      "query_title": "Finger Lakes AVA",
+      "resolved": true,
+      "wikipedia_title": "Finger Lakes AVA",
+      "qid": "Q5450198",
+      "coordinate": [
+        -77.1312,
+        42.4865
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Finger_Lakes_AVA"
+    },
+    {
+      "key": "barossa",
+      "query_title": "Barossa Valley",
+      "resolved": true,
+      "wikipedia_title": "Barossa Valley",
+      "qid": "Q698920",
+      "coordinate": [
+        138.95,
+        -34.5333
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Barossa_Valley"
+    },
+    {
+      "key": "margaret-river",
+      "query_title": "Margaret River wine region",
+      "resolved": true,
+      "wikipedia_title": "Margaret River wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Margaret_River_wine_region"
+    },
+    {
+      "key": "yarra",
+      "query_title": "Yarra Valley",
+      "resolved": true,
+      "wikipedia_title": "Yarra Valley",
+      "qid": "Q1400563",
+      "coordinate": [
+        145.5228,
+        -37.7547
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yarra_Valley"
+    },
+    {
+      "key": "coonawarra",
+      "query_title": "Coonawarra",
+      "resolved": true,
+      "wikipedia_title": "Coonawarra",
+      "qid": "Q5167673",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Coonawarra"
+    },
+    {
+      "key": "clare",
+      "query_title": "Clare Valley wine region",
+      "resolved": true,
+      "wikipedia_title": "Clare Valley wine region",
+      "qid": "Q1612687",
+      "coordinate": [
+        138.6,
+        -33.8833
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Clare_Valley_wine_region"
+    },
+    {
+      "key": "marlborough",
+      "query_title": "Marlborough wine region",
+      "resolved": true,
+      "wikipedia_title": "Marlborough wine region",
+      "qid": "Q85783963",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marlborough_wine_region"
+    },
+    {
+      "key": "central-otago",
+      "query_title": "Central Otago wine region",
+      "resolved": true,
+      "wikipedia_title": "Central Otago wine region",
+      "qid": "Q5061573",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Central_Otago_wine_region"
+    },
+    {
+      "key": "hawkes-bay",
+      "query_title": "Hawke's Bay wine region",
+      "resolved": true,
+      "wikipedia_title": "Hawke's Bay wine region",
+      "qid": "Q85765961",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hawke%27s_Bay_wine_region"
+    },
+    {
+      "key": "maipo",
+      "query_title": "Maipo Valley",
+      "resolved": true,
+      "wikipedia_title": "Maipo Valley",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Maipo_Valley"
+    },
+    {
+      "key": "colchagua",
+      "query_title": "Colchagua Valley",
+      "resolved": false,
+      "wikipedia_title": "Colchagua Valley",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Colchagua_Valley"
+    },
+    {
+      "key": "casablanca",
+      "query_title": "Casablanca Valley",
+      "resolved": true,
+      "wikipedia_title": "Casablanca Valley",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Casablanca_Valley"
+    },
+    {
+      "key": "elqui",
+      "query_title": "Elqui Valley",
+      "resolved": true,
+      "wikipedia_title": "Elqui Valley",
+      "qid": "Q15946941",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Elqui_Valley"
+    },
+    {
+      "key": "mendoza",
+      "query_title": "Mendoza wine region",
+      "resolved": true,
+      "wikipedia_title": "Mendoza wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mendoza_wine_region"
+    },
+    {
+      "key": "uco",
+      "query_title": "Uco Valley",
+      "resolved": true,
+      "wikipedia_title": "Uco Valley",
+      "qid": "Q7876801",
+      "coordinate": [
+        -69.1333,
+        -33.6167
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Uco_Valley"
+    },
+    {
+      "key": "stellenbosch",
+      "query_title": "Stellenbosch wine region",
+      "resolved": false,
+      "wikipedia_title": "Stellenbosch wine region",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stellenbosch_wine_region"
+    },
+    {
+      "key": "constantia",
+      "query_title": "Constantia (wine)",
+      "resolved": true,
+      "wikipedia_title": "Constantia (wine)",
+      "qid": "Q1127722",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Constantia_%28wine%29"
+    },
+    {
+      "key": "santorini",
+      "query_title": "Santorini (wine)",
+      "resolved": true,
+      "wikipedia_title": "Santorini (wine)",
+      "qid": "Q2223717",
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Santorini_%28wine%29"
+    },
+    {
+      "key": "ningxia",
+      "query_title": "Helan Mountain",
+      "resolved": true,
+      "wikipedia_title": "Helan Mountain",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Helan_Mountain"
+    },
+    {
+      "key": "xinjiang",
+      "query_title": "Xinjiang",
+      "resolved": true,
+      "wikipedia_title": "Xinjiang",
+      "qid": "Q34800",
+      "coordinate": [
+        85.0,
+        41.0
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Xinjiang"
+    },
+    {
+      "key": "shandong",
+      "query_title": "Shandong",
+      "resolved": true,
+      "wikipedia_title": "Shandong",
+      "qid": "Q43407",
+      "coordinate": [
+        118.4,
+        36.4
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Shandong"
+    },
+    {
+      "key": "hebei",
+      "query_title": "Hebei",
+      "resolved": true,
+      "wikipedia_title": "Hebei",
+      "qid": "Q21208",
+      "coordinate": [
+        116.7,
+        39.3
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hebei"
+    },
+    {
+      "key": "yunnan",
+      "query_title": "Yunnan",
+      "resolved": true,
+      "wikipedia_title": "Yunnan",
+      "qid": "Q43194",
+      "coordinate": [
+        102.7089,
+        25.0494
+      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yunnan"
+    },
+    {
+      "key": "koshu",
+      "query_title": "Koshu grape",
+      "resolved": false,
+      "wikipedia_title": "Koshu grape",
+      "qid": null,
+      "coordinate": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Koshu_grape"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+import json
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from pipelines.verification.checker import find_forbidden  # noqa: E402
+
+
+def load_regions():
+    return json.loads((ROOT / "data" / "seed" / "regions.json").read_text(encoding="utf-8"))["entities"]
+
+
+class TestRegionsData(unittest.TestCase):
+    def test_comprehensive_coverage(self):
+        ents = load_regions()
+        regions = [e for e in ents if e["entity_type"] in ("region", "appellation")]
+        countries = [e for e in ents if e["entity_type"] == "country"]
+        self.assertGreaterEqual(len(regions), 50, f"expected >=50 regions/appellations, got {len(regions)}")
+        self.assertGreaterEqual(len(countries), 12)
+
+    def test_every_region_has_map_data(self):
+        for e in load_regions():
+            if e["entity_type"] == "country":
+                continue
+            attrs = e.get("attributes") or {}
+            centroid = attrs.get("centroid")
+            self.assertIsNotNone(centroid, f"{e['id']} missing centroid")
+            lon, lat = centroid
+            self.assertTrue(-180 <= lon <= 180 and -90 <= lat <= 90, f"{e['id']} centroid out of range")
+            ext = attrs.get("schematic_extent") or {}
+            self.assertEqual(ext.get("kind"), "schematic_not_official_boundary", f"{e['id']} extent not labelled schematic")
+            ring = ext.get("polygon") or []
+            self.assertGreaterEqual(len(ring), 5, f"{e['id']} polygon too small")
+            self.assertEqual(ring[0], ring[-1], f"{e['id']} polygon not closed")
+            for lon2, lat2 in ring:
+                self.assertTrue(-180 <= lon2 <= 180 and -90 <= lat2 <= 90, f"{e['id']} polygon point out of range")
+
+    def test_regions_have_terroir_grapes_and_sources(self):
+        for e in load_regions():
+            if e["entity_type"] != "region":
+                continue
+            attrs = e.get("attributes") or {}
+            terroir = attrs.get("terroir") or {}
+            for key in ("climate", "soil", "terrain", "human"):
+                self.assertTrue(terroir.get(key), f"{e['id']} missing terroir.{key}")
+            self.assertTrue(attrs.get("grapes"), f"{e['id']} missing grapes")
+            self.assertIn("src-wikidata", e.get("source_ids") or [], f"{e['id']} missing wikidata source")
+
+    def test_parent_references_resolve(self):
+        ents = load_regions()
+        ids = {e["id"] for e in ents}
+        for e in ents:
+            for pid in e.get("parent_ids") or []:
+                self.assertIn(pid, ids, f"{e['id']} parent {pid} not found")
+
+    def test_no_forbidden_claims(self):
+        text = (ROOT / "data" / "seed" / "regions.json").read_text(encoding="utf-8")
+        self.assertEqual(find_forbidden(text), [])
+
+    def test_collected_coordinates_present(self):
+        raw = json.loads((ROOT / "data" / "raw" / "wikidata-regions.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(raw.get("with_coordinates", 0), 10)
+        ents = {e["id"]: e for e in load_regions()}
+        # spot-check: Burgundy coordinate came from the wine article on Wikidata
+        self.assertEqual(ents["region-burgundy"]["attributes"]["centroid"], [4.8644, 47.0581])
+
+
+if __name__ == "__main__":
+    unittest.main()

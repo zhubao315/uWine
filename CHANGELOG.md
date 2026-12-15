@@ -3,6 +3,28 @@
 All notable changes are documented here. Format follows Keep a Changelog and versions
 follow Semantic Versioning.
 
+## [Unreleased]
+
+### Added
+
+- Atlas regions expansion: 58 wine regions + 4 appellations across 15 countries
+  (`data/seed/regions.json`), each with terroir (climate/soil/terrain/human),
+  grape varieties in locked Chinese names, style notes and classification qualifiers.
+- Coordinate collection from Wikipedia/Wikidata in bulk
+  (`scripts/collect_wikidata.py`, `scripts/collect_fallback.py`; evidence in
+  `data/raw/wikidata-*.json`). Remaining centroids are labelled manual-approx.
+- Schematic extent polygons (`scripts/add_schematic_polygons.py`), explicitly
+  labelled `schematic_not_official_boundary` — not legal boundaries.
+- Atlas map upgrade: CARTO Positron basemap, polygon fills + dashed outlines,
+  Chinese name labels, centroid points, click popups with grapes/climate.
+- Region archive cards grouped by country, plus nested sub-region/appellation section.
+- Sources `src-wikidata` and `src-wikipedia` registered with license terms.
+- Production deployment: zero-dependency static server (`scripts/serve.mjs`),
+  multi-stage `Dockerfile`, `.env.example`, production guide
+  (`docs/deployment/PRODUCTION.md`), preliminary trademark precheck
+  (`docs/legal/trademark-precheck.md`), and the 12-file read-only audit
+  (`docs/audit/`).
+
 ## [0.0.1] — 2026-12-15
 
 ### Added

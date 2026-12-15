@@ -1,0 +1,459 @@
+{
+  "source": "wikipedia place articles",
+  "count": 42,
+  "records": [
+    {
+      "key": "bordeaux",
+      "place_title": "Bordeaux",
+      "resolved_title": "Bordeaux",
+      "qid": "Q1479",
+      "coordinate": [
+        -0.58,
+        44.84
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "rhone",
+      "place_title": "Lyon",
+      "resolved_title": "Lyon",
+      "qid": "Q456",
+      "coordinate": [
+        4.835,
+        45.7675
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "loire",
+      "place_title": "Nantes",
+      "resolved_title": "Nantes",
+      "qid": "Q12191",
+      "coordinate": [
+        -1.5528,
+        47.2181
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "champagne",
+      "place_title": "Reims",
+      "resolved_title": "Reims",
+      "qid": "Q41876",
+      "coordinate": [
+        4.0347,
+        49.2628
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "alsace",
+      "place_title": "Strasbourg",
+      "resolved_title": "Strasbourg",
+      "qid": "Q6602",
+      "coordinate": [
+        7.7458,
+        48.5833
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "languedoc",
+      "place_title": "Montpellier",
+      "resolved_title": "Montpellier",
+      "qid": "Q6441",
+      "coordinate": [
+        3.8772,
+        43.6119
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "provence",
+      "place_title": "Marseille",
+      "resolved_title": "Marseille",
+      "qid": "Q23482",
+      "coordinate": [
+        5.37,
+        43.2964
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "beaujolais",
+      "place_title": "Villefranche-sur-Saône",
+      "resolved_title": "Villefranche-sur-Saône",
+      "qid": "Q208770",
+      "coordinate": [
+        4.7167,
+        45.9833
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "piedmont",
+      "place_title": "Turin",
+      "resolved_title": "Turin",
+      "qid": "Q495",
+      "coordinate": [
+        7.6761,
+        45.0792
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "veneto",
+      "place_title": "Verona",
+      "resolved_title": "Verona",
+      "qid": "Q2028",
+      "coordinate": [
+        10.9928,
+        45.4386
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "sicily",
+      "place_title": "Palermo",
+      "resolved_title": "Palermo",
+      "qid": "Q2656",
+      "coordinate": [
+        13.3517,
+        38.1111
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "puglia",
+      "place_title": "Bari",
+      "resolved_title": "Bari",
+      "qid": "Q3519",
+      "coordinate": [
+        16.8667,
+        41.1253
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "rioja",
+      "place_title": "Logroño",
+      "resolved_title": "Logroño",
+      "qid": "Q14325",
+      "coordinate": [
+        -2.4456,
+        42.465
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "rias-baixas",
+      "place_title": "Pontevedra",
+      "resolved_title": "Pontevedra",
+      "qid": "Q12411",
+      "coordinate": [
+        -8.6333,
+        42.4333
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "alentejo",
+      "place_title": "Évora",
+      "resolved_title": "Évora",
+      "qid": "Q179948",
+      "coordinate": [
+        -7.9,
+        38.5667
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "madeira",
+      "place_title": "Funchal",
+      "resolved_title": "Funchal",
+      "qid": "Q25444",
+      "coordinate": [
+        -16.9167,
+        32.65
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "vinho-verde",
+      "place_title": "Porto",
+      "resolved_title": "Porto",
+      "qid": "Q36433",
+      "coordinate": [
+        -8.6108,
+        41.15
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "mosel",
+      "place_title": "Trier",
+      "resolved_title": "Trier",
+      "qid": "Q3138",
+      "coordinate": [
+        6.6414,
+        49.7567
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "rheingau",
+      "place_title": "Wiesbaden",
+      "resolved_title": "Wiesbaden",
+      "qid": "Q1721",
+      "coordinate": [
+        8.24,
+        50.0825
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "pfalz",
+      "place_title": "Neustadt an der Weinstraße",
+      "resolved_title": "Neustadt an der Weinstraße",
+      "qid": "Q4149",
+      "coordinate": [
+        8.15,
+        49.35
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "baden",
+      "place_title": "Freiburg im Breisgau",
+      "resolved_title": "Freiburg im Breisgau",
+      "qid": "Q2833",
+      "coordinate": [
+        7.85,
+        47.995
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "burgenland",
+      "place_title": "Eisenstadt",
+      "resolved_title": "Eisenstadt",
+      "qid": "Q126321",
+      "coordinate": [
+        16.5167,
+        47.85
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "sonoma",
+      "place_title": "Santa Rosa, California",
+      "resolved_title": "Santa Rosa, California",
+      "qid": "Q212991",
+      "coordinate": [
+        -122.7047,
+        38.4486
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "margaret-river",
+      "place_title": "Margaret River, Western Australia",
+      "resolved_title": "Margaret River, Western Australia",
+      "qid": "Q74033",
+      "coordinate": [
+        115.075,
+        -33.955
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "coonawarra",
+      "place_title": "Coonawarra, South Australia",
+      "resolved_title": "Coonawarra, South Australia",
+      "qid": "Q5167671",
+      "coordinate": [
+        140.833,
+        -37.2921
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "marlborough",
+      "place_title": "Blenheim, New Zealand",
+      "resolved_title": "Blenheim, New Zealand",
+      "qid": "Q883831",
+      "coordinate": [
+        173.96,
+        -41.514
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "central-otago",
+      "place_title": "Alexandra, New Zealand",
+      "resolved_title": "Alexandra, New Zealand",
+      "qid": "Q2058593",
+      "coordinate": [
+        169.3797,
+        -45.2492
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "hawkes-bay",
+      "place_title": "Napier, New Zealand",
+      "resolved_title": "Napier, New Zealand",
+      "qid": "Q203380",
+      "coordinate": [
+        176.9178,
+        -39.4903
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "maipo",
+      "place_title": "Santiago",
+      "resolved_title": "Santiago",
+      "qid": "Q2887",
+      "coordinate": [
+        -70.65,
+        -33.4375
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "colchagua",
+      "place_title": "Santa Cruz, Chile",
+      "resolved_title": "Santa Cruz, Chile",
+      "qid": "Q187969",
+      "coordinate": [
+        -71.3631,
+        -34.6372
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "casablanca",
+      "place_title": "Casablanca, Chile",
+      "resolved_title": "Casablanca, Chile",
+      "qid": "Q3742",
+      "coordinate": [
+        -71.4167,
+        -33.3167
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "elqui",
+      "place_title": "La Serena",
+      "resolved_title": "La Serena",
+      "qid": "Q409636",
+      "coordinate": null,
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "mendoza",
+      "place_title": "Mendoza, Argentina",
+      "resolved_title": "Mendoza, Argentina",
+      "qid": "Q44237",
+      "coordinate": [
+        -68.8444,
+        -32.8897
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "stellenbosch",
+      "place_title": "Stellenbosch",
+      "resolved_title": "Stellenbosch",
+      "qid": "Q5460",
+      "coordinate": [
+        18.8614,
+        -33.9367
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "constantia",
+      "place_title": "Constantia, Cape Town",
+      "resolved_title": "Constantia, Cape Town",
+      "qid": "Q1127739",
+      "coordinate": [
+        18.4183,
+        -34.0314
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "santorini",
+      "place_title": "Santorini",
+      "resolved_title": "Santorini",
+      "qid": "Q129296",
+      "coordinate": [
+        25.4325,
+        36.415
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "ningxia",
+      "place_title": "Yinchuan",
+      "resolved_title": "Yinchuan",
+      "qid": "Q211243",
+      "coordinate": [
+        106.225,
+        38.485
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "shandong-wine",
+      "place_title": "Penglai District",
+      "resolved_title": "Penglai District",
+      "qid": null,
+      "coordinate": null,
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "hebei-wine",
+      "place_title": "Changli County",
+      "resolved_title": "Changli County",
+      "qid": "Q1062076",
+      "coordinate": [
+        119.1667,
+        39.7167
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "yunnan-wine",
+      "place_title": "Shangri-La City",
+      "resolved_title": "Shangri-La City",
+      "qid": null,
+      "coordinate": null,
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "xinjiang-wine",
+      "place_title": "Shihezi",
+      "resolved_title": "Shihezi",
+      "qid": "Q848680",
+      "coordinate": [
+        86.0804,
+        44.3054
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    },
+    {
+      "key": "koshu",
+      "place_title": "Kōfu",
+      "resolved_title": "Kōfu",
+      "qid": "Q201932",
+      "coordinate": [
+        138.5682,
+        35.6621
+      ],
+      "note": "Place-article coordinate used as approximate region centroid."
+    }
+  ]
+}

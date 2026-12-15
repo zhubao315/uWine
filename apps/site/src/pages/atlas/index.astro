@@ -2,16 +2,39 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
 import StatusPill from '../../components/StatusPill.astro';
-import { getRegions } from '../../lib/data';
+import { getRegions, type RegionEntity } from '../../lib/data';
 
-const regions = getRegions();
+const all = getRegions();
+const countries = all.filter((e) => e.entity_type === 'country');
+const regions = all.filter((e) => e.entity_type === 'region' || e.entity_type === 'appellation');
+const entityName = new Map(all.map((e) => [e.id, e.name.zh]));
+
+function parentLabel(r: RegionEntity): string {
+  return r.parent_ids.map((p) => entityName.get(p) ?? p).join(' › ') || '—';
+}
+
+const grouped = countries
+  .map((c) => ({
+    country: c,
+    items: regions.filter((r) => r.parent_ids.includes(c.id)),
+  }))
+  .filter((g) => g.items.length > 0);
 ---
 
-<BaseLayout title="Wine Atlas 世界产区" description="可交互的世界葡萄酒产区样板地图。样板条目均为待核验状态，深度档案将在逐条溯源后补充。">
-  <h1 class="font-display text-3xl font-bold text-graphite">Wine Atlas <span class="text-lg font-sans font-normal text-graphite/60">世界葡萄酒产区</span></h1>
+<BaseLayout
+  title="Wine Atlas 世界产区"
+  description="全面采集的世界葡萄酒产区档案：国家、产区与法定产区，含风土四维、主要品种与地图示意范围。状态均为待核验，逐条保留来源。"
+>
+  <h1 class="font-display text-3xl font-bold text-graphite">
+    Wine Atlas <span class="text-lg font-sans font-normal text-graphite/60">世界葡萄酒产区（{regions.length} 个产区/法定产区）</span>
+  </h1>
   <p class="mt-3 max-w-3xl text-graphite/80">
-    第一版优先做好有来源的样板产区，不追求无依据的全球全覆盖。点击地图标记或下方条目查看实体关系。
-    全球知识体系在数据模型层从第一天预留；中国精品酒为初期产业切入点，宁夏贺兰山东麓为第一个深度样板产区。
+    面状色块为<b>示意范围</b>（虚线边框，非官方/法定边界）：由每产区采集的中心点坐标生成近似轮廓。
+    法定边界须待各产区组织官方 GIS 数据核验后替换。点击色块查看主要品种与气候摘要，
+    向下滚动逐产区查看风土四维（气候/土壤/地形/人文）、主要品种、风格与分级口径。
+  </p>
+  <p class="mt-2 text-sm text-graphite/60">
+    数据来源：{all[0] ? '' : ''}中心点坐标经 Wikidata/Wikipedia 批量采集（`scripts/collect_wikidata.py`、`collect_fallback.py`，原始证据 `data/raw/wikidata-*.json`）；档案为本站原创摘要，分级与数字带口径标注，状态统一为「待核验」，待逐产区对官方来源复核后升级。
   </p>
 
   <section class="mt-8" aria-label="产区地图">
@@ -19,30 +42,94 @@ const regions = getRegions();
   </section>
 
   <section class="mt-10" aria-labelledby="regions-heading">
-    <h2 id="regions-heading" class="font-display text-xl font-bold">样板实体（{regions.length} 条，均为样板/待核验）</h2>
-    <div class="mt-4 overflow-x-auto">
-      <table class="w-full min-w-[720px] border-collapse text-left text-sm">
-        <thead>
-          <tr class="border-b-2 border-burgundy text-burgundy">
-            <th class="py-2 pr-4">实体</th><th class="py-2 pr-4">类型</th><th class="py-2 pr-4">上级</th><th class="py-2 pr-4">核验状态</th><th class="py-2">备注</th>
-          </tr>
-        </thead>
-        <tbody class="divide-y divide-champagne/60">
-          {regions.map((r) => (
-            <tr>
-              <td class="py-2 pr-4"><strong>{r.name.zh}</strong> <span class="text-graphite/60">{r.name.en}</span><br /><span class="font-mono text-xs text-graphite/50">{r.id}</span></td>
-              <td class="py-2 pr-4">{r.entity_type}</td>
-              <td class="py-2 pr-4 font-mono text-xs">{r.parent_ids.join(', ') || '—'}</td>
-              <td class="py-2 pr-4"><StatusPill status={r.verification_status} /></td>
-              <td class="py-2 text-graphite/75">{r.notes}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-    <p class="mt-4 text-sm text-graphite/70">
-      知识关联规范：产区 → 酒庄 → 酒款 → 年份 → 品种 → 品鉴 → 专家观点 → 市场观察。
-      产区数字（海拔、降雨、产量）一律带来源、时点与待核标记，不写裸数字。
-    </p>
+    <h2 id="regions-heading" class="font-display text-xl font-bold">产区档案（按国家分组）</h2>
+    {grouped.map((g) => (
+      <div class="mt-8" id={`country-${g.country.id}`}>
+        <h3 class="font-display text-lg font-bold text-burgundy">
+          {g.country.name.zh} <span class="text-sm font-sans font-normal text-graphite/60">{g.country.name.en} · {g.items.length} 个产区</span>
+        </h3>
+        <div class="mt-4 grid gap-4 lg:grid-cols-2">
+          {g.items.map((r) => {
+            const a = r.attributes ?? {};
+            const t = a.terroir;
+            return (
+              <article class="rounded-lg border border-champagne/70 bg-white/70 p-5" id={r.id}>
+                <div class="flex flex-wrap items-start justify-between gap-2">
+                  <h4 class="font-display text-xl font-bold text-graphite">
+                    {r.name.zh} <span class="text-sm font-sans font-normal text-graphite/55">{r.name.en}</span>
+                  </h4>
+                  <StatusPill status={r.verification_status} tier={r.entity_type === 'appellation' ? '法定产区' : '产区'} />
+                </div>
+                <p class="mt-1 font-mono text-xs text-graphite/50">{r.id} · 上级：{parentLabel(r)} · 中心点：{a.centroid ? `${a.centroid[1].toFixed(2)}°, ${a.centroid[0].toFixed(2)}°` : '—'}（{a.centroid_source ?? '—'}）</p>
+
+                {(a.grapes?.length ?? 0) > 0 && (
+                  <p class="mt-3 text-sm">
+                    <span class="font-semibold text-graphite">主要品种：</span>
+                    {(a.grapes ?? []).map((gr) => (
+                      <span class="mr-1 inline-block rounded bg-burgundy/10 px-2 py-0.5 text-xs font-semibold text-burgundy-dark">{gr.zh}</span>
+                    ))}
+                  </p>
+                )}
+                {(a.styles?.length ?? 0) > 0 && (
+                  <p class="mt-2 text-sm text-graphite/80"><span class="font-semibold text-graphite">风格要点：</span>{(a.styles ?? []).join('；')}</p>
+                )}
+
+                {t && (
+                  <dl class="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+                    {(['climate', 'soil', 'terrain', 'human'] as const).map((k) => t[k] && (
+                      <div class="rounded bg-ivory p-2.5">
+                        <dt class="font-semibold text-burgundy">{{ climate: '气候', soil: '土壤', terrain: '地形', human: '人文' }[k]}</dt>
+                        <dd class="mt-0.5 text-graphite/80">{t[k]}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+
+                {a.classification && (
+                  <p class="mt-3 text-sm text-graphite/80">
+                    <span class="font-semibold text-graphite">分级与口径：</span>
+                    {a.classification.summary}
+                    {a.classification.qualifier && <span class="text-graphite/60">（{a.classification.qualifier}）</span>}
+                  </p>
+                )}
+                {r.notes && <p class="mt-2 text-xs text-graphite/60">{r.notes}</p>}
+                <p class="mt-2 font-mono text-[11px] text-graphite/45">来源：{r.source_ids.join(', ')}</p>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    ))}
   </section>
+
+  {(() => {
+    const countryIds = new Set(countries.map((c) => c.id));
+    const nestedItems = regions.filter((r) => !r.parent_ids.some((p) => countryIds.has(p)));
+    return nestedItems.length > 0 && (
+      <section class="mt-10" aria-labelledby="nested-heading">
+        <h2 id="nested-heading" class="font-display text-xl font-bold">子产区与法定产区</h2>
+        <div class="mt-4 grid gap-4 sm:grid-cols-2">
+          {nestedItems.map((r) => (
+            <article class="rounded-lg border border-champagne/70 bg-white/70 p-4" id={r.id}>
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <h3 class="font-display text-lg font-bold text-graphite">{r.name.zh} <span class="text-sm font-sans font-normal text-graphite/55">{r.name.en}</span></h3>
+                <StatusPill status={r.verification_status} tier={r.entity_type} />
+              </div>
+              <p class="mt-1 font-mono text-xs text-graphite/50">{r.id} · 上级：{parentLabel(r)}</p>
+              {(r.attributes?.grapes?.length ?? 0) > 0 && (
+                <p class="mt-2 text-sm"><span class="font-semibold text-graphite">主要品种：</span>{(r.attributes?.grapes ?? []).map((g) => <span class="mr-1 inline-block rounded bg-burgundy/10 px-2 py-0.5 text-xs font-semibold text-burgundy-dark">{g.zh}</span>)}</p>
+              )}
+              {r.attributes?.terroir?.climate && <p class="mt-2 text-sm text-graphite/80">{r.attributes.terroir.climate}</p>}
+              {r.notes && <p class="mt-2 text-xs text-graphite/60">{r.notes}</p>}
+            </article>
+          ))}
+        </div>
+      </section>
+    );
+  })()}
+
+  <p class="mt-10 text-sm text-graphite/70">
+    知识关联规范：国家 → 产区 → 法定产区 → 酒庄 → 酒款 → 年份 → 品种 → 品鉴 → 专家观点 → 市场观察（当前已填充至产区/法定产区层）。
+    产区数字（海拔、降雨、产量）一律带来源、时点与待核标记，不写裸数字。
+  </p>
 </BaseLayout>

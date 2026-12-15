@@ -52,7 +52,24 @@ export interface RegionEntity {
   id: string;
   name: { zh: string; en?: string; aliases?: string[] };
   parent_ids: string[];
-  attributes?: { centroid?: [number, number] };
+  related_ids?: string[];
+  attributes?: {
+    centroid?: [number, number];
+    centroid_source?: string;
+    qid?: string;
+    size_class?: string;
+    terroir?: { climate?: string; soil?: string; terrain?: string; human?: string };
+    grapes?: { zh: string; en?: string }[];
+    styles?: string[];
+    classification?: { summary?: string; qualifier?: string };
+    schematic_extent?: {
+      kind: string;
+      note?: string;
+      size_class?: string;
+      approx_radius_km?: number;
+      polygon?: [number, number][];
+    };
+  };
   verification_status: string;
   source_ids: string[];
   notes?: string;
