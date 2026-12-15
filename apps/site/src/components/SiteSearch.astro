@@ -1,0 +1,137 @@
+---
+// Site search (UX8): static index over regions/wineries/variables/signals.
+// Opens a native <dialog>; keyboard: / opens, ↑↓ move, Enter goes, Esc closes.
+const base = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+---
+
+<button
+  type="button"
+  data-search-open
+  aria-label="搜索全站（快捷键 /）"
+  class="flex min-h-[40px] items-center gap-2 rounded-full border border-sun/70 bg-white/70 px-3 text-sm text-ink/70 hover:border-vine-dark hover:text-vine-dark"
+>
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <circle cx="11" cy="11" r="7" />
+    <path d="m20 20-3.2-3.2" />
+  </svg>
+  <span class="hidden sm:inline">搜索</span>
+  <kbd class="hidden rounded border border-sun bg-ivory px-1 text-[10px] text-ink/50 md:inline">/</kbd>
+</button>
+
+<dialog
+  data-search-dialog
+  data-index-url={`${base}search-index.json`}
+  class="m-auto w-[92vw] max-w-xl rounded-xl border border-sun bg-ivory p-0 shadow-2xl backdrop:bg-ink/60"
+  aria-label="站内搜索"
+>
+  <div class="flex items-center gap-2 border-b border-sun/60 px-4 py-3">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="shrink-0 text-vine-dark" aria-hidden="true">
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20 20-3.2-3.2" />
+    </svg>
+    <input
+      data-search-input
+      type="search"
+      placeholder="搜索产区、酒庄、变量、信号…"
+      aria-label="搜索关键词"
+      autocomplete="off"
+      class="w-full bg-transparent text-base text-ink outline-none placeholder:text-ink/40"
+    />
+    <button type="button" data-search-close aria-label="关闭搜索" class="shrink-0 rounded-full px-2 py-1 text-sm text-ink/60 hover:text-ink">Esc</button>
+  </div>
+  <p data-search-empty class="hidden px-4 py-6 text-center text-sm text-ink/60">没有匹配的结果。试试产区名（如「波尔多」）、酒庄名或变量名（如「风土」）。</p>
+  <ul data-search-results class="max-h-[55vh] overflow-y-auto p-2" role="listbox" aria-label="搜索结果"></ul>
+  <p class="border-t border-sun/60 px-4 py-2 text-[11px] text-ink/50">↑↓ 选择 · Enter 打开 · Esc 关闭 · 索引由站点构建数据生成</p>
+</dialog>
+
+<script>
+  const openBtn = document.querySelector<HTMLButtonElement>('[data-search-open]');
+  const dialog = document.querySelector<HTMLDialogElement>('[data-search-dialog]');
+  const input = document.querySelector<HTMLInputElement>('[data-search-input]');
+  const list = document.querySelector<HTMLUListElement>('[data-search-results]');
+  const empty = document.querySelector<HTMLElement>('[data-search-empty]');
+  const closeBtn = document.querySelector<HTMLButtonElement>('[data-search-close]');
+  if (!openBtn || !dialog || !input || !list || !empty) throw new Error('search elements missing');
+
+  type Entry = { title: string; sub: string; type: string; url: string; hay: string };
+  let index: Entry[] | null = null;
+  let shown: Entry[] = [];
+  let active = 0;
+
+  async function loadIndex() {
+    if (index) return index;
+    const res = await fetch(dialog.dataset.indexUrl ?? 'search-index.json');
+    index = (await res.json()) as Entry[];
+    return index;
+  }
+
+  function render() {
+    list.innerHTML = '';
+    empty.classList.toggle('hidden', shown.length > 0);
+    shown.slice(0, 24).forEach((e, i) => {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = e.url;
+      a.setAttribute('role', 'option');
+      a.id = `search-opt-${i}`;
+      a.setAttribute('aria-selected', String(i === active));
+      a.className =
+        'flex items-center gap-3 rounded-lg px-3 py-2.5 no-underline' +
+        (i === active ? ' bg-vine/15' : '');
+      a.innerHTML =
+        `<span class="shrink-0 rounded-full px-2 py-0.5 text-[11px] font-semibold text-ivory ${e.type === '信号' ? 'bg-sky text-ink' : 'bg-vine-dark'}">${e.type}</span>` +
+        `<span class="min-w-0"><span class="block truncate font-display font-bold text-ink">${e.title}</span>` +
+        `<span class="block truncate text-xs text-ink/60">${e.sub}</span></span>`;
+      a.addEventListener('mouseenter', () => { active = i; render(); });
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+    input.setAttribute('aria-activedescendant', shown.length ? `search-opt-${active}` : '');
+  }
+
+  async function runQuery() {
+    const q = input.value.trim().toLowerCase();
+    const all = await loadIndex();
+    shown = q ? all.filter((e) => e.hay.includes(q)) : all.slice(0, 12);
+    active = 0;
+    render();
+  }
+
+  async function open() {
+    if (typeof dialog.showModal === 'function') dialog.showModal();
+    else dialog.setAttribute('open', '');
+    await runQuery();
+    input.focus();
+    input.select();
+  }
+
+  openBtn.addEventListener('click', open);
+  closeBtn?.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (ev) => {
+    if (ev.target === dialog) dialog.close();
+  });
+  input.addEventListener('input', runQuery);
+  input.addEventListener('keydown', (ev) => {
+    if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+      ev.preventDefault();
+      if (!shown.length) return;
+      active =
+        ev.key === 'ArrowDown'
+          ? Math.min(active + 1, Math.min(shown.length, 24) - 1)
+          : Math.max(active - 1, 0);
+      render();
+    } else if (ev.key === 'Enter') {
+      const target = shown[active];
+      if (target) window.location.href = target.url;
+    }
+  });
+  document.addEventListener('keydown', (ev) => {
+    const tag = (ev.target as HTMLElement)?.tagName;
+    if (ev.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT' && !dialog.open) {
+      ev.preventDefault();
+      void open();
+    }
+  });
+</script>

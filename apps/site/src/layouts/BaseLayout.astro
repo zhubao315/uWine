@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import BrandMark from '../components/BrandMark.astro';
 import MobileNav from '../components/MobileNav.astro';
+import SiteSearch from '../components/SiteSearch.astro';
 
 interface Props {
   title: string;
@@ -66,7 +67,9 @@ const nav = [
             uWine <span class="ml-1 align-middle font-sans text-xs font-semibold uppercase tracking-widest text-vine-dark">Wine Intelligence</span>
           </span>
         </a>
-        <nav class="ml-auto hidden flex-wrap gap-x-4 gap-y-1 text-sm md:flex" aria-label="主导航">
+        <div class="ml-auto flex items-center gap-3">
+          <SiteSearch />
+          <nav class="hidden flex-wrap gap-x-4 gap-y-1 text-sm md:flex" aria-label="主导航">
           {nav.map((n) => (
             <a
               href={href(n.path)}
@@ -79,7 +82,8 @@ const nav = [
               ]}
             >{n.label}</a>
           ))}
-        </nav>
+          </nav>
+        </div>
       </div>
       <div class="bg-vine-dark text-ivory">
         <p class="mx-auto max-w-site px-4 py-1.5 text-xs sm:px-6">
