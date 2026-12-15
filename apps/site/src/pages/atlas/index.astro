@@ -2,9 +2,10 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
 import StatusPill from '../../components/StatusPill.astro';
-import { getRegions, type RegionEntity } from '../../lib/data';
+import { getRegions, getWineries, type RegionEntity } from '../../lib/data';
 
 const all = getRegions();
+const wineries = getWineries();
 const countries = all.filter((e) => e.entity_type === 'country');
 const regions = all.filter((e) => e.entity_type === 'region' || e.entity_type === 'appellation');
 const entityName = new Map(all.map((e) => [e.id, e.name.zh]));
@@ -38,7 +39,8 @@ const grouped = countries
   </p>
 
   <section class="mt-8" aria-label="产区地图">
-    <AtlasMap regions={regions} client:load />
+    <AtlasMap regions={regions} wineries={wineries} client:load />
+    <p class="mt-1 text-xs text-graphite/60">金色点为酒庄样板层（放大至产区级别可见，县级近似位置，待逐条核验）。</p>
   </section>
 
   <section class="mt-10" aria-labelledby="regions-heading">
@@ -128,8 +130,31 @@ const grouped = countries
     );
   })()}
 
+  <section class="mt-12" aria-labelledby="wineries-heading">
+    <h2 id="wineries-heading" class="font-display text-xl font-bold">酒庄样板（宁夏 · 新疆）</h2>
+    <p class="mt-1 text-sm text-graphite/70">
+      酒庄层为样板骨架：位置为县级近似中心，品种为产区常见种植，创立年份、地块与评分等具体档案待酒庄官方资料逐条核验后填充，不虚构。
+    </p>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {wineries.map((w) => (
+        <article class="rounded-lg border border-champagne/70 bg-white/70 p-4" id={w.id}>
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <h3 class="font-display text-lg font-bold text-graphite">{w.name.zh}</h3>
+            <StatusPill status={w.verification_status} tier="酒庄" />
+          </div>
+          <p class="text-sm text-graphite/55">{w.name.en}</p>
+          <p class="mt-1 font-mono text-xs text-graphite/50">{w.id} · 上级：{parentLabel(w)}</p>
+          {(w.attributes?.grapes?.length ?? 0) > 0 && (
+            <p class="mt-2 text-sm"><span class="font-semibold text-graphite">产区常见品种：</span>{(w.attributes?.grapes ?? []).map((g) => <span class="mr-1 inline-block rounded bg-champagne/30 px-2 py-0.5 text-xs font-semibold text-graphite">{g.zh}</span>)}</p>
+          )}
+          {w.notes && <p class="mt-2 text-xs text-graphite/60">{w.notes}</p>}
+        </article>
+      ))}
+    </div>
+  </section>
+
   <p class="mt-10 text-sm text-graphite/70">
-    知识关联规范：国家 → 产区 → 法定产区 → 酒庄 → 酒款 → 年份 → 品种 → 品鉴 → 专家观点 → 市场观察（当前已填充至产区/法定产区层）。
+    知识关联规范：国家 → 产区 → 法定产区 → 酒庄 → 酒款 → 年份 → 品种 → 品鉴 → 专家观点 → 市场观察（当前已填充至酒庄样板层，酒款/年份待档案核验后填充）。
     产区数字（海拔、降雨、产量）一律带来源、时点与待核标记，不写裸数字。
   </p>
 </BaseLayout>

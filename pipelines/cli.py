@@ -129,11 +129,12 @@ def cmd_validate(_args) -> int:
         if v.get("status") != "sourced":
             errors.append(f"variables {v.get('id')}: status must be 'sourced'")
 
-    # 5) Seed entities (Atlas sample regions)
-    seed_path = ROOT / "data" / "seed" / "regions.json"
-    if seed_path.exists():
-        for ent in json.loads(seed_path.read_text(encoding="utf-8")).get("entities", []):
-            _validate_instance(validator_cls, ROOT / "schemas" / "entities" / "wine-graph.schema.json", ent, f"seed {ent.get('id')}", errors)
+    # 5) Seed entities (Atlas sample regions + wineries)
+    for seed_name in ("regions.json", "wineries.json"):
+        seed_path = ROOT / "data" / "seed" / seed_name
+        if seed_path.exists():
+            for ent in json.loads(seed_path.read_text(encoding="utf-8")).get("entities", []):
+                _validate_instance(validator_cls, ROOT / "schemas" / "entities" / "wine-graph.schema.json", ent, f"seed {ent.get('id')}", errors)
 
     if errors:
         print("VALIDATION FAILED")

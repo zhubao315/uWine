@@ -100,6 +100,11 @@ export function getRegions(): RegionEntity[] {
   return data.entities;
 }
 
+export function getWineries(): RegionEntity[] {
+  const data = readJson<{ entities: RegionEntity[] }>('data/seed/wineries.json', { entities: [] });
+  return data.entities;
+}
+
 /** The 12 practical manuals shipped with 《一杯酒的变量》, verified against the vault file listing (2026-12-15). */
 export const KNOWLEDGE_MODULES: { chapter: number; manual: string; variableId: string; title: string }[] = [
   { chapter: 1, manual: '坐标系实操手册', variableId: 'v01-coordinate', title: '先定坐标系，再开瓶' },
