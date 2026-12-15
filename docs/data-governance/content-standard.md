@@ -69,7 +69,7 @@
 | disputed/retracted（任一轨） | — | 同值优先（disputed > retracted > pending） |
 
 - **国家 scaffolding 豁免**：15 个 country 实体无 verification 块、质心 manual-approx，仅作地图分组；其 `verification_status` 固定 pending 不得转正，直至补双轨核验（审计 §2 C 级）。
-- **迁移清单（本轮实测，Round 02 只登记不执行）**：双轨均为 verified 的地理实体 **47** 个；stored=verified 但 rollup 应为 pending 的 **3** 个：`appellation-chianti-classico`、`appellation-barolo`、`region-shandong-jiaodong`（profile verified、coordinates unverified）。迁移时降级这 3 个并补坐标核验，禁止改双轨状态对齐单值。
+- **迁移清单（Round 02 只登记不执行；计数随并行 Atlas 核验进度变动，M1 执行前须复测）**：Round 02 时点双轨均为 verified 的地理实体 47 个、stored=verified 但 rollup 应为 pending 的 3 个（`appellation-chianti-classico`、`appellation-barolo`、`region-shandong-jiaodong`）。同日后续并行 Atlas 核验将另 4 个实体的 profile 提升为 verified（stored 同步转正）而坐标仍 unverified——`region-elqui`、`appellation-medoc`、`region-yunnan-shangrila`、`appellation-rioja-alavesa`——迁移名单现为 **7 个**（双轨双 verified 相应增至 53、stored verified 60，以测试 `TestVerificationRollup` 锁定名单为准）。迁移时降级名单内实体并补坐标核验，禁止改双轨状态对齐单值。
 - 对外口径：禁止宣称「官方核验 N 个产区」；正确表述为「profile 经二级来源交叉核验的产区档案 N 个（审计 B 级）」。
 
 ## 5. 关联规范（注册表：`schemas/relations.registry.json`）

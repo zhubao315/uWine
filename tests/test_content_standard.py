@@ -165,8 +165,14 @@ class TestRelationsRegistry(unittest.TestCase):
 
 
 class TestVerificationRollup(unittest.TestCase):
-    # Migration M1 list (content-standard.md §4), measured 2026-12-15.
-    EXPECTED_ROLLUP_MISMATCH = {"appellation-chianti-classico", "appellation-barolo", "region-shandong-jiaodong"}
+    # Migration M1 list (content-standard.md §4). Originally 3 entities
+    # (measured 2026-12-15 round-02); a concurrent Atlas verification session
+    # promoted 4 more profiles to verified later the same day while their
+    # coordinates stayed unverified, expanding the list to 7. Re-measure at M1.
+    EXPECTED_ROLLUP_MISMATCH = {
+        "appellation-chianti-classico", "appellation-barolo", "region-shandong-jiaodong",
+        "region-elqui", "appellation-medoc", "region-yunnan-shangrila", "appellation-rioja-alavesa",
+    }
 
     @staticmethod
     def rollup(entity):
