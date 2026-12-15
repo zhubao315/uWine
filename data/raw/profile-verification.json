@@ -1,0 +1,1181 @@
+{
+  "method": "Wikipedia intro anchor cross-check (existence + grape mention). No article prose stored.",
+  "checked_at": "2026-12-15",
+  "verified": 50,
+  "total": 62,
+  "records": [
+    {
+      "id": "region-bordeaux",
+      "title": "Bordeaux wine",
+      "article_title": "Bordeaux wine",
+      "qid": "Q168461",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Cabernet Sauvignon",
+          "Merlot",
+          "Cabernet Franc"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "appellation-medoc",
+      "title": "Médoc",
+      "article_title": "Médoc",
+      "qid": "Q1435049",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": false,
+        "coord_article": [
+          -1.0,
+          45.0
+        ],
+        "coord_close": true
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-burgundy",
+      "title": "Burgundy wine",
+      "article_title": "Burgundy wine",
+      "qid": "Q1016093",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Pinot Noir",
+          "Chardonnay"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          4.8644,
+          47.0581
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-rhone",
+      "title": "Rhône wine",
+      "article_title": "Rhône wine",
+      "qid": "Q1891041",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Syrah",
+          "Grenache"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-loire",
+      "title": "Loire Valley (wine)",
+      "article_title": "Loire Valley (wine)",
+      "qid": "Q1954580",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Sauvignon Blanc",
+          "Chenin Blanc",
+          "Cabernet Franc"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-champagne",
+      "title": "Champagne (wine region)",
+      "article_title": "Champagne wine region",
+      "qid": "Q2428809",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Pinot Noir",
+          "Pinot Meunier",
+          "Chardonnay"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          4.0,
+          49.0
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-alsace",
+      "title": "Alsace wine",
+      "article_title": "Alsace wine",
+      "qid": "Q80114014",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Riesling",
+          "Gewürztraminer",
+          "Pinot Gris"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-languedoc",
+      "title": "Languedoc-Roussillon wine",
+      "article_title": "Languedoc-Roussillon wine",
+      "qid": "Q1805438",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Grenache",
+          "Syrah"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-provence",
+      "title": "Provence wine",
+      "article_title": "Provence wine",
+      "qid": "Q815934",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Grenache",
+          "Cinsault",
+          "Rolle (Vermentino)"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-jura",
+      "title": "Jura wine",
+      "article_title": "Jura wine",
+      "qid": "Q1713793",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Savagnin",
+          "Poulsard"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          5.9134,
+          46.8715
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-beaujolais",
+      "title": "Beaujolais wine",
+      "article_title": "Beaujolais",
+      "qid": "Q616",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Gamay"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": [
+          4.65,
+          46.15
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-tuscany",
+      "title": "Tuscan wine",
+      "article_title": "Tuscan wine",
+      "qid": "Q30889522",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Sangiovese",
+          "Cabernet Sauvignon",
+          "Merlot"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          11.2542,
+          43.7714
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "appellation-chianti-classico",
+      "title": "Chianti Classico",
+      "article_title": "Chianti",
+      "qid": "Q750979",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Sangiovese"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-piedmont",
+      "title": "Piedmont wine",
+      "article_title": "Piedmont wine",
+      "qid": "Q16590178",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Nebbiolo",
+          "Barbera",
+          "Dolcetto"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "appellation-barolo",
+      "title": "Barolo DOCG",
+      "article_title": "Barolo",
+      "qid": "Q808584",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Nebbiolo"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-veneto",
+      "title": "Veneto wine",
+      "article_title": "Venetian wine",
+      "qid": "Q4013663",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Corvina",
+          "Garganega",
+          "Glera (Prosecco)"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-sicily",
+      "title": "Sicily",
+      "article_title": "Sicily",
+      "qid": "Q1460",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Nerello Mascalese",
+          "Catarratto"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          14.0,
+          37.5
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-puglia",
+      "title": "Apulia",
+      "article_title": "Apulia",
+      "qid": "Q1447",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Primitivo"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          16.0,
+          41.0
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-friuli",
+      "title": "Friuli-Venezia Giulia wine",
+      "article_title": "Friuli-Venezia Giulia wine",
+      "qid": "Q443118",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Friulano",
+          "Riesling"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          13.807,
+          45.641
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-rioja",
+      "title": "Rioja wine region",
+      "article_title": "Rioja DOCa",
+      "qid": "Q1569384",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Tempranillo",
+          "Garnacha",
+          "Viura"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          -2.4333,
+          42.45
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "appellation-rioja-alavesa",
+      "title": "Rioja Alavesa",
+      "article_title": "Rioja Alavesa",
+      "qid": "Q282024",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": false,
+        "coord_article": [
+          -2.6033,
+          42.5531
+        ],
+        "coord_close": true
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-ribera-del-duero",
+      "title": "Ribera del Duero",
+      "article_title": "Ribera del Duero",
+      "qid": "Q2167338",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Tempranillo"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": [
+          -3.6833,
+          41.6833
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-priorat",
+      "title": "Priorat",
+      "article_title": "Priorat",
+      "qid": "Q15377",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": true,
+        "coord_article": [
+          0.8167,
+          41.1333
+        ],
+        "coord_close": true
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-rias-baixas",
+      "title": "Rías Baixas",
+      "article_title": "Rías Baixas",
+      "qid": "Q1482982",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Albariño"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-douro",
+      "title": "Douro DOC",
+      "article_title": "Douro DOC",
+      "qid": "Q140379672",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Touriga Nacional",
+          "Touriga Franca"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          -7.7989,
+          41.1017
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-alentejo",
+      "title": "Alentejo wine",
+      "article_title": "Alentejo wine",
+      "qid": "Q2832668",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-madeira",
+      "title": "Madeira wine",
+      "article_title": "Madeira wine",
+      "qid": "Q27697",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Malmsey (Malvasia)",
+          "Bual"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-vinho-verde",
+      "title": "Vinho Verde",
+      "article_title": "Vinho Verde",
+      "qid": "Q1067753",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Arinto",
+          "Alvarinho (Albariño)"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-mosel",
+      "title": "Mosel wine",
+      "article_title": "Moselle wine",
+      "qid": "Q108989191",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Riesling"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-rheingau",
+      "title": "Rheingau",
+      "article_title": "Rheingau",
+      "qid": "Q212376",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Riesling"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-pfalz",
+      "title": "Palatinate wine region",
+      "article_title": "Palatinate (wine region)",
+      "qid": "Q185439",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Riesling",
+          "Pinot Noir",
+          "Pinot Gris"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-baden",
+      "title": "Baden (wine region)",
+      "article_title": "Baden (wine region)",
+      "qid": "Q647902",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Pinot Noir",
+          "Pinot Gris"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-wachau",
+      "title": "Wachau",
+      "article_title": "Wachau",
+      "qid": "Q192201",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Riesling",
+          "Grüner Veltliner"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          15.4342,
+          48.3644
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-burgenland",
+      "title": "Burgenland",
+      "article_title": "Burgenland",
+      "qid": "Q43210",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": true,
+        "coord_article": [
+          16.4167,
+          47.5
+        ],
+        "coord_close": true
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-napa-valley",
+      "title": "Napa Valley AVA",
+      "article_title": "Napa Valley AVA",
+      "qid": "Q1151105",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Cabernet Sauvignon",
+          "Chardonnay"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": [
+          -122.3302,
+          38.4012
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-sonoma",
+      "title": "Sonoma County wine",
+      "article_title": "Sonoma County wine",
+      "qid": "Q7562180",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Pinot Noir",
+          "Chardonnay"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-columbia-valley",
+      "title": "Columbia Valley AVA",
+      "article_title": "Columbia Valley AVA",
+      "qid": "Q2984578",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Cabernet Sauvignon",
+          "Merlot",
+          "Riesling"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": [
+          -119.9067,
+          46.3556
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-willamette",
+      "title": "Willamette Valley AVA",
+      "article_title": "Willamette Valley AVA",
+      "qid": "Q919057",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Pinot Noir",
+          "Pinot Gris"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": [
+          -123.0696,
+          45.3513
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-finger-lakes",
+      "title": "Finger Lakes AVA",
+      "article_title": "Finger Lakes AVA",
+      "qid": "Q5450198",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Riesling"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": [
+          -77.1312,
+          42.4865
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-barossa",
+      "title": "Barossa Valley",
+      "article_title": "Barossa Valley",
+      "qid": "Q698920",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Shiraz",
+          "Grenache"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          138.95,
+          -34.5333
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-margaret-river",
+      "title": "Margaret River wine region",
+      "article_title": "Margaret River (wine region)",
+      "qid": "Q6759841",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Cabernet Sauvignon",
+          "Sauvignon Blanc",
+          "Sémillon"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          115.075,
+          -33.955
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-yarra-valley",
+      "title": "Yarra Valley",
+      "article_title": "Yarra Valley",
+      "qid": "Q1400563",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Pinot Noir",
+          "Chardonnay"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          145.5228,
+          -37.7547
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-coonawarra",
+      "title": "Coonawarra",
+      "article_title": "Coonawarra",
+      "qid": "Q5167673",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-clare-valley",
+      "title": "Clare Valley wine region",
+      "article_title": "Clare Valley wine region",
+      "qid": "Q1612687",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Riesling",
+          "Shiraz"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          138.6,
+          -33.8833
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-marlborough",
+      "title": "Marlborough wine region",
+      "article_title": "Marlborough wine region",
+      "qid": "Q85783963",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Sauvignon Blanc",
+          "Pinot Noir"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-central-otago",
+      "title": "Central Otago wine region",
+      "article_title": "Central Otago wine region",
+      "qid": "Q5061573",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Pinot Noir"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-hawkes-bay",
+      "title": "Hawke's Bay wine region",
+      "article_title": "Hawke's Bay wine region",
+      "qid": "Q85765961",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Merlot",
+          "Syrah"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-maipo",
+      "title": "Maipo Valley",
+      "article_title": "Maipo Province",
+      "qid": "Q721450",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Cabernet Sauvignon"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          -70.7667,
+          -33.75
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-colchagua",
+      "title": "Colchagua Valley",
+      "article_title": "Colchagua Valley",
+      "qid": null,
+      "checks": {
+        "article_exists": false,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": false,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-casablanca",
+      "title": "Casablanca Valley",
+      "article_title": "Casablanca, Chile",
+      "qid": "Q3742",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Chardonnay",
+          "Sauvignon Blanc",
+          "Pinot Noir"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          -71.4167,
+          -33.3167
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-elqui",
+      "title": "Elqui Valley",
+      "article_title": "Elqui Valley",
+      "qid": "Q15946941",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-mendoza",
+      "title": "Mendoza wine region",
+      "article_title": "Mendoza wine",
+      "qid": "Q166014",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Malbec",
+          "Cabernet Sauvignon"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-uco-valley",
+      "title": "Uco Valley",
+      "article_title": "Uco Valley",
+      "qid": "Q7876801",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Malbec"
+        ],
+        "grape_ok": true,
+        "country_ok": false,
+        "coord_article": [
+          -69.1333,
+          -33.6167
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-stellenbosch",
+      "title": "Stellenbosch",
+      "article_title": "Stellenbosch",
+      "qid": "Q5460",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Cabernet Sauvignon"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          18.8614,
+          -33.9367
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-constantia",
+      "title": "Constantia (wine)",
+      "article_title": "Constantia (wine)",
+      "qid": "Q1127722",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Muscat"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-santorini",
+      "title": "Santorini (wine)",
+      "article_title": "Santorini (wine)",
+      "qid": "Q2223717",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Assyrtiko"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-ningxia-helan",
+      "title": "Ningxia",
+      "article_title": "Ningxia",
+      "qid": "Q57448",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-xinjiang-north",
+      "title": "Xinjiang",
+      "article_title": "Xinjiang",
+      "qid": "Q34800",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": true,
+        "coord_article": [
+          85.0,
+          41.0
+        ],
+        "coord_close": false
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-shandong-jiaodong",
+      "title": "Shandong",
+      "article_title": "Shandong",
+      "qid": "Q43407",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Cabernet Sauvignon",
+          "Chardonnay"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          118.4,
+          36.4
+        ],
+        "coord_close": true
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-hebei-changli",
+      "title": "Hebei",
+      "article_title": "Hebei",
+      "qid": "Q21208",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": true,
+        "coord_article": [
+          116.7,
+          39.3
+        ],
+        "coord_close": true
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-yunnan-shangrila",
+      "title": "Yunnan",
+      "article_title": "Yunnan",
+      "qid": "Q43194",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": true,
+        "coord_article": [
+          102.7089,
+          25.0494
+        ],
+        "coord_close": true
+      },
+      "result": "pending"
+    },
+    {
+      "id": "region-yamanashi-koshu",
+      "title": "Koshu (grape)",
+      "article_title": "Koshu (grape)",
+      "qid": "Q975110",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Koshu"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null
+      },
+      "result": "verified"
+    }
+  ]
+}

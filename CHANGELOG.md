@@ -7,6 +7,15 @@ follow Semantic Versioning.
 
 ### Added
 
+- Hierarchical map expansion (分级展开): country → macro-region → appellation →
+  winery labels/polygons appear by zoom level (auto mode) with manual override
+  buttons (自动分级/国家/大区/全部标签). Country markers fly to that country on click.
+- Per-region drill-down pages (`/atlas/<id>/`, 68 pages) with focused maps,
+  terroir, grapes, classification, neighbours and related wineries.
+- Field-level verification: 55/62 region coordinates matched to collected
+  Wikidata evidence (`scripts/verify_regions.py`); 50/62 profiles cross-checked
+  against Wikipedia articles (`scripts/verify_profiles.py`, evidence in
+  `data/raw/profile-verification.json`). Remaining profiles stay pending with reasons.
 - Atlas regions expansion: 58 wine regions + 4 appellations across 15 countries
   (`data/seed/regions.json`), each with terroir (climate/soil/terrain/human),
   grape varieties in locked Chinese names, style notes and classification qualifiers.

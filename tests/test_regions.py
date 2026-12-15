@@ -73,15 +73,23 @@ class TestVerificationAndDetailPages(unittest.TestCase):
         ents = load_regions()
         regions = [e for e in ents if e["entity_type"] in ("region", "appellation")]
         verified = 0
+        profile_verified = 0
         for e in regions:
             ver = (e.get("attributes") or {}).get("verification") or {}
             self.assertIn("coordinates", ver, f"{e['id']} missing coordinate verification")
             self.assertIn("profile", ver, f"{e['id']} missing profile verification")
-            self.assertEqual(ver["profile"]["status"], "pending", f"{e['id']} profile must not be falsely verified")
+            # profile may be verified (secondary cross-check) or pending, but a
+            # verified profile MUST carry evidence and stay in sync with the entity.
+            self.assertIn(ver["profile"]["status"], ("verified", "pending"), f"{e['id']} bad profile status")
+            if ver["profile"]["status"] == "verified":
+                profile_verified += 1
+                self.assertTrue(ver["profile"].get("evidence"), f"{e['id']} profile verified without evidence")
+                self.assertEqual(e["verification_status"], "verified")
             if ver["coordinates"]["status"] == "verified":
                 verified += 1
                 self.assertTrue(ver["coordinates"].get("evidence"), f"{e['id']} verified without evidence")
         self.assertGreaterEqual(verified, 50, f"expected >=50 coordinate-verified regions, got {verified}")
+        self.assertGreaterEqual(profile_verified, 40, f"expected >=40 profile-verified regions, got {profile_verified}")
 
     def test_detail_route_exists(self):
         route = ROOT / "apps" / "site" / "src" / "pages" / "atlas" / "[id].astro"

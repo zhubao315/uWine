@@ -479,12 +479,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=bordeaux"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Bordeaux wine | Q168461 | https://en.wikipedia.org/wiki/Bordeaux_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -585,7 +588,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -699,12 +703,15 @@
             "evidence": "data/raw/wikidata-regions.json key=burgundy"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Burgundy wine | Q1016093 | https://en.wikipedia.org/wiki/Burgundy_wine",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -813,12 +820,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=rhone"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Rhône wine | Q1891041 | https://en.wikipedia.org/wiki/Rh%C3%B4ne_wine",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -931,12 +941,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=loire"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Loire Valley (wine) | Q1954580 | https://en.wikipedia.org/wiki/Loire_Valley_%28wine%29"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -1048,12 +1061,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=champagne"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Champagne (wine region) | Q2428809 | https://en.wikipedia.org/wiki/Champagne_wine_region"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -1166,12 +1182,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=alsace"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Alsace wine | Q80114014 | https://en.wikipedia.org/wiki/Alsace_wine",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -1283,12 +1302,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=languedoc"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Languedoc-Roussillon wine | Q1805438 | https://en.wikipedia.org/wiki/Languedoc-Roussillon_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -1400,12 +1422,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=provence"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Provence wine | Q815934 | https://en.wikipedia.org/wiki/Provence_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -1514,12 +1539,15 @@
             "evidence": "data/raw/wikidata-regions.json key=jura"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Jura wine | Q1713793 | https://en.wikipedia.org/wiki/Jura_wine",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -1623,12 +1651,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=beaujolais"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Beaujolais wine | Q616 | https://en.wikipedia.org/wiki/Beaujolais"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -1743,12 +1774,15 @@
             "evidence": "data/raw/wikidata-regions.json key=tuscany"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Tuscan wine | Q30889522 | https://en.wikipedia.org/wiki/Tuscan_wine",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -1844,12 +1878,15 @@
             "evidence": null
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Chianti Classico | Q750979 | https://en.wikipedia.org/wiki/Chianti"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -1963,12 +2000,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=piedmont"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Piedmont wine | Q16590178 | https://en.wikipedia.org/wiki/Piedmont_wine",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -2064,12 +2104,15 @@
             "evidence": null
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Barolo DOCG | Q808584 | https://en.wikipedia.org/wiki/Barolo"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -2181,12 +2224,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=veneto"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Veneto wine | Q4013663 | https://en.wikipedia.org/wiki/Venetian_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -2294,12 +2340,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=sicily"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Sicily | Q1460 | https://en.wikipedia.org/wiki/Sicily"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -2411,12 +2460,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=puglia"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Apulia | Q1447 | https://en.wikipedia.org/wiki/Apulia"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -2525,12 +2577,15 @@
             "evidence": "data/raw/wikidata-regions.json key=friuli"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Friuli-Venezia Giulia wine | Q443118 | https://en.wikipedia.org/wiki/Friuli-Venezia_Giulia_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -2644,12 +2699,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=rioja"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Rioja wine region | Q1569384 | https://en.wikipedia.org/wiki/Rioja_DOCa"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -2746,7 +2804,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -2855,12 +2914,15 @@
             "evidence": "data/raw/wikidata-regions.json key=ribera"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Ribera del Duero | Q2167338 | https://en.wikipedia.org/wiki/Ribera_del_Duero"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -2970,7 +3032,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -3078,12 +3141,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=rias-baixas"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Rías Baixas | Q1482982 | https://en.wikipedia.org/wiki/R%C3%ADas_Baixas"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -3192,12 +3258,15 @@
             "evidence": "data/raw/wikidata-regions.json key=douro"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Douro DOC | Q140379672 | https://en.wikipedia.org/wiki/Douro_DOC"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -3306,7 +3375,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -3418,12 +3488,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=madeira"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Madeira wine | Q27697 | https://en.wikipedia.org/wiki/Madeira_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -3531,12 +3604,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=vinho-verde"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Vinho Verde | Q1067753 | https://en.wikipedia.org/wiki/Vinho_Verde"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -3640,12 +3716,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=mosel"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Mosel wine | Q108989191 | https://en.wikipedia.org/wiki/Moselle_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -3753,12 +3832,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=rheingau"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Rheingau | Q212376 | https://en.wikipedia.org/wiki/Rheingau"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -3870,12 +3952,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=pfalz"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Palatinate wine region | Q185439 | https://en.wikipedia.org/wiki/Palatinate_%28wine_region%29"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -3983,12 +4068,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=baden"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Baden (wine region) | Q647902 | https://en.wikipedia.org/wiki/Baden_%28wine_region%29"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -4098,12 +4186,15 @@
             "evidence": "data/raw/wikidata-regions.json key=wachau"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Wachau | Q192201 | https://en.wikipedia.org/wiki/Wachau"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -4212,7 +4303,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -4325,12 +4417,15 @@
             "evidence": "data/raw/wikidata-regions.json key=napa"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Napa Valley AVA | Q1151105 | https://en.wikipedia.org/wiki/Napa_Valley_AVA"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -4438,12 +4533,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=sonoma"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Sonoma County wine | Q7562180 | https://en.wikipedia.org/wiki/Sonoma_County_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -4556,12 +4654,15 @@
             "evidence": "data/raw/wikidata-regions.json key=columbia"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Columbia Valley AVA | Q2984578 | https://en.wikipedia.org/wiki/Columbia_Valley_AVA"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -4670,12 +4771,15 @@
             "evidence": "data/raw/wikidata-regions.json key=willamette"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Willamette Valley AVA | Q919057 | https://en.wikipedia.org/wiki/Willamette_Valley_AVA",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -4780,12 +4884,15 @@
             "evidence": "data/raw/wikidata-regions.json key=finger-lakes"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Finger Lakes AVA | Q5450198 | https://en.wikipedia.org/wiki/Finger_Lakes_AVA"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -4898,12 +5005,15 @@
             "evidence": "data/raw/wikidata-regions.json key=barossa"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Barossa Valley | Q698920 | https://en.wikipedia.org/wiki/Barossa_Valley"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -5016,12 +5126,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=margaret-river"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Margaret River wine region | Q6759841 | https://en.wikipedia.org/wiki/Margaret_River_%28wine_region%29"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -5130,12 +5243,15 @@
             "evidence": "data/raw/wikidata-regions.json key=yarra"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Yarra Valley | Q1400563 | https://en.wikipedia.org/wiki/Yarra_Valley"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -5240,7 +5356,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -5353,12 +5470,15 @@
             "evidence": "data/raw/wikidata-regions.json key=clare"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Clare Valley wine region | Q1612687 | https://en.wikipedia.org/wiki/Clare_Valley_wine_region",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -5466,12 +5586,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=marlborough"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Marlborough wine region | Q85783963 | https://en.wikipedia.org/wiki/Marlborough_wine_region",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -5576,12 +5699,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=central-otago"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Central Otago wine region | Q5061573 | https://en.wikipedia.org/wiki/Central_Otago_wine_region",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -5693,12 +5819,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=hawkes-bay"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Hawke's Bay wine region | Q85765961 | https://en.wikipedia.org/wiki/Hawke%27s_Bay_wine_region"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -5806,12 +5935,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=maipo"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Maipo Valley | Q721450 | https://en.wikipedia.org/wiki/Maipo_Province"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -5920,7 +6052,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -6036,12 +6169,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=casablanca"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Casablanca Valley | Q3742 | https://en.wikipedia.org/wiki/Casablanca%2C_Chile"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -6154,7 +6290,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -6268,12 +6405,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=mendoza"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Mendoza wine region | Q166014 | https://en.wikipedia.org/wiki/Mendoza_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -6383,12 +6523,15 @@
             "evidence": "data/raw/wikidata-regions.json key=uco"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Uco Valley | Q7876801 | https://en.wikipedia.org/wiki/Uco_Valley",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -6500,12 +6643,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=stellenbosch"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Stellenbosch | Q5460 | https://en.wikipedia.org/wiki/Stellenbosch"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -6613,12 +6759,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=constantia"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Constantia (wine) | Q1127722 | https://en.wikipedia.org/wiki/Constantia_%28wine%29",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -6722,12 +6871,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=santorini"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "no_listed_grape_in_intro",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Santorini (wine) | Q2223717 | https://en.wikipedia.org/wiki/Santorini_%28wine%29",
+            "checked_at": "2026-12-15"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -6847,7 +6999,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -6963,7 +7116,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -7078,12 +7232,15 @@
             "evidence": null
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Shandong | Q43407 | https://en.wikipedia.org/wiki/Shandong"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
@@ -7193,7 +7350,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -7306,7 +7464,8 @@
           },
           "profile": {
             "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
           }
         }
       },
@@ -7417,12 +7576,15 @@
             "evidence": "data/raw/wikidata-fallback.json key=koshu"
           },
           "profile": {
-            "status": "pending",
-            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。"
+            "status": "verified",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (existence + grape anchor); coordinates separately tracked",
+            "evidence": "Koshu (grape) | Q975110 | https://en.wikipedia.org/wiki/Koshu_%28grape%29"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],

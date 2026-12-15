@@ -33,16 +33,17 @@ const grouped = countries
     Wine Atlas <span class="text-lg font-sans font-normal text-graphite/60">世界葡萄酒产区（{regions.length} 个产区/法定产区）</span>
   </h1>
   <p class="mt-3 max-w-3xl text-graphite/80">
+    地图<b>分级展开</b>：世界视角显示国家，放大后依次展开大产区、子产区与酒庄（也可用上方开关手动切换层级）。
     面状色块为<b>示意范围</b>（虚线边框，非官方/法定边界）：由每产区采集的中心点坐标生成近似轮廓。
-    法定边界须待各产区组织官方 GIS 数据核验后替换。点击色块查看主要品种与气候摘要，
-    向下滚动逐产区查看风土四维（气候/土壤/地形/人文）、主要品种、风格与分级口径。
+    点击任意标签或色块进入该产区详情页，查看风土四维（气候/土壤/地形/人文）、主要品种、风格与分级口径。
   </p>
   <p class="mt-2 text-sm text-graphite/60">
-    数据来源：{all[0] ? '' : ''}中心点坐标经 Wikidata/Wikipedia 批量采集（`scripts/collect_wikidata.py`、`collect_fallback.py`，原始证据 `data/raw/wikidata-*.json`）；档案为本站原创摘要，分级与数字带口径标注，状态统一为「待核验」，待逐产区对官方来源复核后升级。
+    数据来源：中心点坐标经 Wikidata/Wikipedia 批量采集（`scripts/collect_wikidata.py`、`collect_fallback.py`，原始证据 `data/raw/wikidata-*.json`）；
+    坐标与档案按字段级核验（逐产区「核验状态」见详情页），分级与数字带口径标注。
   </p>
 
   <section class="mt-8" aria-label="产区地图">
-    <AtlasMap regions={regions} wineries={wineries} client:load />
+    <AtlasMap regions={regions} wineries={wineries} countries={countries} client:load />
     <p class="mt-1 text-xs text-graphite/60">金色点为酒庄样板层（放大至产区级别可见，县级近似位置，待逐条核验）。</p>
   </section>
 

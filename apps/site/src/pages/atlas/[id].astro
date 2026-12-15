@@ -90,7 +90,7 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
   </header>
 
   <section class="mt-8" aria-label={`${entity.name.zh}地图`}>
-    <AtlasMap regions={mapRegions} wineries={mapWineries} client:load />
+    <AtlasMap regions={mapRegions} wineries={mapWineries} focusId={entity.id} client:load />
   </section>
 
   {(a.styles?.length ?? 0) > 0 && (
@@ -144,7 +144,7 @@ const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter
       <div><dt class="inline font-semibold text-graphite">中心点坐标：</dt><dd class="inline">{a.centroid ? `${a.centroid[1].toFixed(4)}°, ${a.centroid[0].toFixed(4)}°` : '—'}</dd></div>
       <div><dt class="inline font-semibold text-graphite">坐标来源：</dt><dd class="inline">{a.centroid_source ?? '—'}{a.qid ? ` · Wikidata ${a.qid}` : ''}</dd></div>
       <div><dt class="inline font-semibold text-graphite">坐标核验：</dt><dd class="inline">{coordStatus === 'verified' ? `已核验（${a.verification?.coordinates?.evidence ?? 'Wikidata'}）` : '近似中心，未核验'}</dd></div>
-      <div><dt class="inline font-semibold text-graphite">档案状态：</dt><dd class="inline">{a.verification?.profile?.status ?? entity.verification_status}（{a.verification?.profile?.note ?? '待各产区官方来源逐条复核'}）</dd></div>
+      <div><dt class="inline font-semibold text-graphite">档案状态：</dt><dd class="inline">{(a.verification?.profile?.status ?? entity.verification_status) === 'verified' ? '已核验（对照维基百科条目交叉核验，二级来源）' : `待复核（${a.verification?.profile?.note ?? '待各产区官方来源逐条复核'}）`}</dd></div>
       <div><dt class="inline font-semibold text-graphite">示意范围：</dt><dd class="inline">{a.schematic_extent ? `近似轮廓（约 ${a.schematic_extent.approx_radius_km} km 半径量级，非官方边界）` : '国家级条目无色块'}</dd></div>
       <div><dt class="inline font-semibold text-graphite">数据来源：</dt><dd class="inline font-mono text-xs">{entity.source_ids.join(', ')}</dd></div>
     </dl>
