@@ -1,0 +1,18 @@
+{
+  "observation_id": "po-example-001",
+  "wine_id": "wine-example",
+  "vintage_id": "vintage-example",
+  "merchant_id": "merchant-example",
+  "market": "CN",
+  "price": 888.0,
+  "currency": "CNY",
+  "bottle_size_ml": 750,
+  "tax_included": true,
+  "shipping_included": false,
+  "offer_type": "retail",
+  "observed_at": "2026-12-15T08:00:00Z",
+  "source_id": "src-synthetic-sample",
+  "availability": "in_stock",
+  "verification_status": "pending",
+  "notes": "合成样例。单个报价不构成价格异常；不得表述为投机类机会。"
+}

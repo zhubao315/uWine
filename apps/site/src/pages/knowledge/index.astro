@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { KNOWLEDGE_MODULES, getVariables } from '../../lib/data';
+
+const modules = KNOWLEDGE_MODULES;
+const variables = getVariables();
+const varById = new Map(variables.map((v) => [v.id, v]));
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+---
+
+<BaseLayout title="Wine Knowledge 知识体系" description="以 12 变量框架为骨架的葡萄酒知识体系：12 本实操手册模块、品种与产区关系、来源与审核状态。">
+  <h1 class="font-display text-3xl font-bold text-graphite">Wine Knowledge <span class="text-lg font-sans font-normal text-graphite/60">专业知识体系</span></h1>
+  <p class="mt-3 max-w-3xl text-graphite/80">
+    知识不是文章堆砌：每个模块对应一个章节变量、一次对照实验与一组结构化字段，
+    并保留来源、审核状态与更新时间。商业宣传文案不当作客观专业结论。
+  </p>
+
+  <section class="mt-8" aria-labelledby="modules-heading">
+    <h2 id="modules-heading" class="font-display text-xl font-bold">12 本实操手册模块</h2>
+    <p class="mt-1 text-sm text-graphite/70">
+      模块清单核对自《一杯酒的变量》书工程目录（12 本实操手册，2026-12-15 实测存在）。
+      点击任一模块查看其变量定义与实验设计（框架页）。
+    </p>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {modules.map((m) => {
+        const v = varById.get(m.variableId);
+        return (
+          <article class="rounded-lg border border-champagne/70 bg-white/70 p-5">
+            <p class="text-xs font-bold uppercase tracking-widest text-olive">第 {m.chapter} 章 · {v?.concept ?? ''}</p>
+            <h3 class="mt-1 font-display text-lg font-bold text-graphite">{m.title}</h3>
+            <p class="mt-1 font-mono text-xs text-graphite/60">{m.manual}.md</p>
+            <p class="mt-2 text-sm text-graphite/80">{v?.plain ?? ''}</p>
+            <p class="mt-1 text-sm text-graphite/70">实验：{v?.experiment ?? '—'}</p>
+            <a class="mt-3 inline-block text-sm font-semibold text-burgundy underline-offset-4 hover:underline" href={`${href('framework/')}#v-${m.variableId}`}>
+              查看变量定义 →
+            </a>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="mt-12 grid gap-4 md:grid-cols-2" aria-label="知识规范">
+    <article class="rounded-lg bg-parchment p-6 text-sm">
+      <h2 class="font-display text-lg font-bold text-graphite">知识关联</h2>
+      <p class="mt-2 text-graphite/80">
+        国家 → 产区 → 子产区/法定产区 → 葡萄园 → 酒庄 → 品种 → 酒款 → 年份 → 工艺 → 品鉴 → 评价 → 奖项。
+        支持中英文检索与别名消歧；每个实体必须支持来源、审核、更新时间与版权标记。
+      </p>
+    </article>
+    <article class="rounded-lg bg-parchment p-6 text-sm">
+      <h2 class="font-display text-lg font-bold text-graphite">引用与版权</h2>
+      <p class="mt-2 text-graphite/80">
+        只做短引用与事实摘要并保留出处链接；不复制付费报告全文、酒评原文或受版权图片。
+        允许公开不等于允许商业再利用，详见仓库 <code class="font-mono">docs/data-governance/</code>。
+      </p>
+    </article>
+  </section>
+</BaseLayout>

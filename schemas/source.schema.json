@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uwine.example/schemas/source.schema.json",
+  "title": "uWine Source",
+  "description": "Registry entry for a source. Every intelligence record must resolve to one of these.",
+  "type": "object",
+  "required": [
+    "source_id", "name", "domain", "authority_level", "license_status",
+    "allowed_use", "collection_method", "update_frequency", "registered_at"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "source_id": { "type": "string", "pattern": "^src-[a-z0-9_-]+$" },
+    "name": { "type": "string", "minLength": 1 },
+    "domain": { "type": "string", "minLength": 1 },
+    "type": {
+      "type": "string",
+      "enum": ["official_body", "government", "appellation_authority", "winery_official", "award_organizer", "professional_media", "commercial_service", "expert", "social", "unknown"]
+    },
+    "authority_level": { "type": "string", "enum": ["A", "B", "C", "pending"] },
+    "license_status": { "type": "string", "enum": ["open", "licensed", "restricted", "unknown", "pending"] },
+    "allowed_use": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "enum": ["fact", "summary", "link", "price_observation", "quote_short", "none"] }
+    },
+    "collection_method": { "type": "string", "enum": ["manual", "official_api", "rss", "html_fetch", "licensed_feed", "pending"] },
+    "update_frequency": { "type": "string", "enum": ["realtime", "daily", "weekly", "monthly", "annual", "irregular", "unknown"] },
+    "registered_at": { "type": "string", "format": "date" },
+    "last_verified_at": { "type": ["string", "null"], "format": "date", "description": "null means the source has not yet been independently verified." },
+    "last_success_at": { "type": ["string", "null"], "format": "date-time" },
+    "last_error": { "type": ["string", "null"] },
+    "notes": { "type": "string" }
+  }
+}

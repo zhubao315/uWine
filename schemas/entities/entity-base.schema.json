@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uwine.example/schemas/entities/entity-base.schema.json",
+  "title": "uWine entity base conventions",
+  "description": "Shared field contracts. Entity files repeat these inline so each schema can be validated standalone without network resolution.",
+  "type": "object",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]{1,63}$",
+      "description": "Stable, lowercase, machine-readable identifier."
+    },
+    "localizedName": {
+      "type": "object",
+      "required": ["zh"],
+      "additionalProperties": false,
+      "properties": {
+        "zh": { "type": "string", "minLength": 1 },
+        "en": { "type": "string" },
+        "aliases": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "sourceRef": {
+      "type": "object",
+      "required": ["source_id"],
+      "additionalProperties": false,
+      "properties": {
+        "source_id": { "type": "string", "pattern": "^src-[a-z0-9_-]+$" },
+        "url": { "type": "string", "format": "uri" },
+        "quote": { "type": "string", "description": "Short quote only; no full-text copying." },
+        "accessed_at": { "type": "string", "format": "date-time" }
+      }
+    },
+    "verificationStatus": {
+      "type": "string",
+      "enum": ["verified", "pending", "disputed", "retracted"]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low"]
+    },
+    "date": { "type": "string", "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$" },
+    "dateTime": { "type": "string", "format": "date-time" },
+    "licenseStatus": {
+      "type": "string",
+      "enum": ["open", "licensed", "restricted", "unknown", "pending"]
+    }
+  }
+}

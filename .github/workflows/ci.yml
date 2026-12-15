@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pipeline:
+    name: Pipeline validation and tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install validation dependencies
+        run: python -m pip install pyyaml jsonschema
+      - name: Validate data and governance
+        run: python -m pipelines.cli validate
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Dry-run pipeline (must not write state)
+        run: python -m pipelines.cli run --dry-run > /tmp/run.json && python -m pipelines.cli report --dry-run > /tmp/report.md
+
+  site:
+    name: Site typecheck and build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: apps/site/package-lock.json
+      - name: Install
+        run: npm ci
+      - name: Typecheck
+        run: npm run check
+      - name: Build
+        run: npm run build
+      - name: Check internal links
+        run: python3 ../../scripts/check_links.py dist

@@ -1,0 +1,45 @@
+# NOTICE — licensing and data terms
+
+## 1. Code
+
+Source code in `apps/site/`, `pipelines/`, `tests/` and `scripts/` is MIT licensed (see `LICENSE`).
+
+## 2. Original content and methodology
+
+The **12 Variables Framework** and its explanatory text are derived from the work
+《一杯酒的变量：一个东方饮者的葡萄酒实验》 by 朱宝 (author). The canonical sources are:
+
+- `04-统一口径表.md` — writing and terminology lock
+- `01-立书文档.md` — 12-chapter structure lock
+- `12变量统一规范.md` — concept constitution (variable layers and 13-field specification)
+
+These texts are **© the author**. They are included in this repository as structured
+schema/contract data for demonstration and reference under **CC BY-NC 4.0**
+(attribution, non-commercial). Commercial reuse requires separate authorization.
+
+The framework data in `data/curated/variables.json` records `source_note` for each
+variable. Do not add self-invented variables or change the count of 12.
+
+## 3. Samples and synthetic data
+
+All records under `data/examples/`, `data/seed/` and `data/raw/` are **synthetic
+samples** with `*_example` identifiers and explicit `verification_status`. They are
+not claims about real wines, wineries, ratings, awards or prices.
+
+## 4. Third-party data
+
+- Official bodies (OIV, governments, appellation authorities) and award organizers:
+  only facts they publish, with `source_id` and `published_at` recorded.
+- Professional media: short factual summaries and links; **no full-text copying** and
+  no reproduction of copyrighted images.
+- Commercial price services: only within the terms of their license; price observations
+  must retain `source_id` and `observed_at`.
+- Social platforms: leads only; never published without secondary verification.
+
+See `data/sources/registry.yaml` and `docs/data-governance/copyright.md`.
+Publicly viewable does not mean commercially reusable.
+
+## 5. Trademark
+
+`uWine` is a working project name, not a cleared trademark. No logo, domain or
+commercial brand launch is authorized until clearance is completed.

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uwine.example/schemas/entities/intel.schema.json",
+  "title": "uWine intelligence entities",
+  "description": "Event and SignalView entities. Source, Evidence, Signal and PriceObservation have their own top-level schemas at schemas/.",
+  "type": "object",
+  "required": ["entity_type", "id"],
+  "additionalProperties": false,
+  "properties": {
+    "entity_type": { "type": "string", "enum": ["event", "signal-view"] },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,63}$" },
+    "signal_id": { "type": "string", "pattern": "^sig-[a-z0-9_-]+$" },
+    "event_type": {
+      "type": "string",
+      "enum": ["award", "vintage", "region", "winery", "price", "market", "innovation", "trade", "regulation", "other"]
+    },
+    "event_time": { "type": "string", "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$" },
+    "published_at": { "type": "string", "format": "date-time" },
+    "audience": { "type": "string", "enum": ["enthusiast", "merchant", "winery"] },
+    "insight": { "type": "string", "minLength": 1 },
+    "action": { "type": "string" },
+    "risk_note": { "type": "string" },
+    "entity_ids": { "type": "array", "items": { "type": "string" } },
+    "source_ids": { "type": "array", "items": { "type": "string", "pattern": "^src-[a-z0-9_-]+$" } }
+  }
+}

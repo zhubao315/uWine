@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import VariableExplorer from '../../components/VariableExplorer';
+import { getVariables } from '../../lib/data';
+
+const variables = getVariables();
+---
+
+<BaseLayout title="12 Variables 认知框架" description="源自《一杯酒的变量》统一规范的 12 章节变量：可观察、可比较、部分可控制。含概念抽屉、三层可控性与术语锁。">
+  <p class="text-xs font-bold uppercase tracking-[0.3em] text-olive">The 12 Variables Framework</p>
+  <h1 class="mt-2 font-display text-3xl font-bold text-graphite">先定坐标系，再开这瓶酒</h1>
+  <p class="mt-3 max-w-3xl text-graphite/80">
+    让品鉴从主观形容，进入可描述、可比较、可积累的结构化认知。以下 12 个变量与对照实验，
+    严格取自朱宝《一杯酒的变量》`12变量统一规范.md`（结构以立书文档为准、写法以统一口径表为准、概念层级以统一规范为准），
+    未自行增删或改序。方法论作者、专业评审与平台算法是三种不同身份，不混同。
+  </p>
+
+  <section class="mt-8" aria-label="变量浏览器">
+    <VariableExplorer variables={variables} client:load />
+  </section>
+
+  <section class="mt-12" aria-labelledby="concepts-heading">
+    <h2 id="concepts-heading" class="font-display text-2xl font-bold">概念宪法：先分抽屉，再谈变量</h2>
+    <div class="mt-4 overflow-x-auto">
+      <table class="w-full min-w-[680px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b-2 border-burgundy text-burgundy">
+            <th class="py-2 pr-4">概念</th><th class="py-2 pr-4">回答的问题</th><th class="py-2">例</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-champagne/60">
+          <tr><td class="py-2 pr-4 font-bold">核心变量</td><td class="py-2 pr-4">观察什么？</td><td class="py-2">酸度、侍酒温度、氧气与时间、储存环境</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">背景变量</td><td class="py-2 pr-4">为什么不同？</td><td class="py-2">品种、风土、年份</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">实验方法</td><td class="py-2 pr-4">怎么观察？</td><td class="py-2">盲品、三角测试、控制变量</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">决策场景</td><td class="py-2 pr-4">拿来干什么？</td><td class="py-2">配餐、买酒、微醺</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="mt-4 list-disc space-y-1 pl-5 text-sm text-graphite/80">
+      <li>禁令一：不把盲品和酸度放同层——前者是方法，后者是变量。</li>
+      <li>禁令二：不把风土等同于土壤——土壤只是气候/土壤/地形/人文四维之一，风土整体是<strong>一个</strong>背景变量。</li>
+      <li>禁令三：不把配餐、买酒叫成变量——它们调用其他变量的决策场景。</li>
+    </ul>
+  </section>
+
+  <section class="mt-12" aria-labelledby="layers-heading">
+    <h2 id="layers-heading" class="font-display text-2xl font-bold">三层可控性</h2>
+    <div class="mt-4 grid gap-4 md:grid-cols-3">
+      <article class="rounded-lg border border-champagne bg-white/70 p-5 text-sm">
+        <h3 class="font-bold text-burgundy">A 可控制变量</h3>
+        <p class="mt-1 text-graphite/80">饮者能主动改变：温度、醒酒时间、杯型、饮用顺序、储存条件、场景。直接拧动，做对照。</p>
+      </article>
+      <article class="rounded-lg border border-champagne bg-white/70 p-5 text-sm">
+        <h3 class="font-bold text-burgundy">B 可观察变量</h3>
+        <p class="mt-1 text-graphite/80">不能改变但能描述与比较：甜度、酸度、单宁、酒体、酒精感、香气、余味。记录、比较、复盘。</p>
+      </article>
+      <article class="rounded-lg border border-champagne bg-white/70 p-5 text-sm">
+        <h3 class="font-bold text-burgundy">C 背景与生产变量</h3>
+        <p class="mt-1 text-graphite/80">只能研究：品种、气候、土壤、地形、生产者选择、年份。查证、理解、翻译话术。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="mt-12" aria-labelledby="terms-heading">
+    <h2 id="terms-heading" class="font-display text-2xl font-bold">术语锁（《04-统一口径表》核心条目）</h2>
+    <dl class="mt-4 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
+      <div><dt class="font-bold text-graphite">单宁</dt><dd class="text-graphite/80">触感，不是味道；写涩感/收敛感/质感，不写苦味。</dd></div>
+      <div><dt class="font-bold text-graphite">酸度</dt><dd class="text-graphite/80">清爽度/骨架；写高/中/低，不作褒贬。</dd></div>
+      <div><dt class="font-bold text-graphite">醒酒</dt><dd class="text-graphite/80">控制氧气剂量；不写“呼吸/唤醒”作为原理。</dd></div>
+      <div><dt class="font-bold text-graphite">风土</dt><dd class="text-graphite/80">气候/土壤/地形/人文四变量；不写玄学。</dd></div>
+      <div><dt class="font-bold text-graphite">矿物感</dt><dd class="text-graphite/80">酸度+还原味+质地的综合感受；不写“石头味”作事实。</dd></div>
+      <div><dt class="font-bold text-graphite">侍酒温度</dt><dd class="text-graphite/80">红 14–18℃、白 7–12℃、桃红 8–12℃、起泡 6–8℃、甜 6–8℃（《侍酒温度》口径，2026-10）；长期储存 10–13℃、避光、横放。</dd></div>
+    </dl>
+    <p class="mt-4 text-sm text-graphite/70">
+      红线：不写具体价格与性价比结论、不排名推荐品牌、不写健康功效、不以具体评分导向购买。
+    </p>
+  </section>
+</BaseLayout>

@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": "uWine 12 Variables Framework",
+    "authoritative_source": "02-BUILD/28-创作/书-一杯酒的变量/12变量统一规范.md",
+    "supporting_sources": [
+      "02-BUILD/28-创作/书-一杯酒的变量/01-立书文档.md",
+      "02-BUILD/28-创作/书-一杯酒的变量/04-统一口径表.md"
+    ],
+    "author": "朱宝",
+    "rule": "12 chapters = 12 chapter variables = 12 controlled experiments. Sensory vocabulary (sweet/acidity/tannin/body/alcohol) is observation language, not chapter variables. Terroir is ONE background variable with four dimensions.",
+    "four_concepts": ["核心变量", "背景变量", "实验方法", "决策场景"],
+    "control_layers": {
+      "A": "可控制变量：饮者能主动改变",
+      "B": "可观察变量：不能改变但能描述与比较",
+      "C": "背景与生产变量：不能改变，只能研究"
+    },
+    "note_count": 12
+  },
+  "variables": [
+    {
+      "id": "v01-coordinate", "chapter": 1, "zh": "判断坐标", "en": "Coordinate / Frame of Reference",
+      "concept": "实验方法", "control": "A 为主",
+      "definition": "一次评价由酒、场景、期待、经验四个坐标合成；坐标未定，评价只是情绪。",
+      "plain": "开瓶前先写四行字，再下判断。",
+      "observation": "四坐标表、差评归因表、三场景对照表",
+      "experiment": "同一瓶酒，三个场景",
+      "scene": "朋友聚餐、外卖夜、独自喝",
+      "source_note": "12变量统一规范.md 第1章",
+      "status": "sourced"
+    },
+    {
+      "id": "v02-sensory-resolution", "chapter": 2, "zh": "感知分辨率", "en": "Sensory Resolution",
+      "concept": "核心变量（观察能力）", "control": "B 为主",
+      "definition": "品鉴是可训练的技能，核心产物是更精细的心理表征；分辨率＝能把“好喝”拆成多少可命名、可对照的维度。",
+      "plain": "不是天赋，是“每次多分辨一格”。",
+      "observation": "三角测试、3F（Focus/Feedback/Fix）、个人味觉词表",
+      "experiment": "三角测试 + 3F",
+      "scene": "酒展、小型品鉴会",
+      "source_note": "12变量统一规范.md 第2章",
+      "status": "sourced"
+    },
+    {
+      "id": "v03-variety", "chapter": 3, "zh": "品种", "en": "Grape Variety",
+      "concept": "背景变量", "control": "C",
+      "definition": "品种提供性格基线（酸度倾向、单宁水平、香气方向、酒体倾向），不决定最终风格。",
+      "plain": "品种是演员，风土是剧本。",
+      "observation": "品种性格卡、同品种两产区对照",
+      "experiment": "同品种两产区",
+      "scene": "第一次选一瓶酒、按风格挑酒",
+      "source_note": "12变量统一规范.md 第3章",
+      "status": "sourced"
+    },
+    {
+      "id": "v04-terroir", "chapter": 4, "zh": "风土", "en": "Terroir",
+      "concept": "背景变量（四维，是一个变量）", "control": "C",
+      "definition": "气候、土壤、地形、人文四个可观测变量的总和；自然三维影响葡萄“能表达什么”，人文影响“如何表达”。",
+      "plain": "先看天，再看地，最后看人。",
+      "observation": "风土四维表、里奥哈子产区对照、话术翻译表",
+      "experiment": "同品种不同海拔/子产区",
+      "scene": "读产区、读酒标、理解“矿物感/优雅/力量”",
+      "source_note": "12变量统一规范.md 第4章",
+      "status": "sourced"
+    },
+    {
+      "id": "v05-vintage", "chapter": 5, "zh": "年份（采摘年份）", "en": "Vintage",
+      "concept": "背景变量", "control": "C",
+      "definition": "某一生长季的天气档案；春霜、夏热、秋雨、采收期天气会写进酸度、糖分、单宁与香气。",
+      "plain": "那一年天气写进瓶子的那一年。",
+      "observation": "年份四阶段天气表、适饮窗口判断表、个人年份档案",
+      "experiment": "同酒庄/同品种两个年份",
+      "scene": "开老年份、判断适饮期",
+      "source_note": "12变量统一规范.md 第5章",
+      "status": "sourced"
+    },
+    {
+      "id": "v06-temperature", "chapter": 6, "zh": "侍酒温度", "en": "Serving Temperature",
+      "concept": "核心变量", "control": "A",
+      "definition": "温度同时改变香气挥发、酒精感、酸度感知与单宁触感；同一瓶酒在不同温度下可以是三种酒。",
+      "plain": "同一瓶酒的三条命；宁凉勿热。",
+      "observation": "三温度盲测、温度区间表、降温/回温时间表",
+      "experiment": "8℃/14℃/22℃ 三温度",
+      "scene": "冰箱、冰桶、回温、暖气房",
+      "source_note": "12变量统一规范.md 第6章；温度区间口径见 04-统一口径表.md",
+      "status": "sourced"
+    },
+    {
+      "id": "v07-oxygen-time", "chapter": 7, "zh": "氧气与时间", "en": "Oxygen & Time",
+      "concept": "核心变量", "control": "A",
+      "definition": "醒酒是控制氧气接触的剂量；杯型改变香气聚拢与升温速度；老酒“少量试、慢慢开”。",
+      "plain": "给氧气定一个剂量；杯型是香气的房子。",
+      "observation": "即饮/30 分/2 小时对照、醒酒判定卡、杯型对照",
+      "experiment": "即饮/30 分钟/2 小时 + 换杯",
+      "scene": "开瓶先闻、决定醒不醒、选杯",
+      "source_note": "12变量统一规范.md 第7章",
+      "status": "sourced"
+    },
+    {
+      "id": "v08-storage", "chapter": 8, "zh": "储存环境", "en": "Storage Environment",
+      "concept": "核心变量（部分可控）", "control": "A（部分）",
+      "definition": "温度、湿度、光、震动、气味、摆放六个旋钮共同决定酒在瓶里的变化速度；储存只延缓衰败，不会让酒变好。",
+      "plain": "你存的不是酒，是它未来几年的环境。",
+      "observation": "六变量表、家庭位置打分表、三处 30/60/90 天对照",
+      "experiment": "衣柜/冰箱/恒温柜三点对照",
+      "scene": "家里存酒审计、开瓶后 1–3 天管理",
+      "source_note": "12变量统一规范.md 第8章",
+      "status": "sourced"
+    },
+    {
+      "id": "v09-information", "chapter": 9, "zh": "信息", "en": "Information",
+      "concept": "实验方法", "control": "A（拿掉信息）",
+      "definition": "盲品不是猜谜，是排除法；去掉酒标、价格、名头后，用可观察特征缩小候选并给置信度。",
+      "plain": "先排除错的，再给一个带置信度的判断。",
+      "observation": "盲品四步表、排除法特征表、四偏见表、置信度记录",
+      "experiment": "三杯三角盲品",
+      "scene": "餐厅点酒、朋友盲品局",
+      "source_note": "12变量统一规范.md 第9章",
+      "status": "sourced"
+    },
+    {
+      "id": "v10-acidity", "chapter": 10, "zh": "酸度（配餐）", "en": "Acidity",
+      "concept": "核心变量（可观察）", "control": "B",
+      "definition": "酸度切断油腻、平衡甜味、托住鲜味、清洁味蕾；配餐优先级为酸度 > 单宁 > 甜度 > 酒体 > 酒精；决定搭配的是风味与烹饪方式，不是食物颜色。",
+      "plain": "酸度是总开关；一桌菜先找最大公约数。",
+      "observation": "五味-酒变量表、菜系配酒表、一道菜配三款酒对照",
+      "experiment": "一道菜配三款酒",
+      "scene": "中国餐桌、年夜饭、火锅、家宴",
+      "source_note": "12变量统一规范.md 第10章；优先级见 00-原始事实提取 D2",
+      "status": "sourced"
+    },
+    {
+      "id": "v11-decision-context", "chapter": 11, "zh": "决策场景", "en": "Decision Context",
+      "concept": "决策场景", "control": "—",
+      "definition": "超市、餐厅酒单、酒展是三套不同的决策流程；酒标五字段（产区、品种、年份、酒精度、生产商）是可用信息，生产商是最大变量。",
+      "plain": "买酒不是赌博，是三套可复盘的算法。",
+      "observation": "三渠道算法表、酒标五字段表、购后复盘表",
+      "experiment": "同预算三渠道模拟选瓶",
+      "scene": "超市、餐厅酒单、酒展",
+      "source_note": "12变量统一规范.md 第11章",
+      "status": "sourced"
+    },
+    {
+      "id": "v12-person-dose", "chapter": 12, "zh": "人与剂量", "en": "Person & Dose",
+      "concept": "决策场景 / 边界", "control": "A",
+      "definition": "酒的价值最终在“和谁喝、配什么、记住什么”；微醺是剂量与节奏，不是酒量；只写风险边界与行为建议，不写健康功效。",
+      "plain": "把酒还给人，把选择还给喝的人。",
+      "observation": "无酒标晚餐、记忆记录表、微醺边界表、开瓶前六问 + 离席前三问",
+      "experiment": "无酒标晚餐",
+      "scene": "家宴、朋友生日、独饮、出行途中",
+      "source_note": "12变量统一规范.md 第12章；健康边界见 04-统一口径表.md",
+      "status": "sourced"
+    }
+  ],
+  "governance": {
+    "forbidden_claims": ["具体价格与性价比", "健康功效与适量有益", "品牌/酒庄排名", "评分作为推荐依据", "真实个人信息"],
+    "correction_rule": "Changes must preserve chapter titles and order; conflicts resolve by structure=01-立书文档, writing=04-统一口径表, concept=12变量统一规范."
+  }
+}

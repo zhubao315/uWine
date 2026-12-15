@@ -1,0 +1,239 @@
+"""uWine pipeline CLI: validate | run | report.
+
+Usage:
+  python3 -m pipelines.cli validate
+  python3 -m pipelines.cli run [--dry-run]
+  python3 -m pipelines.cli report [--dry-run]
+
+Dependencies: PyYAML and jsonschema (pip install pyyaml jsonschema).
+No network, no API keys.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from pipelines.collectors.sample import load_sample_records  # noqa: E402
+from pipelines.entity_resolution.resolver import Resolver  # noqa: E402
+from pipelines.normalizers.normalize import normalize_record  # noqa: E402
+from pipelines.reports.weekly import render_weekly_report  # noqa: E402
+from pipelines.runtime import Bookmark, run_batch  # noqa: E402
+from pipelines.signals.rules import build_candidates, price_anomaly_candidates  # noqa: E402
+from pipelines.verification.checker import find_forbidden  # noqa: E402
+
+
+def _load_registry() -> dict:
+    try:
+        import yaml
+    except ImportError as exc:
+        raise SystemExit("PyYAML is required: pip install pyyaml jsonschema") from exc
+    path = ROOT / "data" / "sources" / "registry.yaml"
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))  # safe_load only
+    # YAML parses unquoted dates into date objects; normalise to ISO strings for schema validation.
+    import datetime as _dt
+
+    def _stringify(obj):
+        if isinstance(obj, (_dt.date, _dt.datetime)):
+            return obj.isoformat()
+        if isinstance(obj, dict):
+            return {k: _stringify(v) for k, v in obj.items()}
+        if isinstance(obj, list):
+            return [_stringify(v) for v in obj]
+        return obj
+
+    data = _stringify(data)
+    sources = {s["source_id"]: s for s in data.get("sources", [])}
+    return {"raw": data, "by_id": sources}
+
+
+def _schema(name: str):
+    try:
+        import jsonschema
+    except ImportError as exc:
+        raise SystemExit("jsonschema is required: pip install pyyaml jsonschema") from exc
+    path = ROOT / "schemas" / name
+    return jsonschema.validators.validator_for(json.loads(path.read_text(encoding="utf-8")))
+
+
+def _validate_instance(validator_cls, schema_path: Path, instance, label: str, errors: list):
+    schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    validator = validator_cls(schema)
+    for err in sorted(validator.iter_errors(instance), key=lambda e: list(e.path)):
+        loc = ".".join(str(p) for p in err.path) or "(root)"
+        errors.append(f"{label}: {loc}: {err.message}")
+
+
+def cmd_validate(_args) -> int:
+    errors: list = []
+    validator_cls = _schema("source.schema.json")
+
+    # 1) Source registry
+    reg = _load_registry()
+    for src in reg["raw"].get("sources", []):
+        _validate_instance(validator_cls, ROOT / "schemas" / "source.schema.json", src, f"source {src.get('source_id')}", errors)
+    ids = [s.get("source_id") for s in reg["raw"].get("sources", [])]
+    if len(ids) != len(set(ids)):
+        errors.append("registry: duplicate source_id")
+
+    # 2) Examples against schemas
+    ex = ROOT / "data" / "examples"
+    checks = [
+        ("signal.schema.json", ex / "signal-example.json", "signal-example"),
+        ("evidence.schema.json", ex / "evidence-example.json", "evidence-example"),
+        ("price-observation.schema.json", ex / "price-observation-example.json", "price-example"),
+    ]
+    loaded: dict = {}
+    for schema_name, path, label in checks:
+        if not path.exists():
+            errors.append(f"{label}: missing file")
+            continue
+        instance = json.loads(path.read_text(encoding="utf-8"))
+        loaded[label] = instance
+        _validate_instance(validator_cls, ROOT / "schemas" / schema_name, instance, label, errors)
+
+    # 3) Governance: synthetic signals must stay pending/low, no forbidden claims
+    sig = loaded.get("signal-example") or {}
+    if sig.get("status") == "verified":
+        errors.append("signal-example: synthetic sample must not be verified")
+    if (sig.get("confidence") or {}).get("level") == "high":
+        errors.append("signal-example: synthetic sample must not claim high confidence")
+    blob = json.dumps(loaded, ensure_ascii=False)
+    bad = find_forbidden(blob)
+    # 例外：治理说明本身提到禁用词时只允许出现在风险提示语境中；样例数据中不应出现
+    if bad:
+        errors.append(f"examples: forbidden phrases present: {bad}")
+
+    # 4) 12 Variables Framework structure
+    var_path = ROOT / "data" / "curated" / "variables.json"
+    variables = json.loads(var_path.read_text(encoding="utf-8"))
+    items = variables.get("variables", [])
+    if variables.get("meta", {}).get("note_count") != 12 or len(items) != 12:
+        errors.append(f"variables: expected 12 variables, found {len(items)}")
+    chapters = sorted(v.get("chapter") for v in items)
+    if chapters != list(range(1, 13)):
+        errors.append(f"variables: chapters must be 1..12, got {chapters}")
+    vids = [v.get("id") for v in items]
+    if len(vids) != len(set(vids)):
+        errors.append("variables: duplicate variable id")
+    required = ("id", "chapter", "zh", "en", "concept", "control", "definition", "plain", "source_note", "status")
+    for v in items:
+        for f in required:
+            if not v.get(f):
+                errors.append(f"variables {v.get('id')}: missing {f}")
+        if v.get("status") != "sourced":
+            errors.append(f"variables {v.get('id')}: status must be 'sourced'")
+
+    # 5) Seed entities (Atlas sample regions)
+    seed_path = ROOT / "data" / "seed" / "regions.json"
+    if seed_path.exists():
+        for ent in json.loads(seed_path.read_text(encoding="utf-8")).get("entities", []):
+            _validate_instance(validator_cls, ROOT / "schemas" / "entities" / "wine-graph.schema.json", ent, f"seed {ent.get('id')}", errors)
+
+    if errors:
+        print("VALIDATION FAILED")
+        for e in errors:
+            print(f" - {e}")
+        return 1
+    print(f"OK: {len(reg['by_id'])} sources, signal/evidence/price examples, 12 variables, seed entities valid.")
+    return 0
+
+
+def _process_records(records):
+    reg = _load_registry()
+    ev_path = ROOT / "data" / "examples" / "evidence-example.json"
+    evidence_by_id = {}
+    if ev_path.exists():
+        ev = json.loads(ev_path.read_text(encoding="utf-8"))
+        evidence_by_id[ev["evidence_id"]] = ev
+    resolver = Resolver()
+    normalized, pending = [], []
+    for rec in records:
+        clean = normalize_record(rec)
+        resolved, pend = resolver.resolve_record(clean)
+        pending.extend(pend)
+        normalized.append(resolved)
+    fact_records = [r for r in normalized if r.get("kind") != "price_observation"]
+    price_obs = [r for r in normalized if r.get("kind") == "price_observation"]
+    candidates = build_candidates(fact_records, sources=reg["by_id"], evidence_by_id=evidence_by_id)
+    candidates += price_anomaly_candidates(price_obs)
+    return candidates, pending
+
+
+def cmd_run(args) -> int:
+    records = load_sample_records(ROOT / "data" / "raw")
+    if not records:
+        print("No raw records found in data/raw/. Nothing to do.")
+        return 0
+    bookmark_path = ROOT / "pipelines" / "state" / "bookmark.json"
+    bookmark = Bookmark.load(bookmark_path) if not args.dry_run else Bookmark()
+
+    def processor(batch):
+        cands, _pending = _process_records(batch)
+        return cands
+
+    summary = run_batch(
+        records,
+        bookmark=bookmark,
+        bookmark_path=bookmark_path,
+        id_field="signal_id",
+        processor=processor,
+        commit=not args.dry_run,
+    )
+    all_candidates, pending = _process_records(records)
+    print(json.dumps({**summary, "candidates_total": len(all_candidates), "pending_entities": pending}, ensure_ascii=False, indent=2))
+    if args.dry_run:
+        print("(dry-run: no files written, bookmark not advanced)")
+        print(json.dumps(all_candidates, ensure_ascii=False, indent=2))
+    else:
+        out = ROOT / "data" / "candidates" / "signals.json"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(all_candidates, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"Wrote {out.relative_to(ROOT)}")
+    return 0
+
+
+def cmd_report(args) -> int:
+    cand_path = ROOT / "data" / "candidates" / "signals.json"
+    if cand_path.exists():
+        signals = json.loads(cand_path.read_text(encoding="utf-8"))
+    else:
+        ex = ROOT / "data" / "examples" / "signal-example.json"
+        signals = [json.loads(ex.read_text(encoding="utf-8"))] if ex.exists() else []
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    text = render_weekly_report(signals, generated_at=now)
+    if args.dry_run:
+        print(text)
+    else:
+        out = ROOT / "docs" / "radar" / "weekly-sample-report.md"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(text, encoding="utf-8")
+        print(f"Wrote {out.relative_to(ROOT)} ({len(signals)} signals)")
+    return 0
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(prog="uwine-pipeline", description="uWine intelligence pipeline")
+    sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("validate", help="validate data against schemas and governance rules")
+    p_run = sub.add_parser("run", help="process raw sample records into candidate signals")
+    p_run.add_argument("--dry-run", action="store_true")
+    p_rep = sub.add_parser("report", help="render the weekly Radar sample report")
+    p_rep.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args(argv)
+    if args.command == "validate":
+        return cmd_validate(args)
+    if args.command == "run":
+        return cmd_run(args)
+    if args.command == "report":
+        return cmd_report(args)
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

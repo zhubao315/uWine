@@ -1,0 +1,59 @@
+{
+  "description": "Synthetic raw fixtures for the v0.0.1 pipeline demo. Not real facts.",
+  "records": [
+    {
+      "id": "raw-example-001",
+      "kind": "award_event",
+      "title": "示例：虚构赛事公布示例获奖名单",
+      "fact": "示例赛事公布了一份虚构的获奖名单，涉及虚构酒款 wine-example。",
+      "source_id": "src-synthetic-sample",
+      "verification_status": "pending",
+      "event_time": "2026-12-10",
+      "published_at": "2026-12-15T08:00:00Z",
+      "evidence": ["ev-example-001"],
+      "importance": "medium",
+      "enthusiast_insight": "（样例）了解该示例奖项的含义与待核实事项。",
+      "merchant_insight": "（样例）评估示例信息与采购决策的关联性。",
+      "winery_insight": "（样例）观察示例中的品牌传播信号。",
+      "risk_note": "合成样例，不可作为真实赛事事实。"
+    },
+    {
+      "id": "raw-example-002",
+      "kind": "price_observation",
+      "title": "示例价格观察",
+      "wine_id": "wine-example",
+      "vintage_id": "vintage-example",
+      "merchant_id": "merchant-example",
+      "market": "CN",
+      "price": 888.0,
+      "currency": "CNY",
+      "bottle_size_ml": 750,
+      "tax_included": true,
+      "shipping_included": false,
+      "offer_type": "retail",
+      "observed_at": "2026-12-15T08:00:00Z",
+      "source_id": "src-synthetic-sample",
+      "availability": "in_stock",
+      "verification_status": "pending"
+    },
+    {
+      "id": "raw-example-003",
+      "kind": "price_observation",
+      "title": "示例价格观察（另一渠道）",
+      "wine_id": "wine-example",
+      "vintage_id": "vintage-example",
+      "merchant_id": "merchant-example-b",
+      "market": "CN",
+      "price": 1200.0,
+      "currency": "CNY",
+      "bottle_size_ml": 750,
+      "tax_included": true,
+      "shipping_included": false,
+      "offer_type": "retail",
+      "observed_at": "2026-12-15T08:05:00Z",
+      "source_id": "src-synthetic-sample",
+      "availability": "in_stock",
+      "verification_status": "pending"
+    }
+  ]
+}

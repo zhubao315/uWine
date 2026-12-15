@@ -1,0 +1,125 @@
+# Source Registry — uWine
+# Governance: docs/data-governance/sources.md
+# Rule: unknown fields are "pending" or null, never guessed.
+# A = official facts/statistics/regulation/award results
+# B = professional media, expert, licensed commercial service
+# C = social/forum leads only; must be re-verified before publication
+
+version: 1
+updated: 2026-12-15
+
+sources:
+  - source_id: src-oiv
+    name: International Organisation of Vine and Wine (OIV)
+    domain: oiv.org
+    type: official_body
+    authority_level: A
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: annual
+    registered_at: 2026-12-15
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    notes: >-
+      Official statistics must be cited with publication date and "preliminary estimate"
+      or "annual estimate" wording. Figures quoted in the review material are pending
+      independent verification against the original release before publication.
+
+  - source_id: src-dwwa
+    name: Decanter World Wine Awards (official results)
+    domain: decanter.com
+    type: award_organizer
+    authority_level: A
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: annual
+    registered_at: 2026-12-15
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    notes: >-
+      Award claims require organizer-published category, vintage, wine and producer.
+      Never infer consumer demand from an award.
+
+  - source_id: src-decanter
+    name: Decanter
+    domain: decanter.com
+    type: professional_media
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: manual
+    update_frequency: daily
+    registered_at: 2026-12-15
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    notes: Short factual summaries and links only. No full-text copying, no images.
+
+  - source_id: src-wine-spectator
+    name: Wine Spectator
+    domain: winespectator.com
+    type: professional_media
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: manual
+    update_frequency: daily
+    registered_at: 2026-12-15
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    notes: Short factual summaries and links only. Scores are not purchase recommendations.
+
+  - source_id: src-wine-searcher
+    name: Wine-Searcher
+    domain: wine-searcher.com
+    type: commercial_service
+    authority_level: B
+    license_status: restricted
+    allowed_use: [price_observation, summary, link]
+    collection_method: pending
+    update_frequency: unknown
+    registered_at: 2026-12-15
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    notes: >-
+      Price observations only within license terms. Each observation must keep
+      market, currency, bottle size, tax/shipping flags, offer type and observed_at.
+      A single quote is never evidence of an anomaly.
+
+  - source_id: src-ningxia-official
+    name: Helan Mountain East Foothills wine region authority (official site TBD)
+    domain: pending
+    type: appellation_authority
+    authority_level: pending
+    license_status: pending
+    allowed_use: [fact, summary, link]
+    collection_method: pending
+    update_frequency: unknown
+    registered_at: 2026-12-15
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    notes: Official domain and publication rules must be confirmed before use.
+
+  - source_id: src-synthetic-sample
+    name: Synthetic sample source (local only)
+    domain: local
+    type: unknown
+    authority_level: C
+    license_status: open
+    allowed_use: [fact]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-15
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    notes: >-
+      Exists only for demos and tests. Records from this source can never be published
+      as verified facts or promoted to S4 action opportunities.

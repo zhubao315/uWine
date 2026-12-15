@@ -1,0 +1,100 @@
+import { readFileSync, existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+/**
+ * Single source of truth: repo-level data/ (see ../../../data).
+ * Pages must never hard-code signals, variables or regions.
+ */
+const REPO_ROOT = resolve(process.cwd(), '../..');
+
+export interface Variable {
+  id: string;
+  chapter: number;
+  zh: string;
+  en: string;
+  concept: string;
+  control: string;
+  definition: string;
+  plain: string;
+  observation: string;
+  experiment: string;
+  scene: string;
+  source_note: string;
+  status: string;
+}
+
+export interface AudienceView {
+  insight: string;
+  caveat?: string;
+  action?: string;
+}
+
+export interface Signal {
+  signal_id: string;
+  signal_type: string;
+  tier: string;
+  title: string;
+  status: string;
+  importance: string;
+  event_time: string;
+  published_at: string;
+  sources: string[];
+  evidence: string[];
+  confidence: { level: string; reason: string };
+  audiences: { enthusiast: AudienceView; merchant: AudienceView; winery: AudienceView };
+  commercial_disclosure: string | null;
+  risk_note?: string | null;
+  sample?: boolean;
+}
+
+export interface RegionEntity {
+  entity_type: string;
+  id: string;
+  name: { zh: string; en?: string; aliases?: string[] };
+  parent_ids: string[];
+  attributes?: { centroid?: [number, number] };
+  verification_status: string;
+  source_ids: string[];
+  notes?: string;
+}
+
+function readJson<T>(rel: string, fallback: T): T {
+  const path = resolve(REPO_ROOT, rel);
+  if (!existsSync(path)) return fallback;
+  return JSON.parse(readFileSync(path, 'utf-8')) as T;
+}
+
+export function getVariables(): Variable[] {
+  const data = readJson<{ variables: Variable[] }>('data/curated/variables.json', { variables: [] });
+  return [...data.variables].sort((a, b) => a.chapter - b.chapter);
+}
+
+export function getSignals(): Signal[] {
+  const example = readJson<Signal>('data/examples/signal-example.json', null as unknown as Signal);
+  const candidates = readJson<Signal[]>('data/candidates/signals.json', [] as Signal[]);
+  const merged = new Map<string, Signal>();
+  if (example?.signal_id) merged.set(example.signal_id, { ...example, sample: true });
+  for (const s of candidates) merged.set(s.signal_id, s);
+  return [...merged.values()];
+}
+
+export function getRegions(): RegionEntity[] {
+  const data = readJson<{ entities: RegionEntity[] }>('data/seed/regions.json', { entities: [] });
+  return data.entities;
+}
+
+/** The 12 practical manuals shipped with 《一杯酒的变量》, verified against the vault file listing (2026-12-15). */
+export const KNOWLEDGE_MODULES: { chapter: number; manual: string; variableId: string; title: string }[] = [
+  { chapter: 1, manual: '坐标系实操手册', variableId: 'v01-coordinate', title: '先定坐标系，再开瓶' },
+  { chapter: 2, manual: '舌头实操手册', variableId: 'v02-sensory-resolution', title: '舌头是练出来的' },
+  { chapter: 3, manual: '品种实操手册', variableId: 'v03-variety', title: '品种是性格，不是命运' },
+  { chapter: 4, manual: '风土实操手册', variableId: 'v04-terroir', title: '风土不是玄学，是四个变量' },
+  { chapter: 5, manual: '年份实操手册', variableId: 'v05-vintage', title: '年份：天气写进瓶子的那一年' },
+  { chapter: 6, manual: '温度实操手册', variableId: 'v06-temperature', title: '温度：同一瓶酒的三条命' },
+  { chapter: 7, manual: '醒酒与杯型实操手册', variableId: 'v07-oxygen-time', title: '醒酒与杯型：给它空气，也给你时间' },
+  { chapter: 8, manual: '储存实操手册', variableId: 'v08-storage', title: '储存：你家的衣柜不是酒窖' },
+  { chapter: 9, manual: '盲品实操手册', variableId: 'v09-information', title: '盲品：先排除，再猜' },
+  { chapter: 10, manual: '配餐实操手册', variableId: 'v10-acidity', title: '配餐：酸度是总开关' },
+  { chapter: 11, manual: '买酒实操手册', variableId: 'v11-decision-context', title: '买酒：三套算法' },
+  { chapter: 12, manual: '微醺实操手册', variableId: 'v12-person-dose', title: '微醺：把酒还给人' },
+];

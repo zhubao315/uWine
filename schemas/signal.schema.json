@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uwine.example/schemas/signal.schema.json",
+  "title": "uWine Signal",
+  "description": "A signal is a verified fact plus role-specific views. It is not a recommendation unless tier S4 with explicit evidence and disclosure.",
+  "type": "object",
+  "required": [
+    "signal_id", "signal_type", "title", "status", "tier", "importance",
+    "event_time", "published_at", "sources", "evidence", "confidence",
+    "audiences", "updated_at"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "signal_id": {
+      "type": "string",
+      "pattern": "^sig-[a-z0-9_-]+$"
+    },
+    "signal_type": {
+      "type": "string",
+      "enum": ["award_event", "vintage_event", "region_event", "winery_event", "price_signal", "market_signal", "innovation_signal", "trade_signal", "regulation_event", "other"]
+    },
+    "tier": {
+      "type": "string",
+      "enum": ["S1", "S2", "S3", "S4"],
+      "description": "S1 information, S2 trend, S3 data anomaly (needs verification), S4 action opportunity (needs explicit evidence gate)."
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "status": { "type": "string", "enum": ["verified", "pending", "disputed", "retracted"] },
+    "importance": { "type": "string", "enum": ["low", "medium", "high"] },
+    "entities": {
+      "type": "object",
+      "additionalProperties": { "type": "string" },
+      "properties": {
+        "wine_id": { "type": "string" },
+        "winery_id": { "type": "string" },
+        "region_id": { "type": "string" },
+        "vintage_id": { "type": "string" }
+      }
+    },
+    "event_time": { "type": "string", "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$" },
+    "published_at": { "type": "string", "format": "date-time" },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^src-[a-z0-9_-]+$" }
+    },
+    "evidence": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^ev-[a-z0-9_-]+$" }
+    },
+    "confidence": {
+      "type": "object",
+      "required": ["level", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "level": { "type": "string", "enum": ["high", "medium", "low"] },
+        "reason": { "type": "string", "minLength": 1 }
+      }
+    },
+    "audiences": {
+      "type": "object",
+      "required": ["enthusiast", "merchant", "winery"],
+      "additionalProperties": false,
+      "properties": {
+        "enthusiast": { "$ref": "#/$defs/audienceView" },
+        "merchant": { "$ref": "#/$defs/audienceView" },
+        "winery": { "$ref": "#/$defs/audienceView" }
+      }
+    },
+    "commercial_disclosure": { "type": ["string", "null"] },
+    "risk_note": { "type": ["string", "null"] },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "corrections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["at", "field", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "at": { "type": "string", "format": "date-time" },
+          "field": { "type": "string" },
+          "reason": { "type": "string" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "audienceView": {
+      "type": "object",
+      "required": ["insight"],
+      "additionalProperties": false,
+      "properties": {
+        "insight": { "type": "string", "minLength": 1 },
+        "action": { "type": "string" },
+        "caveat": { "type": "string", "description": "Must be present for S3/S4 to prevent over-claiming." }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "tier": { "const": "S4" } } },
+      "then": {
+        "properties": {
+          "status": { "const": "verified" },
+          "evidence": { "minItems": 2 },
+          "confidence": { "properties": { "level": { "const": "high" } } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "tier": { "const": "S3" } } },
+      "then": { "properties": { "risk_note": { "type": "string", "minLength": 1 } } }
+    }
+  ]
+}

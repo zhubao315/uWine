@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uwine.example/integrations/ulife/export-contract.schema.json",
+  "title": "uLife -> uWine export envelope",
+  "description": "Envelope for any private-knowledge export. The uLife vault itself is never committed; only authorised, sanitised records in this envelope may enter the public repository, after human review.",
+  "type": "object",
+  "required": ["export_id", "exported_at", "source_system", "records", "rights"],
+  "additionalProperties": false,
+  "properties": {
+    "export_id": { "type": "string", "pattern": "^exp-[a-z0-9_-]+$" },
+    "exported_at": { "type": "string", "format": "date-time" },
+    "source_system": { "const": "ulife-private" },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["record_type", "payload", "source_note", "license_status"],
+        "additionalProperties": false,
+        "properties": {
+          "record_type": { "type": "string", "enum": ["variable", "knowledge-entity", "evidence", "signal-draft"] },
+          "payload": { "type": "object" },
+          "source_note": { "type": "string", "minLength": 1 },
+          "license_status": { "type": "string", "enum": ["open", "licensed", "restricted", "unknown", "pending"] },
+          "pii_scan": { "type": "string", "enum": ["passed", "failed"] }
+        }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "required": ["attribution_required", "commercial_use_allowed"],
+      "additionalProperties": false,
+      "properties": {
+        "attribution_required": { "type": "boolean" },
+        "commercial_use_allowed": { "type": "boolean" }
+      }
+    },
+    "receipt": {
+      "type": ["object", "null"],
+      "description": "Run receipt id; bookmark may advance only after a receipt exists."
+    }
+  }
+}

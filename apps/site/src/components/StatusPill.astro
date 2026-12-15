@@ -1,0 +1,29 @@
+---
+interface Props {
+  status: string;
+  tier?: string;
+}
+
+const { status, tier } = Astro.props;
+
+const statusLabel: Record<string, string> = {
+  verified: '已核验',
+  pending: '待核验',
+  disputed: '有争议',
+  retracted: '已撤回',
+};
+
+const statusClass: Record<string, string> = {
+  verified: 'bg-olive text-ivory',
+  pending: 'bg-champagne/80 text-graphite',
+  disputed: 'bg-burgundy text-ivory',
+  retracted: 'bg-graphite/70 text-ivory',
+};
+---
+
+<span class="inline-flex flex-wrap items-center gap-1.5">
+  {tier && <span class="rounded bg-burgundy px-2 py-0.5 text-xs font-bold text-ivory">{tier}</span>}
+  <span class={`rounded px-2 py-0.5 text-xs font-semibold ${statusClass[status] ?? 'bg-graphite/20 text-graphite'}`}>
+    {statusLabel[status] ?? status}
+  </span>
+</span>

@@ -1,0 +1,94 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://uwine.example').toString();
+
+const nav = [
+  { label: '首页', path: '' },
+  { label: 'Radar 情报', path: 'radar/' },
+  { label: 'Atlas 地图', path: 'atlas/' },
+  { label: 'Knowledge 知识', path: 'knowledge/' },
+  { label: '12 变量框架', path: 'framework/' },
+  { label: 'Business 合作', path: 'business/' },
+  { label: 'Docs 文档', path: 'docs/' },
+];
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · uWine</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${title} · uWine`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <meta name="generator" content={Astro.generator} />
+  </head>
+  <body class="font-sans antialiased">
+    <header class="border-b border-champagne/40 bg-ivory">
+      <div class="mx-auto flex max-w-site flex-wrap items-center gap-x-6 gap-y-2 px-4 py-4 sm:px-6">
+        <a href={href('')} class="font-display text-2xl font-bold tracking-wide text-burgundy">
+          uWine <span class="ml-1 align-middle text-xs font-sans font-semibold uppercase tracking-widest text-olive">Wine Intelligence</span>
+        </a>
+        <nav class="ml-auto flex flex-wrap gap-x-4 gap-y-1 text-sm" aria-label="主导航">
+          {nav.map((n) => (
+            <a class="text-graphite/80 underline-offset-4 hover:text-burgundy hover:underline" href={href(n.path)}>{n.label}</a>
+          ))}
+        </nav>
+      </div>
+      <div class="bg-burgundy text-ivory">
+        <p class="mx-auto max-w-site px-4 py-1.5 text-xs sm:px-6">
+          v0.0.1 公开预览 · 页面中标注「样例」的内容为合成演示数据，不构成购买、采购或投资建议。
+        </p>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-site px-4 py-10 sm:px-6">
+      <slot />
+    </main>
+
+    <footer class="border-t border-champagne/50 bg-parchment">
+      <div class="mx-auto grid max-w-site gap-8 px-4 py-10 text-sm sm:px-6 md:grid-cols-3">
+        <div>
+          <p class="font-display text-lg font-bold text-burgundy">uWine</p>
+          <p class="mt-2 text-graphite/75">让好酒被看见，让懂酒的人获利。</p>
+          <p class="mt-1 text-graphite/60">Wine Intelligence. Knowledge. Community. Business.</p>
+        </div>
+        <div>
+          <p class="font-semibold text-graphite">产品</p>
+          <ul class="mt-2 space-y-1 text-graphite/75">
+            <li><a class="hover:text-burgundy" href={href('radar/')}>Wine Radar 情报</a></li>
+            <li><a class="hover:text-burgundy" href={href('atlas/')}>Wine Atlas 地图</a></li>
+            <li><a class="hover:text-burgundy" href={href('knowledge/')}>Knowledge 知识体系</a></li>
+            <li><a class="hover:text-burgundy" href={href('framework/')}>12 Variables 认知框架</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold text-graphite">治理</p>
+          <ul class="mt-2 space-y-1 text-graphite/75">
+            <li>证据先于洞见：Source → Evidence → Event → Signal</li>
+            <li>付费不改变客观评价与信号可信度</li>
+            <li><a class="hover:text-burgundy" href={href('about/')}>关于项目与命名说明</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="border-t border-champagne/40 py-4 text-center text-xs text-graphite/55">
+        uWine v0.0.1 · 内容与数据为样例/待核验部分已明确标注 · 未成年人保护：本站不向未成年人销售酒类，不发布诱导性饮酒内容。
+      </p>
+    </footer>
+  </body>
+</html>

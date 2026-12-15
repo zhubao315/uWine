@@ -1,0 +1,13 @@
+{
+  "evidence_id": "ev-example-001",
+  "source_id": "src-synthetic-sample",
+  "url": null,
+  "quote": "（合成样例，无原文引用）",
+  "fact": "示例赛事公布获奖名单，涉及虚构的示例酒款与生产者。",
+  "event_time": "2026-12-10",
+  "published_at": "2026-12-15T08:00:00Z",
+  "captured_at": "2026-12-15T08:05:00Z",
+  "verification_status": "pending",
+  "reviewer": null,
+  "notes": "用于演示证据层结构；不可发布。"
+}

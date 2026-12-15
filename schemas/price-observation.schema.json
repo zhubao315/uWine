@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uwine.example/schemas/price-observation.schema.json",
+  "title": "uWine PriceObservation",
+  "description": "A price is meaningless without matched dimensions. A single offer is never sufficient to claim an anomaly.",
+  "type": "object",
+  "required": [
+    "observation_id", "wine_id", "vintage_id", "merchant_id", "market",
+    "price", "currency", "bottle_size_ml", "tax_included", "shipping_included",
+    "offer_type", "observed_at", "source_id", "availability", "verification_status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "observation_id": { "type": "string", "pattern": "^po-[a-z0-9_-]+$" },
+    "wine_id": { "type": "string" },
+    "vintage_id": { "type": "string" },
+    "merchant_id": { "type": "string" },
+    "market": { "type": "string", "minLength": 2 },
+    "price": { "type": "number", "exclusiveMinimum": 0 },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "bottle_size_ml": { "type": "integer", "enum": [187, 375, 500, 750, 1500, 3000] },
+    "tax_included": { "type": "boolean" },
+    "shipping_included": { "type": "boolean" },
+    "offer_type": { "type": "string", "enum": ["retail", "wholesale", "auction", "restaurant", "other"] },
+    "observed_at": { "type": "string", "format": "date-time" },
+    "source_id": { "type": "string", "pattern": "^src-[a-z0-9_-]+$" },
+    "availability": { "type": "string", "enum": ["in_stock", "out_of_stock", "unknown"] },
+    "verification_status": { "type": "string", "enum": ["verified", "pending", "disputed", "retracted"] },
+    "notes": { "type": "string" }
+  }
+}

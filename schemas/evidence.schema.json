@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uwine.example/schemas/evidence.schema.json",
+  "title": "uWine Evidence",
+  "description": "One piece of evidence supporting a signal. Evidence may be pending; publication requires verified status.",
+  "type": "object",
+  "required": ["evidence_id", "source_id", "verification_status", "fact"],
+  "additionalProperties": false,
+  "properties": {
+    "evidence_id": { "type": "string", "pattern": "^ev-[a-z0-9_-]+$" },
+    "source_id": { "type": "string", "pattern": "^src-[a-z0-9_-]+$" },
+    "url": { "type": ["string", "null"], "format": "uri" },
+    "quote": { "type": "string", "description": "Short quote only; full-text copying is prohibited." },
+    "fact": { "type": "string", "minLength": 1 },
+    "event_time": { "type": "string", "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$" },
+    "published_at": { "type": "string", "format": "date-time" },
+    "captured_at": { "type": "string", "format": "date-time" },
+    "verification_status": { "type": "string", "enum": ["verified", "pending", "disputed", "retracted"] },
+    "reviewer": { "type": ["string", "null"] },
+    "notes": { "type": "string" }
+  }
+}

@@ -1,0 +1,39 @@
+# Dependencies and build output
+node_modules/
+dist/
+.astro/
+.next/
+.cache/
+build/
+target/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime state (bookmarks, logs, candidate queue) — never commit
+.runtime/
+pipelines/state/
+data/candidates/
+*.log
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Editors and OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Private vault content must never be copied here
+*.vault.md
+一杯酒的变量*.md
+04-统一口径表.md
+12变量统一规范.md
+agent_runtime.py

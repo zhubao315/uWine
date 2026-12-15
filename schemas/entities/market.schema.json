@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uwine.example/schemas/entities/market.schema.json",
+  "title": "uWine market entities",
+  "description": "Merchant and availability records. Prices are stored only as PriceObservation with full comparability fields (see ../price-observation.schema.json).",
+  "type": "object",
+  "required": ["entity_type", "id", "verification_status"],
+  "additionalProperties": false,
+  "properties": {
+    "entity_type": { "type": "string", "enum": ["merchant", "availability"] },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,63}$" },
+    "name": { "type": "string" },
+    "market": { "type": "string", "description": "Country or region where the offer is visible." },
+    "channel": { "type": "string", "enum": ["retail", "wholesale", "auction", "restaurant", "other", "unknown"] },
+    "wine_id": { "type": "string" },
+    "vintage_id": { "type": "string" },
+    "in_stock": { "type": "boolean" },
+    "observed_at": { "type": "string", "format": "date-time" },
+    "source_ids": { "type": "array", "items": { "type": "string", "pattern": "^src-[a-z0-9_-]+$" } },
+    "verification_status": { "type": "string", "enum": ["verified", "pending", "disputed", "retracted"] },
+    "notes": { "type": "string" }
+  }
+}

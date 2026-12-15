@@ -1,0 +1,40 @@
+{
+  "signal_id": "sig-example-001",
+  "signal_type": "award_event",
+  "title": "示例：某酒款在示例赛事中获奖（虚构数据）",
+  "status": "pending",
+  "tier": "S1",
+  "importance": "medium",
+  "entities": {
+    "wine_id": "wine-example",
+    "winery_id": "winery-example",
+    "region_id": "region-example",
+    "vintage_id": "vintage-example"
+  },
+  "event_time": "2026-12-10",
+  "published_at": "2026-12-15T08:00:00Z",
+  "sources": ["src-synthetic-sample"],
+  "evidence": ["ev-example-001"],
+  "confidence": {
+    "level": "low",
+    "reason": "样例数据；主办方官方结果尚未核验，不得作为真实获奖信息使用"
+  },
+  "audiences": {
+    "enthusiast": {
+      "insight": "了解该示例酒款的获奖信息及风格（样例，不构成购买建议）",
+      "caveat": "奖项不等于消费者需求；请核实年份、类别与酒款身份。"
+    },
+    "merchant": {
+      "insight": "评估示例信息与客户需求的适配度（样例，不构成采购建议）",
+      "caveat": "评分与奖项不等于市场价格或毛利。"
+    },
+    "winery": {
+      "insight": "观察示例中的品牌传播与关注信号（样例）",
+      "caveat": "关注不等于渠道合作意向。"
+    }
+  },
+  "commercial_disclosure": null,
+  "risk_note": "全部字段为合成样例，不可作为任何真实酒款、酒庄或赛事的事实。",
+  "updated_at": "2026-12-15T08:00:00Z",
+  "corrections": []
+}

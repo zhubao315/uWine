@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AtlasMap from '../../components/AtlasMap';
+import StatusPill from '../../components/StatusPill.astro';
+import { getRegions } from '../../lib/data';
+
+const regions = getRegions();
+---
+
+<BaseLayout title="Wine Atlas 世界产区" description="可交互的世界葡萄酒产区样板地图。样板条目均为待核验状态，深度档案将在逐条溯源后补充。">
+  <h1 class="font-display text-3xl font-bold text-graphite">Wine Atlas <span class="text-lg font-sans font-normal text-graphite/60">世界葡萄酒产区</span></h1>
+  <p class="mt-3 max-w-3xl text-graphite/80">
+    第一版优先做好有来源的样板产区，不追求无依据的全球全覆盖。点击地图标记或下方条目查看实体关系。
+    全球知识体系在数据模型层从第一天预留；中国精品酒为初期产业切入点，宁夏贺兰山东麓为第一个深度样板产区。
+  </p>
+
+  <section class="mt-8" aria-label="产区地图">
+    <AtlasMap regions={regions} client:load />
+  </section>
+
+  <section class="mt-10" aria-labelledby="regions-heading">
+    <h2 id="regions-heading" class="font-display text-xl font-bold">样板实体（{regions.length} 条，均为样板/待核验）</h2>
+    <div class="mt-4 overflow-x-auto">
+      <table class="w-full min-w-[720px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b-2 border-burgundy text-burgundy">
+            <th class="py-2 pr-4">实体</th><th class="py-2 pr-4">类型</th><th class="py-2 pr-4">上级</th><th class="py-2 pr-4">核验状态</th><th class="py-2">备注</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-champagne/60">
+          {regions.map((r) => (
+            <tr>
+              <td class="py-2 pr-4"><strong>{r.name.zh}</strong> <span class="text-graphite/60">{r.name.en}</span><br /><span class="font-mono text-xs text-graphite/50">{r.id}</span></td>
+              <td class="py-2 pr-4">{r.entity_type}</td>
+              <td class="py-2 pr-4 font-mono text-xs">{r.parent_ids.join(', ') || '—'}</td>
+              <td class="py-2 pr-4"><StatusPill status={r.verification_status} /></td>
+              <td class="py-2 text-graphite/75">{r.notes}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-4 text-sm text-graphite/70">
+      知识关联规范：产区 → 酒庄 → 酒款 → 年份 → 品种 → 品鉴 → 专家观点 → 市场观察。
+      产区数字（海拔、降雨、产量）一律带来源、时点与待核标记，不写裸数字。
+    </p>
+  </section>
+</BaseLayout>

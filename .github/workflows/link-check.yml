@@ -1,0 +1,35 @@
+name: Link check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: apps/site/package-lock.json
+      - name: Install and build
+        run: |
+          npm ci
+          npm run build
+      - name: Check internal links in dist/
+        run: python3 ../../scripts/check_links.py dist
+      - name: Check for placeholder copy in built pages
+        run: |
+          if grep -RInE "lorem ipsum|TODO:|FIXME:" dist --include='*.html'; then
+            echo "Placeholder copy found in built output."
+            exit 1
+          fi
+          echo "No placeholder copy."
