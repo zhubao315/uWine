@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#722F37"/>
-  <path d="M20 12h24v10c0 12-5 20-12 30C25 42 20 34 20 22V12z" fill="#FAF6EF"/>
-  <path d="M32 52v-8" stroke="#C9A86A" stroke-width="3"/>
-  <path d="M24 58h16" stroke="#C9A86A" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="uWine app icon">
+  <title>uWine app icon</title>
+  <rect width="64" height="64" rx="14" fill="#4F8066"/>
+  <g transform="translate(9.2 9.2) scale(0.7125)">
+    <line x1="8" y1="36" x2="56" y2="36" stroke="#FFF8EC" stroke-width="4" stroke-linecap="round"/>
+    <path d="M21 36 A11 11 0 0 1 43 36 Z" fill="#F2B544"/>
+    <path d="M15 16 V39 a17 17 0 0 0 34 0 V16" fill="none" stroke="#FFF8EC" stroke-width="7" stroke-linecap="round"/>
+  </g>
 </svg>

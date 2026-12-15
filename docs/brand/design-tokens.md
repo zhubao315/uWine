@@ -1,0 +1,56 @@
+# uWine 设计系统 Token 与组件规范（Round 04 · 2026-12-15 第一批）
+
+> 状态：**第一批已落地并构建通过**（全局 Token、Header/Footer 换标、首页 + Radar 样板页、Favicon 替换）。其余页面类名迁移与组件推广为 Round 05 债务（见 §5）。
+
+## 1. 色彩 Token（`apps/site/tailwind.config.mjs`）
+
+| Token | Hex | 角色 | 对比度实测（WCAG）与使用约束 |
+|---|---|---|---|
+| `ivory` | `#FFF8EC` | 页面底 | 与 ink 组合 11.45 ✅ |
+| `parchment` | `#F7EEDD` | 次级底（页脚/信息区块） | 与 ink 10.49 ✅ |
+| `vine` | `#4F8066` | 品牌填充/图形/大字 | 对 ivory 4.31 —— **仅大号文字（≥24px 或 19px 粗体）与图形**；小字禁用 |
+| `vine-dark` | `#3E6350` | 品牌文字色（标题/链接/小标签） | 对 ivory 6.41 ✅；象牙字压 vine-dark 底 6.41 ✅ |
+| `vine-light` | `#6FA287` | 图形次级（叶色等） | 装饰专用，不作文字 |
+| `sun` | `#F2B544` | 强调填充（CTA、边框、epitaph） | 墨字压 sun 6.60 ✅；sun 字仅限大字/深底（hero 眉题） |
+| `sun-dark` | `#D99A26` | sun hover 态 | — |
+| `sky` | `#83B9D5` | 信息辅助（图表/情报填充） | 墨字压 sky 5.68 ✅；sky 字压 ivory 不达 AA，禁正文 |
+| `coral` | `#ED8A68` | 行动强调（品鉴域） | 墨字压 coral 4.86 ✅；coral 字压 ivory 禁用 |
+| `ink` | `#263A34` | 正文/深底 | 对 ivory 11.45 ✅ |
+
+业务色映射（填充层）：品牌 vine+sun｜Radar sky｜Knowledge vine｜Atlas 蓝绿｜12 Variables sun｜Tasting coral｜Business ink/vine-dark。规则：阳光感来自摄影与留白，sun/coral 不得大面积铺底。
+
+**语义色（与品牌填充分离，StatusPill 已切换）**：`success #1F7A4D`（象牙字 5.04 ✅）、`danger #B3261E`（象牙字 6.19 ✅；风险提示用 danger/10 底 + danger 字）、pending 用 `sun` 底 + ink 字（6.60 ✅，警告琥珀语境）、retracted 用 ink/70 + 象牙字。tier 标签（类别非状态）用 vine-dark 底 + 象牙字。
+
+## 2. 字体（本批决定）
+
+| 场景 | 栈（`fontFamily`） |
+|---|---|
+| display | Fraunces → Georgia → `Noto Serif SC` → Songti/STSong → serif |
+| sans | Inter → 系统栈 → `PingFang SC/YaHei` → `Noto Sans SC` |
+
+- **已加载**：Fraunces（600/700，含光轴）+ Inter（400/500/600/700）经 Google Fonts `<link>`（BaseLayout，`display=swap`），共 2 个家族 6 个字重文件（拉丁子集，由服务商按 unicode-range 切分）。
+- **CJK 有意未加载网络字体**：Noto Serif/Sans SC 全量单文件数 MB 级，未子集化直接上线为性能事故；中文字符回落本机已装思源/苹方/雅黑。子集化自托管（按站内字符集裁剪 + 授权核验）排 Round 05 前置决策，届时须同步 `generate-lockups.py` 以授权衬线重描字标并回归（`docs/brand/final/README.md`）。
+- 数字：Inter（现栈 sans 首位即生效）。
+
+## 3. 组件清单（现状）
+
+| 组件 | 状态 |
+|---|---|
+| `BrandMark.astro`（新增） | ✅ 已接入 Header/Footer，tone 三态（color/reversed/mono） |
+| `SectionHeading.astro`（新增） | ✅ 首页 4 区块已迁移（eyebrow/meta/slot 链接） |
+| `SignalCard.astro` | ✅ 规范化类名（sun 边框、vine-dark 角色标签、danger 风险提示、sun 样例徽标） |
+| `StatusPill.astro` | ✅ 切换语义色（§1） |
+| `SiteHeader` / `SiteFooter` | ⏳ 仍在 `BaseLayout.astro` 内（结构未拆，类名已规范化）；拆分排 Round 05，避免与页面迁移叠加风险 |
+| RegionCard / WineryCard / KnowledgeCard / VariableCard / TastingRecordCard / PairingCard / DataTable / SearchBox / Breadcrumb / EmptyState / Pagination | ⏳ 未建（Round 05 按页批建设；VariableExplorer/AtlasMap 为既有 React 岛，类名待迁移） |
+
+## 4. 本批验证证据（2026-12-15）
+
+- `npm run build`（apps/site）：129 页构建成功；`python3 scripts/check_links.py`：3170 条内链无断链；`python3 -m unittest discover -s tests`：全绿（含 Round-02 内容规范测试）。
+- 首页产物含 Fraunces/Inter 字体链接 ×1、内联 BrandMark SVG ×2（Header+Footer）；`public/favicon.svg` 已替换为 A 方向绿底版（旧酒杯图标下线）。
+- 浏览器截图回归未做（本环境无截图通道）——Round 05 首批须补桌面/移动截图对比后才算视觉验收关闭（诚实标注：构建通过 ≠ 视觉验收通过）。
+
+## 5. 迁移债（Round 05 清单，删除别名前置条件）
+
+- 旧类名 `burgundy/champagne/olive/graphite` 在 `src` 仍有 **183 行**（`grep -rc` 合计，集中在 atlas 两页、framework、business、docs、about、404 与 `AtlasMap.tsx`/`VariableExplorer.tsx`）。别名映射保证其渲染已切换 Sunny 色值，债仅为命名。
+- 删除 `tailwind.config.mjs` 中 legacy 别名段的条件：全仓上述类名计数归零 + 逐页截图回归通过。
+- 顺序建议：framework/knowledge（知识域）→ atlas 两页（密度最高）→ business/docs/about/404 → React 岛屿（AtlasMap 配色多为内联，现行地图填充色另行收编为 sky/vine 映射表）。

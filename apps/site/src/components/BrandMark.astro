@@ -1,0 +1,35 @@
+---
+// Inline u + Sunrise mark (direction A, docs/brand/final). Geometry grid 64:
+// horizon y=36 x8-56, sun semicircle r11 at (32,36), u arms x=15/49 stroke 7.
+interface Props {
+  size?: number;
+  tone?: 'color' | 'reversed' | 'mono';
+  class?: string;
+}
+
+const { size = 32, tone = 'color', class: klass = '' } = Astro.props;
+
+const uStroke = tone === 'color' ? '#4F8066' : '#263A34';
+const horizonStroke = tone === 'reversed' ? '#FFF8EC' : '#263A34';
+const sunFill = tone === 'mono' ? '#263A34' : '#F2B544';
+---
+
+<svg
+  width={size}
+  height={size}
+  viewBox="0 0 64 64"
+  class={klass}
+  role="img"
+  aria-label="uWine"
+  focusable="false"
+>
+  <line x1="8" y1="36" x2="56" y2="36" stroke={horizonStroke} stroke-width="4" stroke-linecap="round" />
+  <path d="M21 36 A11 11 0 0 1 43 36 Z" fill={sunFill} />
+  <path
+    d="M15 16 V39 a17 17 0 0 0 34 0 V16"
+    fill="none"
+    stroke={uStroke}
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+</svg>

@@ -7,11 +7,11 @@ html {
 }
 
 body {
-  background-color: #faf6ef;
-  color: #232323;
+  background-color: #fff8ec;
+  color: #263a34;
 }
 
 ::selection {
-  background: #722f37;
-  color: #faf6ef;
+  background-color: #f2b544;
+  color: #263a34;
 }

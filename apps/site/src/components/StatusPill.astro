@@ -13,17 +13,19 @@ const statusLabel: Record<string, string> = {
   retracted: '已撤回',
 };
 
+// Semantic status colors (Round-04 tokens): independent of brand fills.
+// Contrast on paired text >= 4.5 (see docs/brand/design-tokens.md).
 const statusClass: Record<string, string> = {
-  verified: 'bg-olive text-ivory',
-  pending: 'bg-champagne/80 text-graphite',
-  disputed: 'bg-burgundy text-ivory',
-  retracted: 'bg-graphite/70 text-ivory',
+  verified: 'bg-success text-ivory',
+  pending: 'bg-sun text-ink',
+  disputed: 'bg-danger text-ivory',
+  retracted: 'bg-ink/70 text-ivory',
 };
 ---
 
 <span class="inline-flex flex-wrap items-center gap-1.5">
-  {tier && <span class="rounded bg-burgundy px-2 py-0.5 text-xs font-bold text-ivory">{tier}</span>}
-  <span class={`rounded px-2 py-0.5 text-xs font-semibold ${statusClass[status] ?? 'bg-graphite/20 text-graphite'}`}>
+  {tier && <span class="rounded bg-vine-dark px-2 py-0.5 text-xs font-bold text-ivory">{tier}</span>}
+  <span class={`rounded px-2 py-0.5 text-xs font-semibold ${statusClass[status] ?? 'bg-ink/15 text-ink'}`}>
     {statusLabel[status] ?? status}
   </span>
 </span>
