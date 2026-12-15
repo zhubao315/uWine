@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "relations": [
+    { "name": "parent_country", "from_types": ["region"], "to_types": ["country"], "storage": "parent_ids" },
+    { "name": "parent_region", "from_types": ["appellation", "region", "vineyard"], "to_types": ["region", "appellation"], "storage": "parent_ids", "note": "region->region covers subregion under a larger region (e.g. uco-valley under mendoza)." },
+    { "name": "parent_vineyard", "from_types": ["vineyard"], "to_types": ["appellation", "region"], "storage": "parent_ids" },
+    { "name": "winery_located_in", "from_types": ["winery", "producer"], "to_types": ["region", "appellation", "vineyard"], "storage": "parent_ids" },
+    { "name": "wine_producer", "from_types": ["wine"], "to_types": ["winery", "producer"], "storage": "parent_ids", "note": "Producer hierarchy on the wine; winery->wine is the derived inverse, never stored." },
+    { "name": "vintage_of", "from_types": ["vintage"], "to_types": ["wine"], "storage": "parent_ids" },
+    { "name": "region_contains_appellation", "from_types": ["region"], "to_types": ["appellation"], "storage": "related_ids", "note": "Inverse of parent_region appellation->region; stored for atlas neighbour display. Must not duplicate parent_ids." },
+    { "name": "adjacent_region", "from_types": ["region"], "to_types": ["region", "appellation"], "storage": "related_ids" },
+    { "name": "winery_grapes", "from_types": ["winery", "producer"], "to_types": ["grape"], "storage": "related_ids", "note": "Only once grape entities exist; current inline attribute grapes are mentions, not edges." },
+    { "name": "wine_grapes", "from_types": ["wine"], "to_types": ["grape"], "storage": "related_ids", "note": "Blend composition also mirrored in wine attributes when grape entities land." },
+    { "name": "tasting_of", "from_types": ["tasting-record"], "to_types": ["wine"], "storage": "content:related_*", "note": "Content layer reference (related_wines)." },
+    { "name": "pairing_guide", "from_types": ["pairing-guide"], "to_types": ["wine", "region"], "storage": "content:related_*", "note": "Dish itself is a content field until a food entity type is introduced." },
+    { "name": "signal_entity", "from_types": ["signal"], "to_types": ["country", "region", "appellation", "vineyard", "winery", "producer", "person", "wine", "vintage", "grape", "bottle"], "storage": "signal:entities" },
+    { "name": "signal_evidence", "from_types": ["signal"], "to_types": ["evidence"], "storage": "signal:evidence" },
+    { "name": "content_entity", "from_types": ["guide", "news", "research", "analysis", "opinion", "tasting-record", "pairing-guide"], "to_types": ["country", "region", "appellation", "vineyard", "winery", "producer", "person", "wine", "vintage", "grape", "bottle"], "storage": "content:related_*" }
+  ]
+}

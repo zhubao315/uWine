@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uwine.example/schemas/content.schema.json",
+  "title": "uWine editorial content item",
+  "description": "Round-02 content standard (docs/data-governance/content-standard.md). Editorial pieces only; entities and signals have their own schemas. quality_grade is the A-E publication gate (A publish, B publish with notes, C hold, D rewrite, E block) and is distinct from entity verification_status and from Signal tiers S1-S4.",
+  "type": "object",
+  "required": ["id", "slug", "content_type", "title", "language", "category", "summary", "published_at", "updated_at", "author", "source_type", "quality_grade", "license_status"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^content-[a-z0-9][a-z0-9_-]{1,63}$" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,79}$" },
+    "content_type": { "type": "string", "enum": ["guide", "news", "research", "analysis", "opinion", "tasting-record", "pairing-guide"] },
+    "title": { "type": "string", "minLength": 1 },
+    "language": { "type": "string", "enum": ["zh-CN", "en", "bilingual"] },
+    "category": { "type": "string", "minLength": 1, "description": "Topic taxonomy label; controlled vocabulary lives in the content standard doc, not locked in schema yet." },
+    "summary": { "type": "string", "minLength": 1 },
+    "published_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "author": { "type": "string", "minLength": 1 },
+    "source_type": { "type": "string", "enum": ["official", "professional_media", "expert_contribution", "community", "synthetic", "other"] },
+    "quality_grade": { "type": "string", "enum": ["A", "B", "C", "D", "E"] },
+    "verification_notes": { "type": "string", "description": "Required in practice for grade B (uncertainty disclosure); schema keeps it optional so C/D/E drafts can omit it." },
+    "license_status": { "type": "string", "enum": ["open", "licensed", "restricted", "unknown", "pending"] },
+    "claim_type": { "type": "string", "enum": ["fact", "expert_quote", "author_opinion", "ai_analysis", "sponsored"] },
+    "commercial_disclosure": { "type": ["string", "null"] },
+    "event_time": { "type": "string", "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$" },
+    "publisher": { "type": "string", "minLength": 1, "description": "Research institution / publisher, required for research." },
+    "citations": { "type": "array", "items": { "type": "string", "format": "uri" }, "description": "Source URIs, required (minItems 1) for research." },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id"],
+        "additionalProperties": false,
+        "properties": {
+          "source_id": { "type": "string", "pattern": "^src-[a-z0-9_-]+$" },
+          "url": { "type": "string", "format": "uri" },
+          "quote": { "type": "string", "description": "Short quote only; no full-text copying." },
+          "accessed_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "taster": { "type": "string", "minLength": 1 },
+    "tasted_at": { "type": "string", "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$" },
+    "dish": { "type": "string", "minLength": 1, "description": "Dish name for pairing-guide until a food entity type exists." },
+    "related_regions": { "type": "array", "items": { "type": "string", "pattern": "^(region|appellation|country)-[a-z0-9_-]+$" } },
+    "related_grapes": { "type": "array", "items": { "type": "string", "pattern": "^grape-[a-z0-9_-]+$" } },
+    "related_wineries": { "type": "array", "items": { "type": "string", "pattern": "^(winery|producer)-[a-z0-9_-]+$" } },
+    "related_wines": { "type": "array", "items": { "type": "string", "pattern": "^wine-[a-z0-9_-]+$" } },
+    "related_topics": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "related_variables": { "type": "array", "items": { "type": "string", "pattern": "^v\\d{2}-[a-z0-9_-]+$" } }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "content_type": { "const": "news" } }, "required": ["content_type"] },
+      "then": {
+        "required": ["event_time", "sources"],
+        "properties": { "sources": { "type": "array", "minItems": 1, "items": { "required": ["source_id", "url"] } } }
+      }
+    },
+    {
+      "if": { "properties": { "content_type": { "const": "research" } }, "required": ["content_type"] },
+      "then": { "required": ["publisher", "citations"], "properties": { "citations": { "type": "array", "minItems": 1 } } }
+    },
+    {
+      "if": { "properties": { "content_type": { "enum": ["analysis", "opinion"] } }, "required": ["content_type"] },
+      "then": { "required": ["claim_type"] }
+    },
+    {
+      "if": { "properties": { "claim_type": { "const": "sponsored" } }, "required": ["claim_type"] },
+      "then": { "required": ["commercial_disclosure"], "properties": { "commercial_disclosure": { "type": "string", "minLength": 1 } } }
+    },
+    {
+      "if": { "properties": { "content_type": { "const": "tasting-record" } }, "required": ["content_type"] },
+      "then": { "required": ["taster", "tasted_at", "related_wines"], "properties": { "related_wines": { "type": "array", "minItems": 1 } } }
+    },
+    {
+      "if": { "properties": { "content_type": { "const": "pairing-guide" } }, "required": ["content_type"] },
+      "then": { "required": ["dish"] }
+    }
+  ]
+}
