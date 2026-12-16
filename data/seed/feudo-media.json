@@ -1,0 +1,214 @@
+{
+  "5": [
+    {
+      "file": "/assets/feudo-arancio/slide5-1-image26.jpg",
+      "source_media": "image26.jpeg",
+      "slide": 5,
+      "width": 273,
+      "height": 589,
+      "bytes": 38642
+    },
+    {
+      "file": "/assets/feudo-arancio/slide5-2-image29.jpg",
+      "source_media": "image29.jpeg",
+      "slide": 5,
+      "width": 405,
+      "height": 271,
+      "bytes": 28493
+    },
+    {
+      "file": "/assets/feudo-arancio/slide5-3-image28.jpg",
+      "source_media": "image28.jpeg",
+      "slide": 5,
+      "width": 642,
+      "height": 429,
+      "bytes": 67328
+    },
+    {
+      "file": "/assets/feudo-arancio/slide5-5-image27.jpg",
+      "source_media": "image27.png",
+      "slide": 5,
+      "width": 317,
+      "height": 235,
+      "bytes": 10347
+    }
+  ],
+  "6": [
+    {
+      "file": "/assets/feudo-arancio/slide6-0-image30.jpg",
+      "source_media": "image30.jpeg",
+      "slide": 6,
+      "width": 1500,
+      "height": 1125,
+      "bytes": 94006
+    },
+    {
+      "file": "/assets/feudo-arancio/slide6-1-image31.jpg",
+      "source_media": "image31.jpeg",
+      "slide": 6,
+      "width": 535,
+      "height": 248,
+      "bytes": 11970
+    }
+  ],
+  "7": [
+    {
+      "file": "/assets/feudo-arancio/slide7-0-image37.jpg",
+      "source_media": "image37.jpeg",
+      "slide": 7,
+      "width": 142,
+      "height": 142,
+      "bytes": 11948
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-1-image42.jpg",
+      "source_media": "image42.jpeg",
+      "slide": 7,
+      "width": 283,
+      "height": 190,
+      "bytes": 13480
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-3-image36.jpg",
+      "source_media": "image36.jpeg",
+      "slide": 7,
+      "width": 194,
+      "height": 126,
+      "bytes": 8768
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-4-image41.jpg",
+      "source_media": "image41.jpeg",
+      "slide": 7,
+      "width": 228,
+      "height": 340,
+      "bytes": 18119
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-5-image35.jpg",
+      "source_media": "image35.jpeg",
+      "slide": 7,
+      "width": 283,
+      "height": 190,
+      "bytes": 13986
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-6-image40.jpg",
+      "source_media": "image40.jpeg",
+      "slide": 7,
+      "width": 397,
+      "height": 266,
+      "bytes": 16626
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-7-image34.jpg",
+      "source_media": "image34.jpeg",
+      "slide": 7,
+      "width": 283,
+      "height": 189,
+      "bytes": 22223
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-8-image39.jpg",
+      "source_media": "image39.jpeg",
+      "slide": 7,
+      "width": 325,
+      "height": 217,
+      "bytes": 10407
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-9-image33.jpg",
+      "source_media": "image33.jpeg",
+      "slide": 7,
+      "width": 390,
+      "height": 293,
+      "bytes": 10436
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-10-image38.jpg",
+      "source_media": "image38.jpeg",
+      "slide": 7,
+      "width": 263,
+      "height": 240,
+      "bytes": 13335
+    },
+    {
+      "file": "/assets/feudo-arancio/slide7-11-image43.jpg",
+      "source_media": "image43.jpeg",
+      "slide": 7,
+      "width": 319,
+      "height": 208,
+      "bytes": 14822
+    }
+  ],
+  "9": [
+    {
+      "file": "/assets/feudo-arancio/slide9-1-image44.jpg",
+      "source_media": "image44.png",
+      "slide": 9,
+      "width": 360,
+      "height": 305,
+      "bytes": 14593
+    },
+    {
+      "file": "/assets/feudo-arancio/slide9-2-image47.jpg",
+      "source_media": "image47.jpeg",
+      "slide": 9,
+      "width": 319,
+      "height": 237,
+      "bytes": 24465
+    },
+    {
+      "file": "/assets/feudo-arancio/slide9-3-image46.jpg",
+      "source_media": "image46.jpeg",
+      "slide": 9,
+      "width": 354,
+      "height": 239,
+      "bytes": 22578
+    },
+    {
+      "file": "/assets/feudo-arancio/slide9-4-image45.jpg",
+      "source_media": "image45.jpeg",
+      "slide": 9,
+      "width": 366,
+      "height": 244,
+      "bytes": 29174
+    }
+  ],
+  "16": [
+    {
+      "file": "/assets/feudo-arancio/slide16-0-image85.jpg",
+      "source_media": "image85.png",
+      "slide": 16,
+      "width": 217,
+      "height": 220,
+      "bytes": 11839
+    },
+    {
+      "file": "/assets/feudo-arancio/slide16-2-image86.jpg",
+      "source_media": "image86.png",
+      "slide": 16,
+      "width": 1727,
+      "height": 2475,
+      "bytes": 106717
+    }
+  ],
+  "19": [
+    {
+      "file": "/assets/feudo-arancio/slide19-0-image89.jpg",
+      "source_media": "image89.png",
+      "slide": 19,
+      "width": 207,
+      "height": 975,
+      "bytes": 32417
+    },
+    {
+      "file": "/assets/feudo-arancio/slide19-1-image67.jpg",
+      "source_media": "image67.png",
+      "slide": 19,
+      "width": 561,
+      "height": 1126,
+      "bytes": 60908
+    }
+  ]
+}

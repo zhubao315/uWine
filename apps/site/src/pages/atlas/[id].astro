@@ -163,6 +163,62 @@ const image = getImages()[entity.id];
     </section>
   )}
 
+  {(a.gallery?.length ?? 0) > 0 && (
+    <section class="mt-10" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading" class="font-display text-2xl font-bold">庄园图库</h2>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {(a.gallery ?? []).map((img) => (
+          <figure>
+            <img src={img.src} alt={`${entity.name.zh}图景`} loading="lazy" class="h-44 w-full rounded-lg border border-sun object-cover" />
+            {img.caption && <figcaption class="mt-1 text-xs text-ink/60">{img.caption}</figcaption>}
+          </figure>
+        ))}
+      </div>
+      <p class="mt-2 text-xs text-ink/55">图片来源：品牌演示材料（用户提供 PPT 拆解），仅作酒庄档案展示。</p>
+    </section>
+  )}
+
+  {a.estates && (
+    <section class="mt-10" aria-labelledby="estates-heading">
+      <h2 id="estates-heading" class="font-display text-2xl font-bold">庄园档案</h2>
+      <dl class="mt-3 grid gap-x-8 gap-y-2 rounded-lg border border-sun bg-white/60 p-5 text-sm sm:grid-cols-2">
+        {Object.entries(a.estates).map(([k, v]) => (
+          <div><dt class="inline font-semibold text-ink">{k}：</dt><dd class="inline text-ink/85">{String(v)}</dd></div>
+        ))}
+        {a.sustainable?.certification && (
+          <div class="sm:col-span-2"><dt class="inline font-semibold text-ink">可持续认证：</dt><dd class="inline text-ink/85">{a.sustainable.certification}</dd></div>
+        )}
+      </dl>
+    </section>
+  )}
+
+  {(a.wines?.length ?? 0) > 0 && (
+    <section class="mt-10" aria-labelledby="wines-heading">
+      <h2 id="wines-heading" class="font-display text-2xl font-bold">酒庄酒款档案</h2>
+      <div class="mt-4 grid gap-4">
+        {(a.wines ?? []).map((w) => (
+          <article class="rounded-lg border border-sun bg-white/70 p-5 text-sm">
+            <h3 class="font-display text-lg font-bold text-ink">{w.name_zh} <span class="text-sm font-normal text-ink/55">{w.name_en}</span></h3>
+            <p class="mt-1 text-ink/65">{[w.type, w.appellation, w.grapes].filter(Boolean).join(' · ')}</p>
+            <dl class="mt-3 space-y-1.5">
+              {w.winemaking && <div><dt class="inline font-semibold text-vine-dark">酿造：</dt><dd class="inline text-ink/85">{w.winemaking}</dd></div>}
+              {w.aroma && <div><dt class="inline font-semibold text-vine-dark">香气：</dt><dd class="inline text-ink/85">{w.aroma}</dd></div>}
+              {w.palate && <div><dt class="inline font-semibold text-vine-dark">口感：</dt><dd class="inline text-ink/85">{w.palate}</dd></div>}
+              {(w.serving_temp || w.alcohol) && (
+                <div>
+                  {w.serving_temp && <><dt class="inline font-semibold text-vine-dark">适饮温度：</dt><dd class="inline text-ink/85">{w.serving_temp}</dd></>}
+                  {w.alcohol && <><dt class="inline font-semibold text-vine-dark"> · 酒精度：</dt><dd class="inline text-ink/85">{w.alcohol}</dd></>}
+                </div>
+              )}
+              {w.pairing && <div><dt class="inline font-semibold text-vine-dark">搭配：</dt><dd class="inline text-ink/85">{w.pairing}</dd></div>}
+            </dl>
+          </article>
+        ))}
+      </div>
+      <p class="mt-2 text-xs text-ink/55">酒款信息整理自品牌演示材料（2022 wine dinner），工艺与风味为演示方表述，待官方酒款页复核。</p>
+    </section>
+  )}
+
   {a.classification && (
     <section class="mt-10" aria-labelledby="class-heading">
       <h2 id="class-heading" class="font-display text-2xl font-bold">分级与口径</h2>

@@ -76,6 +76,22 @@ export interface RegionEntity {
       coordinates?: { status: string; source?: string; evidence?: string | null };
       profile?: { status: string; note?: string };
     };
+    estates?: Record<string, string | number>;
+    sustainable?: { certification?: string; practices?: string[] };
+    wines?: {
+      name_zh: string;
+      name_en?: string;
+      appellation?: string;
+      type?: string;
+      grapes?: string;
+      winemaking?: string;
+      aroma?: string;
+      palate?: string;
+      alcohol?: string;
+      serving_temp?: string;
+      pairing?: string;
+    }[];
+    gallery?: { src: string; caption?: string }[];
   };
   verification_status: string;
   source_ids: string[];
