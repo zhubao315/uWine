@@ -165,6 +165,80 @@ export function getIntelDayItems(date: string): IntelItem[] {
   );
 }
 
+export type IntelPerspective = 'enthusiast' | 'merchant' | 'winery';
+
+const PERSPECTIVE_KEYWORDS: Record<IntelPerspective, string[]> = {
+  enthusiast: ['guide', 'gift', 'pick', 'taste', 'tasting', 'best', 'try', 'recommend', 'food', 'pairing', 'book', '礼物', '品鉴', '选酒', '推荐', '搭配', '餐桌', '指南'],
+  merchant: ['market', 'trade', 'export', 'import', 'price', 'sales', 'business', 'procure', 'contract', '采购', '进口', '出口', '贸易', '市场', '销量', '招标', '合同'],
+  winery: ['award', 'dwwa', 'trophy', 'vintage', 'producer', 'winery', 'estate', 'region', 'harvest', '奖项', '年份', '酒庄', '产区', '采收', '酿造'],
+};
+
+const SOURCE_WEIGHT: Record<string, number> = {
+  'src-oiv': 2.0,
+  'src-decanter': 1.2,
+  'src-jancis-robinson': 1.0,
+  'src-winefolly': 0.8,
+  'src-google-news-ningxia': 0.6,
+  'src-google-news-china-wine': 0.4,
+};
+
+/** Multi-label perspective classification from title/excerpt/entities. */
+export function intelPerspectives(it: IntelItem): IntelPerspective[] {
+  const text = [it.title, it.title_zh ?? '', it.summary_excerpt ?? '', it.summary_zh ?? ''].join(' ').toLowerCase();
+  const out: IntelPerspective[] = [];
+  (Object.keys(PERSPECTIVE_KEYWORDS) as IntelPerspective[]).forEach((key) => {
+    if (PERSPECTIVE_KEYWORDS[key].some((w) => text.includes(w))) out.push(key);
+  });
+  if (it.source_id === 'src-oiv' && !out.includes('winery')) out.push('winery');
+  return out.length ? out : ['enthusiast'];
+}
+
+/**
+ * Homepage curation: same-day sync with the Radar page (single source of
+ * truth = data/intelligence/latest.json + daily archives). Items are
+ * scored by recency, entity links and source authority, then split into
+ * enthusiast / merchant / winery perspective columns.
+ */
+export function getHomePicks(perPerspective = 3): Record<IntelPerspective, IntelItem[]> {
+  const items = getIntelItemsAll().slice(0, 40);
+  const now = Date.now();
+  const scored = items.map((it) => {
+    const ts = Date.parse(it.published_at ?? it.captured_at ?? '');
+    const ageDays = Number.isFinite(ts) ? Math.max(0, (now - ts) / 86400000) : 30;
+    const recency = ageDays <= 2 ? 1.0 : ageDays <= 7 ? 0.5 : 0.1;
+    const score = recency + (it.entities?.length ?? 0) * 0.4 + (SOURCE_WEIGHT[it.source_id] ?? 0.3);
+    return { it, score };
+  });
+  // Primary-perspective assignment (winery > merchant > enthusiast) so the
+  // same story does not repeat across columns; columns are backfilled from
+  // multi-label leftovers only if a primary group comes up short.
+  const priority: IntelPerspective[] = ['winery', 'merchant', 'enthusiast'];
+  const groups: Record<IntelPerspective, IntelItem[]> = { enthusiast: [], merchant: [], winery: [] };
+  const assigned = new Set<string>();
+  for (const persp of priority) {
+    const pool = scored
+      .filter(({ it }) => !assigned.has(it.item_id) && intelPerspectives(it).includes(persp))
+      .sort((a, b) => b.score - a.score);
+    for (const { it } of pool) {
+      if (groups[persp].length >= perPerspective) break;
+      groups[persp].push(it);
+      assigned.add(it.item_id);
+    }
+  }
+  (Object.keys(groups) as IntelPerspective[]).forEach((persp) => {
+    if (groups[persp].length >= perPerspective) return;
+    const fill = scored
+      .filter(({ it }) => !assigned.has(it.item_id) && intelPerspectives(it).includes(persp))
+      .sort((a, b) => b.score - a.score);
+    for (const { it } of fill) {
+      if (groups[persp].length >= perPerspective) break;
+      groups[persp].push(it);
+      assigned.add(it.item_id);
+    }
+  });
+  return groups;
+}
+
 export function getSignals(): Signal[] {
   const example = readJson<Signal>('data/examples/signal-example.json', null as unknown as Signal);
   const candidates = readJson<Signal[]>('data/candidates/signals.json', [] as Signal[]);
