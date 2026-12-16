@@ -8,8 +8,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     本页是仓库文档的索引。完整规范以仓库内的 Markdown 与 JSON Schema 为准（`docs/`、`schemas/`），站点页面为其公开呈现。
   </p>
 
-  <div class="mt-8 grid gap-4 md:grid-cols-2">
-    <article class="rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
+  <div class="mt-8 grid gap-4 md:grid-cols-2 [&_code]:break-all">
+    <article class="min-w-0 rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
       <h2 class="font-display text-lg font-bold text-vine-dark">产品与架构</h2>
       <ul class="mt-2 list-disc space-y-1 pl-5 text-ink/85">
         <li><code class="font-mono">docs/product/PRD.md</code> — 定位、四层架构、指标与商业化顺序</li>
@@ -17,7 +17,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <li><code class="font-mono">ROADMAP.md</code> — 90 天路线、验收目标与商标预审</li>
       </ul>
     </article>
-    <article class="rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
+    <article class="min-w-0 rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
       <h2 class="font-display text-lg font-bold text-vine-dark">数据与信号</h2>
       <ul class="mt-2 list-disc space-y-1 pl-5 text-ink/85">
         <li><code class="font-mono">schemas/</code> — 实体、Source、Evidence、Signal、PriceObservation 契约</li>
@@ -27,7 +27,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <li><code class="font-mono">docs/governance/content-quality.md</code> — 内容状态、商业隔离与 AI 边界</li>
       </ul>
     </article>
-    <article class="rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
+    <article class="min-w-0 rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
       <h2 class="font-display text-lg font-bold text-vine-dark">方法论</h2>
       <ul class="mt-2 list-disc space-y-1 pl-5 text-ink/85">
         <li><code class="font-mono">docs/methodology/12-variables.md</code> — 概念宪法与术语锁</li>
@@ -35,7 +35,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <li><code class="font-mono">integrations/ulife/</code> — 私有知识导出契约（不含 vault 原文）</li>
       </ul>
     </article>
-    <article class="rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
+    <article class="min-w-0 rounded-lg border border-sun/70 bg-white/70 p-6 text-sm">
       <h2 class="font-display text-lg font-bold text-vine-dark">开发命令</h2>
       <pre class="mt-2 overflow-x-auto rounded bg-ink p-3 font-mono text-xs text-ivory">python3 -m pipelines.cli validate
 python3 -m pipelines.cli run --dry-run
