@@ -42,7 +42,17 @@
       ],
       "wiki_title": "Cabernet Sauvignon",
       "verification_status": "verified",
-      "verification_evidence": "Wikipedia《Cabernet Sauvignon》全文锚点核验（存在+英文名+亲本词条）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+      "verification_evidence": "Wikipedia《Cabernet Sauvignon》全文锚点核验（存在+英文名+亲本词条）2026-12-16；VIVC 一手源复核（#1929，标记确认亲本，2026-12-16）；OIV 描述符复核仍为升级路径",
+      "vivc": {
+        "number": 1929,
+        "prime_name": "CABERNET SAUVIGNON",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "CABERNET FRANC X SAUVIGNON",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=1929",
+        "accessed": "2026-12-16",
+        "note": "VIVC 用旧名 SAUVIGNON（即长相思），与常见记载「品丽珠 × 长相思」一致"
+      }
     },
     {
       "id": "merlot",
@@ -53,7 +63,7 @@
         "Merlot"
       ],
       "origin": "法国波尔多地区",
-      "parents": "亲本未完全确定（待核）",
+      "parents": "玛德琳黑（Magdeleine Noire des Charentes）× 品丽珠（VIVC #7657 标记确认，full pedigree）",
       "traits": {
         "berry": "中果、皮薄于赤霞珠、早熟",
         "climate": "凉爽至温暖均可，怕过熟"
@@ -82,7 +92,16 @@
       ],
       "wiki_title": "Merlot",
       "verification_status": "verified",
-      "verification_evidence": "Wikipedia《Merlot》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+      "verification_evidence": "Wikipedia《Merlot》全文锚点核验（存在+英文名）2026-12-16；VIVC 一手源复核（#7657，标记确认亲本，2026-12-16）；OIV 描述符复核仍为升级路径",
+      "vivc": {
+        "number": 7657,
+        "prime_name": "MERLOT NOIR",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "MAGDELEINE NOIRE DES CHARENTES X CABERNET FRANC",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=7657",
+        "accessed": "2026-12-16"
+      }
     },
     {
       "id": "pinot-noir",
@@ -94,7 +113,7 @@
         "Spätburgunder"
       ],
       "origin": "法国勃艮第（栽培史悠久，中世纪修道院园记录）",
-      "parents": "具 Pinot 家系（亲本关系复杂，待核）",
+      "parents": "VIVC #9279 记录标记确认亲本为 ? × Savagnin Blanc（full pedigree）；另有观点认为 Pinot 家系关系复杂",
       "traits": {
         "berry": "小果薄皮、果串紧密、易感病",
         "climate": "凉爽气候，怕高温与潮湿"
@@ -126,7 +145,17 @@
       ],
       "wiki_title": "Pinot noir",
       "verification_status": "verified",
-      "verification_evidence": "Wikipedia《Pinot noir》全文锚点核验（存在+英文名+亲本词条）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+      "verification_evidence": "Wikipedia《Pinot noir》全文锚点核验（存在+英文名+亲本词条）2026-12-16；VIVC 一手源复核（#9279，标记确认亲本，2026-12-16）；OIV 描述符复核仍为升级路径",
+      "vivc": {
+        "number": 9279,
+        "prime_name": "PINOT NOIR",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "? X SAVAGNIN BLANC",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9279",
+        "accessed": "2026-12-16",
+        "note": "VIVC 记录标记确认亲本为 ? × Savagnin Blanc（full pedigree）；另有观点认为 Pinot 家系关系复杂"
+      }
     },
     {
       "id": "syrah",
@@ -168,7 +197,16 @@
       ],
       "wiki_title": "Syrah",
       "verification_status": "verified",
-      "verification_evidence": "Wikipedia《Syrah》全文锚点核验（存在+英文名+亲本词条）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+      "verification_evidence": "Wikipedia《Syrah》全文锚点核验（存在+英文名+亲本词条）2026-12-16；VIVC 一手源复核（#11748，标记确认亲本，2026-12-16）；OIV 描述符复核仍为升级路径",
+      "vivc": {
+        "number": 11748,
+        "prime_name": "SYRAH",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "MONDEUSE BLANCHE X DUREZA",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=11748",
+        "accessed": "2026-12-16"
+      }
     },
     {
       "id": "grenache",
@@ -455,7 +493,17 @@
       ],
       "wiki_title": "Chardonnay",
       "verification_status": "verified",
-      "verification_evidence": "Wikipedia《Chardonnay》全文锚点核验（存在+英文名+亲本词条）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+      "verification_evidence": "Wikipedia《Chardonnay》全文锚点核验（存在+英文名+亲本词条）2026-12-16；VIVC 一手源复核（#2455，标记确认亲本，2026-12-16）；OIV 描述符复核仍为升级路径",
+      "vivc": {
+        "number": 2455,
+        "prime_name": "CHARDONNAY BLANC",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "HEUNISCH WEISS X PINOT",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=2455",
+        "accessed": "2026-12-16",
+        "note": "HEUNISCH WEISS 即 Gouais Blanc（高莱斯），与常见记载「Pinot Noir × Gouais Blanc」一致"
+      }
     },
     {
       "id": "sauvignon-blanc",
@@ -466,7 +514,7 @@
         "Sauvignon Blanc"
       ],
       "origin": "法国卢瓦尔河谷与波尔多共传（待核）",
-      "parents": "Traminer 家系相关（研究待核）",
+      "parents": "VIVC #10790 记录第一亲本为 Savagnin（= Traminer），第二亲本未知（标记确认）",
       "traits": {
         "berry": "绿果、酸度高、芳香突出",
         "climate": "凉爽保香，温暖易失香"
@@ -496,7 +544,17 @@
       ],
       "wiki_title": "Sauvignon blanc",
       "verification_status": "verified",
-      "verification_evidence": "Wikipedia《Sauvignon blanc》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+      "verification_evidence": "Wikipedia《Sauvignon blanc》全文锚点核验（存在+英文名）2026-12-16；VIVC 一手源复核（#10790，标记确认亲本，2026-12-16）；OIV 描述符复核仍为升级路径",
+      "vivc": {
+        "number": 10790,
+        "prime_name": "SAUVIGNON BLANC",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "SAVAGNIN = TRAMINER X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10790",
+        "accessed": "2026-12-16",
+        "note": "VIVC 将 SAVAGNIN 与 TRAMINER 等同记录，第二亲本未知"
+      }
     },
     {
       "id": "riesling",
@@ -508,7 +566,7 @@
         "Rheinriesling"
       ],
       "origin": "德国莱茵河流域（中世纪栽培记录，待核）",
-      "parents": "Gouais Blanc × Traminer 家系（DNA 研究，待核细节）",
+      "parents": "一亲本确认为 Heunisch Weiss（即 Gouais Blanc），另一亲本未知（VIVC #10077 标记确认）；「Traminer 家系」说未见于 VIVC 记录",
       "traits": {
         "berry": "小果厚皮、晚熟、高酸",
         "climate": "凉爽气候为核心优势，陡坡反射热量助成熟"
@@ -539,7 +597,17 @@
       ],
       "wiki_title": "Riesling",
       "verification_status": "verified",
-      "verification_evidence": "Wikipedia《Riesling》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+      "verification_evidence": "Wikipedia《Riesling》全文锚点核验（存在+英文名）2026-12-16；VIVC 一手源复核（#10077，标记确认亲本，2026-12-16）；OIV 描述符复核仍为升级路径",
+      "vivc": {
+        "number": 10077,
+        "prime_name": "RIESLING WEISS",
+        "origin_country": "GERMANY",
+        "pedigree_markers": "? X HEUNISCH WEISS",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10077",
+        "accessed": "2026-12-16",
+        "note": "HEUNISCH WEISS 即 Gouais Blanc；此前记载的「Traminer 家系」说未见于 VIVC 记录，保留待核"
+      }
     },
     {
       "id": "chenin-blanc",

@@ -325,6 +325,17 @@ export interface GrapeVariety {
   wiki_title?: string;
   verification_status?: string;
   verification_evidence?: string;
+  // VIVC primary-source record (pipelines verified via vivc.de passport, see iteration log R40)
+  vivc?: {
+    number: number;
+    prime_name: string;
+    origin_country: string;
+    pedigree_markers: string;
+    full_pedigree: boolean;
+    url: string;
+    accessed: string;
+    note?: string;
+  };
   // Deep fields merged from data/seed/grapes-deep.json
   tier?: number;
   climate_pref?: string;

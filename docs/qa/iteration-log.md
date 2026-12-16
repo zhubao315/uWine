@@ -76,9 +76,18 @@
 | R39e | 多视口截图 QA | Playwright 9 页 × 4 视口（1440/1024/768/390）：横向溢出 0、控制台错误 0、底栏贴底、搜索键盘交互（`/`+方向键+Escape，「波尔多」6 条五类齐全）、移动端品鉴 tap 达表单、MapLibre swiftshader 渲染正常 | 报告 `docs/ux/mobile-ux.md`；截图 38 张存运行环境临时目录 |
 | R39f | 文档补齐 | 新增 `docs/design-system.md`（入口+组件契约+信任分层）、`docs/ux/user-journeys.md`、`docs/ux/mobile-ux.md`、`docs/qa/acceptance-checklist.md`；过期审计文档 01/02/06/10/11/12 加状态更新头（指向现状权威文档，不删历史快照） | 审查 Round 03/04 文档项关闭 |
 
+## 第七批迭代（R40，2026-12-16）：VIVC 一手源核验落地 + SEO 修复
+
+| 轮 | 主题 | 动作 | 结果 |
+|---|---|---|---|
+| R40a | VIVC 通道打通（R33 阻断解除） | chrome-headless-shell 159 恢复后重写探针：发现 passport 搜索匹配亲本列（需按链接文本精确匹配主名定位）、结果页分页/250 行切换、主名存在变体（CHARDONNAY BLANC/RIESLING WEISS/MERLOT NOIR） | 8 品种检索完成：7 个拿到一手记录，Verdejo 四种检索词（含别名 RULO）均无记录——如实标注不编造 |
+| R40b | 一手数据入库 | 7 品种写入 `vivc` 字段（编号/主名/起源国/标记确认亲本/full pedigree/URL/访问日期/名称等价注记）；merlot/pinot-noir/sauvignon-blanc/riesling 的 parents 按 VIVC 记录升级（原「待核」表述替换，保留分歧观点注记）；verification_evidence 追加一手复核行 | 赤霞珠 #1929（品丽珠×长相思✓）、梅洛 #7657（玛德琳黑×品丽珠，新确认）、霞多丽 #2455（Heunisch Weiss=高莱斯×Pinot✓）、雷司令 #10077（一亲本高莱斯确认，Traminer 说未见于 VIVC 保留待核）、黑皮诺 #9279（?×Savagnin Blanc 照录）、长相思 #10790（Savagnin=Traminer×?）、西拉 #11748（Mondeuse Blanche×Dureza✓） |
+| R40c | 展示层 | 品种详情页：徽章加「VIVC 一手源 #N」链接；底部新增 VIVC 记录块（起源国/标记亲本/注记，success 语义色边框）；GrapeVariety 接口加 vivc 类型 | 构建产物抽测 merlot/cabernet-sauvignon/verdejo 三页命中 |
+| R40d | SEO 修复 | robots.txt 改动态路由（Sitemap 指令随 site+base 生成，删除静态副本）；og:image（授权 Commons hero，CC BY-SA 4.0）+ twitter summary_large_image | 生产参数构建实测 Sitemap: https://zhubao315.github.io/uWine/sitemap-index.xml；线上 sitemap 453 URL 域名正确 |
+
 ## 遗留（不掩盖）
 
 - 叶片图仍缺 7 个品种（chenin-blanc/gewurztraminer/albarino/assyrtiko/nerello-mascalese/mencia/pinot-gris）——详情页只显示已有槽位，不凑数；pinot-gris 曾误配泛葡萄叶图已剔除。
-- 品种文字档案为二级来源交叉核验（维基），OIV/VIVC 一手复核未完成，页内已标「待官方复核（升级路径）」。
+- 品种文字档案：36 品种中 7 个已完成 VIVC 一手复核（R40，含标记确认亲本）；其余 29 个仍为二级来源交叉核验（维基），OIV 描述符一手复核未完成，页内已标「待官方复核（升级路径）」。Verdejo 在 VIVC 查无记录（四种检索词），需其他权威源。
 - 28 个小产区档案仍待官方源补核（见 data/raw/profile-verification.json 的 pending 名单）。
 - 种植公顷数未入库：需 OIV/Kym Anderson 授权数据逐项接入，地图目前只做产区分布不做面积热力（避免编数）。
