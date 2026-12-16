@@ -169,7 +169,7 @@ const image = getImages()[entity.id];
       <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {(a.gallery ?? []).map((img) => (
           <figure>
-            <img src={img.src} alt={`${entity.name.zh}图景`} loading="lazy" class="h-44 w-full rounded-lg border border-sun object-cover" />
+            <img src={href(img.src.replace(/^\//, ''))} alt={`${entity.name.zh}图景`} loading="lazy" class="h-44 w-full rounded-lg border border-sun object-cover" />
             {img.caption && <figcaption class="mt-1 text-xs text-ink/60">{img.caption}</figcaption>}
           </figure>
         ))}
