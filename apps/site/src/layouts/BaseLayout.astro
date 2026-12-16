@@ -42,7 +42,10 @@ const nav = [
     <meta property="og:title" content={`${title} · uWine`} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    {/* Site-wide default share image: licensed Commons hero (CC BY-SA 4.0, credit on home). */}
+    <meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/1_Saint-%C3%89milion_aerial_pano_2016.jpg/960px-1_Saint-%C3%89milion_aerial_pano_2016.jpg" />
+    <meta property="og:image:alt" content="圣埃美隆产区航拍（Wikimedia Commons，CC BY-SA 4.0）" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <!-- Latin brand fonts (Fraunces + Inter) via Google Fonts. CJK served from
          self-hosted subsets in /fonts (see @font-face in global.css + design-tokens.md). -->
