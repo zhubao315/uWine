@@ -98,7 +98,10 @@ export interface RegionEntity {
       alcohol?: string;
       serving_temp?: string;
       pairing?: string;
+      specs?: string;
+      awards?: string;
     }[];
+    wines_source?: string;
     gallery?: { src: string; caption?: string }[];
   };
   verification_status: string;
