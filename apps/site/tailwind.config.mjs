@@ -24,7 +24,7 @@ export default {
         // Latin webfonts load via <link> in BaseLayout; CJK stacks fall back to
         // locally installed Noto/PingFang/YaHei (full CJK webfont deferred, see tokens doc).
         display: ['Fraunces', 'Georgia', '"Noto Serif SC"', '"Songti SC"', '"STSong"', 'serif'],
-        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', '"PingFang SC"', '"Hiragino Sans GB"', '"Microsoft YaHei"', '"Noto Sans SC"', 'sans-serif'],
+        sans: ['Inter', '"Noto Sans SC"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', '"PingFang SC"', '"Hiragino Sans GB"', '"Microsoft YaHei"', 'sans-serif'],
       },
       maxWidth: { site: '72rem' },
     },

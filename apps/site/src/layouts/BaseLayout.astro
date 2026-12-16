@@ -42,8 +42,8 @@ const nav = [
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
-    <!-- Latin brand fonts (Fraunces + Inter). CJK webfonts deferred pending subset hosting;
-         Chinese text uses the installed Noto Serif/Sans SC stack (see docs/brand/design-tokens.md). -->
+    <!-- Latin brand fonts (Fraunces + Inter) via Google Fonts. CJK served from
+         self-hosted subsets in /fonts (see @font-face in global.css + design-tokens.md). -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

@@ -96,13 +96,13 @@ const image = getImages()[entity.id];
         src={image.thumb_url}
         alt={`${entity.name.zh}（${entity.name.en ?? ''}）${typeLabel}示意图`}
         loading="lazy"
-        class="max-h-[420px] w-full rounded-lg border border-champagne object-cover"
+        class="max-h-[420px] w-full rounded-lg border border-sun/70 object-cover"
       />
-      <figcaption class="mt-2 text-xs text-graphite/60">
+      <figcaption class="mt-2 text-xs text-ink/60">
         图片：Wikimedia Commons ·
-        {image.page_url && <a class="underline hover:text-burgundy" href={image.page_url} target="_blank" rel="noopener noreferrer">原图页</a>}
+        {image.page_url && <a class="underline hover:text-vine-dark" href={image.page_url} target="_blank" rel="noopener noreferrer">原图页</a>}
         {' · '}{image.license} · 作者/来源：{image.credit}
-        {image.source_page && <> · 条目来源：<a class="underline hover:text-burgundy" href={image.source_page} target="_blank" rel="noopener noreferrer">Wikipedia</a></>}
+        {image.source_page && <> · 条目来源：<a class="underline hover:text-vine-dark" href={image.source_page} target="_blank" rel="noopener noreferrer">Wikipedia</a></>}
       </figcaption>
     </figure>
   )}

@@ -2,11 +2,12 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SignalCard from '../components/SignalCard.astro';
 import SectionHeading from '../components/SectionHeading.astro';
-import BrandMark from '../components/BrandMark.astro';
-import { getSignals, getVariables } from '../lib/data';
+import { getSignals, getVariables, getImages } from '../lib/data';
 
 const signals = getSignals();
 const variables = getVariables();
+// Licensed hero photograph (Wikimedia Commons via data/seed/images.json, credit in caption).
+const heroImg = getImages()['appellation-saint-emilion'];
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
 
@@ -37,12 +38,24 @@ const roles = [
 ---
 
 <BaseLayout title="葡萄酒知识与产业情报平台" description="uWine 以专业知识为基础、持续情报监测为引擎，连接爱好者、商家与酒庄。让好酒被看见，让懂酒的人获利。">
-  <section class="hero-sunrise relative overflow-hidden rounded-2xl px-6 py-14 text-ivory sm:px-12">
-    <BrandMark
-      size={360}
-      tone="reversed"
-      class="pointer-events-none absolute -right-16 top-1/2 hidden -translate-y-1/2 rotate-[-8deg] opacity-[0.08] lg:block"
-    />
+  <section class="relative overflow-hidden rounded-2xl bg-ink px-6 py-14 text-ivory sm:px-12">
+    {heroImg && (
+      <>
+        <img
+          src={heroImg.thumb_url.split('?')[0]}
+          alt=""
+          aria-hidden="true"
+          class="absolute inset-0 h-full w-full object-cover"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div
+          class="absolute inset-0"
+          style="background: linear-gradient(90deg, rgba(38,58,52,.95) 25%, rgba(38,58,52,.78) 60%, rgba(38,58,52,.45) 100%)"
+          aria-hidden="true"
+        ></div>
+      </>
+    )}
     <p class="relative text-xs font-bold uppercase tracking-[0.3em] text-sun">Wine Intelligence &amp; Industry Network</p>
     <h1 class="relative mt-4 font-display text-4xl font-bold leading-tight sm:text-5xl">
       让好酒被看见，<br />让懂酒的人获利。
@@ -57,6 +70,15 @@ const roles = [
       <a href={href('atlas/')} class="rounded border border-ivory/60 px-5 py-2.5 font-semibold hover:border-ivory">世界产区地图</a>
     </div>
     <p class="relative mt-6 text-xs text-ivory/60">Built on Knowledge. Powered by Intelligence. Connected by Value. · v0.0.1</p>
+    {heroImg && (
+      <p class="absolute bottom-3 right-4 hidden text-[10px] text-ivory/70 sm:block">
+        封面：圣埃米利昂葡萄园航拍 ·
+        <a class="underline hover:text-ivory" href={heroImg.page_url} target="_blank" rel="noopener noreferrer">
+          {heroImg.license} · {heroImg.credit}
+        </a>
+        （Wikimedia Commons）
+      </p>
+    )}
   </section>
 
   <section class="mt-12" aria-labelledby="layers-heading">
