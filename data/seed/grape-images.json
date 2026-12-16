@@ -6,6 +6,13 @@
       "license": "CC BY-SA 3.0",
       "credit": "Agne27 at English Wikipedia",
       "file_title": "File:Red_Mountain_Cabernet_Sauvignon_grapes_from_Hedge_Vineyards.jpg"
+    },
+    "leaf": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Cab_sauvignon_leaf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cab_sauvignon_leaf.JPG",
+      "license": "Public domain",
+      "credit": "Agne27 at English Wikipedia",
+      "file_title": "File:Cab sauvignon leaf.JPG"
     }
   },
   "merlot": {
@@ -136,6 +143,13 @@
       "license": "Public domain",
       "credit": "Viala et Vermorel",
       "file_title": "File:Cabernet-franc.jpg"
+    },
+    "leaf": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cab_franc_leaf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cab_franc_leaf.JPG",
+      "license": "Public domain",
+      "credit": "Agne27 at English Wikipedia",
+      "file_title": "File:Cab franc leaf.JPG"
     }
   },
   "chardonnay": {
@@ -161,6 +175,13 @@
       "license": "CC BY-SA 2.0",
       "credit": "Nathan",
       "file_title": "File:Sauvignon_blanc_grapes.jpg"
+    },
+    "leaf": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sauvignon_-_leaf.jpg/960px-Sauvignon_-_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sauvignon_-_leaf.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Marianne Casamance",
+      "file_title": "File:Sauvignon - leaf.jpg"
     }
   },
   "riesling": {
@@ -170,6 +191,13 @@
       "license": "CC BY-SA 3.0",
       "credit": "No machine-readable author provided. T.o.m.~commonswiki assumed (based on copyright claims).",
       "file_title": "File:Riesling_grapes_leaves.jpg"
+    },
+    "leaf": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Riesling_-_leaf.jpg/960px-Riesling_-_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Riesling_-_leaf.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Marianne Casamance",
+      "file_title": "File:Riesling - leaf.jpg"
     }
   },
   "chenin-blanc": {
@@ -263,6 +291,33 @@
       "license": "CC BY-SA 3.0",
       "credit": "Lebowskyclone",
       "file_title": "File:CarmenereW.jpg"
+    }
+  },
+  "assyrtiko": {
+    "cluster": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Asirtiko_Athiri_from_Santorini.JPG/960px-Asirtiko_Athiri_from_Santorini.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Asirtiko_Athiri_from_Santorini.JPG",
+      "license": "CC BY-SA 3.0",
+      "credit": "Agne27",
+      "file_title": "File:Asirtiko Athiri from Santorini.JPG"
+    }
+  },
+  "mencia": {
+    "cluster": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Uva_Mencia.JPG/960px-Uva_Mencia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Uva_Mencia.JPG",
+      "license": "CC BY-SA 3.0",
+      "credit": "SanchoPanzaXXI",
+      "file_title": "File:Uva Mencia.JPG"
+    }
+  },
+  "nerello-mascalese": {
+    "cluster": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nerello_mascalese_wine.jpg/960px-Nerello_mascalese_wine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Nerello_mascalese_wine.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Yozh",
+      "file_title": "File:Nerello mascalese wine.jpg"
     }
   }
 }

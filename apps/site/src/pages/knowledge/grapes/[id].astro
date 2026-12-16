@@ -35,6 +35,14 @@ const sensoryRows = [
   { label: '陈年潜力', value: g.sensory?.aging },
 ];
 const tierLabels: Record<number, string> = { 1: 'Tier 1 · 国际贵族品种', 2: 'Tier 2 · 产区旗舰品种', 3: 'Tier 3 · 珍稀本土品种' };
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'DefinedTerm',
+  name: g.zh,
+  alternateName: g.en,
+  description: `${g.zh}（${g.en}）葡萄品种档案：栽培、酿造、感官、产区与搭配。`,
+  inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'uWine Grape Varieties', url: `${base}knowledge/grapes/` },
+};
 ---
 
 <BaseLayout
@@ -55,7 +63,11 @@ const tierLabels: Record<number, string> = { 1: 'Tier 1 · 国际贵族品种', 
       <h1 class="mt-1 font-display text-4xl font-bold text-ink">{g.zh} <span class="text-xl font-sans font-normal text-ink/55">{g.en}</span></h1>
       {(g.synonyms?.length ?? 0) > 1 && <p class="mt-1 text-sm text-ink/60">同义名：{(g.synonyms ?? []).join(' · ')}</p>}
     </div>
-    <span class="rounded bg-sun/70 px-2 py-0.5 text-xs font-semibold text-ink">待官方复核（OIV/VIVC）</span>
+    {g.verification_status === 'verified' ? (
+      <span class="rounded bg-olive px-2 py-0.5 text-xs font-semibold text-ivory">已交叉核验（维基条目）</span>
+    ) : (
+      <span class="rounded bg-sun/70 px-2 py-0.5 text-xs font-semibold text-ink">待官方复核（OIV/VIVC）</span>
+    )}
   </header>
 
   {/* 1. Ampelographic profile & real imagery */}
@@ -148,7 +160,7 @@ const tierLabels: Record<number, string> = { 1: 'Tier 1 · 国际贵族品种', 
     <div class="mt-4 grid gap-4 lg:grid-cols-2">
       <article class="rounded-lg border border-sun bg-white/70 p-6">
         <h3 class="font-bold text-vine-dark">结构雷达（定性标尺 0–10，非实验室测量）</h3>
-        <div class="mt-3 space-y-2.5">
+        <div class="mt-3 space-y-2.5" role="img" aria-label={`${g.zh}结构倾向条（酸度${g.sensory?.acidity ?? '—'}/单宁${g.sensory?.tannin ?? '—'}/酒体${g.sensory?.body ?? '—'}，定性标尺非测量值`}>
           {sensoryRows.map((row) => (
             <div>
               <div class="flex justify-between text-xs"><span class="font-semibold">{row.label}</span><span class="text-ink/55">{row.value ?? '—'} / 10</span></div>
@@ -258,7 +270,10 @@ const tierLabels: Record<number, string> = { 1: 'Tier 1 · 国际贵族品种', 
       <a class="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href('knowledge/grapes/')}>← 返回品种库</a>
     </p>
     <p class="mt-3 text-xs text-ink/60">
-      核验状态：待官方复核。起源/亲本/栽培细节下一步对照 OIV 品种描述符与 VIVC 目录逐条升级；图片为真实摄影（维基共享授权，逐图署名），不使用生成图。
+      {g.verification_status === 'verified'
+        ? `核验状态：已交叉核验（对照维基百科条目，证据见 data/raw/grape-verification.json）。${g.verification_evidence ?? ''} OIV/VIVC 一手复核为后续升级路径。图片为真实摄影（维基共享授权，逐图署名），不使用生成图。`
+        : '核验状态：待官方复核。起源/亲本/栽培细节下一步对照 OIV 品种描述符与 VIVC 目录逐条升级；图片为真实摄影（维基共享授权，逐图署名），不使用生成图。'}
     </p>
   </section>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 </BaseLayout>

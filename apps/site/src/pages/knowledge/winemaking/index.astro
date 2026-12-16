@@ -26,12 +26,31 @@ const href = (p: string) => `${base}${p}`;
         <article class="rounded-lg border border-sun bg-white/70 p-5">
           <h3 class="font-display text-lg font-bold text-vine-dark">{f.style_zh} <span class="text-sm font-sans font-normal text-ink/55">{f.style_en}</span></h3>
           <ol class="mt-3 flex flex-wrap items-center gap-1.5 text-sm">
-            {f.steps.map((s, i) => (
-              <>
-                <li class="rounded bg-parchment px-2.5 py-1 font-medium text-ink/85">{s}</li>
-                {i < f.steps.length - 1 && <li aria-hidden="true" class="text-vine-dark">→</li>}
-              </>
-            ))}
+            {f.steps.map((s, i) => {
+              const techMap: [string, string][] = [
+                ['浸皮', 'tech-maceration'], ['压帽', 'tech-cap-management'],
+                ['酒精发酵', 'tech-alcoholic-fermentation'], ['苹果酸', 'tech-malolactic'],
+                ['压榨', 'tech-pressing-clarification'], ['澄清', 'tech-pressing-clarification'],
+                ['橡木桶', 'tech-oak-aging'], ['酒泥', 'tech-lees-aging'],
+                ['整串', 'tech-carbonic-maceration'], ['二氧化碳', 'tech-carbonic-maceration'],
+                ['带皮', 'tech-skin-contact-white'], ['贵腐', 'tech-botrytis'],
+                ['冰', 'tech-icewine'], ['风干', 'tech-raising-appassimento'],
+                ['flor', 'tech-flor-aging'], ['过滤', 'tech-stabilization-filtration'],
+                ['稳定', 'tech-stabilization-filtration'], ['分选', 'tech-harvest-sorting'],
+                ['采收', 'tech-harvest-sorting'],
+              ];
+              const hit = techMap.find(([k]) => s.includes(k));
+              return (
+                <>
+                  <li class={hit ? 'rounded bg-parchment px-0 py-1 font-medium text-ink/85' : 'rounded bg-parchment px-2.5 py-1 font-medium text-ink/85'}>
+                    {hit ? (
+                      <a class="rounded px-2.5 py-0.5 text-vine-dark underline-offset-4 hover:underline" href={`#${hit[1]}`} title="查看下方技术卡">{s}</a>
+                    ) : s}
+                  </li>
+                  {i < f.steps.length - 1 && <li aria-hidden="true" class="text-vine-dark">→</li>}
+                </>
+              );
+            })}
           </ol>
         </article>
       ))}

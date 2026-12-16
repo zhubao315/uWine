@@ -298,6 +298,7 @@ export interface GrapeVariety {
   related_variables?: string[];
   wiki_title?: string;
   verification_status?: string;
+  verification_evidence?: string;
   // Deep fields merged from data/seed/grapes-deep.json
   tier?: number;
   climate_pref?: string;

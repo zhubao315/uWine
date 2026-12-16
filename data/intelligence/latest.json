@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:48:05Z",
+  "generated_at": "2026-12-16T03:06:29Z",
   "window_days": 7,
   "sources": [
     {
@@ -13,24 +13,24 @@
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 34,
+      "fetched": 33,
       "kept": 0,
       "error": null,
-      "filtered": 32
+      "filtered": 31
     },
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 4,
+      "fetched": 3,
       "kept": 0,
       "error": null,
-      "filtered": 3
+      "filtered": 2
     },
     {
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 12,
+      "kept": 1,
       "error": null,
       "filtered": 0
     },

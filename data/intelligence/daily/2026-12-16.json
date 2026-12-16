@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T01:48:05Z",
+  "generated_at": "2026-12-16T03:06:29Z",
   "sources": [
     {
       "source_id": "src-decanter",
@@ -13,24 +13,24 @@
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 34,
+      "fetched": 33,
       "kept": 0,
       "error": null,
-      "filtered": 32
+      "filtered": 31
     },
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 4,
+      "fetched": 3,
       "kept": 0,
       "error": null,
-      "filtered": 3
+      "filtered": 2
     },
     {
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 12,
+      "kept": 1,
       "error": null,
       "filtered": 0
     },
@@ -288,6 +288,60 @@
       "summary_zh": "据Decanter报道：2025 年勃艮第葡萄酒预览：对这个充满希望的年份的展望一系列前景看好的葡萄酒……该条目发布时间为 2026-12-07，涉及勃艮第，详情请以原文为准（待核验线索）。"
     },
     {
+      "item_id": "intel-181a1a94f9c327c7",
+      "content_hash": "181a1a94f9c327c7a039bc169610014d933fc503bced4f6b60e1020db751c6aa",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "The accidental archive: Inside Italy’s old-vine revival",
+      "summary_excerpt": "Securing a future for this precious resource...",
+      "url": "https://www.decanter.com/wine/italy/the-accidental-archive-inside-italys-old-vine-revival/",
+      "canonical_url": "https://www.decanter.com/wine/italy/the-accidental-archive-inside-italys-old-vine-revival",
+      "published_at": "2026-12-07T05:00:00Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italy"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "意外的档案：意大利老藤复兴的幕后故事",
+      "excerpt_zh": "为这一宝贵资源保障未来……",
+      "summary_zh": "据Decanter报道：意外的档案：意大利老藤复兴的幕后故事为这一宝贵资源保障未来……该条目发布时间为 2026-12-07，涉及意大利，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-e4c9c3923793c4db",
+      "content_hash": "e4c9c3923793c4dba0480661a0c1f8cc19b338492303b54ba5d84ced01bbda4a",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Forgotten France: Change afoot on the banks of Bonnezeaux",
+      "summary_excerpt": "Where next for this producer of deliciously sweet Chenin?..",
+      "url": "https://www.decanter.com/wine/loire-valley/forgotten-france-change-afoot-on-the-banks-of-bonnezeaux/",
+      "canonical_url": "https://www.decanter.com/wine/loire-valley/forgotten-france-change-afoot-on-the-banks-of-bonnezeaux",
+      "published_at": "2026-12-07T05:00:00Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-france",
+          "name_zh": "法国",
+          "name_en": "France",
+          "matched": "France"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "被遗忘的法国：博纳佐河畔正在发生的变化",
+      "excerpt_zh": "这位酿造美味甜型白诗南的酿酒师接下来会走向何方？……",
+      "summary_zh": "据Decanter报道：被遗忘的法国：博纳佐河畔正在发生的变化这位酿造美味甜型白诗南的酿酒师接下来会走向何方？……该条目发布时间为 2026-12-07，涉及法国，详情请以原文为准（待核验线索）。"
+    },
+    {
       "item_id": "intel-6f75de404d742165",
       "content_hash": "6f75de404d742165fc55450c6d4ef1c9097a6d43b831c24883c1246943fe4bf4",
       "source_id": "src-decanter",
@@ -429,6 +483,53 @@
       "summary_zh": "据Jancis Robinson报道：东萨塞克斯郡霍夫斯特姆沙滩边的三明治记忆被油封鸭、焦糖松果和一丝波希米亚风情的小酒馆所取代。该条目发布时间为 2026-12-05，详情请以原文为准（待核验线索）。"
     },
     {
+      "item_id": "intel-bd48dee8b391a5e0",
+      "content_hash": "bd48dee8b391a5e0f44834c7f5253413bf3e85e6617ea9a3ce0c8502625e9ccd",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "DWWA: Decanter showcases award-winning Chinese wines at InterWine Guangzhou 2026",
+      "summary_excerpt": "Decanter made its debut at InterWine Guangzhou from 16–18 November, presenting eight award-winning Chinese wines from across the country and hosting a masterclass led by Professor Li Demei.",
+      "url": "https://www.decanter.com/decanter-awards/dwwa-decanter-showcases-award-winning-chinese-wines-at-interwine-guangzhou-2026/",
+      "canonical_url": "https://www.decanter.com/decanter-awards/dwwa-decanter-showcases-award-winning-chinese-wines-at-interwine-guangzhou-2026",
+      "published_at": "2026-12-04T09:40:15Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "DWWA：Decanter 将在 2026 年广州国际酒展上展示屡获殊荣的中国葡萄酒",
+      "excerpt_zh": "《醇鉴》于11月16日至18日在广州国际名酒博览会（InterWine Guangzhou）上首次亮相，展出了来自全国各地的八款获奖中国葡萄酒，并举办了由李德美教授主持的大师班。",
+      "summary_zh": "据Decanter报道：DWWA：Decanter 将在 2026 年广州国际酒展上展示屡获殊荣的中国葡萄酒《醇鉴》于11月16日至18日在广州国际名酒博览会（InterWine Guangzhou）上首次亮相，展出了来自全国各地的八款获奖中国葡萄酒，并举办了由李德美教授主持的大师班。该条目发布时间为 2026-12-04，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-4b68d9d899723672",
+      "content_hash": "4b68d9d899723672ad359068d16ae20abac4bf3ebe880bfe49b99f0d84e4c69e",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Ribera del Duero Report 2026 - Score Tables: Whites and Rosados",
+      "summary_excerpt": "These Ribera wines deserve more attention...",
+      "url": "https://www.decanter.com/wine/ribera-del-duero-report-2026-score-tables-whites-and-rosados/",
+      "canonical_url": "https://www.decanter.com/wine/ribera-del-duero-report-2026-score-tables-whites-and-rosados",
+      "published_at": "2026-12-04T09:33:50Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-ribera-del-duero",
+          "name_zh": "杜罗河岸",
+          "name_en": "Ribera del Duero",
+          "matched": "Ribera del Duero"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "2026 年杜埃罗河畔产区报告 - 得分表：白葡萄酒和桃红葡萄酒",
+      "excerpt_zh": "这些里贝拉葡萄酒值得更多关注……",
+      "summary_zh": "据Decanter报道：2026 年杜埃罗河畔产区报告 - 得分表：白葡萄酒和桃红葡萄酒这些里贝拉葡萄酒值得更多关注……该条目发布时间为 2026-12-04，涉及杜罗河岸，详情请以原文为准（待核验线索）。"
+    },
+    {
       "item_id": "intel-668cb8a834573b8d",
       "content_hash": "668cb8a834573b8d74709e738c356543956c0fee9c3e6e60629193b2f1e3e786",
       "source_id": "src-jancis-robinson",
@@ -469,6 +570,86 @@
       "summary_zh": "据Jancis Robinson报道：Waitrose 和 Sainsbury's 2026 年秋冬季英国两家主要零售商本季度的最佳产品。该条目发布时间为 2026-12-04，详情请以原文为准（待核验线索）。"
     },
     {
+      "item_id": "intel-48359f00c6edcf1b",
+      "content_hash": "48359f00c6edcf1be7095a82bce53b42b74d6e2d239f4ca6de30252f7bf2140b",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Q&A with Eduardo Milan: DWWA 2027 Acting Regional Chair for Argentina and South America",
+      "summary_excerpt": "The Brazilian wine consultant takes joint charge of the Argentina and Rest of South America panels for 2027, alongside Regine Lee MW. He talks sense of place, the emerging regions he’d like to see and the meditation practice behind his palate.",
+      "url": "https://www.decanter.com/decanter-awards/dwwa-judges/q-and-a-with-eduardo-milan-dwwa-2027-acting-regional-chair-for-argentina-and-south-america/",
+      "canonical_url": "https://www.decanter.com/decanter-awards/dwwa-judges/q-and-a-with-eduardo-milan-dwwa-2027-acting-regional-chair-for-argentina-and-south-america",
+      "published_at": "2026-12-03T14:14:24Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-argentina",
+          "name_zh": "阿根廷",
+          "name_en": "Argentina",
+          "matched": "Argentina"
+        },
+        {
+          "id": "country-brazil",
+          "name_zh": "巴西",
+          "name_en": "Brazil",
+          "matched": "Brazil"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "与爱德华多·米兰的问答：2027 年 DWWA 阿根廷和南美洲代理区域主席",
+      "excerpt_zh": "这位巴西葡萄酒顾问将与 Regine Lee MW 一起，共同负责 2027 年的阿根廷和南美其他地区评审团。他谈到了风土特色、他希望看到的新兴产区以及他味觉背后的冥想练习。",
+      "summary_zh": "据Decanter报道：与爱德华多·米兰的问答：2027 年 DWWA 阿根廷和南美洲代理区域主席这位巴西葡萄酒顾问将与 Regine Lee MW 一起，共同负责 2027 年的阿根廷和南美其他地区评审团。他谈到了风土特色、他希望看到的新兴产区以及他味觉背后的冥想练习。该条目发布时间为 2026-12-03，涉及阿根廷、巴西，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-97e3fd706b2d71cc",
+      "content_hash": "97e3fd706b2d71cceb8d6ed02d5688647d03b90a7f3dd7886eb39c1d1a8a3815",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "History, terroir and three estates: Baron Philippe de Rothschild's sold out masterclass",
+      "summary_excerpt": "Three estates and 10 wines...",
+      "url": "https://www.decanter.com/wine/bordeaux/history-terroir-and-three-estates-baron-philippe-de-rothschilds-sold-out-masterclass/",
+      "canonical_url": "https://www.decanter.com/wine/bordeaux/history-terroir-and-three-estates-baron-philippe-de-rothschilds-sold-out-masterclass",
+      "published_at": "2026-12-03T12:48:59Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "历史、风土和三个酒庄：巴伦·菲利普·罗斯柴尔德男爵的售罄大师班",
+      "excerpt_zh": "三个酒庄和 10 款葡萄酒……",
+      "summary_zh": "据Decanter报道：历史、风土和三个酒庄：巴伦·菲利普·罗斯柴尔德男爵的售罄大师班三个酒庄和 10 款葡萄酒……该条目发布时间为 2026-12-03，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-35981b409f3194fd",
+      "content_hash": "35981b409f3194fd4d338e7daa149963fd0cd898bd3221ea2a1e64b25e47cd47",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Cutting it fine with the Maestros Cortadores de Jámon",
+      "summary_excerpt": "An exquisite slice of Spain...",
+      "url": "https://www.decanter.com/wine/spain/cutting-it-fine-with-the-maestros-cortadores-de-jamon/",
+      "canonical_url": "https://www.decanter.com/wine/spain/cutting-it-fine-with-the-maestros-cortadores-de-jamon",
+      "published_at": "2026-12-03T11:41:32Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-spain",
+          "name_zh": "西班牙",
+          "name_en": "Spain",
+          "matched": "Spain"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "与火腿切片大师一起精细切片",
+      "excerpt_zh": "西班牙的瑰丽一隅……",
+      "summary_zh": "据Decanter报道：与火腿切片大师一起精细切片西班牙的瑰丽一隅……该条目发布时间为 2026-12-03，涉及西班牙，详情请以原文为准（待核验线索）。"
+    },
+    {
       "item_id": "intel-303cca2ca1f55575",
       "content_hash": "303cca2ca1f55575cd17e3318477b56d4fb0a22af4758965cca529d11ceb91de",
       "source_id": "src-jancis-robinson",
@@ -487,6 +668,127 @@
       "title_zh": "2026 年葡萄酒爱好者的礼物",
       "excerpt_zh": "除了葡萄酒之外，每位葡萄酒爱好者都会喜欢的东西。",
       "summary_zh": "据Jancis Robinson报道：2026 年葡萄酒爱好者的礼物除了葡萄酒之外，每位葡萄酒爱好者都会喜欢的东西。该条目发布时间为 2026-12-03，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-02765b8f6b8f7a64",
+      "content_hash": "02765b8f6b8f7a6402bc6ce8e120772a4751da3785a2a40e9db7fafba9ffddeb",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Panel tasting results: Intriguingly delicious Piwi varieties",
+      "summary_excerpt": "A brave new world...",
+      "url": "https://www.decanter.com/wine/grape-varieties/panel-tasting-results-intriguingly-delicious-piwi-varieties/",
+      "canonical_url": "https://www.decanter.com/wine/grape-varieties/panel-tasting-results-intriguingly-delicious-piwi-varieties",
+      "published_at": "2026-12-03T05:00:00Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴小组结果：令人惊艳的美味皮威葡萄品种",
+      "excerpt_zh": "美丽新世界",
+      "summary_zh": "据Decanter报道：品鉴小组结果：令人惊艳的美味皮威葡萄品种美丽新世界该条目发布时间为 2026-12-03，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-29826928087f219c",
+      "content_hash": "29826928087f219cb8c402abbab74563a693e0fc46ead1f6daaaee9170d1eca1",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "The winemakers of South Africa's south coast capturing the ocean's imprint",
+      "summary_excerpt": "Turning water into wine...",
+      "url": "https://www.decanter.com/wine/south-africa/the-winemakers-of-south-africas-south-coast-capturing-the-oceans-imprint/",
+      "canonical_url": "https://www.decanter.com/wine/south-africa/the-winemakers-of-south-africas-south-coast-capturing-the-oceans-imprint",
+      "published_at": "2026-12-03T05:00:00Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-southafrica",
+          "name_zh": "南非",
+          "name_en": "South Africa",
+          "matched": "South Africa"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "南非南海岸的酿酒师捕捉海洋的印记",
+      "excerpt_zh": "将水变成葡萄酒……",
+      "summary_zh": "据Decanter报道：南非南海岸的酿酒师捕捉海洋的印记将水变成葡萄酒……该条目发布时间为 2026-12-03，涉及南非，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-bf26d13f33356871",
+      "content_hash": "bf26d13f33356871815728eecafefcb8d8c507a703130de4f5961858ccfa08e8",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "The smart buyer's guide to... California Cabernet Sauvignon",
+      "summary_excerpt": "There's more to California than just Napa Valley...",
+      "url": "https://www.decanter.com/wine/california/the-smart-buyers-guide-to-california-cabernet-sauvignon/",
+      "canonical_url": "https://www.decanter.com/wine/california/the-smart-buyers-guide-to-california-cabernet-sauvignon",
+      "published_at": "2026-12-03T05:00:00Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa Valley"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "精明买家指南……加州赤霞珠",
+      "excerpt_zh": "加利福尼亚州不仅仅有纳帕谷……",
+      "summary_zh": "据Decanter报道：精明买家指南……加州赤霞珠加利福尼亚州不仅仅有纳帕谷……该条目发布时间为 2026-12-03，涉及纳帕谷，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-5e992a49f95b8f30",
+      "content_hash": "5e992a49f95b8f3073aae11f60d055ed05d91abd1defcd614d52b19382684752",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Dreaming of a white Christmas: Why you shouldn’t shelve your clear spirits in winter",
+      "summary_excerpt": "The arrival of autumn typically heralds a move away from white spirits, but Beth Whymark argues they still have plenty to offer us in the cooler months.",
+      "url": "https://www.decanter.com/spirits/dreaming-of-a-white-christmas-why-you-shouldnt-shelve-your-clear-spirits-in-winter/",
+      "canonical_url": "https://www.decanter.com/spirits/dreaming-of-a-white-christmas-why-you-shouldnt-shelve-your-clear-spirits-in-winter",
+      "published_at": "2026-12-02T12:41:47Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "梦想着一个白色的圣诞节：为什么您不应该在冬季将清澈的烈酒束之高阁",
+      "excerpt_zh": "秋天的到来通常预示着人们将不再饮用白酒，但Beth Whymark认为，在寒冷的月份里，白酒仍然可以为我们带来很多乐趣。",
+      "summary_zh": "据Decanter报道：梦想着一个白色的圣诞节：为什么您不应该在冬季将清澈的烈酒束之高阁秋天的到来通常预示着人们将不再饮用白酒，但Beth Whymark认为，在寒冷的月份里，白酒仍然可以为我们带来很多乐趣。该条目发布时间为 2026-12-02，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-e3de65dbd3319d7e",
+      "content_hash": "e3de65dbd3319d7ed5d1790f054d0f13043f200a0d49ab837ad8484165ccdef7",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "From the archives: Michael Caine – wine lover, collector, part-time merchant, and Beaujolais advocate",
+      "summary_excerpt": "From the very first issue of Decanter in 1975...",
+      "url": "https://www.decanter.com/wine/from-the-archives-michael-caine-wine-lover-collector-part-time-merchant-and-beaujolais-advocate/",
+      "canonical_url": "https://www.decanter.com/wine/from-the-archives-michael-caine-wine-lover-collector-part-time-merchant-and-beaujolais-advocate",
+      "published_at": "2026-12-02T12:09:19Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-beaujolais",
+          "name_zh": "博若莱",
+          "name_en": "Beaujolais",
+          "matched": "Beaujolais"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "档案回顾：迈克尔·凯恩——葡萄酒爱好者、收藏家、兼职商人兼博若莱葡萄酒的拥趸",
+      "excerpt_zh": "自 1975 年《醇鉴》创刊号起……",
+      "summary_zh": "据Decanter报道：档案回顾：迈克尔·凯恩——葡萄酒爱好者、收藏家、兼职商人兼博若莱葡萄酒的拥趸自 1975 年《醇鉴》创刊号起……该条目发布时间为 2026-12-02，涉及博若莱，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-2b24c359980da1d7",
@@ -603,6 +905,26 @@
       "summary_zh": "据Jancis Robinson报道：Talli Queen——一个不错的发现一家位于谢珀德丛林区的酒吧找到了自己的定位——印度美食。该条目发布时间为 2026-11-29，详情请以原文为准（待核验线索）。"
     },
     {
+      "item_id": "intel-8abefa819ccb782b",
+      "content_hash": "8abefa819ccb782bb2fa86319a100ac8b6a74e592b4977a24ba78ec7423cb091",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Wines for the 2026 festivities – fizz",
+      "summary_excerpt": "The first of four articles with suggestions for superior wines for the holidays.",
+      "url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-fizz",
+      "canonical_url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-fizz",
+      "published_at": "2026-11-28T01:00:00Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "2026 年庆典用酒 – 起泡酒",
+      "excerpt_zh": "这是四篇文章中的第一篇，旨在为节日推荐优质葡萄酒。",
+      "summary_zh": "据Jancis Robinson报道：2026 年庆典用酒 – 起泡酒这是四篇文章中的第一篇，旨在为节日推荐优质葡萄酒。该条目发布时间为 2026-11-28，详情请以原文为准（待核验线索）。"
+    },
+    {
       "item_id": "intel-f733f6d8ce0fed4a",
       "content_hash": "f733f6d8ce0fed4a343aaed5794ddcf51da7883ddb419ca8eb5632838708713e",
       "source_id": "src-winefolly",
@@ -661,6 +983,26 @@
       "title_zh": "品鉴挑战：法国维欧尼",
       "excerpt_zh": "法国维欧尼酿酒葡萄曾濒临灭绝。参与本周的挑战，了解一款风味浓郁、口感复杂的葡萄酒，以及它是如何几近消失的。",
       "summary_zh": "据Wine Folly报道：品鉴挑战：法国维欧尼法国维欧尼酿酒葡萄曾濒临灭绝。参与本周的挑战，了解一款风味浓郁、口感复杂的葡萄酒，以及它是如何几近消失的。该条目发布时间为 2021-06-24，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-f7a6d029fd0199fe",
+      "content_hash": "f7a6d029fd0199fe6641fbe2ebe48e2bbe970916bc884af15a659edb89a780e3",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Huge First Step: Dynamic Guides To The World of Wine",
+      "summary_excerpt": "Let’s take a closer look at Wine Folly’s new Region Guides and wine tasting courses!",
+      "url": "https://winefolly.com/deep-dive/huge-new-step-dynamic-wine-guides/",
+      "canonical_url": "https://winefolly.com/deep-dive/huge-new-step-dynamic-wine-guides",
+      "published_at": "2021-06-23T03:56:51Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "迈出重要第一步：葡萄酒世界的动态指南",
+      "excerpt_zh": "让我们来仔细看看Wine Folly的新版产区指南和葡萄酒品鉴课程！",
+      "summary_zh": "据Wine Folly报道：迈出重要第一步：葡萄酒世界的动态指南让我们来仔细看看Wine Folly的新版产区指南和葡萄酒品鉴课程！该条目发布时间为 2021-06-23，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-7f1eda85134ca443",
@@ -851,6 +1193,60 @@
       "summary_zh": "据Wine Folly报道：品鉴挑战：南非品丽珠品丽珠最初是一种廉价葡萄酒。了解南非酿酒师如何将这款酒体饱满的葡萄酒提升到一个全新的水平。该条目发布时间为 2021-04-07，涉及南非，详情请以原文为准（待核验线索）。"
     },
     {
+      "item_id": "intel-f00c2957470345ba",
+      "content_hash": "f00c2957470345bad675bb7b167704d1c5bd794b3cf9003d6530dffd86b22ef8",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "New Zealand Chardonnay – Jewel of the South Pacific",
+      "summary_excerpt": "Dive into New Zealand’s Chardonnay – your next favorite wine is waiting to be discovered in a small land with passionate wine makers.",
+      "url": "https://winefolly.com/deep-dive/new-zealand-chardonnay/",
+      "canonical_url": "https://winefolly.com/deep-dive/new-zealand-chardonnay",
+      "published_at": "2021-04-05T02:43:54Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-newzealand",
+          "name_zh": "新西兰",
+          "name_en": "New Zealand",
+          "matched": "New Zealand"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "新西兰霞多丽 – 南太平洋的瑰宝",
+      "excerpt_zh": "深入探索新西兰的霞多丽——在这片小小的土地上，充满热情的酿酒师们正等待着您来发掘下一款心仪的葡萄酒。",
+      "summary_zh": "据Wine Folly报道：新西兰霞多丽 – 南太平洋的瑰宝深入探索新西兰的霞多丽——在这片小小的土地上，充满热情的酿酒师们正等待着您来发掘下一款心仪的葡萄酒。该条目发布时间为 2021-04-05，涉及新西兰，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-3b69d194c1f8d834",
+      "content_hash": "3b69d194c1f8d834a25dcccae3f676b8c46cbab7d4c633d099d0a7b4f6e4dea7",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Wine Folly’s Handy Champagne Guide",
+      "summary_excerpt": "There’s a lot to consider when opening a bottle of Champagne for your celeberation. We’ve got you covered with our Handy Champagne Guide.",
+      "url": "https://winefolly.com/deep-dive/wine-folly-handy-champagne-guide/",
+      "canonical_url": "https://winefolly.com/deep-dive/wine-folly-handy-champagne-guide",
+      "published_at": "2021-04-01T02:51:43Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-champagne",
+          "name_zh": "香槟",
+          "name_en": "Champagne",
+          "matched": "Champagne"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Wine Folly 的实用香槟指南",
+      "excerpt_zh": "在庆祝场合开香槟时，有很多事项需要考虑。我们的实用香槟指南将为您提供帮助。",
+      "summary_zh": "据Wine Folly报道：Wine Folly 的实用香槟指南在庆祝场合开香槟时，有很多事项需要考虑。我们的实用香槟指南将为您提供帮助。该条目发布时间为 2021-04-01，涉及香槟，详情请以原文为准（待核验线索）。"
+    },
+    {
       "item_id": "intel-e3de96494b492874",
       "content_hash": "e3de96494b4928744facf4c1ab85d3e02428e9c33c0ffdfd99d4c7e9db460753",
       "source_id": "src-winefolly",
@@ -869,6 +1265,247 @@
       "title_zh": "品鉴挑战：加州瑚珊混酿葡萄酒",
       "excerpt_zh": "即使对于白葡萄酒爱好者来说，瑚珊也比您想象的要稀有。深入了解这种葡萄在您喜爱的葡萄酒中扮演的角色。",
       "summary_zh": "据Wine Folly报道：品鉴挑战：加州瑚珊混酿葡萄酒即使对于白葡萄酒爱好者来说，瑚珊也比您想象的要稀有。深入了解这种葡萄在您喜爱的葡萄酒中扮演的角色。该条目发布时间为 2021-03-31，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-a5352842a9d4548a",
+      "content_hash": "a5352842a9d4548ac1a97b138230559b6313c888cfd9f2917fca11370fcf8c73",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Italian Primitivo",
+      "summary_excerpt": "What’s in a name? Find out what makes Primitivo an Italian wine that you have to try, distinct from its many doppelgängers.",
+      "url": "https://winefolly.com/tips/wine-tasting-challenge-primitivo/",
+      "canonical_url": "https://winefolly.com/tips/wine-tasting-challenge-primitivo",
+      "published_at": "2021-03-24T17:11:58Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴挑战：意大利普里米蒂沃葡萄酒",
+      "excerpt_zh": "名字有何意义？了解是什么让普里米蒂沃成为一款与众多“孪生兄弟”截然不同、值得一试的意大利葡萄酒。",
+      "summary_zh": "据Wine Folly报道：品鉴挑战：意大利普里米蒂沃葡萄酒名字有何意义？了解是什么让普里米蒂沃成为一款与众多“孪生兄弟”截然不同、值得一试的意大利葡萄酒。该条目发布时间为 2021-03-24，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-68235f85ed19f62b",
+      "content_hash": "68235f85ed19f62b281f39bbc6b00b9d705d8c95083b71b51de8697185671700",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Austrian Grüner Veltliner",
+      "summary_excerpt": "Learn about Grüner Veltliner – a wine steeped in the winemaking traditions of Austria. Acidic and flinty, capturing Austria in the glass.",
+      "url": "https://winefolly.com/tips/wine-tasting-challenge-grunervelt/",
+      "canonical_url": "https://winefolly.com/tips/wine-tasting-challenge-grunervelt",
+      "published_at": "2021-03-17T17:35:15Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-austria",
+          "name_zh": "奥地利",
+          "name_en": "Austria",
+          "matched": "Austria"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴挑战：奥地利绿维特利纳",
+      "excerpt_zh": "了解绿维特利纳——一款浸润在奥地利酿酒传统中的葡萄酒。酸度高，带有燧石味，将奥地利的风情尽收杯中。",
+      "summary_zh": "据Wine Folly报道：品鉴挑战：奥地利绿维特利纳了解绿维特利纳——一款浸润在奥地利酿酒传统中的葡萄酒。酸度高，带有燧石味，将奥地利的风情尽收杯中。该条目发布时间为 2021-03-17，涉及奥地利，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-b5697c8d1b28a06d",
+      "content_hash": "b5697c8d1b28a06d2e9d0c011462ad4836adb2970ed35cd9ec739739b4eab6ff",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: French Sauternes",
+      "summary_excerpt": "Discover how the Sauternes region of France can go from moldy grapes to one of the most treasured dessert wines in the world.",
+      "url": "https://winefolly.com/tips/wine-tasting-challenge-sauternes/",
+      "canonical_url": "https://winefolly.com/tips/wine-tasting-challenge-sauternes",
+      "published_at": "2021-03-10T19:55:51Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-sauternes",
+          "name_zh": "索甸（苏玳）",
+          "name_en": "Sauternes",
+          "matched": "Sauternes"
+        },
+        {
+          "id": "country-france",
+          "name_zh": "法国",
+          "name_en": "France",
+          "matched": "France"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴挑战：法国苏玳葡萄酒",
+      "excerpt_zh": "了解法国苏玳产区如何将发霉的葡萄酿造成世界上最珍贵的甜酒之一。",
+      "summary_zh": "据Wine Folly报道：品鉴挑战：法国苏玳葡萄酒了解法国苏玳产区如何将发霉的葡萄酿造成世界上最珍贵的甜酒之一。该条目发布时间为 2021-03-10，涉及索甸（苏玳）、法国，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-ca4bdb2f6c417bff",
+      "content_hash": "ca4bdb2f6c417bfff453b9b8a73547ed89e3c70530c0b2c5d9494153fef8f389",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "New Zealand Wine: Guide to Hawkes Bay",
+      "summary_excerpt": "Hawkes Bay may be New Zealand’s greatest wine region, making it one of the world’s. Explore this fascinating wine region.",
+      "url": "https://winefolly.com/deep-dive/guide-to-hawkes-bay/",
+      "canonical_url": "https://winefolly.com/deep-dive/guide-to-hawkes-bay",
+      "published_at": "2021-03-10T14:33:43Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-newzealand",
+          "name_zh": "新西兰",
+          "name_en": "New Zealand",
+          "matched": "New Zealand"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "新西兰葡萄酒：霍克斯湾指南",
+      "excerpt_zh": "霍克斯湾可能是新西兰最出色的葡萄酒产区，也是世界一流的葡萄酒产区之一。探索这个迷人的葡萄酒产区。",
+      "summary_zh": "据Wine Folly报道：新西兰葡萄酒：霍克斯湾指南霍克斯湾可能是新西兰最出色的葡萄酒产区，也是世界一流的葡萄酒产区之一。探索这个迷人的葡萄酒产区。该条目发布时间为 2021-03-10，涉及新西兰，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-99f41e8ecb060ca7",
+      "content_hash": "99f41e8ecb060ca77ff8dba9de68a6c39ad26c074791a7604c92a1ffa9259cdf",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Spanish Tempranillo",
+      "summary_excerpt": "Spanish Tempranillo will restore your faith in oak-aged wines. Jump in the Wine Tasting Challenge and discover the delicious bounty of Rioja.",
+      "url": "https://winefolly.com/tips/wine-tasting-challenge-tempranillo/",
+      "canonical_url": "https://winefolly.com/tips/wine-tasting-challenge-tempranillo",
+      "published_at": "2021-03-03T19:12:42Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-rioja",
+          "name_zh": "里奥哈",
+          "name_en": "Rioja",
+          "matched": "Rioja"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴挑战：西班牙丹魄",
+      "excerpt_zh": "西班牙丹魄将重塑您对橡木桶陈酿葡萄酒的信心。参加葡萄酒品鉴挑战，探索里奥哈的美味佳酿。",
+      "summary_zh": "据Wine Folly报道：品鉴挑战：西班牙丹魄西班牙丹魄将重塑您对橡木桶陈酿葡萄酒的信心。参加葡萄酒品鉴挑战，探索里奥哈的美味佳酿。该条目发布时间为 2021-03-03，涉及里奥哈，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-6820fa9e23aaca73",
+      "content_hash": "6820fa9e23aaca7386b9aad4546c457908723eb5592c7e08aa0fb99ca234ee4c",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Chenin Blanc",
+      "summary_excerpt": "The bright and juicy wine of South Africa takes the tasting challenge to bright coastlines, warm weather, and great wine.",
+      "url": "https://winefolly.com/tips/wine-tasting-challenge-cheninblanc/",
+      "canonical_url": "https://winefolly.com/tips/wine-tasting-challenge-cheninblanc",
+      "published_at": "2021-02-24T19:17:17Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-southafrica",
+          "name_zh": "南非",
+          "name_en": "South Africa",
+          "matched": "South Africa"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴挑战：白诗南",
+      "excerpt_zh": "南非明快多汁的葡萄酒将品鉴挑战带到明媚的海岸线、温暖的天气和优质的葡萄酒中。",
+      "summary_zh": "据Wine Folly报道：品鉴挑战：白诗南南非明快多汁的葡萄酒将品鉴挑战带到明媚的海岸线、温暖的天气和优质的葡萄酒中。该条目发布时间为 2021-02-24，涉及南非，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-4ad9952f711df380",
+      "content_hash": "4ad9952f711df3804028396a9b465582e8f3163509d9312f82557f92507e2ddc",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Chilean Carménère",
+      "summary_excerpt": "Chilean Carménère is brazen, it’s brassy, and a well crafted can offer up complex aromas at a fraction of the price of its Bordeaux cousins.",
+      "url": "https://winefolly.com/tips/wine-tasting-challenge-carmenere/",
+      "canonical_url": "https://winefolly.com/tips/wine-tasting-challenge-carmenere",
+      "published_at": "2021-02-17T19:24:47Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-bordeaux",
+          "name_zh": "波尔多",
+          "name_en": "Bordeaux",
+          "matched": "Bordeaux"
+        },
+        {
+          "id": "country-chile",
+          "name_zh": "智利",
+          "name_en": "Chile",
+          "matched": "Chile"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴挑战：智利佳美娜",
+      "excerpt_zh": "智利佳美娜葡萄酒口感浓郁、风味饱满，精心酿制的佳美娜葡萄酒可以散发出复杂的香气，而价格仅为波尔多同类葡萄酒的一小部分。",
+      "summary_zh": "据Wine Folly报道：品鉴挑战：智利佳美娜智利佳美娜葡萄酒口感浓郁、风味饱满，精心酿制的佳美娜葡萄酒可以散发出复杂的香气，而价格仅为波尔多同类葡萄酒的一小部分。该条目发布时间为 2021-02-17，涉及波尔多、智利，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-ee27730c687470d4",
+      "content_hash": "ee27730c687470d4b539a4907bdad58a30be6e1ee844e2dbb95843adf90763ce",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Italian Pinot Grigio",
+      "summary_excerpt": "Some of the best red wines in the world come out of Italy. But learn from Pinot Grigio: don’t sleep on Italian white wine.",
+      "url": "https://winefolly.com/tips/wine-tasting-challenge-pinotgrigio/",
+      "canonical_url": "https://winefolly.com/tips/wine-tasting-challenge-pinotgrigio",
+      "published_at": "2021-02-12T01:56:12Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italy"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴挑战：意大利灰皮诺",
+      "excerpt_zh": "世界上一些最好的红葡萄酒产自意大利。但要向灰皮诺学习：不要小瞧意大利白葡萄酒。",
+      "summary_zh": "据Wine Folly报道：品鉴挑战：意大利灰皮诺世界上一些最好的红葡萄酒产自意大利。但要向灰皮诺学习：不要小瞧意大利白葡萄酒。该条目发布时间为 2021-02-12，涉及意大利，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-21ac7bd7e11d7116",
+      "content_hash": "21ac7bd7e11d7116ee5c254b4bd663a8c1fa249eb85b5a5f6a0407f974bce4f5",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: American Pinot Noir Rosé",
+      "summary_excerpt": "This tasting challenge looks at Pinot Noir Rosé and defies the age-old myth that loving rosé wine is only for basic wine drinkers.",
+      "url": "https://winefolly.com/tips/tasting-challenge-american-pinot-rose/",
+      "canonical_url": "https://winefolly.com/tips/tasting-challenge-american-pinot-rose",
+      "published_at": "2021-02-03T19:36:22Z",
+      "captured_at": "2026-12-16T03:06:29Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴挑战：美国黑皮诺桃红葡萄酒",
+      "excerpt_zh": "这场品鉴挑战聚焦于黑皮诺桃红葡萄酒，旨在打破“喜欢桃红葡萄酒的只是普通饮酒者”这一古老的谬论。",
+      "summary_zh": "据Wine Folly报道：品鉴挑战：美国黑皮诺桃红葡萄酒这场品鉴挑战聚焦于黑皮诺桃红葡萄酒，旨在打破“喜欢桃红葡萄酒的只是普通饮酒者”这一古老的谬论。该条目发布时间为 2021-02-03，详情请以原文为准（待核验线索）。"
     }
   ]
 }

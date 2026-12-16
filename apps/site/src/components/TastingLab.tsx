@@ -154,6 +154,17 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
           </p>
         )}
         <button
+          type="button"
+          onClick={() =>
+            setConditions(
+              `实验：${selected?.experiment ?? ''}。控制变量：温度/时间/杯型保持一致；改变变量：____；每轮记录：香气/酸度/单宁触感/酒体/个人喜好。`,
+            )
+          }
+          className="mt-3 rounded border border-vine-dark px-3 py-1.5 text-xs font-semibold text-vine-dark hover:bg-vine hover:text-ivory"
+        >
+          填入实验模板
+        </button>
+        <button
           type="submit"
           className="mt-4 rounded bg-vine-dark px-5 py-2 font-semibold text-ivory hover:bg-vine"
         >

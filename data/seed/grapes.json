@@ -41,7 +41,8 @@
         "v10-acidity"
       ],
       "wiki_title": "Cabernet Sauvignon",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Cabernet Sauvignon》全文锚点核验（存在+英文名+亲本词条）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "merlot",
@@ -80,7 +81,8 @@
         "v05-vintage"
       ],
       "wiki_title": "Merlot",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Merlot》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "pinot-noir",
@@ -123,7 +125,8 @@
         "v06-temperature"
       ],
       "wiki_title": "Pinot noir",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Pinot noir》全文锚点核验（存在+英文名+亲本词条）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "syrah",
@@ -164,7 +167,8 @@
         "v04-terroir"
       ],
       "wiki_title": "Syrah",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Syrah》全文锚点核验（存在+英文名+亲本词条）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "grenache",
@@ -203,7 +207,8 @@
         "v10-acidity"
       ],
       "wiki_title": "Grenache",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Grenache》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "tempranillo",
@@ -245,7 +250,8 @@
         "v08-storage"
       ],
       "wiki_title": "Tempranillo",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Tempranillo》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "sangiovese",
@@ -285,7 +291,8 @@
         "v10-acidity"
       ],
       "wiki_title": "Sangiovese",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Sangiovese》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "nebbiolo",
@@ -324,7 +331,8 @@
         "v08-storage"
       ],
       "wiki_title": "Nebbiolo",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Nebbiolo》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "malbec",
@@ -364,7 +372,8 @@
         "v05-vintage"
       ],
       "wiki_title": "Malbec",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Malbec》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "cabernet-franc",
@@ -403,7 +412,8 @@
         "v05-vintage"
       ],
       "wiki_title": "Cabernet Franc",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Cabernet Franc》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "chardonnay",
@@ -444,7 +454,8 @@
         "v07-oxygen-time"
       ],
       "wiki_title": "Chardonnay",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Chardonnay》全文锚点核验（存在+英文名+亲本词条）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "sauvignon-blanc",
@@ -484,7 +495,8 @@
         "v10-acidity"
       ],
       "wiki_title": "Sauvignon blanc",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Sauvignon blanc》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "riesling",
@@ -526,7 +538,8 @@
         "v08-storage"
       ],
       "wiki_title": "Riesling",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Riesling》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "chenin-blanc",
@@ -565,7 +578,8 @@
         "v07-oxygen-time"
       ],
       "wiki_title": "Chenin blanc",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Chenin blanc》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "pinot-gris",
@@ -605,7 +619,8 @@
         "v03-variety"
       ],
       "wiki_title": "Pinot gris",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Pinot gris》全文锚点核验（存在+英文名+亲本词条）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "gewurztraminer",
@@ -643,7 +658,8 @@
         "v03-variety"
       ],
       "wiki_title": "Gewürztraminer",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Gewürztraminer》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "viognier",
@@ -681,7 +697,8 @@
         "v06-temperature"
       ],
       "wiki_title": "Viognier",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Viognier》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "semillon",
@@ -719,7 +736,8 @@
         "v07-oxygen-time"
       ],
       "wiki_title": "Sémillon",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Sémillon》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "albarino",
@@ -758,7 +776,8 @@
         "v06-temperature"
       ],
       "wiki_title": "Albariño",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Albariño》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     },
     {
       "id": "gruner-veltliner",
@@ -798,7 +817,8 @@
         "v06-temperature"
       ],
       "wiki_title": "Grüner Veltliner",
-      "verification_status": "pending"
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Grüner Veltliner》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
     }
   ]
 }

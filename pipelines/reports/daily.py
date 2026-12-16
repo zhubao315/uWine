@@ -46,3 +46,35 @@ def render_daily_report(items: list, sources: list, *, generated_at: str, date: 
         "",
     ]
     return "\n".join(lines)
+
+
+def render_weekly_digest(items: list, *, generated_at: str) -> str:
+    """Rolling 7-day digest grouped by source (weekly rollup of daily leads)."""
+    from collections import defaultdict
+
+    by_source: dict[str, list] = defaultdict(list)
+    for it in items:
+        by_source[it.get("source_id", "?")].append(it)
+    lines = [
+        "# Wine Radar 周报汇总（近 7 天滚动）",
+        "",
+        f"> Generated: {generated_at} · 条目为待核验线索（S1），引用前请打开原文核验。",
+        f"> 本周窗口条目: {len(items)}",
+        "",
+    ]
+    for source_id in sorted(by_source):
+        group = sorted(by_source[source_id], key=lambda i: (i.get("published_at") or ""), reverse=True)
+        lines.append(f"## {source_id}（{len(group)} 条）")
+        lines.append("")
+        for it in group:
+            title = it.get("title_zh") or it.get("title", "")
+            lines.append(f"- [{(it.get('published_at') or '')[:10]}] {title} — {it.get('publisher', '')}")
+        lines.append("")
+    lines += [
+        "---",
+        "",
+        "由 `python3 -m pipelines.cli collect` 每日生成（滚动 7 天窗口）。",
+        "按来源分组仅为便于复核动线，不代表重要性排序。",
+        "",
+    ]
+    return "\n".join(lines)

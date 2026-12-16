@@ -244,13 +244,15 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
         json.dumps({"generated_at": captured_at, "window_days": 7, "sources": source_reports, "items": rolling},
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    from .reports.daily import render_daily_report
+    from .reports.daily import render_daily_report, render_weekly_digest
 
     report_md = render_daily_report(new_items, source_reports, generated_at=captured_at, date=today)
+    weekly_md = render_weekly_digest(rolling, generated_at=captured_at)
     radar_dir = ROOT / "docs" / "radar"
     radar_dir.mkdir(parents=True, exist_ok=True)
     (radar_dir / "daily-latest.md").write_text(report_md, encoding="utf-8")
     (radar_dir / f"daily-{today}.md").write_text(report_md, encoding="utf-8")
+    (radar_dir / "weekly-latest.md").write_text(weekly_md, encoding="utf-8")
 
     return {**summary, "items": new_items, "dry_run": False, "latest_total": len(rolling),
             "enriched_new": enriched_new, "enriched_backfill": enriched_backfill}

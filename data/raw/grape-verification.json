@@ -1,0 +1,261 @@
+{
+  "method": "Wikipedia full-text anchor check (existence + English name + documented parent tokens). No article prose stored.",
+  "checked_at": "2026-12-16",
+  "verified": 24,
+  "total": 24,
+  "records": [
+    {
+      "id": "cabernet-sauvignon",
+      "title_used": "Cabernet Sauvignon",
+      "article_title": "Cabernet Sauvignon",
+      "qid": "Q207310",
+      "english_name_in_body": true,
+      "parent_tokens": [
+        "cabernet franc",
+        "sauvignon blanc"
+      ],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "merlot",
+      "title_used": "Merlot",
+      "article_title": "Merlot",
+      "qid": "Q213338",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "pinot-noir",
+      "title_used": "Pinot noir",
+      "article_title": "Pinot noir",
+      "qid": "Q223701",
+      "english_name_in_body": true,
+      "parent_tokens": [
+        "pinot"
+      ],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "syrah",
+      "title_used": "Syrah",
+      "article_title": "Syrah",
+      "qid": "Q332720",
+      "english_name_in_body": true,
+      "parent_tokens": [
+        "mondeuse",
+        "dureza"
+      ],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "grenache",
+      "title_used": "Grenache",
+      "article_title": "Grenache",
+      "qid": "Q390242",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "tempranillo",
+      "title_used": "Tempranillo",
+      "article_title": "Tempranillo",
+      "qid": "Q519874",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "sangiovese",
+      "title_used": "Sangiovese",
+      "article_title": "Sangiovese",
+      "qid": "Q509162",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "nebbiolo",
+      "title_used": "Nebbiolo",
+      "article_title": "Nebbiolo",
+      "qid": "Q202290",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "malbec",
+      "title_used": "Malbec",
+      "article_title": "Malbec",
+      "qid": "Q1414045",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "cabernet-franc",
+      "title_used": "Cabernet Franc",
+      "article_title": "Cabernet Franc",
+      "qid": "Q63591",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "chardonnay",
+      "title_used": "Chardonnay",
+      "article_title": "Chardonnay",
+      "qid": "Q213332",
+      "english_name_in_body": true,
+      "parent_tokens": [
+        "pinot noir",
+        "gouais"
+      ],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "sauvignon-blanc",
+      "title_used": "Sauvignon blanc",
+      "article_title": "Sauvignon blanc",
+      "qid": "Q44542",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "riesling",
+      "title_used": "Riesling",
+      "article_title": "Riesling",
+      "qid": "Q456471",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "chenin-blanc",
+      "title_used": "Chenin blanc",
+      "article_title": "Chenin blanc",
+      "qid": "Q1070101",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "pinot-gris",
+      "title_used": "Pinot gris",
+      "article_title": "Pinot gris",
+      "qid": "Q778601",
+      "english_name_in_body": true,
+      "parent_tokens": [
+        "pinot noir"
+      ],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "gewurztraminer",
+      "title_used": "Gewürztraminer",
+      "article_title": "Gewürztraminer",
+      "qid": "Q756654",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "viognier",
+      "title_used": "Viognier",
+      "article_title": "Viognier",
+      "qid": "Q965255",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "semillon",
+      "title_used": "Sémillon",
+      "article_title": "Sémillon",
+      "qid": "Q391558",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "albarino",
+      "title_used": "Albariño",
+      "article_title": "Albariño",
+      "qid": "Q448487",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "gruner-veltliner",
+      "title_used": "Grüner Veltliner",
+      "article_title": "Grüner Veltliner",
+      "qid": "Q180175",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "assyrtiko",
+      "title_used": "Assyrtiko",
+      "article_title": "Assyrtiko",
+      "qid": "Q457444",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "nerello-mascalese",
+      "title_used": "Nerello Mascalese",
+      "article_title": "Nerello mascalese",
+      "qid": "Q1977939",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "mencia",
+      "title_used": "Mencía",
+      "article_title": "Mencía",
+      "qid": "Q10893799",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "carmenere",
+      "title_used": "Carménère",
+      "article_title": "Carménère",
+      "qid": "Q1043868",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    }
+  ]
+}
