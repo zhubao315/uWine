@@ -11,6 +11,24 @@ const countries = all.filter((e) => e.entity_type === 'country');
 const regions = all.filter((e) => e.entity_type === 'region' || e.entity_type === 'appellation');
 const entityName = new Map(all.map((e) => [e.id, e.name.zh]));
 
+// Map only needs lightweight fields — strip heavy attributes before passing to client island
+function mapLite(e: RegionEntity): RegionEntity {
+  const a = e.attributes ?? {};
+  return {
+    ...e,
+    attributes: {
+      centroid: a.centroid,
+      centroid_source: a.centroid_source,
+      size_class: a.size_class,
+      grapes: a.grapes,
+      terroir: a.terroir ? { climate: a.terroir.climate } : undefined,
+    },
+  };
+}
+const regionsLite = regions.map(mapLite);
+const wineriesLite = wineries.map(mapLite);
+const countriesLite = countries.map(mapLite);
+
 function parentLabel(r: RegionEntity): string {
   return r.parent_ids.map((p) => entityName.get(p) ?? p).join(' › ') || '—';
 }
@@ -86,7 +104,7 @@ const grouped = countries
   </section>
 
   <section class="mt-4" aria-label="产区地图">
-    <AtlasMap regions={regions} wineries={wineries} countries={countries} client:visible />
+    <AtlasMap regions={regionsLite} wineries={wineriesLite} countries={countriesLite} client:visible />
     <p class="mt-1 text-xs text-ink/60">金色点为酒庄样板层（放大至产区级别可见，县级近似位置，待逐条核验）。</p>
   </section>
 
