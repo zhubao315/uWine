@@ -35,8 +35,17 @@
 - 首页结构仅做任务入口增补，未推倒重组既有区块（品牌区/Radar/Atlas/三方价值顺序保留）。
 - 文档类：`docs/audit/02/06/10/11/12` 增补、`user-journeys`、`mobile-ux`、`design-system`、`acceptance-checklist` 未在本轮逐份更新，下一轮按需补。
 
-## 下一轮建议顺序
+## 后续进展（2026-12-16 R39–R40，本节为增补，上文保持裁决时点原貌）
 
-1. 恢复浏览器环境后补截图 QA（重点：768–1024 中屏导航、390px 底栏遮挡、地图加载）。
-2. 全局面包屑组件 + Radar 时间线列表化（与详情页状态徽章统一）。
-3. Atlas 公顷数/VIVC 一手核验（仍需外部数据源，见迭代日志遗留）。
+上文「未做/明确推迟」各项的关闭情况：
+
+| 项 | 状态 |
+|---|---|
+| 多视口截图 QA（1920/1440/平板/390） | ✅ R39e 已补：chrome-headless-shell 恢复，9 页 × 4 视口 36 组合零溢出零控制台错误（`docs/ux/mobile-ux.md`）；1920 未单独跑（1440 已覆盖桌面断点） |
+| 全局面包屑组件 + Radar 时间线列表化 | ✅ R39b/c：`Breadcrumbs.astro` 12 页接入；Radar 按日时间线 + StatusPill 全站统一 |
+| VIVC 一手核验 | ✅ R40：7 品种入库（含标记确认亲本），Verdejo 查无记录如实标注；探针方法论见迭代日志 R40a |
+| 公顷数/OIV 一手数据 | ⏳ 仍阻断（源不可达），未录任何数字 |
+| 文档类（design-system/user-journeys/mobile-ux/acceptance-checklist/审计文档增补） | ✅ R39f 全部落地 |
+| SEO（robots/sitemap/og:image） | ✅ R40d：动态 robots.txt + Sitemap 指令 + og:image，线上实测命中 |
+
+下一轮建议顺序更新为：① 真机 iOS/Android 实测与读屏 QA（需设备）；② SiteHeader/Footer 拆分与卡片组件化（design-tokens §5 债务）；③ 商标代理正式检索报告跟进（`docs/legal/trademark-precheck.md` §2/§7）。
