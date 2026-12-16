@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="uWine bottle concept V2c: slim ink bottle in gold sun disc">
+  <title>V2c Slim Bottle in Sun Disc</title>
+  <desc>Gold sun disc with slim ink bottle (V1c silhouette scaled) and horizon line cut.</desc>
+  <circle cx="32" cy="33" r="27" fill="#F2B544"/>
+  <g transform="translate(6.6 6.8) scale(0.79)">
+    <path d="M27.5 3 h9 v4.5 h-1.8 v18 c4.2 1.2 7.9 3.4 10.3 6.7 1.8 2.4 2.5 5.3 2.5 8.8 V50 a7 7 0 0 1 -7 7 H23.5 a7 7 0 0 1 -7 -7 V41 c0 -3.5 0.7 -6.4 2.5 -8.8 2.4 -3.3 6.1 -5.5 10.3 -6.7 V8 h-1.8 Z" fill="#263A34"/>
+  </g>
+  <rect x="25" y="43.5" width="14" height="2.2" rx="1.1" fill="#F2B544"/>
+</svg>
