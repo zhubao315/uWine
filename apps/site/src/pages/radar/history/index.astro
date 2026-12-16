@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getIntelDays } from '../../../lib/data';
+
+const days = getIntelDays();
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+---
+
+<BaseLayout title="Wine Radar 历史归档" description="每日情报采集的历史归档：按日期浏览全部采集条目，每条可进入详情页查看中文简述与原文链接。">
+  <nav class="text-sm text-ink/60" aria-label="面包屑">
+    <a class="hover:text-vine-dark" href={href('radar/')}>Wine Radar</a> <span>›</span> <span class="text-ink">历史归档</span>
+  </nav>
+
+  <h1 class="mt-4 font-display text-3xl font-bold text-ink">历史归档 <span class="text-lg font-sans font-normal text-ink/60">每日采集 · {days.length} 天</span></h1>
+  <p class="mt-3 max-w-3xl text-ink/80">
+    每天 09:00 自动采集核心订阅源（OIV、Decanter、Wine Folly、Jancis Robinson 及中国定向线索），
+    逐条去重、打标并存档。所有条目均为待核验线索，详情页含中文简述与原文链接。
+  </p>
+
+  <div class="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    {days.map((d) => (
+      <a href={href(`radar/history/${d.date}/`)} class="rounded-lg border border-sun bg-white/70 p-5 hover:border-vine-dark">
+        <p class="font-display text-2xl font-bold text-ink">{d.date}</p>
+        <p class="mt-1 text-sm text-ink/65">{d.count} 条新增采集</p>
+        {d.generated_at && <p class="mt-1 font-mono text-[11px] text-ink/45">生成于 {d.generated_at}</p>}
+        <p class="mt-3 text-sm font-semibold text-vine-dark">查看当日条目 →</p>
+      </a>
+    ))}
+    {days.length === 0 && (
+      <p class="rounded border border-sun bg-white/70 p-5 text-sm text-ink/70">暂无归档。运行 <code class="font-mono">python3 -m pipelines.cli collect</code> 后将生成首日归档。</p>
+    )}
+  </div>
+</BaseLayout>

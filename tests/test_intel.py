@@ -69,6 +69,40 @@ class TestTagging(unittest.TestCase):
         self.assertIn("region-ningxia-helan", ids)
 
 
+class TestTranslation(unittest.TestCase):
+    def test_enrich_with_fake_translator(self):
+        from pipelines.translation import enrich_items
+
+        items = [{
+            "item_id": "intel-0000000000000000", "source_id": "src-decanter",
+            "publisher": "Decanter", "title": "Bordeaux releases 2024 prices",
+            "summary_excerpt": "Merlot leads in Pomerol this year.",
+            "language": "en", "published_at": "2026-12-15T08:00:00Z",
+            "entities": [{"id": "region-bordeaux", "name_zh": "波尔多", "name_en": "Bordeaux"}],
+        }]
+        done = enrich_items(items, translate_fn=lambda t: "译:" + t[:20])
+        self.assertEqual(done, 1)
+        self.assertTrue(items[0]["title_zh"].startswith("译:"))
+        self.assertIn("据Decanter报道", items[0]["summary_zh"])
+        self.assertIn("波尔多", items[0]["summary_zh"])
+
+    def test_enrich_chinese_skips_mt(self):
+        from pipelines.translation import enrich_items
+
+        def boom(_t):
+            raise AssertionError("MT must not be called for zh items")
+
+        items = [{
+            "item_id": "intel-0000000000000001", "source_id": "src-google-news-ningxia",
+            "publisher": "华夏酒报", "title": "宁夏出台地理标志办法",
+            "summary_excerpt": "宁夏出台办法。", "language": "zh",
+            "published_at": "2026-12-15T00:00:00Z", "entities": [],
+        }]
+        enrich_items(items, translate_fn=boom)
+        self.assertEqual(items[0]["title_zh"], "宁夏出台地理标志办法")
+        self.assertTrue(items[0]["summary_zh"])
+
+
 class TestLatestSchemaIfPresent(unittest.TestCase):
     def test_latest_items_schema_valid(self):
         path = ROOT / "data" / "intelligence" / "latest.json"

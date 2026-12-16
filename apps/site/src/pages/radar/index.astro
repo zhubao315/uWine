@@ -20,6 +20,7 @@ const href = (p: string) => `${base}${p}`;
   <section class="mt-8" aria-labelledby="daily-heading">
     <div class="flex flex-wrap items-end justify-between gap-2">
       <h2 id="daily-heading" class="font-display text-xl font-bold">今日采集（{intel.items.length} 条 · 近 7 天滚动）</h2>
+      <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('radar/history/')}>全部历史归档 →</a>
       {intel.generated_at && <span class="text-xs text-ink/55">更新于 {intel.generated_at}（UTC）· 每日 09:00 自动更新</span>}
     </div>
     {intel.sources && intel.sources.length > 0 && (
@@ -36,12 +37,13 @@ const href = (p: string) => `${base}${p}`;
         <article class="rounded-lg border border-sun bg-white/70 p-4">
           <div class="flex flex-wrap items-start justify-between gap-2">
             <h3 class="font-bold text-ink">
-              <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={it.url} target="_blank" rel="noopener noreferrer">{it.title}</a>
+              <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`radar/news/${it.item_id}/`)}>{it.title_zh || it.title}</a>
             </h3>
             <span class="shrink-0 rounded bg-sun/70 px-2 py-0.5 text-xs font-semibold text-ink">待核验 S1</span>
           </div>
+          {it.title_zh && it.title_zh !== it.title && <p class="mt-0.5 text-xs text-ink/50">原文：{it.title}</p>}
           <p class="mt-1 text-xs text-ink/55">{it.publisher} · {it.published_at ?? '发布时间未提供'} · {it.source_id}</p>
-          {it.summary_excerpt && <p class="mt-2 text-sm text-ink/80">{it.summary_excerpt}</p>}
+          {(it.summary_zh || it.summary_excerpt) && <p class="mt-2 text-sm text-ink/80">{it.summary_zh || it.summary_excerpt}</p>}
           {(it.entities?.length ?? 0) > 0 && (
             <p class="mt-2 flex flex-wrap gap-1">
               {(it.entities ?? []).map((e) => e.id.startsWith('country-') ? (

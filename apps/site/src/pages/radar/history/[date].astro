@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getIntelDays, getIntelDayItems } from '../../../lib/data';
+
+export function getStaticPaths() {
+  return getIntelDays().map((d) => ({ params: { date: d.date } }));
+}
+
+const date = Astro.params.date as string;
+const items = getIntelDayItems(date);
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+---
+
+<BaseLayout title={`${date} 每日情报归档`} description={`${date} 的 Wine Radar 采集条目：中文标题、简述与原文链接，全部为待核验线索。`}>
+  <nav class="text-sm text-ink/60" aria-label="面包屑">
+    <a class="hover:text-vine-dark" href={href('radar/')}>Wine Radar</a>
+    <span> › <a class="hover:text-vine-dark" href={href('radar/history/')}>历史归档</a></span>
+    <span> › <span class="text-ink">{date}</span></span>
+  </nav>
+
+  <h1 class="mt-4 font-display text-3xl font-bold text-ink">{date} <span class="text-lg font-sans font-normal text-ink/60">每日情报 · {items.length} 条</span></h1>
+  <p class="mt-2 text-sm text-ink/65">点击标题进入详情页（中文简述 + 出处 + 关联产区）。条目为待核验采集线索，请以原文为准。</p>
+
+  <div class="mt-6 grid gap-3">
+    {items.map((it) => (
+      <article class="rounded-lg border border-sun bg-white/70 p-4">
+        <h2 class="font-bold text-ink">
+          <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`radar/news/${it.item_id}/`)}>{it.title_zh || it.title}</a>
+        </h2>
+        {it.title_zh && it.title_zh !== it.title && <p class="mt-0.5 text-xs text-ink/50">原文：{it.title}</p>}
+        {it.summary_zh && <p class="mt-2 text-sm text-ink/80">{it.summary_zh}</p>}
+        <p class="mt-2 text-xs text-ink/55">
+          {it.publisher} · {it.source_id} · {(it.published_at ?? '时间未提供').slice(0, 19).replace('T', ' ')}
+          {(it.entities?.length ?? 0) > 0 && <> · {(it.entities ?? []).map((e) => e.name_zh).join('、')}</>}
+        </p>
+      </article>
+    ))}
+    {items.length === 0 && <p class="rounded border border-sun bg-white/70 p-5 text-sm text-ink/70">该日无条目。</p>}
+  </div>
+
+  <p class="mt-8 text-sm">
+    <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('radar/history/')}>← 全部历史归档</a>
+  </p>
+</BaseLayout>

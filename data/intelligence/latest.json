@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:30:16Z",
+  "generated_at": "2026-12-16T01:48:05Z",
   "window_days": 7,
   "sources": [
     {
@@ -14,7 +14,7 @@
       "source_id": "src-google-news-china-wine",
       "ok": true,
       "fetched": 34,
-      "kept": 2,
+      "kept": 0,
       "error": null,
       "filtered": 32
     },
@@ -22,7 +22,7 @@
       "source_id": "src-google-news-ningxia",
       "ok": true,
       "fetched": 4,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 3
     },
@@ -38,7 +38,7 @@
       "source_id": "src-oiv",
       "ok": true,
       "fetched": 10,
-      "kept": 10,
+      "kept": 0,
       "error": null,
       "filtered": 0
     },
@@ -74,7 +74,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 - Vinetur",
+      "excerpt_zh": "中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 Vinetur",
+      "summary_zh": "据Vinetur报道：中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 - Vinetur中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 Vinetur该条目发布时间为 2026-12-15，涉及中国，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-9b5d294a42df473c",
@@ -91,7 +94,10 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "“今天的火灾与以往不同，”Comando G的丹尼尔·兰迪（Daniel Landi）说道。",
+      "excerpt_zh": "“为什么不把更多的资金投入到预防工作中？”……",
+      "summary_zh": "据Decanter报道：“今天的火灾与以往不同，”Comando G的丹尼尔·兰迪（Daniel Landi）说道。“为什么不把更多的资金投入到预防工作中？”……该条目发布时间为 2026-12-15，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-f8898673fcae6626",
@@ -121,7 +127,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "《醇鉴》西班牙与葡萄牙风味",
+      "excerpt_zh": "《醇鉴》将于今年4月在伦敦举办一场全新的品鉴活动。",
+      "summary_zh": "据Decanter报道：《醇鉴》西班牙与葡萄牙风味《醇鉴》将于今年4月在伦敦举办一场全新的品鉴活动。该条目发布时间为 2026-12-15，涉及葡萄牙、西班牙，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-3f0084b112093d6c",
@@ -138,7 +147,10 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "2026 年节日礼品——葡萄酒书籍",
+      "excerpt_zh": "适合葡萄酒爱好者、骑行者、愤世嫉俗者和地图迷的图书；适合悬疑爱好者、刺激寻求者、哲学家和历史迷的图书——以及适合……的葡萄酒。",
+      "summary_zh": "据Jancis Robinson报道：2026 年节日礼品——葡萄酒书籍适合葡萄酒爱好者、骑行者、愤世嫉俗者和地图迷的图书；适合悬疑爱好者、刺激寻求者、哲学家和历史迷的图书——以及适合……的葡萄酒。该条目发布时间为 2026-12-15，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-0a0aa0a1b00369b8",
@@ -155,7 +167,10 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "国际莫尼耶黑皮诺日：15款值得品鉴的葡萄酒",
+      "excerpt_zh": "莫尼耶皮诺日：15 款值得品尝的葡萄酒",
+      "summary_zh": "据Decanter报道：国际莫尼耶黑皮诺日：15款值得品鉴的葡萄酒莫尼耶皮诺日：15 款值得品尝的葡萄酒该条目发布时间为 2026-12-15，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-bc0591474a6d9754",
@@ -179,7 +194,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "与莎拉·诺尔斯 MW 的问答：2027 年 DWWA 意大利北部地区主席",
+      "excerpt_zh": "葡萄酒协会的采购员兼葡萄酒大师将负责 2027 年的意大利北部评审团。她谈到了精准的白葡萄酒、被忽视的弗留利红葡萄酒，以及她对每款葡萄酒仍会提出的问题。",
+      "summary_zh": "据Decanter报道：与莎拉·诺尔斯 MW 的问答：2027 年 DWWA 意大利北部地区主席葡萄酒协会的采购员兼葡萄酒大师将负责 2027 年的意大利北部评审团。她谈到了精准的白葡萄酒、被忽视的弗留利红葡萄酒，以及她对每款葡萄酒仍会提出的问题。该条目发布时间为 2026-12-15，涉及意大利，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-a7bad0a2e2bac2fe",
@@ -196,7 +214,10 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "Joel Stein：为什么我从《查理·布朗的圣诞节》中汲取葡萄酒灵感",
+      "excerpt_zh": "“圣诞节不一样……”",
+      "summary_zh": "据Decanter报道：Joel Stein：为什么我从《查理·布朗的圣诞节》中汲取葡萄酒灵感“圣诞节不一样……”该条目发布时间为 2026-12-14，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-62a41b3f93c2874c",
@@ -220,7 +241,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "宁夏出台葡萄酒地理标志专用标志使用管理办法 - 华夏酒报",
+      "excerpt_zh": "宁夏出台葡萄酒地理标志专用标志使用管理办法 华夏酒报",
+      "summary_zh": "据华夏酒报报道：宁夏出台葡萄酒地理标志专用标志使用管理办法 - 华夏酒报宁夏出台葡萄酒地理标志专用标志使用管理办法 华夏酒报该条目发布时间为 2026-12-14，涉及贺兰山东麓（宁夏），详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-b38faa2b59af09b4",
@@ -244,7 +268,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "宁夏出台葡萄酒地理标志专用标志使用管理办法 - 华夏酒报",
+      "excerpt_zh": "宁夏出台葡萄酒地理标志专用标志使用管理办法 华夏酒报",
+      "summary_zh": "据华夏酒报报道：宁夏出台葡萄酒地理标志专用标志使用管理办法 - 华夏酒报宁夏出台葡萄酒地理标志专用标志使用管理办法 华夏酒报该条目发布时间为 2026-12-14，涉及贺兰山东麓（宁夏），详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-f1b35574548f56ff",
@@ -268,7 +295,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "夏布利 2025：评分表",
+      "excerpt_zh": "品尝新酿夏布利葡萄酒的第一口……",
+      "summary_zh": "据Decanter报道：夏布利 2025：评分表品尝新酿夏布利葡萄酒的第一口……该条目发布时间为 2026-12-14，涉及夏布利，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-24c258d6ccb9f160",
@@ -292,7 +322,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "2024 年波尔多智能评估",
+      "excerpt_zh": "在黯淡的年份中寻找亮点。",
+      "summary_zh": "据Jancis Robinson报道：2024 年波尔多智能评估在黯淡的年份中寻找亮点。该条目发布时间为 2026-12-14，涉及波尔多，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-5775708c9ab2fe4d",
@@ -309,7 +342,10 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "30 岁以下葡萄酒行业人士小酌：Isobel，26 岁",
+      "excerpt_zh": "为了帮助传播葡萄酒适合所有人的理念，我们请在葡萄酒行业（酒吧、餐厅、酒窖和零售店）工作的 Z 世代分享他们对一瓶心仪葡萄酒的体验。",
+      "summary_zh": "据Decanter报道：30 岁以下葡萄酒行业人士小酌：Isobel，26 岁为了帮助传播葡萄酒适合所有人的理念，我们请在葡萄酒行业（酒吧、餐厅、酒窖和零售店）工作的 Z 世代分享他们对一瓶心仪葡萄酒的体验。该条目发布时间为 2026-12-14，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-ab222882b6fc747e",
@@ -333,7 +369,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "深入了解夏布利 2025：塑造该产区未来的酿酒师",
+      "excerpt_zh": "出类拔萃的青年才俊和标志性的酒庄……",
+      "summary_zh": "据Decanter报道：深入了解夏布利 2025：塑造该产区未来的酿酒师出类拔萃的青年才俊和标志性的酒庄……该条目发布时间为 2026-12-14，涉及夏布利，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-aaef4fa90995b38c",
@@ -357,7 +396,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "在2025年夏布利年份酒中发现价值：顶级建议和精选推荐",
+      "excerpt_zh": "东山再起将带来机遇……",
+      "summary_zh": "据Decanter报道：在2025年夏布利年份酒中发现价值：顶级建议和精选推荐东山再起将带来机遇……该条目发布时间为 2026-12-14，涉及夏布利，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-8aaebeaf3324c434",
@@ -381,7 +423,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的平衡感",
+      "excerpt_zh": "值得庆祝的年份……",
+      "summary_zh": "据Decanter报道：2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的平衡感值得庆祝的年份……该条目发布时间为 2026-12-14，涉及夏布利，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-289b953dc2b4d670",
@@ -398,7 +443,10 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "芬兰的汽水与美食传奇",
+      "excerpt_zh": "Nick 在赫尔辛基度过了一个愉快的长周末，并带回了一款面包食谱。",
+      "summary_zh": "据Jancis Robinson报道：芬兰的汽水与美食传奇Nick 在赫尔辛基度过了一个愉快的长周末，并带回了一款面包食谱。该条目发布时间为 2026-12-13，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-df99963f54ac265c",
@@ -415,7 +463,10 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "2026 年庆典用酒——白葡萄酒、桃红葡萄酒和橙酒",
+      "excerpt_zh": "款式丰富多样，价格从不到8英镑到70.50英镑不等。",
+      "summary_zh": "据Jancis Robinson报道：2026 年庆典用酒——白葡萄酒、桃红葡萄酒和橙酒款式丰富多样，价格从不到8英镑到70.50英镑不等。该条目发布时间为 2026-12-12，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-eecc64f498edf47f",
@@ -432,7 +483,10 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "烈酒简讯：Bar Humbug的节日鸡尾酒指南",
+      "excerpt_zh": "是极地浓缩咖啡马提尼还是丁香，其实……",
+      "summary_zh": "据Decanter报道：烈酒简讯：Bar Humbug的节日鸡尾酒指南是极地浓缩咖啡马提尼还是丁香，其实……该条目发布时间为 2026-12-11，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-5188bda5087f3cb8",
@@ -456,7 +510,30 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "梦幻目的地：意大利南蒂罗尔的 Seeleiten Lake Spa Hotel",
+      "excerpt_zh": "意大利，带着德国口音……",
+      "summary_zh": "据Decanter报道：梦幻目的地：意大利南蒂罗尔的 Seeleiten Lake Spa Hotel意大利，带着德国口音……该条目发布时间为 2026-12-11，涉及意大利，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-cae58a979a8b30bb",
+      "content_hash": "cae58a979a8b30bb22eeb3cd34be032a9de7187818fb5826a5cd48492f0628ae",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Rhône 2025 vintage: Score tables",
+      "summary_excerpt": "Over 400 wines in one place...",
+      "url": "https://www.decanter.com/wine/rhone/rhone-2025-vintage-score-tables/",
+      "canonical_url": "https://www.decanter.com/wine/rhone/rhone-2025-vintage-score-tables",
+      "published_at": "2026-12-11T10:21:45Z",
+      "captured_at": "2026-12-16T01:48:05Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "罗讷河谷 2025 年份酒：评分表",
+      "excerpt_zh": "400 多种葡萄酒汇聚一堂……",
+      "summary_zh": "据Decanter报道：罗讷河谷 2025 年份酒：评分表400 多种葡萄酒汇聚一堂……该条目发布时间为 2026-12-11，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-acd19bdec177a5ea",
@@ -480,7 +557,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "超值波尔多葡萄酒",
+      "excerpt_zh": "一款以赤霞珠为主的红葡萄酒，不负其“卓越”的地位——仅需 £26.50（2022 年份酒）、$19.93（2019 年份酒）。",
+      "summary_zh": "据Jancis Robinson报道：超值波尔多葡萄酒一款以赤霞珠为主的红葡萄酒，不负其“卓越”的地位——仅需 £26.50（2022 年份酒）、$19.93（2019 年份酒）。该条目发布时间为 2026-12-11，涉及波尔多，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-e2f815e65edebb00",
@@ -504,7 +584,104 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "2025 年勃艮第葡萄酒 – 概览",
+      "excerpt_zh": "来自勃艮第的特派员带来了很多好消息，为买家做好准备，迎接 1 月份的年份酒上市。",
+      "summary_zh": "据Jancis Robinson报道：2025 年勃艮第葡萄酒 – 概览来自勃艮第的特派员带来了很多好消息，为买家做好准备，迎接 1 月份的年份酒上市。该条目发布时间为 2026-12-11，涉及勃艮第，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-39030d803893f168",
+      "content_hash": "39030d803893f1681ae98fdf4b88d5f7f85cd3436c76e1a6e57293f503194420",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Decanter photography competition 2026 winners revealed",
+      "summary_excerpt": "See the winners and runners up...",
+      "url": "https://www.decanter.com/wine/decanter-photography-competition-2026-winners-revealed/",
+      "canonical_url": "https://www.decanter.com/wine/decanter-photography-competition-2026-winners-revealed",
+      "published_at": "2026-12-10T15:01:33Z",
+      "captured_at": "2026-12-16T01:48:05Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "2026 年 Decanter 摄影大赛获奖者揭晓",
+      "excerpt_zh": "查看获奖者和亚军……",
+      "summary_zh": "据Decanter报道：2026 年 Decanter 摄影大赛获奖者揭晓查看获奖者和亚军……该条目发布时间为 2026-12-10，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-35823706c4e2f664",
+      "content_hash": "35823706c4e2f664f009ad29bb37796b8946aa6bd9522880ff1ee56bb447e4f2",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Ever wanted to visit a wine region in a Ferrari? Here's how",
+      "summary_excerpt": "Vroooom, vrooom, vrooom...",
+      "url": "https://www.decanter.com/wine/ever-wondered-how-to-visit-a-wine-region-in-a-ferrari-heres-the-answer/",
+      "canonical_url": "https://www.decanter.com/wine/ever-wondered-how-to-visit-a-wine-region-in-a-ferrari-heres-the-answer",
+      "published_at": "2026-12-10T09:24:01Z",
+      "captured_at": "2026-12-16T01:48:05Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "有没有想过驾驶法拉利游览葡萄酒产区？方法如下",
+      "excerpt_zh": "轰隆隆，轰隆隆，轰隆隆……",
+      "summary_zh": "据Decanter报道：有没有想过驾驶法拉利游览葡萄酒产区？方法如下轰隆隆，轰隆隆，轰隆隆……该条目发布时间为 2026-12-10，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-b02c722442ff0b12",
+      "content_hash": "b02c722442ff0b1209a71bd9b674648f8e88a93b9b5af348141127fcb6309b86",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Visiting Napa Valley: The top places to dine, stay, sip and socialise in your 30s",
+      "summary_excerpt": "Get the most of travelling to wine country – even with small children...",
+      "url": "https://www.decanter.com/wine/napa-valley/visiting-napa-valley-the-top-places-to-dine-stay-sip-and-socialise-in-your-30s/",
+      "canonical_url": "https://www.decanter.com/wine/napa-valley/visiting-napa-valley-the-top-places-to-dine-stay-sip-and-socialise-in-your-30s",
+      "published_at": "2026-12-10T09:10:56Z",
+      "captured_at": "2026-12-16T01:48:05Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa Valley"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "游览纳帕谷：30多岁的人最适合的用餐、住宿、品酒和社交场所",
+      "excerpt_zh": "即使带着幼儿，也能尽情享受葡萄酒之乡的旅程……",
+      "summary_zh": "据Decanter报道：游览纳帕谷：30多岁的人最适合的用餐、住宿、品酒和社交场所即使带着幼儿，也能尽情享受葡萄酒之乡的旅程……该条目发布时间为 2026-12-10，涉及纳帕谷，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-fd9d2566f7a0e453",
+      "content_hash": "fd9d2566f7a0e453162e910bd948a34caa3d1f9a2c6f1412159c15388ded9ec6",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Château Simone: A rare visit to Provence’s most secretive wine estate",
+      "summary_excerpt": "A peek behind the vine-robed curtain...",
+      "url": "https://www.decanter.com/wine/provence/chateau-simone-a-rare-visit-to-provences-most-secretive-wine-estate/",
+      "canonical_url": "https://www.decanter.com/wine/provence/chateau-simone-a-rare-visit-to-provences-most-secretive-wine-estate",
+      "published_at": "2026-12-10T09:01:38Z",
+      "captured_at": "2026-12-16T01:48:05Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-provence",
+          "name_zh": "普罗旺斯",
+          "name_en": "Provence",
+          "matched": "Provence"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "西蒙酒庄：罕见机会，探访普罗旺斯最神秘的酒庄",
+      "excerpt_zh": "窥探藤蔓帷幕后的秘密……",
+      "summary_zh": "据Decanter报道：西蒙酒庄：罕见机会，探访普罗旺斯最神秘的酒庄窥探藤蔓帷幕后的秘密……该条目发布时间为 2026-12-10，涉及普罗旺斯，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-f64c177f46b64ed6",
@@ -521,7 +698,10 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "葡萄酒与奶酪的奇妙之旅——别样的节日选择",
+      "excerpt_zh": "一点点Wham，在立石周围跳舞，然后回到我的地方享用一大堆节日奶酪……",
+      "summary_zh": "据Jancis Robinson报道：葡萄酒与奶酪的奇妙之旅——别样的节日选择一点点Wham，在立石周围跳舞，然后回到我的地方享用一大堆节日奶酪……该条目发布时间为 2026-12-10，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-704c16ab8aabbb00",
@@ -538,7 +718,30 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "纳帕2016年份赤霞珠10年陈酿",
+      "excerpt_zh": "以全新视角看待备受瞩目的年份——一些顶级葡萄酒仍可购买。",
+      "summary_zh": "据Jancis Robinson报道：纳帕2016年份赤霞珠10年陈酿以全新视角看待备受瞩目的年份——一些顶级葡萄酒仍可购买。该条目发布时间为 2026-12-10，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-5c4f13920dca4c63",
+      "content_hash": "5c4f13920dca4c63a0309a3a8f8ed1b39f7464ae2ab590858d14d657a54957a6",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Call for pitches: Decanter Premium introduces monthly themes",
+      "summary_excerpt": "A new editorial direction...",
+      "url": "https://www.decanter.com/wine/call-for-pitches-decanter-premium-introduces-monthly-themes/",
+      "canonical_url": "https://www.decanter.com/wine/call-for-pitches-decanter-premium-introduces-monthly-themes",
+      "published_at": "2026-12-09T09:55:26Z",
+      "captured_at": "2026-12-16T01:48:05Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "征集投稿：Decanter Premium推出月度主题",
+      "excerpt_zh": "新的编辑方向……",
+      "summary_zh": "据Decanter报道：征集投稿：Decanter Premium推出月度主题新的编辑方向……该条目发布时间为 2026-12-09，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-18bff07aaa90888c",
@@ -562,7 +765,10 @@
       ],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "备受关注的乌拉圭葡萄酒",
+      "excerpt_zh": "精选优质葡萄酒、新兴酿酒商和物有所值的酒品。",
+      "summary_zh": "据Jancis Robinson报道：备受关注的乌拉圭葡萄酒精选优质葡萄酒、新兴酿酒商和物有所值的酒品。该条目发布时间为 2026-12-09，涉及乌拉圭，详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-09dbddd490085907",
@@ -579,7 +785,37 @@
       "entities": [],
       "status": "pending",
       "tier": "S1",
-      "sample": false
+      "sample": false,
+      "title_zh": "“九大贵族”，不那么高贵？",
+      "excerpt_zh": "Henry Jeffreys指出，这本新出版的书籍存在令人担忧的事实核查缺失和叙述混乱的问题。",
+      "summary_zh": "据Jancis Robinson报道：“九大贵族”，不那么高贵？Henry Jeffreys指出，这本新出版的书籍存在令人担忧的事实核查缺失和叙述混乱的问题。该条目发布时间为 2026-12-09，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-bb27461a8de4f6c1",
+      "content_hash": "bb27461a8de4f6c192f6c455236afedf3b104c940accfec9e2837965e211a624",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Aszú Day: 10 top award-winning wines to discover",
+      "summary_excerpt": "Top Tokaji Aszú wines to try from DWWA...",
+      "url": "https://www.decanter.com/wine/hungary/aszu-day-10-top-award-winning-wines-to-discover/",
+      "canonical_url": "https://www.decanter.com/wine/hungary/aszu-day-10-top-award-winning-wines-to-discover",
+      "published_at": "2026-12-09T08:00:00Z",
+      "captured_at": "2026-12-16T01:48:05Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-tokaj",
+          "name_zh": "托卡伊",
+          "name_en": "Tokaj",
+          "matched": "Tokaj"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "阿苏葡萄酒节：值得探索的 10 款获奖葡萄酒",
+      "excerpt_zh": "来自 DWWA 的顶级托卡伊阿苏葡萄酒……",
+      "summary_zh": "据Decanter报道：阿苏葡萄酒节：值得探索的 10 款获奖葡萄酒来自 DWWA 的顶级托卡伊阿苏葡萄酒……该条目发布时间为 2026-12-09，涉及托卡伊，详情请以原文为准（待核验线索）。"
     }
   ]
 }

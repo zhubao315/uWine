@@ -1,0 +1,123 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getIntelItemsAll, type IntelItem } from '../../../lib/data';
+
+export function getStaticPaths() {
+  return getIntelItemsAll().map((item) => ({ params: { id: item.item_id }, props: { item } }));
+}
+
+const { item } = Astro.props as { item: IntelItem };
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+
+const displayTitle = item.title_zh || item.title;
+const day = (item.published_at || item.captured_at || '').slice(0, 10);
+const all = getIntelItemsAll();
+const entityIds = new Set((item.entities ?? []).map((e) => e.id));
+const related = all
+  .filter((o) => o.item_id !== item.item_id && (o.entities ?? []).some((e) => entityIds.has(e.id)))
+  .slice(0, 5);
+const newsUrl = (id: string) => href(`radar/news/${id}/`);
+---
+
+<BaseLayout
+  title={`${displayTitle} · Wine Radar`}
+  description={item.summary_zh ? item.summary_zh.slice(0, 150) : `${item.publisher} 发布的葡萄酒行业动态（待核验线索）。`}
+>
+  <nav class="text-sm text-ink/60" aria-label="面包屑">
+    <a class="hover:text-vine-dark" href={href('radar/')}>Wine Radar</a>
+    {day && <span> › <a class="hover:text-vine-dark" href={href(`radar/history/${day}/`)}>{day} 归档</a></span>}
+    <span> › <span class="text-ink">{displayTitle.slice(0, 40)}</span></span>
+  </nav>
+
+  <article class="mt-6">
+    <div class="flex flex-wrap items-start justify-between gap-3">
+      <h1 class="max-w-3xl font-display text-3xl font-bold text-ink">{displayTitle}</h1>
+      <span class="shrink-0 rounded bg-sun/70 px-2 py-0.5 text-xs font-semibold text-ink">待核验 · S1 线索</span>
+    </div>
+    {item.title_zh && item.title_zh !== item.title && (
+      <p class="mt-2 text-sm text-ink/55">原文标题：{item.title}</p>
+    )}
+
+    {item.summary_zh && (
+      <section class="mt-6 rounded-lg bg-parchment p-6" aria-labelledby="summary-heading">
+        <h2 id="summary-heading" class="font-display text-lg font-bold text-vine-dark">简述</h2>
+        <p class="mt-2 leading-relaxed text-ink/85">{item.summary_zh}</p>
+        <p class="mt-2 text-xs text-ink/50">自动摘要：由标题与源摘要翻译后抽取生成，不代表本平台观点；事实以原文为准。</p>
+      </section>
+    )}
+
+    {(item.excerpt_zh || item.summary_excerpt) && (
+      <section class="mt-6" aria-labelledby="excerpt-heading">
+        <h2 id="excerpt-heading" class="font-display text-xl font-bold text-ink">源摘要</h2>
+        <blockquote class="mt-2 border-l-4 border-sun bg-white/60 p-4 text-ink/85">
+          {item.excerpt_zh || item.summary_excerpt}
+        </blockquote>
+        {item.excerpt_zh && item.summary_excerpt && item.excerpt_zh !== item.summary_excerpt && (
+          <p class="mt-2 text-xs text-ink/50">原文摘录（源提供）：{item.summary_excerpt}</p>
+        )}
+      </section>
+    )}
+
+    <section class="mt-8" aria-labelledby="meta-heading">
+      <h2 id="meta-heading" class="font-display text-xl font-bold text-ink">出处与核验状态</h2>
+      <dl class="mt-3 grid gap-x-8 gap-y-2 rounded-lg border border-sun bg-white/60 p-5 text-sm sm:grid-cols-2">
+        <div><dt class="inline font-semibold text-ink">发布方：</dt><dd class="inline">{item.publisher}</dd></div>
+        <div><dt class="inline font-semibold text-ink">订阅源：</dt><dd class="inline font-mono text-xs">{item.source_id}</dd></div>
+        <div><dt class="inline font-semibold text-ink">发布时间：</dt><dd class="inline">{item.published_at ?? '（源未提供）'}</dd></div>
+        <div><dt class="inline font-semibold text-ink">采集时间：</dt><dd class="inline">{item.captured_at ?? '—'}</dd></div>
+        <div><dt class="inline font-semibold text-ink">条目语言：</dt><dd class="inline">{item.language ?? '—'}</dd></div>
+        <div><dt class="inline font-semibold text-ink">条目 ID：</dt><dd class="inline font-mono text-xs">{item.item_id}</dd></div>
+        <div class="sm:col-span-2">
+          <dt class="inline font-semibold text-ink">核验状态：</dt>
+          <dd class="inline">待核验（S1 信息动态线索）——请打开原文核实后再引用为事实。</dd>
+        </div>
+      </dl>
+      <p class="mt-4">
+        <a
+          class="inline-block rounded bg-vine-dark px-5 py-2.5 font-semibold text-ivory hover:bg-vine"
+          href={item.url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          打开原文（{item.publisher}）→
+        </a>
+      </p>
+    </section>
+
+    {(item.entities?.length ?? 0) > 0 && (
+      <section class="mt-8" aria-labelledby="entities-heading">
+        <h2 id="entities-heading" class="font-display text-xl font-bold text-ink">关联产区/实体</h2>
+        <p class="mt-3 flex flex-wrap gap-1.5">
+          {(item.entities ?? []).map((e) => e.id.startsWith('country-') ? (
+            <span class="rounded-full bg-sun/60 px-2.5 py-1 text-xs font-semibold text-ink/70">{e.name_zh}</span>
+          ) : (
+            <a class="rounded-full bg-vine/10 px-2.5 py-1 text-xs font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href(`atlas/${e.id}/`)}>{e.name_zh}</a>
+          ))}
+        </p>
+      </section>
+    )}
+
+    {related.length > 0 && (
+      <section class="mt-10" aria-labelledby="related-heading">
+        <h2 id="related-heading" class="font-display text-xl font-bold text-ink">相关条目</h2>
+        <ul class="mt-3 grid gap-2">
+          {related.map((r) => (
+            <li class="rounded border border-sun bg-white/60 px-4 py-3">
+              <a class="font-semibold text-ink underline-offset-4 hover:text-vine-dark hover:underline" href={newsUrl(r.item_id)}>
+                {r.title_zh || r.title}
+              </a>
+              <span class="ml-2 text-xs text-ink/55">{r.publisher} · {(r.published_at ?? '').slice(0, 10)}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <p class="mt-10 flex flex-wrap gap-4 text-sm">
+      {day && <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href(`radar/history/${day}/`)}>← 返回 {day} 日归档</a>}
+      <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('radar/history/')}>全部历史归档 →</a>
+      <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('radar/')}>返回 Wine Radar →</a>
+    </p>
+  </article>
+</BaseLayout>

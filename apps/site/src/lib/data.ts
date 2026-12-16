@@ -1,4 +1,4 @@
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 /**
@@ -95,6 +95,9 @@ export interface IntelItem {
   source_id: string;
   publisher: string;
   title: string;
+  title_zh?: string;
+  summary_zh?: string;
+  excerpt_zh?: string;
   summary_excerpt?: string;
   url: string;
   published_at?: string | null;
@@ -113,6 +116,53 @@ export interface IntelFeed {
 
 export function getIntel(): IntelFeed {
   return readJson<IntelFeed>('data/intelligence/latest.json', { items: [] });
+}
+
+/** All collected items ever (latest window + daily archives), newest first. */
+export function getIntelItemsAll(): IntelItem[] {
+  const byId = new Map<string, IntelItem>();
+  const latest = getIntel();
+  for (const it of latest.items ?? []) byId.set(it.item_id, it);
+  const dailyDir = resolve(REPO_ROOT, 'data/intelligence/daily');
+  if (existsSync(dailyDir)) {
+    for (const f of readdirSync(dailyDir).filter((x) => x.endsWith('.json')).sort()) {
+      const day = readJson<{ items?: IntelItem[] }>(`data/intelligence/daily/${f}`, {});
+      for (const it of day.items ?? []) if (!byId.has(it.item_id)) byId.set(it.item_id, it);
+    }
+  }
+  return [...byId.values()].sort((a, b) =>
+    (b.published_at ?? b.captured_at ?? '').localeCompare(a.published_at ?? a.captured_at ?? ''),
+  );
+}
+
+export interface IntelDay {
+  date: string;
+  count: number;
+  generated_at?: string;
+}
+
+/**
+ * History timeline grouped by PUBLICATION date (falls back to capture date).
+ * This is the user-facing archive axis (aihot.news-style daily timeline);
+ * the raw capture-day files under data/intelligence/daily/ remain the
+ * collection record.
+ */
+export function getIntelDays(): IntelDay[] {
+  const byDate = new Map<string, IntelDay>();
+  for (const it of getIntelItemsAll()) {
+    const date = (it.published_at || it.captured_at || '').slice(0, 10);
+    if (!date) continue;
+    const cur = byDate.get(date) ?? { date, count: 0, generated_at: it.captured_at };
+    cur.count += 1;
+    byDate.set(date, cur);
+  }
+  return [...byDate.values()].sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function getIntelDayItems(date: string): IntelItem[] {
+  return getIntelItemsAll().filter(
+    (it) => (it.published_at || it.captured_at || '').slice(0, 10) === date,
+  );
 }
 
 export function getSignals(): Signal[] {

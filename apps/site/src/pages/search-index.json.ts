@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { getRegions, getWineries, getVariables, getSignals } from '../lib/data';
+import { getRegions, getWineries, getVariables, getSignals, getIntelItemsAll } from '../lib/data';
 
 // Static search index (UX8): built once at build time from the same data
 // getters the pages use — no backend, no fake live results. Countries link
@@ -39,6 +39,15 @@ export const GET: APIRoute = () => {
       type: '变量',
       url: `${base}framework/#v-${v.id}`,
       hay: [v.zh, v.en, v.concept, v.id].join(' ').toLowerCase(),
+    });
+  }
+  for (const it of getIntelItemsAll().slice(0, 300)) {
+    entries.push({
+      title: it.title_zh || it.title,
+      sub: `${it.publisher} · ${(it.published_at ?? '').slice(0, 10)}`,
+      type: '新闻',
+      url: `${base}radar/news/${it.item_id}/`,
+      hay: [it.title_zh ?? '', it.title, it.summary_zh ?? '', it.publisher, it.item_id].join(' ').toLowerCase(),
     });
   }
   for (const s of getSignals()) {

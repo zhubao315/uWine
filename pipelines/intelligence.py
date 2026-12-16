@@ -193,6 +193,11 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
     if dry_run:
         return {**summary, "items": new_items, "dry_run": True}
 
+    # Chinese translation + summaries for new items (best-effort MT).
+    from .translation import enrich_items
+
+    enriched_new = enrich_items(new_items)
+
     # persist: seen-state, daily archive, rolling latest window, report
     for it in new_items:
         state.setdefault("hashes", {})[it["content_hash"]] = captured_at
@@ -200,8 +205,24 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
 
     daily_dir = INTEL_DIR / "daily"
     daily_dir.mkdir(parents=True, exist_ok=True)
+    # Merge with any earlier same-day archive (multiple runs per day must
+    # accumulate, not overwrite).
+    daily_path = daily_dir / f"{today}.json"
+    merged_daily: dict[str, Any] = {i["item_id"]: i for i in new_items}
+    if daily_path.exists():
+        try:
+            previous = json.loads(daily_path.read_text(encoding="utf-8"))
+            for old in previous.get("items") or []:
+                merged_daily.setdefault(old["item_id"], old)
+        except (ValueError, OSError):
+            pass
+    daily_items = sorted(
+        merged_daily.values(),
+        key=lambda i: (i.get("published_at") or i.get("captured_at") or ""),
+        reverse=True,
+    )
     (daily_dir / f"{today}.json").write_text(
-        json.dumps({"date": today, "generated_at": captured_at, "sources": source_reports, "items": new_items},
+        json.dumps({"date": today, "generated_at": captured_at, "sources": source_reports, "items": daily_items},
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     latest = _load_latest_items()
@@ -215,6 +236,10 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
     ]
     rolling.sort(key=lambda i: (i.get("published_at") or i.get("captured_at") or ""), reverse=True)
     rolling = rolling[:_LATEST_CAP]
+    # Backfill translation/summary for older rolling items collected before
+    # the translation step existed.
+    missing = [i for i in rolling if not i.get("title_zh") or not i.get("summary_zh")]
+    enriched_backfill = enrich_items(missing) if missing else 0
     (INTEL_DIR / "latest.json").write_text(
         json.dumps({"generated_at": captured_at, "window_days": 7, "sources": source_reports, "items": rolling},
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -227,7 +252,8 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
     (radar_dir / "daily-latest.md").write_text(report_md, encoding="utf-8")
     (radar_dir / f"daily-{today}.md").write_text(report_md, encoding="utf-8")
 
-    return {**summary, "items": new_items, "dry_run": False, "latest_total": len(rolling)}
+    return {**summary, "items": new_items, "dry_run": False, "latest_total": len(rolling),
+            "enriched_new": enriched_new, "enriched_backfill": enriched_backfill}
 
 
 def _load_latest_items() -> list[dict[str, Any]]:
