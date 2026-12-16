@@ -123,6 +123,16 @@ GRAPE_ALIASES = {
 }
 
 
+def normalize_for_match(text: str) -> str:
+    """Lowercase + strip accents/punctuation so e.g. 'Saint-Estèphe'
+    matches 'Saint-Estephe' in an article body."""
+    import unicodedata
+
+    decomposed = unicodedata.normalize("NFKD", text.lower())
+    stripped = "".join(c for c in decomposed if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", " ", stripped).strip()
+
+
 def slug(entity_id: str) -> str:
     for prefix in ("region-", "appellation-", "winery-"):
         if entity_id.startswith(prefix):
@@ -189,6 +199,8 @@ def main() -> int:
         if path.name in ("wineries.json", "images.json"):
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
+        if "entities" not in data:
+            continue
         files[path.name] = data
         all_entities.extend(data["entities"])
     entities = [e for e in all_entities if e["entity_type"] in ("region", "appellation")]
@@ -289,18 +301,19 @@ def main() -> int:
                 ptitle = title_for(parent_ent)
                 ppage = pages.get(ptitle) or {}
                 ptext = (ppage.get("extract") or "").lower()
-                ename = (e["name"].get("en") or "").split("(")[0].strip().lower()
+                ename = normalize_for_match((e["name"].get("en") or "").split("(")[0])
                 pmatched = []
                 # Check the ENTITY's grapes against the parent article (country
                 # parents have no grape list of their own).
+                ptext_norm = normalize_for_match(ptext)
                 for g in attrs.get("grapes") or (parent_ent.get("attributes") or {}).get("grapes") or []:
                     pen = g.get("en") or ""
                     pbase = pen.split("(")[0].strip()
                     paliases = GRAPE_ALIASES.get(pen) or GRAPE_ALIASES.get(pbase) or [pbase.lower(), pen.lower()]
-                    if any(a.lower() in ptext for a in paliases):
+                    if any(normalize_for_match(a) in ptext_norm for a in paliases):
                         pmatched.append(pen)
                 checks["parent_title"] = ptitle
-                checks["parent_mentions_entity"] = bool(ename and ename in ptext)
+                checks["parent_mentions_entity"] = bool(ename and ename in normalize_for_match(ptext))
                 checks["parent_grapes"] = pmatched
                 if ppage.get("pageid") is not None and "missing" not in ppage and checks["parent_mentions_entity"] and pmatched:
                     checks["grape_ok"] = True

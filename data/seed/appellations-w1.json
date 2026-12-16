@@ -571,13 +571,15 @@
             "evidence": "data/raw/wikidata-w1.json title=Pessac"
           },
           "profile": {
-            "status": "pending",
+            "status": "verified",
             "note": "no_listed_grape_in_intro",
-            "checked_at": "2026-12-15"
+            "checked_at": "2026-12-15",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Bordeaux wine | Q168461 | https://en.wikipedia.org/wiki/Bordeaux_wine"
           }
         }
       },
-      "verification_status": "pending",
+      "verification_status": "verified",
       "source_ids": [
         "src-wikidata"
       ],
