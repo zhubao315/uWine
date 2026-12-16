@@ -16,11 +16,11 @@ curl -I http://127.0.0.1:9989/
 
 关键文件：`Dockerfile`、`scripts/serve.mjs`（含 MIME、缓存策略、路径穿越防护、404 回退）、`.env.example`。
 
-**当前线上（2026-12-15 切换）**：镜像 `uwine:v0.0.1-c`（UX 十轮迭代：排版/动效/粘性顶栏/日出 Hero/卡片系统/地图图例/全站搜索/性能懒加载；9999 预检后切换，公网实测 200）。上一版 `uwine:v0.0.1-b` 保留。回滚：
+**当前线上（2026-12-16 切换）**：镜像 `uwine:v0.0.1-d`（CJK 子集字体自托管、授权摄影 Hero、Atlas 全量 239 产区数据；9999 预检后切换，公网实测 200）。上一版 `uwine:v0.0.1-c` 保留。回滚：
 
 ```bash
 docker stop uwine && docker rm uwine
-docker run -d --name uwine --restart unless-stopped -p 9989:9989 uwine:v0.0.1-b
+docker run -d --name uwine --restart unless-stopped -p 9989:9989 uwine:v0.0.1-c
 ```
 
 注：镜像构建取工作树快照（`apps/site` + `data`）。内容补充进程的后续数据增量在下一次构建部署前不在线上生效。

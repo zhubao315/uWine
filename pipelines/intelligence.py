@@ -1,0 +1,240 @@
+"""Daily intelligence collection orchestration.
+
+Pipeline: configured RSS sources -> parse -> relevance/governance filter
+-> entity tagging (regions/grapes/countries) -> dedupe (content hash +
+canonical URL + seen-state) -> daily archive + rolling latest window +
+Markdown report. All items are status=pending (discovery layer): they are
+leads with source links, NOT verified facts. Promotion to signals still
+goes through verification + human review (see pipelines/verification).
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+from .collectors.rss import canonical_url, fetch_url, parse_feed
+from .verification.checker import find_forbidden
+
+ROOT = Path(__file__).resolve().parents[1]
+INTEL_DIR = ROOT / "data" / "intelligence"
+
+_PER_SOURCE_CAP = 12
+_DAILY_CAP = 60
+_LATEST_CAP = 150
+_SEEN_CAP = 5000
+
+
+def _now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def _now_iso() -> str:
+    return _now().strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def load_alias_index() -> list[dict[str, Any]]:
+    """Entity alias list from seed data for tagging headlines."""
+    aliases: list[dict[str, Any]] = []
+    seed_dir = ROOT / "data" / "seed"
+    for path in sorted(seed_dir.glob("*.json")):
+        if path.name in ("wineries.json", "images.json"):
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for ent in data.get("entities", []):
+            if ent.get("entity_type") == "country":
+                names = [ent["name"].get("zh"), ent["name"].get("en")]
+            else:
+                # Entity names/aliases only. Grape names are deliberately NOT
+                # aliases: matching "Cabernet Sauvignon" would tag every
+                # Cabernet region and drown the actual place names.
+                names = [ent["name"].get("zh"), ent["name"].get("en"), *(ent["name"].get("aliases") or [])]
+            for name in names:
+                if name and len(name.strip()) >= 2:
+                    aliases.append({"id": ent["id"], "name_zh": ent["name"].get("zh", ""), "name_en": ent["name"].get("en", ""), "alias": name.strip()})
+    # extra high-value alias not in seed names
+    aliases.append({"id": "region-ningxia-helan", "name_zh": "贺兰山东麓（宁夏）", "name_en": "Helan Mountain East Foothills (Ningxia)", "alias": "宁夏"})
+    # longest aliases first so specific names win over substrings
+    aliases.sort(key=lambda a: -len(a["alias"]))
+    return aliases
+
+
+def tag_entities(text: str, aliases: list[dict[str, Any]], *, limit: int = 6) -> list[dict[str, Any]]:
+    low = text.lower()
+    found: dict[str, dict[str, Any]] = {}
+    for entry in aliases:
+        alias = entry["alias"]
+        if alias.lower() in low and entry["id"] not in found:
+            found[entry["id"]] = {
+                "id": entry["id"],
+                "name_zh": entry["name_zh"],
+                "name_en": entry["name_en"],
+                "matched": alias,
+            }
+            if len(found) >= limit:
+                break
+    # drop the empty-id pseudo entries from the returned entity list but
+    # keep their match signal via topics in caller if needed
+    return [v for v in found.values() if v["id"]]
+
+
+_CHINA_TERMS = ("中国", "宁夏", "新疆", "山东", "河北", "云南", "烟台", "怀来", "张家口", "香格里拉", "贺兰山")
+
+
+def passes_relevance(source_id: str, text: str) -> bool:
+    """Discovery sources (Google News) need a stricter relevance gate:
+    curated feeds are wine-only by construction, query feeds are not."""
+    if source_id == "src-google-news-ningxia":
+        return "宁夏" in text or "贺兰山" in text
+    if source_id == "src-google-news-china-wine":
+        return "葡萄酒" in text and any(t in text for t in _CHINA_TERMS)
+    return True
+
+
+def content_hash(source_id: str, canonical: str, title: str) -> str:
+    norm_title = re.sub(r"\s+", " ", title.lower()).strip()
+    payload = f"{source_id}|{canonical}|{norm_title}"
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
+def load_seen() -> dict[str, Any]:
+    path = INTEL_DIR / "seen.json"
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    return {"hashes": {}, "updated_at": None}
+
+
+def save_seen(state: dict[str, Any]) -> None:
+    INTEL_DIR.mkdir(parents=True, exist_ok=True)
+    hashes: dict = state.get("hashes") or {}
+    if len(hashes) > _SEEN_CAP:
+        keep = sorted(hashes.items(), key=lambda kv: kv[1])[-_SEEN_CAP:]
+        state["hashes"] = dict(keep)
+    state["updated_at"] = _now_iso()
+    (INTEL_DIR / "seen.json").write_text(
+        json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None = None) -> dict[str, Any]:
+    """Collect from every source that has feed_url/query_url configured."""
+    today = today or _now().date().isoformat()
+    captured_at = _now_iso()
+    aliases = load_alias_index()
+    state = load_seen()
+    seen_hashes: set[str] = set((state.get("hashes") or {}).keys())
+
+    source_reports: list[dict[str, Any]] = []
+    new_items: list[dict[str, Any]] = []
+    seen_in_run: set[str] = set()
+
+    for source_id, src in sorted(sources.items()):
+        feed_url = src.get("feed_url") or src.get("query_url")
+        if not feed_url:
+            continue
+        report: dict[str, Any] = {"source_id": source_id, "ok": False, "fetched": 0, "kept": 0, "error": None}
+        try:
+            raw = fetch_url(feed_url)
+            parsed = parse_feed(raw, source_id=source_id, publisher_default=src.get("name", ""))
+        except Exception as exc:  # noqa: BLE001 - per-source isolation, reported explicitly
+            report["error"] = f"{type(exc).__name__}: {exc}"
+            source_reports.append(report)
+            continue
+        report["ok"] = True
+        report["fetched"] = len(parsed)
+        report["filtered"] = 0
+        kept_for_source = 0
+        for item in parsed:
+            if kept_for_source >= _PER_SOURCE_CAP or len(new_items) >= _DAILY_CAP:
+                break
+            text = f"{item['title']} {item['excerpt']}"
+            if not passes_relevance(source_id, text):
+                report["filtered"] += 1
+                continue
+            if find_forbidden(text):
+                report["filtered"] += 1
+                continue  # governance: marketing-flavoured headlines are dropped, not published
+            canonical = canonical_url(item["url"])
+            chash = content_hash(source_id, canonical, item["title"])
+            if chash in seen_hashes or chash in seen_in_run:
+                continue
+            seen_in_run.add(chash)
+            entities = tag_entities(text, aliases)
+            new_items.append({
+                "item_id": f"intel-{chash[:16]}",
+                "content_hash": chash,
+                "source_id": source_id,
+                "publisher": item["publisher"] or src.get("name", ""),
+                "title": item["title"],
+                "summary_excerpt": item["excerpt"],
+                "url": item["url"],
+                "canonical_url": canonical,
+                "published_at": item["published_at"],
+                "captured_at": captured_at,
+                "language": "zh" if source_id.startswith("src-google-news") else "en",
+                "entities": entities,
+                "status": "pending",
+                "tier": "S1",
+                "sample": False,
+            })
+            kept_for_source += 1
+        report["kept"] = kept_for_source
+        source_reports.append(report)
+
+    new_items.sort(key=lambda i: (i["published_at"] or ""), reverse=True)
+    summary = {
+        "generated_at": captured_at,
+        "date": today,
+        "new_items": len(new_items),
+        "sources": source_reports,
+    }
+    if dry_run:
+        return {**summary, "items": new_items, "dry_run": True}
+
+    # persist: seen-state, daily archive, rolling latest window, report
+    for it in new_items:
+        state.setdefault("hashes", {})[it["content_hash"]] = captured_at
+    save_seen(state)
+
+    daily_dir = INTEL_DIR / "daily"
+    daily_dir.mkdir(parents=True, exist_ok=True)
+    (daily_dir / f"{today}.json").write_text(
+        json.dumps({"date": today, "generated_at": captured_at, "sources": source_reports, "items": new_items},
+                   ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    latest = _load_latest_items()
+    merged: dict[str, Any] = {i["item_id"]: i for i in latest}
+    for it in new_items:
+        merged[it["item_id"]] = it
+    cutoff = (_now() - timedelta(days=7)).date().isoformat()
+    rolling = [
+        i for i in merged.values()
+        if (i.get("published_at") or i.get("captured_at") or "")[:10] >= cutoff
+    ]
+    rolling.sort(key=lambda i: (i.get("published_at") or i.get("captured_at") or ""), reverse=True)
+    rolling = rolling[:_LATEST_CAP]
+    (INTEL_DIR / "latest.json").write_text(
+        json.dumps({"generated_at": captured_at, "window_days": 7, "sources": source_reports, "items": rolling},
+                   ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    from .reports.daily import render_daily_report
+
+    report_md = render_daily_report(new_items, source_reports, generated_at=captured_at, date=today)
+    radar_dir = ROOT / "docs" / "radar"
+    radar_dir.mkdir(parents=True, exist_ok=True)
+    (radar_dir / "daily-latest.md").write_text(report_md, encoding="utf-8")
+    (radar_dir / f"daily-{today}.md").write_text(report_md, encoding="utf-8")
+
+    return {**summary, "items": new_items, "dry_run": False, "latest_total": len(rolling)}
+
+
+def _load_latest_items() -> list[dict[str, Any]]:
+    path = INTEL_DIR / "latest.json"
+    if not path.exists():
+        return []
+    try:
+        return json.loads(path.read_text(encoding="utf-8")).get("items") or []
+    except (ValueError, OSError):
+        return []

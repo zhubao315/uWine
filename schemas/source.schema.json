@@ -8,6 +8,7 @@
     "source_id", "name", "domain", "authority_level", "license_status",
     "allowed_use", "collection_method", "update_frequency", "registered_at"
   ],
+  "description": "Optional automation fields: feed_url (RSS/Atom endpoint) and query_url (search-query feed) are used by `pipelines.cli collect`.",
   "additionalProperties": false,
   "properties": {
     "source_id": { "type": "string", "pattern": "^src-[a-z0-9_-]+$" },
@@ -30,6 +31,8 @@
     "last_verified_at": { "type": ["string", "null"], "format": "date", "description": "null means the source has not yet been independently verified." },
     "last_success_at": { "type": ["string", "null"], "format": "date-time" },
     "last_error": { "type": ["string", "null"] },
+    "feed_url": { "type": "string", "format": "uri", "description": "RSS/Atom endpoint used by automated daily collection." },
+    "query_url": { "type": "string", "format": "uri", "description": "Search-query feed URL (discovery sources only; items stay pending)." },
     "notes": { "type": "string" }
   }
 }

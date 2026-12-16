@@ -1,0 +1,9 @@
+[Unit]
+Description=uWine daily Radar intelligence update
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/uwine
+ExecStart=/bin/bash scripts/daily_update.sh

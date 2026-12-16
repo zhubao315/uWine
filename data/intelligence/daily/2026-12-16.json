@@ -1,0 +1,1096 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:30:16Z",
+  "sources": [
+    {
+      "source_id": "src-decanter",
+      "ok": true,
+      "fetched": 50,
+      "kept": 12,
+      "error": null,
+      "filtered": 0
+    },
+    {
+      "source_id": "src-google-news-china-wine",
+      "ok": true,
+      "fetched": 34,
+      "kept": 2,
+      "error": null,
+      "filtered": 32
+    },
+    {
+      "source_id": "src-google-news-ningxia",
+      "ok": true,
+      "fetched": 4,
+      "kept": 1,
+      "error": null,
+      "filtered": 3
+    },
+    {
+      "source_id": "src-jancis-robinson",
+      "ok": true,
+      "fetched": 25,
+      "kept": 12,
+      "error": null,
+      "filtered": 0
+    },
+    {
+      "source_id": "src-oiv",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10,
+      "error": null,
+      "filtered": 0
+    },
+    {
+      "source_id": "src-winefolly",
+      "ok": true,
+      "fetched": 100,
+      "kept": 12,
+      "error": null,
+      "filtered": 0
+    }
+  ],
+  "items": [
+    {
+      "item_id": "intel-12d57b6a28a71f07",
+      "content_hash": "12d57b6a28a71f07a71f55bacb00398c641239fe42a84a72a2e789de736cfbf8",
+      "source_id": "src-google-news-china-wine",
+      "publisher": "Vinetur",
+      "title": "中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 - Vinetur",
+      "summary_excerpt": "中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYnZKQTBnUGlNZUVoUVRUZ3lmanFreW1iSklsWHFzZ3RVMkZNNlpNMHJSaUVLZnBDZEd1SkFpWVQ3bUlBRFpwRm5PMFlDeDhIbWE3UUx4UUdfQjNydm9KelN1a3cwZWd3ZXd0Y3gzekJzQmExNnBaWEtaR3ZxajNCSlViWDhJOHNKeEFHWjlPYVdwbUF1bmhpRFFvSE04UExoT3BodXQ5TVB0d1RfcVY0a0Z0STZJaTdqU0UwYy1IbmU4TFVhdjN1Vkl1djFNTk80Zjk0QWE2enhnNm8tVVhCMtIB5gFBVV95cUxPNThVNXJlTFh6blRIMWhvMk9XeWZHeWYtS2gzNmJyeHRXV0hjanF4NzBGLXlIVUpJd3lJbE1qYXpMZVBUTVFKMEw3X2ZQdDZyekNqcDVFZUswVWdDOWE0eU13bEFBTVJUZUYxbzNUeTd4WGtDMVljZXZLQmJCd1hkcy1tTUhCR2ZqNjVUUFZnUjAyb05STmpkcGVQWWNtSDFrdk9PSmNXQzZhMlVkZ0NTWWpRVVdUQXZndUlhWUNHMjlTRzlodGtGX3YycjlDYlpmRTFWQzlOSVlpR3FLZkx4dmYtelp2dw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYnZKQTBnUGlNZUVoUVRUZ3lmanFreW1iSklsWHFzZ3RVMkZNNlpNMHJSaUVLZnBDZEd1SkFpWVQ3bUlBRFpwRm5PMFlDeDhIbWE3UUx4UUdfQjNydm9KelN1a3cwZWd3ZXd0Y3gzekJzQmExNnBaWEtaR3ZxajNCSlViWDhJOHNKeEFHWjlPYVdwbUF1bmhpRFFvSE04UExoT3BodXQ5TVB0d1RfcVY0a0Z0STZJaTdqU0UwYy1IbmU4TFVhdjN1Vkl1djFNTk80Zjk0QWE2enhnNm8tVVhCMtIB5gFBVV95cUxPNThVNXJlTFh6blRIMWhvMk9XeWZHeWYtS2gzNmJyeHRXV0hjanF4NzBGLXlIVUpJd3lJbE1qYXpMZVBUTVFKMEw3X2ZQdDZyekNqcDVFZUswVWdDOWE0eU13bEFBTVJUZUYxbzNUeTd4WGtDMVljZXZLQmJCd1hkcy1tTUhCR2ZqNjVUUFZnUjAyb05STmpkcGVQWWNtSDFrdk9PSmNXQzZhMlVkZ0NTWWpRVVdUQXZndUlhWUNHMjlTRzlodGtGX3YycjlDYlpmRTFWQzlOSVlpR3FLZkx4dmYtelp2dw?oc=5",
+      "published_at": "2026-12-15T20:37:37Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-9b5d294a42df473c",
+      "content_hash": "9b5d294a42df473ca5e37371ac50a6e41031ca94002e0e49f592e45ee1fc6c96",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "'Today's fires are different,' says Daniel Landi of Comando G",
+      "summary_excerpt": "'Why isn't more being invested in prevention?'...",
+      "url": "https://www.decanter.com/wine/central-spain/todays-fires-are-different-says-daniel-landi-of-comando-g/",
+      "canonical_url": "https://www.decanter.com/wine/central-spain/todays-fires-are-different-says-daniel-landi-of-comando-g",
+      "published_at": "2026-12-15T10:51:55Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-f8898673fcae6626",
+      "content_hash": "f8898673fcae662670141bbe96c1908589ad2602e39c47b893589e0e6d2fd45c",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Decanter Flavours Spain & Portugal",
+      "summary_excerpt": "A new tasting event from Decanter is coming to London this April.",
+      "url": "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027/",
+      "canonical_url": "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027",
+      "published_at": "2026-12-15T09:16:18Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-portugal",
+          "name_zh": "葡萄牙",
+          "name_en": "Portugal",
+          "matched": "Portugal"
+        },
+        {
+          "id": "country-spain",
+          "name_zh": "西班牙",
+          "name_en": "Spain",
+          "matched": "Spain"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-3f0084b112093d6c",
+      "content_hash": "3f0084b112093d6ca34d952ea15939330fd561121bc6fffb3bd869f1fdd68737",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Festive gifts 2026 – wine books",
+      "summary_excerpt": "Books for wine-loving travellers, cyclists, cynics and map geeks; for mystery-lovers, thrill-seekers, philosophers and history buffs – and wines to… …",
+      "url": "https://www.jancisrobinson.com/articles/festive-gifts-2026-wine-books",
+      "canonical_url": "https://www.jancisrobinson.com/articles/festive-gifts-2026-wine-books",
+      "published_at": "2026-12-15T08:45:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-0a0aa0a1b00369b8",
+      "content_hash": "0a0aa0a1b00369b855c952b62621349ed9522177f66d1e1edf5928e624f0559f",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "International Pinot Meunier Day: 15 to try",
+      "summary_excerpt": "Pinot Meunier Day 15 wines to try",
+      "url": "https://www.decanter.com/wine/pinot-meunier/international-pinot-meunier-day/",
+      "canonical_url": "https://www.decanter.com/wine/pinot-meunier/international-pinot-meunier-day",
+      "published_at": "2026-12-15T08:00:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-bc0591474a6d9754",
+      "content_hash": "bc0591474a6d97546526745979d2a4ab83656fe4973137a73c1f98171a1a9ec2",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Q&A with Sarah Knowles MW: DWWA 2027 Regional Chair for Northern Italy",
+      "summary_excerpt": "The Wine Society buyer and Master of Wine takes charge of the Northern Italy panels for 2027. She talks precision whites, Friuli’s overlooked reds and the question she still asks of every wine.",
+      "url": "https://www.decanter.com/decanter-awards/dwwa-judges/q-and-a-with-sarah-knowles-mw-dwwa-2027-regional-chair-for-northern-italy/",
+      "canonical_url": "https://www.decanter.com/decanter-awards/dwwa-judges/q-and-a-with-sarah-knowles-mw-dwwa-2027-regional-chair-for-northern-italy",
+      "published_at": "2026-12-15T08:00:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italy"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-a7bad0a2e2bac2fe",
+      "content_hash": "a7bad0a2e2bac2fecc24cb95633cfda34e4b890a77fe382b9c63688620f7dbc9",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Joel Stein: Why I'm taking wine inspiration from A Charlie Brown Christmas",
+      "summary_excerpt": "'Christmas is different...'",
+      "url": "https://www.decanter.com/wine/joel-stein-why-im-taking-wine-inspiration-from-a-charlie-brown-christmas/",
+      "canonical_url": "https://www.decanter.com/wine/joel-stein-why-im-taking-wine-inspiration-from-a-charlie-brown-christmas",
+      "published_at": "2026-12-14T17:38:31Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-62a41b3f93c2874c",
+      "content_hash": "62a41b3f93c2874c024b9e8fd8af1a83a06a8901fc77696304563b0a85b3a9ba",
+      "source_id": "src-google-news-china-wine",
+      "publisher": "华夏酒报",
+      "title": "宁夏出台葡萄酒地理标志专用标志使用管理办法 - 华夏酒报",
+      "summary_excerpt": "宁夏出台葡萄酒地理标志专用标志使用管理办法 华夏酒报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RUTFqOE0zb2ZqYXBMMnpKQ0t5RThTQlpDX2VTbm1HVHd5LTZub19OSjF2QW11ZzJvTTJWUjExWnRTT3BpTFltSFpueHNCbUQ1eU1SSU1qcjVlSmtCQTFqb0tBSC0tYUNPV1gw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RUTFqOE0zb2ZqYXBMMnpKQ0t5RThTQlpDX2VTbm1HVHd5LTZub19OSjF2QW11ZzJvTTJWUjExWnRTT3BpTFltSFpueHNCbUQ1eU1SSU1qcjVlSmtCQTFqb0tBSC0tYUNPV1gw?oc=5",
+      "published_at": "2026-12-14T11:28:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "宁夏"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-b38faa2b59af09b4",
+      "content_hash": "b38faa2b59af09b402c53d4d0ef5c8ca33b985ef052500432dcb3408a4f18a04",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "华夏酒报",
+      "title": "宁夏出台葡萄酒地理标志专用标志使用管理办法 - 华夏酒报",
+      "summary_excerpt": "宁夏出台葡萄酒地理标志专用标志使用管理办法 华夏酒报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RUTFqOE0zb2ZqYXBMMnpKQ0t5RThTQlpDX2VTbm1HVHd5LTZub19OSjF2QW11ZzJvTTJWUjExWnRTT3BpTFltSFpueHNCbUQ1eU1SSU1qcjVlSmtCQTFqb0tBSC0tYUNPV1gw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RUTFqOE0zb2ZqYXBMMnpKQ0t5RThTQlpDX2VTbm1HVHd5LTZub19OSjF2QW11ZzJvTTJWUjExWnRTT3BpTFltSFpueHNCbUQ1eU1SSU1qcjVlSmtCQTFqb0tBSC0tYUNPV1gw?oc=5",
+      "published_at": "2026-12-14T11:28:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "宁夏"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-f1b35574548f56ff",
+      "content_hash": "f1b35574548f56ff2de361a82b588e1c27bde8e1d0f0552ff56819b94ee80d27",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Chablis 2025: Score tables",
+      "summary_excerpt": "A first taste of the new Chablis vintage...",
+      "url": "https://www.decanter.com/wine/chablis/chablis-2025-score-tables/",
+      "canonical_url": "https://www.decanter.com/wine/chablis/chablis-2025-score-tables",
+      "published_at": "2026-12-14T10:58:47Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-chablis",
+          "name_zh": "夏布利",
+          "name_en": "Chablis",
+          "matched": "Chablis"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-24c258d6ccb9f160",
+      "content_hash": "24c258d6ccb9f160a17044ddcc47f7010ca9c3bae7d119326877821b202552d7",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Smart 2024 bordeaux assessed",
+      "summary_excerpt": "Finding the bright spots in a gloomy vintage.",
+      "url": "https://www.jancisrobinson.com/articles/smart-2024-bordeaux-assessed",
+      "canonical_url": "https://www.jancisrobinson.com/articles/smart-2024-bordeaux-assessed",
+      "published_at": "2026-12-14T08:45:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-bordeaux",
+          "name_zh": "波尔多",
+          "name_en": "Bordeaux",
+          "matched": "Bordeaux"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-5775708c9ab2fe4d",
+      "content_hash": "5775708c9ab2fe4dce288e7c73b91a8f575b1c154e0013fc6591f37384c2d3e6",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Under 30s Wine Trade Sips: Isobel, 26",
+      "summary_excerpt": "To help spread the word that wine is for everyone, we ask Zoomers working in the wine industry – bars, restaurants, cellars and retail – to share their experience of a bottle they love.",
+      "url": "https://www.decanter.com/wine/sparkling-wine/under-30s-wine-trade-sips-isobel-26/",
+      "canonical_url": "https://www.decanter.com/wine/sparkling-wine/under-30s-wine-trade-sips-isobel-26",
+      "published_at": "2026-12-14T08:00:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-ab222882b6fc747e",
+      "content_hash": "ab222882b6fc747e54792e8319ba225297ce4482727079f4fa3b2d35b0fec1f2",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Inside Chablis 2025: The winemakers shaping the region's future",
+      "summary_excerpt": "Standout young talent and defining domaines...",
+      "url": "https://www.decanter.com/wine/chablis/inside-chablis-2025-the-winemakers-shaping-the-regions-future/",
+      "canonical_url": "https://www.decanter.com/wine/chablis/inside-chablis-2025-the-winemakers-shaping-the-regions-future",
+      "published_at": "2026-12-14T04:00:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-chablis",
+          "name_zh": "夏布利",
+          "name_en": "Chablis",
+          "matched": "Chablis"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-aaef4fa90995b38c",
+      "content_hash": "aaef4fa90995b38cd6f5322f555c4d058a84ed2d703b227173d974a89176fb2c",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Finding value in the 2025 Chablis vintage: Top tips and top picks",
+      "summary_excerpt": "Bouncing back brings opportunities...",
+      "url": "https://www.decanter.com/wine/chablis/finding-value-in-the-2025-chablis-vintage-top-tips-and-top-picks/",
+      "canonical_url": "https://www.decanter.com/wine/chablis/finding-value-in-the-2025-chablis-vintage-top-tips-and-top-picks",
+      "published_at": "2026-12-14T04:00:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-chablis",
+          "name_zh": "夏布利",
+          "name_en": "Chablis",
+          "matched": "Chablis"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-8aaebeaf3324c434",
+      "content_hash": "8aaebeaf3324c43448fc1e3886727d18d53bbc8ce4d2a0c40f3bc91c08ae7c2f",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Chablis 2025 Vintage Report: A sun-kissed harvest of surprising balance",
+      "summary_excerpt": "A vintage to celebrate...",
+      "url": "https://www.decanter.com/wine/chablis/chablis-2025-a-sun-kissed-vintage-of-surprising-balance/",
+      "canonical_url": "https://www.decanter.com/wine/chablis/chablis-2025-a-sun-kissed-vintage-of-surprising-balance",
+      "published_at": "2026-12-14T04:00:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-chablis",
+          "name_zh": "夏布利",
+          "name_en": "Chablis",
+          "matched": "Chablis"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-289b953dc2b4d670",
+      "content_hash": "289b953dc2b4d670a39c237fffa8e56e3bb374b9a9fdc0dc3f0d7691e003bd86",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "The fortunes of fizz and food in Finland",
+      "summary_excerpt": "Nick enjoys a delicious long weekend in Helsinki – and returns with a bread recipe.",
+      "url": "https://www.jancisrobinson.com/articles/fortunes-fizz-and-food-finland",
+      "canonical_url": "https://www.jancisrobinson.com/articles/fortunes-fizz-and-food-finland",
+      "published_at": "2026-12-13T08:45:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-df99963f54ac265c",
+      "content_hash": "df99963f54ac265ccbf2221b531915bc532e83a404f1be0ae17fa54ecf653e9f",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Wines for the 2026 festivities - whites, pinks and oranges",
+      "summary_excerpt": "A wealth of different styles to choose from at prices from under £8 to £70.50.",
+      "url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-whites-pinks-and-oranges",
+      "canonical_url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-whites-pinks-and-oranges",
+      "published_at": "2026-12-12T01:00:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-eecc64f498edf47f",
+      "content_hash": "eecc64f498edf47fde7a7a2103d7192c608d5deb5ffaaf82ccfe7ff9de3d359b",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Spirits briefing: Bar Humbug guide to festive cocktails",
+      "summary_excerpt": "Will it be a Polar Espresso Martini or Clove, Actually...",
+      "url": "https://www.decanter.com/spirits/spirits-briefing-bar-humbug-guide-to-festive-cocktails/",
+      "canonical_url": "https://www.decanter.com/spirits/spirits-briefing-bar-humbug-guide-to-festive-cocktails",
+      "published_at": "2026-12-11T10:31:33Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-5188bda5087f3cb8",
+      "content_hash": "5188bda5087f3cb8bb1e974492cdada1b947a1eb8fa85a4fbff39e8d2c647b85",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Dream Destination: Seeleiten Lake Spa Hotel in South Tyrol, Italy",
+      "summary_excerpt": "Italy, with a German accent...",
+      "url": "https://www.decanter.com/wine/wine-travel/dream-destination-seeleiten-lake-spa-hotel-in-south-tyrol-italy/",
+      "canonical_url": "https://www.decanter.com/wine/wine-travel/dream-destination-seeleiten-lake-spa-hotel-in-south-tyrol-italy",
+      "published_at": "2026-12-11T10:29:11Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italy"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-acd19bdec177a5ea",
+      "content_hash": "acd19bdec177a5ea85ccd511e4c772891c4f4ecbbff5362fe8600ae25bdafaae",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "A bordeaux bargain",
+      "summary_excerpt": "A Cabernet Sauvignon-led red that lives up to its Exceptionnel status – from just £26.50 (2022 vintage), $19.93 (2019).",
+      "url": "https://www.jancisrobinson.com/articles/bordeaux-bargain",
+      "canonical_url": "https://www.jancisrobinson.com/articles/bordeaux-bargain",
+      "published_at": "2026-12-11T08:45:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-bordeaux",
+          "name_zh": "波尔多",
+          "name_en": "Bordeaux",
+          "matched": "Bordeaux"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-e2f815e65edebb00",
+      "content_hash": "e2f815e65edebb002a47ff864ab5f39f2ee0cf7105e10bdccc3461140c5a8504",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Burgundy 2025 – an overview",
+      "summary_excerpt": "Much good news from our man in Burgundy, to prepare buyers for the vintage’s release in January.",
+      "url": "https://www.jancisrobinson.com/articles/burgundy-2025-overview",
+      "canonical_url": "https://www.jancisrobinson.com/articles/burgundy-2025-overview",
+      "published_at": "2026-12-11T08:45:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-burgundy",
+          "name_zh": "勃艮第",
+          "name_en": "Burgundy",
+          "matched": "Burgundy"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-f64c177f46b64ed6",
+      "content_hash": "f64c177f46b64ed6108e7fcfb2b3ebac11a5954e05b1f786b1d97812d17e4705",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Adventures in wine and cheese – an alternative festive selection",
+      "summary_excerpt": "A little Wham, a dance round the standing stones and back to mine for a goodly pile of festive cheese… …",
+      "url": "https://www.jancisrobinson.com/articles/adventures-wine-and-cheese-alternative-festive-selection",
+      "canonical_url": "https://www.jancisrobinson.com/articles/adventures-wine-and-cheese-alternative-festive-selection",
+      "published_at": "2026-12-10T08:45:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-704c16ab8aabbb00",
+      "content_hash": "704c16ab8aabbb00279fee0ec03ee54343db24d666d6d61d3e3bb3aad8c710ad",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Napa's 2016 Cabernets at 10 years old",
+      "summary_excerpt": "A fresh look at a heralded vintage – and some of the best wines are still available to purchase.",
+      "url": "https://www.jancisrobinson.com/articles/napas-2016-cabernets-10-years-old",
+      "canonical_url": "https://www.jancisrobinson.com/articles/napas-2016-cabernets-10-years-old",
+      "published_at": "2026-12-10T08:40:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-18bff07aaa90888c",
+      "content_hash": "18bff07aaa90888c4b0f886c8bf85a574f2f4dad572dce0999fab567baded2fe",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Uruguayan wines on the radar",
+      "summary_excerpt": "A selection of great wines, up-and-coming producers and good value.",
+      "url": "https://www.jancisrobinson.com/articles/uruguayan-wines-radar",
+      "canonical_url": "https://www.jancisrobinson.com/articles/uruguayan-wines-radar",
+      "published_at": "2026-12-09T08:45:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-uruguay",
+          "name_zh": "乌拉圭",
+          "name_en": "Uruguay",
+          "matched": "Uruguay"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-09dbddd490085907",
+      "content_hash": "09dbddd490085907a79f16f373d64ace6fd7bb7299f5d02a9220de6b61435347",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Noble Nine, ignoble?",
+      "summary_excerpt": "Henry Jeffreys points out a worrying lack of fact-checking and confusing narrative in this newly published book.",
+      "url": "https://www.jancisrobinson.com/articles/noble-nine-ignoble",
+      "canonical_url": "https://www.jancisrobinson.com/articles/noble-nine-ignoble",
+      "published_at": "2026-12-09T08:40:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-0e3c0a405ff8d037",
+      "content_hash": "0e3c0a405ff8d0370470ac35befbc595bf29282857e02ba53e427461586bc8b7",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Vega Sicilia 2027 releases – and finally, Deiva",
+      "summary_excerpt": "One of Spain’s most hallowed red-wine estates releases its first-ever white wine – along with a cache of top reds… …",
+      "url": "https://www.jancisrobinson.com/articles/vega-sicilia-2027-releases-and-finally-deiva",
+      "canonical_url": "https://www.jancisrobinson.com/articles/vega-sicilia-2027-releases-and-finally-deiva",
+      "published_at": "2026-12-08T08:45:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-spain",
+          "name_zh": "西班牙",
+          "name_en": "Spain",
+          "matched": "Spain"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-8f76cc4639b26061",
+      "content_hash": "8f76cc4639b260616f079a53a3c999090b4bdfeb6f195db8a60402f9c5537e96",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Brunello di Montalcino 2021 Riservas and late releases",
+      "summary_excerpt": "One of the best vintages in the last 20 years offers plenty of wines worthy of ageing – if you… …",
+      "url": "https://www.jancisrobinson.com/articles/brunello-di-montalcino-2021-riservas-and-late-releases",
+      "canonical_url": "https://www.jancisrobinson.com/articles/brunello-di-montalcino-2021-riservas-and-late-releases",
+      "published_at": "2026-12-07T08:45:00Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "appellation-brunello-montalcino",
+          "name_zh": "蒙塔奇诺布鲁奈罗",
+          "name_en": "Brunello di Montalcino",
+          "matched": "Brunello di Montalcino"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-75df9d5137f2fee4",
+      "content_hash": "75df9d5137f2fee4a8a6a4ab2ca2972826a603d3af826b570f89255dd323afad",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "World Vine and Wine Day 2026",
+      "summary_excerpt": "World Vine and Wine Day 2026 content-editor Tue, 12/01/2026 - 09:01 A first-of-its-kind digital campaign bringing together 12 countries to celebrate the diversity of vine and wine origins and a shared heritage rooted in vine and wine. The International Organisation of Vine and Wi",
+      "url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "canonical_url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "published_at": "2026-12-01T09:01:31Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-03a5b646a85c6812",
+      "content_hash": "03a5b646a85c6812bd4f7e7626e883f87f88f016a62f91007b9212a43ed96ac2",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "World Bulk Wine Exhibition 2026",
+      "summary_excerpt": "World Bulk Wine Exhibition 2026 content-editor Fri, 11/20/2026 - 10:17 30/11/2026-01/12/2026 Amsterdam",
+      "url": "https://www.oiv.int/news/agenda/world-bulk-wine-exhibition-2026",
+      "canonical_url": "https://www.oiv.int/news/agenda/world-bulk-wine-exhibition-2026",
+      "published_at": "2026-11-20T10:17:51Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-d75c9b32f420f7c9",
+      "content_hash": "d75c9b32f420f7c953a44fc9d589fc94154039d0da975a50727665c78842ca06",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "summary_excerpt": "OIV releases 2026 world wine production first estimates content-editor Wed, 11/18/2026 - 08:52 Global wine production for 2026 remains at similar levels to the previous year, below the 5-year average, due to climate impacts and market conditions, according to the OIV’s first esti",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "canonical_url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "published_at": "2026-11-18T08:52:03Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-f78ad1f3d36a5707",
+      "content_hash": "f78ad1f3d36a5707d3fad22d848c6c25d69a721022b7482580d94c346d0f9242",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "China hosted the 47th OIV World Congress of Vine and Wine, marking a historic first for Asia",
+      "summary_excerpt": "China hosted the 47th OIV World Congress of Vine and Wine, marking a historic first for Asia content-editor Fri, 10/16/2026 - 02:31 More than 600 participants from 47 countries gathered in Yinchuan, Ningxia, for five days of scientific exchange, international cooperation and stra",
+      "url": "https://www.oiv.int/press/china-hosted-47th-oiv-world-congress-vine-and-wine-marking-historic-first-asia",
+      "canonical_url": "https://www.oiv.int/press/china-hosted-47th-oiv-world-congress-vine-and-wine-marking-historic-first-asia",
+      "published_at": "2026-10-16T01:31:10Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "China"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-682dcd4a24897ca5",
+      "content_hash": "682dcd4a24897ca55dd701871513b99a4b45d1bbc98c4d8a071fd41e33d93d2b",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "XXVII Concurso Nacional del Pisco 2026",
+      "summary_excerpt": "XXVII Concurso Nacional del Pisco 2026 content-editor-2 Thu, 10/08/2026 - 12:05 WINE AND SPIRITS COMPETITION 19/11/2026-21/11/2026 Peru https://www.gob.pe/institucion/produce/campa%C3%B1as/144800-concurso-nacional-d…",
+      "url": "https://www.oiv.int/news/agenda/xxvii-concurso-nacional-del-pisco-2026",
+      "canonical_url": "https://www.oiv.int/news/agenda/xxvii-concurso-nacional-del-pisco-2026",
+      "published_at": "2026-10-08T11:05:24Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-1405d39de9e377bd",
+      "content_hash": "1405d39de9e377bda29439a106943856b1b5935c7895cd117da424e402325b2b",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "OIV strengthens dialogue with the international table grape community",
+      "summary_excerpt": "OIV strengthens dialogue with the international table grape community content-editor Wed, 10/07/2026 - 10:26 Table grapes were at the centre of discussion during 5 days at the 11 th International Table Grape Symposium (ITGS), held in Murcia, Spain under the OIV patronage. From 28",
+      "url": "https://www.oiv.int/press/oiv-strengthens-dialogue-international-table-grape-community",
+      "canonical_url": "https://www.oiv.int/press/oiv-strengthens-dialogue-international-table-grape-community",
+      "published_at": "2026-10-07T09:26:28Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-spain",
+          "name_zh": "西班牙",
+          "name_en": "Spain",
+          "matched": "Spain"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-9659a4b69ab9d787",
+      "content_hash": "9659a4b69ab9d787fdb1c4c58430221b89b264eca4c16d9af3623dc10db818e4",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "Future Challenges for Grapevine and Wine Research",
+      "summary_excerpt": "Future Challenges for Grapevine and Wine Research content-editor Wed, 09/09/2026 - 09:57 SYMPOSIUM 26/11/2026-27/11/2026 Bordeaux",
+      "url": "https://www.oiv.int/news/agenda/future-challenges-grapevine-and-wine-research",
+      "canonical_url": "https://www.oiv.int/news/agenda/future-challenges-grapevine-and-wine-research",
+      "published_at": "2026-09-09T08:57:45Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-bordeaux",
+          "name_zh": "波尔多",
+          "name_en": "Bordeaux",
+          "matched": "Bordeaux"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-8b92daf8b94ff97e",
+      "content_hash": "8b92daf8b94ff97e06b7ab87f202bc4d102a5350f607837857602e831b3ccef1",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "ENOFORUM GREECE 2027",
+      "summary_excerpt": "ENOFORUM GREECE 2027 content-editor Wed, 09/09/2026 - 09:56 18/03/2027-19/03/2027 Athens",
+      "url": "https://www.oiv.int/news/agenda/enoforum-greece-2027",
+      "canonical_url": "https://www.oiv.int/news/agenda/enoforum-greece-2027",
+      "published_at": "2026-09-09T08:56:38Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-greece",
+          "name_zh": "希腊",
+          "name_en": "Greece",
+          "matched": "Greece"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-8c6d3f545b4f4d11",
+      "content_hash": "8c6d3f545b4f4d11f149de383ef6cb7c89cc74a42d1abbc17ac87c17ca653f40",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "ENOFORUM WEB Innovation in wine industry",
+      "summary_excerpt": "ENOFORUM WEB Innovation in wine industry content-editor Wed, 09/09/2026 - 09:54 20/10/2026-22/10/2026 Online",
+      "url": "https://www.oiv.int/news/agenda/enoforum-web-innovation-wine-industry",
+      "canonical_url": "https://www.oiv.int/news/agenda/enoforum-web-innovation-wine-industry",
+      "published_at": "2026-09-09T08:54:36Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-82623bf7d65bded5",
+      "content_hash": "82623bf7d65bded573259d036f2ac6c8c345b39cafcd1538b365bb7f313b7c92",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "EVINOR 2026",
+      "summary_excerpt": "EVINOR 2026 content-editor Wed, 09/09/2026 - 09:52 02/10/2026-03/10/2026 Chilecito, La Rioja",
+      "url": "https://www.oiv.int/news/agenda/evinor-2026",
+      "canonical_url": "https://www.oiv.int/news/agenda/evinor-2026",
+      "published_at": "2026-09-09T08:52:45Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-chile",
+          "name_zh": "智利",
+          "name_en": "Chile",
+          "matched": "Chile"
+        },
+        {
+          "id": "region-rioja",
+          "name_zh": "里奥哈",
+          "name_en": "Rioja",
+          "matched": "Rioja"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-0d7a99d492dcacde",
+      "content_hash": "0d7a99d492dcacde5031b8db915c60b1c7498761c56b79dad9179b71096b433b",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Taste Napa Valley – Learn By Drinking course",
+      "summary_excerpt": "Start learning today about Napa Valley wines through a guided tasting course with wine expert Madeline Puckette.",
+      "url": "https://winefolly.com/lifestyle/taste-napa-valley-learn-by-drinking-course/",
+      "canonical_url": "https://winefolly.com/lifestyle/taste-napa-valley-learn-by-drinking-course",
+      "published_at": "2021-09-21T19:22:49Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa Valley"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-fadf84f727e72396",
+      "content_hash": "fadf84f727e723962c69ae8c0017d0aea4cbb15758067f6bad0785e20514edbc",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Wine Folly Wine Club 003 – Aging Vessels",
+      "summary_excerpt": "This month’s wine club shipment theme is “Aging Vessels: Oak, Stainless, Concrete.” We’ll be tasting four wines that each use a different aging method to understand how aging affects wine taste.",
+      "url": "https://winefolly.com/wine-club/003-aging-vessels-oak-stainless-concrete/",
+      "canonical_url": "https://winefolly.com/wine-club/003-aging-vessels-oak-stainless-concrete",
+      "published_at": "2021-09-21T19:21:05Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-61b7f337680aaf23",
+      "content_hash": "61b7f337680aaf23d60bcd40e9812352414187adeb9413c08a35435b27540996",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Opening 40-Year-Old Wine (Video)",
+      "summary_excerpt": "Opening old vintage wine is a once in a lifetime experience. Here are some things we learned while opening 40 year old wine. Get ready for a few surprises!",
+      "url": "https://winefolly.com/episode/opening-40-year-old-wine-video/",
+      "canonical_url": "https://winefolly.com/episode/opening-40-year-old-wine-video",
+      "published_at": "2021-09-10T22:38:28Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-58cf466fb565ef38",
+      "content_hash": "58cf466fb565ef383aa1ca421d841712eba0c8483dc7f83d84cf67abe6b2bb5a",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Pinot Noir of Marlborough on the Rise",
+      "summary_excerpt": "Pinot Noir is growing in popularity in Marlborough, New Zealand. The area known for its Sauvignon Blanc has a new rising wine star.",
+      "url": "https://winefolly.com/deep-dive/pinot-noir-of-marlborough-on-the-rise/",
+      "canonical_url": "https://winefolly.com/deep-dive/pinot-noir-of-marlborough-on-the-rise",
+      "published_at": "2021-09-10T21:59:32Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-newzealand",
+          "name_zh": "新西兰",
+          "name_en": "New Zealand",
+          "matched": "New Zealand"
+        },
+        {
+          "id": "region-marlborough",
+          "name_zh": "马尔堡",
+          "name_en": "Marlborough",
+          "matched": "Marlborough"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-ebe6e94032a5bee2",
+      "content_hash": "ebe6e94032a5bee26477f371609abee0689a79eef86663ddedb213923f11d0ff",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Taste Argentina – Learn By Drinking Course",
+      "summary_excerpt": "Learn about and taste 6 amazing Argentina wines in a guided tasting course with wine expert Madeline Puckette.",
+      "url": "https://winefolly.com/lifestyle/taste-argentina-learn-by-drinking-course/",
+      "canonical_url": "https://winefolly.com/lifestyle/taste-argentina-learn-by-drinking-course",
+      "published_at": "2021-08-26T20:36:54Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-argentina",
+          "name_zh": "阿根廷",
+          "name_en": "Argentina",
+          "matched": "Argentina"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-f0dd81fb625d5ae8",
+      "content_hash": "f0dd81fb625d5ae894cd474a39e88b66657b1769a153c2621fe0ee39d546ac84",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Chilean Cabernet Sauvignon",
+      "summary_excerpt": "Chilean Cabernet Sauvignon graces the final 34 Wines Tasting Challenge. Join us for the last delicious wine in the series.",
+      "url": "https://winefolly.com/tips/tasting-challenge-chilean-cabernet-sauvignon/",
+      "canonical_url": "https://winefolly.com/tips/tasting-challenge-chilean-cabernet-sauvignon",
+      "published_at": "2021-08-10T17:37:58Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-chile",
+          "name_zh": "智利",
+          "name_en": "Chile",
+          "matched": "Chile"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-7779751b2402eaac",
+      "content_hash": "7779751b2402eaac7eaff57ccabfc3e0cab89860c39efa8be897e6a8a60d7999",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Wine Folly Wine Club 002 – Pinot Noir Four Ways",
+      "summary_excerpt": "July’s Wine Club theme is “Pinot Noir Four Ways.” We’ll be tasting four different styles including rosé, red, and sparkling blanc de noirs.",
+      "url": "https://winefolly.com/wine-club/wine-folly-wine-club-002-pinot-noir-four-ways/",
+      "canonical_url": "https://winefolly.com/wine-club/wine-folly-wine-club-002-pinot-noir-four-ways",
+      "published_at": "2021-07-27T04:26:40Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-271ac2f32140697c",
+      "content_hash": "271ac2f32140697cbbebbdb54cbd90910cb7c1b47a7f99b6babedb8ea82ad461",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Spanish Rosado",
+      "summary_excerpt": "This week’s challenge tastes Spanish Rosado. Our tasting challenge heads to the finish line with the bubblegum pink wine of Provence.",
+      "url": "https://winefolly.com/tips/tasting-challenge-spanish-rosado/",
+      "canonical_url": "https://winefolly.com/tips/tasting-challenge-spanish-rosado",
+      "published_at": "2021-07-14T18:08:17Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-provence",
+          "name_zh": "普罗旺斯",
+          "name_en": "Provence",
+          "matched": "Provence"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-e9c7a9e39274ec39",
+      "content_hash": "e9c7a9e39274ec39d06f8f3ae6a177030c085654bb7709f8989483c4c0f9a720",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: French Gewürztraminer",
+      "summary_excerpt": "Discover how a distinctly German grape became a French wine superstar. This week’s tasting challenge sips on Gewürztraminer.",
+      "url": "https://winefolly.com/tips/tasting-challenge-gewurztraminer/",
+      "canonical_url": "https://winefolly.com/tips/tasting-challenge-gewurztraminer",
+      "published_at": "2021-07-07T16:52:40Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-ef3fd90fffb9b759",
+      "content_hash": "ef3fd90fffb9b7591a80f521d87374ccf2aa71fd7cd330a85a5bc109eae43319",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Spicy Red Wine Quick Guide",
+      "summary_excerpt": "Spicy red wine – Syrah, Chianti, and Californian Zinfandel. Learn more now about your palate and how to choose bold spicy red wine.",
+      "url": "https://winefolly.com/deep-dive/spicy-red-wine-quick-guide/",
+      "canonical_url": "https://winefolly.com/deep-dive/spicy-red-wine-quick-guide",
+      "published_at": "2021-07-07T16:52:15Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-2e52215e9ffd08ed",
+      "content_hash": "2e52215e9ffd08eda36d222e93a4afb9a224601727a1dafdf2f5d665fe2c160c",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Greek Assyrtiko",
+      "summary_excerpt": "Assyrtiko wine originates from the famously beautiful island of Santorini. This week’s challenge will conjure sunshine and sunny beaches.",
+      "url": "https://winefolly.com/tips/tasting-challenge-greek-assyrtiko/",
+      "canonical_url": "https://winefolly.com/tips/tasting-challenge-greek-assyrtiko",
+      "published_at": "2021-06-30T16:56:47Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-santorini",
+          "name_zh": "圣托里尼",
+          "name_en": "Santorini",
+          "matched": "Santorini"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    },
+    {
+      "item_id": "intel-3ededa269d9e8bd8",
+      "content_hash": "3ededa269d9e8bd8c1bff512adcf8d5cc3ceb44f4439d8d21ddd3b18e238695c",
+      "source_id": "src-winefolly",
+      "publisher": "Wine Folly",
+      "title": "Tasting Challenge: Tawny Port",
+      "summary_excerpt": "This week, we’ll be tasting Portuguese Port, and discussing the inhospitable region that’s led to this highly prized dessert wine.",
+      "url": "https://winefolly.com/tips/tasting-challenge-tawny-port/",
+      "canonical_url": "https://winefolly.com/tips/tasting-challenge-tawny-port",
+      "published_at": "2021-06-22T23:55:16Z",
+      "captured_at": "2026-12-16T01:30:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false
+    }
+  ]
+}

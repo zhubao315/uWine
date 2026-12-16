@@ -1,18 +1,23 @@
-name: Radar collect (candidate only)
+name: Radar daily collect (candidate only)
 
-# Scheduled batch: generates CANDIDATE signals only. Nothing is published
-# to the site automatically; candidates land in a review PR.
+# Daily batch: collects CANDIDATE intelligence items from configured RSS
+# sources (data/sources/registry.yaml). Nothing is published as verified
+# fact; changes land in a review PR. Items stay status=pending.
 # Note: scheduled workflows can be delayed and are disabled after 60 days
 # without repository activity (GitHub policy).
 
 on:
   schedule:
-    - cron: "0 2 * * 1"  # Mondays 02:00 UTC
+    - cron: "0 1 * * *"  # daily 01:00 UTC = 09:00 Asia/Shanghai
   workflow_dispatch:
 
 permissions:
   contents: write
   pull-requests: write
+
+concurrency:
+  group: radar-daily
+  cancel-in-progress: false
 
 jobs:
   collect:
@@ -24,27 +29,29 @@ jobs:
           python-version: "3.11"
       - name: Install validation dependencies
         run: python -m pip install pyyaml jsonschema
-      - name: Validate first (fail fast)
+      - name: Validate registry and data first (fail fast)
         run: python -m pipelines.cli validate
-      - name: Run pipeline (candidates only)
-        run: python -m pipelines.cli run
-      - name: Render weekly report draft
-        run: python -m pipelines.cli report
+      - name: Collect daily intelligence (RSS sources)
+        run: python -m pipelines.cli collect
+      - name: Validate collected output and run tests
+        run: |
+          python -m pipelines.cli validate
+          python -m unittest discover -s tests -v
       - name: Open review PR if candidates changed
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- data/candidates docs/radar pipelines/state; then
+          if git diff --quiet -- data/intelligence docs/radar data/candidates; then
             echo "No candidate changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          branch="radar/candidates-$(date +%Y%m%d)"
+          branch="radar/daily-$(date +%Y%m%d)"
           git checkout -b "$branch"
-          git add data/candidates docs/radar pipelines/state
-          git commit -m "data(radar): candidate signals for review"
+          git add data/intelligence docs/radar data/candidates
+          git commit -m "data(radar): daily intelligence candidates for review"
           git push origin "$branch"
-          gh pr create --title "Radar candidates for review" \
-            --body "Automated candidate generation only. Verify sources/evidence before merging. Do not merge synthetic samples as facts." \
+          gh pr create --title "Daily Radar candidates for review" \
+            --body "Automated daily collection only (status=pending leads from configured RSS sources). Verify at original publishers before merging/promoting any item to a signal." \
             --base main --head "$branch"

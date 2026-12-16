@@ -15,6 +15,7 @@ venv/
 .runtime/
 pipelines/state/
 data/candidates/
+logs/
 *.log
 
 # Secrets and local config

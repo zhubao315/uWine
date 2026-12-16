@@ -5,8 +5,8 @@
 # B = professional media, expert, licensed commercial service
 # C = social/forum leads only; must be re-verified before publication
 
-version: 1
-updated: 2026-12-15
+version: 2
+updated: 2026-12-16
 
 sources:
   - source_id: src-oiv
@@ -16,12 +16,13 @@ sources:
     authority_level: A
     license_status: restricted
     allowed_use: [fact, summary, link]
-    collection_method: manual
-    update_frequency: annual
+    collection_method: rss
+    update_frequency: irregular
     registered_at: 2026-12-15
-    last_verified_at: null
-    last_success_at: null
+    last_verified_at: 2026-12-16
+    last_success_at: 2026-12-16T00:00:00Z
     last_error: null
+    feed_url: https://www.oiv.int/rss.xml
     notes: >-
       Official statistics must be cited with publication date and "preliminary estimate"
       or "annual estimate" wording. Figures quoted in the review material are pending
@@ -51,12 +52,13 @@ sources:
     authority_level: B
     license_status: restricted
     allowed_use: [summary, link]
-    collection_method: manual
+    collection_method: rss
     update_frequency: daily
     registered_at: 2026-12-15
-    last_verified_at: null
-    last_success_at: null
+    last_verified_at: 2026-12-16
+    last_success_at: 2026-12-16T00:00:00Z
     last_error: null
+    feed_url: https://www.decanter.com/feed/
     notes: Short factual summaries and links only. No full-text copying, no images.
 
   - source_id: src-wine-spectator
@@ -143,6 +145,79 @@ sources:
       CC BY-SA. Used for titles/QIDs/links and fallback place coordinates.
       Article prose is NOT copied into uWine data; profiles are original
       summaries with source links retained.
+
+  - source_id: src-winefolly
+    name: Wine Folly
+    domain: winefolly.com
+    type: professional_media
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: irregular
+    registered_at: 2026-12-16
+    last_verified_at: 2026-12-16
+    last_success_at: 2026-12-16T00:00:00Z
+    last_error: null
+    feed_url: https://winefolly.com/feed/
+    notes: >-
+      RSS headlines/excerpts only; education content summaries, no full-text
+      copying, no images. Items stay pending until opened at source.
+
+  - source_id: src-jancis-robinson
+    name: Jancis Robinson
+    domain: jancisrobinson.com
+    type: professional_media
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-16
+    last_verified_at: 2026-12-16
+    last_success_at: 2026-12-16T00:00:00Z
+    last_error: null
+    feed_url: https://www.jancisrobinson.com/rss
+    notes: >-
+      RSS headlines/summaries only. Member content is never fetched or
+      reproduced; items are discovery leads requiring verification.
+
+  - source_id: src-google-news-ningxia
+    name: Google News — 宁夏葡萄酒 (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-16
+    last_verified_at: null
+    last_success_at: 2026-12-16T00:00:00Z
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=%E5%AE%81%E5%A4%8F+%E8%91%A1%E8%90%84%E9%85%92+when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    notes: >-
+      Discovery leads only. Publisher is taken from the feed <source> element;
+      every item must be opened and verified at the original publisher before
+      any use beyond a headline lead. Links may be Google News redirects.
+
+  - source_id: src-google-news-china-wine
+    name: Google News — 中国葡萄酒 (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-16
+    last_verified_at: null
+    last_success_at: 2026-12-16T00:00:00Z
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD+%E8%91%A1%E8%90%84%E9%85%92+when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    notes: >-
+      Discovery leads only (see src-google-news-ningxia). Verify at original
+      publisher; do not republish Google News redirect content.
 
   - source_id: src-synthetic-sample
     name: Synthetic sample source (local only)

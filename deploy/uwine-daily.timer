@@ -1,0 +1,10 @@
+[Unit]
+Description=Run uWine daily Radar update every day at 09:05
+
+[Timer]
+OnCalendar=*-*-* 09:05:00
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

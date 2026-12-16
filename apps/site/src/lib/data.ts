@@ -90,6 +90,31 @@ export function getVariables(): Variable[] {
   return [...data.variables].sort((a, b) => a.chapter - b.chapter);
 }
 
+export interface IntelItem {
+  item_id: string;
+  source_id: string;
+  publisher: string;
+  title: string;
+  summary_excerpt?: string;
+  url: string;
+  published_at?: string | null;
+  captured_at?: string;
+  language?: string;
+  entities?: { id: string; name_zh: string; name_en: string }[];
+  status: string;
+  tier: string;
+}
+
+export interface IntelFeed {
+  generated_at?: string;
+  sources?: { source_id: string; ok: boolean; fetched: number; kept: number; error?: string | null }[];
+  items: IntelItem[];
+}
+
+export function getIntel(): IntelFeed {
+  return readJson<IntelFeed>('data/intelligence/latest.json', { items: [] });
+}
+
 export function getSignals(): Signal[] {
   const example = readJson<Signal>('data/examples/signal-example.json', null as unknown as Signal);
   const candidates = readJson<Signal[]>('data/candidates/signals.json', [] as Signal[]);

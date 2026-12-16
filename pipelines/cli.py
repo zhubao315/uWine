@@ -137,6 +137,21 @@ def cmd_validate(_args) -> int:
             for ent in json.loads(seed_path.read_text(encoding="utf-8")).get("entities", []):
                 _validate_instance(validator_cls, ROOT / "schemas" / "entities" / "wine-graph.schema.json", ent, f"seed {ent.get('id')}", errors)
 
+    # 6) Daily intelligence output (when present)
+    latest_path = ROOT / "data" / "intelligence" / "latest.json"
+    if latest_path.exists():
+        latest = json.loads(latest_path.read_text(encoding="utf-8"))
+        for item in latest.get("items", []):
+            _validate_instance(
+                validator_cls,
+                ROOT / "schemas" / "intelligence-item.schema.json",
+                item,
+                f"intel {item.get('item_id')}",
+                errors,
+            )
+            if item.get("status") != "pending":
+                errors.append(f"intel {item.get('item_id')}: collected items must stay pending")
+
     if errors:
         print("VALIDATION FAILED")
         for e in errors:
@@ -200,6 +215,30 @@ def cmd_run(args) -> int:
     return 0
 
 
+def cmd_collect(args) -> int:
+    from pipelines.intelligence import collect
+
+    reg = _load_registry()
+    result = collect(reg["by_id"], dry_run=args.dry_run, today=args.date)
+    print(json.dumps(
+        {
+            "date": result["date"],
+            "new_items": result["new_items"],
+            "dry_run": result["dry_run"],
+            "sources": [
+                {"source_id": s["source_id"], "ok": s["ok"], "fetched": s["fetched"], "kept": s["kept"], "error": s["error"]}
+                for s in result["sources"]
+            ],
+        },
+        ensure_ascii=False,
+        indent=2,
+    ))
+    if args.dry_run:
+        for item in result["items"][:10]:
+            print(f"- [{item['source_id']}] {item['title']} ({item['published_at']})")
+    return 0
+
+
 def cmd_report(args) -> int:
     cand_path = ROOT / "data" / "candidates" / "signals.json"
     if cand_path.exists():
@@ -227,6 +266,9 @@ def main(argv=None) -> int:
     p_run.add_argument("--dry-run", action="store_true")
     p_rep = sub.add_parser("report", help="render the weekly Radar sample report")
     p_rep.add_argument("--dry-run", action="store_true")
+    p_col = sub.add_parser("collect", help="collect daily intelligence from configured RSS sources")
+    p_col.add_argument("--dry-run", action="store_true")
+    p_col.add_argument("--date", default=None, help="archive date YYYY-MM-DD (default: today UTC)")
     args = parser.parse_args(argv)
     if args.command == "validate":
         return cmd_validate(args)
@@ -234,6 +276,8 @@ def main(argv=None) -> int:
         return cmd_run(args)
     if args.command == "report":
         return cmd_report(args)
+    if args.command == "collect":
+        return cmd_collect(args)
     return 2
 
 

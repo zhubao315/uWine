@@ -1,0 +1,4 @@
+# uWine daily Radar update — install with: crontab deploy/crontab.example
+# Adjust the repo path to your checkout location.
+# Daily 09:05 local time: collect + validate + test + rebuild + restart.
+5 9 * * * /bin/bash /opt/uwine/scripts/daily_update.sh
