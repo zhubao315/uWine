@@ -1,29 +1,339 @@
 {
   "description": "Winemaking knowledge: style flows + technique cards. Original summaries of general, well-established processes; no winery-specific parameters asserted as standards. Specific numeric parameters are intentionally avoided unless commonly documented (check each technique note). Status pending until checked against AWRI/OIV/university extension sources.",
   "flows": [
-    {"id":"flow-red","style_zh":"红葡萄酒","style_en":"Red wine","steps":["采收与分选","除梗破碎","浸皮/发酵（压帽管理）","压榨分离","苹果酸乳酸发酵（可选）","熟成（桶/罐/陶罐）","调配","澄清稳定与过滤（可选）","装瓶"]},
-    {"id":"flow-white","style_zh":"白葡萄酒","style_en":"White wine","steps":["采收与分选","压榨取汁","澄清（沉降/过滤）","酒精发酵（控温）","酒泥管理（可选）","苹果酸乳酸发酵（可选，非默认）","熟成","稳定与过滤","装瓶"]},
-    {"id":"flow-rose","style_zh":"桃红葡萄酒","style_en":"Rosé","steps":["采收","直接压榨 / 短浸皮 / 放血法（三选一为主路径）","澄清","低温发酵","熟成（短）","装瓶（强调新鲜）"]},
-    {"id":"flow-sparkling-traditional","style_zh":"起泡酒（传统法）","style_en":"Traditional-method sparkling","steps":["基酒采收与压榨","一次发酵成干型基酒","调配（assemblage）","瓶中二次发酵与陈年（酒泥接触）","转瓶（remuage）","吐泥（dégorgement）","补液（dosage）与封瓶"]},
-    {"id":"flow-sparkling-tank","style_zh":"起泡酒（罐式法）","style_en":"Tank-method sparkling","steps":["基酒发酵（压力罐内）","罐中二次发酵","冷却澄清","等压装瓶"]},
-    {"id":"flow-sweet","style_zh":"甜葡萄酒","style_en":"Sweet wine","steps":["原料浓缩：贵腐（Botrytis）/ 冰冻采收 / 风干，三选一路径","压榨（贵腐/风干需多次轻压）","发酵至目标残糖（人为中止或自然停止）","熟成","装瓶"]}
+    {
+      "id": "flow-red",
+      "style_zh": "红葡萄酒",
+      "style_en": "Red wine",
+      "steps": [
+        "采收与分选",
+        "除梗破碎",
+        "浸皮/发酵（压帽管理）",
+        "压榨分离",
+        "苹果酸乳酸发酵（可选）",
+        "熟成（桶/罐/陶罐）",
+        "调配",
+        "澄清稳定与过滤（可选）",
+        "装瓶"
+      ]
+    },
+    {
+      "id": "flow-white",
+      "style_zh": "白葡萄酒",
+      "style_en": "White wine",
+      "steps": [
+        "采收与分选",
+        "压榨取汁",
+        "澄清（沉降/过滤）",
+        "酒精发酵（控温）",
+        "酒泥管理（可选）",
+        "苹果酸乳酸发酵（可选，非默认）",
+        "熟成",
+        "稳定与过滤",
+        "装瓶"
+      ]
+    },
+    {
+      "id": "flow-rose",
+      "style_zh": "桃红葡萄酒",
+      "style_en": "Rosé",
+      "steps": [
+        "采收",
+        "直接压榨 / 短浸皮 / 放血法（三选一为主路径）",
+        "澄清",
+        "低温发酵",
+        "熟成（短）",
+        "装瓶（强调新鲜）"
+      ]
+    },
+    {
+      "id": "flow-sparkling-traditional",
+      "style_zh": "起泡酒（传统法）",
+      "style_en": "Traditional-method sparkling",
+      "steps": [
+        "基酒采收与压榨",
+        "一次发酵成干型基酒",
+        "调配（assemblage）",
+        "瓶中二次发酵与陈年（酒泥接触）",
+        "转瓶（remuage）",
+        "吐泥（dégorgement）",
+        "补液（dosage）与封瓶"
+      ]
+    },
+    {
+      "id": "flow-sparkling-tank",
+      "style_zh": "起泡酒（罐式法）",
+      "style_en": "Tank-method sparkling",
+      "steps": [
+        "基酒发酵（压力罐内）",
+        "罐中二次发酵",
+        "冷却澄清",
+        "等压装瓶"
+      ]
+    },
+    {
+      "id": "flow-sweet",
+      "style_zh": "甜葡萄酒",
+      "style_en": "Sweet wine",
+      "steps": [
+        "原料浓缩：贵腐（Botrytis）/ 冰冻采收 / 风干，三选一路径",
+        "压榨（贵腐/风干需多次轻压）",
+        "发酵至目标残糖（人为中止或自然停止）",
+        "熟成",
+        "装瓶"
+      ]
+    }
   ],
   "techniques": [
-    {"id":"tech-maceration","name_zh":"浸皮（带皮接触）","name_en":"Skin maceration","why":"萃取色素、单宁与风味物质（红葡萄酒结构主要来源）","how":"破碎后果汁与皮渣接触，可发酵前冷浸或发酵中浸皮，压帽/倒罐管理皮帽","effect":"决定颜色深度、单宁质地与陈年潜力基底","risk":"过萃取带来粗糙苦涩；卫生风险随温度与时长上升","applicable":["红葡萄酒","部分橙酒（白葡萄带皮）"],"variables":["v07-oxygen-time","v03-variety"]},
-    {"id":"tech-cap-management","name_zh":"酒帽管理","name_en":"Cap management","why":"发酵中皮渣上浮成帽，需让汁液循环萃取并散热","how":"压帽（pigeage）、淋发酵汁（remontage）、倒罐等任选或组合（产区/酒庄选择，非统一标准）","effect":"影响萃取强度与香气新鲜度","risk":"过度操作引入氧气或破坏细腻感","applicable":["红葡萄酒"],"variables":["v07-oxygen-time"]},
-    {"id":"tech-alcoholic-fermentation","name_zh":"酒精发酵","name_en":"Alcoholic fermentation","why":"酵母将糖转化为酒精与风味副产物，是一切葡萄酒的主发酵","how":"接种培养酵母或土著酵母发酵；温度控制（红偏暖、白偏冷为常见取向，具体数值因酒款而异，不作统一标准）","effect":"决定酒精度、香气类型（发酵香）与口感骨架","risk":"发酵停滞、异味（硫化物/挥发酸）需监控","applicable":["所有葡萄酒"],"variables":["v10-acidity","v06-temperature"],"refs":["AWRI 发酵技术资料（待逐条核验）"]},
-    {"id":"tech-malolactic","name_zh":"苹果酸-乳酸发酵（MLF）","name_en":"Malolactic fermentation","why":"将尖锐苹果酸转为柔和乳酸，降酸增圆润并增加复杂香","how":"乳酸菌在发酵后或与酒精发酵并行发生（时机为可选工艺选择）","effect":"酸度变柔和、口感变圆润；并非所有白葡萄酒都需要","risk":"过度 MLF 使白葡萄酒失去清爽感；生物胺与卫生风险需管理","applicable":["多数红葡萄酒","部分白葡萄酒（可选）"],"variables":["v10-acidity","v02-sensory-resolution"]},
-    {"id":"tech-pressing-clarification","name_zh":"压榨与澄清","name_en":"Pressing & clarification","why":"白/桃红取汁后需去除粗渣，保香并防苦涩","how":"整串轻压、压榨分段（cuvée/prestige 取向因产区而异）、静置沉降或离心澄清","effect":"决定汁液纯净度与后续发酵干净程度","risk":"过压萃取苦涩物质；过度澄清损失风味前体","applicable":["白葡萄酒","桃红葡萄酒","起泡酒基酒"],"variables":["v07-oxygen-time"]},
-    {"id":"tech-oak-aging","name_zh":"橡木桶熟成","name_en":"Oak aging","why":"微氧化+香草/烟熏风味+单宁整合，是可选风格路径而非品质升级的同义词","how":"新旧桶比例、容量、烘烤程度、时长均为酒庄选择（无行业统一配方）","effect":"增加结构与陈年潜力，也可能掩盖果香","risk":"新橡木过重喧宾夺主；卫生与氧化失控","applicable":["红葡萄酒","部分白葡萄酒"],"variables":["v07-oxygen-time","v08-storage"]},
-    {"id":"tech-lees-aging","name_zh":"酒泥接触陈年","name_en":"Lees aging","why":"酵母自溶带来面包/坚果香与质地圆润感","how":"发酵后带泥熟成，定期搅拌（bâtonnage）与否为选择","effect":"增厚质地、稳定芳香（起泡酒传统法核心）","risk":"还原臭（硫化物）风险，需管理氧气","applicable":["白葡萄酒","起泡酒","部分红葡萄酒"],"variables":["v07-oxygen-time"]},
-    {"id":"tech-carbonic-maceration","name_zh":"二氧化碳浸渍","name_en":"Carbonic maceration","why":"整串在 CO2 环境中果内发酵，产出果香浓郁但单宁柔和的新酒风格","how":"整串完整果粒入罐，CO2 饱和，果内发酵后压榨再完成发酵","effect":"香蕉/泡泡糖香与低单宁是其标志性取向（博若莱新酒传统路径）","risk":"风格取向明确，与陈年型产品路线互斥","applicable":["佳美等红葡萄品种的部分酒款"],"variables":["v07-oxygen-time","v03-variety"]},
-    {"id":"tech-skin-contact-white","name_zh":"橙酒（白葡萄带皮发酵）","name_en":"Skin-contact white (orange wine)","why":"借鉴红葡萄酒浸皮逻辑获取单宁结构与氧化风味","how":"白葡萄破碎后带皮发酵（时长从数天到数月不等，均为酒庄选择）","effect":"琥珀色、单宁感与干果香（风格结果，非优劣判断）","risk":"氧化与微生物稳定性管理难度高","applicable":["白葡萄品种"],"variables":["v07-oxygen-time","v03-variety"]},
-    {"id":"tech-botrytis","name_zh":"贵腐（Botrytis cinerea）","name_en":"Noble rot","why":"灰葡萄孢在特定晨雾午晴交替窗口穿孔果皮，水分蒸发浓缩糖分","how":"分段采收贵腐粒，轻压多次取浓汁","effect":"蜂蜜杏香与长陈年潜力（索甸、托卡伊、德国迟摘甜型等路径）","risk":"窗口不可控，年份波动大；腐败菌不等于贵腐菌，需人工分选","applicable":["赛美蓉","富尔民特","雷司令等"],"variables":["v05-vintage","v04-terroir"]},
-    {"id":"tech-icewine","name_zh":"冰酒","name_en":"Ice wine (Eiswein)","why":"果实自然冰冻时压榨，冰晶锁水留浓糖汁","how":"夜间低温时采收并立即压榨（温度门槛法规因产区而异，待核）","effect":"浓缩甜度与高酸平衡","risk":"气候变暖使自然冰冻窗口减少（产区叙事，待核）","applicable":["雷司令","维达尔等"],"variables":["v05-vintage","v06-temperature"]},
-    {"id":"tech-raising-appassimento","name_zh":"风干（Appassimento）","name_en":"Drying / appassimento","why":"采后风干失水浓缩糖与风味，用于阿玛罗尼、雷乔托等风格","how":"整串或单粒风干数周后压榨发酵（时长为酒庄选择）","effect":"浓缩果干香与甘油质地","risk":"霉变与风味流失风险","applicable":["科维娜混酿等"],"variables":["v08-storage","v05-vintage"]},
-    {"id":"tech-flor-aging","name_zh":"Flor 生物陈年（雪莉）","name_en":"Flor aging","why":"产膜酵母隔绝氧气并转化风味，形成 fino 的咸鲜灵魂","how":"索莱拉系统部分装桶，液面培养 flor 菌膜多年","effect":"杏仁咸鲜与极干口感（与氧化型 oloroso 路径对立）","risk":"菌膜存活依赖酒窖温湿度，失败即变质","applicable":["帕洛米诺基酒"],"variables":["v09-information","v07-oxygen-time"]},
-    {"id":"tech-stabilization-filtration","name_zh":"澄清、稳定与过滤","name_en":"Clarification, stabilization & filtration","why":"装瓶前去除浑浊与不稳定沉淀，保障成品稳定性","how":"下胶澄清、冷稳定（酒石）、膜过滤等按酒款需求组合（每步均为可选）","effect":"外观清澈、货架稳定；过度处理可能削弱质地","risk":"过度过滤损失风味（争议点，属工艺选择而非对错）","applicable":["所有葡萄酒（按需）"],"variables":["v09-information"]},
-    {"id":"tech-harvest-sorting","name_zh":"采收与原料分选","name_en":"Harvest & sorting","why":"成熟度一致性决定发酵起点质量","how":"手采/机采选择、果梗穗分选台/光学分选（均为可选路径）","effect":"剔除腐烂与未熟粒，提高批次一致性","risk":"机采破碎与氧化风险；分选过度成本上升","applicable":["所有葡萄酒"],"variables":["v05-vintage","v09-information"]}
+    {
+      "id": "tech-maceration",
+      "name_zh": "浸皮（带皮接触）",
+      "name_en": "Skin maceration",
+      "why": "萃取色素、单宁与风味物质（红葡萄酒结构主要来源）",
+      "how": "破碎后果汁与皮渣接触，可发酵前冷浸或发酵中浸皮，压帽/倒罐管理皮帽",
+      "effect": "决定颜色深度、单宁质地与陈年潜力基底",
+      "risk": "过萃取带来粗糙苦涩；卫生风险随温度与时长上升",
+      "applicable": [
+        "红葡萄酒",
+        "部分橙酒（白葡萄带皮）"
+      ],
+      "variables": [
+        "v07-oxygen-time",
+        "v03-variety"
+      ]
+    },
+    {
+      "id": "tech-cap-management",
+      "name_zh": "酒帽管理",
+      "name_en": "Cap management",
+      "why": "发酵中皮渣上浮成帽，需让汁液循环萃取并散热",
+      "how": "压帽（pigeage）、淋发酵汁（remontage）、倒罐等任选或组合（产区/酒庄选择，非统一标准）",
+      "effect": "影响萃取强度与香气新鲜度",
+      "risk": "过度操作引入氧气或破坏细腻感",
+      "applicable": [
+        "红葡萄酒"
+      ],
+      "variables": [
+        "v07-oxygen-time"
+      ]
+    },
+    {
+      "id": "tech-alcoholic-fermentation",
+      "name_zh": "酒精发酵",
+      "name_en": "Alcoholic fermentation",
+      "why": "酵母将糖转化为酒精与风味副产物，是一切葡萄酒的主发酵",
+      "how": "接种培养酵母或土著酵母发酵；温度控制（红偏暖、白偏冷为常见取向，具体数值因酒款而异，不作统一标准）",
+      "effect": "决定酒精度、香气类型（发酵香）与口感骨架",
+      "risk": "发酵停滞、异味（硫化物/挥发酸）需监控",
+      "applicable": [
+        "所有葡萄酒"
+      ],
+      "variables": [
+        "v10-acidity",
+        "v06-temperature"
+      ],
+      "refs": [
+        "AWRI 发酵技术资料（待逐条核验）"
+      ]
+    },
+    {
+      "id": "tech-malolactic",
+      "name_zh": "苹果酸-乳酸发酵（MLF）",
+      "name_en": "Malolactic fermentation",
+      "why": "将尖锐苹果酸转为柔和乳酸，降酸增圆润并增加复杂香",
+      "how": "乳酸菌在发酵后或与酒精发酵并行发生（时机为可选工艺选择）",
+      "effect": "酸度变柔和、口感变圆润；并非所有白葡萄酒都需要",
+      "risk": "过度 MLF 使白葡萄酒失去清爽感；生物胺与卫生风险需管理",
+      "applicable": [
+        "多数红葡萄酒",
+        "部分白葡萄酒（可选）"
+      ],
+      "variables": [
+        "v10-acidity",
+        "v02-sensory-resolution"
+      ]
+    },
+    {
+      "id": "tech-pressing-clarification",
+      "name_zh": "压榨与澄清",
+      "name_en": "Pressing & clarification",
+      "why": "白/桃红取汁后需去除粗渣，保香并防苦涩",
+      "how": "整串轻压、压榨分段（cuvée/prestige 取向因产区而异）、静置沉降或离心澄清",
+      "effect": "决定汁液纯净度与后续发酵干净程度",
+      "risk": "过压萃取苦涩物质；过度澄清损失风味前体",
+      "applicable": [
+        "白葡萄酒",
+        "桃红葡萄酒",
+        "起泡酒基酒"
+      ],
+      "variables": [
+        "v07-oxygen-time"
+      ]
+    },
+    {
+      "id": "tech-oak-aging",
+      "name_zh": "橡木桶熟成",
+      "name_en": "Oak aging",
+      "why": "微氧化+香草/烟熏风味+单宁整合，是可选风格路径而非品质升级的同义词",
+      "how": "新旧桶比例、容量、烘烤程度、时长均为酒庄选择（无行业统一配方）",
+      "effect": "增加结构与陈年潜力，也可能掩盖果香",
+      "risk": "新橡木过重喧宾夺主；卫生与氧化失控",
+      "applicable": [
+        "红葡萄酒",
+        "部分白葡萄酒"
+      ],
+      "variables": [
+        "v07-oxygen-time",
+        "v08-storage"
+      ]
+    },
+    {
+      "id": "tech-lees-aging",
+      "name_zh": "酒泥接触陈年",
+      "name_en": "Lees aging",
+      "why": "酵母自溶带来面包/坚果香与质地圆润感",
+      "how": "发酵后带泥熟成，定期搅拌（bâtonnage）与否为选择",
+      "effect": "增厚质地、稳定芳香（起泡酒传统法核心）",
+      "risk": "还原臭（硫化物）风险，需管理氧气",
+      "applicable": [
+        "白葡萄酒",
+        "起泡酒",
+        "部分红葡萄酒"
+      ],
+      "variables": [
+        "v07-oxygen-time"
+      ]
+    },
+    {
+      "id": "tech-carbonic-maceration",
+      "name_zh": "二氧化碳浸渍",
+      "name_en": "Carbonic maceration",
+      "why": "整串在 CO2 环境中果内发酵，产出果香浓郁但单宁柔和的新酒风格",
+      "how": "整串完整果粒入罐，CO2 饱和，果内发酵后压榨再完成发酵",
+      "effect": "香蕉/泡泡糖香与低单宁是其标志性取向（博若莱新酒传统路径）",
+      "risk": "风格取向明确，与陈年型产品路线互斥",
+      "applicable": [
+        "佳美等红葡萄品种的部分酒款"
+      ],
+      "variables": [
+        "v07-oxygen-time",
+        "v03-variety"
+      ]
+    },
+    {
+      "id": "tech-skin-contact-white",
+      "name_zh": "橙酒（白葡萄带皮发酵）",
+      "name_en": "Skin-contact white (orange wine)",
+      "why": "借鉴红葡萄酒浸皮逻辑获取单宁结构与氧化风味",
+      "how": "白葡萄破碎后带皮发酵（时长从数天到数月不等，均为酒庄选择）",
+      "effect": "琥珀色、单宁感与干果香（风格结果，非优劣判断）",
+      "risk": "氧化与微生物稳定性管理难度高",
+      "applicable": [
+        "白葡萄品种"
+      ],
+      "variables": [
+        "v07-oxygen-time",
+        "v03-variety"
+      ]
+    },
+    {
+      "id": "tech-botrytis",
+      "name_zh": "贵腐（Botrytis cinerea）",
+      "name_en": "Noble rot",
+      "why": "灰葡萄孢在特定晨雾午晴交替窗口穿孔果皮，水分蒸发浓缩糖分",
+      "how": "分段采收贵腐粒，轻压多次取浓汁",
+      "effect": "蜂蜜杏香与长陈年潜力（索甸、托卡伊、德国迟摘甜型等路径）",
+      "risk": "窗口不可控，年份波动大；腐败菌不等于贵腐菌，需人工分选",
+      "applicable": [
+        "赛美蓉",
+        "富尔民特",
+        "雷司令等"
+      ],
+      "variables": [
+        "v05-vintage",
+        "v04-terroir"
+      ]
+    },
+    {
+      "id": "tech-icewine",
+      "name_zh": "冰酒",
+      "name_en": "Ice wine (Eiswein)",
+      "why": "果实自然冰冻时压榨，冰晶锁水留浓糖汁",
+      "how": "夜间低温时采收并立即压榨（温度门槛法规因产区而异，待核）",
+      "effect": "浓缩甜度与高酸平衡",
+      "risk": "气候变暖使自然冰冻窗口减少（产区叙事，待核）",
+      "applicable": [
+        "雷司令",
+        "维达尔等"
+      ],
+      "variables": [
+        "v05-vintage",
+        "v06-temperature"
+      ]
+    },
+    {
+      "id": "tech-raising-appassimento",
+      "name_zh": "风干（Appassimento）",
+      "name_en": "Drying / appassimento",
+      "why": "采后风干失水浓缩糖与风味，用于阿玛罗尼、雷乔托等风格",
+      "how": "整串或单粒风干数周后压榨发酵（时长为酒庄选择）",
+      "effect": "浓缩果干香与甘油质地",
+      "risk": "霉变与风味流失风险",
+      "applicable": [
+        "科维娜混酿等"
+      ],
+      "variables": [
+        "v08-storage",
+        "v05-vintage"
+      ]
+    },
+    {
+      "id": "tech-flor-aging",
+      "name_zh": "Flor 生物陈年（雪莉）",
+      "name_en": "Flor aging",
+      "why": "产膜酵母隔绝氧气并转化风味，形成 fino 的咸鲜灵魂",
+      "how": "索莱拉系统部分装桶，液面培养 flor 菌膜多年",
+      "effect": "杏仁咸鲜与极干口感（与氧化型 oloroso 路径对立）",
+      "risk": "菌膜存活依赖酒窖温湿度，失败即变质",
+      "applicable": [
+        "帕洛米诺基酒"
+      ],
+      "variables": [
+        "v09-information",
+        "v07-oxygen-time"
+      ]
+    },
+    {
+      "id": "tech-stabilization-filtration",
+      "name_zh": "澄清、稳定与过滤",
+      "name_en": "Clarification, stabilization & filtration",
+      "why": "装瓶前去除浑浊与不稳定沉淀，保障成品稳定性",
+      "how": "下胶澄清、冷稳定（酒石）、膜过滤等按酒款需求组合（每步均为可选）",
+      "effect": "外观清澈、货架稳定；过度处理可能削弱质地",
+      "risk": "过度过滤损失风味（争议点，属工艺选择而非对错）",
+      "applicable": [
+        "所有葡萄酒（按需）"
+      ],
+      "variables": [
+        "v09-information"
+      ]
+    },
+    {
+      "id": "tech-harvest-sorting",
+      "name_zh": "采收与原料分选",
+      "name_en": "Harvest & sorting",
+      "why": "成熟度一致性决定发酵起点质量",
+      "how": "手采/机采选择、果梗穗分选台/光学分选（均为可选路径）",
+      "effect": "剔除腐烂与未熟粒，提高批次一致性",
+      "risk": "机采破碎与氧化风险；分选过度成本上升",
+      "applicable": [
+        "所有葡萄酒"
+      ],
+      "variables": [
+        "v05-vintage",
+        "v09-information"
+      ]
+    }
   ],
   "verification_status": "pending",
   "notes": "技术依据方向：AWRI 发酵/MLF 资料、OIV 葡萄栽培与酿造规范、大学推广资料——逐条核验前不标已核验；文中不给出任何酒厂专属参数作为行业标准。"

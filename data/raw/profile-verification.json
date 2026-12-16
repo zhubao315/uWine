@@ -1,38 +1,13 @@
 {
   "method": "Wikipedia intro anchor cross-check (existence + grape mention). No article prose stored.",
   "checked_at": "2026-12-15",
-  "verified": 15,
-  "total": 23,
+  "verified": 2,
+  "total": 3,
   "records": [
     {
-      "id": "appellation-paar",
-      "title": "South African wine",
-      "article_title": "South African wine",
-      "qid": "Q2143129",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": true,
-        "country_ok": true,
-        "coord_article": [
-          18.9558,
-          -33.7242
-        ],
-        "coord_close": true,
-        "anchor": "parent:South African wine",
-        "parent_title": "South African wine",
-        "parent_mentions_entity": true,
-        "parent_grapes": [
-          "Chenin Blanc",
-          "Cabernet Sauvignon"
-        ]
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-hemel-en-aarde",
-      "title": "Hemel-en-Aarde",
-      "article_title": "Hemel-en-Aarde",
+      "id": "appellation-sicilia-doc",
+      "title": "Sicilia (wine)",
+      "article_title": "Sicilia (wine)",
       "qid": null,
       "checks": {
         "article_exists": false,
@@ -42,342 +17,26 @@
         "coord_article": null,
         "coord_close": null,
         "anchor": "own",
-        "parent_title": "South African wine",
+        "parent_title": "Sicily",
         "parent_mentions_entity": false,
         "parent_grapes": [
-          "Pinot Noir",
-          "Chardonnay"
+          "Nero d'Avola",
+          "Catarratto",
+          "Frappato"
         ]
       },
       "result": "pending"
     },
     {
-      "id": "appellation-elgin",
-      "title": "Elgin, Western Cape",
-      "article_title": "Elgin, South Africa",
-      "qid": "Q2263903",
+      "id": "appellation-cerasuolo-vittoria",
+      "title": "Cerasuolo di Vittoria",
+      "article_title": "Cerasuolo di Vittoria",
+      "qid": "Q1054633",
       "checks": {
         "article_exists": true,
         "grape_mentioned": [
-          "Sauvignon Blanc",
-          "Pinot Noir"
-        ],
-        "grape_ok": true,
-        "country_ok": true,
-        "coord_article": null,
-        "coord_close": null,
-        "anchor": "own"
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-nemea",
-      "title": "Nemea (wine)",
-      "article_title": "Nemea (town)",
-      "qid": "Q15261586",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [
-          "Agiorgitiko"
-        ],
-        "grape_ok": true,
-        "country_ok": true,
-        "coord_article": [
-          22.6667,
-          37.8167
-        ],
-        "coord_close": true,
-        "anchor": "own"
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-crete-heraklion",
-      "title": "Greek wine",
-      "article_title": "Greek wine",
-      "qid": "Q1779616",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": true,
-        "country_ok": true,
-        "coord_article": null,
-        "coord_close": null,
-        "anchor": "parent:Greek wine",
-        "parent_title": "Greek wine",
-        "parent_mentions_entity": true,
-        "parent_grapes": [
-          "Vidiano",
-          "Mandilaria"
-        ]
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-szekszard",
-      "title": "Hungarian wine",
-      "article_title": "Hungarian wine",
-      "qid": "Q1054023",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": true,
-        "country_ok": true,
-        "coord_article": [
-          18.7038,
-          46.356
-        ],
-        "coord_close": true,
-        "anchor": "parent:Hungarian wine",
-        "parent_title": "Hungarian wine",
-        "parent_mentions_entity": true,
-        "parent_grapes": [
-          "Kadarka",
-          "Blaufränkisch"
-        ]
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-dingac-postup",
-      "title": "Dingač",
-      "article_title": "Dingač",
-      "qid": "Q1226362",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [
-          "Plavac Mali"
-        ],
-        "grape_ok": true,
-        "country_ok": false,
-        "coord_article": [
-          17.3698,
-          42.9178
-        ],
-        "coord_close": true,
-        "anchor": "own"
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-niagara-on-the-lake",
-      "title": "Niagara-on-the-Lake",
-      "article_title": "Niagara-on-the-Lake",
-      "qid": "Q448372",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": false,
-        "country_ok": false,
-        "coord_article": [
-          -79.0717,
-          43.2553
-        ],
-        "coord_close": true,
-        "anchor": "own",
-        "parent_title": "Canadian wine",
-        "parent_mentions_entity": false,
-        "parent_grapes": [
-          "Pinot Noir"
-        ]
-      },
-      "result": "pending"
-    },
-    {
-      "id": "appellation-naramata-bench",
-      "title": "Naramata Bench",
-      "article_title": "Naramata Bench",
-      "qid": null,
-      "checks": {
-        "article_exists": false,
-        "grape_mentioned": [],
-        "grape_ok": false,
-        "country_ok": false,
-        "coord_article": null,
-        "coord_close": null,
-        "anchor": "own",
-        "parent_title": "Canadian wine",
-        "parent_mentions_entity": false,
-        "parent_grapes": [
-          "Pinot Noir",
-          "Chardonnay"
-        ]
-      },
-      "result": "pending"
-    },
-    {
-      "id": "appellation-yantai",
-      "title": "Shandong",
-      "article_title": "Shandong",
-      "qid": "Q43407",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": true,
-        "country_ok": false,
-        "coord_article": [
-          121.4478,
-          37.4646
-        ],
-        "coord_close": true,
-        "anchor": "parent:Shandong",
-        "parent_title": "Shandong",
-        "parent_mentions_entity": true,
-        "parent_grapes": [
-          "Cabernet Sauvignon",
-          "Chardonnay"
-        ]
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-manas",
-      "title": "Manas County",
-      "article_title": "Manas County",
-      "qid": "Q1023162",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": false,
-        "country_ok": false,
-        "coord_article": [
-          86.2167,
-          44.3
-        ],
-        "coord_close": true,
-        "anchor": "own",
-        "parent_title": "Wine in China",
-        "parent_mentions_entity": false,
-        "parent_grapes": [
-          "Cabernet Sauvignon"
-        ]
-      },
-      "result": "pending"
-    },
-    {
-      "id": "appellation-qingxu",
-      "title": "Wine in China",
-      "article_title": "Wine in China",
-      "qid": "Q832472",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": true,
-        "country_ok": true,
-        "coord_article": [
-          112.3586,
-          37.6072
-        ],
-        "coord_close": true,
-        "anchor": "parent:Wine in China",
-        "parent_title": "Wine in China",
-        "parent_mentions_entity": true,
-        "parent_grapes": [
-          "Cabernet Sauvignon"
-        ]
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-yili",
-      "title": "Ili Valley",
-      "article_title": "Ili River",
-      "qid": "Q192567",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": false,
-        "country_ok": false,
-        "coord_article": [
-          74.1333,
-          45.4
-        ],
-        "coord_close": false,
-        "anchor": "own",
-        "parent_title": "Wine in China",
-        "parent_mentions_entity": false,
-        "parent_grapes": [
-          "Cabernet Sauvignon"
-        ]
-      },
-      "result": "pending"
-    },
-    {
-      "id": "appellation-katsunuma",
-      "title": "Katsunuma",
-      "article_title": "Katsunuma",
-      "qid": "Q6378164",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": false,
-        "country_ok": false,
-        "coord_article": null,
-        "coord_close": null,
-        "anchor": "own",
-        "parent_title": "Koshu (grape)",
-        "parent_mentions_entity": false,
-        "parent_grapes": [
-          "Koshu"
-        ]
-      },
-      "result": "pending"
-    },
-    {
-      "id": "appellation-zahle",
-      "title": "Lebanese wine",
-      "article_title": "Lebanese wine",
-      "qid": "Q778383",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": true,
-        "country_ok": false,
-        "coord_article": [
-          35.9167,
-          33.8333
-        ],
-        "coord_close": true,
-        "anchor": "parent:Lebanese wine",
-        "parent_title": "Lebanese wine",
-        "parent_mentions_entity": true,
-        "parent_grapes": [
-          "Cabernet Sauvignon",
-          "Syrah"
-        ]
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-goriska-brda",
-      "title": "Goriška brda",
-      "article_title": "Gorizia Hills",
-      "qid": "Q1109872",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [
-          "Merlot"
-        ],
-        "grape_ok": true,
-        "country_ok": false,
-        "coord_article": [
-          13.4925,
-          45.9864
-        ],
-        "coord_close": true,
-        "anchor": "own"
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-moscato-dasti",
-      "title": "Moscato d'Asti",
-      "article_title": "Moscato d'Asti",
-      "qid": "Q1198126",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [
-          "Moscato Bianco (Muscat Blanc)"
+          "Frappato",
+          "Nero d'Avola"
         ],
         "grape_ok": true,
         "country_ok": false,
@@ -388,15 +47,16 @@
       "result": "verified"
     },
     {
-      "id": "appellation-cotes-de-provence",
-      "title": "Côtes de Provence",
-      "article_title": "Provence wine",
-      "qid": "Q815934",
+      "id": "appellation-marsala",
+      "title": "Marsala wine",
+      "article_title": "Marsala wine",
+      "qid": "Q842052",
       "checks": {
         "article_exists": true,
         "grape_mentioned": [
-          "Grenache",
-          "Cinsault"
+          "Grillo",
+          "Catarratto",
+          "Inzolia"
         ],
         "grape_ok": true,
         "country_ok": false,
@@ -405,117 +65,6 @@
         "anchor": "own"
       },
       "result": "verified"
-    },
-    {
-      "id": "appellation-douro-superior",
-      "title": "Douro DOC",
-      "article_title": "Douro DOC",
-      "qid": "Q140379672",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [
-          "Touriga Nacional"
-        ],
-        "grape_ok": true,
-        "country_ok": false,
-        "coord_article": [
-          -7.7989,
-          41.1017
-        ],
-        "coord_close": true,
-        "anchor": "own"
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-carneros",
-      "title": "Los Carneros AVA",
-      "article_title": "Los Carneros AVA",
-      "qid": "Q1870486",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [
-          "Pinot Noir",
-          "Chardonnay"
-        ],
-        "grape_ok": true,
-        "country_ok": false,
-        "coord_article": [
-          -122.403,
-          38.2535
-        ],
-        "coord_close": true,
-        "anchor": "own"
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-king-valley",
-      "title": "King Valley",
-      "article_title": "King Valley",
-      "qid": "Q6412131",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [
-          "Sangiovese"
-        ],
-        "grape_ok": true,
-        "country_ok": true,
-        "coord_article": [
-          146.4017,
-          -36.6947
-        ],
-        "coord_close": true,
-        "anchor": "own"
-      },
-      "result": "verified"
-    },
-    {
-      "id": "appellation-nelson",
-      "title": "Nelson, New Zealand",
-      "article_title": "Nelson, New Zealand",
-      "qid": "Q206687",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": false,
-        "country_ok": true,
-        "coord_article": [
-          173.2839,
-          -41.2708
-        ],
-        "coord_close": true,
-        "anchor": "own",
-        "parent_title": "",
-        "parent_mentions_entity": false,
-        "parent_grapes": []
-      },
-      "result": "pending"
-    },
-    {
-      "id": "appellation-aconcagua-costa",
-      "title": "Aconcagua Valley",
-      "article_title": "Aconcagua River",
-      "qid": "Q738745",
-      "checks": {
-        "article_exists": true,
-        "grape_mentioned": [],
-        "grape_ok": false,
-        "country_ok": true,
-        "coord_article": [
-          -71.5083,
-          -32.915
-        ],
-        "coord_close": true,
-        "anchor": "own",
-        "parent_title": "Chilean wine",
-        "parent_mentions_entity": false,
-        "parent_grapes": [
-          "Pinot Noir",
-          "Syrah"
-        ]
-      },
-      "result": "pending"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "method": "Wikipedia full-text anchor check (existence + English name + documented parent tokens). No article prose stored.",
   "checked_at": "2026-12-16",
-  "verified": 24,
-  "total": 24,
+  "verified": 30,
+  "total": 30,
   "records": [
     {
       "id": "cabernet-sauvignon",
@@ -252,6 +252,66 @@
       "title_used": "Carménère",
       "article_title": "Carménère",
       "qid": "Q1043868",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "nero-davola",
+      "title_used": "Nero d'Avola",
+      "article_title": "Nero d'Avola",
+      "qid": "Q1713890",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "grillo",
+      "title_used": "Grillo",
+      "article_title": "Grillo",
+      "qid": "Q1546796",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "catarratto",
+      "title_used": "Catarratto",
+      "article_title": "Catarratto",
+      "qid": "Q469331",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "inzolia",
+      "title_used": "Inzolia",
+      "article_title": "Ansonica",
+      "qid": "Q121381",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "frappato",
+      "title_used": "Frappato",
+      "article_title": "Frappato",
+      "qid": "Q512279",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "perricone",
+      "title_used": "Perricone",
+      "article_title": "Perricone",
+      "qid": "Q469451",
       "english_name_in_body": true,
       "parent_tokens": [],
       "result": "verified",

@@ -88,5 +88,40 @@ class TestFrameworkAlignment(unittest.TestCase):
             self.assertTrue((ROOT / rel).exists(), rel)
 
 
+class TestSicilyDeck(unittest.TestCase):
+    def test_sicily_native_grapes(self):
+        grapes = load_seed("grapes-sicily.json")["varieties"]
+        ids = {g["id"] for g in grapes}
+        self.assertEqual(ids, {"nero-davola", "grillo", "catarratto", "inzolia", "frappato", "perricone"})
+        for g in grapes:
+            self.assertTrue(g.get("flavor"), g["id"])
+            self.assertTrue(g.get("typical_regions"), g["id"])
+
+    def test_sicily_masterclass_on_region(self):
+        import glob as _glob
+
+        sicily = None
+        for p in _glob.glob(str(ROOT / "data" / "seed" / "*.json")):
+            if p.endswith("images.json"):
+                continue
+            for e in json.loads(Path(p).read_text(encoding="utf-8")).get("entities", []):
+                if e["id"] == "region-sicily":
+                    sicily = e
+        self.assertIsNotNone(sicily)
+        mc = sicily["attributes"]["masterclass"]
+        self.assertGreaterEqual(len(mc["stats"]), 5)
+        self.assertGreaterEqual(len(mc["soils"]), 4)
+        for g in sicily["attributes"]["gallery"]:
+            asset = ROOT / "apps" / "site" / "public" / g["src"].lstrip("/")
+            self.assertTrue(asset.exists(), g["src"])
+
+    def test_w6_appellations_exist(self):
+        data = load_seed("appellations-w6.json")
+        ids = {e["id"] for e in data["entities"]}
+        self.assertEqual(ids, {"appellation-sicilia-doc", "appellation-cerasuolo-vittoria", "appellation-marsala"})
+        for e in data["entities"]:
+            self.assertIn("region-sicily", e["parent_ids"])
+
+
 if __name__ == "__main__":
     unittest.main()

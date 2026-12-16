@@ -78,6 +78,13 @@ export interface RegionEntity {
     };
     estates?: Record<string, string | number>;
     sustainable?: { certification?: string; practices?: string[] };
+    masterclass?: {
+      source?: string;
+      stats?: { label: string; value: string; qualifier?: string }[];
+      soils?: { zone: string; text: string }[];
+      history_points?: string[];
+      quality_control?: string;
+    };
     wines?: {
       name_zh: string;
       name_en?: string;
@@ -275,6 +282,7 @@ const REGION_SEED_FILES = [
   'data/seed/appellations-w3.json',
   'data/seed/appellations-w4.json',
   'data/seed/appellations-w5.json',
+  'data/seed/appellations-w6.json',
 ];
 
 export function getRegions(): RegionEntity[] {
@@ -354,9 +362,10 @@ export function getGrapeImages(): GrapeImages {
 export function getGrapes(): GrapeVariety[] {
   const base = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes.json', { varieties: [] }).varieties ?? [];
   const extra = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-new.json', { varieties: [] }).varieties ?? [];
+  const sicily = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-sicily.json', { varieties: [] }).varieties ?? [];
   const deep = readJson<{ deep: Record<string, Partial<GrapeVariety>> }>('data/seed/grapes-deep.json', { deep: {} }).deep ?? {};
   const merged = new Map<string, GrapeVariety>();
-  for (const g of [...base, ...extra]) {
+  for (const g of [...base, ...extra, ...sicily]) {
     merged.set(g.id, { ...g, ...(deep[g.id] ?? {}) });
   }
   return [...merged.values()];

@@ -1,0 +1,372 @@
+{
+  "description": "Wave 6 (Sicily masterclass deck): Sicilia DOC umbrella, Cerasuolo di Vittoria DOCG, Marsala DOC. Deck figures are May/Apr 2019 vintage (Wines of Sicilia DOC) and are labelled as such; current register counts to be re-verified before replacing them.",
+  "entities": [
+    {
+      "entity_type": "appellation",
+      "id": "appellation-sicilia-doc",
+      "name": {
+        "zh": "西西里（Sicilia DOC 伞形法定产区）",
+        "en": "Sicilia DOC",
+        "aliases": [
+          "Wines of Sicilia DOC"
+        ]
+      },
+      "parent_ids": [
+        "region-sicily"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          14.06,
+          37.6
+        ],
+        "centroid_source": "manual-approx (island centroid)",
+        "wiki_title": "Sicilia (wine)",
+        "size_class": "L",
+        "terroir": {
+          "climate": "地中海最大岛屿，山丘60%/山地25%/平原15%，平均海拔约500m，埃特纳约3500m（演示材料）",
+          "soil": "分区差异：东北火成变质岩陡坡；北部第三纪石灰岩与含铁黏土；西部石灰/黏土/红土/沙土混杂；马多尼山区混合黏土弱钙；东南部石灰岩与火成岩（演示材料 slide14，按《西西里葡萄酒的世界》Nesto & Savino）",
+          "terrain": "环岛多山地丘陵，滨海平原环绕",
+          "human": "质量控制由 IR.VO.S. 执行认证/控制/化学分析，国家反欺诈机构 ICQRF 行业互检（演示材料 slide9）"
+        },
+        "grapes": [
+          {
+            "zh": "黑珍珠",
+            "en": "Nero d'Avola"
+          },
+          {
+            "zh": "格里洛",
+            "en": "Grillo"
+          },
+          {
+            "zh": "卡塔拉托",
+            "en": "Catarratto"
+          },
+          {
+            "zh": "弗拉帕托",
+            "en": "Frappato"
+          }
+        ],
+        "classification": {
+          "summary": "Sicilia DOC 为覆盖全岛的伞形法定命名，下辖品种型与子区型酒款（如黑珍珠、格里洛单酿标记，见大师班材料）",
+          "qualifier": "2019 年 5 月口径：400+ 酒庄与 7,563 种植者的装瓶认证量约 8050 万瓶（2018）；数字为演示材料时点值，现行名录待 Consorzio 复核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              15.3036,
+              38.8448
+            ],
+            [
+              14.6815,
+              39.1603
+            ],
+            [
+              13.5425,
+              39.2424
+            ],
+            [
+              12.7494,
+              38.0782
+            ],
+            [
+              11.8393,
+              37.0531
+            ],
+            [
+              11.675,
+              35.9125
+            ],
+            [
+              12.72,
+              35.6441
+            ],
+            [
+              13.9361,
+              36.195
+            ],
+            [
+              14.9078,
+              36.7403
+            ],
+            [
+              15.7902,
+              37.5822
+            ],
+            [
+              16.1531,
+              38.5881
+            ],
+            [
+              15.3036,
+              38.8448
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (island centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "数据来源：用户提供《西西里大师班ppt 北京》（Wines of Sicilia DOC 教育演示，2019 年数据）。有机葡萄园占比：演示材料引 ISMEA–SINAB 2017 称约 37–38% 全国有机葡萄园（口径差异并存，引用须标源与年份）。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-cerasuolo-vittoria",
+      "name": {
+        "zh": "维多利亚樱桃红（Cerasuolo di Vittoria）",
+        "en": "Cerasuolo di Vittoria",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-sicily"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          14.5,
+          36.95
+        ],
+        "centroid_source": "manual-approx (Vittoria)",
+        "wiki_title": "Cerasuolo di Vittoria",
+        "size_class": "M",
+        "terroir": {
+          "climate": "东南部温暖地中海，滨海微气候",
+          "soil": "石灰岩与红土混杂（演示材料东南分区推论）",
+          "terrain": "维多利亚周边丘陵至滨海平原",
+          "human": "Frappato + Nero d'Avola 法定混酿组合（常见记载，比例法规待核）；西西里 DOCG 之一（演示材料称全岛 1 DOCG，2019 口径）"
+        },
+        "grapes": [
+          {
+            "zh": "弗拉帕托",
+            "en": "Frappato"
+          },
+          {
+            "zh": "黑珍珠",
+            "en": "Nero d'Avola"
+          }
+        ],
+        "classification": {
+          "summary": "DOCG（演示材料口径：西西里 1 个 DOCG、23 个 DOC，2019 年时点）",
+          "qualifier": "现行 DIGA/DOCG 名录待官方复核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              15.6595,
+              36.9663
+            ],
+            [
+              15.814,
+              37.3712
+            ],
+            [
+              15.0942,
+              37.5892
+            ],
+            [
+              14.2929,
+              37.5834
+            ],
+            [
+              13.8156,
+              37.3101
+            ],
+            [
+              13.6523,
+              37.0556
+            ],
+            [
+              13.3627,
+              36.7753
+            ],
+            [
+              13.6135,
+              36.447
+            ],
+            [
+              14.3279,
+              36.336
+            ],
+            [
+              14.9119,
+              36.538
+            ],
+            [
+              15.3941,
+              36.6922
+            ],
+            [
+              15.6595,
+              36.9663
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Vittoria)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Cerasuolo di Vittoria | Q1054633 | https://en.wikipedia.org/wiki/Cerasuolo_di_Vittoria",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-marsala",
+      "name": {
+        "zh": "马萨拉",
+        "en": "Marsala",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-sicily"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          12.45,
+          37.8
+        ],
+        "centroid_source": "manual-approx (Marsala)",
+        "wiki_title": "Marsala wine",
+        "size_class": "M",
+        "terroir": {
+          "climate": "西海岸炎热干旱，海风调节",
+          "soil": "石灰与红土混杂（西部土壤分区推论）",
+          "terrain": "滨海平原至内陆低丘",
+          "human": "加强型（fortified）传统产区；18 世纪末英国商人 John Woodhouse 推动出口贸易为常见叙事（演示材料 slide17 历史脉络）"
+        },
+        "grapes": [
+          {
+            "zh": "格里洛",
+            "en": "Grillo"
+          },
+          {
+            "zh": "卡塔拉托",
+            "en": "Catarratto"
+          },
+          {
+            "zh": "尹卓莉亚",
+            "en": "Inzolia"
+          }
+        ],
+        "classification": {
+          "summary": "DOC（加强葡萄酒法定产区，风格分级与陈年法规待官方复核）",
+          "qualifier": "演示材料仅历史提及，酒款分级细节为本站补充常识框架，待核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              13.3167,
+              38.8004
+            ],
+            [
+              12.6753,
+              38.5389
+            ],
+            [
+              12.1431,
+              38.5468
+            ],
+            [
+              11.6937,
+              38.0265
+            ],
+            [
+              11.3154,
+              37.4516
+            ],
+            [
+              11.5967,
+              37.1082
+            ],
+            [
+              12.1022,
+              37.1976
+            ],
+            [
+              12.4497,
+              37.1853
+            ],
+            [
+              12.8889,
+              37.4144
+            ],
+            [
+              13.5067,
+              37.8471
+            ],
+            [
+              13.2412,
+              38.2338
+            ],
+            [
+              13.3167,
+              38.8004
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Marsala)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Marsala wine | Q842052 | https://en.wikipedia.org/wiki/Marsala_wine",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z"
+    }
+  ]
+}

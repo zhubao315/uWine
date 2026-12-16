@@ -1,0 +1,98 @@
+{
+  "1": [
+    {
+      "file": "/assets/sicily-masterclass/slide1-0-image3.jpg",
+      "source_media": "image3.jpeg",
+      "slide": 1,
+      "width": 959,
+      "height": 719
+    },
+    {
+      "file": "/assets/sicily-masterclass/slide1-1-image2.jpg",
+      "source_media": "image2.jpeg",
+      "slide": 1,
+      "width": 378,
+      "height": 118
+    }
+  ],
+  "3": [
+    {
+      "file": "/assets/sicily-masterclass/slide3-0-image7.jpg",
+      "source_media": "image7.jpeg",
+      "slide": 3,
+      "width": 959,
+      "height": 1006
+    },
+    {
+      "file": "/assets/sicily-masterclass/slide3-1-image2.jpg",
+      "source_media": "image2.jpeg",
+      "slide": 3,
+      "width": 378,
+      "height": 118
+    }
+  ],
+  "5": [
+    {
+      "file": "/assets/sicily-masterclass/slide5-0-image9.jpg",
+      "source_media": "image9.jpeg",
+      "slide": 5,
+      "width": 959,
+      "height": 1006
+    },
+    {
+      "file": "/assets/sicily-masterclass/slide5-1-image2.jpg",
+      "source_media": "image2.jpeg",
+      "slide": 5,
+      "width": 378,
+      "height": 118
+    }
+  ],
+  "10": [
+    {
+      "file": "/assets/sicily-masterclass/slide10-0-image14.jpg",
+      "source_media": "image14.jpeg",
+      "slide": 10,
+      "width": 1071,
+      "height": 644
+    },
+    {
+      "file": "/assets/sicily-masterclass/slide10-1-image2.jpg",
+      "source_media": "image2.jpeg",
+      "slide": 10,
+      "width": 378,
+      "height": 118
+    }
+  ],
+  "13": [
+    {
+      "file": "/assets/sicily-masterclass/slide13-0-image17.jpg",
+      "source_media": "image17.jpeg",
+      "slide": 13,
+      "width": 285,
+      "height": 427
+    },
+    {
+      "file": "/assets/sicily-masterclass/slide13-1-image2.jpg",
+      "source_media": "image2.jpeg",
+      "slide": 13,
+      "width": 378,
+      "height": 118
+    }
+  ],
+  "18": [
+    {
+      "file": "/assets/sicily-masterclass/slide18-0-image23.jpg",
+      "source_media": "image23.jpeg",
+      "slide": 18,
+      "width": 1440,
+      "height": 922
+    },
+    {
+      "file": "/assets/sicily-masterclass/slide18-1-image2.jpg",
+      "source_media": "image2.jpeg",
+      "slide": 18,
+      "width": 378,
+      "height": 118
+    }
+  ]
+}

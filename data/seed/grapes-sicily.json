@@ -1,0 +1,638 @@
+{
+  "description": "Sicilian native varieties from the Wines of Sicilia DOC Beijing masterclass deck (user-provided). Deck descriptions paraphrased; origin/history claims kept with deck qualifiers. Status pending until checked against VIVC/ampelographic sources.",
+  "varieties": [
+    {
+      "id": "nero-davola",
+      "zh": "黑珍珠",
+      "en": "Nero d'Avola",
+      "color": "red",
+      "synonyms": [
+        "Nero d'Avola",
+        "Calabrese（旧称）"
+      ],
+      "origin": "西西里（起源未定：Cupani 1696 年文献记载；与 Calabresi di Augusta / Vini di Vittoria 的关联为历史假说，均待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中果、果串中大、蓝黑色果皮带果粉",
+        "climate": "炎热干旱耐热，岛内广泛种植"
+      },
+      "cultivation": "树势旺盛（演示材料表述）；中至晚熟",
+      "flavor": {
+        "aroma": [
+          "红色水果",
+          "樱桃",
+          "草莓",
+          "辛香料"
+        ],
+        "acidity": "中",
+        "tannin": "中至高",
+        "body": "饱满"
+      },
+      "typical_regions": [
+        "region-sicily",
+        "appellation-cerasuolo-vittoria"
+      ],
+      "winemaking": "单酿与混酿皆有；浸皮与橡木陈年为常见路径（演示材料：宝石红、结构与单宁感、酸度平衡柔和）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir",
+        "v05-vintage"
+      ],
+      "wiki_title": "Nero d'Avola",
+      "verification_status": "verified",
+      "tier": 2,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "树势旺盛（演示材料）；VSP 篱架为岛内常见取向（通则）",
+      "diseases": "广泛适应（演示材料：全岛种植且高品质表达）；具体抗性待核",
+      "soil_logic": "东部石灰岩与西部黏土沙土均产（演示材料土壤分区）；无单一标志土",
+      "chemistry": "颜色深、芳香物质丰富；果香/花香/辛香并存（演示材料香气分析页）",
+      "interventions": [
+        "浸皮发酵",
+        "橡木陈年（可选）",
+        "MLF 常见"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 7,
+        "body": 8,
+        "alcohol": 7,
+        "aging": 6
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "红色水果/樱桃/草莓",
+            "compound": "—"
+          },
+          {
+            "name": "花香",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "胡椒等辛香料（成熟度相关）"
+        ],
+        "tertiary": [
+          "果干（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "酸度更高、果香清爽",
+        "warm": "成熟果酱、结构更丰"
+      },
+      "pairing": {
+        "logic": "单宁与果香并重，配红烧与烤肉；演示材料将其定位为西西里本土旗舰红葡萄",
+        "chinese": [
+          "红烧牛肉",
+          "孜然羊肉串"
+        ],
+        "western": [
+          "烤羊腿",
+          "慢炖肉酱面"
+        ],
+        "pitfalls": [
+          "年轻款单宁未整合时配清淡菜显涩"
+        ]
+      },
+      "trivia": [
+        "‘Cale a + Aulisi = Avola 之葡萄’为演示材料引用的词源说法（Cupani 1696），属历史假说非定论。",
+        "‘西西里葡萄之王’为教学修辞，不等于官方分级。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Planeta (Sicilia)",
+          "region_id": "region-sicily"
+        },
+        {
+          "name": "Donnafugata (Sicilia)",
+          "region_id": "region-sicily"
+        }
+      ],
+      "benchmarks_note": "标杆酒庄为西西里知名生产者举例，待逐家复核",
+      "serving_temp": "15–18℃",
+      "verification_evidence": "Wikipedia《Nero d'Avola》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "grillo",
+      "zh": "格里洛",
+      "en": "Grillo",
+      "color": "white",
+      "synonyms": [
+        "Grillo"
+      ],
+      "origin": "西西里（本土品种，起源细节待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中果、皮较薄？（果实细节待 VIVC 描述符复核——演示材料未细述）",
+        "climate": "炎热干燥耐热，西部沿海为传统产区（通则叙事）"
+      },
+      "cultivation": "历史兼酿酒与鲜食双用途记载（待核）；海岛传统含马萨拉加强酒基酒用法（通则叙事）",
+      "flavor": {
+        "aroma": [
+          "草本",
+          "花香",
+          "柑橘"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "中"
+      },
+      "typical_regions": [
+        "region-sicily",
+        "appellation-marsala"
+      ],
+      "winemaking": "干白单酿（演示材料：Sicilia DOC 白葡萄典范，可即饮可陈年）；加强型为另一路径",
+      "related_variables": [
+        "v03-variety",
+        "v05-vintage",
+        "v06-temperature"
+      ],
+      "wiki_title": "Grillo",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "待核",
+      "diseases": "待核",
+      "soil_logic": "西部石灰黏土与红土混杂带为传统产区（演示材料土壤分区推论）",
+      "chemistry": "保留高酸是其干白价值核心（演示材料：好酸度平衡柔和）",
+      "interventions": [
+        "低温不锈钢发酵保香常见取向"
+      ],
+      "sensory": {
+        "acidity": 8,
+        "tannin": 0,
+        "body": 5,
+        "alcohol": 5,
+        "aging": 5
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "草本/花香",
+            "compound": "—"
+          },
+          {
+            "name": "柑橘",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯香"
+        ],
+        "tertiary": [
+          "坚果（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "柑橘草本高酸",
+        "warm": "熟果、酸转柔"
+      },
+      "pairing": {
+        "logic": "高酸解腻配海鲜与炸物，演示材料定位为 Sicilia DOC 白葡萄典范",
+        "chinese": [
+          "清蒸海鲈",
+          "盐酥鸡（融合）",
+          "白灼基围虾"
+        ],
+        "western": [
+          "海鲜意面",
+          "生蚝",
+          "烤鱼"
+        ],
+        "pitfalls": [
+          "与加烈型（Marsala 基酒）混为一谈是常见误解"
+        ]
+      },
+      "trivia": [
+        "演示材料称其为 Sicilia DOC 白葡萄酒的「Icon 典范」——指 DOC 教学定位，非官方分级。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Marco de Bartoli (Marsala/grillo notoriety)",
+          "region_id": "appellation-marsala"
+        }
+      ],
+      "serving_temp": "9–12℃",
+      "verification_evidence": "Wikipedia《Grillo》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "catarratto",
+      "zh": "卡塔拉托",
+      "en": "Catarratto",
+      "color": "white",
+      "synonyms": [
+        "Catarratto",
+        "Catarratto Bianco Comune / Lucido（亚型，待核）"
+      ],
+      "origin": "西西里（本土，起源细节待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "大果、高产潜力（历史产量型叙事）",
+        "climate": "炎热干旱耐热"
+      },
+      "cultivation": "历史上产量大、品质根基在克隆与限产（通则叙事）",
+      "flavor": {
+        "aroma": [
+          "果香（轻）",
+          "花香（轻）"
+        ],
+        "acidity": "中",
+        "tannin": "无",
+        "body": "中"
+      },
+      "typical_regions": [
+        "region-sicily"
+      ],
+      "winemaking": "干白单酿或混酿；演示材料：稻草黄中带金、果香花香、酒精度与结构突出、口感中性偏柔和",
+      "related_variables": [
+        "v03-variety",
+        "v05-vintage"
+      ],
+      "wiki_title": "Catarratto",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "树势旺高产（通则叙事，待核）",
+      "diseases": "待核",
+      "soil_logic": "西部混杂土（石灰/黏土/红土/沙）为传统种植带推论",
+      "chemistry": "演示材料强调较高酒精度与结构、酸度中等偏柔和",
+      "interventions": [
+        "低温发酵保果香"
+      ],
+      "sensory": {
+        "acidity": 5,
+        "tannin": 0,
+        "body": 6,
+        "alcohol": 6,
+        "aging": 3
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "轻微果香/花香",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯"
+        ],
+        "tertiary": [
+          "蜂蜜（过熟款）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "更清爽高酸",
+        "warm": "熟果、酸柔"
+      },
+      "pairing": {
+        "logic": "中性口感适配面广，需菜酸补充时配清蒸海鲜",
+        "chinese": [
+          "清蒸鱼",
+          "白灼虾",
+          "蒜蓉蒸扇贝"
+        ],
+        "western": [
+          "海鲜意面",
+          "烤鱼"
+        ],
+        "pitfalls": [
+          "把它与格里洛混淆：后者酸度与香气复杂度更高（演示材料对比）"
+        ]
+      },
+      "trivia": [
+        "19 世纪卡塔拉托曾为西西里最大种植白葡萄之一（通则叙事，面积数字待 OIV 核）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Duca di Salaparuta (Sicilia)",
+          "region_id": "region-sicily"
+        }
+      ],
+      "serving_temp": "9–12℃",
+      "verification_evidence": "Wikipedia《Catarratto》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "inzolia",
+      "zh": "尹卓莉亚",
+      "en": "Inzolia",
+      "color": "white",
+      "synonyms": [
+        "Inzolia",
+        "Ansonica（托斯卡纳别名，常见记载）"
+      ],
+      "origin": "西西里西部（传统说法，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中果、皮薄？（细节待 VIVC 复核）",
+        "climate": "温暖地中海，沿海与内陆皆产"
+      },
+      "cultivation": "历史兼用（干白/加强基酒/Marsala 等，通则叙事）",
+      "flavor": {
+        "aroma": [
+          "品种自身香气（演示材料：中性偏芳香）"
+        ],
+        "acidity": "中",
+        "tannin": "无",
+        "body": "中"
+      },
+      "typical_regions": [
+        "region-sicily"
+      ],
+      "winemaking": "单酿干白（演示材料：稻草黄带绿调、中性口感、颇为香醇、酒精度适中、酸柔平衡）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Inzolia",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "待核",
+      "diseases": "待核",
+      "soil_logic": "与西部混杂土带对应（演示材料推论）",
+      "chemistry": "演示材料定位：酸度与柔和度平衡",
+      "interventions": [
+        "低温发酵保香"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 0,
+        "body": 5,
+        "alcohol": 5,
+        "aging": 3
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "品种香（中性偏芳香）",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯"
+        ],
+        "tertiary": [
+          "坚果（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "清爽高酸",
+        "warm": "熟果柔和"
+      },
+      "pairing": {
+        "logic": "中性芳香适配海鲜与清淡菜，酸度平衡不抢味",
+        "chinese": [
+          "清蒸鲈鱼",
+          "葱油拌面（融合）"
+        ],
+        "western": [
+          "海鲜意面",
+          "烤鱼"
+        ],
+        "pitfalls": [
+          "与格里洛的‘典范级’定位不可混淆（演示材料两个品种定位不同）"
+        ]
+      },
+      "trivia": [
+        "Ansonica 为其在托斯卡纳的别名（常见记载），同品种跨产区双名案例。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Donnafugata (Sicilia)",
+          "region_id": "region-sicily"
+        }
+      ],
+      "serving_temp": "9–12℃",
+      "verification_evidence": "Wikipedia《Ansonica》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "frappato",
+      "zh": "弗拉帕托",
+      "en": "Frappato",
+      "color": "red",
+      "synonyms": [
+        "Frappato",
+        "Frappato di Vittoria（与 Nero d'Avola 混酿为 Cerasuolo di Vittoria 法定组合）"
+      ],
+      "origin": "西西里东南部维多利亚一带（待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中果、皮薄、早至中熟",
+        "climate": "温暖地中海东南沿海"
+      },
+      "cultivation": "轻盈型红葡萄，产量与采收期决定香气（通则）",
+      "flavor": {
+        "aroma": [
+          "花香",
+          "红果",
+          "酒香"
+        ],
+        "acidity": "高",
+        "tannin": "低至中",
+        "body": "轻至中"
+      },
+      "typical_regions": [
+        "appellation-cerasuolo-vittoria",
+        "region-sicily"
+      ],
+      "winemaking": "单酿轻盈红（演示材料：明亮宝石红、果花香、单宁平衡、清新柔和和谐）",
+      "related_variables": [
+        "v03-variety",
+        "v10-acidity"
+      ],
+      "wiki_title": "Frappato",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "早至中",
+        "ripening": "早熟"
+      },
+      "vigor_pruning": "待核",
+      "diseases": "待核",
+      "soil_logic": "东南石灰岩与红土带（演示材料土壤分区）",
+      "chemistry": "演示材料定位：中酒体、单宁平衡、口感清新柔和",
+      "interventions": [
+        "短浸皮保鲜红果香常见取向"
+      ],
+      "sensory": {
+        "acidity": 8,
+        "tannin": 4,
+        "body": 4,
+        "alcohol": 5,
+        "aging": 4
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "花香",
+            "compound": "—"
+          },
+          {
+            "name": "红果",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯"
+        ],
+        "tertiary": [
+          "果干（少见陈年）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "高酸红果轻盈",
+        "warm": "果香更熟、酸降"
+      },
+      "pairing": {
+        "logic": "轻酒体高酸可跨白肉海鲜到轻红肉，演示定位和谐易饮",
+        "chinese": [
+          "清蒸鲈鱼（轻盈款）",
+          "白灼虾",
+          "香菇滑鸡"
+        ],
+        "western": [
+          "烤三文鱼",
+          "鸭胸",
+          "蘑菇烩饭"
+        ],
+        "pitfalls": [
+          "期待浓郁结构款会选错对象——弗拉帕托的价值在清爽"
+        ]
+      },
+      "trivia": [
+        "Cerasuolo di Vittoria DOCG 法定组合即 Frappato + Nero d'Avola（常见记载，混酿比例法规待核）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "COS (Vittoria)",
+          "region_id": "appellation-cerasuolo-vittoria"
+        }
+      ],
+      "serving_temp": "14–16℃",
+      "verification_evidence": "Wikipedia《Frappato》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "perricone",
+      "zh": "佩里科内",
+      "en": "Perricone",
+      "color": "red",
+      "synonyms": [
+        "Perricone",
+        "Pignatello（旧称）"
+      ],
+      "origin": "西西里西部（待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中果深色（演示材料：或深宝石红）",
+        "climate": "炎热干旱耐热"
+      },
+      "cultivation": "老藤资源品种，当代单酿复兴叙事（待核）",
+      "flavor": {
+        "aroma": [
+          "酒香",
+          "红果"
+        ],
+        "acidity": "中",
+        "tannin": "中至高",
+        "body": "中"
+      },
+      "typical_regions": [
+        "region-sicily"
+      ],
+      "winemaking": "单酿红（演示材料：深宝石红、酒香、中酒体、单宁较高、口感协调易饮）",
+      "related_variables": [
+        "v03-variety",
+        "v05-vintage"
+      ],
+      "wiki_title": "Perricone",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中晚熟"
+      },
+      "vigor_pruning": "待核",
+      "diseases": "待核",
+      "soil_logic": "西部石灰/沙土混杂带（演示材料推论）",
+      "chemistry": "演示材料定位：单宁相对较高、中等酒体",
+      "interventions": [
+        "浸皮发酵",
+        "橡木陈年可选"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 6,
+        "body": 6,
+        "alcohol": 6,
+        "aging": 5
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "红果/酒香",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "香料（橡木）"
+        ],
+        "tertiary": [
+          "果干"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "酸结构更紧",
+        "warm": "果熟、单宁转柔"
+      },
+      "pairing": {
+        "logic": "中单宁配烤肉与炖菜，演示定位‘平易近人’即餐桌亲和力",
+        "chinese": [
+          "红烧牛肉",
+          "孜然羊肉串"
+        ],
+        "western": [
+          "烤羊腿",
+          "慢炖肉酱"
+        ],
+        "pitfalls": [
+          "其知名度远低于黑珍珠，勿以产量论重要性"
+        ]
+      },
+      "trivia": [
+        "Pignatello 为其历史别名（常见记载），与现代‘小黑’类昵称无关，勿混淆。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Donnafugata (Sicilia)",
+          "region_id": "region-sicily"
+        }
+      ],
+      "serving_temp": "15–17℃",
+      "verification_evidence": "Wikipedia《Perricone》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    }
+  ]
+}

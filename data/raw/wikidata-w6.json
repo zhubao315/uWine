@@ -1,0 +1,29 @@
+{
+  "source": "wikipedia/wikidata bulk pageprops",
+  "license": "coordinates CC0 (Wikidata). No article prose stored.",
+  "count": 3,
+  "with_coordinates": 0,
+  "records": [
+    {
+      "title": "Sicilia (wine)",
+      "resolved_title": "Sicilia (wine)",
+      "qid": null,
+      "coordinate": null,
+      "missing": true
+    },
+    {
+      "title": "Cerasuolo di Vittoria",
+      "resolved_title": "Cerasuolo di Vittoria",
+      "qid": "Q1054633",
+      "coordinate": null,
+      "missing": false
+    },
+    {
+      "title": "Marsala wine",
+      "resolved_title": "Marsala wine",
+      "qid": "Q842052",
+      "coordinate": null,
+      "missing": false
+    }
+  ]
+}

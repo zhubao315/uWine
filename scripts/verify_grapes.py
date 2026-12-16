@@ -60,7 +60,7 @@ def fetch(title: str) -> dict:
 def main() -> int:
     files = {}
     all_grapes = []
-    for fname in ("grapes.json", "grapes-new.json"):
+    for fname in ("grapes.json", "grapes-new.json", "grapes-sicily.json"):
         data = json.loads((ROOT / "data" / "seed" / fname).read_text(encoding="utf-8"))
         files[fname] = data
         for g in data["varieties"]:

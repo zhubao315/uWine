@@ -1,30 +1,1859 @@
 {
   "description": "Deep MW-level fields per grape (sidecar merged by getGrapes()). Sensory scores 0-10 are qualitative tendencies calibrated to the 口径表 scales, not lab measurements. Aroma compounds listed only where widely documented. Benchmark producers are textbook-famous names, status pending vs producer/official sources.",
   "deep": {
-    "cabernet-sauvignon": {"tier":1,"climate_pref":"moderate","phenology":{"budbreak":"中晚","veraison":"中晚","ripening":"晚熟"},"vigor_pruning":"树势中，宜 VI竖立篱架/居由式控产；砧木选配影响石灰性土壤适应（通则，待核）","diseases":"怕霜霉白粉，果实紧凑需叶幕通风；晚熟避开秋雨是其优势","soil_logic":"砾石排水保暖利成熟；黏重冷湿土延迟成熟增青椒味","chemistry":"厚皮花色苷与单宁提取潜力高；天然酸度中高，成熟度决定吡嗪消长","interventions":["浸皮发酵","橡木桶陈年（新桶比例为风格选择）","MLF 普遍但非品质必然"],"sensory":{"acidity":6,"tannin":9,"body":8,"alcohol":7,"aging":9},"aroma_compounds":{"primary":[{"name":"黑加仑/青椒","compound":"甲氧基吡嗪 (IPMP)"},{"name":"黑樱桃","compound":"—"}],"secondary":["雪松","烟草（橡木与陈年）"],"tertiary":["皮革","雪松","陈年果干"]},"climate_spectrum":{"cool":"青椒与酸生，单宁更紧","warm":"果香浓郁甜美，青椒消退"},"pairing":{"logic":"高单宁+中高酸需蛋白质与脂肪对冲，解腻并软化单宁","chinese":["东坡肉/红烧肉","孜然羊排","麻婆豆腐（慎辣度，取低辣版）"],"western":["烤羊排","牛排","硬质奶酪"],"pitfalls":["配清蒸鱼等 delicates 酒体会压倒菜","过辣菜肴使单宁更涩"]},"trivia":["与蛇龙珠（Cabernet Gernischt）并非同一品种：中国蛇龙珠与 Carmenère 的基因归属在文献中有争议叙事，引用须标待核，不可与赤霞珠混同。","‘波尔多混酿’中赤霞珠常为骨架而非唯一主角，单酿化是新世界取向。"],"benchmarks":[{"name":"Château Margaux","region_id":"appellation-margaux"},{"name":"Screaming Eagle","region_id":"appellation-oakville"},{"name":"Catena Zapata","region_id":"region-mendoza"}],"serving_temp":"15–18℃（红葡萄酒通用区间，见框架第06章）"},
-    "merlot": {"tier":1,"climate_pref":"moderate","phenology":{"budbreak":"早至中（霜风险）","veraison":"中","ripening":"早熟"},"vigor_pruning":"树势中强，宜居由/篱架；与砧木组合影响早熟性（待核）","diseases":"早发芽怕晚霜；果穗较紧需防灰霉","soil_logic":"黏土保水利其丰满；石灰岩高原增酸度骨架（圣埃美隆叙事）","chemistry":"花色苷中等，单宁较细；高酒精风险出现在过熟年份","interventions":["浸皮发酵","橡木桶","MLF 常见"],"sensory":{"acidity":6,"tannin":6,"body":7,"alcohol":6,"aging":7},"aroma_compounds":{"primary":[{"name":"李子/黑樱桃","compound":"—"}],"secondary":["巧克力（烘焙橡木）"],"tertiary":["果干","皮革（陈年后）"]},"climate_spectrum":{"cool":"红果清爽、单宁收敛","warm":"果酱化、酒精度升"},"pairing":{"logic":"单宁中、果香丰满，适配红烧与烤制肉类；高酸区版本可配油脂菜","chinese":["红烧牛肉","孜然烤羊肉串","鱼香肉丝（低糖版）"],"western":["烤鸭","慢烤羊腿"],"pitfalls":["过热产区高酒精度配清淡菜显笨重"]},"trivia":["Merlot 与 Carmenère 叶片相似、曾长期混淆，果期与叶形是考试辨析点（细节待植物学复核）。","右岸‘梅洛天堂’叙事源于黏土与早熟双重适配，非品种本身决定一切。"],"benchmarks":[{"name":"Château Pétrus","region_id":"appellation-pomerol"},{"name":"Château Figeac","region_id":"appellation-saint-emilion"}],"serving_temp":"15–18℃"},
-    "pinot-noir": {"tier":1,"climate_pref":"cool","phenology":{"budbreak":"早（晚霜敏感）","veraison":"中","ripening":"早至中熟，窗口短"},"vigor_pruning":"树势弱至中，居由单/双臂常见；产量控制与疏果是品质叙事核心（通则）","diseases":"薄皮紧穗易灰霉与白粉；凉爽产区腐烂风险如影随形","soil_logic":"石灰岩坡地排水保酸；肥沃平原易稀释风味","chemistry":"花色苷总量低、单宁细；酸度高且对温度极敏感","interventions":["整串发酵比例为重要风格变量","轻压与短浸皮保细腻","新橡木用量分歧大（可选工艺）"],"sensory":{"acidity":8,"tannin":4,"body":4,"alcohol":5,"aging":7},"aroma_compounds":{"primary":[{"name":"红樱桃/覆盆子","compound":"—"},{"name":"玫瑰","compound":"—"}],"secondary":["橡木香料（桶陈）"],"tertiary":["泥土","蘑菇（陈年顶级园叙事）"]},"climate_spectrum":{"cool":"红果高酸、轻盈透明","warm":"果酱化、结构变重，凉爽产区更能表达细腻（产区共识表述）"},"pairing":{"logic":"酸度高、单宁低，中等酒体可跨白肉海鲜到轻红肉配餐带","chinese":["清蒸鲈鱼（轻盈款）","白灼虾","香菇烧鸡"],"western":["烤三文鱼","鸭胸","蘑菇烩饭"],"pitfalls":["浓重酱汁与重橡木老年份款不搭清淡菜"]},"trivia":["Pinot Blanc 是 Pinot Noir 的白果色变异（果色突变家系），Auxerrois 是独立品种而非混同——考试高频辨析点。","‘勃艮第红=100%黑皮诺’只在部分 AOC 成立，勿推广为所有产区通则。"],"benchmarks":[{"name":"Domaine de la Romanée-Conti","region_id":"appellation-vosne-romanee"},{"name":"Domaine Leroy","region_id":"region-burgundy"}],"serving_temp":"13–16℃（轻盈款略凉饮）"},
-    "syrah": {"tier":1,"climate_pref":"moderate","phenology":{"budbreak":"中","veraison":"中晚","ripening":"晚熟"},"vigor_pruning":"树势中强，篱架为常见；陡坡产区以手作梯田管理（通则）","diseases":"耐干旱较好；潮湿时需防腐烂","soil_logic":"花岗岩陡坡蓄热利成熟；冲积平原果香直率","chemistry":"花色苷深、单宁高；凉爽产区出现 rotundone 胡椒香（北罗讷标志化合物）","interventions":["浸皮发酵","整串比例（老派北罗讷）为可选变量","橡木桶陈年常见"],"sensory":{"acidity":6,"tannin":8,"body":8,"alcohol":7,"aging":8},"aroma_compounds":{"primary":[{"name":"黑莓","compound":"—"},{"name":"黑胡椒","compound":"圆柚酮 Rotundone（北罗讷典型，标志化合物）"}],"secondary":["烟熏","橄榄（橡木/成熟度）"],"tertiary":["皮革","熏肉（长陈风格叙事）"]},"climate_spectrum":{"cool":"胡椒烟熏高酸紧致","warm":"甜果酱、高酒精度、单宁圆润"},"pairing":{"logic":"高单宁+胡椒香配辛香烤肉与油脂，凉爽款可配中餐香料菜","chinese":["孜然羊排","麻辣牛肉干（低辣）","黑胡椒牛柳"],"western":["烤羊腿","野味炖菜"],"pitfalls":["配生鱼片等 delicate 菜必被压倒"]},"trivia":["Syrah 与 Shiraz 是同一品种在澳洲的名称（口径表），不是两款酒。","Petite Sirah 是 Durif，不是‘小号 Syrah’——名称误导高频陷阱。"],"benchmarks":[{"name":"Domaine Jamet (Côte-Rôtie)","region_id":"appellation-cote-rotie"},{"name":"Penfolds Grange","region_id":"region-barossa"}],"serving_temp":"15–18℃"},
-    "grenache": {"tier":2,"climate_pref":"warm","phenology":{"budbreak":"早（霜风险）","veraison":"中","ripening":"晚熟"},"vigor_pruning":"树势强旺易高产，疏果控产是浓缩关键（通则）","diseases":"耐旱；潮湿时易腐烂","soil_logic":"砾石蓄热利成熟；片岩陡坡增酸度（Priorat 叙事）","chemistry":"薄皮、高糖低酸倾向、单宁低至中；过热易高酒精低酸","interventions":["混酿骨架常态","单酿需控产保浓","橡木用量中低常见（可选）"],"sensory":{"acidity":4,"tannin":4,"body":7,"alcohol":7,"aging":5},"aroma_compounds":{"primary":[{"name":"草莓/覆盆子","compound":"—"},{"name":"白胡椒","compound":"—"}],"secondary":["香料（橡木）"],"tertiary":["果干","皮革（老藤陈年）"]},"climate_spectrum":{"cool":"红果高酸显轻盈","warm":"果酱高酒精度、酸低"},"pairing":{"logic":"低酸中单宁配炖煮与香料烤肉；酸度不足时需菜肴带酸平衡","chinese":["红烩牛肉","孜然烤肉（中辣）"],"western":["普罗旺斯炖菜","烤香肠"],"pitfalls":["配高酸凉拌菜会显单薄"]},"trivia":["Garnacha（西班牙）与 Grenache（法国）为同一品种双名。","加州历史上‘Grenache Rosé’名声曾受产量酒拖累（叙事，待核），与品种本身无关。"],"benchmarks":[{"name":"Château Rayas","region_id":"appellation-chateauneuf-du-pape"},{"name":"Clos Erasmus (Priorat)","region_id":"region-priorat"}],"serving_temp":"15–17℃"},
-    "tempranillo": {"tier":2,"climate_pref":"moderate","phenology":{"budbreak":"晚（避晚霜）","veraison":"中","ripening":"中晚熟"},"vigor_pruning":"树势中强，篱架常见；海拔园酸度保持是高原产区叙事（待核数字）","diseases":"耐旱较好；霜霉白粉需常规防治（通则）","soil_logic":"石灰黏土保酸增结构；铁土带增成熟感（里奥哈子区叙事）","chemistry":"厚皮花色苷高、单宁中高；酸度随海拔与采收期变化大","interventions":["橡木桶分级陈年（Crianza/Reserva/Gran Reserva 为法规最低年限口径，待核）","混酿常态（歌海娜/提娜等调配）"],"sensory":{"acidity":6,"tannin":7,"body":7,"alcohol":6,"aging":8},"aroma_compounds":{"primary":[{"name":"红李子/樱桃","compound":"—"}],"secondary":["香草/烟草（橡木）"],"tertiary":["皮革","雪松（长陈年）"]},"climate_spectrum":{"cool":"红果高酸紧致","warm":"果酱化、酸滑落"},"pairing":{"logic":"中高单宁配烤肉与羊肉，酸度配油脂；陈年款配硬质奶酪逻辑成立","chinese":["烤羊腿","红烧牛肉","孜然牛肉串"],"western":["烤羊排","西班牙炖豆"],"pitfalls":["配清蒸海鲜会被单宁压倒"]},"trivia":["Tinta de Toro 是丹魄在托罗的本地克隆称呼，不是另一品种。","‘里奥哈必须橡木陈年’只对部分分级成立，Young/Joven 款并无此要求。"],"benchmarks":[{"name":"Marqués de Riscal","region_id":"appellation-rioja-alta"},{"name":"Vega Sicilia","region_id":"region-ribera-del-duero"}],"serving_temp":"15–18℃"},
-    "sangiovese": {"tier":2,"climate_pref":"warm","phenology":{"budbreak":"中","veraison":"中晚","ripening":"晚熟"},"vigor_pruning":"树势旺盛需疏果；高产园风味稀薄是通则风险","diseases":"薄皮易感病，潮湿年份压力大","soil_logic":"galestro 片岩排水增酸与紧致；黏土园果香更圆润（产区叙事）","chemistry":"薄皮但单宁不低、高酸是其标志；成熟度决定樱桃 vs 果干走向","interventions":["SSangiovese 单酿（布鲁奈罗）长时间橡木陈年为法规路径（年限待核）","基安蒂混酿传统为另一路径"],"sensory":{"acidity":8,"tannin":7,"body":6,"alcohol":6,"aging":7},"aroma_compounds":{"primary":[{"name":"红樱桃","compound":"—"},{"name":"番茄叶（凉爽年）","compound":"—"}],"secondary":["香草（橡木）"],"tertiary":["皮革","干果（长陈）"]},"climate_spectrum":{"cool":"高酸番茄叶、紧致","warm":"熟果甜美、酸滑落"},"pairing":{"logic":"高酸切油脂是其核心价值，意式番茄酱汁同源最稳","chinese":["番茄炖牛肉","红烧茄子（少糖版）","意面肉酱（意式）"],"western":["意面肉酱","烤牛排","番茄烩羊肉"],"pitfalls":["配清淡白灼菜高酸会显尖锐"]},"trivia":["Brunello 就是桑娇维塞在蒙塔奇诺的本地克隆名，不是另一品种。","‘超级托斯卡纳’是营销叙事层级而非官方分级，引用须注明。"],"benchmarks":[{"name":"Biondi-Santi","region_id":"region-tuscany"},{"name":"Fontodi (Chianti Classico)","region_id":"region-tuscany"}],"serving_temp":"15–18℃"},
-    "nebbiolo": {"tier":2,"climate_pref":"cool","phenology":{"budbreak":"晚（避霜优势）","veraison":"晚","ripening":"极晚熟（采收期决定一切）"},"vigor_pruning":"树势弱至中，产量控制与稀植是传统叙事（通则）","diseases":"晚熟是优势也是风险，秋雨腐烂压力大","soil_logic":"钙质黏土（巴罗洛石灰带）与砂土香气分化（Cru 叙事待核）","chemistry":"厚皮高单宁高酸、花色苷低致颜色浅却结构强（反差标志）","interventions":["大橡木桶长陈年传统路径；小桶派为现代可选路径","长浸皮常见取向"],"sensory":{"acidity":9,"tannin":9,"body":6,"alcohol":6,"aging":9},"aroma_compounds":{"primary":[{"name":"玫瑰","compound":"—"},{"name":"樱桃","compound":"—"}],"secondary":["焦油/沥青（陈年后产区叙事）"],"tertiary":["皮革","松露（顶级园陈年叙事）"]},"climate_spectrum":{"cool":"未熟青涩、单宁更硬","warm":"果香更甜、单宁成熟"},"pairing":{"logic":"极高酸单宁必须配脂肪与蛋白质，松露烩饭类是意式经典逻辑","chinese":["红烧牛腩（重油版）","松露焖饭（融合菜）"],"western":["松露烩饭","慢炖牛肉","硬质奶酪"],"pitfalls":["年轻款配清淡菜必涩必酸；需醒酒与陈年"]},"trivia":["颜色浅≠酒体轻：内比奥罗是花色苷低、单宁高的教科书反例。","Spanna 是内比奥罗在北皮埃蒙特的旧称，非另一品种。"],"benchmarks":[{"name":"Giacomo Conterno (Barolo)","region_id":"region-piedmont"},{"name":"Gaja (Barbaresco)","region_id":"region-piedmont"}],"serving_temp":"16–18℃，年轻款需醒酒"},
-    "malbec": {"tier":2,"climate_pref":"moderate","phenology":{"budbreak":"早至中","veraison":"中","ripening":"中熟"},"vigor_pruning":"树势强旺需控产；高海拔园风味集中叙事（待核）","diseases":"耐病性中等；霜冻与冰雹为门多萨主要风险叙事（待核）","soil_logic":"石灰冲积土增骨架；黏土园果香更浓（产区叙事）","chemistry":"深色厚皮花色苷高、单宁中高；高海拔保酸","interventions":["浸皮+橡木陈年常见","单园表达为当代方向"],"sensory":{"acidity":6,"tannin":7,"body":7,"alcohol":6,"aging":7},"aroma_compounds":{"primary":[{"name":"李子/黑莓","compound":"—"},{"name":"紫罗兰","compound":"—"}],"secondary":["可可/巧克力（橡木）"],"tertiary":["果干","烟草（长陈）"]},"climate_spectrum":{"cool":"草本高酸紧致","warm":"果酱高酒精度"},"pairing":{"logic":"中高单宁配烤肉，阿根廷本土烤肉（asado）文化同源","chinese":["孜然烤羊肉","红烧牛肉","炭烤牛排"],"western":["炭烤牛排","烤羊排"],"pitfalls":["过熟年份高酒精配清淡菜失衡"]},"trivia":["卡奥尔（Cahors）的马尔贝克传统上更深邃高单宁，与门多萨圆润取向形成对照叙事。","Auxerrois/Côt 均为马尔贝克的历史同义名。"],"benchmarks":[{"name":"Catena Zapata","region_id":"region-mendoza"},{"name":"Achaval-Ferrer","region_id":"region-mendoza"}],"serving_temp":"15–18℃"},
-    "cabernet-franc": {"tier":2,"climate_pref":"cool","phenology":{"budbreak":"早","veraison":"中","ripening":"早熟（混酿稳定器）"},"vigor_pruning":"树势中，篱架常见","diseases":"较耐寒；潮湿时需防腐","soil_logic":"石灰与砾石分带，凉爽产区酸度骨架好","chemistry":"中皮单宁中、酸高；青椒香源于未熟吡嗪（成熟度变量）","interventions":["混酿配角或单酿（卢瓦尔）","橡木用量中低常见"],"sensory":{"acidity":7,"tannin":5,"body":5,"alcohol":5,"aging":6},"aroma_compounds":{"primary":[{"name":"红醋栗","compound":"甲氧基吡嗪（未熟青椒向）"},{"name":"紫罗兰","compound":"—"}],"secondary":["香料（橡木）"],"tertiary":["果干（陈年后）"]},"climate_spectrum":{"cool":"青椒高酸","warm":"甜果香、青椒消退"},"pairing":{"logic":"中单宁高酸可跨海鲜到轻红肉，凉爽款配白肉为妙","chinese":["白灼虾（凉爽款）","香菇鸡汤","青椒牛柳（中辣）"],"western":["烤三文鱼","鸭胸"],"pitfalls":["未熟年份青椒味配清淡菜违和"]},"trivia":["蛇龙珠（Cabernet Gernischt）常被误认与品丽珠/佳美娜混同；其基因归属在文献中有争议叙事（与 Carmenère 关联说法待 DNA 权威定论），引用须标待核。","赤霞珠的亲本之一即品丽珠（DNA 证实）。"],"benchmarks":[{"name":"Château Cheval Blanc","region_id":"region-bordeaux"},{"name":"Domaine Bernard Baudry (Chinon)","region_id":"region-loire"}],"serving_temp":"14–17℃"},
-
-    "chardonnay": {"tier":1,"climate_pref":"cool","phenology":{"budbreak":"早（晚霜敏感）","veraison":"早至中","ripening":"早至中熟"},"vigor_pruning":"树势中强适应性极强；不同克隆用途分化（起泡/静酒，待核）","diseases":"薄皮紧穗易灰霉，潮湿产区需叶幕通风","soil_logic":"石灰岩保酸增矿物感叙事（勃艮第）；黏土园更丰满","chemistry":"酸度随采收成熟度变化剧烈；中性果味使工艺（橡木/MLF/酒泥）决定风格走向高达七成（教学通则）","interventions":["橡木桶发酵+MLF+酒泥为勃艮第式路径（可选）","不锈钢低温保果香为另一路径（可选）","起泡基酒需高酸早采"],"sensory":{"acidity":8,"tannin":0,"body":6,"alcohol":6,"aging":6},"aroma_compounds":{"primary":[{"name":"柑橘/梨","compound":"—"}],"secondary":["烤面包/坚果（酒泥自溶）","香草（橡木）"],"tertiary":["蜂蜜","坚果（陈年勃艮第白叙事）"]},"climate_spectrum":{"cool":"青柠高酸轻盈","warm":"热带果高酒精度、酸平"},"pairing":{"logic":"高酸款解腻配海鲜，橡木款配奶油酱与菌菇","chinese":["清蒸石斑（轻盈款）","奶油蘑菇汤","白灼基围虾"],"western":["生蚝","奶油蘑菇烩饭","龙虾"],"pitfalls":["重橡木款配生鱼片会压倒鲜味"]},"trivia":["全球最成功白葡萄并不等于‘最好白’——风格由气候与工艺决定，考试须分产区言。","Chablis 与 Côte d’Or 霞多丽同品种，风格差异来自石灰土与采收而非品种不同。"],"benchmarks":[{"name":"Domaine Leflaive","region_id":"region-burgundy"},{"name":"Kistler (Sonoma/Russian River)","region_id":"region-sonoma"}],"serving_temp":"10–13℃（勃艮第式可稍高）"},
-    "sauvignon-blanc": {"tier":1,"climate_pref":"cool","phenology":{"budbreak":"中晚","veraison":"中","ripening":"早熟，窗口短"},"vigor_pruning":"树势旺盛需控产疏叶；香气靠产量与采收期管理（通则）","diseases":"抗病相对较好；过熟易失香","soil_logic":"燧石/石灰保酸增矿物感（桑塞尔/普伊-富美叙事）；砾石园果香张扬（马尔堡叙事）","chemistry":"高酸、高硫醇类（挥发性硫醇）贡献百香果/葡萄柚香；甲氧基吡嗪出青草向","interventions":["不锈钢低温发酵主流取向","橡木桶为少数产区可选路径","是否 MLF 否（保脆随机选）"],"sensory":{"acidity":9,"tannin":0,"body":4,"alcohol":5,"aging":3},"aroma_compounds":{"primary":[{"name":"百香果/葡萄柚","compound":"挥发性硫醇 Thiols（如 3MH）"},{"name":"青草/青椒","compound":"甲氧基吡嗪 IBMP"}],"secondary":["接骨木花（发酵）"],"tertiary":["蜂蜜（过熟/陈年后少见，因其不耐陈）"]},"climate_spectrum":{"cool":"青草柑橘高酸","warm":"热带果香、酸下降"},"pairing":{"logic":"极高酸+草本香是海鲜与山羊奶酪的经典对位；香草越重越需酸解腻","chinese":["清蒸鲈鱼","山羊奶酪沙拉（融合）","凉拌海蜇"],"western":["生蚝","山羊奶酪","寿司（谨慎配重酱油）"],"pitfalls":["配陈年红肉毫无关系；过凉饮掩盖香气"]},"trivia":["新西兰马尔堡的爆发香气部分来自硫醇释放机制研究（区域叙事，细节待核）。","波尔多干白常与赛美蓉混酿以补质地，单酿化是卢瓦尔/新世界取向。"],"benchmarks":[{"name":"Didier Dagueneau (Pouilly-Fumé)","region_id":"region-loire"},{"name":"Cloudy Bay (Marlborough)","region_id":"region-marlborough"}],"serving_temp":"8–11℃"},
-    "riesling": {"tier":1,"climate_pref":"cool","phenology":{"budbreak":"晚（避晚霜优势）","veraison":"晚","ripening":"极晚熟（长生长季是灵魂）"},"vigor_pruning":"树势弱至中，陡坡梯田徒手管理为传统叙事","diseases":"厚皮相对耐腐；晚熟避秋雨，贵腐/冰酒靠特定窗口","soil_logic":"蓝片岩蓄热反光增成熟（摩泽尔叙事）；石灰岩增酸骨架（阿尔萨斯叙事）","chemistry":"高酸、萜烯香、低酒精潜力；TDN 随陈年出现汽油味（标志化合物，凉爽产区更出）","interventions":["低温不锈钢发酵保香主流","残糖控制（采收+发酵中止时机）为风格分歧点","贵腐/冰酒为浓缩路径（见工艺域）"],"sensory":{"acidity":10,"tannin":0,"body":4,"alcohol":4,"aging":9},"aroma_compounds":{"primary":[{"name":"青柠/青苹果","compound":"萜烯类（里那醇等）"},{"name":"白花","compound":"—"}],"secondary":["发酵酯香","蜂蜜（甜型）"],"tertiary":["TDN 汽油味（陈年雷司令标志化合物）","矿物质感"]},"climate_spectrum":{"cool":"青柠高酸轻盈、能陈年","warm":"果香更甜、酸柔和（阿尔萨斯/澳洲干型）"},"pairing":{"logic":"高酸低酒是其万能牌：解腻、平衡辛辣与甜度，甜型配咸鲜是经典逻辑","chinese":["麻婆豆腐（干型解辣）","水煮鱼（半干）","糖醋鱼（甜型对冲）"],"western":["生蚝","猪肘配酸菜","泰式咖喱（甜型）"],"pitfalls":["重橡木餐酒完全错位——雷司令基本不用新橡木"]},"trivia":["‘雷司令只能做甜型’是误解：德国现代干型（trocken）与阿尔萨斯干型均为大宗叙事（待核比例）。","TDN（1,1,6-三甲基-1,2-二氢萘）是陈年雷司令汽油味的主因化合物，高温贮存会加速其生成（贮存变量教学点）。"],"benchmarks":[{"name":"Dr. Loosen (Mosel)","region_id":"region-mosel"},{"name":"Trimbach (Alsace)","region_id":"region-alsace"}],"serving_temp":"8–11℃（甜型可更凉）"},
-    "chenin-blanc": {"tier":2,"climate_pref":"moderate","phenology":{"budbreak":"中","veraison":"中","ripening":"晚熟，可分段采收"},"vigor_pruning":"树势旺盛，产量历史大；品质靠疏果与分段采收（通则）","diseases":"易受贵腐与未熟双重影响，年份分化极大","soil_logic":"凝灰岩石灰保酸；砂土园果香直率（安茹叙事）","chemistry":"高酸+可贵腐集糖，中残糖潜力极高；风格光谱最宽白葡萄之一","interventions":["干白/甜白/起泡三路分流","贵腐分段采收（Bonnezeaux 村级甜型，待核）","橡木桶为部分精品园选择"],"sensory":{"acidity":9,"tannin":0,"body":5,"alcohol":5,"aging":8},"aroma_compounds":{"primary":[{"name":"梨/苹果","compound":"—"},{"name":"白花","compound":"—"}],"secondary":["蜂蜜（甜型发酵）"],"tertiary":["蜂蜡","坚果（陈年甜型）"]},"climate_spectrum":{"cool":"干型高酸青果","warm":"甜熟果香、酸转柔"},"pairing":{"logic":"高酸+残糖可调范围大：干型配海鲜，甜型配咸鲜与奶酪","chinese":["糖醋鲤鱼（甜型）","清蒸鲈鱼（干型）","山羊奶酪（融合）"],"western":["山羊奶酪","鹅肝（甜型经典）","奶油海鲜"],"pitfalls":["把安茹干型误当甜型配餐会全错位"]},"trivia":["南非 Steen 即白诗南（历史同义名），不是另一品种。","同一园内可分段采出干型与甜型的年份（bonnezeaux 小 sized 村）是教学常例细节（待核分级）。"],"benchmarks":[{"name":"Domaine Huet (Vouvray)","region_id":"region-loire"},{"name":"Domaine des Baumard (Savennières)","region_id":"region-loire"}],"serving_temp":"9–12℃"},
-    "pinot-gris": {"tier":2,"climate_pref":"cool","phenology":{"budbreak":"早（霜风险）","veraison":"早至中","ripening":"中熟"},"vigor_pruning":"树势中，紧密果穗需叶幕管理防腐","diseases":"果穗紧实易灰霉，潮湿产区压力大","soil_logic":"石灰岩坡地增骨架（阿尔萨斯叙事）；火山土增质地（南蒂罗尔叙事）","chemistry":"灰粉红皮带花色苷，浸皮可增色增质（可选）；酸度中、易熟透","interventions":["低温发酵保香（意大利灰皮诺取向）","短浸皮/橡木增质地（阿尔萨斯取向）— 两路皆可选"],"sensory":{"acidity":6,"tannin":0,"body":6,"alcohol":6,"aging":4},"aroma_compounds":{"primary":[{"name":"梨/柑橘皮","compound":"—"}],"secondary":["杏仁（橡木，阿尔萨斯款）"],"tertiary":["蜂蜜（陈年款）"]},"climate_spectrum":{"cool":"柑橘白花清爽","warm":"热带果、酒体厚重"},"pairing":{"logic":"中酸中体适配海鲜与白肉，温暖产区款配油脂菜","chinese":["清蒸多宝鱼","白灼虾","奶油蘑菇汤"],"western":["海鲜意面","烤鸡"],"pitfalls":["把意大利量产灰皮诺与阿尔萨斯顶级款混为一谈是常见误判"]},"trivia":["Pinot Grigio（意大利）与 Pinot Gris（法国）同品种，风格差异来自产区产量与工艺而非品种不同。","Pinot Blanc（白皮诺）是白果色变异近亲，与灰皮诺果色分明可辨（叶片/果色鉴定点，待核细节）。"],"benchmarks":[{"name":"Trimbach (Alsace)","region_id":"region-alsace"},{"name":"Alois Lageder (Alto Adige)","region_id":"region-trentino"}],"serving_temp":"9–12℃"},
-    "gewurztraminer": {"tier":2,"climate_pref":"cool","phenology":{"budbreak":"早","veraison":"中","ripening":"晚熟（芳香峰值晚）"},"vigor_pruning":"树势中弱，产量低利于香气浓缩（通则叙事）","diseases":"果皮薄易腐烂，采收窗口需精准","soil_logic":"砂岩/石灰坡地保酸；肥沃土稀释香气","chemistry":"萜烯类芳香极强（里那醇、香叶醇等贡献荔枝玫瑰香）；酸低是其标志性弱点","interventions":["低温发酵保香主流","迟采甜型为可选浓缩路径","橡木桶罕见（保香优先）"],"sensory":{"acidity":4,"tannin":0,"body":6,"alcohol":6,"aging":4},"aroma_compounds":{"primary":[{"name":"荔枝","compound":"萜烯类（里那醇/香叶醇）"},{"name":"玫瑰","compound":"萜烯类"}],"secondary":["发酵酯（热带果）"],"tertiary":["蜂蜜（迟采陈年后）"]},"climate_spectrum":{"cool":"荔枝玫瑰高香低酸","warm":"果干化、酸更低、酒体更厚"},"pairing":{"logic":"低酸+浓香+（甜型残糖）专治辛辣油腻与香料菜","chinese":["麻辣火锅（甜型解辣）","孜然羊肉串","芒果糯米饭（甜型配甜点）"],"western":["芒斯特奶酪（阿尔萨斯经典）","印度咖喱","鹅肝"],"pitfalls":["配清淡生鱼片会被香气压倒"]},"trivia":["香气最浓≠品质最高：过熟果干化与低酸失衡是其主要失败模式。","与蜜思佳（Muscat）同属高萜烯白葡萄家族，但品种不同。"],"benchmarks":[{"name":"Zind-Humbrecht (Alsace)","region_id":"region-alsace"},{"name":"Trimbach (Alsace)","region_id":"region-alsace"}],"serving_temp":"8–11℃"},
-    "viognier": {"tier":2,"climate_pref":"warm","phenology":{"budbreak":"早","veraison":"早至中","ripening":"早熟但采收窗口窄"},"vigor_pruning":"树势弱、产量低有传统叙事（克隆与现代数据待核）","diseases":"易氧化、果皮较薄需精细采收","soil_logic":"花岗岩陡坡蓄热利成熟（孔得里约叙事）","chemistry":"低酸、高芳香（萜类与降异戊二烯类贡献杏桃花香）；氧化敏感","interventions":["低温发酵+保护性处理防氧化","橡木桶与酒泥增质地为常见选择（可选）","与玛珊/胡珊混酿为南罗讷白传统路径"],"sensory":{"acidity":4,"tannin":0,"body":7,"alcohol":7,"aging":4},"aroma_compounds":{"primary":[{"name":"杏桃","compound":"—"},{"name":"紫罗兰/橙花","compound":"—"}],"secondary":["烘焙（橡木）"],"tertiary":["坚果（氧化陈年后）"]},"climate_spectrum":{"cool":"花香年轻、酸稍高","warm":"果干厚重、酸低酒高"},"pairing":{"logic":"浓香厚体配白肉与辛香海鲜；低酸需菜肴带鲜或甜对冲","chinese":["白灼虾配浓香白（谨慎）","咖喱鸡（融合）","芒果布丁（甜点时段）"],"western":["龙虾浓汤","烤鸡配杏果酱"],"pitfalls":["配 delicate 生鱼片会被香气吞没"]},"trivia":["孔得里约全村白葡萄酒法定即维欧尼单酿（AOC 规则，待核）；罗蒂丘红允许少量维欧尼混酿是另一条著名规则（比例待核）。"],"benchmarks":[{"name":"Pierre Gaillard (Condrieu)","region_id":"region-rhone"},{"name":"Yves Cuilleron (Condrieu)","region_id":"region-rhone"}],"serving_temp":"10–13℃"},
-    "semillon": {"tier":2,"climate_pref":"moderate","phenology":{"budbreak":"中","veraison":"中","ripening":"中熟，易贵腐"},"vigor_pruning":"树势旺盛，贵腐产区靠分段采收提质（通则）","diseases":"薄皮易感贵腐（ wanted ）也易感普通腐烂，分选是关键","soil_logic":"石灰黏土保酸；砾石园干白更清爽（波尔多叙事）","chemistry":"中酸、易氧化（需抗氧化保护）；贵腐后糖酸浓缩兼备","interventions":["干白混酿（长相思）或单酿（亨特谷老藤）","贵腐甜白分段采收","橡木桶可选（红/白皆有）"],"sensory":{"acidity":6,"tannin":0,"body":6,"alcohol":6,"aging":7},"aroma_compounds":{"primary":[{"name":"柠檬皮","compound":"—"},{"name":"青苹果","compound":"—"}],"secondary":["蜂蜡（陈年）"],"tertiary":["蜂蜜","坚果（贵腐陈年）"]},"climate_spectrum":{"cool":"青柠紧致干白","warm":"贵腐甜熟、酒体厚"},"pairing":{"logic":"干型配海鲜酸度，贵腐甜型配咸鲜与奶酪是经典对冲","chinese":["糖醋鱼（贵腐甜型）","蓝纹奶酪（融合菜）","清蒸海鱼（干型）"],"western":["鹅肝（贵腐经典）","蓝纹奶酪","生蚝（干型）"],"pitfalls":["亨特谷年轻赛美蓉与波尔多甜型完全两路，勿混淆"]},"trivia":["Sémillon 与 Sémillon de Touraine（Menu Pineau）是不同品种，名字相近是考试陷阱。","它能做‘世界最伟大甜白’，靠的不是品种本身而是索甸的雾-晴交替窗口（风土变量）。"],"benchmarks":[{"name":"Château Guiraud (Sauternes)","region_id":"region-sauternes"},{"name":"Tyrrell's (Hunter Valley)","region_id":"region-hunter-valley"}],"serving_temp":"干型 9–11℃；贵腐甜型 10–12℃"},
-    "albarino": {"tier":3,"climate_pref":"cool","phenology":{"budbreak":"早至中","veraison":"中","ripening":"中熟，厚皮耐湿是优势"},"vigor_pruning":"树势中，棚架（pergola）在多雨产区为传统（通风防病）","diseases":"厚皮抗腐相对较好，仍需防霜霉（通则）","soil_logic":"花岗岩砂土酸性土配高酸（下海湾叙事）","chemistry":"高酸+萜烯共贡献柑橘白花香；酸保持是冷凉产区优势","interventions":["低温不锈钢发酵保香主流","酒泥短陈为可选增质地"],"sensory":{"acidity":9,"tannin":0,"body":5,"alcohol":5,"aging":3},"aroma_compounds":{"primary":[{"name":"白桃","compound":"—"},{"name":"柑橘/白花","compound":"萜烯类"}],"secondary":["海盐感（产区叙事，非化学盐）"],"tertiary":["蜂蜜（少见，因通常年轻饮）"]},"climate_spectrum":{"cool":"青柠白花高酸","warm":"熟果、酸降、香气转甜"},"pairing":{"logic":"高酸解腻配海鲜与油炸是其家乡逻辑（加利西亚海鲜饭文化）","chinese":["清蒸鲈鱼","蒜蓉粉丝蒸扇贝","白灼虾"],"western":["加利西亚海鲜饭","生蚝","章鱼配土豆"],"pitfalls":["配红烧重油菜会被高酸冲散"]},"trivia":["Alvarinho（葡萄牙）与 Albariño（西班牙）是否同一品种：基因研究支持同源观点（待权威定论引用），本站按‘主流观点同源、标待核’处理。"],"benchmarks":[{"name":"Pazo de Señorans (Rías Baixas)","region_id":"region-rias-baixas"},{"name":"Anselmo Mendes (Monção)","region_id":"region-vinho-verde"}],"serving_temp":"8–11℃"},
-    "gruner-veltliner": {"tier":2,"climate_pref":"cool","phenology":{"budbreak":"晚","veraison":"中晚","ripening":"晚熟"},"vigor_pruning":"树势强旺产量高，疏果控产是品质分级叙事核心（通则）","diseases":"抗性中等；晚熟避秋雨是优势","soil_logic":"黄土深厚土园丰满型 vs 石坡地清瘦型（瓦豪叙事待核）","chemistry":"高酸、胡椒香来自倍半萜类特征（研究线索，待核化合物名）","interventions":["不锈钢低温保香为常见取向","大橡木桶传统为可选","与雷司令的风格对位在产区内并存"],"sensory":{"acidity":9,"tannin":0,"body":6,"alcohol":6,"aging":6},"aroma_compounds":{"primary":[{"name":"白胡椒","compound":"倍半萜类特征香（研究线索，待核）"},{"name":"青苹果/柑橘","compound":"—"}],"secondary":["发酵酯香"],"tertiary":["坚果（陈年后）"]},"climate_spectrum":{"cool":"青苹果白胡椒轻盈","warm":"熟果饱满、胡椒减弱"},"pairing":{"logic":"高酸+胡椒香配维也纳炸肉排是家乡经典；亦可配亚洲香料菜","chinese":["孜然羊肉串","麻辣香锅（干型解辣配胡椒）"],"western":["维也纳炸肉排","生蚝","芦笋"],"pitfalls":["与雷司令混淆：后者果香更甜美而酸更高"]},"trivia":["奥地利种植面积最大白葡萄品种（通则叙事，面积数字待 OIV 核）。","Grüner Silvaner 是另一独立品种，与绿维特同名前缀是初学者陷阱。"],"benchmarks":[{"name":"FX Pichler (Wachau)","region_id":"region-wachau"},{"name":"Schloss Gobelsburg (Kamptal)","region_id":"region-kamptal"}],"serving_temp":"9–12℃"},
-    "assyrtiko": {"tier":3,"climate_pref":"warm","phenology":{"budbreak":"中","veraison":"中","ripening":"中晚熟，高酸保持"},"vigor_pruning":"篮状整枝（kouloura）抵御强风是标志性栽培适应（通则）","diseases":"干旱耐受好；火山土水分少需抗旱砧木（叙事待核）","soil_logic":"火山灰浮石保水差但矿质突出，与高酸共同造就咸鲜感叙事","chemistry":"天然高酸低 pH（火山土+夜凉），酒精度可控（标签数值因年份而异）","interventions":["不锈钢冷发酵保酸保香主流","少橡木或无橡木为常见取向"],"sensory":{"acidity":10,"tannin":0,"body":4,"alcohol":5,"aging":4},"aroma_compounds":{"primary":[{"name":"柑橘","compound":"—"},{"name":"海盐/矿物","compound":"风土感知描述，非化学盐分测定"}],"secondary":["白花（发酵）"],"tertiary":["坚果（橡木陈年款少见）"]},"climate_spectrum":{"cool":"青柠极高酸瘦削","warm":"成熟果香、酸仍高（火山岛特例）"},"pairing":{"logic":"极高酸天然配海鲜与油炸，是爱琴海餐桌逻辑","chinese":["清蒸海鲈","盐酥鸡（融合）","酸辣海鲜汤"],"western":["希腊沙拉","烤章鱼","生蚝"],"pitfalls":["配浓郁红肉/重酱菜完全错位"]},"trivia":["‘火山矿物感’是感知综合描述（酸度+质地+还原感），不是字面石头味（口径表矿物感译法）。","老藤篮型园树龄可达百年量级叙事，须逐园核验不作全岛通则。"],"benchmarks":[{"name":"Domaine Sigalas (Santorini)","region_id":"region-santorini"},{"name":"Gaia Wines (Santorini)","region_id":"region-santorini"}],"serving_temp":"8–11℃"},
-    "nerello-mascalese": {"tier":3,"climate_pref":"moderate","phenology":{"budbreak":"中","veraison":"中晚","ripening":"晚熟"},"vigor_pruning":"树势中，海拔园产量低叙事（待核）","diseases":"耐干旱较好；需防晚霜与秋雨","soil_logic":"火山灰土海拔分带决定酸度与香气（埃特纳叙事）","chemistry":"高酸、单宁细致但不低；颜色中等却结构不弱","interventions":["长浸皮+大桶陈年为传统取向","整串比例有产区差异（可选）"],"sensory":{"acidity":8,"tannin":6,"body":5,"alcohol":6,"aging":7},"aroma_compounds":{"primary":[{"name":"红樱桃/草莓","compound":"—"},{"name":"火山灰矿物感","compound":"感知描述（酸度+质地）"}],"secondary":["香料（橡木）"],"tertiary":["泥土","干果（长陈）"]},"climate_spectrum":{"cool":"高酸红果轻盈","warm":"甜果香、单宁转熟"},"pairing":{"logic":"高酸中单宁对位番茄酱汁与烤肉，火山红配意式餐是本源逻辑","chinese":["番茄牛腩","新疆烤羊肉串","香菇红烧肉"],"western":["意面肉酱","西西里卡波纳拉（融合）","烤羊腿"],"pitfalls":["年轻款单宁未整合时配清淡菜显涩"]},"trivia":["Nerello Cappuccio 是埃特纳的另一本土红品种（巾帽内雷洛），常与马斯卡莱塞混酿，勿混为一谈。","‘火山红=自动高级’是营销简化：海拔与园块差异远大于单一标签。"],"benchmarks":[{"name":"Passopisciaro (Etna)","region_id":"appellation-etna"},{"name":"Terra Costantino (Etna)","region_id":"appellation-etna"}],"serving_temp":"14–17℃"},
-    "mencia": {"tier":3,"climate_pref":"cool","phenology":{"budbreak":"中","veraison":"中","ripening":"中熟，避秋雨靠海拔"},"vigor_pruning":"老藤干作园为复兴叙事核心（待核产量数据）","diseases":"凉爽多雨产区需叶幕防腐（通则）","soil_logic":"片岩砾石排水佳增酸；河谷底土更丰满（比耶尔索叙事）","chemistry":"中酸中单宁、芳香细腻；过熟失酸是主要风险","interventions":["整串发酵比例为风格分歧点（可选）","橡木桶陈年长短为村庄表达变量"],"sensory":{"acidity":7,"tannin":5,"body":5,"alcohol":6,"aging":6},"aroma_compounds":{"primary":[{"name":"紫罗兰","compound":"—"},{"name":"红果","compound":"—"}],"secondary":["香料（橡木）"],"tertiary":["泥土（陈年后）"]},"climate_spectrum":{"cool":"花香高酸轻盈","warm":"果香浓、酸降"},"pairing":{"logic":"中单宁高酸配烤肉与菌菇，轻盈款可配中餐清炒","chinese":["香菇炒牛肉","孜然烤羊排","红烧茄子"],"western":["烤羊排","蘑菇烩饭"],"pitfalls":["与神索（Cinsault）混淆：后者产地香气谱不同（加州旧藤叙事待核）"]},"trivia":["Jaen（葡萄牙杜奥产区名）与 Mencía 是否同一品种存在文献讨论（DNA 证据指向同源一方观点，待权威定论引用）。","比耶尔索‘新波尔多’式营销叙事须与具体村庄园区分开看。"],"benchmarks":[{"name":"Descendientes de J. Palacios (Bierzo)","region_id":"appellation-bierzo"},{"name":"Losada Vinos de Finca (Bierzo)","region_id":"appellation-bierzo"}],"serving_temp":"14–16℃"},
-    "carmenere": {"tier":2,"climate_pref":"warm","phenology":{"budbreak":"早（霜风险）","veraison":"晚","ripening":"晚熟（成熟度是灵魂变量）"},"vigor_pruning":"树势旺盛结实率低，每穗双花序是其产量特性（通则待核）","diseases":"早发芽怕晚霜；未成熟采收青椒味重","soil_logic":"温暖河谷显熟果，深色土更浓（麦波叙事）","chemistry":"甲氧基吡嗪在未熟时突出青椒香，成熟后转甜果；单宁中高","interventions":["延迟采收保熟（与青椒味的权衡）","橡木陈年整合单宁常见"],"sensory":{"acidity":6,"tannin":7,"body":7,"alcohol":7,"aging":7},"aroma_compounds":{"primary":[{"name":"黑樱桃/李子","compound":"—"},{"name":"青椒（未熟）","compound":"甲氧基吡嗪类"}],"secondary":["香料/巧克力（橡木）"],"tertiary":["烟草（陈年后）"]},"climate_spectrum":{"cool":"青椒高酸紧致","warm":"甜果香料、青椒消退"},"pairing":{"logic":"成熟款中高单宁配烤肉，青椒香需菜肴带辛香呼应","chinese":["青椒炒牛肉（呼应）","孜然烤羊肉","红烧牛腩"],"western":["烤羊排","牛排配青椒酱"],"pitfalls":["未熟年份配清淡菜必显青涩；与梅洛盲品混淆是经典考题"]},"trivia":["智利‘消失的梅洛’实为佳美娜的重新鉴定事件（1990 年代 DNA 鉴定叙事，细节待权威复核）。","蛇龙珠与佳美娜/品丽珠的基因渊源在中文文献中多有争议说法，本站标待核，不作定论。"],"benchmarks":[{"name":"Casa Lapostolle Clos Apalta","region_id":"region-colchagua"},{"name":"Viña Almaviva (Puente Alto)","region_id":"appellation-alto-maipo"}],"serving_temp":"15–18℃"}
+    "cabernet-sauvignon": {
+      "tier": 1,
+      "climate_pref": "moderate",
+      "phenology": {
+        "budbreak": "中晚",
+        "veraison": "中晚",
+        "ripening": "晚熟"
+      },
+      "vigor_pruning": "树势中，宜 VI竖立篱架/居由式控产；砧木选配影响石灰性土壤适应（通则，待核）",
+      "diseases": "怕霜霉白粉，果实紧凑需叶幕通风；晚熟避开秋雨是其优势",
+      "soil_logic": "砾石排水保暖利成熟；黏重冷湿土延迟成熟增青椒味",
+      "chemistry": "厚皮花色苷与单宁提取潜力高；天然酸度中高，成熟度决定吡嗪消长",
+      "interventions": [
+        "浸皮发酵",
+        "橡木桶陈年（新桶比例为风格选择）",
+        "MLF 普遍但非品质必然"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 9,
+        "body": 8,
+        "alcohol": 7,
+        "aging": 9
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "黑加仑/青椒",
+            "compound": "甲氧基吡嗪 (IPMP)"
+          },
+          {
+            "name": "黑樱桃",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "雪松",
+          "烟草（橡木与陈年）"
+        ],
+        "tertiary": [
+          "皮革",
+          "雪松",
+          "陈年果干"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青椒与酸生，单宁更紧",
+        "warm": "果香浓郁甜美，青椒消退"
+      },
+      "pairing": {
+        "logic": "高单宁+中高酸需蛋白质与脂肪对冲，解腻并软化单宁",
+        "chinese": [
+          "东坡肉/红烧肉",
+          "孜然羊排",
+          "麻婆豆腐（慎辣度，取低辣版）"
+        ],
+        "western": [
+          "烤羊排",
+          "牛排",
+          "硬质奶酪"
+        ],
+        "pitfalls": [
+          "配清蒸鱼等 delicates 酒体会压倒菜",
+          "过辣菜肴使单宁更涩"
+        ]
+      },
+      "trivia": [
+        "与蛇龙珠（Cabernet Gernischt）并非同一品种：中国蛇龙珠与 Carmenère 的基因归属在文献中有争议叙事，引用须标待核，不可与赤霞珠混同。",
+        "‘波尔多混酿’中赤霞珠常为骨架而非唯一主角，单酿化是新世界取向。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Château Margaux",
+          "region_id": "appellation-margaux"
+        },
+        {
+          "name": "Screaming Eagle",
+          "region_id": "appellation-oakville"
+        },
+        {
+          "name": "Catena Zapata",
+          "region_id": "region-mendoza"
+        }
+      ],
+      "serving_temp": "15–18℃（红葡萄酒通用区间，见框架第06章）"
+    },
+    "merlot": {
+      "tier": 1,
+      "climate_pref": "moderate",
+      "phenology": {
+        "budbreak": "早至中（霜风险）",
+        "veraison": "中",
+        "ripening": "早熟"
+      },
+      "vigor_pruning": "树势中强，宜居由/篱架；与砧木组合影响早熟性（待核）",
+      "diseases": "早发芽怕晚霜；果穗较紧需防灰霉",
+      "soil_logic": "黏土保水利其丰满；石灰岩高原增酸度骨架（圣埃美隆叙事）",
+      "chemistry": "花色苷中等，单宁较细；高酒精风险出现在过熟年份",
+      "interventions": [
+        "浸皮发酵",
+        "橡木桶",
+        "MLF 常见"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 6,
+        "body": 7,
+        "alcohol": 6,
+        "aging": 7
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "李子/黑樱桃",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "巧克力（烘焙橡木）"
+        ],
+        "tertiary": [
+          "果干",
+          "皮革（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "红果清爽、单宁收敛",
+        "warm": "果酱化、酒精度升"
+      },
+      "pairing": {
+        "logic": "单宁中、果香丰满，适配红烧与烤制肉类；高酸区版本可配油脂菜",
+        "chinese": [
+          "红烧牛肉",
+          "孜然烤羊肉串",
+          "鱼香肉丝（低糖版）"
+        ],
+        "western": [
+          "烤鸭",
+          "慢烤羊腿"
+        ],
+        "pitfalls": [
+          "过热产区高酒精度配清淡菜显笨重"
+        ]
+      },
+      "trivia": [
+        "Merlot 与 Carmenère 叶片相似、曾长期混淆，果期与叶形是考试辨析点（细节待植物学复核）。",
+        "右岸‘梅洛天堂’叙事源于黏土与早熟双重适配，非品种本身决定一切。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Château Pétrus",
+          "region_id": "appellation-pomerol"
+        },
+        {
+          "name": "Château Figeac",
+          "region_id": "appellation-saint-emilion"
+        }
+      ],
+      "serving_temp": "15–18℃"
+    },
+    "pinot-noir": {
+      "tier": 1,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "早（晚霜敏感）",
+        "veraison": "中",
+        "ripening": "早至中熟，窗口短"
+      },
+      "vigor_pruning": "树势弱至中，居由单/双臂常见；产量控制与疏果是品质叙事核心（通则）",
+      "diseases": "薄皮紧穗易灰霉与白粉；凉爽产区腐烂风险如影随形",
+      "soil_logic": "石灰岩坡地排水保酸；肥沃平原易稀释风味",
+      "chemistry": "花色苷总量低、单宁细；酸度高且对温度极敏感",
+      "interventions": [
+        "整串发酵比例为重要风格变量",
+        "轻压与短浸皮保细腻",
+        "新橡木用量分歧大（可选工艺）"
+      ],
+      "sensory": {
+        "acidity": 8,
+        "tannin": 4,
+        "body": 4,
+        "alcohol": 5,
+        "aging": 7
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "红樱桃/覆盆子",
+            "compound": "—"
+          },
+          {
+            "name": "玫瑰",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "橡木香料（桶陈）"
+        ],
+        "tertiary": [
+          "泥土",
+          "蘑菇（陈年顶级园叙事）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "红果高酸、轻盈透明",
+        "warm": "果酱化、结构变重，凉爽产区更能表达细腻（产区共识表述）"
+      },
+      "pairing": {
+        "logic": "酸度高、单宁低，中等酒体可跨白肉海鲜到轻红肉配餐带",
+        "chinese": [
+          "清蒸鲈鱼（轻盈款）",
+          "白灼虾",
+          "香菇烧鸡"
+        ],
+        "western": [
+          "烤三文鱼",
+          "鸭胸",
+          "蘑菇烩饭"
+        ],
+        "pitfalls": [
+          "浓重酱汁与重橡木老年份款不搭清淡菜"
+        ]
+      },
+      "trivia": [
+        "Pinot Blanc 是 Pinot Noir 的白果色变异（果色突变家系），Auxerrois 是独立品种而非混同——考试高频辨析点。",
+        "‘勃艮第红=100%黑皮诺’只在部分 AOC 成立，勿推广为所有产区通则。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Domaine de la Romanée-Conti",
+          "region_id": "appellation-vosne-romanee"
+        },
+        {
+          "name": "Domaine Leroy",
+          "region_id": "region-burgundy"
+        }
+      ],
+      "serving_temp": "13–16℃（轻盈款略凉饮）"
+    },
+    "syrah": {
+      "tier": 1,
+      "climate_pref": "moderate",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中晚",
+        "ripening": "晚熟"
+      },
+      "vigor_pruning": "树势中强，篱架为常见；陡坡产区以手作梯田管理（通则）",
+      "diseases": "耐干旱较好；潮湿时需防腐烂",
+      "soil_logic": "花岗岩陡坡蓄热利成熟；冲积平原果香直率",
+      "chemistry": "花色苷深、单宁高；凉爽产区出现 rotundone 胡椒香（北罗讷标志化合物）",
+      "interventions": [
+        "浸皮发酵",
+        "整串比例（老派北罗讷）为可选变量",
+        "橡木桶陈年常见"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 8,
+        "body": 8,
+        "alcohol": 7,
+        "aging": 8
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "黑莓",
+            "compound": "—"
+          },
+          {
+            "name": "黑胡椒",
+            "compound": "圆柚酮 Rotundone（北罗讷典型，标志化合物）"
+          }
+        ],
+        "secondary": [
+          "烟熏",
+          "橄榄（橡木/成熟度）"
+        ],
+        "tertiary": [
+          "皮革",
+          "熏肉（长陈风格叙事）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "胡椒烟熏高酸紧致",
+        "warm": "甜果酱、高酒精度、单宁圆润"
+      },
+      "pairing": {
+        "logic": "高单宁+胡椒香配辛香烤肉与油脂，凉爽款可配中餐香料菜",
+        "chinese": [
+          "孜然羊排",
+          "麻辣牛肉干（低辣）",
+          "黑胡椒牛柳"
+        ],
+        "western": [
+          "烤羊腿",
+          "野味炖菜"
+        ],
+        "pitfalls": [
+          "配生鱼片等 delicate 菜必被压倒"
+        ]
+      },
+      "trivia": [
+        "Syrah 与 Shiraz 是同一品种在澳洲的名称（口径表），不是两款酒。",
+        "Petite Sirah 是 Durif，不是‘小号 Syrah’——名称误导高频陷阱。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Domaine Jamet (Côte-Rôtie)",
+          "region_id": "appellation-cote-rotie"
+        },
+        {
+          "name": "Penfolds Grange",
+          "region_id": "region-barossa"
+        }
+      ],
+      "serving_temp": "15–18℃"
+    },
+    "grenache": {
+      "tier": 2,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "早（霜风险）",
+        "veraison": "中",
+        "ripening": "晚熟"
+      },
+      "vigor_pruning": "树势强旺易高产，疏果控产是浓缩关键（通则）",
+      "diseases": "耐旱；潮湿时易腐烂",
+      "soil_logic": "砾石蓄热利成熟；片岩陡坡增酸度（Priorat 叙事）",
+      "chemistry": "薄皮、高糖低酸倾向、单宁低至中；过热易高酒精低酸",
+      "interventions": [
+        "混酿骨架常态",
+        "单酿需控产保浓",
+        "橡木用量中低常见（可选）"
+      ],
+      "sensory": {
+        "acidity": 4,
+        "tannin": 4,
+        "body": 7,
+        "alcohol": 7,
+        "aging": 5
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "草莓/覆盆子",
+            "compound": "—"
+          },
+          {
+            "name": "白胡椒",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "香料（橡木）"
+        ],
+        "tertiary": [
+          "果干",
+          "皮革（老藤陈年）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "红果高酸显轻盈",
+        "warm": "果酱高酒精度、酸低"
+      },
+      "pairing": {
+        "logic": "低酸中单宁配炖煮与香料烤肉；酸度不足时需菜肴带酸平衡",
+        "chinese": [
+          "红烩牛肉",
+          "孜然烤肉（中辣）"
+        ],
+        "western": [
+          "普罗旺斯炖菜",
+          "烤香肠"
+        ],
+        "pitfalls": [
+          "配高酸凉拌菜会显单薄"
+        ]
+      },
+      "trivia": [
+        "Garnacha（西班牙）与 Grenache（法国）为同一品种双名。",
+        "加州历史上‘Grenache Rosé’名声曾受产量酒拖累（叙事，待核），与品种本身无关。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Château Rayas",
+          "region_id": "appellation-chateauneuf-du-pape"
+        },
+        {
+          "name": "Clos Erasmus (Priorat)",
+          "region_id": "region-priorat"
+        }
+      ],
+      "serving_temp": "15–17℃"
+    },
+    "tempranillo": {
+      "tier": 2,
+      "climate_pref": "moderate",
+      "phenology": {
+        "budbreak": "晚（避晚霜）",
+        "veraison": "中",
+        "ripening": "中晚熟"
+      },
+      "vigor_pruning": "树势中强，篱架常见；海拔园酸度保持是高原产区叙事（待核数字）",
+      "diseases": "耐旱较好；霜霉白粉需常规防治（通则）",
+      "soil_logic": "石灰黏土保酸增结构；铁土带增成熟感（里奥哈子区叙事）",
+      "chemistry": "厚皮花色苷高、单宁中高；酸度随海拔与采收期变化大",
+      "interventions": [
+        "橡木桶分级陈年（Crianza/Reserva/Gran Reserva 为法规最低年限口径，待核）",
+        "混酿常态（歌海娜/提娜等调配）"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 7,
+        "body": 7,
+        "alcohol": 6,
+        "aging": 8
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "红李子/樱桃",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "香草/烟草（橡木）"
+        ],
+        "tertiary": [
+          "皮革",
+          "雪松（长陈年）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "红果高酸紧致",
+        "warm": "果酱化、酸滑落"
+      },
+      "pairing": {
+        "logic": "中高单宁配烤肉与羊肉，酸度配油脂；陈年款配硬质奶酪逻辑成立",
+        "chinese": [
+          "烤羊腿",
+          "红烧牛肉",
+          "孜然牛肉串"
+        ],
+        "western": [
+          "烤羊排",
+          "西班牙炖豆"
+        ],
+        "pitfalls": [
+          "配清蒸海鲜会被单宁压倒"
+        ]
+      },
+      "trivia": [
+        "Tinta de Toro 是丹魄在托罗的本地克隆称呼，不是另一品种。",
+        "‘里奥哈必须橡木陈年’只对部分分级成立，Young/Joven 款并无此要求。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Marqués de Riscal",
+          "region_id": "appellation-rioja-alta"
+        },
+        {
+          "name": "Vega Sicilia",
+          "region_id": "region-ribera-del-duero"
+        }
+      ],
+      "serving_temp": "15–18℃"
+    },
+    "sangiovese": {
+      "tier": 2,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中晚",
+        "ripening": "晚熟"
+      },
+      "vigor_pruning": "树势旺盛需疏果；高产园风味稀薄是通则风险",
+      "diseases": "薄皮易感病，潮湿年份压力大",
+      "soil_logic": "galestro 片岩排水增酸与紧致；黏土园果香更圆润（产区叙事）",
+      "chemistry": "薄皮但单宁不低、高酸是其标志；成熟度决定樱桃 vs 果干走向",
+      "interventions": [
+        "SSangiovese 单酿（布鲁奈罗）长时间橡木陈年为法规路径（年限待核）",
+        "基安蒂混酿传统为另一路径"
+      ],
+      "sensory": {
+        "acidity": 8,
+        "tannin": 7,
+        "body": 6,
+        "alcohol": 6,
+        "aging": 7
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "红樱桃",
+            "compound": "—"
+          },
+          {
+            "name": "番茄叶（凉爽年）",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "香草（橡木）"
+        ],
+        "tertiary": [
+          "皮革",
+          "干果（长陈）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "高酸番茄叶、紧致",
+        "warm": "熟果甜美、酸滑落"
+      },
+      "pairing": {
+        "logic": "高酸切油脂是其核心价值，意式番茄酱汁同源最稳",
+        "chinese": [
+          "番茄炖牛肉",
+          "红烧茄子（少糖版）",
+          "意面肉酱（意式）"
+        ],
+        "western": [
+          "意面肉酱",
+          "烤牛排",
+          "番茄烩羊肉"
+        ],
+        "pitfalls": [
+          "配清淡白灼菜高酸会显尖锐"
+        ]
+      },
+      "trivia": [
+        "Brunello 就是桑娇维塞在蒙塔奇诺的本地克隆名，不是另一品种。",
+        "‘超级托斯卡纳’是营销叙事层级而非官方分级，引用须注明。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Biondi-Santi",
+          "region_id": "region-tuscany"
+        },
+        {
+          "name": "Fontodi (Chianti Classico)",
+          "region_id": "region-tuscany"
+        }
+      ],
+      "serving_temp": "15–18℃"
+    },
+    "nebbiolo": {
+      "tier": 2,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "晚（避霜优势）",
+        "veraison": "晚",
+        "ripening": "极晚熟（采收期决定一切）"
+      },
+      "vigor_pruning": "树势弱至中，产量控制与稀植是传统叙事（通则）",
+      "diseases": "晚熟是优势也是风险，秋雨腐烂压力大",
+      "soil_logic": "钙质黏土（巴罗洛石灰带）与砂土香气分化（Cru 叙事待核）",
+      "chemistry": "厚皮高单宁高酸、花色苷低致颜色浅却结构强（反差标志）",
+      "interventions": [
+        "大橡木桶长陈年传统路径；小桶派为现代可选路径",
+        "长浸皮常见取向"
+      ],
+      "sensory": {
+        "acidity": 9,
+        "tannin": 9,
+        "body": 6,
+        "alcohol": 6,
+        "aging": 9
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "玫瑰",
+            "compound": "—"
+          },
+          {
+            "name": "樱桃",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "焦油/沥青（陈年后产区叙事）"
+        ],
+        "tertiary": [
+          "皮革",
+          "松露（顶级园陈年叙事）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "未熟青涩、单宁更硬",
+        "warm": "果香更甜、单宁成熟"
+      },
+      "pairing": {
+        "logic": "极高酸单宁必须配脂肪与蛋白质，松露烩饭类是意式经典逻辑",
+        "chinese": [
+          "红烧牛腩（重油版）",
+          "松露焖饭（融合菜）"
+        ],
+        "western": [
+          "松露烩饭",
+          "慢炖牛肉",
+          "硬质奶酪"
+        ],
+        "pitfalls": [
+          "年轻款配清淡菜必涩必酸；需醒酒与陈年"
+        ]
+      },
+      "trivia": [
+        "颜色浅≠酒体轻：内比奥罗是花色苷低、单宁高的教科书反例。",
+        "Spanna 是内比奥罗在北皮埃蒙特的旧称，非另一品种。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Giacomo Conterno (Barolo)",
+          "region_id": "region-piedmont"
+        },
+        {
+          "name": "Gaja (Barbaresco)",
+          "region_id": "region-piedmont"
+        }
+      ],
+      "serving_temp": "16–18℃，年轻款需醒酒"
+    },
+    "malbec": {
+      "tier": 2,
+      "climate_pref": "moderate",
+      "phenology": {
+        "budbreak": "早至中",
+        "veraison": "中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "树势强旺需控产；高海拔园风味集中叙事（待核）",
+      "diseases": "耐病性中等；霜冻与冰雹为门多萨主要风险叙事（待核）",
+      "soil_logic": "石灰冲积土增骨架；黏土园果香更浓（产区叙事）",
+      "chemistry": "深色厚皮花色苷高、单宁中高；高海拔保酸",
+      "interventions": [
+        "浸皮+橡木陈年常见",
+        "单园表达为当代方向"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 7,
+        "body": 7,
+        "alcohol": 6,
+        "aging": 7
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "李子/黑莓",
+            "compound": "—"
+          },
+          {
+            "name": "紫罗兰",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "可可/巧克力（橡木）"
+        ],
+        "tertiary": [
+          "果干",
+          "烟草（长陈）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "草本高酸紧致",
+        "warm": "果酱高酒精度"
+      },
+      "pairing": {
+        "logic": "中高单宁配烤肉，阿根廷本土烤肉（asado）文化同源",
+        "chinese": [
+          "孜然烤羊肉",
+          "红烧牛肉",
+          "炭烤牛排"
+        ],
+        "western": [
+          "炭烤牛排",
+          "烤羊排"
+        ],
+        "pitfalls": [
+          "过熟年份高酒精配清淡菜失衡"
+        ]
+      },
+      "trivia": [
+        "卡奥尔（Cahors）的马尔贝克传统上更深邃高单宁，与门多萨圆润取向形成对照叙事。",
+        "Auxerrois/Côt 均为马尔贝克的历史同义名。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Catena Zapata",
+          "region_id": "region-mendoza"
+        },
+        {
+          "name": "Achaval-Ferrer",
+          "region_id": "region-mendoza"
+        }
+      ],
+      "serving_temp": "15–18℃"
+    },
+    "cabernet-franc": {
+      "tier": 2,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "早",
+        "veraison": "中",
+        "ripening": "早熟（混酿稳定器）"
+      },
+      "vigor_pruning": "树势中，篱架常见",
+      "diseases": "较耐寒；潮湿时需防腐",
+      "soil_logic": "石灰与砾石分带，凉爽产区酸度骨架好",
+      "chemistry": "中皮单宁中、酸高；青椒香源于未熟吡嗪（成熟度变量）",
+      "interventions": [
+        "混酿配角或单酿（卢瓦尔）",
+        "橡木用量中低常见"
+      ],
+      "sensory": {
+        "acidity": 7,
+        "tannin": 5,
+        "body": 5,
+        "alcohol": 5,
+        "aging": 6
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "红醋栗",
+            "compound": "甲氧基吡嗪（未熟青椒向）"
+          },
+          {
+            "name": "紫罗兰",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "香料（橡木）"
+        ],
+        "tertiary": [
+          "果干（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青椒高酸",
+        "warm": "甜果香、青椒消退"
+      },
+      "pairing": {
+        "logic": "中单宁高酸可跨海鲜到轻红肉，凉爽款配白肉为妙",
+        "chinese": [
+          "白灼虾（凉爽款）",
+          "香菇鸡汤",
+          "青椒牛柳（中辣）"
+        ],
+        "western": [
+          "烤三文鱼",
+          "鸭胸"
+        ],
+        "pitfalls": [
+          "未熟年份青椒味配清淡菜违和"
+        ]
+      },
+      "trivia": [
+        "蛇龙珠（Cabernet Gernischt）常被误认与品丽珠/佳美娜混同；其基因归属在文献中有争议叙事（与 Carmenère 关联说法待 DNA 权威定论），引用须标待核。",
+        "赤霞珠的亲本之一即品丽珠（DNA 证实）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Château Cheval Blanc",
+          "region_id": "region-bordeaux"
+        },
+        {
+          "name": "Domaine Bernard Baudry (Chinon)",
+          "region_id": "region-loire"
+        }
+      ],
+      "serving_temp": "14–17℃"
+    },
+    "chardonnay": {
+      "tier": 1,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "早（晚霜敏感）",
+        "veraison": "早至中",
+        "ripening": "早至中熟"
+      },
+      "vigor_pruning": "树势中强适应性极强；不同克隆用途分化（起泡/静酒，待核）",
+      "diseases": "薄皮紧穗易灰霉，潮湿产区需叶幕通风",
+      "soil_logic": "石灰岩保酸增矿物感叙事（勃艮第）；黏土园更丰满",
+      "chemistry": "酸度随采收成熟度变化剧烈；中性果味使工艺（橡木/MLF/酒泥）决定风格走向高达七成（教学通则）",
+      "interventions": [
+        "橡木桶发酵+MLF+酒泥为勃艮第式路径（可选）",
+        "不锈钢低温保果香为另一路径（可选）",
+        "起泡基酒需高酸早采"
+      ],
+      "sensory": {
+        "acidity": 8,
+        "tannin": 0,
+        "body": 6,
+        "alcohol": 6,
+        "aging": 6
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "柑橘/梨",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "烤面包/坚果（酒泥自溶）",
+          "香草（橡木）"
+        ],
+        "tertiary": [
+          "蜂蜜",
+          "坚果（陈年勃艮第白叙事）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青柠高酸轻盈",
+        "warm": "热带果高酒精度、酸平"
+      },
+      "pairing": {
+        "logic": "高酸款解腻配海鲜，橡木款配奶油酱与菌菇",
+        "chinese": [
+          "清蒸石斑（轻盈款）",
+          "奶油蘑菇汤",
+          "白灼基围虾"
+        ],
+        "western": [
+          "生蚝",
+          "奶油蘑菇烩饭",
+          "龙虾"
+        ],
+        "pitfalls": [
+          "重橡木款配生鱼片会压倒鲜味"
+        ]
+      },
+      "trivia": [
+        "全球最成功白葡萄并不等于‘最好白’——风格由气候与工艺决定，考试须分产区言。",
+        "Chablis 与 Côte d’Or 霞多丽同品种，风格差异来自石灰土与采收而非品种不同。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Domaine Leflaive",
+          "region_id": "region-burgundy"
+        },
+        {
+          "name": "Kistler (Sonoma/Russian River)",
+          "region_id": "region-sonoma"
+        }
+      ],
+      "serving_temp": "10–13℃（勃艮第式可稍高）"
+    },
+    "sauvignon-blanc": {
+      "tier": 1,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "中晚",
+        "veraison": "中",
+        "ripening": "早熟，窗口短"
+      },
+      "vigor_pruning": "树势旺盛需控产疏叶；香气靠产量与采收期管理（通则）",
+      "diseases": "抗病相对较好；过熟易失香",
+      "soil_logic": "燧石/石灰保酸增矿物感（桑塞尔/普伊-富美叙事）；砾石园果香张扬（马尔堡叙事）",
+      "chemistry": "高酸、高硫醇类（挥发性硫醇）贡献百香果/葡萄柚香；甲氧基吡嗪出青草向",
+      "interventions": [
+        "不锈钢低温发酵主流取向",
+        "橡木桶为少数产区可选路径",
+        "是否 MLF 否（保脆随机选）"
+      ],
+      "sensory": {
+        "acidity": 9,
+        "tannin": 0,
+        "body": 4,
+        "alcohol": 5,
+        "aging": 3
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "百香果/葡萄柚",
+            "compound": "挥发性硫醇 Thiols（如 3MH）"
+          },
+          {
+            "name": "青草/青椒",
+            "compound": "甲氧基吡嗪 IBMP"
+          }
+        ],
+        "secondary": [
+          "接骨木花（发酵）"
+        ],
+        "tertiary": [
+          "蜂蜜（过熟/陈年后少见，因其不耐陈）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青草柑橘高酸",
+        "warm": "热带果香、酸下降"
+      },
+      "pairing": {
+        "logic": "极高酸+草本香是海鲜与山羊奶酪的经典对位；香草越重越需酸解腻",
+        "chinese": [
+          "清蒸鲈鱼",
+          "山羊奶酪沙拉（融合）",
+          "凉拌海蜇"
+        ],
+        "western": [
+          "生蚝",
+          "山羊奶酪",
+          "寿司（谨慎配重酱油）"
+        ],
+        "pitfalls": [
+          "配陈年红肉毫无关系；过凉饮掩盖香气"
+        ]
+      },
+      "trivia": [
+        "新西兰马尔堡的爆发香气部分来自硫醇释放机制研究（区域叙事，细节待核）。",
+        "波尔多干白常与赛美蓉混酿以补质地，单酿化是卢瓦尔/新世界取向。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Didier Dagueneau (Pouilly-Fumé)",
+          "region_id": "region-loire"
+        },
+        {
+          "name": "Cloudy Bay (Marlborough)",
+          "region_id": "region-marlborough"
+        }
+      ],
+      "serving_temp": "8–11℃"
+    },
+    "riesling": {
+      "tier": 1,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "晚（避晚霜优势）",
+        "veraison": "晚",
+        "ripening": "极晚熟（长生长季是灵魂）"
+      },
+      "vigor_pruning": "树势弱至中，陡坡梯田徒手管理为传统叙事",
+      "diseases": "厚皮相对耐腐；晚熟避秋雨，贵腐/冰酒靠特定窗口",
+      "soil_logic": "蓝片岩蓄热反光增成熟（摩泽尔叙事）；石灰岩增酸骨架（阿尔萨斯叙事）",
+      "chemistry": "高酸、萜烯香、低酒精潜力；TDN 随陈年出现汽油味（标志化合物，凉爽产区更出）",
+      "interventions": [
+        "低温不锈钢发酵保香主流",
+        "残糖控制（采收+发酵中止时机）为风格分歧点",
+        "贵腐/冰酒为浓缩路径（见工艺域）"
+      ],
+      "sensory": {
+        "acidity": 10,
+        "tannin": 0,
+        "body": 4,
+        "alcohol": 4,
+        "aging": 9
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "青柠/青苹果",
+            "compound": "萜烯类（里那醇等）"
+          },
+          {
+            "name": "白花",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯香",
+          "蜂蜜（甜型）"
+        ],
+        "tertiary": [
+          "TDN 汽油味（陈年雷司令标志化合物）",
+          "矿物质感"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青柠高酸轻盈、能陈年",
+        "warm": "果香更甜、酸柔和（阿尔萨斯/澳洲干型）"
+      },
+      "pairing": {
+        "logic": "高酸低酒是其万能牌：解腻、平衡辛辣与甜度，甜型配咸鲜是经典逻辑",
+        "chinese": [
+          "麻婆豆腐（干型解辣）",
+          "水煮鱼（半干）",
+          "糖醋鱼（甜型对冲）"
+        ],
+        "western": [
+          "生蚝",
+          "猪肘配酸菜",
+          "泰式咖喱（甜型）"
+        ],
+        "pitfalls": [
+          "重橡木餐酒完全错位——雷司令基本不用新橡木"
+        ]
+      },
+      "trivia": [
+        "‘雷司令只能做甜型’是误解：德国现代干型（trocken）与阿尔萨斯干型均为大宗叙事（待核比例）。",
+        "TDN（1,1,6-三甲基-1,2-二氢萘）是陈年雷司令汽油味的主因化合物，高温贮存会加速其生成（贮存变量教学点）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Dr. Loosen (Mosel)",
+          "region_id": "region-mosel"
+        },
+        {
+          "name": "Trimbach (Alsace)",
+          "region_id": "region-alsace"
+        }
+      ],
+      "serving_temp": "8–11℃（甜型可更凉）"
+    },
+    "chenin-blanc": {
+      "tier": 2,
+      "climate_pref": "moderate",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "晚熟，可分段采收"
+      },
+      "vigor_pruning": "树势旺盛，产量历史大；品质靠疏果与分段采收（通则）",
+      "diseases": "易受贵腐与未熟双重影响，年份分化极大",
+      "soil_logic": "凝灰岩石灰保酸；砂土园果香直率（安茹叙事）",
+      "chemistry": "高酸+可贵腐集糖，中残糖潜力极高；风格光谱最宽白葡萄之一",
+      "interventions": [
+        "干白/甜白/起泡三路分流",
+        "贵腐分段采收（Bonnezeaux 村级甜型，待核）",
+        "橡木桶为部分精品园选择"
+      ],
+      "sensory": {
+        "acidity": 9,
+        "tannin": 0,
+        "body": 5,
+        "alcohol": 5,
+        "aging": 8
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "梨/苹果",
+            "compound": "—"
+          },
+          {
+            "name": "白花",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "蜂蜜（甜型发酵）"
+        ],
+        "tertiary": [
+          "蜂蜡",
+          "坚果（陈年甜型）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "干型高酸青果",
+        "warm": "甜熟果香、酸转柔"
+      },
+      "pairing": {
+        "logic": "高酸+残糖可调范围大：干型配海鲜，甜型配咸鲜与奶酪",
+        "chinese": [
+          "糖醋鲤鱼（甜型）",
+          "清蒸鲈鱼（干型）",
+          "山羊奶酪（融合）"
+        ],
+        "western": [
+          "山羊奶酪",
+          "鹅肝（甜型经典）",
+          "奶油海鲜"
+        ],
+        "pitfalls": [
+          "把安茹干型误当甜型配餐会全错位"
+        ]
+      },
+      "trivia": [
+        "南非 Steen 即白诗南（历史同义名），不是另一品种。",
+        "同一园内可分段采出干型与甜型的年份（bonnezeaux 小 sized 村）是教学常例细节（待核分级）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Domaine Huet (Vouvray)",
+          "region_id": "region-loire"
+        },
+        {
+          "name": "Domaine des Baumard (Savennières)",
+          "region_id": "region-loire"
+        }
+      ],
+      "serving_temp": "9–12℃"
+    },
+    "pinot-gris": {
+      "tier": 2,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "早（霜风险）",
+        "veraison": "早至中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "树势中，紧密果穗需叶幕管理防腐",
+      "diseases": "果穗紧实易灰霉，潮湿产区压力大",
+      "soil_logic": "石灰岩坡地增骨架（阿尔萨斯叙事）；火山土增质地（南蒂罗尔叙事）",
+      "chemistry": "灰粉红皮带花色苷，浸皮可增色增质（可选）；酸度中、易熟透",
+      "interventions": [
+        "低温发酵保香（意大利灰皮诺取向）",
+        "短浸皮/橡木增质地（阿尔萨斯取向）— 两路皆可选"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 0,
+        "body": 6,
+        "alcohol": 6,
+        "aging": 4
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "梨/柑橘皮",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "杏仁（橡木，阿尔萨斯款）"
+        ],
+        "tertiary": [
+          "蜂蜜（陈年款）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "柑橘白花清爽",
+        "warm": "热带果、酒体厚重"
+      },
+      "pairing": {
+        "logic": "中酸中体适配海鲜与白肉，温暖产区款配油脂菜",
+        "chinese": [
+          "清蒸多宝鱼",
+          "白灼虾",
+          "奶油蘑菇汤"
+        ],
+        "western": [
+          "海鲜意面",
+          "烤鸡"
+        ],
+        "pitfalls": [
+          "把意大利量产灰皮诺与阿尔萨斯顶级款混为一谈是常见误判"
+        ]
+      },
+      "trivia": [
+        "Pinot Grigio（意大利）与 Pinot Gris（法国）同品种，风格差异来自产区产量与工艺而非品种不同。",
+        "Pinot Blanc（白皮诺）是白果色变异近亲，与灰皮诺果色分明可辨（叶片/果色鉴定点，待核细节）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Trimbach (Alsace)",
+          "region_id": "region-alsace"
+        },
+        {
+          "name": "Alois Lageder (Alto Adige)",
+          "region_id": "region-trentino"
+        }
+      ],
+      "serving_temp": "9–12℃"
+    },
+    "gewurztraminer": {
+      "tier": 2,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "早",
+        "veraison": "中",
+        "ripening": "晚熟（芳香峰值晚）"
+      },
+      "vigor_pruning": "树势中弱，产量低利于香气浓缩（通则叙事）",
+      "diseases": "果皮薄易腐烂，采收窗口需精准",
+      "soil_logic": "砂岩/石灰坡地保酸；肥沃土稀释香气",
+      "chemistry": "萜烯类芳香极强（里那醇、香叶醇等贡献荔枝玫瑰香）；酸低是其标志性弱点",
+      "interventions": [
+        "低温发酵保香主流",
+        "迟采甜型为可选浓缩路径",
+        "橡木桶罕见（保香优先）"
+      ],
+      "sensory": {
+        "acidity": 4,
+        "tannin": 0,
+        "body": 6,
+        "alcohol": 6,
+        "aging": 4
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "荔枝",
+            "compound": "萜烯类（里那醇/香叶醇）"
+          },
+          {
+            "name": "玫瑰",
+            "compound": "萜烯类"
+          }
+        ],
+        "secondary": [
+          "发酵酯（热带果）"
+        ],
+        "tertiary": [
+          "蜂蜜（迟采陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "荔枝玫瑰高香低酸",
+        "warm": "果干化、酸更低、酒体更厚"
+      },
+      "pairing": {
+        "logic": "低酸+浓香+（甜型残糖）专治辛辣油腻与香料菜",
+        "chinese": [
+          "麻辣火锅（甜型解辣）",
+          "孜然羊肉串",
+          "芒果糯米饭（甜型配甜点）"
+        ],
+        "western": [
+          "芒斯特奶酪（阿尔萨斯经典）",
+          "印度咖喱",
+          "鹅肝"
+        ],
+        "pitfalls": [
+          "配清淡生鱼片会被香气压倒"
+        ]
+      },
+      "trivia": [
+        "香气最浓≠品质最高：过熟果干化与低酸失衡是其主要失败模式。",
+        "与蜜思佳（Muscat）同属高萜烯白葡萄家族，但品种不同。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Zind-Humbrecht (Alsace)",
+          "region_id": "region-alsace"
+        },
+        {
+          "name": "Trimbach (Alsace)",
+          "region_id": "region-alsace"
+        }
+      ],
+      "serving_temp": "8–11℃"
+    },
+    "viognier": {
+      "tier": 2,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "早",
+        "veraison": "早至中",
+        "ripening": "早熟但采收窗口窄"
+      },
+      "vigor_pruning": "树势弱、产量低有传统叙事（克隆与现代数据待核）",
+      "diseases": "易氧化、果皮较薄需精细采收",
+      "soil_logic": "花岗岩陡坡蓄热利成熟（孔得里约叙事）",
+      "chemistry": "低酸、高芳香（萜类与降异戊二烯类贡献杏桃花香）；氧化敏感",
+      "interventions": [
+        "低温发酵+保护性处理防氧化",
+        "橡木桶与酒泥增质地为常见选择（可选）",
+        "与玛珊/胡珊混酿为南罗讷白传统路径"
+      ],
+      "sensory": {
+        "acidity": 4,
+        "tannin": 0,
+        "body": 7,
+        "alcohol": 7,
+        "aging": 4
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "杏桃",
+            "compound": "—"
+          },
+          {
+            "name": "紫罗兰/橙花",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "烘焙（橡木）"
+        ],
+        "tertiary": [
+          "坚果（氧化陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "花香年轻、酸稍高",
+        "warm": "果干厚重、酸低酒高"
+      },
+      "pairing": {
+        "logic": "浓香厚体配白肉与辛香海鲜；低酸需菜肴带鲜或甜对冲",
+        "chinese": [
+          "白灼虾配浓香白（谨慎）",
+          "咖喱鸡（融合）",
+          "芒果布丁（甜点时段）"
+        ],
+        "western": [
+          "龙虾浓汤",
+          "烤鸡配杏果酱"
+        ],
+        "pitfalls": [
+          "配 delicate 生鱼片会被香气吞没"
+        ]
+      },
+      "trivia": [
+        "孔得里约全村白葡萄酒法定即维欧尼单酿（AOC 规则，待核）；罗蒂丘红允许少量维欧尼混酿是另一条著名规则（比例待核）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Pierre Gaillard (Condrieu)",
+          "region_id": "region-rhone"
+        },
+        {
+          "name": "Yves Cuilleron (Condrieu)",
+          "region_id": "region-rhone"
+        }
+      ],
+      "serving_temp": "10–13℃"
+    },
+    "semillon": {
+      "tier": 2,
+      "climate_pref": "moderate",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟，易贵腐"
+      },
+      "vigor_pruning": "树势旺盛，贵腐产区靠分段采收提质（通则）",
+      "diseases": "薄皮易感贵腐（ wanted ）也易感普通腐烂，分选是关键",
+      "soil_logic": "石灰黏土保酸；砾石园干白更清爽（波尔多叙事）",
+      "chemistry": "中酸、易氧化（需抗氧化保护）；贵腐后糖酸浓缩兼备",
+      "interventions": [
+        "干白混酿（长相思）或单酿（亨特谷老藤）",
+        "贵腐甜白分段采收",
+        "橡木桶可选（红/白皆有）"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 0,
+        "body": 6,
+        "alcohol": 6,
+        "aging": 7
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "柠檬皮",
+            "compound": "—"
+          },
+          {
+            "name": "青苹果",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "蜂蜡（陈年）"
+        ],
+        "tertiary": [
+          "蜂蜜",
+          "坚果（贵腐陈年）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青柠紧致干白",
+        "warm": "贵腐甜熟、酒体厚"
+      },
+      "pairing": {
+        "logic": "干型配海鲜酸度，贵腐甜型配咸鲜与奶酪是经典对冲",
+        "chinese": [
+          "糖醋鱼（贵腐甜型）",
+          "蓝纹奶酪（融合菜）",
+          "清蒸海鱼（干型）"
+        ],
+        "western": [
+          "鹅肝（贵腐经典）",
+          "蓝纹奶酪",
+          "生蚝（干型）"
+        ],
+        "pitfalls": [
+          "亨特谷年轻赛美蓉与波尔多甜型完全两路，勿混淆"
+        ]
+      },
+      "trivia": [
+        "Sémillon 与 Sémillon de Touraine（Menu Pineau）是不同品种，名字相近是考试陷阱。",
+        "它能做‘世界最伟大甜白’，靠的不是品种本身而是索甸的雾-晴交替窗口（风土变量）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Château Guiraud (Sauternes)",
+          "region_id": "region-sauternes"
+        },
+        {
+          "name": "Tyrrell's (Hunter Valley)",
+          "region_id": "region-hunter-valley"
+        }
+      ],
+      "serving_temp": "干型 9–11℃；贵腐甜型 10–12℃"
+    },
+    "albarino": {
+      "tier": 3,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "早至中",
+        "veraison": "中",
+        "ripening": "中熟，厚皮耐湿是优势"
+      },
+      "vigor_pruning": "树势中，棚架（pergola）在多雨产区为传统（通风防病）",
+      "diseases": "厚皮抗腐相对较好，仍需防霜霉（通则）",
+      "soil_logic": "花岗岩砂土酸性土配高酸（下海湾叙事）",
+      "chemistry": "高酸+萜烯共贡献柑橘白花香；酸保持是冷凉产区优势",
+      "interventions": [
+        "低温不锈钢发酵保香主流",
+        "酒泥短陈为可选增质地"
+      ],
+      "sensory": {
+        "acidity": 9,
+        "tannin": 0,
+        "body": 5,
+        "alcohol": 5,
+        "aging": 3
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "白桃",
+            "compound": "—"
+          },
+          {
+            "name": "柑橘/白花",
+            "compound": "萜烯类"
+          }
+        ],
+        "secondary": [
+          "海盐感（产区叙事，非化学盐）"
+        ],
+        "tertiary": [
+          "蜂蜜（少见，因通常年轻饮）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青柠白花高酸",
+        "warm": "熟果、酸降、香气转甜"
+      },
+      "pairing": {
+        "logic": "高酸解腻配海鲜与油炸是其家乡逻辑（加利西亚海鲜饭文化）",
+        "chinese": [
+          "清蒸鲈鱼",
+          "蒜蓉粉丝蒸扇贝",
+          "白灼虾"
+        ],
+        "western": [
+          "加利西亚海鲜饭",
+          "生蚝",
+          "章鱼配土豆"
+        ],
+        "pitfalls": [
+          "配红烧重油菜会被高酸冲散"
+        ]
+      },
+      "trivia": [
+        "Alvarinho（葡萄牙）与 Albariño（西班牙）是否同一品种：基因研究支持同源观点（待权威定论引用），本站按‘主流观点同源、标待核’处理。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Pazo de Señorans (Rías Baixas)",
+          "region_id": "region-rias-baixas"
+        },
+        {
+          "name": "Anselmo Mendes (Monção)",
+          "region_id": "region-vinho-verde"
+        }
+      ],
+      "serving_temp": "8–11℃"
+    },
+    "gruner-veltliner": {
+      "tier": 2,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "晚",
+        "veraison": "中晚",
+        "ripening": "晚熟"
+      },
+      "vigor_pruning": "树势强旺产量高，疏果控产是品质分级叙事核心（通则）",
+      "diseases": "抗性中等；晚熟避秋雨是优势",
+      "soil_logic": "黄土深厚土园丰满型 vs 石坡地清瘦型（瓦豪叙事待核）",
+      "chemistry": "高酸、胡椒香来自倍半萜类特征（研究线索，待核化合物名）",
+      "interventions": [
+        "不锈钢低温保香为常见取向",
+        "大橡木桶传统为可选",
+        "与雷司令的风格对位在产区内并存"
+      ],
+      "sensory": {
+        "acidity": 9,
+        "tannin": 0,
+        "body": 6,
+        "alcohol": 6,
+        "aging": 6
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "白胡椒",
+            "compound": "倍半萜类特征香（研究线索，待核）"
+          },
+          {
+            "name": "青苹果/柑橘",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯香"
+        ],
+        "tertiary": [
+          "坚果（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青苹果白胡椒轻盈",
+        "warm": "熟果饱满、胡椒减弱"
+      },
+      "pairing": {
+        "logic": "高酸+胡椒香配维也纳炸肉排是家乡经典；亦可配亚洲香料菜",
+        "chinese": [
+          "孜然羊肉串",
+          "麻辣香锅（干型解辣配胡椒）"
+        ],
+        "western": [
+          "维也纳炸肉排",
+          "生蚝",
+          "芦笋"
+        ],
+        "pitfalls": [
+          "与雷司令混淆：后者果香更甜美而酸更高"
+        ]
+      },
+      "trivia": [
+        "奥地利种植面积最大白葡萄品种（通则叙事，面积数字待 OIV 核）。",
+        "Grüner Silvaner 是另一独立品种，与绿维特同名前缀是初学者陷阱。"
+      ],
+      "benchmarks": [
+        {
+          "name": "FX Pichler (Wachau)",
+          "region_id": "region-wachau"
+        },
+        {
+          "name": "Schloss Gobelsburg (Kamptal)",
+          "region_id": "region-kamptal"
+        }
+      ],
+      "serving_temp": "9–12℃"
+    },
+    "assyrtiko": {
+      "tier": 3,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中晚熟，高酸保持"
+      },
+      "vigor_pruning": "篮状整枝（kouloura）抵御强风是标志性栽培适应（通则）",
+      "diseases": "干旱耐受好；火山土水分少需抗旱砧木（叙事待核）",
+      "soil_logic": "火山灰浮石保水差但矿质突出，与高酸共同造就咸鲜感叙事",
+      "chemistry": "天然高酸低 pH（火山土+夜凉），酒精度可控（标签数值因年份而异）",
+      "interventions": [
+        "不锈钢冷发酵保酸保香主流",
+        "少橡木或无橡木为常见取向"
+      ],
+      "sensory": {
+        "acidity": 10,
+        "tannin": 0,
+        "body": 4,
+        "alcohol": 5,
+        "aging": 4
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "柑橘",
+            "compound": "—"
+          },
+          {
+            "name": "海盐/矿物",
+            "compound": "风土感知描述，非化学盐分测定"
+          }
+        ],
+        "secondary": [
+          "白花（发酵）"
+        ],
+        "tertiary": [
+          "坚果（橡木陈年款少见）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青柠极高酸瘦削",
+        "warm": "成熟果香、酸仍高（火山岛特例）"
+      },
+      "pairing": {
+        "logic": "极高酸天然配海鲜与油炸，是爱琴海餐桌逻辑",
+        "chinese": [
+          "清蒸海鲈",
+          "盐酥鸡（融合）",
+          "酸辣海鲜汤"
+        ],
+        "western": [
+          "希腊沙拉",
+          "烤章鱼",
+          "生蚝"
+        ],
+        "pitfalls": [
+          "配浓郁红肉/重酱菜完全错位"
+        ]
+      },
+      "trivia": [
+        "‘火山矿物感’是感知综合描述（酸度+质地+还原感），不是字面石头味（口径表矿物感译法）。",
+        "老藤篮型园树龄可达百年量级叙事，须逐园核验不作全岛通则。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Domaine Sigalas (Santorini)",
+          "region_id": "region-santorini"
+        },
+        {
+          "name": "Gaia Wines (Santorini)",
+          "region_id": "region-santorini"
+        }
+      ],
+      "serving_temp": "8–11℃"
+    },
+    "nerello-mascalese": {
+      "tier": 3,
+      "climate_pref": "moderate",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中晚",
+        "ripening": "晚熟"
+      },
+      "vigor_pruning": "树势中，海拔园产量低叙事（待核）",
+      "diseases": "耐干旱较好；需防晚霜与秋雨",
+      "soil_logic": "火山灰土海拔分带决定酸度与香气（埃特纳叙事）",
+      "chemistry": "高酸、单宁细致但不低；颜色中等却结构不弱",
+      "interventions": [
+        "长浸皮+大桶陈年为传统取向",
+        "整串比例有产区差异（可选）"
+      ],
+      "sensory": {
+        "acidity": 8,
+        "tannin": 6,
+        "body": 5,
+        "alcohol": 6,
+        "aging": 7
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "红樱桃/草莓",
+            "compound": "—"
+          },
+          {
+            "name": "火山灰矿物感",
+            "compound": "感知描述（酸度+质地）"
+          }
+        ],
+        "secondary": [
+          "香料（橡木）"
+        ],
+        "tertiary": [
+          "泥土",
+          "干果（长陈）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "高酸红果轻盈",
+        "warm": "甜果香、单宁转熟"
+      },
+      "pairing": {
+        "logic": "高酸中单宁对位番茄酱汁与烤肉，火山红配意式餐是本源逻辑",
+        "chinese": [
+          "番茄牛腩",
+          "新疆烤羊肉串",
+          "香菇红烧肉"
+        ],
+        "western": [
+          "意面肉酱",
+          "西西里卡波纳拉（融合）",
+          "烤羊腿"
+        ],
+        "pitfalls": [
+          "年轻款单宁未整合时配清淡菜显涩"
+        ]
+      },
+      "trivia": [
+        "Nerello Cappuccio 是埃特纳的另一本土红品种（巾帽内雷洛），常与马斯卡莱塞混酿，勿混为一谈。",
+        "‘火山红=自动高级’是营销简化：海拔与园块差异远大于单一标签。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Passopisciaro (Etna)",
+          "region_id": "appellation-etna"
+        },
+        {
+          "name": "Terra Costantino (Etna)",
+          "region_id": "appellation-etna"
+        }
+      ],
+      "serving_temp": "14–17℃"
+    },
+    "mencia": {
+      "tier": 3,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟，避秋雨靠海拔"
+      },
+      "vigor_pruning": "老藤干作园为复兴叙事核心（待核产量数据）",
+      "diseases": "凉爽多雨产区需叶幕防腐（通则）",
+      "soil_logic": "片岩砾石排水佳增酸；河谷底土更丰满（比耶尔索叙事）",
+      "chemistry": "中酸中单宁、芳香细腻；过熟失酸是主要风险",
+      "interventions": [
+        "整串发酵比例为风格分歧点（可选）",
+        "橡木桶陈年长短为村庄表达变量"
+      ],
+      "sensory": {
+        "acidity": 7,
+        "tannin": 5,
+        "body": 5,
+        "alcohol": 6,
+        "aging": 6
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "紫罗兰",
+            "compound": "—"
+          },
+          {
+            "name": "红果",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "香料（橡木）"
+        ],
+        "tertiary": [
+          "泥土（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "花香高酸轻盈",
+        "warm": "果香浓、酸降"
+      },
+      "pairing": {
+        "logic": "中单宁高酸配烤肉与菌菇，轻盈款可配中餐清炒",
+        "chinese": [
+          "香菇炒牛肉",
+          "孜然烤羊排",
+          "红烧茄子"
+        ],
+        "western": [
+          "烤羊排",
+          "蘑菇烩饭"
+        ],
+        "pitfalls": [
+          "与神索（Cinsault）混淆：后者产地香气谱不同（加州旧藤叙事待核）"
+        ]
+      },
+      "trivia": [
+        "Jaen（葡萄牙杜奥产区名）与 Mencía 是否同一品种存在文献讨论（DNA 证据指向同源一方观点，待权威定论引用）。",
+        "比耶尔索‘新波尔多’式营销叙事须与具体村庄园区分开看。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Descendientes de J. Palacios (Bierzo)",
+          "region_id": "appellation-bierzo"
+        },
+        {
+          "name": "Losada Vinos de Finca (Bierzo)",
+          "region_id": "appellation-bierzo"
+        }
+      ],
+      "serving_temp": "14–16℃"
+    },
+    "carmenere": {
+      "tier": 2,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "早（霜风险）",
+        "veraison": "晚",
+        "ripening": "晚熟（成熟度是灵魂变量）"
+      },
+      "vigor_pruning": "树势旺盛结实率低，每穗双花序是其产量特性（通则待核）",
+      "diseases": "早发芽怕晚霜；未成熟采收青椒味重",
+      "soil_logic": "温暖河谷显熟果，深色土更浓（麦波叙事）",
+      "chemistry": "甲氧基吡嗪在未熟时突出青椒香，成熟后转甜果；单宁中高",
+      "interventions": [
+        "延迟采收保熟（与青椒味的权衡）",
+        "橡木陈年整合单宁常见"
+      ],
+      "sensory": {
+        "acidity": 6,
+        "tannin": 7,
+        "body": 7,
+        "alcohol": 7,
+        "aging": 7
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "黑樱桃/李子",
+            "compound": "—"
+          },
+          {
+            "name": "青椒（未熟）",
+            "compound": "甲氧基吡嗪类"
+          }
+        ],
+        "secondary": [
+          "香料/巧克力（橡木）"
+        ],
+        "tertiary": [
+          "烟草（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "青椒高酸紧致",
+        "warm": "甜果香料、青椒消退"
+      },
+      "pairing": {
+        "logic": "成熟款中高单宁配烤肉，青椒香需菜肴带辛香呼应",
+        "chinese": [
+          "青椒炒牛肉（呼应）",
+          "孜然烤羊肉",
+          "红烧牛腩"
+        ],
+        "western": [
+          "烤羊排",
+          "牛排配青椒酱"
+        ],
+        "pitfalls": [
+          "未熟年份配清淡菜必显青涩；与梅洛盲品混淆是经典考题"
+        ]
+      },
+      "trivia": [
+        "智利‘消失的梅洛’实为佳美娜的重新鉴定事件（1990 年代 DNA 鉴定叙事，细节待权威复核）。",
+        "蛇龙珠与佳美娜/品丽珠的基因渊源在中文文献中多有争议说法，本站标待核，不作定论。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Casa Lapostolle Clos Apalta",
+          "region_id": "region-colchagua"
+        },
+        {
+          "name": "Viña Almaviva (Puente Alto)",
+          "region_id": "appellation-alto-maipo"
+        }
+      ],
+      "serving_temp": "15–18℃"
+    }
   }
 }
