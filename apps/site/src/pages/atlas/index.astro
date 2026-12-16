@@ -15,10 +15,7 @@ const entityName = new Map(all.map((e) => [e.id, e.name.zh]));
 function mapLite(e: RegionEntity): RegionEntity {
   const a = e.attributes ?? {};
   return {
-    id: e.id,
-    entity_type: e.entity_type,
-    name: e.name,
-    parent_ids: e.parent_ids,
+    ...e,
     attributes: {
       centroid: a.centroid,
     },
