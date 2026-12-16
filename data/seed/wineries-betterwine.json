@@ -1,0 +1,3123 @@
+{
+  "description": "BetterWine decomposed winery profiles (pending). Prices/contacts excluded.",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-thorle",
+      "name": {
+        "zh": "托尔勒酒庄",
+        "en": "Weingut Thörle",
+        "aliases": [
+          "THÖRLE",
+          "托尔勒庄园"
+        ]
+      },
+      "parent_ids": [
+        "region-rheinhessen"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          8.18,
+          49.89
+        ],
+        "centroid_source": "manual-approx (Saulheim)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Spätburgunder"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "施埃博",
+            "en": "Scheurebe"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Saulheim)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（德国/酒庄级·地狱园·城堡山园·预言园等15张单页PDF，2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "vineyards": "Hölle / Schlossberg / Probstey 三特级园 + 村级与酒庄级地块",
+          "soils": "白垩-石灰岩为主，混黏土与壤土；Probstey 为黄沙与石灰岩（单页口径）",
+          "levels": "Gutswein 酒庄级 / Ortswein 村级 / 单一园特级园；Auslese、Beerenauslese、Spätlese 按-Prädikat 分级"
+        },
+        "wines": [
+          {
+            "name_zh": "HÖLLE Riesling trocken",
+            "name_en": "HÖLLE Riesling trocken",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "单一园特级园 Hölle · 干型",
+            "grapes": "雷司令",
+            "winemaking": "10月底手工采；压榨前带皮浸渍30小时；9个月德国橡木桶",
+            "aroma": "绚丽的花香在杯中飞扬，混合着杏干和橙干的神奇味道，细腻的汽油 味和复杂的咸新味以及石灰石矿物味。口感方面，酒体深沉、饱满、 浑然天成，具有令人惊叹的浓郁风味，口感悠长兼具复杂性。丰富的 酒体和无法比拟的细致，以其优雅，准"
+          },
+          {
+            "name_zh": "HÖLLE Riesling Auslese",
+            "name_en": "HÖLLE Riesling Auslese",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "单一园特级园 Hölle · Auslese",
+            "grapes": "雷司令",
+            "winemaking": "晚采手工逐串；带皮浸渍24小时；桶中陈酿5个月",
+            "aroma": "这款 Auslese 金帽的葡萄是在采摘过程中挑选出来的，含有一定量的 芽孢杆菌，因此葡萄汁的浓度较高。这款酒是 \"限量版\"，表现出很 多的细腻和张力，成熟水果的香气、细腻的酸度和完整的矿物质之间 的相互作用令人着迷。 "
+          },
+          {
+            "name_zh": "HÖLLE Riesling Beerenauslese",
+            "name_en": "HÖLLE Riesling Beerenauslese",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "单一园特级园 Hölle · Beerenauslese",
+            "grapes": "雷司令",
+            "winemaking": "贵腐逐粒精选；桶中陈酿5个月",
+            "aroma": "2019 年 Hölle Riesling BA 的 Oechsle 水平接近 150°， Beerenauslese 葡萄酒非常罕见，只有在天气条件非常特殊的年份才 有可能收获。充满了肉毒杆菌、蜂蜜、焦糖、杏干和辛辣的"
+          },
+          {
+            "name_zh": "HÖLLE Spätburgunder",
+            "name_en": "HÖLLE Spätburgunder",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "单一园特级园 Hölle",
+            "grapes": "黑皮诺",
+            "winemaking": "近50年树龄老克隆、产量15–25 hl/ha（资料口径）；22个月法国橡木桶"
+          },
+          {
+            "name_zh": "SCHLOSSBERG Scheurebe Auslese",
+            "name_en": "SCHLOSSBERG Scheurebe Auslese",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "单一园特级园 Schlossberg · Auslese",
+            "grapes": "施埃博",
+            "winemaking": "完全成熟葡萄；桶中陈酿5个月",
+            "aroma": "一款 \"多汁 \"的葡萄酒，带有浓郁的香气，呈现出成熟杏子、桃子 和蜂蜜的香气以及十分丰富的葡萄柚味。结尾有很好的整合，其十 足的酸度能和酒中其他成分达到巧妙的平衡，持久保持清爽活跃的 酸度，足以让酒在瓶中发展数年，同时展"
+          },
+          {
+            "name_zh": "PROBSTEY Riesling",
+            "name_en": "PROBSTEY Riesling",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "单一园特级园 Probstey · 干型",
+            "grapes": "雷司令",
+            "winemaking": "10月下旬手工采；带皮浸渍18小时；9个月德国橡木桶",
+            "aroma": "盛气凌人的花香在杯中纵情飞扬，同时伴着杏干和橙干的神奇味 道，细腻的汽油味和微妙的咸鲜味以及精致的石灰石矿物味。口感 上，这款酒深沉、饱满，完全无缝衔接，具有令人惊叹的浓郁风 味。香气丰盈而清爽，富有层次感和特有的矿物气"
+          },
+          {
+            "name_zh": "PROBSTEY Spätburgunder",
+            "name_en": "PROBSTEY Spätburgunder",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "单一园特级园 Probstey",
+            "grapes": "黑皮诺",
+            "winemaking": "9月中旬手工采、去梗；带皮自发发酵4周；22个月法国橡木桶",
+            "aroma": "令人惊艳的红樱桃香气，带着细腻的苦巧克力、泥土和乌米香，仿 佛使人沉浸在由成熟水果和细腻单宁构建的迷醉花园之中，尽享醉 人的芬芳。并且清爽的矿物质余味非常到位，富有张力，极致细腻 和矿物感，醇厚，单宁准确又如丝般的葡萄酒"
+          },
+          {
+            "name_zh": "SAULHEIM Riesling Kalkstein",
+            "name_en": "SAULHEIM Riesling Kalkstein",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "村级 · 石灰岩",
+            "grapes": "雷司令",
+            "winemaking": "10月底手工采；带皮浸渍24小时；60%不锈钢罐+40%老橡木桶自然发酵，桶中7个月",
+            "aroma": "漂亮的亮黄色，略微带有橙色。口感紧实干练，具有巨大的力量、 深度性和矿物质性。这款酒有一种硬朗结实的杏香，感觉像锯齿刀 一样锋利。口感非常好，带有浓郁的咸味和石灰石矿物味。这款酒 结构非常好，平衡。清新的酸度与矿物质的味"
+          },
+          {
+            "name_zh": "SAULHEIM Spätburgunder Kalkstein",
+            "name_en": "SAULHEIM Spätburgunder Kalkstein",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "村级 · 石灰岩",
+            "grapes": "黑皮诺",
+            "winemaking": "10月初手工采；带皮自发发酵4周、每日压帽3次；新桶33%+旧桶67%，22个月",
+            "aroma": "绍尔海姆的黑皮诺是一款浓郁的葡萄酒，拥有独特的果香，口感 丰富，余味悠长，呈红宝石色。特殊的年份特征让人联想到紫罗 兰和野生红色水果（莓果和樱桃）"
+          },
+          {
+            "name_zh": "THÖRLE Riesling trocken",
+            "name_en": "THÖRLE Riesling trocken",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "酒庄级 Gutswein · 干型",
+            "grapes": "雷司令",
+            "winemaking": "10月初手工采；带皮浸渍10小时；90%不锈钢罐+10%德国橡木桶，6个月",
+            "aroma": "颜色：艳丽的亮黄色，并带有微微少许绿色。 嗅觉：愉悦而强烈的桃子和杏子的味道。 口感：这是一款结构良好的葡萄酒，丰盈而柔和，带有浓郁的咸 味和矿物石灰石的味道，口感非常细腻，余韵优雅"
+          },
+          {
+            "name_zh": "THÖRLE Riesling feinherb",
+            "name_en": "THÖRLE Riesling feinherb",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "酒庄级 · 半干",
+            "grapes": "雷司令",
+            "winemaking": "10月初手工采；带皮浸渍14小时；不锈钢酒糟4个月100%自发发酵，5个月",
+            "aroma": "半干型的雷司令风格，让人联想到干型的卡比内特，色泽鲜黄。香 气纯正，丝丝入口，散发着青柠、青苹果、石灰石和野生酵母的柠 檬味。口感轻盈，味道浓郁，酸度明澈，重点突出，余味复杂。具 有令人惊叹的新鲜香草和油桃的香气，是一款"
+          },
+          {
+            "name_zh": "THÖRLE Chardonnay",
+            "name_en": "THÖRLE Chardonnay",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "酒庄级",
+            "grapes": "霞多丽",
+            "winemaking": "三地块手工采；带皮浸渍18小时；橡木桶自然发酵，酒糟上7个月"
+          },
+          {
+            "name_zh": "THÖRLE Spätburgunder",
+            "name_en": "THÖRLE Spätburgunder",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "酒庄级",
+            "grapes": "黑皮诺",
+            "winemaking": "9月下旬手工采；带皮自发发酵4周；新桶15%+旧桶85%，22个月"
+          },
+          {
+            "name_zh": "RÉSERVE Chardonnay",
+            "name_en": "RÉSERVE Chardonnay",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "珍藏 · Hölle 园",
+            "grapes": "霞多丽",
+            "winemaking": "勃艮第克隆、28年树龄（资料口径）；9个月法国橡木桶",
+            "aroma": "我们的 RÉSERVE 霞多丽呈现出极好的淡黄色，散发着浓郁而复杂的 烤杏仁味，带有轻微的烟熏味和黄色水果味。口感强劲，慷慨而坦 率。口感非常优美，具有很好的盐水矿物质味。 陈年潜力：5-15年 成分：酒精含量13%、含"
+          },
+          {
+            "name_zh": "THÖRLE Riesling Spätlese",
+            "name_en": "THÖRLE Riesling Spätlese",
+            "appellation": "Saulheim, Rheinhessen",
+            "type": "酒庄级 · 晚收",
+            "grapes": "雷司令",
+            "winemaking": "老藤小浆果；整串压榨+带皮浸渍；残糖约70–90 g/L 时降温停发酵，5个月",
+            "aroma": "来自老藤，小浆果，完全成熟，健康的葡萄。闻起来有成熟的黄色 水果和鲜花的香味。在酒糟丰富的口感中，这款酒浓郁而饱满，浓 烈而优雅，多汁而醇厚，但同时也有复杂、辛辣、悠长的柚子香气 和挥之不去的咸味。非常优雅，近乎丝滑的口"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/assets/thorle/sheet-01.jpg",
+            "caption": "Hölle 干型雷司令酒款单页（品牌资料页）"
+          },
+          {
+            "src": "/assets/thorle/sheet-06.jpg",
+            "caption": "Probstey 干型雷司令酒款单页（品牌资料页）"
+          },
+          {
+            "src": "/assets/thorle/sheet-05.jpg",
+            "caption": "Schlossberg 施埃博逐串精选酒款单页（品牌资料页）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              8.917,
+              50.252
+            ],
+            [
+              8.4799,
+              50.2013
+            ],
+            [
+              8.183,
+              50.2669
+            ],
+            [
+              7.8851,
+              50.0441
+            ],
+            [
+              7.7308,
+              49.8751
+            ],
+            [
+              7.4328,
+              49.6399
+            ],
+            [
+              7.6723,
+              49.5368
+            ],
+            [
+              8.0607,
+              49.6576
+            ],
+            [
+              8.32,
+              49.6844
+            ],
+            [
+              8.7407,
+              49.7928
+            ],
+            [
+              8.7382,
+              49.9964
+            ],
+            [
+              8.917,
+              50.252
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "位于莱茵黑森绍尔海姆的家族酒庄；三块特级园 Hölle（150–225m 南坡、白垩石灰岩）、Schlossberg（170–230m 西坡、重黏土）、Probstey（南坡坡度达35%、黄沙石灰岩，13世纪修道院文献）及村级/酒庄级系列。15 张酒款单页拆解建档。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-el-coto",
+      "name": {
+        "zh": "雄鹿堡",
+        "en": "El Coto de Rioja",
+        "aliases": [
+          "EL COTO DE RIOJA",
+          "El Coto"
+        ]
+      },
+      "parent_ids": [
+        "region-rioja"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -2.44,
+          42.51
+        ],
+        "centroid_source": "manual-approx (Oyón)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "丹魄",
+            "en": "Tempranillo"
+          },
+          {
+            "zh": "格拉西亚诺",
+            "en": "Graciano"
+          },
+          {
+            "zh": "维尤拉",
+            "en": "Viura"
+          },
+          {
+            "zh": "弗德乔",
+            "en": "Verdejo"
+          },
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Oyón)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（雄鹿堡.pptx（24页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded": 1970,
+          "vineyard_ha": 730,
+          "highest_vineyard": "Carbonera 碳博内拉园约840m（PPT 口径，称里奥哈海拔最高园）",
+          "winemaker": "技术总监 César Fernández（PPT）"
+        },
+        "wines": [
+          {
+            "name_zh": "雄鹿堡白葡萄酒",
+            "name_en": "El Coto Blanco",
+            "appellation": "Rioja",
+            "type": "干白",
+            "grapes": "维尤拉、弗德乔、长相思",
+            "winemaking": "上里奥哈高海拔园葡萄惰性气体冷藏，全程低温酿造（PPT）",
+            "aroma": "白色水果香",
+            "palate": "新鲜柑橘风味、清爽易饮",
+            "serving_temp": "7–8℃",
+            "pairing": "各类海鲜烧烤（PPT）"
+          },
+          {
+            "name_zh": "雄鹿堡陈酿红葡萄酒",
+            "name_en": "El Coto Crianza",
+            "appellation": "Rioja",
+            "type": "陈酿红",
+            "grapes": "丹魄",
+            "alcohol": "13.5%（PPT）",
+            "winemaking": "225L 美国橡木桶至少12个月 + 瓶陈至少6个月",
+            "aroma": "樱桃红带石榴红调；清新果香、香草与烤橡木",
+            "palate": "丝滑，香料风味持久"
+          },
+          {
+            "name_zh": "雄鹿堡伊玛兹珍藏红葡萄酒",
+            "name_en": "El Coto Imaz Reserva",
+            "appellation": "Rioja",
+            "type": "珍藏红",
+            "grapes": "丹魄",
+            "alcohol": "13.5%（PPT）",
+            "winemaking": "225L 美国橡木桶至少18个月 + 瓶陈至少18个月",
+            "aroma": "深樱桃红带石榴调；成熟果香与可可",
+            "palate": "饱满强劲而醇和，单宁成熟、酸度适中"
+          },
+          {
+            "name_zh": "雄鹿堡伊玛兹特级珍藏红葡萄酒",
+            "name_en": "El Coto Imaz Gran Reserva",
+            "appellation": "Rioja",
+            "type": "特级珍藏红",
+            "grapes": "丹魄、格拉西亚诺",
+            "alcohol": "13.5%（PPT）",
+            "winemaking": "美法橡木桶至少24个月 + 瓶陈至少36个月",
+            "aroma": "宝石红带褐调；红水分果干、烘烤椰子与皮革湿土等三类香",
+            "palate": "圆润，单宁丝滑，余味持久"
+          },
+          {
+            "name_zh": "雄鹿堡瑞尔红葡萄酒",
+            "name_en": "Coto Real",
+            "appellation": "Rioja",
+            "type": "高端红（COTO REAL）",
+            "grapes": "丹魄",
+            "alcohol": "14%（PPT）",
+            "winemaking": "多产地/多桶匠/多烘烤度桶陈24个月，不经下胶过滤，瓶陈至少18个月",
+            "aroma": "深樱桃红；红色森林浆果与摩卡咖啡",
+            "palate": "饱满丝滑，余味悠长"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/assets/el-coto/slide6-0-image11.jpg",
+            "caption": "雄鹿堡葡萄园（品牌PPT）"
+          },
+          {
+            "src": "/assets/el-coto/slide4-0-image8.jpg",
+            "caption": "酒庄历史页影像（品牌PPT）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -2.3297,
+              42.9771
+            ],
+            [
+              -2.5769,
+              43.0304
+            ],
+            [
+              -2.6754,
+              42.6994
+            ],
+            [
+              -2.6877,
+              42.498
+            ],
+            [
+              -2.7644,
+              42.2645
+            ],
+            [
+              -2.7179,
+              41.9393
+            ],
+            [
+              -2.4401,
+              41.9427
+            ],
+            [
+              -2.1612,
+              42.0588
+            ],
+            [
+              -2.0007,
+              42.3691
+            ],
+            [
+              -2.0512,
+              42.6607
+            ],
+            [
+              -2.235,
+              42.7643
+            ],
+            [
+              -2.3297,
+              42.9771
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "1970 年成立于里奥哈奥永（Oyón）的酒庄，坐落于 1548 年伊玛兹修道院旧址；葡萄园 730 公顷分布于上里奥哈、东里奥哈与阿拉维萨三子产区（演示口径）。隶属 Baron de Ley 集团（PPT 口径）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-donnafugata",
+      "name": {
+        "zh": "多娜佳塔",
+        "en": "Donnafugata",
+        "aliases": [
+          "DONNAFUGATA",
+          "多娜佳塔酒庄"
+        ]
+      },
+      "parent_ids": [
+        "region-sicily"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          12.43,
+          37.8
+        ],
+        "centroid_source": "manual-approx (Marsala winery)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "卡利坎特",
+            "en": "Carricante"
+          },
+          {
+            "zh": "马斯卡斯奈莱洛",
+            "en": "Nerello Mascalese"
+          },
+          {
+            "zh": "弗拉帕托",
+            "en": "Frappato"
+          },
+          {
+            "zh": "黑珍珠",
+            "en": "Nero d'Avola"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "亚历山大麝香",
+            "en": "Muscat of Alexandria"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Marsala winery)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（Donnafugata-资料中文.pptx（26页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "zones": "Contessa Entellina / Marsala / Pantelleria / Etna / Vittoria 五区（PPT）",
+          "practices": "Contessa Entellina 霞多丽夜采保香；全园禁用除草剂化肥、综合虫害监测（PPT 口径）"
+        },
+        "gallery": [
+          {
+            "src": "/assets/donnafugata/slide18-0-image38.jpg",
+            "caption": "Marsala 家族古老酒厂（品牌PPT）"
+          },
+          {
+            "src": "/assets/donnafugata/slide16-0-image32.jpg",
+            "caption": "Pantelleria 亚历山大麝香园（品牌PPT）"
+          },
+          {
+            "src": "/assets/donnafugata/slide3-0-image11.jpg",
+            "caption": "西西里岛（品牌PPT）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              13.0819,
+              37.8707
+            ],
+            [
+              12.9815,
+              38.0383
+            ],
+            [
+              12.6712,
+              38.1328
+            ],
+            [
+              12.2389,
+              38.1841
+            ],
+            [
+              12.1082,
+              37.9271
+            ],
+            [
+              11.8341,
+              37.8169
+            ],
+            [
+              11.9201,
+              37.6715
+            ],
+            [
+              12.1271,
+              37.5831
+            ],
+            [
+              12.3892,
+              37.4836
+            ],
+            [
+              12.7864,
+              37.5227
+            ],
+            [
+              13.0227,
+              37.6916
+            ],
+            [
+              13.0819,
+              37.8707
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "西西里 Rallo 家族酒庄（PPT 称160年历史、四五代人经营，待核）：五大产区——Contessa Entellina 实验田与夜采霞多丽、Marsala 1851 古老酒厂、Pantelleria 低矮藤 alberello（UNESCO 非遗栽培法）、Etna DOC（Carricante+Nerello Mascalese）、Vittoria（Frappato+Nero d'Avola）。酒名源自 Tomasi di Lampedusa《豹》与“逃亡的女人”传说（PPT 叙事）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-val-des-pins",
+      "name": {
+        "zh": "松谷庄",
+        "en": "Celliers du Val des Pins",
+        "aliases": [
+          "VAL DES PINS",
+          "松谷庄酒庄"
+        ]
+      },
+      "parent_ids": [
+        "region-languedoc"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          3.95,
+          43.75
+        ],
+        "centroid_source": "manual-approx (Montaud, Hérault)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "歌海娜",
+            "en": "Grenache"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "维奥尼",
+            "en": "Viognier"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Montaud, Hérault)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（南法/VP酒庄.pdf（22页画册），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded": 1938,
+          "vineyard_ha": 600,
+          "appellations": "IGP / Languedoc AOP / Grès de Montpellier / Saint-Drézéry",
+          "soils": "黏土-石灰岩、砾岩；Grès 区为红泥灰岩与硅质卵石冲积层（画册口径）"
+        },
+        "wines": [
+          {
+            "name_zh": "小松树梅洛",
+            "name_en": "Le Pin de Malige Merlot",
+            "appellation": "IGP",
+            "type": "干红",
+            "grapes": "100% 梅洛",
+            "alcohol": "14.0%（画册）",
+            "aroma": "新鲜红色果香与香料",
+            "palate": "可口宜人；限产65 hl/ha"
+          },
+          {
+            "name_zh": "小松树赤霞珠",
+            "name_en": "Le Pin de Malige Cabernet Sauvignon",
+            "appellation": "IGP",
+            "type": "干红",
+            "grapes": "100% 赤霞珠",
+            "alcohol": "14.0%（画册）",
+            "aroma": "成熟果香、辛香料与青椒",
+            "palate": "构架清晰；限产65 hl/ha"
+          },
+          {
+            "name_zh": "小松树维蒙蒂诺",
+            "name_en": "Le Pin de Malige Vermentino",
+            "appellation": "IGP",
+            "type": "干白",
+            "grapes": "100% 维蒙蒂诺",
+            "alcohol": "12.5%（画册）",
+            "aroma": "柑橘、梨与菠萝",
+            "palate": "香脆爽口"
+          },
+          {
+            "name_zh": "松谷庄40号梅洛",
+            "name_en": "Val des Pins Merlot Nº40",
+            "appellation": "IGP",
+            "type": "干红",
+            "grapes": "100% 梅洛",
+            "alcohol": "14.5%（画册）",
+            "winemaking": "40%酒液法国橡木桶陈酿9个月",
+            "aroma": "覆盆子、烤面包、香草",
+            "palate": "葡萄本味与橡木风味平衡；限产55 hl/ha"
+          },
+          {
+            "name_zh": "松谷庄云雾混酿",
+            "name_en": "Val des Pins Cuvée Nuage",
+            "appellation": "IGP",
+            "type": "干红",
+            "grapes": "60% 赤霞珠 + 40% 梅洛",
+            "alcohol": "14.0%（画册）",
+            "winemaking": "法国橡木桶陈酿9个月",
+            "aroma": "黑色水果、辛香料、烘烤与香草",
+            "palate": "精选成熟度葡萄；限产45 hl/ha"
+          },
+          {
+            "name_zh": "松谷庄朗格多克红",
+            "name_en": "Val des Pins Languedoc",
+            "appellation": "Languedoc AOP",
+            "type": "干红",
+            "grapes": "60% 歌海娜 + 40% 西拉",
+            "alcohol": "14.5%（画册）",
+            "winemaking": "精选坡地园；法国橡木桶9个月",
+            "palate": "橡木风味充沛；限产45 hl/ha"
+          },
+          {
+            "name_zh": "松谷庄蒙彼利埃砂岩红",
+            "name_en": "Val des Pins Grès de Montpellier",
+            "appellation": "Grès de Montpellier",
+            "type": "干红",
+            "grapes": "70% 西拉 + 30% 歌海娜",
+            "alcohol": "14.0%（画册）",
+            "winemaking": "水泥窖带酒泥培养9个月",
+            "aroma": "优雅花香",
+            "palate": "精选成熟葡萄；限产38 hl/ha"
+          },
+          {
+            "name_zh": "松谷庄圣德泽伊红",
+            "name_en": "Val des Pins Saint-Drézéry",
+            "appellation": "Saint-Drézéry",
+            "type": "干红",
+            "grapes": "80% 西拉 + 20% 歌海娜",
+            "alcohol": "14.0%（画册）",
+            "winemaking": "旧法国橡木桶陈酿12个月",
+            "palate": "南向红土坡与鹅卵石赋予强大酒体与精致香气；限产35 hl/ha"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/assets/val-des-pins/page11.jpg",
+            "caption": "Pic Saint-Loup—Saint-Christol 之间园地（品牌画册页）"
+          },
+          {
+            "src": "/assets/val-des-pins/page13.jpg",
+            "caption": "Grès de Montpellier 砂岩区（品牌画册页）"
+          },
+          {
+            "src": "/assets/val-des-pins/page3.jpg",
+            "caption": "蒙彼利埃北行葡萄园风貌（品牌画册页）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              4.7526,
+              43.7592
+            ],
+            [
+              4.705,
+              43.9677
+            ],
+            [
+              4.1982,
+              43.9905
+            ],
+            [
+              3.8589,
+              44.0037
+            ],
+            [
+              3.6297,
+              43.9029
+            ],
+            [
+              3.4462,
+              43.8074
+            ],
+            [
+              3.2754,
+              43.6572
+            ],
+            [
+              3.4501,
+              43.4945
+            ],
+            [
+              3.8566,
+              43.4514
+            ],
+            [
+              4.1975,
+              43.5254
+            ],
+            [
+              4.4608,
+              43.6161
+            ],
+            [
+              4.7526,
+              43.7592
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "1938 年蒙托酿酒合作社起家，1990 年代三家合作社合并；今约600公顷葡萄园、百余位种植者（画册口径）。旗下两个小产区：Grès de Montpellier（约10公顷，渐新世红泥灰岩+硅质砾石层）与 Saint-Drézéry（70–160m 南向红土坡、鹅卵石、海洋性微气候夜凉）。酒款单页分区建档至 IGP/AOP 三个层级。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-boudau",
+      "name": {
+        "zh": "宝豆酒庄",
+        "en": "Domaine Boudau",
+        "aliases": [
+          "DOMAINE BOUDAU"
+        ]
+      },
+      "parent_ids": [
+        "region-languedoc"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          2.59,
+          42.81
+        ],
+        "centroid_source": "manual-approx (Maury area; town per appellation geography, pending)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "黑歌海娜",
+            "en": "Grenache Noir"
+          },
+          {
+            "zh": "佳丽酿",
+            "en": "Carignan"
+          },
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "麝香",
+            "en": "Muscat"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Maury area; town per appellation geography, pending)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（法国宝豆酒庄.pdf（12页扫描画册，首页/酒款页转图识别），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "appellation": "Côtes du Roussillon Villages AOP",
+          "specialty": "天然甜葡萄酒 VDN 与 Muscat（画册口径）"
+        },
+        "wines": [
+          {
+            "name_zh": "宝豆柯尔特干红",
+            "name_en": "Boudau Clot del Pila",
+            "appellation": "Côtes du Roussillon Villages AOP",
+            "type": "干型红葡萄酒",
+            "grapes": "佳丽酿、黑歌海娜、西拉（画册页）",
+            "alcohol": "14.5%（画册页）",
+            "serving_temp": "18–20℃（画册页）",
+            "pairing": "烤乳鸽、萨拉米肠（画册页）"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/assets/boudau/page1.jpg",
+            "caption": "鲁西荣葡萄园公路景（品牌画册页）"
+          },
+          {
+            "src": "/assets/boudau/page4.jpg",
+            "caption": "Clot del Pila 干红酒款页（品牌画册）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              2.8784,
+              43.0655
+            ],
+            [
+              2.7405,
+              43.1348
+            ],
+            [
+              2.4901,
+              43.1336
+            ],
+            [
+              2.2405,
+              42.935
+            ],
+            [
+              2.1969,
+              42.7273
+            ],
+            [
+              2.0817,
+              42.4915
+            ],
+            [
+              2.3225,
+              42.4667
+            ],
+            [
+              2.5523,
+              42.5097
+            ],
+            [
+              2.7587,
+              42.6442
+            ],
+            [
+              3.1052,
+              42.7968
+            ],
+            [
+              3.2752,
+              43.0947
+            ],
+            [
+              2.8784,
+              43.0655
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "鲁西荣 Côtes du Roussillon Villages 家族酒庄：创办人 Hippolyte Boudau 1920年代起家，其子倾向干白的选种与黑歌海娜石灰质土壤种植、扩至66公顷（画册叙事，数字待核）；后以天然甜酒 VDN 与 Muscat 著称。人工采收自8月下旬至10月，限产、不用除草剂（画册口径）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-vineland",
+      "name": {
+        "zh": "威兰德酒庄",
+        "en": "Vineland Estates Winery",
+        "aliases": [
+          "VINELAND ESTATES WINERY",
+          "加拿大威兰德酒庄"
+        ]
+      },
+      "parent_ids": [
+        "region-niagara"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -79.07,
+          43.26
+        ],
+        "centroid_source": "manual-approx (Niagara-on-the-Lake)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "维达尔",
+            "en": "Vidal"
+          },
+          {
+            "zh": "卡贝纳佛朗",
+            "en": "Cabernet Franc"
+          },
+          {
+            "zh": "约翰尼斯堡雷司令",
+            "en": "Johannisberg Riesling"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Niagara-on-the-Lake)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（加拿大威兰德酒庄.pdf（21页扫描画册，p1–2转图），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded": 1979,
+          "vineyard": "约145英亩（画册口径）",
+          "system": "VQA 酒商质量联盟认证体系（画册：安大略3个DVA 尼亚加拉半岛/皮利岛/伊利湖北岸；BC 4个DVA）"
+        },
+        "wines": [
+          {
+            "name_zh": "威兰德冰酒",
+            "name_en": "Vineland Icewine (VQA)",
+            "appellation": "Niagara Peninsula VQA",
+            "type": "冰葡萄酒",
+            "grapes": "品种明细画册未逐款注明，待核",
+            "winemaking": "冬季严寒中冰葡萄采收酿造（画册主诉）"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/assets/vineland/page1.jpg",
+            "caption": "威兰德酒庄冬景封面（品牌画册页）"
+          },
+          {
+            "src": "/assets/vineland/page2.jpg",
+            "caption": "冰葡萄与雪地酒庄铭牌（品牌画册页）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -78.1849,
+              43.3923
+            ],
+            [
+              -78.5807,
+              43.4866
+            ],
+            [
+              -78.9433,
+              43.449
+            ],
+            [
+              -79.243,
+              43.5272
+            ],
+            [
+              -79.4021,
+              43.3615
+            ],
+            [
+              -79.9237,
+              43.2412
+            ],
+            [
+              -79.6054,
+              43.1066
+            ],
+            [
+              -79.5047,
+              42.9325
+            ],
+            [
+              -79.09,
+              42.8505
+            ],
+            [
+              -78.7793,
+              43.0774
+            ],
+            [
+              -78.3834,
+              43.1786
+            ],
+            [
+              -78.1849,
+              43.3923
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "1979 年创立于安大略尼亚加拉半岛（约145英亩、VQA 认证，画册口径），以冰酒著称；半岛北部受安大略湖湖效与尼亚加拉断崖气流庇护，冬季严寒利于冰葡萄——画册对湖效/断崖微气候有专段叙述。品种字段为尼亚加拉冰酒常见品种框架，逐款待官方酒款页复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-cono-sur",
+      "name": {
+        "zh": "柯诺苏",
+        "en": "Cono Sur",
+        "aliases": [
+          "CONO SUR",
+          "柯诺苏酒庄"
+        ]
+      },
+      "parent_ids": [
+        "country-chile"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -70.65,
+          -33.45
+        ],
+        "centroid_source": "manual-approx (Santiago; multi-valley estate, site pending)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Santiago; multi-valley estate, site pending)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（【丰德酒业】柯诺苏2019.03.pdf（8页扫描画册，p1转图），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded": 1993,
+          "vineyards": "智利40+葡萄园、约1400公顷（画册口径）",
+          "sustainability": "有机认证、碳中和叙事（画册页，待证）"
+        },
+        "wines": [
+          {
+            "name_zh": "O C I O 黑皮诺",
+            "name_en": "Cono Sur O C I O Pinot Noir",
+            "appellation": "智利（画册未标谷）",
+            "type": "干红",
+            "grapes": "黑皮诺"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/assets/cono-sur/page1.jpg",
+            "caption": "O C I O 黑皮诺瓶图（品牌画册封面）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -71.2727,
+              -33.2489
+            ],
+            [
+              -71.2197,
+              -33.4474
+            ],
+            [
+              -70.9309,
+              -33.5921
+            ],
+            [
+              -70.7038,
+              -33.7903
+            ],
+            [
+              -70.3032,
+              -33.8715
+            ],
+            [
+              -70.2196,
+              -33.666
+            ],
+            [
+              -69.9134,
+              -33.5727
+            ],
+            [
+              -70.1302,
+              -33.3482
+            ],
+            [
+              -70.4248,
+              -33.1796
+            ],
+            [
+              -70.7734,
+              -33.1016
+            ],
+            [
+              -70.9108,
+              -33.254
+            ],
+            [
+              -71.2727,
+              -33.2489
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "1993 年创立的智利大型酒庄集团（画册口径：智利40多个葡萄园、南北1400公顷）。以黑皮诺创新叙事著称：1999 年启动黑皮诺项目、2003 年推出智利首款顶级黑皮诺、2012 年瑜伽般低干预酿造叙事（画册页）。有机认证与碳中和叙事见画册 p3。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-misty-cove",
+      "name": {
+        "zh": "雾湾",
+        "en": "Misty Cove Wines",
+        "aliases": [
+          "MISTY COVE WINES"
+        ]
+      },
+      "parent_ids": [
+        "region-marlborough"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          173.99,
+          -41.51
+        ],
+        "centroid_source": "manual-approx (Blenheim, Marlborough)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Blenheim, Marlborough)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（雾湾酒庄介绍-中文版.pdf（20页扫描画册，p1转图；文件名与酒庄实名不符，已在档案注明），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded": 2008,
+          "region_focus": "Marlborough 多区位葡萄园组合（画册口径）"
+        },
+        "gallery": [
+          {
+            "src": "/assets/misty-cove/page1.jpg",
+            "caption": "马尔堡峡湾水景（品牌画册封面，避开人物页）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              174.2713,
+              -41.1005
+            ],
+            [
+              174.0588,
+              -41.0489
+            ],
+            [
+              173.8103,
+              -41.2236
+            ],
+            [
+              173.7441,
+              -41.4655
+            ],
+            [
+              173.5448,
+              -41.6904
+            ],
+            [
+              173.5866,
+              -41.9095
+            ],
+            [
+              173.7836,
+              -42.0046
+            ],
+            [
+              174.0716,
+              -41.9976
+            ],
+            [
+              174.2312,
+              -41.6662
+            ],
+            [
+              174.3082,
+              -41.4663
+            ],
+            [
+              174.4648,
+              -41.1907
+            ],
+            [
+              174.2713,
+              -41.1005
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "注意：源文件名为“雾湾酒庄介绍”，内页主体为 Misty Cove Wines（马尔堡），创办人 Andrew Bailey（曾为职业板球运动员，2008 年创品牌，2012 年回新西兰专注葡萄园与酿造；画册叙事）。与 Cloudy Bay 云雾之湾为不同酒庄，本档按内页实名建档。马尔堡多片葡萄园、不同区位与土壤布局（画册口径）。品种为马尔堡框架，具体酒款待官网复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-otu",
+      "name": {
+        "zh": "优途酒庄",
+        "en": "O:Tu Wines",
+        "aliases": [
+          "O:TU",
+          "优途酒庄"
+        ]
+      },
+      "parent_ids": [
+        "region-marlborough"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          173.99,
+          -41.51
+        ],
+        "centroid_source": "manual-approx (Blenheim, Marlborough)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "灰皮诺",
+            "en": "Pinot Gris"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "美乐",
+            "en": "Merlot"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Blenheim, Marlborough)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（OTU.jpg（销售价格表图片，仅取非价格字段），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "wines": [
+          {
+            "name_zh": "O:TU 经典长相思干白",
+            "name_en": "O:Tu Estate Sauvignon Blanc",
+            "appellation": "Marlborough",
+            "type": "Estate · 2022 · 12.5%（表内字段）",
+            "grapes": "100% 长相思"
+          },
+          {
+            "name_zh": "O:TU 经典灰皮诺干白",
+            "name_en": "O:Tu Estate Pinot Gris",
+            "appellation": "Marlborough",
+            "type": "Estate · 2022 · 12.5%",
+            "grapes": "100% 灰皮诺"
+          },
+          {
+            "name_zh": "O:TU 限量长相思干白",
+            "name_en": "O:Tu Limited Release Sauvignon Blanc",
+            "appellation": "Marlborough",
+            "type": "Limited Release · 2021 · 13%",
+            "grapes": "100% 长相思"
+          },
+          {
+            "name_zh": "O:TU 精品长相思干白",
+            "name_en": "O:Tu Single Vineyard Sauvignon Blanc",
+            "appellation": "Marlborough",
+            "type": "Single Vineyard · 2015 · 13%",
+            "grapes": "100% 长相思"
+          },
+          {
+            "name_zh": "O:TU 限量白中白起泡酒",
+            "name_en": "O:Tu Limited Release Blanc de Blancs Sparkling",
+            "appellation": "Marlborough",
+            "type": "Limited Release · 2018 · 13%",
+            "grapes": "霞多丽"
+          },
+          {
+            "name_zh": "O:TU 名庄长相思干白",
+            "name_en": "O:Tu Prestige Sauvignon Blanc",
+            "appellation": "Marlborough",
+            "type": "Prestige · 2015 · 14%",
+            "grapes": "100% 长相思"
+          },
+          {
+            "name_zh": "O:TU 经典黑皮诺干红",
+            "name_en": "O:Tu Estate Pinot Noir",
+            "appellation": "Marlborough",
+            "type": "Estate · 2017/2018 · 12.5%",
+            "grapes": "100% 黑皮诺"
+          },
+          {
+            "name_zh": "O:TU 限量黑皮诺干红",
+            "name_en": "O:Tu Limited Release Pinot Noir",
+            "appellation": "Marlborough",
+            "type": "Limited Release · 2021 · 13%",
+            "grapes": "100% 黑皮诺"
+          },
+          {
+            "name_zh": "O:TU 限量西拉干红",
+            "name_en": "O:Tu Limited Release Syrah",
+            "appellation": "Hawke's Bay",
+            "type": "Limited Release · 2018 · 13%",
+            "grapes": "100% 西拉"
+          },
+          {
+            "name_zh": "O:TU 珍藏高尔夫干红",
+            "name_en": "O:Tu Reserve Syrah",
+            "appellation": "Hawke's Bay",
+            "type": "Reserve · 2018 · 13%",
+            "grapes": "100% 西拉"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              174.785,
+              -41.2999
+            ],
+            [
+              174.4878,
+              -41.194
+            ],
+            [
+              174.1828,
+              -41.0705
+            ],
+            [
+              173.8077,
+              -41.3003
+            ],
+            [
+              173.6624,
+              -41.4446
+            ],
+            [
+              173.2263,
+              -41.6064
+            ],
+            [
+              173.2662,
+              -41.8142
+            ],
+            [
+              173.5702,
+              -41.9396
+            ],
+            [
+              174.0232,
+              -41.7552
+            ],
+            [
+              174.248,
+              -41.6352
+            ],
+            [
+              174.357,
+              -41.5168
+            ],
+            [
+              174.785,
+              -41.2999
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "新西兰马尔堡 O:Tu（优途）酒庄集团（MWE）中国销售表拆解：马尔堡与霍克斯湾双产区，Estate/Limited Release/Single Vineyard/Reserve/Prestige 等级别线。价格列已按治理规则剔除，仅保留酒款名、级别、产区、品种、年份、酒精度。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-eguren-ugarte",
+      "name": {
+        "zh": "埃古伦佳特",
+        "en": "Eguren Ugarte",
+        "aliases": [
+          "EGUREN UGARTE"
+        ]
+      },
+      "parent_ids": [
+        "appellation-rioja-alavesa"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -2.58,
+          42.55
+        ],
+        "centroid_source": "manual-approx (Rioja Alavesa; town pending)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "丹魄",
+            "en": "Tempranillo"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Rioja Alavesa; town pending)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（微信图片_20210617160425.jpg（Eguren Ugarte 销售单长图，仅取非价格字段），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "wines": [
+          {
+            "name_zh": "埃古伦佳特40红葡萄酒",
+            "name_en": "Eguren Ugarte Cuarenta 40",
+            "appellation": "Rioja Alavesa",
+            "type": "干红 · 2018 · 13%（单页字段）",
+            "grapes": "100% 丹魄",
+            "winemaking": "法国桶（第二年使用）3个月 + 瓶陈5个月",
+            "serving_temp": "14℃（单页字段）"
+          },
+          {
+            "name_zh": "埃古伦佳特50红葡萄酒",
+            "name_en": "Eguren Ugarte Cincuenta 50",
+            "appellation": "Rioja Alavesa",
+            "type": "老藤系列 · 50年树龄概念",
+            "grapes": "丹魄为主（单页细节待补）"
+          },
+          {
+            "name_zh": "埃古伦佳特80红葡萄酒",
+            "name_en": "Eguren Ugarte Ochenta 80",
+            "appellation": "Rioja Alavesa",
+            "type": "老藤系列 · 80年树龄概念",
+            "grapes": "丹魄为主（单页细节待补）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -2.5353,
+              43.2079
+            ],
+            [
+              -2.7468,
+              42.9286
+            ],
+            [
+              -3.0305,
+              42.8333
+            ],
+            [
+              -2.9094,
+              42.5038
+            ],
+            [
+              -2.7828,
+              42.3534
+            ],
+            [
+              -2.7248,
+              42.0782
+            ],
+            [
+              -2.5276,
+              42.236
+            ],
+            [
+              -2.2029,
+              42.0967
+            ],
+            [
+              -2.2596,
+              42.4801
+            ],
+            [
+              -2.2678,
+              42.7096
+            ],
+            [
+              -2.3192,
+              42.9874
+            ],
+            [
+              -2.5353,
+              43.2079
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "里奥哈阿拉维萨家族酒庄（长图销售单拆解，仅取技术字段，价格剔除）。“周年纪念/老藤系列”40/50/80 对应葡萄树树龄：刻意不过滤、较短桶陈与微氧化，转而追求风土与品种（长图叙事）。长图下段酒款未逐页转录，待补。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-finca-abril",
+      "name": {
+        "zh": "四月庄园",
+        "en": "Finca Abril",
+        "aliases": [
+          "FINCA ABRIL"
+        ]
+      },
+      "parent_ids": [
+        "region-uco-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.08,
+          -33.72
+        ],
+        "centroid_source": "manual-approx (La Consulta, Uco Valley)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (La Consulta, Uco Valley)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（微信图片_20210617160341.jpg（Finca Abril 销售单长图，仅取非价格字段），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "vineyard": "La Consulta, Uco Valley，海拔1034m（单页口径）"
+        },
+        "wines": [
+          {
+            "name_zh": "四月庄园思乡曲马尔贝克",
+            "name_en": "Finca Abril Parcela F Malbec",
+            "appellation": "Uco Valley",
+            "type": "干红 · 2019 · 13.4%（单页字段）",
+            "grapes": "100% 马尔贝克",
+            "winemaking": "手工采、去梗后24–26℃不锈钢发酵约7天（无表皮发酵叙事）；10%酒液三次用桶陈3个月",
+            "palate": "光滑活泼直接，适合小吃、比萨、意面与三明治（单页）",
+            "serving_temp": "13–15℃（单页）"
+          },
+          {
+            "name_zh": "四月庄园小夜曲马尔贝克",
+            "name_en": "Finca Abril Terroir Malbec",
+            "appellation": "Uco Valley",
+            "type": "干红 · 2018 · 14.5%（单页字段）",
+            "grapes": "100% 马尔贝克",
+            "winemaking": "低温发酵+放血法，9℃预浸渍冷浸后发酵，地下酒窖法国桶陈12个月（单页）",
+            "aroma": "浓郁红果、李子与紫罗兰",
+            "serving_temp": "16–18℃（单页）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -68.4619,
+              -33.4811
+            ],
+            [
+              -68.7414,
+              -33.4307
+            ],
+            [
+              -68.9842,
+              -33.3663
+            ],
+            [
+              -69.3141,
+              -33.4758
+            ],
+            [
+              -69.4757,
+              -33.6653
+            ],
+            [
+              -69.6308,
+              -33.8432
+            ],
+            [
+              -69.5471,
+              -33.99
+            ],
+            [
+              -69.2989,
+              -34.0266
+            ],
+            [
+              -68.9961,
+              -34.0695
+            ],
+            [
+              -68.6751,
+              -33.895
+            ],
+            [
+              -68.4893,
+              -33.685
+            ],
+            [
+              -68.4619,
+              -33.4811
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "阿根廷门多萨优克山谷拉孔苏尔塔（La Consulta）酒庄（长图销售单拆解，仅取技术字段，价格剔除）。园海拔1034米、22年树龄、高架；手工剪摘入10kg盒，分选后不锈钢发酵，低单宁取向（单页叙事）。长图下段未逐页转录。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-catena-zapata",
+      "name": {
+        "zh": "卡帝娜萨帕塔",
+        "en": "Catena Zapata",
+        "aliases": [
+          "CATENA ZAPATA",
+          "卡帝娜酒庄"
+        ]
+      },
+      "parent_ids": [
+        "region-uco-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.1333,
+          -33.6167
+        ],
+        "centroid_source": "manual-approx (region-uco-valley centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (region-uco-valley centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded": 1902,
+          "vineyards": "门多萨著名 GI 1050–1700m 不同冷凉气候地块（手册口径）"
+        },
+        "wines": [
+          {
+            "name_zh": "Adrianna Vineyard 系列",
+            "name_en": "Adrianna Vineyard",
+            "appellation": "Tupungato / Gualtallary 一带（手册叙事）",
+            "type": "高海拔单园系列",
+            "grapes": "马尔贝克等（逐款待核）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -69.8183,
+              -33.3933
+            ],
+            [
+              -69.7354,
+              -33.612
+            ],
+            [
+              -69.4749,
+              -33.7876
+            ],
+            [
+              -69.1632,
+              -33.7999
+            ],
+            [
+              -68.8075,
+              -34.0152
+            ],
+            [
+              -68.5951,
+              -33.8887
+            ],
+            [
+              -68.672,
+              -33.695
+            ],
+            [
+              -68.706,
+              -33.5347
+            ],
+            [
+              -68.9231,
+              -33.3669
+            ],
+            [
+              -69.2152,
+              -33.3825
+            ],
+            [
+              -69.4291,
+              -33.3931
+            ],
+            [
+              -69.8183,
+              -33.3933
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "1902 年创建的阿根廷家族酒庄（手册）：以复兴马尔贝克与安第斯山麓极高海拔风土闻名；Adrianna Vineyard 海拔近5000英尺被手册称为“南美特级园”（修辞口径）。旁系含圣胡安 Pyros（Pedernal Valley 石灰岩冷凉谷）等品牌线（手册）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-luigi-bosca",
+      "name": {
+        "zh": "路易波斯卡",
+        "en": "Luigi Bosca",
+        "aliases": [
+          "LUIGI BOSCA",
+          "波斯卡酒庄"
+        ]
+      },
+      "parent_ids": [
+        "appellation-lujan-de-cuyo"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -68.873,
+          -32.998
+        ],
+        "centroid_source": "manual-approx (appellation-lujan-de-cuyo centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (appellation-lujan-de-cuyo centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded": 1901,
+          "note": "参与创立 Luján de Cuyo DOC（1989，手册口径）"
+        },
+        "wines": [
+          {
+            "name_zh": "路易波斯卡马尔贝克",
+            "name_en": "Luigi Bosca Malbec",
+            "appellation": "Luján de Cuyo / Mendoza",
+            "type": "干红（手册酒单页出现）",
+            "grapes": "马尔贝克"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -69.1776,
+              -32.7168
+            ],
+            [
+              -69.1621,
+              -32.875
+            ],
+            [
+              -69.2809,
+              -33.0257
+            ],
+            [
+              -69.0346,
+              -33.1981
+            ],
+            [
+              -68.7961,
+              -33.4634
+            ],
+            [
+              -68.6416,
+              -33.304
+            ],
+            [
+              -68.2731,
+              -33.3893
+            ],
+            [
+              -68.3069,
+              -33.1109
+            ],
+            [
+              -68.5455,
+              -32.8481
+            ],
+            [
+              -68.7881,
+              -32.5996
+            ],
+            [
+              -69.0708,
+              -32.5747
+            ],
+            [
+              -69.1776,
+              -32.7168
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "1901 年 Don Leoncio Arizu 创建、现由第四代家族管理的门多萨酒庄（手册）；1989 年参与创立阿根廷第一个 DOC 卢汉德库约。有机/可持续等细节待官网复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-caro",
+      "name": {
+        "zh": "凯洛酒庄",
+        "en": "Bodegas CARO",
+        "aliases": [
+          "BODEGAS CARO",
+          "拉菲罗斯柴尔德凯洛"
+        ]
+      },
+      "parent_ids": [
+        "appellation-lujan-de-cuyo"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -68.873,
+          -32.998
+        ],
+        "centroid_source": "manual-approx (appellation-lujan-de-cuyo centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (appellation-lujan-de-cuyo centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded_partnership": 1999,
+          "vineyards": "Luján de Cuyo 1000–1100m；Uco Valley (Tunuyán/Tupungato/San Carlos) 1100–1400m（手册）"
+        },
+        "wines": [
+          {
+            "name_zh": "凯洛混酿红葡萄酒",
+            "name_en": "CARO (Cabernet Sauvignon–Malbec blend)",
+            "appellation": "Mendoza",
+            "type": "混酿红",
+            "grapes": "赤霞珠 + 马尔贝克（手册定位）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -69.4595,
+              -32.8946
+            ],
+            [
+              -69.5969,
+              -33.0939
+            ],
+            [
+              -69.2397,
+              -33.2607
+            ],
+            [
+              -68.864,
+              -33.2426
+            ],
+            [
+              -68.4667,
+              -33.3539
+            ],
+            [
+              -68.3469,
+              -33.174
+            ],
+            [
+              -68.2295,
+              -33.0169
+            ],
+            [
+              -68.2871,
+              -32.7945
+            ],
+            [
+              -68.6657,
+              -32.6337
+            ],
+            [
+              -69.0776,
+              -32.6422
+            ],
+            [
+              -69.4229,
+              -32.7016
+            ],
+            [
+              -69.4595,
+              -32.8946
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "DBR Lafite（拉菲罗斯柴尔德集团）与 Catena 家族 1999 年合资（手册）：Catena 提供门多萨高海拔风土与马尔贝克土壤知识，DBR 提供赤霞珠种植酿造与混酿专长。园选 Luján de Cuyo 1000–1100m 与 Uco Valley 1100–1400m（手册）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-salentein",
+      "name": {
+        "zh": "萨兰亭",
+        "en": "Bodegas Salentein",
+        "aliases": [
+          "SALENTEIN",
+          "萨兰亭酒庄"
+        ]
+      },
+      "parent_ids": [
+        "region-uco-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.1333,
+          -33.6167
+        ],
+        "centroid_source": "manual-approx (region-uco-valley centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (region-uco-valley centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "vineyards": "Uco Valley 1050–1700m 多地块（手册口径）",
+          "winemaker": "José (Pepe) Galante（手册）"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -68.8686,
+              -33.0243
+            ],
+            [
+              -69.137,
+              -33.2166
+            ],
+            [
+              -69.2779,
+              -33.4238
+            ],
+            [
+              -69.503,
+              -33.5801
+            ],
+            [
+              -69.6186,
+              -33.902
+            ],
+            [
+              -69.4204,
+              -34.0261
+            ],
+            [
+              -69.2069,
+              -33.946
+            ],
+            [
+              -69.0212,
+              -33.9925
+            ],
+            [
+              -68.9341,
+              -33.7288
+            ],
+            [
+              -68.7577,
+              -33.5198
+            ],
+            [
+              -68.8834,
+              -33.3795
+            ],
+            [
+              -68.8686,
+              -33.0243
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "1990 年代末起在优克山谷开拓高海拔种植的家族酒庄（手册称优克山谷最大酒庄、庄园地块1050–1700m 冷凉气候）。酿酒师 José Galante 被手册称为“阿根廷现代酿酒之父”（修辞）。姐妹品牌 Callia（圣胡安）与 Pyros（Pedernal Valley）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-el-esteco",
+      "name": {
+        "zh": "艾斯德科",
+        "en": "El Esteco",
+        "aliases": [
+          "EL ESTECO"
+        ]
+      },
+      "parent_ids": [
+        "region-cafayate"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -65.9667,
+          -26.0833
+        ],
+        "centroid_source": "manual-approx (region-cafayate centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "特浓情",
+            "en": "Torrontés"
+          },
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          },
+          {
+            "zh": "丹娜",
+            "en": "Tannat"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (region-cafayate centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "altitude": "约1700m（手册口径）",
+          "group": "Grupo Peñaflor"
+        },
+        "wines": [
+          {
+            "name_zh": "艾斯德科老藤特浓情",
+            "name_en": "El Esteco Old Vines Torrontés",
+            "appellation": "Calchaquí Valley / Cafayate",
+            "type": "干白 · 13.5%（手册页）",
+            "grapes": "特浓情"
+          },
+          {
+            "name_zh": "艾斯德科老藤马尔贝克",
+            "name_en": "El Esteco Old Vines Malbec",
+            "appellation": "Calchaquí Valley / Cafayate",
+            "type": "干红 · 14.5%（手册页）",
+            "grapes": "马尔贝克"
+          },
+          {
+            "name_zh": "艾斯德科至高红葡萄酒",
+            "name_en": "El Esteco Altimus",
+            "appellation": "Calchaquí Valley / Cafayate",
+            "type": "高端混酿 · 15%（手册页）",
+            "grapes": "马尔贝克、赤霞珠、品丽珠、丹娜"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -66.6748,
+              -25.9605
+            ],
+            [
+              -66.5339,
+              -26.1724
+            ],
+            [
+              -66.1539,
+              -26.2318
+            ],
+            [
+              -65.9503,
+              -26.3946
+            ],
+            [
+              -65.6726,
+              -26.3502
+            ],
+            [
+              -65.3286,
+              -26.301
+            ],
+            [
+              -65.3134,
+              -26.0941
+            ],
+            [
+              -65.4616,
+              -25.8866
+            ],
+            [
+              -65.8682,
+              -25.8898
+            ],
+            [
+              -66.1057,
+              -25.8349
+            ],
+            [
+              -66.4806,
+              -25.7974
+            ],
+            [
+              -66.6748,
+              -25.9605
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "佩娜弗洛集团旗下酒庄，位于卡尔查基山谷核心、海拔约1700m 大陆沙漠气候（手册）。基本品种含特浓情、马尔贝克、赤霞珠、品丽珠与丹娜。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-las-moras",
+      "name": {
+        "zh": "黑莓酒庄",
+        "en": "Finca Las Moras",
+        "aliases": [
+          "FINCA LAS MORAS"
+        ]
+      },
+      "parent_ids": [
+        "country-argentina"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -64.5,
+          -35.4
+        ],
+        "centroid_source": "manual-approx (country-argentina centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (country-argentina centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "region_focus": "Pedernal Valley, San Juan（手册）"
+        },
+        "wines": [
+          {
+            "name_zh": "黑莓大西拉",
+            "name_en": "Finca Las Moras Gran Syrah",
+            "appellation": "Pedernal Valley, San Juan",
+            "type": "干红",
+            "grapes": "西拉",
+            "note": "手册称其为新世界最佳西拉（2014 口径）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -64.0136,
+              -35.3555
+            ],
+            [
+              -64.1759,
+              -35.264
+            ],
+            [
+              -64.2561,
+              -35.072
+            ],
+            [
+              -64.6563,
+              -35.0507
+            ],
+            [
+              -64.926,
+              -35.2156
+            ],
+            [
+              -64.9207,
+              -35.3792
+            ],
+            [
+              -64.9634,
+              -35.5102
+            ],
+            [
+              -64.733,
+              -35.5637
+            ],
+            [
+              -64.5635,
+              -35.8075
+            ],
+            [
+              -64.1407,
+              -35.7031
+            ],
+            [
+              -64.1568,
+              -35.4721
+            ],
+            [
+              -64.0136,
+              -35.3555
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "以 Pedernal Valley（火石谷）石灰质高海拔与大昼夜温差为卖点的阿根廷畅销品牌（手册：销量称阿根廷最佳，Nielsen 2019 口径待核）。产品线含 Alma Mora、Dadá、Gran Syrah 等（手册）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-falasco",
+      "name": {
+        "zh": "法拉斯科",
+        "en": "Falasco Wines",
+        "aliases": [
+          "FALASCO",
+          "法拉斯科葡萄酒"
+        ]
+      },
+      "parent_ids": [
+        "region-uco-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.1333,
+          -33.6167
+        ],
+        "centroid_source": "manual-approx (region-uco-valley centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (region-uco-valley centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded": 1939,
+          "yield": "约500,000瓶/年（手册口径）"
+        },
+        "wines": [
+          {
+            "name_zh": "法拉斯科爱曼德马尔贝克",
+            "name_en": "Falasco Hermandad Malbec",
+            "appellation": "Uco Valley",
+            "type": "干红",
+            "grapes": "马尔贝克"
+          },
+          {
+            "name_zh": "法拉斯科爱曼德霞多丽",
+            "name_en": "Falasco Hermandad Chardonnay",
+            "appellation": "Uco Valley",
+            "type": "干白",
+            "grapes": "霞多丽"
+          },
+          {
+            "name_zh": "法拉斯科爱曼德品丽珠",
+            "name_en": "Falasco Hermandad Cabernet Franc",
+            "appellation": "Uco Valley",
+            "type": "干红",
+            "grapes": "品丽珠"
+          },
+          {
+            "name_zh": "法拉斯科爱曼德混酿",
+            "name_en": "Falasco Hermandad Blend",
+            "appellation": "Uco Valley",
+            "type": "混酿红",
+            "grapes": "45%马尔贝克、30%赤霞珠等（手册页残缺，余待核）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -69.7206,
+              -33.5752
+            ],
+            [
+              -69.4904,
+              -33.702
+            ],
+            [
+              -69.3152,
+              -33.7822
+            ],
+            [
+              -69.0758,
+              -33.9266
+            ],
+            [
+              -68.8986,
+              -33.7762
+            ],
+            [
+              -68.6429,
+              -33.724
+            ],
+            [
+              -68.6643,
+              -33.5824
+            ],
+            [
+              -68.8251,
+              -33.4714
+            ],
+            [
+              -69.007,
+              -33.3022
+            ],
+            [
+              -69.3284,
+              -33.3643
+            ],
+            [
+              -69.4543,
+              -33.4881
+            ],
+            [
+              -69.7206,
+              -33.5752
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "1939 年起的家族企业、第四代经营（手册），年产约50万瓶（手册口径）。Hermandad（爱曼德）系列来自优克山谷（手册酒单页）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-ramanegra",
+      "name": {
+        "zh": "藤说酒庄",
+        "en": "Rama Negra",
+        "aliases": [
+          "RAMANEGRA",
+          "藤说"
+        ]
+      },
+      "parent_ids": [
+        "appellation-lujan-de-cuyo"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -68.873,
+          -32.998
+        ],
+        "centroid_source": "manual-approx (appellation-lujan-de-cuyo centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (appellation-lujan-de-cuyo centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "founded": 1937,
+          "vineyard_ha": 300
+        },
+        "wines": [
+          {
+            "name_zh": "藤说 Altisimo 顶级红",
+            "name_en": "Rama Negra Altisimo",
+            "appellation": "Luján de Cuyo",
+            "type": "顶级系列（手册四线之一）",
+            "grapes": "待核"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -68.6635,
+              -32.3951
+            ],
+            [
+              -68.9306,
+              -32.398
+            ],
+            [
+              -69.0902,
+              -32.7484
+            ],
+            [
+              -69.3602,
+              -32.9794
+            ],
+            [
+              -69.3371,
+              -33.3175
+            ],
+            [
+              -69.1301,
+              -33.4378
+            ],
+            [
+              -68.9587,
+              -33.641
+            ],
+            [
+              -68.6991,
+              -33.4436
+            ],
+            [
+              -68.638,
+              -33.1113
+            ],
+            [
+              -68.6103,
+              -32.9118
+            ],
+            [
+              -68.5535,
+              -32.6436
+            ],
+            [
+              -68.6635,
+              -32.3951
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "1937 年建厂、Luján de Cuyo 约300公顷自有葡萄园（手册）：安第斯雪山灌溉、干燥山地气候与高日照。产品四线（手册）：100%品种经典、珍藏、单一园与顶级 Altisimo。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-rutini",
+      "name": {
+        "zh": "瑞帝利",
+        "en": "Rutini Wines",
+        "aliases": [
+          "RUTINI WINES"
+        ]
+      },
+      "parent_ids": [
+        "region-uco-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.1333,
+          -33.6167
+        ],
+        "centroid_source": "manual-approx (region-uco-valley centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (region-uco-valley centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "altitude": "1050–1200m（手册口径）",
+          "pioneer": "1925 年优克山谷先行种植（手册叙事）"
+        },
+        "wines": [
+          {
+            "name_zh": "Felipe Rutini 旗舰系列",
+            "name_en": "Felipe Rutini",
+            "appellation": "Uco Valley / Mendoza",
+            "type": "顶级系列（手册称 Tupungato 厂生产）",
+            "grapes": "待逐款核"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -69.4099,
+              -33.3529
+            ],
+            [
+              -69.69,
+              -33.3699
+            ],
+            [
+              -69.5802,
+              -33.6395
+            ],
+            [
+              -69.4171,
+              -33.9512
+            ],
+            [
+              -69.0909,
+              -33.9145
+            ],
+            [
+              -68.7806,
+              -34.1006
+            ],
+            [
+              -68.7019,
+              -33.9077
+            ],
+            [
+              -68.6194,
+              -33.7274
+            ],
+            [
+              -68.9293,
+              -33.5283
+            ],
+            [
+              -69.072,
+              -33.3601
+            ],
+            [
+              -69.2889,
+              -33.266
+            ],
+            [
+              -69.4099,
+              -33.3529
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "Felipe Rutini 创立、1925 年率先在优克山谷种葡萄（手册叙事）；Tupungato 新厂 2008 年动工（手册），葡萄园海拔1050–1200m、逾400公顷（手册口径）。首席酿酒师 Mariano Di Paola（1993 年起，手册）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-trapiche",
+      "name": {
+        "zh": "翠帝酒庄",
+        "en": "Trapiche",
+        "aliases": [
+          "TRAPICHE"
+        ]
+      },
+      "parent_ids": [
+        "region-mendoza"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -68.8444,
+          -32.8897
+        ],
+        "centroid_source": "manual-approx (region-mendoza centroid)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "维欧尼",
+            "en": "Viognier"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (region-mendoza centroid)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "BetterWine 资料拆解（2021 阿根廷葡萄酒峰会手册（16页），2026-12-16）；数字为资料方自述，待官方资料复核。"
+          }
+        },
+        "estates": {
+          "group": "Grupo Peñaflor",
+          "history_note": "手册自述130多年历史；创立年字段存在内部矛盾，待核"
+        },
+        "wines": [
+          {
+            "name_zh": "翠帝 Iscay 马尔贝克–品丽珠",
+            "name_en": "Trapiche Iscay Malbec–Cabernet Franc",
+            "appellation": "Mendoza",
+            "type": "干红 · 14.5%（手册页）",
+            "grapes": "马尔贝克、品丽珠"
+          },
+          {
+            "name_zh": "翠帝徽章马尔贝克",
+            "name_en": "Trapiche Broquel Malbec",
+            "appellation": "Mendoza",
+            "type": "干红 · 14%（手册页）",
+            "grapes": "马尔贝克"
+          },
+          {
+            "name_zh": "翠帝金牌马尔贝克",
+            "name_en": "Trapiche Medalla Malbec",
+            "appellation": "Mendoza",
+            "type": "干红 · 14%（手册页）",
+            "grapes": "马尔贝克"
+          },
+          {
+            "name_zh": "翠帝 Iscay 西拉–维欧尼",
+            "name_en": "Trapiche Iscay Syrah–Viognier",
+            "appellation": "Mendoza",
+            "type": "干红 · 14.8%（手册页）",
+            "grapes": "西拉、维欧尼"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -69.0874,
+              -32.4552
+            ],
+            [
+              -69.3663,
+              -32.4665
+            ],
+            [
+              -69.3524,
+              -32.7954
+            ],
+            [
+              -69.1325,
+              -33.0841
+            ],
+            [
+              -68.9358,
+              -33.3629
+            ],
+            [
+              -68.7509,
+              -33.177
+            ],
+            [
+              -68.433,
+              -33.3826
+            ],
+            [
+              -68.3599,
+              -33.1291
+            ],
+            [
+              -68.4302,
+              -32.8188
+            ],
+            [
+              -68.6214,
+              -32.5257
+            ],
+            [
+              -68.8899,
+              -32.3827
+            ],
+            [
+              -69.0874,
+              -32.4552
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "佩娜弗洛集团旗下、门多萨的阿根廷最大生产商之一（手册：130多年历史、出口80多个国家与地区）。手册特色页“found in 1983”与“130多年”矛盾，疑为版面误植（应为1883待核），本档只取“130多年”口径并标注冲突。"
+    }
+  ]
+}

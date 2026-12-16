@@ -1,13 +1,61 @@
 {
   "method": "Wikipedia intro anchor cross-check (existence + grape mention). No article prose stored.",
   "checked_at": "2026-12-15",
-  "verified": 2,
-  "total": 3,
+  "verified": 3,
+  "total": 8,
   "records": [
     {
-      "id": "appellation-sicilia-doc",
-      "title": "Sicilia (wine)",
-      "article_title": "Sicilia (wine)",
+      "id": "region-california",
+      "title": "California wine",
+      "article_title": "California wine",
+      "qid": "Q1134713",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [
+          "Cabernet Sauvignon",
+          "Merlot",
+          "Pinot Noir",
+          "Chardonnay",
+          "Sauvignon Blanc"
+        ],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": null,
+        "coord_close": null,
+        "anchor": "own"
+      },
+      "result": "verified"
+    },
+    {
+      "id": "region-san-juan",
+      "title": "Argentine wine",
+      "article_title": "Argentine wine",
+      "qid": "Q238914",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": true,
+        "country_ok": true,
+        "coord_article": [
+          -68.98,
+          -30.87
+        ],
+        "coord_close": true,
+        "anchor": "parent:Argentine wine",
+        "parent_title": "Argentine wine",
+        "parent_mentions_entity": true,
+        "parent_grapes": [
+          "Syrah",
+          "Malbec",
+          "Bonarda"
+        ]
+      },
+      "result": "verified"
+    },
+    {
+      "id": "appellation-pedernal-valley",
+      "title": "Pedernal Valley",
+      "article_title": "Pedernal Valley",
       "qid": null,
       "checks": {
         "article_exists": false,
@@ -17,54 +65,128 @@
         "coord_article": null,
         "coord_close": null,
         "anchor": "own",
+        "parent_title": "San Juan Province, Argentina",
+        "parent_mentions_entity": false,
+        "parent_grapes": []
+      },
+      "result": "pending"
+    },
+    {
+      "id": "appellation-pantelleria",
+      "title": "Pantelleria",
+      "article_title": "Pantelleria",
+      "qid": "Q481758",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": false,
+        "coord_article": [
+          11.9925,
+          36.7875
+        ],
+        "coord_close": true,
+        "anchor": "own",
         "parent_title": "Sicily",
+        "parent_mentions_entity": true,
+        "parent_grapes": []
+      },
+      "result": "pending"
+    },
+    {
+      "id": "appellation-saulheim",
+      "title": "Saulheim",
+      "article_title": "Saulheim",
+      "qid": "Q630067",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": false,
+        "coord_article": [
+          8.1564,
+          49.8789
+        ],
+        "coord_close": true,
+        "anchor": "own",
+        "parent_title": "Rheinhessen",
         "parent_mentions_entity": false,
         "parent_grapes": [
-          "Nero d'Avola",
-          "Catarratto",
-          "Frappato"
+          "Riesling",
+          "Scheurebe"
         ]
       },
       "result": "pending"
     },
     {
-      "id": "appellation-cerasuolo-vittoria",
-      "title": "Cerasuolo di Vittoria",
-      "article_title": "Cerasuolo di Vittoria",
-      "qid": "Q1054633",
+      "id": "appellation-cotes-du-roussillon-villages",
+      "title": "Côtes du Roussillon",
+      "article_title": "Côtes du Roussillon AOC",
+      "qid": "Q1151010",
       "checks": {
         "article_exists": true,
         "grape_mentioned": [
-          "Frappato",
-          "Nero d'Avola"
+          "Grenache Noir",
+          "Carignan",
+          "Syrah"
         ],
         "grape_ok": true,
         "country_ok": false,
-        "coord_article": null,
-        "coord_close": null,
+        "coord_article": [
+          2.8956,
+          42.8653
+        ],
+        "coord_close": true,
         "anchor": "own"
       },
       "result": "verified"
     },
     {
-      "id": "appellation-marsala",
-      "title": "Marsala wine",
-      "article_title": "Marsala wine",
-      "qid": "Q842052",
+      "id": "appellation-gres-de-montpellier",
+      "title": "Grès de Montpellier",
+      "article_title": "Grès de Montpellier",
+      "qid": null,
       "checks": {
-        "article_exists": true,
-        "grape_mentioned": [
-          "Grillo",
-          "Catarratto",
-          "Inzolia"
-        ],
-        "grape_ok": true,
+        "article_exists": false,
+        "grape_mentioned": [],
+        "grape_ok": false,
         "country_ok": false,
         "coord_article": null,
         "coord_close": null,
-        "anchor": "own"
+        "anchor": "own",
+        "parent_title": "Languedoc-Roussillon wine",
+        "parent_mentions_entity": false,
+        "parent_grapes": [
+          "Syrah",
+          "Grenache"
+        ]
       },
-      "result": "verified"
+      "result": "pending"
+    },
+    {
+      "id": "appellation-saint-drezery",
+      "title": "Saint-Drézéry",
+      "article_title": "Saint-Drézéry",
+      "qid": "Q520242",
+      "checks": {
+        "article_exists": true,
+        "grape_mentioned": [],
+        "grape_ok": false,
+        "country_ok": false,
+        "coord_article": [
+          3.9828,
+          43.7342
+        ],
+        "coord_close": true,
+        "anchor": "own",
+        "parent_title": "Languedoc-Roussillon wine",
+        "parent_mentions_entity": false,
+        "parent_grapes": [
+          "Syrah",
+          "Grenache"
+        ]
+      },
+      "result": "pending"
     }
   ]
 }

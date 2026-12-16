@@ -1,0 +1,1000 @@
+{
+  "description": "Wave 7 from BetterWine decomposition (pending).",
+  "entities": [
+    {
+      "entity_type": "region",
+      "id": "region-california",
+      "name": {
+        "zh": "加利福尼亚",
+        "en": "California",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-us"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -119.42,
+          37.18
+        ],
+        "centroid_source": "manual-approx (California geographic centre)",
+        "wiki_title": "California wine",
+        "size_class": "L",
+        "terroir": {
+          "climate": "沿海地中海性至内陆河谷大陆性，纬度与海拔/海风调节显著（海报组群框架，逐AVA待核）",
+          "soil": "花岗岩、沉积与火山来源多样（泛述，逐区待核）",
+          "terrain": "海岸山脉—中央河谷—内陆山地纵深",
+          "human": "AVA 体系覆盖南北多组群（海报编号列示）；可持续种植体系见下方素材段"
+        },
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          }
+        ],
+        "classification": {
+          "summary": "美国第一大葡萄酒州（通则框架）；本页以加州 AVA 海报组群为结构锚点",
+          "qualifier": "逐 AVA 法定界定待 TTB/TTB 名录复核"
+        },
+        "masterclass": {
+          "source": "BetterWine 拆解：AAVAsPoste.pdf（加州 AVA 海报，1页）+ California Sustainable Winegrowing Program brochure（Wine Institute, 2013）+ TopReasonsCAWinesEco2020",
+          "stats": [
+            {
+              "label": "加州 AVA 海报结构",
+              "value": "按地理组群编号列示（Far North / Central Coast / Inland Valleys 等）",
+              "qualifier": "海报单页，编号至百位以上；现行 AVA 名录待 TTB 复核"
+            }
+          ],
+          "soils": [
+            {
+              "zone": "Napa Valley 组群",
+              "text": "海报以 Napa Valley 为母项列 Atlas Peak 等子 AVA（27–42 编号段）"
+            },
+            {
+              "zone": "北海岸组群",
+              "text": "Mendocino Ridge、Pine Mountain-Cloverdale Peak、Potter Valley、Redwood Valley、Yorkville Highlands 等（海报）"
+            },
+            {
+              "zone": "中央海岸组群",
+              "text": "Livermore Valley、San Francisco Bay 等（海报）"
+            },
+            {
+              "zone": "内陆河谷组群",
+              "text": "Sacramento 一带 Alta Mesa、Borden Ranch 等（海报）"
+            }
+          ],
+          "history_points": [
+            "California Sustainable Winegrowing：可持续为环境友好、社会公平、经济可行的综合实践集合（Wine Institute brochure 口径）",
+            "Certified Sustainable 为第三方年度验证（2020 Eco 单页口径）；有益昆虫、绵羊除草等为手册举例实践"
+          ]
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "L",
+          "approx_radius_km": 180.0,
+          "polygon": [
+            [
+              -118.5601,
+              39.1969
+            ],
+            [
+              -119.5047,
+              39.0332
+            ],
+            [
+              -120.1603,
+              38.0672
+            ],
+            [
+              -120.895,
+              37.2854
+            ],
+            [
+              -120.7547,
+              36.3824
+            ],
+            [
+              -120.5216,
+              35.5723
+            ],
+            [
+              -119.7339,
+              35.5813
+            ],
+            [
+              -119.0748,
+              36.1952
+            ],
+            [
+              -117.9449,
+              36.4341
+            ],
+            [
+              -117.7588,
+              37.6321
+            ],
+            [
+              -117.6969,
+              38.8388
+            ],
+            [
+              -118.5601,
+              39.1969
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (California geographic centre)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "California wine | Q1134713 | https://en.wikipedia.org/wiki/California_wine",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "BetterWine 拆解：AAVAsPoste.pdf 海报 + California Sustainable Winegrowing brochure。国家层素材落位于本州页（country 实体无详情页，2026-12-16 修正）。"
+    },
+    {
+      "entity_type": "region",
+      "id": "region-san-juan",
+      "name": {
+        "zh": "圣胡安省",
+        "en": "San Juan",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-argentina"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -68.85,
+          -31.52
+        ],
+        "centroid_source": "manual-approx (San Juan city)",
+        "wiki_title": "San Juan Province, Argentina",
+        "size_class": "M",
+        "terroir": {
+          "climate": "阿根廷西部安第斯山麓干旱区（手册库约产区叙事）",
+          "soil": "冲积扇与山麓土（待逐区核）",
+          "terrain": "圣胡安河谷至安第斯前麓",
+          "human": "省级产区，下辖 Pedernal Valley 等 GI（峰会手册海拔表）"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "类比达",
+            "en": "Bonarda"
+          }
+        ],
+        "classification": {
+          "summary": "阿根廷西部大产区之一（手册称库约产量居前）",
+          "qualifier": "面积数据为峰会手册43/53英尺英亩口径混排，引用须标源"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              -67.5652,
+              -30.8935
+            ],
+            [
+              -67.9708,
+              -30.6069
+            ],
+            [
+              -68.7583,
+              -30.9531
+            ],
+            [
+              -69.3015,
+              -31.1131
+            ],
+            [
+              -69.8448,
+              -31.4518
+            ],
+            [
+              -69.9062,
+              -31.846
+            ],
+            [
+              -69.5035,
+              -31.9815
+            ],
+            [
+              -69.4226,
+              -32.5271
+            ],
+            [
+              -68.5984,
+              -32.2614
+            ],
+            [
+              -67.9251,
+              -31.8483
+            ],
+            [
+              -67.888,
+              -31.3912
+            ],
+            [
+              -67.5652,
+              -30.8935
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (San Juan city)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Argentine wine | Q238914 | https://en.wikipedia.org/wiki/Argentine_wine",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "BetterWine 拆解：2021 阿根廷葡萄酒峰会手册。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-pedernal-valley",
+      "name": {
+        "zh": "火石谷",
+        "en": "Pedernal Valley",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-san-juan"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.05,
+          -31.75
+        ],
+        "centroid_source": "manual-approx (Pedernal Valley)",
+        "wiki_title": "Pedernal Valley",
+        "size_class": "S",
+        "terroir": {
+          "climate": "高海拔冷凉、大昼夜温差达20℃（手册）",
+          "soil": "石灰质（钙质）土壤，4.8亿年石灰岩地质叙事（手册）",
+          "terrain": "安第斯山麓高谷",
+          "human": "新兴冷凉 GI，Salentein 旗下 Pyros 与黑莓酒庄均以此谷为核心（手册）"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          }
+        ],
+        "classification": {
+          "summary": "GI（Geographic Indication），海拔1150–1400m（手册海拔表）",
+          "qualifier": "新晋产区，法规细节待官方 GI 名录复核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              -69.1807,
+              -31.1629
+            ],
+            [
+              -69.2539,
+              -31.4678
+            ],
+            [
+              -69.389,
+              -31.6038
+            ],
+            [
+              -69.3799,
+              -31.877
+            ],
+            [
+              -69.2675,
+              -32.1723
+            ],
+            [
+              -69.0447,
+              -32.0524
+            ],
+            [
+              -68.8045,
+              -32.3057
+            ],
+            [
+              -68.7531,
+              -32.0017
+            ],
+            [
+              -68.7414,
+              -31.7634
+            ],
+            [
+              -68.7265,
+              -31.4408
+            ],
+            [
+              -68.986,
+              -31.4452
+            ],
+            [
+              -69.1807,
+              -31.1629
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Pedernal Valley)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "BetterWine 拆解：峰会手册 p3 海拔表 + p9/p11 酒庄页。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-pantelleria",
+      "name": {
+        "zh": "潘泰莱里亚",
+        "en": "Pantelleria",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-sicily"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          11.97,
+          36.78
+        ],
+        "centroid_source": "manual-approx (Pantelleria island)",
+        "wiki_title": "Pantelleria",
+        "size_class": "S",
+        "terroir": {
+          "climate": "地中海岛屿强风干旱（PPT）",
+          "soil": "干燥火山岩梯田（PPT）",
+          "terrain": "火山岛梯田地块",
+          "human": "低矮 alberello 藤蔓抗风栽培，被 PPT 称为 UNESCO 非遗可持续农业实践；晚期 Donnafugata 等酒庄单一种植园"
+        },
+        "grapes": [
+          {
+            "zh": "亚历山大麝香",
+            "en": "Muscat of Alexandria"
+          }
+        ],
+        "classification": {
+          "summary": "DOC（状态待官方名录复核）；以亚历山大麝香（Zibibbo）干白与风干甜酒著称（通则框架）",
+          "qualifier": "DOCG/DOC 状态与甜酒法规待核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              12.2266,
+              37.428
+            ],
+            [
+              11.9439,
+              37.1483
+            ],
+            [
+              11.784,
+              36.9945
+            ],
+            [
+              11.487,
+              36.8068
+            ],
+            [
+              11.6447,
+              36.5762
+            ],
+            [
+              11.6971,
+              36.3596
+            ],
+            [
+              11.9053,
+              36.3979
+            ],
+            [
+              12.1639,
+              36.2646
+            ],
+            [
+              12.233,
+              36.6522
+            ],
+            [
+              12.3413,
+              36.8884
+            ],
+            [
+              12.3409,
+              37.1542
+            ],
+            [
+              12.2266,
+              37.428
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Pantelleria island)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "BetterWine 拆解：Donnafugata-资料中文.pptx p16-17。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-saulheim",
+      "name": {
+        "zh": "绍尔海姆村",
+        "en": "Saulheim",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rheinhessen"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          8.18,
+          49.89
+        ],
+        "centroid_source": "manual-approx (Saulheim)",
+        "wiki_title": "Saulheim",
+        "size_class": "S",
+        "terroir": {
+          "climate": "莱茵黑森西部丘陵南坡，Hölle 谷地小气候升温快且防风（单页）",
+          "soil": "白垩-石灰岩为主混黏土壤土（单页）",
+          "terrain": "两山夹峙南坡（Hölle）、西坡露天剧场（Schlossberg）、35%南坡（Probstey）",
+          "human": "Thörle 等酒庄三特级园所在地；Probstey 13世纪见于修道院文献（单页）"
+        },
+        "grapes": [
+          {
+            "zh": "雷司令",
+            "en": "Riesling"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Spätburgunder"
+          },
+          {
+            "zh": "施埃博",
+            "en": "Scheurebe"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          }
+        ],
+        "classification": {
+          "summary": "村级法定产区（Ortswein 层级框架）；园级 Hölle/Probstey/Schlossberg 为特级园（Große Lage 框架待官方名录核）",
+          "qualifier": "VDP/法定园级名录待复核；本页为村级锚点"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              8.3368,
+              50.2062
+            ],
+            [
+              8.135,
+              50.4203
+            ],
+            [
+              7.9722,
+              50.0837
+            ],
+            [
+              7.5773,
+              49.9177
+            ],
+            [
+              7.8809,
+              49.7399
+            ],
+            [
+              7.7467,
+              49.3558
+            ],
+            [
+              8.0868,
+              49.4548
+            ],
+            [
+              8.3637,
+              49.4941
+            ],
+            [
+              8.4489,
+              49.7844
+            ],
+            [
+              8.6183,
+              49.9922
+            ],
+            [
+              8.5873,
+              50.219
+            ],
+            [
+              8.3368,
+              50.2062
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Saulheim)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "BetterWine 拆解：Thörle 15 张单页。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-cotes-du-roussillon-villages",
+      "name": {
+        "zh": "鲁西荣村庄",
+        "en": "Côtes du Roussillon Villages",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-languedoc"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          2.85,
+          42.75
+        ],
+        "centroid_source": "manual-approx (Roussillon piedmont)",
+        "wiki_title": "Côtes du Roussillon",
+        "size_class": "M",
+        "terroir": {
+          "climate": "地中海炎热干燥，Tramontane 风（通则框架）",
+          "soil": "页岩与石灰岩、砾石（通则框架）",
+          "terrain": "罗讷河至比利牛斯山南法丘陵带，卡尼古峰地标（画册）",
+          "human": "以干红与天然甜酒 VDN 双著称；卡尼古峰与地中海同框为产区视觉锚点（画册叙事）"
+        },
+        "grapes": [
+          {
+            "zh": "黑歌海娜",
+            "en": "Grenache Noir"
+          },
+          {
+            "zh": "佳丽酿",
+            "en": "Carignan"
+          },
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          }
+        ],
+        "classification": {
+          "summary": "AOP（村庄级），Domaine Boudau 等家族酒庄所在",
+          "qualifier": "村庄界定与克鲁名录待 INAO 复核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "M",
+          "approx_radius_km": 95.0,
+          "polygon": [
+            [
+              3.8768,
+              42.967
+            ],
+            [
+              3.5947,
+              43.1606
+            ],
+            [
+              3.0864,
+              43.1892
+            ],
+            [
+              2.4567,
+              43.2565
+            ],
+            [
+              2.1386,
+              42.9229
+            ],
+            [
+              1.7755,
+              42.6645
+            ],
+            [
+              1.7073,
+              42.3421
+            ],
+            [
+              1.8599,
+              41.8705
+            ],
+            [
+              2.882,
+              42.1928
+            ],
+            [
+              3.8827,
+              42.1924
+            ],
+            [
+              4.1975,
+              42.667
+            ],
+            [
+              3.8768,
+              42.967
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Roussillon piedmont)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "verified",
+            "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
+            "evidence": "Côtes du Roussillon | Q1151010 | https://en.wikipedia.org/wiki/C%C3%B4tes_du_Roussillon_AOC",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "BetterWine 拆解：法国宝豆酒庄.pdf。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-gres-de-montpellier",
+      "name": {
+        "zh": "蒙彼利埃砂岩",
+        "en": "Grès de Montpellier",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-languedoc"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          3.93,
+          43.68
+        ],
+        "centroid_source": "manual-approx (Montpellier)",
+        "wiki_title": "Grès de Montpellier",
+        "size_class": "S",
+        "terroir": {
+          "climate": "地中海，Hérault 河谷至 Pic Saint-Loup 一带（画册）",
+          "soil": "渐新世红色泥灰岩 + 高山硅质砾石冲积层，贫瘠多石（画册）",
+          "terrain": "埃罗河谷至沿海的丘陵带",
+          "human": "Val des Pins 约10公顷园位于蒙彼利埃西部（画册口径）"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "歌海娜",
+            "en": "Grenache"
+          }
+        ],
+        "classification": {
+          "summary": "朗格多克 AOP 下地理命名（画册称小产区）",
+          "qualifier": "法定层级（AOP 分区命名）待 INAO 复核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              3.5562,
+              43.8711
+            ],
+            [
+              3.1922,
+              43.8171
+            ],
+            [
+              3.5188,
+              43.5884
+            ],
+            [
+              3.7535,
+              43.358
+            ],
+            [
+              4.0701,
+              43.407
+            ],
+            [
+              4.4157,
+              43.3271
+            ],
+            [
+              4.3213,
+              43.5457
+            ],
+            [
+              4.604,
+              43.6724
+            ],
+            [
+              4.3495,
+              43.9446
+            ],
+            [
+              3.9084,
+              44.06
+            ],
+            [
+              3.6457,
+              43.9862
+            ],
+            [
+              3.5562,
+              43.8711
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Montpellier)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "article_not_found；no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "BetterWine 拆解：VP酒庄.pdf p13。"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-saint-drezery",
+      "name": {
+        "zh": "圣德泽伊",
+        "en": "Saint-Drézéry",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-languedoc"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          4.08,
+          43.73
+        ],
+        "centroid_source": "manual-approx (Saint-Drézéry)",
+        "wiki_title": "Saint-Drézéry",
+        "size_class": "S",
+        "terroir": {
+          "climate": "海洋性微气候，黑山与塞文山庇护，夜凉、降雨低于朗格多克均值（画册）",
+          "soil": "南向红土坡，表覆鹅卵石、砾岩与红泥灰岩（画册）",
+          "terrain": "海拔70–160m 岗峦南向坡",
+          "human": "Val des Pins 园在镇南（画册口径）"
+        },
+        "grapes": [
+          {
+            "zh": "西拉",
+            "en": "Syrah"
+          },
+          {
+            "zh": "歌海娜",
+            "en": "Grenache"
+          }
+        ],
+        "classification": {
+          "summary": "小产区克鲁（画册口径）",
+          "qualifier": "法定克鲁状态待 INAO 复核"
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              3.3684,
+              44.1536
+            ],
+            [
+              3.6324,
+              43.839
+            ],
+            [
+              3.6351,
+              43.6564
+            ],
+            [
+              3.955,
+              43.5435
+            ],
+            [
+              4.1808,
+              43.4784
+            ],
+            [
+              4.4324,
+              43.4334
+            ],
+            [
+              4.6576,
+              43.4928
+            ],
+            [
+              4.7359,
+              43.6876
+            ],
+            [
+              4.4266,
+              43.9179
+            ],
+            [
+              4.0927,
+              44.0128
+            ],
+            [
+              3.7241,
+              44.1814
+            ],
+            [
+              3.3684,
+              44.1536
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Saint-Drézéry)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "no_listed_grape_in_intro",
+            "checked_at": "2026-12-15"
+          }
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-16T00:00:00Z",
+      "notes": "BetterWine 拆解：VP酒庄.pdf p14。"
+    }
+  ]
+}

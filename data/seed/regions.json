@@ -2799,6 +2799,46 @@
             "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
             "evidence": "Rioja wine region | Q1569384 | https://en.wikipedia.org/wiki/Rioja_DOCa"
           }
+        },
+        "masterclass": {
+          "source": "BetterWine 拆解：《里奥哈中文教材资料》（Rioja Wine Educator Program 中译本，85页）+《Rioja 线上课》（2022）",
+          "stats": [
+            {
+              "label": "法定地位",
+              "value": "1925 DO / 1991 西班牙首个 DOCa",
+              "qualifier": "线上课口径"
+            },
+            {
+              "label": "葡萄园面积",
+              "value": "约65,000公顷",
+              "qualifier": "线上课称西班牙带头产区，时点待官方复核"
+            },
+            {
+              "label": "子产区",
+              "value": "Rioja Alta / Alavesa / Baja 三区",
+              "qualifier": "教材第三章；Alta 西部大西洋影响，Baja 东部地中海炎热"
+            }
+          ],
+          "soils": [
+            {
+              "zone": "黏土-石灰岩土",
+              "text": "黄褐色、有机质少而富石灰、排水一般；根系可达一米以下石质底土（教材 2.1）"
+            },
+            {
+              "zone": "富铁黏土",
+              "text": "深红褐色、厚实紧实；根生长慢，果香直接新鲜（教材 2.1）"
+            },
+            {
+              "zone": "冲积土",
+              "text": "Ebro 河边平原最主要土壤，约占 Baja 子区土壤50%（教材）"
+            }
+          ],
+          "history_points": [
+            "产区沿 Ebro 河上游分布，横跨三个自治区，与同名自治区不完全重合（教材）",
+            "19世纪 Riscal 与 Murrieta 侯爵引入波尔多风格与橡木桶技术；法国根瘤蚜危机外溢需求间接促进里奥哈发展（线上课/教材叙事）",
+            "陈年分级为产区传统：Crianza/Reserva/Gran Reserva 按桶陈+瓶陈年限（教材第三章，量化表见西班牙讲座）"
+          ],
+          "quality_control": "教材第四章：葡萄园/采收/酒窖三阶段质量管理 + 评定与装瓶后管理；酒庄类型分自产型/合作社/熟化商/批发商（教材）"
         }
       },
       "verification_status": "verified",
@@ -3016,7 +3056,54 @@
             "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
             "evidence": "Ribera del Duero | Q2167338 | https://en.wikipedia.org/wiki/Ribera_del_Duero"
           }
-        }
+        },
+        "masterclass": {
+          "source": "BetterWine 拆解：《西班牙精品葡萄酒入门讲座：杜埃罗河岸 & 卢埃达》（北京 2021-03-09，36页）",
+          "stats": [
+            {
+              "label": "葡萄园面积",
+              "value": "23,640公顷",
+              "qualifier": "讲座页口径（2021）"
+            },
+            {
+              "label": "酒庄数量",
+              "value": "300+",
+              "qualifier": "讲座口径"
+            },
+            {
+              "label": "海拔",
+              "value": "最高达1,100m",
+              "qualifier": "讲座口径"
+            },
+            {
+              "label": "年降雨/日照",
+              "value": "400–600mm / 超2,200小时",
+              "qualifier": "讲座口径；夏季可达40℃、冬季严寒为大陆性气候定性"
+            }
+          ],
+          "soils": [
+            {
+              "zone": "第三纪沉积基底",
+              "text": "广阔古老基底，部分第三纪沉积；无定形泥砂土/黏土层间夹石灰岩与泥灰岩，有时含钙质结核（讲座土壤段）"
+            }
+          ],
+          "history_points": [
+            "Vaccea de Pintia（佩尼亚费尔一带）遗迹显示公元前5世纪已有葡萄酒贸易（讲座叙事）",
+            "12世纪克鲁尼（勃艮第）僧侣定居 Valbuena 并开始酿酒；1295年女王批准 Roa 首个葡萄种植园收获法规（讲座）",
+            "地下酒窖传统：Aranda de Duero、Peñafiel、Sotillo de la Ribera 等主镇地下酒窖群（讲座）",
+            "地方丹魄称 Tinto Fino / Tinta del País：皮厚早熟，成于短生长季与极端气候（讲座品种段）"
+          ]
+        },
+        "gallery": [
+          {
+            "src": "/assets/duero-rueda/slide23-0-image29.jpg",
+            "caption": "杜埃罗河岸气候与土壤（讲座PPT）"
+          },
+          {
+            "src": "/assets/duero-rueda/slide22-0-image4.jpg",
+            "caption": "杜埃罗河岸产区信息页影像（讲座PPT）"
+          }
+        ]
       },
       "verification_status": "verified",
       "source_ids": [
@@ -6519,6 +6606,96 @@
             "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
             "evidence": "Mendoza wine region | Q166014 | https://en.wikipedia.org/wiki/Mendoza_wine"
           }
+        },
+        "masterclass": {
+          "source": "BetterWine 拆解：《2021 阿根廷葡萄酒商业峰会手册》（16页，含51条全国 GI 海拔表；门多萨为表内核心省份组）",
+          "stats": [
+            {
+              "label": "GI/IG 海拔带",
+              "value": "全表51条",
+              "qualifier": "峰会手册 p3 地图页（2021）"
+            },
+            {
+              "label": "海拔跨度",
+              "value": "4m（Río Negro 下游）至 3,329m（Humahuaca）",
+              "qualifier": "手册表内极值"
+            },
+            {
+              "label": "门多萨份额",
+              "value": "约占全国产量80%",
+              "qualifier": "手册产区页口径"
+            }
+          ],
+          "soils": [
+            {
+              "zone": "Humahuaca（Jujuy）",
+              "text": "海拔 2,720–3,329m"
+            },
+            {
+              "zone": "Cachi（Salta）",
+              "text": "海拔 2,320–3,111m"
+            },
+            {
+              "zone": "Cafayate（Salta）",
+              "text": "海拔 1,550–2,020m；卡尔查基山谷"
+            },
+            {
+              "zone": "San Carlos（Salta）",
+              "text": "海拔 1,530–1,905m"
+            },
+            {
+              "zone": "Tinogasta（Catamarca）",
+              "text": "海拔 1,110–2,050m"
+            },
+            {
+              "zone": "Famatina（La Rioja）",
+              "text": "海拔 1,375–1,850m"
+            },
+            {
+              "zone": "Pedernal（San Juan）",
+              "text": "海拔 1,150–1,400m；石灰质冷凉谷"
+            },
+            {
+              "zone": "Calingasta（San Juan）",
+              "text": "海拔 1,350–1,730m"
+            },
+            {
+              "zone": "Jáchal（San Juan）",
+              "text": "海拔 950–1,210m"
+            },
+            {
+              "zone": "Uco Valley（Mendoza）",
+              "text": "海拔 860–1,610m；含 Tupungato（Gualtallary 等）、Tunuyán（Los Chacayes 等）、San Carlos（La Consulta、Paraje Altamira 等）"
+            },
+            {
+              "zone": "Luján de Cuyo（Mendoza）",
+              "text": "海拔 590–670m；含 Agrelo、Perdriel、Las Compuertas 等地块"
+            },
+            {
+              "zone": "South Mendoza（San Rafael / General Alvear）",
+              "text": "海拔 430–885m"
+            },
+            {
+              "zone": "Río Negro Upper Valley",
+              "text": "海拔 180–265m"
+            },
+            {
+              "zone": "Río Negro Lower Valley",
+              "text": "海拔 4–16m（全表最低）"
+            },
+            {
+              "zone": "Comarca Andina Paralelo 42（Chubut）",
+              "text": "海拔 200–270m"
+            },
+            {
+              "zone": "Médanos（Buenos Aires）",
+              "text": "海拔 30–34m"
+            }
+          ],
+          "history_points": [
+            "手册将阿根廷分北部（高海拔3000–10000英尺叙事）、库约（“沙漠之地”，2300–5500英尺）、巴塔哥尼亚（世界最南端葡萄园叙事）三大板块",
+            "Torrontés Riojano 被手册称为萨尔塔风土最佳表达之一（修辞口径）"
+          ]
         }
       },
       "verification_status": "verified",
@@ -7112,6 +7289,25 @@
             "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
             "evidence": "Wine in China | Q832472 | https://en.wikipedia.org/wiki/Wine_in_China"
           }
+        },
+        "masterclass": {
+          "source": "BetterWine 拆解：《贺兰山东麓产区品鉴之旅》（17页文旅手册）",
+          "stats": [
+            {
+              "label": "列级酒庄名录（手册路线）",
+              "value": "西夏王玉泉 / 长和翡翠 / 长城天赋 / 志辉原石 / 迦南美地 / 银色高地 / 美贺 / 立兰",
+              "qualifier": "文旅手册路线口径，非官方评级名录"
+            },
+            {
+              "label": "纬度叙事",
+              "value": "北纬38°",
+              "qualifier": "手册封面口径"
+            }
+          ],
+          "history_points": [
+            "路线串联：镇北堡西部影城、西夏陵、水洞沟、漫葡小镇、闽宁镇红酒一条街等精华景点 + 列级酒庄庄主解读工艺（手册）",
+            "本库已建档的银色高地、西夏王等酒庄与该名录重叠，新增名录酒庄待逐家建档复核"
+          ]
         }
       },
       "verification_status": "verified",

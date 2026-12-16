@@ -1654,7 +1654,47 @@
             "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
             "evidence": "Spanish wine | Q1432594 | https://en.wikipedia.org/wiki/Spanish_wine"
           }
-        }
+        },
+        "masterclass": {
+          "source": "BetterWine 拆解：《西班牙精品葡萄酒入门讲座：杜埃罗河岸 & 卢埃达》（北京 2021-03-09）",
+          "stats": [
+            {
+              "label": "葡萄园面积",
+              "value": "18,125公顷",
+              "qualifier": "讲座口径（2021）"
+            },
+            {
+              "label": "酒庄数量",
+              "value": "73家",
+              "qualifier": "讲座口径"
+            },
+            {
+              "label": "海拔/降雨/日照",
+              "value": "700–800m / 300–500mm / 约2,600小时",
+              "qualifier": "讲座口径"
+            }
+          ],
+          "soils": [
+            {
+              "zone": "杜埃罗冲积平原",
+              "text": "鹅卵石、沙质石灰岩，山丘顶部混有石灰石；位于大西洋风高原（讲座土壤段）"
+            }
+          ],
+          "history_points": [
+            "Verdejo 在卢埃达种植逾十几个世纪（讲座口径）；冬季长冷、春季晚霜、夏季炎热干燥为大陆性定性",
+            "现代风格为保护性酿造的轻酒体高酸蜜瓜桃子型白葡萄酒，与长相思混酿亦常见（讲座品种段）"
+          ]
+        },
+        "gallery": [
+          {
+            "src": "/assets/duero-rueda/slide18-0-image20.jpg",
+            "caption": "卢埃达气候与土壤（讲座PPT）"
+          },
+          {
+            "src": "/assets/duero-rueda/slide17-0-image3.jpg",
+            "caption": "卢埃达产区信息页影像（讲座PPT）"
+          }
+        ]
       },
       "verification_status": "verified",
       "source_ids": [
@@ -2358,6 +2398,30 @@
             "evidence": "Rheinhessen | Q707297 | https://en.wikipedia.org/wiki/Rhenish_Hesse",
             "checked_at": "2026-12-15"
           }
+        },
+        "masterclass": {
+          "source": "BetterWine 拆解：Thörle 酒庄15张酒款单页（Saulheim 三特级园）",
+          "stats": [
+            {
+              "label": "样本特级园",
+              "value": "Hölle / Schlossberg / Probstey（均在绍尔海姆）",
+              "qualifier": "单页口径；法定名录待核"
+            }
+          ],
+          "soils": [
+            {
+              "zone": "Hölle 地狱园",
+              "text": "村西两山之间南坡，150–225m；山谷小气候升温快、防风；白垩质石灰石含量全村最高，混黏土壤土（单页）"
+            },
+            {
+              "zone": "Schlossberg 城堡山园",
+              "text": "西向斜坡如露天剧场临河，170–230m；重黏土夹铁氧化物与石灰石（单页）"
+            },
+            {
+              "zone": "Probstey 预言园",
+              "text": "迎风向南斜坡坡度达35%，微气候温暖；黄沙与石灰岩土（单页）"
+            }
+          ]
         }
       },
       "verification_status": "verified",
@@ -5514,6 +5578,23 @@
             "method": "secondary cross-check vs Wikipedia article (own or parent-region article; existence + grape anchor); coordinates separately tracked",
             "evidence": "Canadian wine | Q1938910 | https://en.wikipedia.org/wiki/Canadian_wine"
           }
+        },
+        "masterclass": {
+          "source": "BetterWine 拆解：加拿大威兰德酒庄画册（21页扫描件，p2/p4 转图识别）",
+          "stats": [
+            {
+              "label": "VQA 体系（画册）",
+              "value": "安大略3个DVA：尼亚加拉半岛、皮利岛、伊利湖北岸；BC 4个：Okanagan、Similkameen、Fraser、温哥华岛",
+              "qualifier": "画册口径，法定区划待 VQA 官方复核"
+            }
+          ],
+          "soils": [
+            {
+              "zone": "湖效与断崖庇护带",
+              "text": "半岛北部依安大略湖，冬季湖效缓和严寒；尼亚加拉断崖（约三百英尺高差叙事）与湖风往返形成气流圈，北部独特别适合冰酒酿造（画册）"
+            }
+          ],
+          "quality_control": "画册：VQA 认证要求100%安大略葡萄、LCBO 糖分与成熟度审核、禁加水、须酒标年度标注（气泡酒除外）等（画册口径，待官方规则复核）"
         }
       },
       "verification_status": "verified",

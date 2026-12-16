@@ -283,6 +283,7 @@ const REGION_SEED_FILES = [
   'data/seed/appellations-w4.json',
   'data/seed/appellations-w5.json',
   'data/seed/appellations-w6.json',
+  'data/seed/appellations-w7.json',
 ];
 
 export function getRegions(): RegionEntity[] {
@@ -363,9 +364,10 @@ export function getGrapes(): GrapeVariety[] {
   const base = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes.json', { varieties: [] }).varieties ?? [];
   const extra = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-new.json', { varieties: [] }).varieties ?? [];
   const sicily = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-sicily.json', { varieties: [] }).varieties ?? [];
+  const bw = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-betterwine.json', { varieties: [] }).varieties ?? [];
   const deep = readJson<{ deep: Record<string, Partial<GrapeVariety>> }>('data/seed/grapes-deep.json', { deep: {} }).deep ?? {};
   const merged = new Map<string, GrapeVariety>();
-  for (const g of [...base, ...extra, ...sicily]) {
+  for (const g of [...base, ...extra, ...sicily, ...bw]) {
     merged.set(g.id, { ...g, ...(deep[g.id] ?? {}) });
   }
   return [...merged.values()];
@@ -413,8 +415,11 @@ export function getHistory(): HistoryEvent[] {
 }
 
 export function getWineries(): RegionEntity[] {
-  const data = readJson<{ entities: RegionEntity[] }>('data/seed/wineries.json', { entities: [] });
-  return data.entities;
+  const base = readJson<{ entities: RegionEntity[] }>('data/seed/wineries.json', { entities: [] }).entities;
+  const more = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-betterwine.json', { entities: [] }).entities;
+  const merged = new Map<string, RegionEntity>();
+  for (const w of [...base, ...more]) merged.set(w.id, w);
+  return [...merged.values()];
 }
 
 /** The 12 practical manuals shipped with 《一杯酒的变量》, verified against the vault file listing (2026-12-15). */

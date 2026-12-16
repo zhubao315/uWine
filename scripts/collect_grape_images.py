@@ -52,7 +52,7 @@ def strip_html(text: str) -> str:
 
 def load_grapes() -> list[dict]:
     grapes = []
-    for fname in ("grapes.json", "grapes-new.json", "grapes-sicily.json"):
+    for fname in ("grapes.json", "grapes-new.json", "grapes-sicily.json", "grapes-betterwine.json"):
         path = ROOT / "data" / "seed" / fname
         if path.exists():
             grapes.extend(json.loads(path.read_text(encoding="utf-8"))["varieties"])

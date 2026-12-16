@@ -1,0 +1,313 @@
+{
+  "donnafugata": [
+    {
+      "file": "/assets/donnafugata/slide3-0-image11.jpg",
+      "slide": 3,
+      "source_media": "image11.jpeg",
+      "bytes": 231452
+    },
+    {
+      "file": "/assets/donnafugata/slide3-1-image10.jpg",
+      "slide": 3,
+      "source_media": "image10.jpeg",
+      "bytes": 112117
+    },
+    {
+      "file": "/assets/donnafugata/slide3-2-image9.jpg",
+      "slide": 3,
+      "source_media": "image9.jpeg",
+      "bytes": 229932
+    },
+    {
+      "file": "/assets/donnafugata/slide3-3-image8.jpg",
+      "slide": 3,
+      "source_media": "image8.jpeg",
+      "bytes": 193101
+    },
+    {
+      "file": "/assets/donnafugata/slide10-0-image22.jpg",
+      "slide": 10,
+      "source_media": "image22.jpeg",
+      "bytes": 91427
+    },
+    {
+      "file": "/assets/donnafugata/slide13-0-image26.jpg",
+      "slide": 13,
+      "source_media": "image26.png",
+      "bytes": 126386
+    },
+    {
+      "file": "/assets/donnafugata/slide16-0-image32.jpg",
+      "slide": 16,
+      "source_media": "image32.jpeg",
+      "bytes": 97213
+    },
+    {
+      "file": "/assets/donnafugata/slide16-1-image31.jpg",
+      "slide": 16,
+      "source_media": "image31.jpeg",
+      "bytes": 277305
+    },
+    {
+      "file": "/assets/donnafugata/slide18-0-image38.jpg",
+      "slide": 18,
+      "source_media": "image38.jpeg",
+      "bytes": 219711
+    },
+    {
+      "file": "/assets/donnafugata/slide21-0-image46.jpg",
+      "slide": 21,
+      "source_media": "image46.jpeg",
+      "bytes": 222086
+    },
+    {
+      "file": "/assets/donnafugata/slide21-1-image45.jpg",
+      "slide": 21,
+      "source_media": "image45.png",
+      "bytes": 211210
+    }
+  ],
+  "el-coto": [
+    {
+      "file": "/assets/el-coto/slide4-0-image8.jpg",
+      "slide": 4,
+      "source_media": "image8.jpeg",
+      "bytes": 58631
+    },
+    {
+      "file": "/assets/el-coto/slide6-0-image11.jpg",
+      "slide": 6,
+      "source_media": "image11.jpg",
+      "bytes": 231350
+    },
+    {
+      "file": "/assets/el-coto/slide11-0-image15.jpg",
+      "slide": 11,
+      "source_media": "image15.jpeg",
+      "bytes": 226552
+    },
+    {
+      "file": "/assets/el-coto/slide19-0-image21.jpg",
+      "slide": 19,
+      "source_media": "image21.png",
+      "bytes": 46964
+    },
+    {
+      "file": "/assets/el-coto/slide19-1-image6.jpg",
+      "slide": 19,
+      "source_media": "image6.jpeg",
+      "bytes": 66083
+    },
+    {
+      "file": "/assets/el-coto/slide19-2-image22.jpg",
+      "slide": 19,
+      "source_media": "image22.png",
+      "bytes": 17972
+    },
+    {
+      "file": "/assets/el-coto/slide21-0-image27.jpg",
+      "slide": 21,
+      "source_media": "image27.png",
+      "bytes": 43024
+    },
+    {
+      "file": "/assets/el-coto/slide21-1-image6.jpg",
+      "slide": 21,
+      "source_media": "image6.jpeg",
+      "bytes": 66083
+    },
+    {
+      "file": "/assets/el-coto/slide21-2-image28.jpg",
+      "slide": 21,
+      "source_media": "image28.png",
+      "bytes": 21677
+    },
+    {
+      "file": "/assets/el-coto/slide21-3-image26.jpg",
+      "slide": 21,
+      "source_media": "image26.jpeg",
+      "bytes": 47209
+    },
+    {
+      "file": "/assets/el-coto/slide21-4-image25.jpg",
+      "slide": 21,
+      "source_media": "image25.jpg",
+      "bytes": 15133
+    }
+  ],
+  "duero-rueda": [
+    {
+      "file": "/assets/duero-rueda/slide17-0-image3.jpg",
+      "slide": 17,
+      "source_media": "image3.jpeg",
+      "bytes": 60222
+    },
+    {
+      "file": "/assets/duero-rueda/slide18-0-image20.jpg",
+      "slide": 18,
+      "source_media": "image20.jpeg",
+      "bytes": 161154
+    },
+    {
+      "file": "/assets/duero-rueda/slide18-1-image3.jpg",
+      "slide": 18,
+      "source_media": "image3.jpeg",
+      "bytes": 60222
+    },
+    {
+      "file": "/assets/duero-rueda/slide22-0-image4.jpg",
+      "slide": 22,
+      "source_media": "image4.jpeg",
+      "bytes": 42988
+    },
+    {
+      "file": "/assets/duero-rueda/slide23-0-image29.jpg",
+      "slide": 23,
+      "source_media": "image29.jpeg",
+      "bytes": 167249
+    },
+    {
+      "file": "/assets/duero-rueda/slide23-1-image4.jpg",
+      "slide": 23,
+      "source_media": "image4.jpeg",
+      "bytes": 42988
+    }
+  ],
+  "vineland": [
+    {
+      "file": "/assets/vineland/page1.jpg",
+      "page": 1,
+      "bytes": 113839
+    },
+    {
+      "file": "/assets/vineland/page2.jpg",
+      "page": 2,
+      "bytes": 211317
+    }
+  ],
+  "boudau": [
+    {
+      "file": "/assets/boudau/page1.jpg",
+      "page": 1,
+      "bytes": 118049
+    },
+    {
+      "file": "/assets/boudau/page4.jpg",
+      "page": 4,
+      "bytes": 126193
+    }
+  ],
+  "cono-sur": [
+    {
+      "file": "/assets/cono-sur/page1.jpg",
+      "page": 1,
+      "bytes": 37685
+    }
+  ],
+  "misty-cove": [
+    {
+      "file": "/assets/misty-cove/page1.jpg",
+      "page": 1,
+      "bytes": 111673
+    }
+  ],
+  "val-des-pins": [
+    {
+      "file": "/assets/val-des-pins/page3.jpg",
+      "page": 3,
+      "bytes": 100069
+    },
+    {
+      "file": "/assets/val-des-pins/page11.jpg",
+      "page": 11,
+      "bytes": 111039
+    },
+    {
+      "file": "/assets/val-des-pins/page13.jpg",
+      "page": 13,
+      "bytes": 111125
+    },
+    {
+      "file": "/assets/val-des-pins/page14.jpg",
+      "page": 14,
+      "bytes": 119413
+    }
+  ],
+  "thorle": [
+    {
+      "file": "/assets/thorle/sheet-01.jpg",
+      "source": "地狱园干型雷司令.pdf",
+      "bytes": 114219
+    },
+    {
+      "file": "/assets/thorle/sheet-02.jpg",
+      "source": "地狱园雷司令贵腐逐串精选.pdf",
+      "bytes": 110951
+    },
+    {
+      "file": "/assets/thorle/sheet-03.jpg",
+      "source": "地狱园雷司令逐串精选.pdf",
+      "bytes": 97454
+    },
+    {
+      "file": "/assets/thorle/sheet-04.jpg",
+      "source": "地狱园黑皮诺.pdf",
+      "bytes": 115723
+    },
+    {
+      "file": "/assets/thorle/sheet-05.jpg",
+      "source": "城堡山园施埃博逐串精选.pdf",
+      "bytes": 130503
+    },
+    {
+      "file": "/assets/thorle/sheet-06.jpg",
+      "source": "预言园干型雷司令.pdf",
+      "bytes": 115830
+    },
+    {
+      "file": "/assets/thorle/sheet-07.jpg",
+      "source": "预言园黑皮诺.pdf",
+      "bytes": 110695
+    },
+    {
+      "file": "/assets/thorle/sheet-08.jpg",
+      "source": "村级干型雷司令.pdf",
+      "bytes": 113268
+    },
+    {
+      "file": "/assets/thorle/sheet-09.jpg",
+      "source": "村级黑皮诺.pdf",
+      "bytes": 90558
+    },
+    {
+      "file": "/assets/thorle/sheet-10.jpg",
+      "source": "酒庄级半干雷司令.pdf",
+      "bytes": 89920
+    },
+    {
+      "file": "/assets/thorle/sheet-11.jpg",
+      "source": "酒庄级干型雷司令.pdf",
+      "bytes": 90831
+    },
+    {
+      "file": "/assets/thorle/sheet-12.jpg",
+      "source": "酒庄级干型霞多丽.pdf",
+      "bytes": 86079
+    },
+    {
+      "file": "/assets/thorle/sheet-13.jpg",
+      "source": "酒庄级黑皮诺.pdf",
+      "bytes": 102842
+    },
+    {
+      "file": "/assets/thorle/sheet-14.jpg",
+      "source": "珍藏干型霞多丽.pdf",
+      "bytes": 104820
+    },
+    {
+      "file": "/assets/thorle/sheet-15.jpg",
+      "source": "雷司令晚收.pdf",
+      "bytes": 100260
+    }
+  ]
+}

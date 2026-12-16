@@ -1,8 +1,8 @@
 {
   "method": "Wikipedia full-text anchor check (existence + English name + documented parent tokens). No article prose stored.",
   "checked_at": "2026-12-16",
-  "verified": 30,
-  "total": 30,
+  "verified": 36,
+  "total": 36,
   "records": [
     {
       "id": "cabernet-sauvignon",
@@ -312,6 +312,66 @@
       "title_used": "Perricone",
       "article_title": "Perricone",
       "qid": "Q469451",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "verdejo",
+      "title_used": "Verdejo",
+      "article_title": "Verdejo",
+      "qid": "Q456276",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "scheurebe",
+      "title_used": "Scheurebe",
+      "article_title": "Scheurebe",
+      "qid": "Q1682773",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "carricante",
+      "title_used": "Carricante",
+      "article_title": "Carricante",
+      "qid": "Q1044986",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "muscat-of-alexandria",
+      "title_used": "Muscat of Alexandria",
+      "article_title": "Muscat of Alexandria",
+      "qid": "Q1651827",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "graciano",
+      "title_used": "Graciano",
+      "article_title": "Graciano",
+      "qid": "Q119794",
+      "english_name_in_body": true,
+      "parent_tokens": [],
+      "result": "verified",
+      "reasons": []
+    },
+    {
+      "id": "torrontes-riojano",
+      "title_used": "Torrontés Riojano",
+      "article_title": "Torrontés",
+      "qid": "Q2304132",
       "english_name_in_body": true,
       "parent_tokens": [],
       "result": "verified",

@@ -50,6 +50,13 @@
 | R33 | VIVC 一手源探针 | 直连表单(CSRF)+PJAX 网格均无服务端结果行；无头浏览器两次尝试（缓存失效重下未完成）；Wikidata 声明抽查无清晰 VIVC 编号属性且原产国声明有杂音 | 记为阻断：需人工浏览器会话或离线授权数据包，不以二手冒充一手 |
 | R34 | 回归上线 | 全量测试 + 类型检查 + 构建 + 链接检查 + Docker 重建 | 56 测试通过；409 页；12099 内链 0 断链；容器 healthy |
 
+## 第四批迭代（R35，2026-12-16）：BetterWine 全目录拆解
+
+| 轮 | 主题 | 动作 | 结果 |
+|---|---|---|---|
+| R35 | /data/BetterWine 56 文件批量拆解 | 全量盘点（文本提取+扫描件转图识别+长图分段读图）；逐文件处置清单 `docs/qa/betterwine-disposition.json` | 建档：21 家酒庄（Thörle 15款/El Coto 5款/Val des Pins 8款/O:Tu 价格列剔除后10款/阿根廷峰会10家等）、W7 七实体（San Juan/Pedernal/Pantelleria/Saulheim/鲁西荣村庄/Grès/Saint-Drézéry）、6 新品种（Verdejo/Scheurebe/Carricante/Muscat of Alexandria/Graciano/Torrontés Riojano）、8 产区页大师班补丁（Rioja/Ribera/Rueda/阿根廷海拔51条/贺兰山/莱茵黑森/尼亚加拉/美国AVA组群）。排除：价格7、烈酒4、奶酪1、隐私名片1；重复合并3；待OCR扫描件3（翠帝重复件/马尔贝克日讲义/如意顶汇画册）；线索登记：郑州腾安7家德国酒庄名录、寻醴进口商 |
+| R35b | 核验与回归 | verify_grapes 全量（36/36 二手锚点过）、verify_profiles W7（2/7 过）、verify_regions 坐标对账 277 实体、补采品种图（果串32/36、叶片26/36；卡利坎特/特浓情 Commons 零结果如实缺） | 67 项测试通过；构建后复核页数/内链/Docker |
+
 ## 遗留（不掩盖）
 
 - 叶片图仍缺 7 个品种（chenin-blanc/gewurztraminer/albarino/assyrtiko/nerello-mascalese/mencia/pinot-gris）——详情页只显示已有槽位，不凑数；pinot-gris 曾误配泛葡萄叶图已剔除。

@@ -221,7 +221,7 @@ const image = getImages()[entity.id];
 
   {a.masterclass && (
     <section class="mt-10" aria-labelledby="masterclass-heading">
-      <h2 id="masterclass-heading" class="font-display text-2xl font-bold">大师班素材：西西里总览</h2>
+      <h2 id="masterclass-heading" class="font-display text-2xl font-bold">大师班素材：{entity.name.zh}总览</h2>
       <p class="mt-1 text-sm text-ink/65">来源：{a.masterclass.source}（数字为演示时点口径）</p>
       {(a.masterclass.stats?.length ?? 0) > 0 && (
         <div class="mt-4 overflow-x-auto">

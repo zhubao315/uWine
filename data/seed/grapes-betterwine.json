@@ -1,0 +1,608 @@
+{
+  "description": "BetterWine decomposed varieties: Verdejo (Rueda deck), Scheurebe (Thörle Schlossberg sheet), Carricante (Donnafugata Etna slide), Muscat of Alexandria (Pantelleria slide), Graciano (Spain masterclass + El Coto Gran Reserva), Torrontés Riojano (Argentina summit handbook). All pending primary verification.",
+  "varieties": [
+    {
+      "id": "verdejo",
+      "zh": "弗德乔",
+      "en": "Verdejo",
+      "color": "white",
+      "synonyms": [
+        "Verdejo",
+        "维尔德贺（讲座译名）"
+      ],
+      "origin": "西班牙西北部/杜埃罗河谷（卢埃达为典范产区，起源细节待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中果（细节待 VIVC 描述符复核）",
+        "climate": "高海拔大陆性气候，700–800m（卢埃达讲座口径）"
+      },
+      "cultivation": "在卢埃达种植数世纪（讲座口径）；易氧化，保护性酿造为现代主流（讲座）",
+      "flavor": {
+        "aroma": [
+          "蜜瓜",
+          "桃子",
+          "灌木草本",
+          "干草与茴香"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "轻至中"
+      },
+      "typical_regions": [
+        "region-rueda"
+      ],
+      "winemaking": "不锈钢低温保护性发酵保鲜果香；亦有橡木桶发酵与浸皮的饱满风格（讲座）。历史上曾用于雪莉风格加强酒基材（讲座叙事）。",
+      "related_variables": [
+        "v03-variety",
+        "v06-temperature"
+      ],
+      "wiki_title": "Verdejo",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "待核",
+      "diseases": "待核",
+      "soil_logic": "杜埃罗冲积平原鹅卵石与沙质石灰岩（讲座土壤段）",
+      "chemistry": "高酸、轻酒体为现代风格定位；尾段微苦为品种特征（讲座品鉴段）",
+      "interventions": [
+        "惰性气体保护压榨",
+        "低温不锈钢发酵",
+        "橡木桶发酵（饱满风格）"
+      ],
+      "sensory": {
+        "acidity": 8,
+        "tannin": 0,
+        "body": 5,
+        "alcohol": 5,
+        "aging": 4
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "蜜瓜/桃子",
+            "compound": "—"
+          },
+          {
+            "name": "草本茴香",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯香"
+        ],
+        "tertiary": [
+          "坚果（陈年款）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "高酸、柑橘草本清爽",
+        "warm": "熟果丰满、酸转柔"
+      },
+      "pairing": {
+        "logic": "高酸解腻，海鲜与炸物经典搭配；与长相思在卢埃达亦有混酿（讲座）",
+        "chinese": [
+          "清蒸海鲈",
+          "盐酥鸡",
+          "白灼基围虾"
+        ],
+        "western": [
+          "海鲜意面",
+          "生蚝",
+          "烤鱼"
+        ]
+      },
+      "trivia": [
+        "讲座以 Verdejo 与 Sauvignon Blanc 并列为 Rueda 双品种结构（白葡萄品种表）。",
+        "‘易氧化’为历史特征，现代保护性酿造已大幅改观（讲座）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Rueda DOC 产区代表（讲座酒单含多家）",
+          "region_id": "region-rueda"
+        }
+      ],
+      "serving_temp": "9–12℃",
+      "verification_evidence": "Wikipedia《Verdejo》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "scheurebe",
+      "zh": "施埃博",
+      "en": "Scheurebe",
+      "color": "white",
+      "synonyms": [
+        "Scheurebe",
+        "施埃博（索尔海姆 Schlossberg 单页）"
+      ],
+      "origin": "德国（雷司令×子万尼的杂交后代为通则叙事，亲本关系待 VIVC 正式核）",
+      "parents": "Riesling × Silvaner（通则叙事，待核）",
+      "traits": {
+        "berry": "中果（细节待核）",
+        "climate": "凉爽气候，莱茵黑森西部斜坡 170–230m（单页口径）"
+      },
+      "cultivation": "晚收/逐串精选等级表达（单页 Auslese）",
+      "flavor": {
+        "aroma": [
+          "成熟黄果",
+          "甜香（晚收浓缩）"
+        ],
+        "acidity": "中至高",
+        "tannin": "无",
+        "body": "中"
+      },
+      "typical_regions": [
+        "region-rheinhessen"
+      ],
+      "winemaking": "Auslese 完全成熟葡萄，桶中陈酿5个月（单页）；亲本杂交背景使香气较雷司令更甜美圆润（通则，待品鉴档案复核）。",
+      "related_variables": [
+        "v03-variety",
+        "v08-sweetness"
+      ],
+      "wiki_title": "Scheurebe",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中晚熟"
+      },
+      "vigor_pruning": "待核",
+      "diseases": "待核",
+      "soil_logic": "Schlossberg 重黏土夹铁氧化物与石灰石（单页）",
+      "chemistry": "晚收等级糖酸浓缩为风格核心（单页 Auslese 定位）",
+      "interventions": [
+        "不锈钢/旧桶发酵熟成（逐款待核）"
+      ],
+      "sensory": {
+        "acidity": 7,
+        "tannin": 0,
+        "body": 6,
+        "alcohol": 5,
+        "aging": 6
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "黄果",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯"
+        ],
+        "tertiary": [
+          "蜂蜜（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "高酸清爽",
+        "warm": "更成熟甜美"
+      },
+      "pairing": {
+        "logic": "半甜晚收风格配水果甜点与蓝纹奶酪（通则框架，待逐款复核）",
+        "chinese": [
+          "水果挞（融合）",
+          "芒果糯米饭（融合）"
+        ],
+        "western": [
+          "水果挞",
+          "蓝纹奶酪"
+        ]
+      },
+      "trivia": [
+        "Thörle 的 Schlossberg 施埃博是本库首个施埃博档案，源自 2018 Auslese 单页。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Thörle Schlossberg Scheurebe Auslese（单页）",
+          "region_id": "region-rheinhessen"
+        }
+      ],
+      "serving_temp": "9–12℃",
+      "verification_evidence": "Wikipedia《Scheurebe》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "carricante",
+      "zh": "卡利坎特",
+      "en": "Carricante",
+      "color": "white",
+      "synonyms": [
+        "Carricante",
+        "卡利坎特（Donnafugata Etna 页）"
+      ],
+      "origin": "西西里埃特纳火山坡（待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中果（细节待 VIVC 复核）",
+        "climate": "火山高海拔斜坡，昼夜温差大（通则叙事，Etna DOC 框架）"
+      },
+      "cultivation": "Etna DOC 白葡萄主力（Donnafugata PPT 明列）",
+      "flavor": {
+        "aroma": [
+          "白花",
+          "柑橘",
+          "火山矿物感（通则叙事，待品鉴档案复核）"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "中"
+      },
+      "typical_regions": [
+        "appellation-etna",
+        "region-sicily"
+      ],
+      "winemaking": "Etna DOC 单酿或混酿干白；高山酸度为其陈年骨架（通则框架）。",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Carricante",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "cool",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "待核",
+      "diseases": "待核",
+      "soil_logic": "火山灰与熔岩土（Etna 框架，待逐园核）",
+      "chemistry": "高酸低 pH 为火山白葡萄酒典型表达（通则，待核）",
+      "interventions": [
+        "不锈钢发酵保鲜常见取向"
+      ],
+      "sensory": {
+        "acidity": 8,
+        "tannin": 0,
+        "body": 5,
+        "alcohol": 5,
+        "aging": 6
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "白花/柑橘",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯"
+        ],
+        "tertiary": [
+          "坚果与燧石（陈年后）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "极高酸、矿物紧致",
+        "warm": "果香更熟、酸略降"
+      },
+      "pairing": {
+        "logic": "高酸配海鲜与火山岛屿海鲜餐（框架）",
+        "chinese": [
+          "清蒸海鲈",
+          "白灼虾"
+        ],
+        "western": [
+          "海鲜意面",
+          "生蚝"
+        ]
+      },
+      "trivia": [
+        "Donnafugata PPT 将 Etna 园品种明确为 Carricante + Nerello Mascalese 一组。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Donnafugata Etna 园（PPT）",
+          "region_id": "appellation-etna"
+        }
+      ],
+      "serving_temp": "9–12℃",
+      "verification_evidence": "Wikipedia《Carricante》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "muscat-of-alexandria",
+      "zh": "亚历山大麝香",
+      "en": "Muscat of Alexandria",
+      "color": "white",
+      "synonyms": [
+        "Muscat of Alexandria",
+        "Zibibbo（Pantelleria 当地名，通则叙事待核）",
+        "亚历山大麝香（Pantelleria 页）"
+      ],
+      "origin": "地中海盆地古老品种（Pantelleria 为现代典范产地，起源细节待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中大果、芳香浓郁（通则）",
+        "climate": "干热地中海岛屿，强风干旱（Pantelleria PPT：低矮藤抗风）"
+      },
+      "cultivation": "Pantelleria 单一种植园、低矮树形 alberello 培植（PPT；UNESCO 非遗栽培法）",
+      "flavor": {
+        "aroma": [
+          "葡萄与麝香甜香",
+          "干果与蜂蜜（甜酒风格）"
+        ],
+        "acidity": "中",
+        "tannin": "无",
+        "body": "中至丰满"
+      },
+      "typical_regions": [
+        "appellation-pantelleria",
+        "region-sicily"
+      ],
+      "winemaking": "干白与甜酒（Passito）双路径；Pantelleria 以半风干甜酒著称（通则框架，PPT 只述品种与树形）。",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir",
+        "v08-sweetness"
+      ],
+      "wiki_title": "Muscat of Alexandria",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "潘泰莱里亚低矮 alberello 树形（PPT）",
+      "diseases": "待核",
+      "soil_logic": "干燥火山岩梯田土（PPT）",
+      "chemistry": "高芳香糖分为双风格基础（通则）",
+      "interventions": [
+        "风干浓缩（Passito 路径，通则）",
+        "低温保香发酵（干型路径）"
+      ],
+      "sensory": {
+        "acidity": 5,
+        "tannin": 0,
+        "body": 6,
+        "alcohol": 5,
+        "aging": 5
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "麝香甜香",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯"
+        ],
+        "tertiary": [
+          "杏干与蜂蜜（甜酒陈年）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "清爽花香",
+        "warm": "干果蜂蜜浓郁"
+      },
+      "pairing": {
+        "logic": "甜酒配甜点蓝纹奶酪、干白配海鲜（框架）",
+        "chinese": [
+          "水果挞（融合）"
+        ],
+        "western": [
+          "水果挞",
+          "蓝纹奶酪",
+          "海鲜开胃菜"
+        ]
+      },
+      "trivia": [
+        "Pantelleria 的 alberello 低矮藤蔓栽培被 PPT 称为 UNESCO 世界遗产实践（高度可持续创造性农业）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "Donnafugata Pantelleria 园（PPT）",
+          "region_id": "appellation-pantelleria"
+        }
+      ],
+      "serving_temp": "8–12℃（视风格）",
+      "verification_evidence": "Wikipedia《Muscat of Alexandria》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "graciano",
+      "zh": "格拉西亚诺",
+      "en": "Graciano",
+      "color": "red",
+      "synonyms": [
+        "Graciano",
+        "格拉西亚诺（西班牙讲座/雄鹿堡 Gran Reserva）"
+      ],
+      "origin": "西班牙北部（里奥哈传统混酿品种，细节待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "小至中果、色深（通则叙事）",
+        "climate": "温暖大陆性，里奥哈为传统产区"
+      },
+      "cultivation": "极有价值但难种（西班牙讲座原话）；传统为丹魄混酿的骨架与香料来源",
+      "flavor": {
+        "aroma": [
+          "黑果",
+          "香料",
+          "烟草（陈年）"
+        ],
+        "acidity": "中至高",
+        "tannin": "高",
+        "body": "中至饱满"
+      },
+      "typical_regions": [
+        "region-rioja"
+      ],
+      "winemaking": "里奥哈混酿骨架品种，亦有单酿表达；雄鹿堡 Imaz Gran Reserva 为丹魄+格拉西亚诺混酿（PPT）。",
+      "related_variables": [
+        "v03-variety",
+        "v09-tannin"
+      ],
+      "wiki_title": "Graciano",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "晚熟"
+      },
+      "vigor_pruning": "长势弱、难栽培为讲座定性（待 VIVC 克隆/树势数据复核）",
+      "diseases": "待核",
+      "soil_logic": "里奥哈黏土石灰岩（产区框架）",
+      "chemistry": "高酸高单宁、色素深为混酿价值（通则）",
+      "interventions": [
+        "橡木桶陈年混酿（里奥哈传统）"
+      ],
+      "sensory": {
+        "acidity": 8,
+        "tannin": 8,
+        "body": 7,
+        "alcohol": 6,
+        "aging": 8
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "黑果",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "香草香料（橡木）"
+        ],
+        "tertiary": [
+          "皮革烟草"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "酸单宁尖锐需陈年整合",
+        "warm": "果熟、单宁转柔"
+      },
+      "pairing": {
+        "logic": "高单宁高酸配烤肉与陈年里奥哈长陈风格",
+        "chinese": [
+          "烤羊肉串",
+          "红烧牛肉"
+        ],
+        "western": [
+          "烤羊腿",
+          "慢炖肉酱"
+        ]
+      },
+      "trivia": [
+        "西班牙讲座将 Graciano 与 Garnacha、Carinena 并列为丹魄的传统混酿伙伴。"
+      ],
+      "benchmarks": [
+        {
+          "name": "El Coto Imaz Gran Reserva（PPT）",
+          "region_id": "region-rioja"
+        }
+      ],
+      "serving_temp": "16–18℃",
+      "verification_evidence": "Wikipedia《Graciano》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "torrontes-riojano",
+      "zh": "特浓情里奥哈诺",
+      "en": "Torrontés Riojano",
+      "color": "white",
+      "synonyms": [
+        "Torrontés Riojano",
+        "特浓情（阿根廷峰会手册）"
+      ],
+      "origin": "阿根廷（克里奥拉大×亚历山大麝香后代为 DNA 通则叙事，待正式核）",
+      "parents": "Criolla Chica × Muscat of Alexandria（通则叙事，待核）",
+      "traits": {
+        "berry": "中果、麝香芳香（通则）",
+        "climate": "高海拔安第斯山麓，萨尔塔卡法耶为典范（手册：果香迷人，被誉为风土最佳表达）"
+      },
+      "cultivation": "高海拔冷凉保酸保香（手册框架）",
+      "flavor": {
+        "aroma": [
+          "白花",
+          "麝香葡萄",
+          "桃杏"
+        ],
+        "acidity": "中至高",
+        "tannin": "无",
+        "body": "轻至中"
+      },
+      "typical_regions": [
+        "region-cafayate",
+        "region-mendoza"
+      ],
+      "winemaking": "不锈钢低温发酵保麝香花香的阿根廷国民白葡萄酒路径（通则框架；手册称其为萨尔塔最佳表达酒款之一）。",
+      "related_variables": [
+        "v03-variety",
+        "v06-temperature"
+      ],
+      "wiki_title": "Torrontés Riojano",
+      "verification_status": "verified",
+      "tier": 3,
+      "climate_pref": "warm",
+      "phenology": {
+        "budbreak": "中",
+        "veraison": "中",
+        "ripening": "中熟"
+      },
+      "vigor_pruning": "待核",
+      "diseases": "待核",
+      "soil_logic": "卡尔查基山谷高海拔冲积土（手册框架）",
+      "chemistry": "麝香萜类芳香为核心（通则）",
+      "interventions": [
+        "低温不锈钢发酵"
+      ],
+      "sensory": {
+        "acidity": 7,
+        "tannin": 0,
+        "body": 5,
+        "alcohol": 5,
+        "aging": 3
+      },
+      "aroma_compounds": {
+        "primary": [
+          {
+            "name": "麝香/白花",
+            "compound": "—"
+          }
+        ],
+        "secondary": [
+          "发酵酯"
+        ],
+        "tertiary": [
+          "蜂蜜（过熟款）"
+        ]
+      },
+      "climate_spectrum": {
+        "cool": "花香高酸清爽",
+        "warm": "热带果香饱满易氧化"
+      },
+      "pairing": {
+        "logic": "芳香高酸配阿根廷烤肉前菜与亚洲香料菜（融合框架）",
+        "chinese": [
+          "盐酥鸡（融合）",
+          "柠檬鸡爪（融合）"
+        ],
+        "western": [
+          "烤肉前菜",
+          "海鲜沙拉"
+        ]
+      },
+      "trivia": [
+        "手册将 Torrontés Riojano 称为萨尔塔“风土最佳表达”之一（修辞口径）。",
+        "与西班牙同名 Torrontés 家族并非同一品种（通则提醒，待 DNA 核）。"
+      ],
+      "benchmarks": [
+        {
+          "name": "El Esteco Old Vines Torrontés（手册页）",
+          "region_id": "region-cafayate"
+        }
+      ],
+      "serving_temp": "9–12℃",
+      "verification_evidence": "Wikipedia《Torrontés》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    }
+  ]
+}

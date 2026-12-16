@@ -72,11 +72,11 @@
       "file_title": "File:Grenache_N.jpg"
     },
     "leaf": {
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Grenache_noir_leaf_tablas.jpg/960px-Grenache_noir_leaf_tablas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Grenache_noir_leaf_tablas.jpg",
-      "license": "CC BY-SA 3.0",
-      "credit": "Agne27",
-      "file_title": "File:Grenache noir leaf tablas.jpg"
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Henry_G._Gilbert_Nursery_and_Seed_Trade_Catalog_Collection_%28IA_CAT31300257%29.pdf/page1-500px-Henry_G._Gilbert_Nursery_and_Seed_Trade_Catalog_Collection_%28IA_CAT31300257%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Henry_G._Gilbert_Nursery_and_Seed_Trade_Catalog_Collection_(IA_CAT31300257).pdf",
+      "license": "Public domain",
+      "credit": "San Fernando Nursery Co Henry G. Gilbert Nursery and Seed Trade Catalog Collection",
+      "file_title": "File:Henry G. Gilbert Nursery and Seed Trade Catalog Collection (IA CAT31300257).pdf"
     }
   },
   "tempranillo": {
@@ -136,11 +136,11 @@
       "file_title": "File:Malbec_grapes.jpg"
     },
     "leaf": {
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Malbec_leaf_at_Red_Willow.jpg/960px-Malbec_leaf_at_Red_Willow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Malbec_leaf_at_Red_Willow.jpg",
-      "license": "CC BY-SA 3.0",
-      "credit": "Agne27",
-      "file_title": "File:Malbec leaf at Red Willow.jpg"
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Three_seasons_in_European_vineyards_-_treating_of_vineculture%3B_vine_disease_and_its_cure%3B_wine-making_and_wines%2C_red_and_white%3B_wine-drinking%2C_as_affecting_health_and_morals_%28IA_threeseasonsineu00flag%29.pdf/page1-500px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Three_seasons_in_European_vineyards_-_treating_of_vineculture;_vine_disease_and_its_cure;_wine-making_and_wines,_red_and_white;_wine-drinking,_as_affecting_health_and_morals_(IA_threeseasonsineu00flag).pdf",
+      "license": "Public domain",
+      "credit": "Flagg, W. J. (William Joseph), 1818-1898",
+      "file_title": "File:Three seasons in European vineyards - treating of vineculture; vine disease and its cure; wine-making and wines, red and white; wine-drinking, as affecting health and morals (IA threeseasonsineu00flag).pdf"
     }
   },
   "cabernet-franc": {
@@ -152,11 +152,11 @@
       "file_title": "File:Cabernet-franc.jpg"
     },
     "leaf": {
-      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cab_franc_leaf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Cab_franc_leaf.JPG",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/The_truth_about_California_wines_%28IA_101735547.nlm.nih.gov%29.pdf/page1-500px-The_truth_about_California_wines_%28IA_101735547.nlm.nih.gov%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_truth_about_California_wines_(IA_101735547.nlm.nih.gov).pdf",
       "license": "Public domain",
-      "credit": "Agne27 at English Wikipedia",
-      "file_title": "File:Cab franc leaf.JPG"
+      "credit": "Doyle, John T. (John Thomas), 1819-1906, author",
+      "file_title": "File:The truth about California wines (IA 101735547.nlm.nih.gov).pdf"
     }
   },
   "chardonnay": {
@@ -182,6 +182,13 @@
       "license": "CC BY-SA 2.0",
       "credit": "Nathan",
       "file_title": "File:Sauvignon_blanc_grapes.jpg"
+    },
+    "leaf": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Budwood%2C_scions_and_cuttings_-_%28embracing_over_1000_varieties%29_from_record_performance_fruit_trees_-_supplied_by_the_California_Nursery_Co._%3B_George_C._Roeding%2C_president._%28IA_CAT31312034%29.pdf/page1-500px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Budwood,_scions_and_cuttings_-_(embracing_over_1000_varieties)_from_record_performance_fruit_trees_-_supplied_by_the_California_Nursery_Co._;_George_C._Roeding,_president._(IA_CAT31312034).pdf",
+      "license": "Public domain",
+      "credit": "California Nursery Co Roeding, George Christian, 1868-1928 Henry G. Gilbert Nursery and Seed Trade Catalog Collection",
+      "file_title": "File:Budwood, scions and cuttings - (embracing over 1000 varieties) from record performance fruit trees - supplied by the California Nursery Co. ; George C. Roeding, president. (IA CAT31312034).pdf"
     }
   },
   "riesling": {
@@ -337,6 +344,13 @@
       "license": "CC BY 2.0",
       "credit": "Fabio Ingrosso from Italy",
       "file_title": "File:Grappolo_di_Nero_d'Avola.jpg"
+    },
+    "leaf": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/OJ_C_416_of_2019_-_EN_English.pdf/page1-960px-OJ_C_416_of_2019_-_EN_English.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_416_of_2019_-_EN_English.pdf",
+      "license": "Public domain",
+      "credit": "Publications Office of the European Union",
+      "file_title": "File:OJ C 416 of 2019 - EN English.pdf"
     }
   },
   "grillo": {
@@ -389,6 +403,56 @@
       "file_title": "File:OJ C 416 of 2019 - EN English.pdf"
     }
   },
+  "verdejo": {
+    "cluster": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Rueda_Verdejo.JPG/960px-Rueda_Verdejo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Rueda_Verdejo.JPG",
+      "license": "CC BY-SA 3.0",
+      "credit": "Agne27",
+      "file_title": "File:Rueda_Verdejo.JPG"
+    }
+  },
+  "scheurebe": {
+    "cluster": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/HBLA_Klosterneuburg_Scheurebe_1.jpg/960px-HBLA_Klosterneuburg_Scheurebe_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:HBLA_Klosterneuburg_Scheurebe_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Geolina163 + 1971markus",
+      "file_title": "File:HBLA_Klosterneuburg_Scheurebe_1.jpg"
+    },
+    "leaf": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/OJ_C_272_of_2022_-_EN_English.pdf/page1-960px-OJ_C_272_of_2022_-_EN_English.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_272_of_2022_-_EN_English.pdf",
+      "license": "Public domain",
+      "credit": "Publications Office of the European Union",
+      "file_title": "File:OJ C 272 of 2022 - EN English.pdf"
+    }
+  },
+  "muscat-of-alexandria": {
+    "cluster": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Muscat_d%27Alexandrie_Viala_et_Vermorel.jpg/960px-Muscat_d%27Alexandrie_Viala_et_Vermorel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Muscat_d%27Alexandrie_Viala_et_Vermorel.jpg",
+      "license": "Public domain",
+      "credit": "Viala et Vermorel",
+      "file_title": "File:Muscat_d'Alexandrie_Viala_et_Vermorel.jpg"
+    }
+  },
+  "graciano": {
+    "cluster": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Graciano_Viala_et_Vermorel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Graciano_Viala_et_Vermorel.jpg",
+      "license": "Public domain",
+      "credit": "Jules Troncy",
+      "file_title": "File:Graciano_Viala_et_Vermorel.jpg"
+    },
+    "leaf": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Vanilla_culture_in_Puerto_Rico_%28IA_CAT31289489%29.pdf/page1-500px-Vanilla_culture_in_Puerto_Rico_%28IA_CAT31289489%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Vanilla_culture_in_Puerto_Rico_(IA_CAT31289489).pdf",
+      "license": "Public domain",
+      "credit": "Childers, Norman Franklin, 1910-",
+      "file_title": "File:Vanilla culture in Puerto Rico (IA CAT31289489).pdf"
+    }
+  },
   "assyrtiko": {
     "cluster": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Asirtiko_Athiri_from_Santorini.JPG/960px-Asirtiko_Athiri_from_Santorini.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -406,5 +470,7 @@
       "credit": "SanchoPanzaXXI",
       "file_title": "File:Uva Mencia.JPG"
     }
-  }
+  },
+  "carricante": {},
+  "torrontes-riojano": {}
 }

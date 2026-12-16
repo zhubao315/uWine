@@ -1,0 +1,509 @@
+[
+  {
+    "file": "2019葡萄酒报价（经销商）李晶.pdf",
+    "ext": "pdf",
+    "bytes": 243020,
+    "pages": 2,
+    "category": "price-excluded",
+    "text_chars": 0
+  },
+  {
+    "file": "2021 - MASTERCLASS_compressed.pdf",
+    "ext": "pdf",
+    "bytes": 40321940,
+    "pages": 31,
+    "category": "region-masterclass",
+    "text_chars": 3287,
+    "text_file": "/tmp/betterwine-text/2021-MASTERCLASS-compressed.txt"
+  },
+  {
+    "file": "2021 阿根廷葡萄酒峰会手册(1).pdf",
+    "ext": "pdf",
+    "bytes": 4826774,
+    "pages": 16,
+    "category": "winery",
+    "text_chars": 15091,
+    "text_file": "/tmp/betterwine-text/2021-阿根廷葡萄酒峰会手册-1.txt"
+  },
+  {
+    "file": "2021SeminarsTech-BJ.pdf",
+    "ext": "pdf",
+    "bytes": 12019744,
+    "pages": 40,
+    "category": "winemaking-tech",
+    "text_chars": 1007,
+    "text_file": "/tmp/betterwine-text/2021SeminarsTech-BJ.txt"
+  },
+  {
+    "file": "2_1_橙色庄园FEUDO ARANCIO 2022 01 wine dinner.pptx",
+    "ext": "pptx",
+    "bytes": 31771109,
+    "pages": 19,
+    "category": "winery",
+    "text_chars": 7261,
+    "text_file": "/tmp/betterwine-text/2-1-橙色庄园FEUDO-ARANCIO-2022-01-wine-dinner.txt"
+  },
+  {
+    "file": "AAVAsPoste.pdf",
+    "ext": "pdf",
+    "bytes": 2779551,
+    "pages": 1,
+    "category": "unknown",
+    "text_chars": 6042,
+    "text_file": "/tmp/betterwine-text/AAVAsPoste.txt"
+  },
+  {
+    "file": "Donnafugata-资料中文.pptx",
+    "ext": "pptx",
+    "bytes": 22050876,
+    "pages": 26,
+    "category": "winery",
+    "text_chars": 3169,
+    "text_file": "/tmp/betterwine-text/Donnafugata-资料中文.txt"
+  },
+  {
+    "file": "GUSZHU讲义_SH&GZ.pdf",
+    "ext": "pdf",
+    "bytes": 6116082,
+    "pages": 40,
+    "category": "winemaking-tech",
+    "text_chars": 985,
+    "text_file": "/tmp/betterwine-text/GUSZHU讲义-SH-GZ.txt"
+  },
+  {
+    "file": "NOVAVINO诺瓦维诺经销价v7.12.pdf",
+    "ext": "pdf",
+    "bytes": 5645931,
+    "pages": 19,
+    "category": "price-excluded",
+    "text_chars": 0
+  },
+  {
+    "file": "OTU.jpg",
+    "ext": "jpg",
+    "bytes": 432931,
+    "dimensions": [
+      1164,
+      1584
+    ],
+    "category": "unknown",
+    "text_chars": 0
+  },
+  {
+    "file": "Rioja 线上课.pdf",
+    "ext": "pdf",
+    "bytes": 10826861,
+    "pages": 57,
+    "category": "region-masterclass",
+    "text_chars": 652,
+    "text_file": "/tmp/betterwine-text/Rioja-线上课.txt"
+  },
+  {
+    "file": "SHEET_AWARDS.pdf",
+    "ext": "pdf",
+    "bytes": 2801929,
+    "pages": 2,
+    "category": "unknown",
+    "text_chars": 2514,
+    "text_file": "/tmp/betterwine-text/SHEET-AWARDS.txt"
+  },
+  {
+    "file": "TopReasonsCAWinesEco2020-WI1.pdf",
+    "ext": "pdf",
+    "bytes": 1262862,
+    "pages": 1,
+    "category": "unknown",
+    "text_chars": 1738,
+    "text_file": "/tmp/betterwine-text/TopReasonsCAWinesEco2020-WI1.txt"
+  },
+  {
+    "file": "swpbrochure2013_weblow59.pdf",
+    "ext": "pdf",
+    "bytes": 758235,
+    "pages": 6,
+    "category": "unknown",
+    "text_chars": 5098,
+    "text_file": "/tmp/betterwine-text/swpbrochure2013-weblow59.txt"
+  },
+  {
+    "file": "【丰德酒业】柯诺苏2019.03.pdf",
+    "ext": "pdf",
+    "bytes": 4500022,
+    "pages": 8,
+    "category": "unknown",
+    "text_chars": 7,
+    "text_file": "/tmp/betterwine-text/丰德酒业-柯诺苏2019-03.txt"
+  },
+  {
+    "file": "【丰德酒业】翠帝2019.03.pdf",
+    "ext": "pdf",
+    "bytes": 3437129,
+    "pages": 5,
+    "category": "unknown",
+    "text_chars": 4,
+    "text_file": "/tmp/betterwine-text/丰德酒业-翠帝2019-03.txt"
+  },
+  {
+    "file": "价格.pdf",
+    "ext": "pdf",
+    "bytes": 355656,
+    "pages": 1,
+    "category": "price-excluded",
+    "text_chars": 0
+  },
+  {
+    "file": "价格表到20211231.pdf",
+    "ext": "pdf",
+    "bytes": 712758,
+    "pages": 4,
+    "category": "price-excluded",
+    "text_chars": 0
+  },
+  {
+    "file": "加拿大威兰德酒庄.pdf",
+    "ext": "pdf",
+    "bytes": 4444007,
+    "pages": 21,
+    "category": "winery",
+    "text_chars": 7,
+    "text_file": "/tmp/betterwine-text/加拿大威兰德酒庄.txt"
+  },
+  {
+    "file": "北京马尔贝克日讲义.pdf",
+    "ext": "pdf",
+    "bytes": 23288706,
+    "pages": 61,
+    "category": "region-masterclass",
+    "text_chars": 7,
+    "text_file": "/tmp/betterwine-text/北京马尔贝克日讲义.txt"
+  },
+  {
+    "file": "南法/VP酒庄.pdf",
+    "ext": "pdf",
+    "bytes": 18552909,
+    "pages": 22,
+    "category": "winery",
+    "text_chars": 1088,
+    "text_file": "/tmp/betterwine-text/VP酒庄.txt"
+  },
+  {
+    "file": "南法/微信图片_20210630093958.jpg",
+    "ext": "jpg",
+    "bytes": 169517,
+    "dimensions": [
+      1080,
+      1440
+    ],
+    "category": "region-masterclass",
+    "text_chars": 0
+  },
+  {
+    "file": "如意顶汇画册.pdf",
+    "ext": "pdf",
+    "bytes": 9121807,
+    "pages": 10,
+    "category": "winery",
+    "text_chars": 7,
+    "text_file": "/tmp/betterwine-text/如意顶汇画册.txt"
+  },
+  {
+    "file": "寻醴简介2024 -115.pdf",
+    "ext": "pdf",
+    "bytes": 56590212,
+    "pages": 39,
+    "category": "winery",
+    "text_chars": 1386,
+    "text_file": "/tmp/betterwine-text/寻醴简介2024-115.txt"
+  },
+  {
+    "file": "微信图片_20210617160341.jpg",
+    "ext": "jpg",
+    "bytes": 3891726,
+    "dimensions": [
+      1212,
+      8702
+    ],
+    "category": "unknown",
+    "text_chars": 0
+  },
+  {
+    "file": "微信图片_20210617160425.jpg",
+    "ext": "jpg",
+    "bytes": 3535072,
+    "dimensions": [
+      1212,
+      13920
+    ],
+    "category": "unknown",
+    "text_chars": 0
+  },
+  {
+    "file": "德国/2025年郑州腾安葡萄酒经销商价格单 宋尧-德国葡萄酒..pdf",
+    "ext": "pdf",
+    "bytes": 1172622,
+    "pages": 1,
+    "category": "price-excluded",
+    "text_chars": 0
+  },
+  {
+    "file": "德国/地狱园干型雷司令.pdf",
+    "ext": "pdf",
+    "bytes": 525493,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 729,
+    "text_file": "/tmp/betterwine-text/地狱园干型雷司令.txt"
+  },
+  {
+    "file": "德国/地狱园雷司令贵腐逐串精选.pdf",
+    "ext": "pdf",
+    "bytes": 527182,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 751,
+    "text_file": "/tmp/betterwine-text/地狱园雷司令贵腐逐串精选.txt"
+  },
+  {
+    "file": "德国/地狱园雷司令逐串精选.pdf",
+    "ext": "pdf",
+    "bytes": 521112,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 626,
+    "text_file": "/tmp/betterwine-text/地狱园雷司令逐串精选.txt"
+  },
+  {
+    "file": "德国/地狱园黑皮诺.pdf",
+    "ext": "pdf",
+    "bytes": 692539,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 750,
+    "text_file": "/tmp/betterwine-text/地狱园黑皮诺.txt"
+  },
+  {
+    "file": "德国/城堡山园施埃博逐串精选.pdf",
+    "ext": "pdf",
+    "bytes": 516737,
+    "pages": 1,
+    "category": "off-topic",
+    "text_chars": 881,
+    "text_file": "/tmp/betterwine-text/城堡山园施埃博逐串精选.txt"
+  },
+  {
+    "file": "德国/村级干型雷司令.pdf",
+    "ext": "pdf",
+    "bytes": 464726,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 685,
+    "text_file": "/tmp/betterwine-text/村级干型雷司令.txt"
+  },
+  {
+    "file": "德国/村级黑皮诺.pdf",
+    "ext": "pdf",
+    "bytes": 682581,
+    "pages": 1,
+    "category": "winemaking-tech",
+    "text_chars": 518,
+    "text_file": "/tmp/betterwine-text/村级黑皮诺.txt"
+  },
+  {
+    "file": "德国/珍藏干型霞多丽.pdf",
+    "ext": "pdf",
+    "bytes": 428471,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 632,
+    "text_file": "/tmp/betterwine-text/珍藏干型霞多丽.txt"
+  },
+  {
+    "file": "德国/郑州腾安·葡萄酒介绍2025-3.pdf",
+    "ext": "pdf",
+    "bytes": 25868183,
+    "pages": 60,
+    "category": "winery",
+    "text_chars": 2317,
+    "text_file": "/tmp/betterwine-text/郑州腾安-葡萄酒介绍2025-3.txt"
+  },
+  {
+    "file": "德国/酒庄级半干雷司令.pdf",
+    "ext": "pdf",
+    "bytes": 827277,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 509,
+    "text_file": "/tmp/betterwine-text/酒庄级半干雷司令.txt"
+  },
+  {
+    "file": "德国/酒庄级干型雷司令.pdf",
+    "ext": "pdf",
+    "bytes": 907939,
+    "pages": 1,
+    "category": "price-excluded",
+    "text_chars": 533,
+    "text_file": "/tmp/betterwine-text/酒庄级干型雷司令.txt"
+  },
+  {
+    "file": "德国/酒庄级干型霞多丽.pdf",
+    "ext": "pdf",
+    "bytes": 462668,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 468,
+    "text_file": "/tmp/betterwine-text/酒庄级干型霞多丽.txt"
+  },
+  {
+    "file": "德国/酒庄级黑皮诺.pdf",
+    "ext": "pdf",
+    "bytes": 621643,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 654,
+    "text_file": "/tmp/betterwine-text/酒庄级黑皮诺.txt"
+  },
+  {
+    "file": "德国/雷司令晚收.pdf",
+    "ext": "pdf",
+    "bytes": 621221,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 585,
+    "text_file": "/tmp/betterwine-text/雷司令晚收.txt"
+  },
+  {
+    "file": "德国/预言园干型雷司令.pdf",
+    "ext": "pdf",
+    "bytes": 494435,
+    "pages": 1,
+    "category": "winery",
+    "text_chars": 770,
+    "text_file": "/tmp/betterwine-text/预言园干型雷司令.txt"
+  },
+  {
+    "file": "德国/预言园黑皮诺.pdf",
+    "ext": "pdf",
+    "bytes": 510517,
+    "pages": 1,
+    "category": "region-masterclass",
+    "text_chars": 703,
+    "text_file": "/tmp/betterwine-text/预言园黑皮诺.txt"
+  },
+  {
+    "file": "李晶 20211115.jpg",
+    "ext": "jpg",
+    "bytes": 408480,
+    "dimensions": [
+      1079,
+      1525
+    ],
+    "category": "unknown",
+    "text_chars": 0
+  },
+  {
+    "file": "格拉斯哥（Glasgow）酒厂及核心酒款介绍.pdf",
+    "ext": "pdf",
+    "bytes": 27345054,
+    "pages": 4,
+    "category": "winery",
+    "text_chars": 3,
+    "text_file": "/tmp/betterwine-text/格拉斯哥-Glasgow-酒厂及核心酒款介绍.txt"
+  },
+  {
+    "file": "法国宝豆酒庄.pdf",
+    "ext": "pdf",
+    "bytes": 4567889,
+    "pages": 12,
+    "category": "winery",
+    "text_chars": 7,
+    "text_file": "/tmp/betterwine-text/法国宝豆酒庄.txt"
+  },
+  {
+    "file": "玛鲁西亚精品威士忌课程.pptx",
+    "ext": "pptx",
+    "bytes": 27450963,
+    "pages": 54,
+    "category": "off-topic",
+    "text_chars": 9039,
+    "text_file": "/tmp/betterwine-text/玛鲁西亚精品威士忌课程.txt"
+  },
+  {
+    "file": "美国精度酒庄产品报价表.pdf",
+    "ext": "pdf",
+    "bytes": 4204211,
+    "pages": 13,
+    "category": "price-excluded",
+    "text_chars": 0
+  },
+  {
+    "file": "西班牙精品葡萄酒入门讲座 杜埃罗河岸和卢埃达(1).pptx",
+    "ext": "pptx",
+    "bytes": 31945788,
+    "pages": 36,
+    "category": "winery",
+    "text_chars": 7399,
+    "text_file": "/tmp/betterwine-text/西班牙精品葡萄酒入门讲座-杜埃罗河岸和卢埃达-1.txt"
+  },
+  {
+    "file": "西西里大师班ppt 北京.pdf",
+    "ext": "pdf",
+    "bytes": 1607321,
+    "pages": 23,
+    "category": "winery",
+    "text_chars": 1099,
+    "text_file": "/tmp/betterwine-text/西西里大师班ppt-北京.txt"
+  },
+  {
+    "file": "西西里大师班ppt 北京.pptx",
+    "ext": "pptx",
+    "bytes": 1440473,
+    "pages": 23,
+    "category": "winery",
+    "text_chars": 9829,
+    "text_file": "/tmp/betterwine-text/西西里大师班ppt-北京.txt"
+  },
+  {
+    "file": "贝斯隆奶酪报价单最新2023年4月19日.pdf",
+    "ext": "pdf",
+    "bytes": 7055127,
+    "pages": 4,
+    "category": "price-excluded",
+    "text_chars": 0
+  },
+  {
+    "file": "贺兰山东麓产区品鉴之旅.pdf",
+    "ext": "pdf",
+    "bytes": 22425443,
+    "pages": 17,
+    "category": "winery",
+    "text_chars": 2520,
+    "text_file": "/tmp/betterwine-text/贺兰山东麓产区品鉴之旅.txt"
+  },
+  {
+    "file": "里奥哈中文教材资料-whole version.pdf",
+    "ext": "pdf",
+    "bytes": 8139449,
+    "pages": 85,
+    "category": "region-masterclass",
+    "text_chars": 2313,
+    "text_file": "/tmp/betterwine-text/里奥哈中文教材资料-whole-version.txt"
+  },
+  {
+    "file": "雄鹿堡.pptx",
+    "ext": "pptx",
+    "bytes": 15341732,
+    "pages": 24,
+    "category": "winery",
+    "text_chars": 4266,
+    "text_file": "/tmp/betterwine-text/雄鹿堡.txt"
+  },
+  {
+    "file": "雾湾酒庄介绍-中文版.pdf",
+    "ext": "pdf",
+    "bytes": 4852720,
+    "pages": 20,
+    "category": "winery",
+    "text_chars": 7,
+    "text_file": "/tmp/betterwine-text/雾湾酒庄介绍-中文版.txt"
+  }
+]
