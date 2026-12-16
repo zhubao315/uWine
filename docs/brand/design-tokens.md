@@ -55,4 +55,4 @@
 - ✅ R1 关闭：`AtlasMap.tsx` 硬编码旧酒红 `#722F37`×4、`#4A1F26`、`#A8883F` 等 11 处色值已收编（色块 vine 32%、边线 vine-dark、标签 ink 底/象牙字、酒庄点 sun 底墨边、底图 parchment），截图 regression-2026-12-15/atlas2-d.png 实证标签已由酒红变墨绿。
 - ✅ Round 06 已关闭：R2 三张宽表（radar/business/framework）移动端卡片化（表头移动隐藏+行内标签，桌面不变）；R3 地图归因 compact + CSS 盒内省略截断（截图 atlas-attribution-fixed.png）；R5 前半——移动底部导航 MobileNav（首页/情报/地图/知识/我的，active 态、安全区 padding）+「我的」预览页 `/me/`（无假登录）。截图证据：`docs/brand/regression-2026-12-15/{home-mobile-nav,radar-mobile-cards,atlas-mobile,me-preview-mobile,atlas-attribution-fixed}.png`。
 - ✅ 已关闭：CJK 子集字体（§2）；首页摄影 Hero（圣埃米利昂航拍，CC BY-SA 4.0，`data/seed/images.json` 取图并署名，2026-12-16 实拍双端通过）。
-- ⏳ 剩余债务（非类名）：移动端顶部导航折行（与底部导航并存，过渡可接受，隐藏顶栏链接待搜索功能落地后评估——搜索已落地，此项可排下轮）；SiteHeader/SiteFooter 拆分与新卡片组件（RegionCard 等）未建。
+- ⏳ 剩余债务（非类名）：~~移动端顶部导航折行~~ 已关闭（R39d：断点 md→lg + flex-nowrap，36 组合实测）；SiteHeader/SiteFooter 拆分与新卡片组件（RegionCard 等）未建。

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import GrapeExplorer from '../../../components/GrapeExplorer';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import { getGrapes, getGrapeImages, getRegions } from '../../../lib/data';
 
 const grapes = getGrapes();
@@ -17,9 +18,7 @@ const tiers = [
 ---
 
 <BaseLayout title="葡萄品种库" description="24 个核心葡萄品种的可检索图谱：颜色/分级/气候/酒体/成熟期多维筛选、亲本谱系、横向对比、全球分布地图与 MW 级深度档案。">
-  <nav class="text-sm text-ink/60" aria-label="面包屑">
-    <a class="hover:text-vine-dark" href={href('knowledge/')}>Knowledge</a> <span>›</span> <span class="text-ink">葡萄品种</span>
-  </nav>
+  <Breadcrumbs items={[{ label: 'Knowledge', href: href('knowledge/') }, { label: '葡萄品种' }]} />
 
   <h1 class="mt-4 font-display text-3xl font-bold text-ink">葡萄品种库 <span class="text-lg font-sans font-normal text-ink/60">Grape Varieties · {grapes.length} 个核心品种</span></h1>
   <p class="mt-3 max-w-3xl text-ink/80">

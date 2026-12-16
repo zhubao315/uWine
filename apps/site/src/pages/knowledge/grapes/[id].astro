@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import AtlasMap from '../../../components/AtlasMap';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import { getGrapes, getGrapeImages, getRegions, getImages, getVariables } from '../../../lib/data';
 import type { GrapeVariety } from '../../../lib/data';
 
@@ -49,11 +50,11 @@ const jsonLd = {
   title={`${g.zh}（${g.en}）葡萄品种深度档案`}
   description={`${g.zh}（${g.en}）：栽培物候、酿造路径、风味图谱、全球产区、餐酒搭配与常见误区——MW 级标准化档案。`}
 >
-  <nav class="text-sm text-ink/60" aria-label="面包屑">
-    <a class="hover:text-vine-dark" href={href('knowledge/')}>Knowledge</a>
-    <span> › <a class="hover:text-vine-dark" href={href('knowledge/grapes/')}>葡萄品种</a></span>
-    <span> › <span class="text-ink">{g.zh}</span></span>
-  </nav>
+  <Breadcrumbs items={[
+    { label: 'Knowledge', href: href('knowledge/') },
+    { label: '葡萄品种', href: href('knowledge/grapes/') },
+    { label: g.zh },
+  ]} />
 
   <header class="mt-4 flex flex-wrap items-start justify-between gap-3">
     <div>

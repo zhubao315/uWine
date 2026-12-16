@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StatusPill from '../../components/StatusPill.astro';
 import { getRegions, getWineries, getImages, getGrapes, type RegionEntity } from '../../lib/data';
 
@@ -59,13 +60,11 @@ const image = getImages()[entity.id];
   title={`${entity.name.zh}（${entity.name.en ?? ''}）${typeLabel}档案`}
   description={`${entity.name.zh}产区/酒庄档案：地图、风土四维、主要品种、风格与分级口径。坐标来源 ${a.centroid_source ?? '—'}，档案待官方复核。`}
 >
-  <nav class="text-sm text-ink/60" aria-label="面包屑">
-    <a class="hover:text-vine-dark" href={href('atlas/')}>Wine Atlas</a>
-    {parentChain.map((p) => (
-      <span> › <a class="hover:text-vine-dark" href={p.entity_type === 'country' ? href(`atlas/#country-${p.id}`) : href(`atlas/${p.id}/`)}>{p.name.zh}</a></span>
-    ))}
-    <span> › <span class="text-ink">{entity.name.zh}</span></span>
-  </nav>
+  <Breadcrumbs items={[
+    { label: 'Wine Atlas', href: href('atlas/') },
+    ...parentChain.map((p) => ({ label: p.name.zh, href: p.entity_type === 'country' ? href(`atlas/#country-${p.id}`) : href(`atlas/${p.id}/`) })),
+    { label: entity.name.zh },
+  ]} />
 
   <header class="mt-4">
     <div class="flex flex-wrap items-start justify-between gap-3">

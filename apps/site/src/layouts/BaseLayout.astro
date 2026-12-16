@@ -54,7 +54,7 @@ const nav = [
     />
     <meta name="generator" content={Astro.generator} />
   </head>
-  <body class="pb-16 font-sans antialiased md:pb-0">
+  <body class="pb-16 font-sans antialiased lg:pb-0">
     <a
       href="#main-content"
       class="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-sun focus:px-3 focus:py-2 focus:font-semibold focus:text-ink"
@@ -71,7 +71,7 @@ const nav = [
         </a>
         <div class="ml-auto flex items-center gap-3">
           <SiteSearch />
-          <nav class="hidden flex-wrap gap-x-4 gap-y-1 text-sm md:flex" aria-label="主导航">
+          <nav class="hidden flex-nowrap gap-x-4 whitespace-nowrap text-sm lg:flex" aria-label="主导航">
           {nav.map((n) => (
             <a
               href={href(n.path)}

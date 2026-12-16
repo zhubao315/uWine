@@ -65,6 +65,17 @@
 | R37 | CI 管线根因修复 | `load_sample_records` 误吞 `data/raw/` 核验转储（324 条无来源记录指纹全同，325/189）→ 加载器只读 `sample-*.json` 且要求 `source_id` 形状；信号指纹纳入记录自身身份（幂等不变） | dry-run 退出 0（3 条真样本→1 候选、不写状态）；完整性检查未放宽；新增 3 项回归测试，全量 70 通过 |
 | R38 | 导航统一 + 品鉴实验室升级 | PC 一级导航统一为 知识/产区/情报/12变量/品鉴/产业合作（Docs/About/我的移页脚，父栏目高亮）；首页新增「你现在想做什么？」四任务入口；TastingLab 增加编辑、删除确认、JSON 导入（变量/日期/必填/去重校验）、v2 信封+旧版兼容、存储不可用告警、按变量筛选、稳定 UUID | 知识/12变量/品鉴三者概念分工入 `docs/ux/navigation-architecture.md`；Atlas 核验区补更新时间/图片授权行 |
 
+## 第六批迭代（R39，2026-12-16）：视觉实测恢复 + 组件化 + 文档补齐
+
+| 轮 | 主题 | 动作 | 结果 |
+|---|---|---|---|
+| R39a | 无头浏览器恢复 | chrome-headless-shell 159.0.8154.107 手动下载（126MB，补执行位 + LD_LIBRARY_PATH 指 /tmp/chromelibs）；VIVC 探针通道打通：表单提交后结果行与详情页链接正常渲染（R33 阻断解除） | 5 品种一手核验脚本运行中（结果待入库） |
+| R39b | 面包屑组件化 | 新增 `Breadcrumbs.astro`（ol/aria-current/aria-hidden 分隔符），替换 8 处内联手写并为 discovery/framework/business/radar 4 页补装，共 12 页接入 | 构建通过；样式统一可维护 |
+| R39c | Radar 时间线化 | 首页情报区改按发布日分组的时间线（desc），每日组头标条数与「待核验线索」语义；状态徽章统一 StatusPill（原自造 sun 底样式下线）；详情页同步换 StatusPill | 390/768/1024/1440 实测零溢出 |
+| R39d | 导航断点修正 | 顶栏 md→lg（flex-nowrap 防折行）、底栏 md→lg、body padding 同步；768–1024 中屏不再顶底并存 | 36 组合断点 Counter 全对 |
+| R39e | 多视口截图 QA | Playwright 9 页 × 4 视口（1440/1024/768/390）：横向溢出 0、控制台错误 0、底栏贴底、搜索键盘交互（`/`+方向键+Escape，「波尔多」6 条五类齐全）、移动端品鉴 tap 达表单、MapLibre swiftshader 渲染正常 | 报告 `docs/ux/mobile-ux.md`；截图 38 张存运行环境临时目录 |
+| R39f | 文档补齐 | 新增 `docs/design-system.md`（入口+组件契约+信任分层）、`docs/ux/user-journeys.md`、`docs/ux/mobile-ux.md`、`docs/qa/acceptance-checklist.md`；过期审计文档 01/02/06/10/11/12 加状态更新头（指向现状权威文档，不删历史快照） | 审查 Round 03/04 文档项关闭 |
+
 ## 遗留（不掩盖）
 
 - 叶片图仍缺 7 个品种（chenin-blanc/gewurztraminer/albarino/assyrtiko/nerello-mascalese/mencia/pinot-gris）——详情页只显示已有槽位，不凑数；pinot-gris 曾误配泛葡萄叶图已剔除。

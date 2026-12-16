@@ -1,16 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SignalCard from '../../components/SignalCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import StatusPill from '../../components/StatusPill.astro';
 import { getSignals, getIntel } from '../../lib/data';
 
 const signals = getSignals();
 const intel = getIntel();
+// Timeline grouping: recent collected items grouped by published date (desc).
+const dayMap = new Map<string, typeof intel.items>();
+for (const it of intel.items.slice(0, 30)) {
+  const day = (it.published_at ?? '').slice(0, 10) || '日期未提供';
+  const bucket = dayMap.get(day) ?? [];
+  bucket.push(it);
+  dayMap.set(day, bucket);
+}
+const dayGroups = [...dayMap.entries()].sort((a, b) => b[0].localeCompare(a[0]));
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
 ---
 
 <BaseLayout title="Wine Radar 全球情报" description="每日自动采集的葡萄酒行业动态（OIV、Decanter、Wine Folly、Jancis Robinson 与中国定向线索），逐条保留来源与核验状态；信号系统 S3/S4 有明确质量门槛。">
-  <h1 class="font-display text-3xl font-bold text-ink">Wine Radar <span class="text-lg font-sans font-normal text-ink/60">全球行业情报 · 每日采集</span></h1>
+  <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: 'Wine Radar 情报' }]} />
+  <h1 class="mt-4 font-display text-3xl font-bold text-ink">Wine Radar <span class="text-lg font-sans font-normal text-ink/60">全球行业情报 · 每日采集</span></h1>
   <p class="mt-3 max-w-3xl text-ink/80">
     上半部分为每日自动采集的行业动态（订阅源标题与摘要线索，逐条保留来源、发布时间与待核验状态，请打开原文核验）；
     下半部分为证据分级信号系统：每条信号保留来源、证据、置信度并生成爱好者、商家、酒庄三个视角。
@@ -32,35 +44,43 @@ const href = (p: string) => `${base}${p}`;
         ))}
       </p>
     )}
-    <div class="mt-4 grid gap-3">
-      {intel.items.slice(0, 30).map((it) => (
-        <article class="rounded-lg border border-sun bg-white/70 p-4">
-          <div class="flex flex-wrap items-start justify-between gap-2">
-            <h3 class="font-bold text-ink">
-              <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`radar/news/${it.item_id}/`)}>{it.title_zh || it.title}</a>
-            </h3>
-            <span class="shrink-0 rounded bg-sun/70 px-2 py-0.5 text-xs font-semibold text-ink">待核验 S1</span>
-          </div>
-          {it.title_zh && it.title_zh !== it.title && <p class="mt-0.5 text-xs text-ink/50">原文：{it.title}</p>}
-          <p class="mt-1 text-xs text-ink/55">{it.publisher} · {it.published_at ?? '发布时间未提供'} · {it.source_id}</p>
-          {(it.summary_zh || it.summary_excerpt) && <p class="mt-2 text-sm text-ink/80">{it.summary_zh || it.summary_excerpt}</p>}
-          {(it.entities?.length ?? 0) > 0 && (
-            <p class="mt-2 flex flex-wrap gap-1">
-              {(it.entities ?? []).map((e) => e.id.startsWith('country-') ? (
-                <span class="rounded-full bg-sun/60 px-2 py-0.5 text-xs font-semibold text-ink/70">{e.name_zh}</span>
-              ) : (
-                <a class="rounded-full bg-vine/10 px-2 py-0.5 text-xs font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href(`atlas/${e.id}/`)}>{e.name_zh}</a>
-              ))}
-            </p>
-          )}
-        </article>
-      ))}
-      {intel.items.length === 0 && (
-        <p class="rounded border border-sun bg-white/70 p-5 text-sm text-ink/70">
-          暂无采集条目。运行 <code class="font-mono">python3 -m pipelines.cli collect</code> 后此处将显示每日情报。
-        </p>
-      )}
-    </div>
+    {dayGroups.map(([day, dayItems]) => (
+      <section class="mt-6" aria-label={`${day} 的采集条目`}>
+        <h3 class="font-display text-lg font-bold text-vine-dark">{day}<span class="ml-2 font-sans text-sm font-normal text-ink/55">{dayItems.length} 条 · 待核验线索（点标题看中文简述与原文出处）</span></h3>
+        <ol class="relative ml-1 mt-3 space-y-3 border-l-2 border-sun/80 pl-5">
+          {dayItems.map((it) => (
+            <li class="relative">
+              <span class="absolute -left-[26px] top-6 h-2.5 w-2.5 rounded-full bg-vine-dark ring-2 ring-ivory" aria-hidden="true"></span>
+              <article class="rounded-lg border border-sun bg-white/70 p-4">
+                <div class="flex flex-wrap items-start justify-between gap-2">
+                  <h4 class="font-bold text-ink">
+                    <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`radar/news/${it.item_id}/`)}>{it.title_zh || it.title}</a>
+                  </h4>
+                  <span class="shrink-0"><StatusPill status="pending" tier="S1" /></span>
+                </div>
+                {it.title_zh && it.title_zh !== it.title && <p class="mt-0.5 text-xs text-ink/50">原文：{it.title}</p>}
+                <p class="mt-1 text-xs text-ink/55">{it.publisher} · {it.published_at ?? '发布时间未提供'} · {it.source_id}</p>
+                {(it.summary_zh || it.summary_excerpt) && <p class="mt-2 text-sm text-ink/80">{it.summary_zh || it.summary_excerpt}</p>}
+                {(it.entities?.length ?? 0) > 0 && (
+                  <p class="mt-2 flex flex-wrap gap-1">
+                    {(it.entities ?? []).map((e) => e.id.startsWith('country-') ? (
+                      <span class="rounded-full bg-sun/60 px-2 py-0.5 text-xs font-semibold text-ink/70">{e.name_zh}</span>
+                    ) : (
+                      <a class="rounded-full bg-vine/10 px-2 py-0.5 text-xs font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href(`atlas/${e.id}/`)}>{e.name_zh}</a>
+                    ))}
+                  </p>
+                )}
+              </article>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+    {intel.items.length === 0 && (
+      <p class="mt-4 rounded border border-sun bg-white/70 p-5 text-sm text-ink/70">
+        暂无采集条目。运行 <code class="font-mono">python3 -m pipelines.cli collect</code> 后此处将显示每日情报。
+      </p>
+    )}
   </section>
 
   <section class="mt-8" aria-labelledby="tiers-heading">

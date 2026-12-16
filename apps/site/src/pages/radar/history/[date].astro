@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { getIntelDays, getIntelDayItems } from '../../../lib/data';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 
 export function getStaticPaths() {
   return getIntelDays().map((d) => ({ params: { date: d.date } }));
@@ -13,11 +14,11 @@ const href = (p: string) => `${base}${p}`;
 ---
 
 <BaseLayout title={`${date} 每日情报归档`} description={`${date} 的 Wine Radar 采集条目：中文标题、简述与原文链接，全部为待核验线索。`}>
-  <nav class="text-sm text-ink/60" aria-label="面包屑">
-    <a class="hover:text-vine-dark" href={href('radar/')}>Wine Radar</a>
-    <span> › <a class="hover:text-vine-dark" href={href('radar/history/')}>历史归档</a></span>
-    <span> › <span class="text-ink">{date}</span></span>
-  </nav>
+  <Breadcrumbs items={[
+    { label: 'Wine Radar', href: href('radar/') },
+    { label: '历史归档', href: href('radar/history/') },
+    { label: date },
+  ]} />
 
   <h1 class="mt-4 font-display text-3xl font-bold text-ink">{date} <span class="text-lg font-sans font-normal text-ink/60">每日情报 · {items.length} 条</span></h1>
   <p class="mt-2 text-sm text-ink/65">点击标题进入详情页（中文简述 + 出处 + 关联产区）。条目为待核验采集线索，请以原文为准。</p>
