@@ -29,7 +29,7 @@
 | sans | Inter → 系统栈 → `PingFang SC/YaHei` → `Noto Sans SC` |
 
 - **已加载**：Fraunces（600/700，含光轴）+ Inter（400/500/600/700）经 Google Fonts `<link>`（BaseLayout，`display=swap`），共 2 个家族 6 个字重文件（拉丁子集，由服务商按 unicode-range 切分）。
-- **CJK 有意未加载网络字体**：Noto Serif/Sans SC 全量单文件数 MB 级，未子集化直接上线为性能事故；中文字符回落本机已装思源/苹方/雅黑。子集化自托管（按站内字符集裁剪 + 授权核验）排 Round 05 前置决策，届时须同步 `generate-lockups.py` 以授权衬线重描字标并回归（`docs/brand/final/README.md`）。
+- **CJK 已自托管子集（2026-12-16）**：Noto Serif SC 700 + Noto Sans SC 400/600/700 可变字体经 fontTools 实例化，按站点字符集（1504 字含 1331 CJK）子集化为 woff2 共 ~2.0MB，托管于 `apps/site/public/fonts/`（`@font-face` 见 `global.css`，OFL）。字符集增长时须以 Google Fonts 全量源字体重跑子集化；未覆盖字符回落系统栈。字标描边仍为 DejaVu 占位（`docs/brand/final/README.md`），品牌衬线冻结后重描。
 - 数字：Inter（现栈 sans 首位即生效）。
 
 ## 3. 组件清单（现状）
