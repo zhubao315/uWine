@@ -1,0 +1,69 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getHistory, getRegions } from '../../../lib/data';
+
+const events = getHistory();
+const regions = getRegions();
+const regionById = new Map(regions.map((r) => [r.id, r]));
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+
+const evidenceStyle: Record<string, string> = {
+  '考古证据': 'bg-vine/15 text-vine-dark',
+  '文献记载': 'bg-sun/70 text-ink',
+  '学术推断': 'bg-sky-100 text-sky-800 bg-sky/20 text-ink',
+  '争议': 'bg-red-100 text-red-800',
+};
+---
+
+<BaseLayout title="葡萄酒历史" description="世界与中国葡萄酒历史时间轴：考古证据、文献记载与争议的分级标注，每条注明依据类型。">
+  <nav class="text-sm text-ink/60" aria-label="面包屑">
+    <a class="hover:text-vine-dark" href={href('knowledge/')}>Knowledge</a> <span>›</span> <span class="text-ink">葡萄酒历史</span>
+  </nav>
+
+  <h1 class="mt-4 font-display text-3xl font-bold text-ink">葡萄酒历史 <span class="text-lg font-sans font-normal text-ink/60">Wine History · 世界与中国两条线</span></h1>
+  <p class="mt-3 max-w-3xl text-ink/80">
+    历史是所有知识域的时间背景。每条事件标注证据等级——考古证据、文献记载、学术推断或存在争议；
+    「最早发现」不等于「唯一发源地」，传说须标传说。古代中国「酒」的记载不等于葡萄酒记载，本站严格区分。
+  </p>
+  <p class="mt-2 flex flex-wrap gap-2 text-sm">
+    <a href="#world" class="rounded-full border border-vine-dark px-3 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory">世界线</a>
+    <a href="#china" class="rounded-full border border-vine-dark px-3 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory">中国线</a>
+  </p>
+
+  {([
+    { scope: 'world', title: '世界葡萄酒史', id: 'world' },
+    { scope: 'china', title: '中国葡萄酒史', id: 'china' },
+  ]).map((sec) => (
+    <section class="mt-12" id={sec.id} aria-labelledby={`hist-${sec.id}`}>
+      <h2 id={`hist-${sec.id}`} class="font-display text-2xl font-bold">{sec.title}</h2>
+      <ol class="relative mt-6 space-y-6 border-l-2 border-sun pl-6">
+        {events.filter((e) => e.scope === sec.scope).map((e) => (
+          <li class="relative">
+            <span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-vine-dark bg-ivory" aria-hidden="true"></span>
+            <p class="font-display text-lg font-bold text-vine-dark">{e.year_label}</p>
+            <h3 class="mt-0.5 font-bold text-ink">{e.title_zh} <span class="text-sm font-normal text-ink/50">{e.title_en}</span></h3>
+            <p class="mt-1 text-sm text-ink/60">{e.location}</p>
+            <p class="mt-1 max-w-3xl text-ink/85">{e.summary}</p>
+            <p class="mt-2 flex flex-wrap items-center gap-1.5 text-xs">
+              <span class={`rounded-full px-2 py-0.5 font-semibold ${evidenceStyle[e.evidence_type] ?? 'bg-sun/60 text-ink'}`}>{e.evidence_type}</span>
+              {(e.related_regions ?? []).map((rid) => {
+                const r = regionById.get(rid);
+                return r ? <a class="rounded-full bg-vine/10 px-2 py-0.5 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href(`atlas/${rid}/`)}>{r.name.zh}</a> : null;
+              })}
+            </p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+
+  <section class="mt-12 rounded bg-parchment p-6 text-sm text-ink/80" aria-labelledby="hist-note">
+    <h2 id="hist-note" class="font-bold text-ink">史料治理说明</h2>
+    <ul class="mt-2 list-disc space-y-1 pl-5">
+      <li>考古证据优先于后世传说；文献记载须看成书年代与转引链。</li>
+      <li>传播路线只按已有证据绘制，不把推测画成确证路径。</li>
+      <li>每条事件待逐条对照考古报告/学术文献复核（状态：待复核），年份为条目级表述。</li>
+    </ul>
+  </section>
+</BaseLayout>

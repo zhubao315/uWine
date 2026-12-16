@@ -65,7 +65,8 @@ const roles = [
       让好酒被看见，<br />让懂酒的人获利。
     </h1>
     <p class="relative mt-5 max-w-2xl text-ivory/85">
-      探索全球葡萄酒知识，追踪行业情报，发现值得关注的酒庄与产区，连接产业的每一个参与者。
+      <strong class="text-ivory">从一杯酒的变量，到整个葡萄酒世界。</strong>
+      用知识理解葡萄酒，用证据发现行业变化，用多视角连接产业价值。
       一条已核验事实，生成爱好者、商家、酒庄三个决策视角——而不是一句替所有人做的推荐。
     </p>
     <div class="relative mt-8 flex flex-wrap gap-3">
@@ -99,6 +100,27 @@ const roles = [
       底座：<strong>uWine Intelligence Engine</strong>（AI Agent · RAG · Knowledge Graph · Data Analysis · Signal Engine）
       ——v0.0.1 已交付确定性规则引擎与管线；LLM 只作解释，不负责虚构事实。
     </p>
+  </section>
+
+  <section class="mt-14" aria-labelledby="knowledge-domains-heading">
+    <SectionHeading id="knowledge-domains-heading" title="探索葡萄酒世界 · 六大知识域">
+      <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/')}>知识体系总览 →</a>
+    </SectionHeading>
+    <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {[
+        ['葡萄品种', '20 个核心品种标准卡', 'knowledge/grapes/'],
+        ['葡萄栽培与风土', '第 04 变量的系统展开', 'framework/#v-v04-terroir'],
+        ['酿造工艺', '从葡萄到酒瓶全流程', 'knowledge/winemaking/'],
+        ['葡萄酒历史', '世界与中国双时间线', 'knowledge/history/'],
+        ['世界产区', '239 个实体地图下钻', 'atlas/'],
+        ['品鉴与术语', '术语锁 + 个人品鉴实验室', 'discovery/'],
+      ].map(([t, d, u]) => (
+        <a href={href(u)} class="rounded-lg border border-sun bg-white/70 p-4 hover:border-vine-dark">
+          <p class="font-display font-bold text-ink">{t}</p>
+          <p class="mt-1 text-sm text-ink/70">{d}</p>
+        </a>
+      ))}
+    </div>
   </section>
 
   <section class="mt-14" aria-labelledby="radar-heading">

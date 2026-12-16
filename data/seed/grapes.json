@@ -1,0 +1,804 @@
+{
+  "description": "20 core grape varieties (uWine Knowledge). Profiles are original concise summaries; origin/parentage statements are limited to widely documented facts and flagged where debated. Status pending until checked against OIV/VIVC variety descriptors. Acidity/tannin/body follow 《一杯酒的变量》口径表 qualitative scales (酸度高/中/低，单宁触感，酒体轻/中/重）.",
+  "varieties": [
+    {
+      "id": "cabernet-sauvignon",
+      "zh": "赤霞珠",
+      "en": "Cabernet Sauvignon",
+      "color": "red",
+      "synonyms": [
+        "Cabernet Sauvignon"
+      ],
+      "origin": "法国波尔多地区（广泛记载）",
+      "parents": "品丽珠 × 长相思（DNA 研究证实，常见记载）",
+      "traits": {
+        "berry": "小果、厚皮、晚熟",
+        "climate": "温暖至凉爽，需充足热量"
+      },
+      "cultivation": "抗病性中等，产量可控是品质关键（栽培表述待 OIV 描述符复核）",
+      "flavor": {
+        "aroma": [
+          "黑加仑",
+          "雪松",
+          "青椒（未全熟）"
+        ],
+        "acidity": "中",
+        "tannin": "高",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "region-bordeaux",
+        "region-napa-valley",
+        "region-maipo",
+        "region-ningxia-helan",
+        "region-mendoza",
+        "region-margaret-river"
+      ],
+      "winemaking": "浸皮发酵+橡木桶陈年常见；混酿或单酿",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir",
+        "v10-acidity"
+      ],
+      "wiki_title": "Cabernet Sauvignon",
+      "verification_status": "pending"
+    },
+    {
+      "id": "merlot",
+      "zh": "梅洛",
+      "en": "Merlot",
+      "color": "red",
+      "synonyms": [
+        "Merlot"
+      ],
+      "origin": "法国波尔多地区",
+      "parents": "亲本未完全确定（待核）",
+      "traits": {
+        "berry": "中果、皮薄于赤霞珠、早熟",
+        "climate": "凉爽至温暖均可，怕过熟"
+      },
+      "cultivation": "较早熟使凉爽年份有优势；潮湿年份易腐烂需叶幕管理（通则）",
+      "flavor": {
+        "aroma": [
+          "李子",
+          "黑樱桃",
+          "草本（凉爽年）"
+        ],
+        "acidity": "中",
+        "tannin": "中",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "region-bordeaux",
+        "region-napa-valley",
+        "region-columbia-valley",
+        "region-hawkes-bay"
+      ],
+      "winemaking": "浸皮发酵，橡木桶或桶混；右岸单酿/混酿主体",
+      "related_variables": [
+        "v03-variety",
+        "v05-vintage"
+      ],
+      "wiki_title": "Merlot",
+      "verification_status": "pending"
+    },
+    {
+      "id": "pinot-noir",
+      "zh": "黑皮诺",
+      "en": "Pinot Noir",
+      "color": "red",
+      "synonyms": [
+        "Pinot Noir",
+        "Spätburgunder"
+      ],
+      "origin": "法国勃艮第（栽培史悠久，中世纪修道院园记录）",
+      "parents": "具 Pinot 家系（亲本关系复杂，待核）",
+      "traits": {
+        "berry": "小果薄皮、果串紧密、易感病",
+        "climate": "凉爽气候，怕高温与潮湿"
+      },
+      "cultivation": "对采收期与产量极敏感，低产是传统做法",
+      "flavor": {
+        "aroma": [
+          "红樱桃",
+          "覆盆子",
+          "玫瑰"
+        ],
+        "acidity": "高",
+        "tannin": "低至中",
+        "body": "轻至中"
+      },
+      "typical_regions": [
+        "region-burgundy",
+        "region-willamette",
+        "region-sonoma",
+        "region-central-otago",
+        "region-marlborough",
+        "region-tasmania"
+      ],
+      "winemaking": "轻浸皮/整串部分比例因产区而异（通则）；橡木陈年用量分歧大",
+      "related_variables": [
+        "v02-sensory-resolution",
+        "v04-terroir",
+        "v06-temperature"
+      ],
+      "wiki_title": "Pinot noir",
+      "verification_status": "pending"
+    },
+    {
+      "id": "syrah",
+      "zh": "西拉",
+      "en": "Syrah",
+      "color": "red",
+      "synonyms": [
+        "Syrah",
+        "Shiraz（澳洲语境）"
+      ],
+      "origin": "法国罗讷河北部（传统说法，起源细节待核）",
+      "parents": "Mondeuse Blanche × Dureza（DNA 证实，常见记载）",
+      "traits": {
+        "berry": "小果深色、晚熟",
+        "climate": "温暖至凉爽，温差利香气"
+      },
+      "cultivation": "耐旱耐热于凉爽产区亦可成熟（北罗讷陡坡为典型）",
+      "flavor": {
+        "aroma": [
+          "黑莓",
+          "胡椒",
+          "烟熏（成熟后）"
+        ],
+        "acidity": "中",
+        "tannin": "高",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "region-rhone",
+        "region-barossa",
+        "appellation-walla-walla",
+        "region-mclaren-vale",
+        "region-hawkes-bay"
+      ],
+      "winemaking": "浸皮发酵，橡木桶陈年；整串发酵在老派产区仍有（可选工艺）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Syrah",
+      "verification_status": "pending"
+    },
+    {
+      "id": "grenache",
+      "zh": "歌海娜",
+      "en": "Grenache",
+      "color": "red",
+      "synonyms": [
+        "Grenache",
+        "Garnacha（西班牙语境）"
+      ],
+      "origin": "西班牙阿拉贡地区（传统说法，待核）",
+      "traits": {
+        "berry": "大果薄皮、晚熟、高产潜力",
+        "climate": "炎热干燥耐旱，怕湿"
+      },
+      "cultivation": "耐旱抗病，产量控制决定浓度（通则）",
+      "flavor": {
+        "aroma": [
+          "草莓",
+          "白胡椒",
+          "香料"
+        ],
+        "acidity": "低至中",
+        "tannin": "低至中",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "region-rhone",
+        "region-priorat",
+        "region-languedoc",
+        "region-sardinia"
+      ],
+      "winemaking": "混酿骨架常态；单酿在高温产区成熟度管理关键",
+      "related_variables": [
+        "v05-vintage",
+        "v10-acidity"
+      ],
+      "wiki_title": "Grenache",
+      "verification_status": "pending"
+    },
+    {
+      "id": "tempranillo",
+      "zh": "丹魄",
+      "en": "Tempranillo",
+      "color": "red",
+      "synonyms": [
+        "Tempranillo",
+        "Aragonez（葡萄牙语境）",
+        "Tinta de Toro（托罗本地克隆）"
+      ],
+      "origin": "西班牙埃布罗河谷一带（待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "厚皮深色、中晚熟",
+        "climate": "凉爽至温暖，昼夜温差利酸度"
+      },
+      "cultivation": "适应高原气候；采收期决定酸度与果香平衡",
+      "flavor": {
+        "aroma": [
+          "红樱桃",
+          "李子",
+          "皮革（陈年后）"
+        ],
+        "acidity": "中",
+        "tannin": "中至高",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "region-rioja",
+        "region-ribera-del-duero",
+        "region-toro",
+        "region-alentejo"
+      ],
+      "winemaking": "橡木陈年分级传统（里奥哈 Crianza/Reserva 为法规最低年限，来源时点待核）",
+      "related_variables": [
+        "v04-terroir",
+        "v05-vintage",
+        "v08-storage"
+      ],
+      "wiki_title": "Tempranillo",
+      "verification_status": "pending"
+    },
+    {
+      "id": "sangiovese",
+      "zh": "桑娇维塞",
+      "en": "Sangiovese",
+      "color": "red",
+      "synonyms": [
+        "Sangiovese",
+        "Nielluccio（科西嘉）"
+      ],
+      "origin": "意大利托斯卡纳（传统说法，待核）",
+      "parents": "具 Ciliegiolo 等亲缘（研究中有不同结论，待核）",
+      "traits": {
+        "berry": "薄皮、穗大、晚熟",
+        "climate": "温暖地中海，昼夜温差利酸度保持"
+      },
+      "cultivation": "对土壤与海拔敏感，产量控制重要",
+      "flavor": {
+        "aroma": [
+          "红樱桃",
+          "番茄叶",
+          "香料"
+        ],
+        "acidity": "高",
+        "tannin": "中至高",
+        "body": "中"
+      },
+      "typical_regions": [
+        "region-tuscany",
+        "appellation-chianti-classico",
+        "appellation-brunello-montalcino",
+        "region-emilia-romagna"
+      ],
+      "winemaking": "单酿（布鲁奈罗）或混酿（基安蒂），橡木陈年常见",
+      "related_variables": [
+        "v04-terroir",
+        "v10-acidity"
+      ],
+      "wiki_title": "Sangiovese",
+      "verification_status": "pending"
+    },
+    {
+      "id": "nebbiolo",
+      "zh": "内比奥罗",
+      "en": "Nebbiolo",
+      "color": "red",
+      "synonyms": [
+        "Nebbiolo",
+        "Spanna（北皮埃蒙特）"
+      ],
+      "origin": "意大利皮埃蒙特（栽培史悠久，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "厚皮、高酸高单宁、晚熟",
+        "climate": "凉爽大陆性，雾对成熟有复杂影响"
+      },
+      "cultivation": "晚熟是核心命题；采收窗口短",
+      "flavor": {
+        "aroma": [
+          "玫瑰",
+          "樱桃",
+          "沥青/焦油（陈年后，产区叙事）"
+        ],
+        "acidity": "高",
+        "tannin": "高",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "region-piedmont",
+        "appellation-barolo",
+        "appellation-barbaresco"
+      ],
+      "winemaking": "长陈年橡木桶为传统；现代派缩短陈年为可选工艺，非行业统一标准",
+      "related_variables": [
+        "v05-vintage",
+        "v08-storage"
+      ],
+      "wiki_title": "Nebbiolo",
+      "verification_status": "pending"
+    },
+    {
+      "id": "malbec",
+      "zh": "马尔贝克",
+      "en": "Malbec",
+      "color": "red",
+      "synonyms": [
+        "Malbec",
+        "Auxerrois（法国旧称）",
+        "Côt（卡奥尔）"
+      ],
+      "origin": "法国西南部卡奥尔地区（传统说法）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "深色厚皮、中熟",
+        "climate": "温暖至凉爽高海拔均可（门多萨高海拔为典型）"
+      },
+      "cultivation": "在阿根廷高海拔干旱区表现突出（产区叙事，待核）",
+      "flavor": {
+        "aroma": [
+          "李子",
+          "黑莓",
+          "紫罗兰"
+        ],
+        "acidity": "中",
+        "tannin": "中至高",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "region-mendoza",
+        "region-uco-valley",
+        "region-ningxia-helan"
+      ],
+      "winemaking": "浸皮发酵+橡木陈年常见；卡奥尔传统更深邃（通则）",
+      "related_variables": [
+        "v04-terroir",
+        "v05-vintage"
+      ],
+      "wiki_title": "Malbec",
+      "verification_status": "pending"
+    },
+    {
+      "id": "cabernet-franc",
+      "zh": "品丽珠",
+      "en": "Cabernet Franc",
+      "color": "red",
+      "synonyms": [
+        "Cabernet Franc",
+        "Bouchet（历史旧称）"
+      ],
+      "origin": "法国卢瓦尔河谷与波尔多共传（待核亲缘）",
+      "parents": "赤霞珠亲本之一（DNA 证实，常见记载）",
+      "traits": {
+        "berry": "早熟、薄至中皮",
+        "climate": "凉爽耐寒，助赤霞珠混酿成熟"
+      },
+      "cultivation": "早熟使凉爽年份成混酿稳定器",
+      "flavor": {
+        "aroma": [
+          "红醋栗",
+          "青椒（凉爽年）",
+          "紫罗兰"
+        ],
+        "acidity": "高",
+        "tannin": "中",
+        "body": "轻至中"
+      },
+      "typical_regions": [
+        "region-bordeaux",
+        "region-loire",
+        "appellation-saint-emilion"
+      ],
+      "winemaking": "混酿配角或凉爽产区单酿（卢瓦尔红为单酿传统）",
+      "related_variables": [
+        "v03-variety",
+        "v05-vintage"
+      ],
+      "wiki_title": "Cabernet Franc",
+      "verification_status": "pending"
+    },
+    {
+      "id": "chardonnay",
+      "zh": "霞多丽",
+      "en": "Chardonnay",
+      "color": "white",
+      "synonyms": [
+        "Chardonnay"
+      ],
+      "origin": "法国勃艮第（修道院园栽培史，待核）",
+      "parents": "Pinot Noir × Gouais Blanc（DNA 证实，常见记载）",
+      "traits": {
+        "berry": "中果较薄皮、早熟",
+        "climate": "适应性广，凉爽产区保酸，温暖产区易熟透失酸"
+      },
+      "cultivation": "极能适应不同土壤与气候，故风格谱系极宽（通则）",
+      "flavor": {
+        "aroma": [
+          "柑橘",
+          "梨",
+          "烘焙（橡木桶熟成后）"
+        ],
+        "acidity": "高（凉爽产区）至中",
+        "tannin": "无",
+        "body": "轻至重（随产区/工艺）"
+      },
+      "typical_regions": [
+        "region-burgundy",
+        "region-napa-valley",
+        "region-sonoma",
+        "region-yarra-valley",
+        "region-tasmania"
+      ],
+      "winemaking": "橡木桶发酵/陈年、苹果酸乳酸发酵均为可选工艺，非默认（见酿造域）",
+      "related_variables": [
+        "v03-variety",
+        "v06-temperature",
+        "v07-oxygen-time"
+      ],
+      "wiki_title": "Chardonnay",
+      "verification_status": "pending"
+    },
+    {
+      "id": "sauvignon-blanc",
+      "zh": "长相思",
+      "en": "Sauvignon Blanc",
+      "color": "white",
+      "synonyms": [
+        "Sauvignon Blanc"
+      ],
+      "origin": "法国卢瓦尔河谷与波尔多共传（待核）",
+      "parents": "Traminer 家系相关（研究待核）",
+      "traits": {
+        "berry": "绿果、酸度高、芳香突出",
+        "climate": "凉爽保香，温暖易失香"
+      },
+      "cultivation": "成熟度窗口短，采收过晚香气变平（通则）",
+      "flavor": {
+        "aroma": [
+          "葡萄柚",
+          "青草",
+          "百香果（新世界典型）"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "轻至中"
+      },
+      "typical_regions": [
+        "region-loire",
+        "region-sancerre",
+        "region-marlborough",
+        "region-margaret-river"
+      ],
+      "winemaking": "不锈钢罐低温发酵保香为常见取向；橡木桶为可选风格",
+      "related_variables": [
+        "v03-variety",
+        "v06-temperature",
+        "v10-acidity"
+      ],
+      "wiki_title": "Sauvignon blanc",
+      "verification_status": "pending"
+    },
+    {
+      "id": "riesling",
+      "zh": "雷司令",
+      "en": "Riesling",
+      "color": "white",
+      "synonyms": [
+        "Riesling",
+        "Rheinriesling"
+      ],
+      "origin": "德国莱茵河流域（中世纪栽培记录，待核）",
+      "parents": "Gouais Blanc × Traminer 家系（DNA 研究，待核细节）",
+      "traits": {
+        "berry": "小果厚皮、晚熟、高酸",
+        "climate": "凉爽气候为核心优势，陡坡反射热量助成熟"
+      },
+      "cultivation": "晚熟+高酸使其能做干至甜全谱（含冰酒/贵腐）",
+      "flavor": {
+        "aroma": [
+          "青柠",
+          "青苹果",
+          "汽油/矿感（陈年后，产区叙事）"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "轻至中"
+      },
+      "typical_regions": [
+        "region-mosel",
+        "region-rheingau",
+        "region-alsace",
+        "region-finger-lakes",
+        "region-clare-valley"
+      ],
+      "winemaking": "低温不锈钢发酵保香常见；甜型靠终止发酵或浓缩原料（工艺细节见酿造域）",
+      "related_variables": [
+        "v04-terroir",
+        "v05-vintage",
+        "v08-storage"
+      ],
+      "wiki_title": "Riesling",
+      "verification_status": "pending"
+    },
+    {
+      "id": "chenin-blanc",
+      "zh": "白诗南",
+      "en": "Chenin Blanc",
+      "color": "white",
+      "synonyms": [
+        "Chenin Blanc",
+        "Steen（南非旧称）"
+      ],
+      "origin": "法国卢瓦尔河谷（安茹一带，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中果、高酸、晚熟",
+        "climate": "凉爽至温暖均可，高酸是跨风格关键"
+      },
+      "cultivation": "可做干白、甜白、起泡多谱，采摘分段是传统做法（待核）",
+      "flavor": {
+        "aroma": [
+          "梨",
+          "蜂蜜",
+          "蜂蜡（甜型）"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "中"
+      },
+      "typical_regions": [
+        "region-loire",
+        "appellation-vouvray",
+        "region-stellenbosch"
+      ],
+      "winemaking": "起泡/干/甜全路径；贵腐依赖秋雾窗口（Bonnezeaux 等甜型村，待核）",
+      "related_variables": [
+        "v05-vintage",
+        "v07-oxygen-time"
+      ],
+      "wiki_title": "Chenin blanc",
+      "verification_status": "pending"
+    },
+    {
+      "id": "pinot-gris",
+      "zh": "灰皮诺",
+      "en": "Pinot Gris",
+      "color": "white",
+      "synonyms": [
+        "Pinot Gris",
+        "Pinot Grigio（意大利语境）",
+        "Grauburgunder/Ruländer（德国语境）"
+      ],
+      "origin": "勃艮第 Pinot 家系（根源待核）",
+      "parents": "Pinot Noir 的果色变异（常见记载）",
+      "traits": {
+        "berry": "灰粉皮、果串紧密、易腐",
+        "climate": "凉爽至温暖，成熟度决定质地"
+      },
+      "cultivation": "果皮颜色深使浸皮意愿与氧化风险需管理（通则）",
+      "flavor": {
+        "aroma": [
+          "梨",
+          "柑橘皮",
+          "杏"
+        ],
+        "acidity": "中",
+        "tannin": "无",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "region-alsace",
+        "region-baden",
+        "region-trentino"
+      ],
+      "winemaking": "低温发酵保香或短浸皮增质地，均为可选工艺",
+      "related_variables": [
+        "v07-oxygen-time",
+        "v03-variety"
+      ],
+      "wiki_title": "Pinot gris",
+      "verification_status": "pending"
+    },
+    {
+      "id": "gewurztraminer",
+      "zh": "琼瑶浆",
+      "en": "Gewürztraminer",
+      "color": "white",
+      "synonyms": [
+        "Gewürztraminer",
+        "Savagnin Rose（近亲）"
+      ],
+      "origin": "意大利上阿迪杰/德国一带（待核）",
+      "parents": "Traminer 家系亲缘（待核）",
+      "traits": {
+        "berry": "粉红皮、芳香浓烈、晚熟",
+        "climate": "凉爽保香，长生长季"
+      },
+      "cultivation": "芳香在成熟时峰值，过熟失香（通则）",
+      "flavor": {
+        "aroma": [
+          "荔枝",
+          "玫瑰",
+          "香料"
+        ],
+        "acidity": "低至中",
+        "tannin": "无",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "region-alsace",
+        "region-trentino"
+      ],
+      "winemaking": "低温发酵保香；甜型迟采为可选路径",
+      "related_variables": [
+        "v06-temperature",
+        "v03-variety"
+      ],
+      "wiki_title": "Gewürztraminer",
+      "verification_status": "pending"
+    },
+    {
+      "id": "viognier",
+      "zh": "维欧尼",
+      "en": "Viognier",
+      "color": "white",
+      "synonyms": [
+        "Viognier"
+      ],
+      "origin": "法国罗讷河谷孔得里约一带（传统说法）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "小果厚皮、低酸倾向、易氧化",
+        "climate": "温暖河谷，成熟需热量但保酸难"
+      },
+      "cultivation": "产量低是传统叙事（现代克隆与产量数据待核）",
+      "flavor": {
+        "aroma": [
+          "杏桃",
+          "紫罗兰",
+          "橙花"
+        ],
+        "acidity": "低至中",
+        "tannin": "无",
+        "body": "中至重"
+      },
+      "typical_regions": [
+        "appellation-condrieu",
+        "appellation-cote-rotie",
+        "region-casablanca"
+      ],
+      "winemaking": "橡木桶与酒泥接触为常见增质地手段（可选工艺）",
+      "related_variables": [
+        "v07-oxygen-time",
+        "v06-temperature"
+      ],
+      "wiki_title": "Viognier",
+      "verification_status": "pending"
+    },
+    {
+      "id": "semillon",
+      "zh": "赛美蓉",
+      "en": "Sémillon",
+      "color": "white",
+      "synonyms": [
+        "Sémillon",
+        "Semillon"
+      ],
+      "origin": "法国波尔多地区（待核）",
+      "traits": {
+        "berry": "薄皮易贵腐、早至中熟",
+        "climate": "温暖产区贵腐窗口（索甸）与干白产区并行"
+      },
+      "cultivation": "贵腐依赖秋雾与交替晴雨（通则）",
+      "flavor": {
+        "aroma": [
+          "柠檬皮",
+          "羊毛脂（己陈，描述词待核）",
+          "蜂蜜（甜型）"
+        ],
+        "acidity": "中",
+        "tannin": "无",
+        "body": "中"
+      },
+      "typical_regions": [
+        "region-sauternes",
+        "appellation-pessac-leognan",
+        "region-hunter-valley"
+      ],
+      "winemaking": "贵腐甜酒分段采收；干白多混酿长相思（通则）",
+      "related_variables": [
+        "v05-vintage",
+        "v07-oxygen-time"
+      ],
+      "wiki_title": "Sémillon",
+      "verification_status": "pending"
+    },
+    {
+      "id": "albarino",
+      "zh": "阿尔巴利诺",
+      "en": "Albariño",
+      "color": "white",
+      "synonyms": [
+        "Albariño",
+        "Alvarinho（葡萄牙语境）"
+      ],
+      "origin": "伊比利亚半岛西北大西洋沿岸（待核）",
+      "parents": "与葡萄牙 Alvarinho 是否同源有文献讨论（待核，不作定论）",
+      "traits": {
+        "berry": "厚皮耐湿、酸度高",
+        "climate": "湿润凉爽大西洋气候是适应基础"
+      },
+      "cultivation": "厚皮+高酸适应多雨产区（通则）",
+      "flavor": {
+        "aroma": [
+          "白桃",
+          "柑橘",
+          "海盐（滨海叙事）"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "轻至中"
+      },
+      "typical_regions": [
+        "region-rias-baixas",
+        "appellation-val-do-salnes",
+        "region-vinho-verde"
+      ],
+      "winemaking": "低温发酵保香；酒泥短陈为可选",
+      "related_variables": [
+        "v04-terroir",
+        "v06-temperature"
+      ],
+      "wiki_title": "Albariño",
+      "verification_status": "pending"
+    },
+    {
+      "id": "gruner-veltliner",
+      "zh": "绿维特利纳",
+      "en": "Grüner Veltliner",
+      "color": "white",
+      "synonyms": [
+        "Grüner Veltliner",
+        "Grüner Silvaner 是另一品种，勿混"
+      ],
+      "origin": "奥地利（下奥地利一带，待核）",
+      "parents": "Traminer 家系 × St. Georgenrebe（DNA 研究，待核细节）",
+      "traits": {
+        "berry": "大果绿皮、晚熟、高产潜力",
+        "climate": "大陆性凉爽至温暖，海拔分带"
+      },
+      "cultivation": "产量控制决定香气浓度（通则）；黄土带为传统优质区叙事（待核）",
+      "flavor": {
+        "aroma": [
+          "白胡椒",
+          "青苹果",
+          "柑橘"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "轻至重（CCC 级别随成熟度）"
+      },
+      "typical_regions": [
+        "region-wachau",
+        "region-kremstal",
+        "region-kamptal",
+        "region-wagram"
+      ],
+      "winemaking": "不锈钢低温保香为常见取向；橡木桶大桶传统亦有（可选）",
+      "related_variables": [
+        "v04-terroir",
+        "v06-temperature"
+      ],
+      "wiki_title": "Grüner Veltliner",
+      "verification_status": "pending"
+    }
+  ]
+}

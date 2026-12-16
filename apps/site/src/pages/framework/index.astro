@@ -15,6 +15,40 @@ const variables = getVariables();
     未自行增删或改序。方法论作者、专业评审与平台算法是三种不同身份，不混同。
   </p>
 
+  <section class="mt-8" aria-labelledby="path-heading">
+    <h2 id="path-heading" class="font-display text-xl font-bold">四段阅读路径（原书结构）</h2>
+    <div class="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+      {[
+        { part: '建立坐标', en: 'Establish the Coordinates', chapters: [1, 2, 3] },
+        { part: '理解来处', en: 'Understand the Origin', chapters: [4, 5] },
+        { part: '改变体验', en: 'Shape the Experience', chapters: [6, 7, 8] },
+        { part: '带回生活', en: 'Bring Wine into Life', chapters: [9, 10, 11, 12] },
+      ].map((g) => (
+        <div class="rounded-lg border border-sun bg-white/70 p-4">
+          <h3 class="font-display font-bold text-vine-dark">{g.part}</h3>
+          <p class="text-xs uppercase tracking-wide text-ink/50">{g.en}</p>
+          <ul class="mt-2 space-y-1 text-sm">
+            {g.chapters.map((n) => {
+              const v = variables.find((x) => x.chapter === n);
+              return v ? (
+                <li><a class="text-ink/85 underline-offset-4 hover:text-vine-dark hover:underline" href={`#v-${v.id}`}>{String(n).padStart(2, '0')} {v.chapter_name ?? v.zh}</a></li>
+              ) : null;
+            })}
+          </ul>
+        </div>
+      ))}
+    </div>
+    <div class="mt-4 rounded-lg bg-parchment p-5 text-sm text-ink/85">
+      <h3 class="font-bold text-ink">先分三类知识，再谈变量</h3>
+      <ul class="mt-2 list-disc space-y-1 pl-5">
+        <li><strong>A 酒本身的客观知识</strong>：品种、风土、采摘年份、酸度等——相对稳定的基础（第 3、4、5、10 章为主）。</li>
+        <li><strong>B 酒在不同条件下的状态</strong>：侍酒温度、氧气与时间、储存环境——同一瓶酒在不同条件下表现不同（第 6、7、8 章）。</li>
+        <li><strong>C 人的感知与决策</strong>：场景坐标、感知分辨率、信息、决策场景、人与剂量——个体感知与选择（第 1、2、9、11、12 章）。</li>
+      </ul>
+      <p class="mt-2">三类不可混为一谈，也不能简单相加成一个「综合分数」；原书实验须诚实区分实测、读者实验设计与理论推演，本页实验栏同此原则。</p>
+    </div>
+  </section>
+
   <section class="mt-8" aria-label="变量浏览器">
     <VariableExplorer variables={variables} client:visible />
   </section>

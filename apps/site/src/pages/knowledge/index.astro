@@ -12,9 +12,68 @@ const href = (p: string) => `${base}${p}`;
 <BaseLayout title="Wine Knowledge 知识体系" description="以 12 变量框架为骨架的葡萄酒知识体系：12 本实操手册模块、品种与产区关系、来源与审核状态。">
   <h1 class="font-display text-3xl font-bold text-ink">Wine Knowledge <span class="text-lg font-sans font-normal text-ink/60">专业知识体系</span></h1>
   <p class="mt-3 max-w-3xl text-ink/80">
-    知识不是文章堆砌：每个模块对应一个章节变量、一次对照实验与一组结构化字段，
-    并保留来源、审核状态与更新时间。商业宣传文案不当作客观专业结论。
+    知识不是文章堆砌：六大知识域彼此关联，每条知识保留来源、审核状态与更新时间；商业宣传文案不当作客观专业结论。
+    12 变量是贯穿全部知识域的统一语言（品种属第 03 变量、风土属第 04 变量、品鉴属第 02/10 变量等），不是另起炉灶的百科栏目。
   </p>
+
+  <section class="mt-8" aria-labelledby="domains-heading">
+    <h2 id="domains-heading" class="font-display text-xl font-bold">六大知识域</h2>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {[
+        { no: '01', zh: '葡萄品种', en: 'Grape Varieties', desc: '起源、栽培、风味与典型产区；首期 20 个核心品种标准卡。', url: 'knowledge/grapes/' },
+        { no: '02', zh: '葡萄栽培与风土', en: 'Viticulture & Terroir', desc: '气候、土壤、地形、人文四维；第 04 变量的系统展开。', url: 'framework/#v-v04-terroir' },
+        { no: '03', zh: '酿造工艺', en: 'Winemaking', desc: '从葡萄到酒瓶：工艺流程与关键技术卡（为什么/怎么做/影响/风险）。', url: 'knowledge/winemaking/' },
+        { no: '04', zh: '葡萄酒历史', en: 'Wine History', desc: '世界与中国两条时间线；考古/文献/推断/争议逐条分级。', url: 'knowledge/history/' },
+        { no: '05', zh: '世界产区', en: 'Regions (Atlas)', desc: '国家—大区—子产区—酒庄的地理探索，239 个实体可下钻。', url: 'atlas/' },
+        { no: '06', zh: '品鉴与术语', en: 'Tasting & Vocabulary', desc: '术语锁、对照实验与个人品鉴实验室（本地记录）。', url: 'discovery/' },
+      ].map((d) => (
+        <a href={href(d.url)} class="rounded-lg border border-sun bg-white/70 p-5 hover:border-vine-dark">
+          <p class="text-xs font-bold tracking-widest text-vine-dark">{d.no} · {d.en}</p>
+          <h3 class="mt-1 font-display text-lg font-bold text-ink">{d.zh}</h3>
+          <p class="mt-1 text-sm text-ink/75">{d.desc}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="mt-10" id="tasting" aria-labelledby="terms-heading">
+    <h2 id="terms-heading" class="font-display text-xl font-bold">品鉴术语锁（《一杯酒的变量》统一口径表）</h2>
+    <p class="mt-1 text-sm text-ink/70">写作与品鉴记录共用这套写法；比喻不作证据。</p>
+    <div class="mt-3 overflow-x-auto">
+      <table class="w-full min-w-[640px] border-collapse text-left text-sm">
+        <thead><tr class="border-b-2 border-vine-dark text-vine-dark"><th class="py-2 pr-4">术语</th><th class="py-2">正文写法</th></tr></thead>
+        <tbody class="divide-y divide-sun/60">
+          {[
+            ['单宁', '触感，不是味道；写涩感/收敛感/质感，不写苦味'],
+            ['酸度', '清爽度/骨架；写高/中/低，不作褒贬'],
+            ['酒体', '轻/中/重；牛奶比喻可用，不作唯一标准'],
+            ['余味', '短/中/长；写时间感'],
+            ['干型', '不甜'],
+            ['醒酒', '控制氧气剂量；不写「呼吸/唤醒」作原理'],
+            ['杯型', '香气聚集与升温速度'],
+            ['风土', '气候/土壤/地形/人文四变量'],
+            ['年份', '采摘年份，不是装瓶年份'],
+            ['产区', '地理+法规+风格，不等于品质'],
+            ['品种', '性格基线，不等于命运'],
+            ['盲品', '排除法+置信度，不是猜谜'],
+            ['配餐', '酸度优先，兼顾单宁/甜度/酒体/酒精'],
+            ['微醺', '剂量与节奏，不是酒量'],
+            ['陈年', '时间改变香气与单宁，不写「越老越好」'],
+            ['适饮期', '峰值窗口；过了不等于坏掉'],
+            ['矿物感', '酸度+还原味+质地的综合感受，不写「石头味」作事实'],
+            ['优雅', '酒体轻、单宁细、香气清'],
+            ['力量', '成熟度+单宁+酒精，不写「浓=好」'],
+            ['平衡', '酸度/单宁/酒精/果味互相不抢'],
+          ].map(([term, def]) => (
+            <tr><td class="py-2 pr-4 font-bold whitespace-nowrap">{term}</td><td class="py-2 text-ink/85">{def}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 text-sm">
+      <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('discovery/')}>进入个人品鉴实验室（本地记录对照实验）→</a>
+    </p>
+  </section>
 
   <section class="mt-8" aria-labelledby="modules-heading">
     <h2 id="modules-heading" class="font-display text-xl font-bold">12 本实操手册模块</h2>

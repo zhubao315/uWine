@@ -11,6 +11,9 @@ export interface Variable {
   id: string;
   chapter: number;
   zh: string;
+  chapter_name?: string;
+  path_part?: string;
+  aliases_zh?: string[];
   en: string;
   concept: string;
   control: string;
@@ -277,6 +280,70 @@ export interface RegionImage {
 export function getImages(): Record<string, RegionImage> {
   const data = readJson<Record<string, RegionImage>>('data/seed/images.json', {});
   return data ?? {};
+}
+
+export interface GrapeVariety {
+  id: string;
+  zh: string;
+  en: string;
+  color: 'red' | 'white';
+  synonyms?: string[];
+  origin?: string;
+  parents?: string;
+  traits?: { berry?: string; climate?: string };
+  cultivation?: string;
+  flavor?: { aroma?: string[]; acidity?: string; tannin?: string; body?: string };
+  typical_regions?: string[];
+  winemaking?: string;
+  related_variables?: string[];
+  wiki_title?: string;
+  verification_status?: string;
+}
+
+export function getGrapes(): GrapeVariety[] {
+  const data = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes.json', { varieties: [] });
+  return data.varieties ?? [];
+}
+
+export interface WinemakingTechnique {
+  id: string;
+  name_zh: string;
+  name_en: string;
+  why?: string;
+  how?: string;
+  effect?: string;
+  risk?: string;
+  applicable?: string[];
+  variables?: string[];
+  refs?: string[];
+}
+
+export interface WinemakingData {
+  flows: { id: string; style_zh: string; style_en: string; steps: string[] }[];
+  techniques: WinemakingTechnique[];
+}
+
+export function getWinemaking(): WinemakingData {
+  return readJson<WinemakingData>('data/seed/winemaking.json', { flows: [], techniques: [] });
+}
+
+export interface HistoryEvent {
+  id: string;
+  year_label: string;
+  year_sort: number;
+  title_zh: string;
+  title_en?: string;
+  scope: 'world' | 'china';
+  location?: string;
+  summary: string;
+  evidence_type: string;
+  related_regions?: string[];
+  related_grapes?: string[];
+}
+
+export function getHistory(): HistoryEvent[] {
+  const data = readJson<{ events: HistoryEvent[] }>('data/seed/history.json', { events: [] });
+  return [...(data.events ?? [])].sort((a, b) => a.year_sort - b.year_sort);
 }
 
 export function getWineries(): RegionEntity[] {

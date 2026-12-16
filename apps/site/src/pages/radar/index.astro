@@ -82,8 +82,12 @@ const href = (p: string) => `${base}${p}`;
     </div>
   </section>
 
-  <section class="mt-10" aria-labelledby="signals-heading">
-    <h2 id="signals-heading" class="font-display text-xl font-bold">信号列表（{signals.length} 条）</h2>
+  <section class="mt-10 rounded-lg border-2 border-dashed border-sun bg-parchment/60 p-5" aria-labelledby="signals-heading">
+    <h2 id="signals-heading" class="font-display text-xl font-bold">信号系统演示区（合成样例 · 非真实情报）</h2>
+    <p class="mt-1 text-sm text-ink/70">
+      以下为规则引擎的合成演示数据，仅用于展示三视角信号结构；已与真实采集情报隔离，不进入搜索索引与统计。
+      真实情报请看上方「今日采集」。
+    </p>
     <div class="mt-4 grid gap-5">
       {signals.map((s) => <SignalCard signal={s} />)}
       {signals.length === 0 && <p class="rounded border border-sun bg-white/70 p-5 text-sm text-ink/70">运行 <code class="font-mono">python3 -m pipelines.cli run</code> 生成候选信号后，此处将显示结果。</p>}

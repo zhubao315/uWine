@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getWinemaking } from '../../../lib/data';
+
+const wm = getWinemaking();
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+---
+
+<BaseLayout title="酿造工艺百科" description="从葡萄到酒瓶：红/白/桃红/起泡/甜型工艺流程与浸皮、发酵、陈酿等关键技术卡（为什么/怎么做/影响/风险）。">
+  <nav class="text-sm text-ink/60" aria-label="面包屑">
+    <a class="hover:text-vine-dark" href={href('knowledge/')}>Knowledge</a> <span>›</span> <span class="text-ink">酿造工艺</span>
+  </nav>
+
+  <h1 class="mt-4 font-display text-3xl font-bold text-ink">酿造工艺 <span class="text-lg font-sans font-normal text-ink/60">Winemaking · 从葡萄到酒瓶</span></h1>
+  <p class="mt-3 max-w-3xl text-ink/80">
+    每项工艺回答四件事：为什么采用、具体如何操作、会改变哪些酒的特征、有什么风险。
+    必须区分普遍工艺与可选工艺——没有一套流程能解释所有葡萄酒，橡木桶与苹果酸乳酸发酵都不是默认项。
+    具体温度、时间、剂量参数须带适用条件与来源，本站不编造酒厂专属参数当作行业标准。
+  </p>
+
+  <section class="mt-10" aria-labelledby="flows-heading">
+    <h2 id="flows-heading" class="font-display text-xl font-bold">工艺流程（按酒款风格）</h2>
+    <div class="mt-4 grid gap-4">
+      {wm.flows.map((f) => (
+        <article class="rounded-lg border border-sun bg-white/70 p-5">
+          <h3 class="font-display text-lg font-bold text-vine-dark">{f.style_zh} <span class="text-sm font-sans font-normal text-ink/55">{f.style_en}</span></h3>
+          <ol class="mt-3 flex flex-wrap items-center gap-1.5 text-sm">
+            {f.steps.map((s, i) => (
+              <>
+                <li class="rounded bg-parchment px-2.5 py-1 font-medium text-ink/85">{s}</li>
+                {i < f.steps.length - 1 && <li aria-hidden="true" class="text-vine-dark">→</li>}
+              </>
+            ))}
+          </ol>
+        </article>
+      ))}
+    </div>
+    <p class="mt-2 text-xs text-ink/55">流程为风格级通则路径；括号内的可选步骤（见下方技术卡）因酒款与产区而异。</p>
+  </section>
+
+  <section class="mt-12" aria-labelledby="tech-heading">
+    <h2 id="tech-heading" class="font-display text-xl font-bold">关键技术卡（{wm.techniques.length} 项）</h2>
+    <div class="mt-4 grid gap-4 lg:grid-cols-2">
+      {wm.techniques.map((t) => (
+        <article class="rounded-lg border border-sun bg-white/70 p-5 text-sm" id={t.id}>
+          <h3 class="font-display text-lg font-bold text-ink">{t.name_zh} <span class="text-xs font-sans font-normal text-ink/55">{t.name_en}</span></h3>
+          <dl class="mt-3 space-y-2">
+            {t.why && <div><dt class="inline font-semibold text-vine-dark">为什么：</dt><dd class="inline text-ink/85">{t.why}</dd></div>}
+            {t.how && <div><dt class="inline font-semibold text-vine-dark">怎么做：</dt><dd class="inline text-ink/85">{t.how}</dd></div>}
+            {t.effect && <div><dt class="inline font-semibold text-vine-dark">风味影响：</dt><dd class="inline text-ink/85">{t.effect}</dd></div>}
+            {t.risk && <div><dt class="inline font-semibold text-vine-dark">风险：</dt><dd class="inline text-ink/85">{t.risk}</dd></div>}
+            {(t.applicable?.length ?? 0) > 0 && <div><dt class="inline font-semibold text-vine-dark">适用：</dt><dd class="inline text-ink/85">{(t.applicable ?? []).join('；')}</dd></div>}
+          </dl>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="mt-12" aria-labelledby="compare-heading">
+    <h2 id="compare-heading" class="font-display text-xl font-bold">对照速览</h2>
+    <div class="mt-3 overflow-x-auto">
+      <table class="w-full min-w-[680px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b-2 border-vine-dark text-vine-dark"><th class="py-2 pr-4">对象</th><th class="py-2 pr-4">路径 A</th><th class="py-2 pr-4">路径 B</th><th class="py-2">关键差异</th></tr>
+        </thead>
+        <tbody class="divide-y divide-sun/60">
+          <tr><td class="py-2 pr-4 font-bold">起泡酒</td><td class="py-2 pr-4">传统法（瓶中二次发酵）</td><td class="py-2 pr-4">罐式法（窖中二次发酵）</td><td class="py-2">陈年载体与风味来源不同（自溶香 vs 清鲜果香取向）</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">陈酿容器</td><td class="py-2 pr-4">橡木桶（新/旧、新桶比例可选）</td><td class="py-2 pr-4">不锈钢罐 / 混凝土 / 陶罐</td><td class="py-2">氧交换与风味叠加程度不同；均为可选工艺</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">浸皮</td><td class="py-2 pr-4">带皮发酵（红/橙酒路径）</td><td class="py-2 pr-4">直接压榨（白/桃红路径）</td><td class="py-2">单宁与色素来源的有无决定结构基础</td></tr>
+          <tr><td class="py-2 pr-4 font-bold">桃红</td><td class="py-2 pr-4">短浸皮取色</td><td class="py-2 pr-4">放血法（saignée）副产品</td><td class="py-2">颜色与浓度来源不同，均为常见路径</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="mt-10 rounded bg-parchment p-6 text-sm text-ink/80" aria-labelledby="refs-heading">
+    <h2 id="refs-heading" class="font-bold text-ink">资料依据与状态</h2>
+    <p class="mt-2">
+      技术方向参考 AWRI（澳大利亚葡萄酒研究所）发酵技术资料、OIV 葡萄栽培与酿造规范、大学推广文献的通用框架；
+      本站文字为原创概括，状态「待逐条复核」——具体数值参数在补齐适用条件与出处前不写入正文。
+      工艺与 12 变量的关联见各技术卡（氧气与时间、储存环境、信息等变量锚点）。
+    </p>
+    <p class="mt-3">
+      <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/grapes/')}>← 葡萄品种库</a>
+      {' · '}
+      <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('framework/')}>12 变量框架 →</a>
+    </p>
+  </section>
+</BaseLayout>

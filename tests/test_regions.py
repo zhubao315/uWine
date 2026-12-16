@@ -14,7 +14,9 @@ def load_regions():
     for path in sorted((ROOT / "data" / "seed").glob("*.json")):
         if path.name in ("wineries.json", "images.json"):
             continue
-        ents.extend(json.loads(path.read_text(encoding="utf-8"))["entities"])
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if "entities" in data:
+            ents.extend(data["entities"])
     return ents
 
 

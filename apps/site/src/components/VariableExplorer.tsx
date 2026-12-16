@@ -70,7 +70,7 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
                 <span className="block text-xs font-bold uppercase tracking-wider opacity-70">
                   Ch.{v.chapter} · {v.control}
                 </span>
-                <span className="mt-1 block font-display text-lg font-bold">{v.zh}</span>
+                <span className="mt-1 block font-display text-lg font-bold">{v.chapter_name ?? v.zh}</span>
                 <span className="block text-xs opacity-80">{v.en}</span>
                 <span className="mt-1 block text-xs opacity-80">{v.concept}</span>
               </button>
@@ -86,7 +86,10 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
             <p className="text-xs font-bold uppercase tracking-widest text-vine-dark">
               第 {selected.chapter} 章 · {selected.concept} · {selected.control} 层
             </p>
-            <h3 className="mt-1 font-display text-2xl font-bold text-ink">{selected.zh}</h3>
+            <h3 className="mt-1 font-display text-2xl font-bold text-ink">{selected.chapter_name ?? selected.zh}</h3>
+            {selected.chapter_name && selected.chapter_name !== selected.zh && (
+              <p className="text-xs text-ink/50">统一规范标准名：{selected.zh}</p>
+            )}
             <p className="text-sm text-ink/60">{selected.en}</p>
             <dl className="mt-4 space-y-3 text-sm">
               <div>
