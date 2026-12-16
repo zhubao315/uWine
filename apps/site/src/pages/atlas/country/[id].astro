@@ -141,7 +141,7 @@ const appellations = regions.filter((r) => r.entity_type === 'appellation');
               {a.terroir && (
                 <dl class="mt-3 grid gap-2 text-sm sm:grid-cols-2">
                   {(['climate', 'soil', 'terrain', 'human'] as const).map((k) => 
-                    a.terroir[k] && (
+                    a.terroir?.[k] && (
                       <div class="rounded bg-ivory p-2.5">
                         <dt class="font-semibold text-vine-dark">
                           {{ climate: '气候', soil: '土壤', terrain: '地形', human: '人文' }[k]}

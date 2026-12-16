@@ -103,7 +103,7 @@ const grouped = countries
   </section>
 
   <section class="mt-4" aria-label="产区地图">
-    <AtlasMap countries={countriesLite} client:visible />
+    <AtlasMap regions={regionsLite} countries={countriesLite} client:visible />
     <p class="mt-1 text-xs text-ink/60">点击国家标签展开该国产区；金色点为酒庄样板层（放大至产区级别可见）。</p>
   </section>
 
