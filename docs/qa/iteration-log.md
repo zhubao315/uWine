@@ -95,6 +95,15 @@
 | R41d | 展示层 | 酒款区块出处注释改可配置（`wines_source`，腾安页显示郑州腾安口径而非默认 2022 wine dinner）；新增「理化（资料方口径）」与「奖项（资料方自述）」两行渲染 | thorle 页保留原注记、erbeldinger 页正确显示新出处 |
 | R41e | 验证 | unittest 70/70 · astro check 0 errors · 构建 461 页（+7 酒庄页）· 内链 15,177 零断链 · 渲染抽测三页命中 | 全部绿 |
 
+## 第九批迭代（R42，2026-12-16）：性能优化 + 10 轮验证
+
+| 轮 | 主题 | 动作 | 结果 |
+|---|---|---|---|
+| R42a | CI 类型修复 | `wines_source`/`specs`/`awards` 加入 Winery attributes 接口 | astro check 0 errors，CI 全绿 |
+| R42b | Atlas 性能 | 地图组件 props 裁剪：只传 centroid/name/grapes/climate，剥离 terroir 全文/wines/gallery/schematic_extent | HTML 1.33MB→848KB（-36%），props 799KB→315KB（-61%） |
+| R42c | Grapes 性能 | GrapeExplorer props 裁剪：只传 13 个显示字段 + regions 仅 id | HTML 879KB→166KB（-81%），props 800KB→87KB（-89%） |
+| R42d | 10 轮验证 | 页面可达性 18/18 · 搜索索引 445 条目含新酒庄 · ARIA combobox/listbox 完整 · Discovery 导入导出/本地存储提示齐全 · Radar S1–S4 分级+时间线 · Atlas 核验分层（坐标/档案/示意范围分离）· SEO robots/sitemap/og:image/canonical · Docker v0.0.2 同步 · 70 tests + validate + dry-run + build + 15,177 内链全过 | 三条工作流 `e55b8ed` 全绿 |
+
 ## 遗留（不掩盖）
 
 - 叶片图仍缺 7 个品种（chenin-blanc/gewurztraminer/albarino/assyrtiko/nerello-mascalese/mencia/pinot-gris）——详情页只显示已有槽位，不凑数；pinot-gris 曾误配泛葡萄叶图已剔除。
