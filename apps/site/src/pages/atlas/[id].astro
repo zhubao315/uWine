@@ -203,6 +203,7 @@ const image = getImages()[entity.id];
               {w.winemaking && <div><dt class="inline font-semibold text-vine-dark">酿造：</dt><dd class="inline text-ink/85">{w.winemaking}</dd></div>}
               {w.aroma && <div><dt class="inline font-semibold text-vine-dark">香气：</dt><dd class="inline text-ink/85">{w.aroma}</dd></div>}
               {w.palate && <div><dt class="inline font-semibold text-vine-dark">口感：</dt><dd class="inline text-ink/85">{w.palate}</dd></div>}
+              {w.specs && <div><dt class="inline font-semibold text-vine-dark">理化（资料方口径）：</dt><dd class="inline text-ink/85">{w.specs}</dd></div>}
               {(w.serving_temp || w.alcohol) && (
                 <div>
                   {w.serving_temp && <><dt class="inline font-semibold text-vine-dark">适饮温度：</dt><dd class="inline text-ink/85">{w.serving_temp}</dd></>}
@@ -210,11 +211,12 @@ const image = getImages()[entity.id];
                 </div>
               )}
               {w.pairing && <div><dt class="inline font-semibold text-vine-dark">搭配：</dt><dd class="inline text-ink/85">{w.pairing}</dd></div>}
+              {w.awards && <div><dt class="inline font-semibold text-vine-dark">奖项（资料方自述）：</dt><dd class="inline text-ink/85">{w.awards}</dd></div>}
             </dl>
           </article>
         ))}
       </div>
-      <p class="mt-2 text-xs text-ink/55">酒款信息整理自品牌演示材料（2022 wine dinner），工艺与风味为演示方表述，待官方酒款页复核。</p>
+      <p class="mt-2 text-xs text-ink/55">{a.wines_source ?? '酒款信息整理自品牌演示材料（2022 wine dinner），工艺与风味为演示方表述，待官方酒款页复核。'}</p>
     </section>
   )}
 

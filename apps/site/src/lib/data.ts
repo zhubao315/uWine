@@ -429,8 +429,9 @@ export function getHistory(): HistoryEvent[] {
 export function getWineries(): RegionEntity[] {
   const base = readJson<{ entities: RegionEntity[] }>('data/seed/wineries.json', { entities: [] }).entities;
   const more = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-betterwine.json', { entities: [] }).entities;
+  const tenga = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-germany-tengan.json', { entities: [] }).entities;
   const merged = new Map<string, RegionEntity>();
-  for (const w of [...base, ...more]) merged.set(w.id, w);
+  for (const w of [...base, ...more, ...tenga]) merged.set(w.id, w);
   return [...merged.values()];
 }
 

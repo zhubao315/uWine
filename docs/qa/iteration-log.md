@@ -85,9 +85,20 @@
 | R40c | 展示层 | 品种详情页：徽章加「VIVC 一手源 #N」链接；底部新增 VIVC 记录块（起源国/标记亲本/注记，success 语义色边框）；GrapeVariety 接口加 vivc 类型 | 构建产物抽测 merlot/cabernet-sauvignon/verdejo 三页命中 |
 | R40d | SEO 修复 | robots.txt 改动态路由（Sitemap 指令随 site+base 生成，删除静态副本）；og:image（授权 Commons hero，CC BY-SA 4.0）+ twitter summary_large_image | 生产参数构建实测 Sitemap: https://zhubao315.github.io/uWine/sitemap-index.xml；线上 sitemap 453 URL 域名正确 |
 
+## 第八批迭代（R41，2026-12-16）：郑州腾安德国酒庄拆解入库
+
+| 轮 | 主题 | 动作 | 结果 |
+|---|---|---|---|
+| R41a | 来源登记 | `registry.yaml` 新增 `src-user-docs`（commercial_service / C 级 / restricted / manual）：用户提供的进口商与品牌资料统一登记为「线索级」，衍生档案一律 pending，官方源复核前不得标验证 | validate 通过（14 sources） |
+| R41b | 内容拆解 | `scripts/build_tengan_wineries.py` 从郑州腾安《葡萄酒产品介绍》（2025-03）拆出 7 家德国酒庄：爱丁格（莱茵黑森·伯希姆）、云堡（红坡）、奥根米勒（普法尔茨·福斯特五大顶级园）、巴尔道夫（弗兰肯·介壳灰岩）、霍恩王储（符腾堡·Verrenberger+H.A.D.E.S.）、卡尔海德（生物动力）、荣格（莱茵高·四园雷司令）；39 款酒建档（含理化残糖/总酸、适饮温度、配餐、自述奖项） | `wineries-germany-tengan.json` 生成；家族史/公顷数/奖项全部标注「自述」，verification_status=pending |
+| R41c | 坐标纪律 | 质心一律复用已验证产区质心（wikidata 派生）做区域级 manual-approx，标注「城镇据源文档，待 geocode」；不凭记忆编造城镇坐标；schematic_extent 由 `add_schematic_polygons.py` 确定性生成并标非官方边界 | test_regions 全过（278 实体） |
+| R41d | 展示层 | 酒款区块出处注释改可配置（`wines_source`，腾安页显示郑州腾安口径而非默认 2022 wine dinner）；新增「理化（资料方口径）」与「奖项（资料方自述）」两行渲染 | thorle 页保留原注记、erbeldinger 页正确显示新出处 |
+| R41e | 验证 | unittest 70/70 · astro check 0 errors · 构建 461 页（+7 酒庄页）· 内链 15,177 零断链 · 渲染抽测三页命中 | 全部绿 |
+
 ## 遗留（不掩盖）
 
 - 叶片图仍缺 7 个品种（chenin-blanc/gewurztraminer/albarino/assyrtiko/nerello-mascalese/mencia/pinot-gris）——详情页只显示已有槽位，不凑数；pinot-gris 曾误配泛葡萄叶图已剔除。
 - 品种文字档案：36 品种中 7 个已完成 VIVC 一手复核（R40，含标记确认亲本）；其余 29 个仍为二级来源交叉核验（维基），OIV 描述符一手复核未完成，页内已标「待官方复核（升级路径）」。Verdejo 在 VIVC 查无记录（四种检索词），需其他权威源。
 - 28 个小产区档案仍待官方源补核（见 data/raw/profile-verification.json 的 pending 名单）。
 - 种植公顷数未入库：需 OIV/Kym Anderson 授权数据逐项接入，地图目前只做产区分布不做面积热力（避免编数）。
+- BetterWine 三套扫描件（翠帝重复件/马尔贝克日讲义 61 页/如意顶汇画册）OCR 阻断：源目录 `/data/BetterWine/` 已不在本机（2026-12-16 核实），仅存文本抽取件；如原件重新提供可继续拆解。郑州腾安 7 家德国酒庄已于 R41 从文本件入库（不再属遗留线索）。

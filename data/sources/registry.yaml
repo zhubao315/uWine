@@ -235,3 +235,22 @@ sources:
     notes: >-
       Exists only for demos and tests. Records from this source can never be published
       as verified facts or promoted to S4 action opportunities.
+
+  - source_id: src-user-docs
+    name: User-provided industry documents (importer/brand materials)
+    domain: local-archive
+    type: commercial_service
+    authority_level: C
+    license_status: restricted
+    allowed_use: [fact, summary]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-16
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    notes: >-
+      User-provided commercial documents (e.g. Zhengzhou Teng'an wine product
+      introduction 2025-03, BetterWine archive materials). Treated as leads: every
+      derived profile stays verification_status=pending with self-reported figures
+      labeled; never published as verified until cross-checked against official sources.
