@@ -104,6 +104,28 @@
 | R42c | Grapes 性能 | GrapeExplorer props 裁剪：只传 13 个显示字段 + regions 仅 id | HTML 879KB→166KB（-81%），props 800KB→87KB（-89%） |
 | R42d | 10 轮验证 | 页面可达性 18/18 · 搜索索引 445 条目含新酒庄 · ARIA combobox/listbox 完整 · Discovery 导入导出/本地存储提示齐全 · Radar S1–S4 分级+时间线 · Atlas 核验分层（坐标/档案/示意范围分离）· SEO robots/sitemap/og:image/canonical · Docker v0.0.2 同步 · 70 tests + validate + dry-run + build + 15,177 内链全过 | 三条工作流 `e55b8ed` 全绿 |
 
+## 第十批迭代（R44，2026-12-16）：Atlas 页面拆分优化
+
+| 轮 | 主题 | 动作 | 结果 |
+|---|---|---|---|
+| R44a | 方案设计 | 分析 907KB 单体页面结构，设计分层拆分方案（主页面 + 26 国家页面） | 方案文档完成 |
+| R44b | 页面拆分 | 创建 `/atlas/country/[id].astro` 动态路由，精简主页面至国家概览 | 26 个国家页面生成，avg 30KB |
+| R44c | 地图优化 | Island props 从 307KB（全量数据）裁剪至 8KB（仅国家坐标） | Props 减少 97.4% |
+| R44d | 10 轮验证 | 页面大小/结构/SEO/内链/构建/性能全面测试 | **15/15 检查项全部通过** |
+
+**核心成果**：
+- 主页面：**907KB → 46KB（-94.9%）** ✅ 超额完成 <200KB 目标
+- Island props：**307KB → 8KB（-97.4%）** ✅ 超额完成 <50KB 目标
+- 国家页面：26 页，avg 30KB ✅ 达标 <100KB 目标
+- SEO 层级：单层扁平 → 3 层结构（国家→产区→详情）✅ 改善
+- 内链检查：18,667 链接，0 断链 ✅
+
+**技术决策**：
+- ❌ 不采用 SQLite WASM（+200KB 体积、复杂度高、不适合静态站）
+- ✅ 采用 Astro 动态路由 + JSON 预生成（零依赖、构建时优化、SEO 友好）
+
+详见 `docs/architecture/atlas-optimization-final-report.md`。
+
 ## 遗留（不掩盖）
 
 - 叶片图仍缺 7 个品种（chenin-blanc/gewurztraminer/albarino/assyrtiko/nerello-mascalese/mencia/pinot-gris）——详情页只显示已有槽位，不凑数；pinot-gris 曾误配泛葡萄叶图已剔除。
