@@ -13,6 +13,25 @@ interface TastingRecord {
   experimentKind: '设计中' | '已做(个人记录)';
 }
 
+/** Personal preference summary derived purely from the user's own records —
+ *  NOT an objective quality judgment (per product principle). */
+function preferenceSummary(records: TastingRecord[], variables: { id: string; zh: string; chapter: number }[]) {
+  const byVariable = new Map<string, number>();
+  let done = 0;
+  for (const r of records) {
+    byVariable.set(r.variableId, (byVariable.get(r.variableId) ?? 0) + 1);
+    if (r.experimentKind === '已做(个人记录)') done += 1;
+  }
+  const top = [...byVariable.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 5)
+    .map(([id, n]) => {
+      const v = variables.find((x) => x.id === id);
+      return { label: v ? `第 ${String(v.chapter).padStart(2, '0')} 章 · ${v.zh}` : id, count: n };
+    });
+  return { total: records.length, done, designing: records.length - done, top };
+}
+
 const STORAGE_KEY = 'uwine-tasting-records-v1';
 const SCHEMA_VERSION = 2;
 
@@ -122,7 +141,12 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
   const [filterId, setFilterId] = useState<string>('all');
   const [storageOk, setStorageOk] = useState(true);
   const [notice, setNotice] = useState('');
+  const [compareIds, setCompareIds] = useState<string[]>([]);
   const fileRef = useRef<HTMLInputElement | null>(null);
+
+  function toggleCompare(id: string) {
+    setCompareIds((prev) => prev.includes(id) ? prev.filter((x) => x !== id) : prev.length >= 2 ? [prev[1], id] : [...prev, id]);
+  }
 
   useEffect(() => {
     setStorageOk(storageAvailable());
@@ -405,6 +429,9 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
                     <span className="ml-2 rounded bg-sun/60 px-1.5 py-0.5 text-[11px] font-semibold text-ink/75">{r.experimentKind}</span>
                   </p>
                   <span className="flex gap-3">
+                    <button type="button" onClick={() => toggleCompare(r.id)} className={`text-xs font-semibold underline ${compareIds.includes(r.id) ? 'text-vine-dark' : 'text-ink/50 hover:text-vine-dark'}`} aria-label={compareIds.includes(r.id) ? '取消比较' : '加入比较'} aria-pressed={compareIds.includes(r.id)}>
+                      {compareIds.includes(r.id) ? '✓ 比较中' : '比较'}
+                    </button>
                     <button type="button" onClick={() => startEdit(r)} className="text-xs font-semibold text-vine-dark underline hover:text-ink" aria-label="编辑记录">
                       编辑
                     </button>
@@ -422,6 +449,53 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
           })}
         </ul>
       )}
+
+      {compareIds.length === 2 && (() => {
+        const a = records.find((r) => r.id === compareIds[0]);
+        const b = records.find((r) => r.id === compareIds[1]);
+        if (!a || !b) return null;
+        const va = variables.find((x) => x.id === a.variableId);
+        const vb = variables.find((x) => x.id === b.variableId);
+        const rows: [string, string, string][] = [
+          ['变量', va ? `第 ${String(va.chapter).padStart(2, '0')} 章 · ${va.zh}` : a.variableId, vb ? `第 ${String(vb.chapter).padStart(2, '0')} 章 · ${vb.zh}` : b.variableId],
+          ['状态', a.experimentKind, b.experimentKind],
+          ['时间', a.createdAt, b.createdAt],
+          ['场景', a.scenario || '—', b.scenario || '—'],
+          ['酒款', a.wineIdentity || '—', b.wineIdentity || '—'],
+          ['条件', a.conditions || '—', b.conditions || '—'],
+          ['观察', a.observations || '—', b.observations || '—'],
+          ['结论', a.conclusion || '—', b.conclusion || '—'],
+        ];
+        return (
+          <section className="mt-4 rounded-lg border border-vine-dark/30 bg-parchment p-4" aria-label="品鉴比较">
+            <div className="flex items-center justify-between">
+              <h3 className="font-display text-base font-bold text-ink">品鉴比较（个人记录对照，非客观评分）</h3>
+              <button type="button" onClick={() => setCompareIds([])} className="text-xs text-ink/50 underline hover:text-ink">清除比较</button>
+            </div>
+            <table className="mt-2 w-full border-collapse text-sm">
+              <thead><tr className="border-b border-sun text-left text-xs text-ink/60"><th className="py-1 pr-3">维度</th><th className="py-1 pr-3">记录 A</th><th className="py-1">记录 B</th></tr></thead>
+              <tbody>
+                {rows.map(([k, x, y]) => (
+                  <tr key={k} className="border-b border-sun/40 align-top"><td className="py-1.5 pr-3 font-semibold text-ink/70">{k}</td><td className="py-1.5 pr-3">{x}</td><td className="py-1.5">{y}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+        );
+      })()}
+
+      {records.length >= 2 && (() => {
+        const s = preferenceSummary(records, variables);
+        return (
+          <section className="mt-4 rounded-lg border border-sun bg-white/60 p-4 text-sm" aria-label="个人偏好摘要">
+            <h3 className="font-display text-base font-bold text-ink">个人记录摘要</h3>
+            <p className="mt-1 text-ink/70">共 {s.total} 条记录 · 已做 {s.done} · 设计中 {s.designing}（仅统计你自己的记录，不构成客观品质评价）</p>
+            {s.top.length > 0 && (
+              <p className="mt-1 text-ink/70">记录最多的变量：{s.top.map((t) => `${t.label}（${t.count} 条）`).join('、')}</p>
+            )}
+          </section>
+        );
+      })()}
     </div>
   );
 }

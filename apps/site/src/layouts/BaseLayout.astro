@@ -20,10 +20,19 @@ const isActive = (p: string) => (p === '' ? pathNow === base : pathNow.startsWit
 // Primary navigation (unified 2026-12-16): 知识 / 产区 / 情报 / 12变量 / 品鉴 / 产业合作.
 // Logo links home; Docs/About/Me live in the footer. Sub-routes highlight
 // their parent via prefix match (isActive above).
+// Secondary dropdowns: ONLY real existing routes (no dead links per audit discipline).
 const nav = [
-  { label: '知识', path: 'knowledge/' },
+  { label: '知识', path: 'knowledge/', children: [
+    { label: '葡萄品种', path: 'knowledge/grapes/' },
+    { label: '酿造工艺', path: 'knowledge/winemaking/' },
+    { label: '葡萄酒历史', path: 'knowledge/history/' },
+  ]},
   { label: '产区', path: 'atlas/' },
-  { label: '情报', path: 'radar/' },
+  { label: '情报', path: 'radar/', children: [
+    { label: '今日动态', path: 'radar/' },
+    { label: '历史归档', path: 'radar/history/' },
+    { label: '资讯详情', path: 'radar/news/' },
+  ]},
   { label: '12 变量', path: 'framework/' },
   { label: '品鉴', path: 'discovery/' },
   { label: '产业合作', path: 'business/' },
@@ -76,16 +85,37 @@ const nav = [
           <SiteSearch />
           <nav class="hidden flex-nowrap gap-x-4 whitespace-nowrap text-sm lg:flex" aria-label="主导航">
           {nav.map((n) => (
-            <a
-              href={href(n.path)}
-              aria-current={isActive(n.path) ? 'page' : undefined}
-              class:list={[
-                'underline-offset-4 hover:text-vine-dark hover:underline',
-                isActive(n.path)
-                  ? 'font-semibold text-vine-dark underline decoration-sun decoration-2'
-                  : 'text-ink/80',
-              ]}
-            >{n.label}</a>
+            n.children ? (
+              <div class="group relative">
+                <a
+                  href={href(n.path)}
+                  aria-current={isActive(n.path) ? 'page' : undefined}
+                  aria-haspopup="true"
+                  class:list={[
+                    'inline-flex items-center gap-1 underline-offset-4 hover:text-vine-dark hover:underline',
+                    isActive(n.path)
+                      ? 'font-semibold text-vine-dark underline decoration-sun decoration-2'
+                      : 'text-ink/80',
+                  ]}
+                >{n.label}<span aria-hidden="true" class="text-[10px]">▾</span></a>
+                <div class="invisible absolute left-0 top-full z-40 min-w-[9rem] rounded-lg border border-sun/50 bg-ivory py-2 opacity-0 shadow-md transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                  {n.children.map((c) => (
+                    <a href={href(c.path)} class="block px-4 py-1.5 text-ink/80 hover:bg-parchment hover:text-vine-dark">{c.label}</a>
+                  ))}
+                </div>
+              </div>
+            ) : (
+              <a
+                href={href(n.path)}
+                aria-current={isActive(n.path) ? 'page' : undefined}
+                class:list={[
+                  'underline-offset-4 hover:text-vine-dark hover:underline',
+                  isActive(n.path)
+                    ? 'font-semibold text-vine-dark underline decoration-sun decoration-2'
+                    : 'text-ink/80',
+                ]}
+              >{n.label}</a>
+            )
           ))}
           </nav>
         </div>

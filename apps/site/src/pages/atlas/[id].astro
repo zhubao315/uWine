@@ -107,7 +107,7 @@ const image = getImages()[entity.id];
   )}
 
   <section class="mt-8" aria-label={`${entity.name.zh}地图`}>
-    <AtlasMap regions={mapRegions} wineries={mapWineries} focusId={entity.id} client:load />
+    <AtlasMap regions={mapRegions} wineries={mapWineries} focusId={entity.id} client:visible />
   </section>
 
   {(a.styles?.length ?? 0) > 0 && (

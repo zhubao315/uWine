@@ -68,6 +68,7 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
         <div><dt class="inline font-semibold text-ink">订阅源：</dt><dd class="inline font-mono text-xs">{item.source_id}</dd></div>
         <div><dt class="inline font-semibold text-ink">发布时间：</dt><dd class="inline">{item.published_at ?? '（源未提供）'}</dd></div>
         <div><dt class="inline font-semibold text-ink">采集时间：</dt><dd class="inline">{item.captured_at ?? '—'}</dd></div>
+        <div><dt class="inline font-semibold text-ink">事件发生时间：</dt><dd class="inline text-ink/60">待核验（源数据未提供独立事件时间字段；引用前请以原文表述为准）</dd></div>
         <div><dt class="inline font-semibold text-ink">条目语言：</dt><dd class="inline">{item.language ?? '—'}</dd></div>
         <div><dt class="inline font-semibold text-ink">条目 ID：</dt><dd class="inline font-mono text-xs">{item.item_id}</dd></div>
         <div class="sm:col-span-2">
