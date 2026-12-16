@@ -72,6 +72,22 @@ const base = import.meta.env.BASE_URL.endsWith('/')
     return index;
   }
 
+  // Highlight in place (never rebuild DOM on hover: rebuilding destroyed the
+  // very node under the cursor and swallowed mouse clicks).
+  function paintActive() {
+    listEl.querySelectorAll<HTMLAnchorElement>('a').forEach((a, i) => {
+      const on = i === active;
+      a.setAttribute('aria-selected', String(on));
+      a.classList.toggle('bg-vine/15', on);
+    });
+    inputEl.setAttribute('aria-activedescendant', shown.length ? `search-opt-${active}` : '');
+  }
+
+  function setActive(i: number) {
+    active = i;
+    paintActive();
+  }
+
   function render() {
     listEl.innerHTML = '';
     emptyEl.classList.toggle('hidden', shown.length > 0);
@@ -81,20 +97,25 @@ const base = import.meta.env.BASE_URL.endsWith('/')
       a.href = e.url;
       a.setAttribute('role', 'option');
       a.id = `search-opt-${i}`;
-      a.setAttribute('aria-selected', String(i === active));
-      a.className =
-        'flex items-center gap-3 rounded-lg px-3 py-2.5 no-underline' +
-        (i === active ? ' bg-vine/15' : '');
+      a.className = 'flex items-center gap-3 rounded-lg px-3 py-2.5 no-underline';
       a.innerHTML =
         `<span class="shrink-0 rounded-full px-2 py-0.5 text-[11px] font-semibold text-ivory ${e.type === '信号' ? 'bg-sky text-ink' : 'bg-vine-dark'}">${e.type}</span>` +
         `<span class="min-w-0"><span class="block truncate font-display font-bold text-ink">${e.title}</span>` +
         `<span class="block truncate text-xs text-ink/60">${e.sub}</span></span>`;
-      a.addEventListener('mouseenter', () => { active = i; render(); });
+      a.addEventListener('mouseenter', () => setActive(i));
       li.appendChild(a);
       listEl.appendChild(li);
     });
-    inputEl.setAttribute('aria-activedescendant', shown.length ? `search-opt-${active}` : '');
+    paintActive();
   }
+
+  // Click delegation: navigate directly (robust against any re-render).
+  listEl.addEventListener('click', (ev) => {
+    const a = (ev.target as HTMLElement).closest('a');
+    if (!a) return;
+    ev.preventDefault();
+    window.location.href = a.href;
+  });
 
   async function runQuery() {
     const q = inputEl.value.trim().toLowerCase();
@@ -122,11 +143,11 @@ const base = import.meta.env.BASE_URL.endsWith('/')
     if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
       ev.preventDefault();
       if (!shown.length) return;
-      active =
+      setActive(
         ev.key === 'ArrowDown'
           ? Math.min(active + 1, Math.min(shown.length, 24) - 1)
-          : Math.max(active - 1, 0);
-      render();
+          : Math.max(active - 1, 0),
+      );
     } else if (ev.key === 'Enter') {
       const target = shown[active];
       if (target) window.location.href = target.url;

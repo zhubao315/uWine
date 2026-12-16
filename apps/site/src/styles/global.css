@@ -37,7 +37,7 @@
 html {
   scroll-behavior: smooth;
   /* Anchor targets clear the sticky header. */
-  scroll-padding-top: 108px;
+  scroll-padding-top: 80px;
 }
 
 body {
