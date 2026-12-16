@@ -17,14 +17,16 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://uwine.examp
 const pathNow = Astro.url.pathname;
 const isActive = (p: string) => (p === '' ? pathNow === base : pathNow.startsWith(`${base}${p}`));
 
+// Primary navigation (unified 2026-12-16): 知识 / 产区 / 情报 / 12变量 / 品鉴 / 产业合作.
+// Logo links home; Docs/About/Me live in the footer. Sub-routes highlight
+// their parent via prefix match (isActive above).
 const nav = [
-  { label: '首页', path: '' },
-  { label: 'Knowledge 知识', path: 'knowledge/' },
-  { label: 'Radar 情报', path: 'radar/' },
-  { label: 'Atlas 地图', path: 'atlas/' },
-  { label: '12 变量框架', path: 'framework/' },
-  { label: 'Network 网络', path: 'business/' },
-  { label: 'Docs 文档', path: 'docs/' },
+  { label: '知识', path: 'knowledge/' },
+  { label: '产区', path: 'atlas/' },
+  { label: '情报', path: 'radar/' },
+  { label: '12 变量', path: 'framework/' },
+  { label: '品鉴', path: 'discovery/' },
+  { label: '产业合作', path: 'business/' },
 ];
 ---
 
@@ -103,10 +105,12 @@ const nav = [
         <div>
           <p class="font-semibold text-ink">产品</p>
           <ul class="mt-2 space-y-1 text-ink/75">
+            <li><a class="hover:text-vine-dark" href={href('knowledge/')}>知识体系</a></li>
+            <li><a class="hover:text-vine-dark" href={href('atlas/')}>世界产区地图</a></li>
             <li><a class="hover:text-vine-dark" href={href('radar/')}>Wine Radar 情报</a></li>
-            <li><a class="hover:text-vine-dark" href={href('atlas/')}>Wine Atlas 地图</a></li>
-            <li><a class="hover:text-vine-dark" href={href('knowledge/')}>Knowledge 知识体系</a></li>
             <li><a class="hover:text-vine-dark" href={href('framework/')}>12 Variables 认知框架</a></li>
+            <li><a class="hover:text-vine-dark" href={href('discovery/')}>品鉴实验室（本地记录）</a></li>
+            <li><a class="hover:text-vine-dark" href={href('business/')}>产业合作</a></li>
           </ul>
         </div>
         <div>
@@ -114,7 +118,9 @@ const nav = [
           <ul class="mt-2 space-y-1 text-ink/75">
             <li>证据先于洞见：Source → Evidence → Event → Signal</li>
             <li>付费不改变客观评价与信号可信度</li>
+            <li><a class="hover:text-vine-dark" href={href('docs/')}>开发者文档</a></li>
             <li><a class="hover:text-vine-dark" href={href('about/')}>关于项目与命名说明</a></li>
+            <li><a class="hover:text-vine-dark" href={href('me/')}>我的（本地功能预览）</a></li>
           </ul>
         </div>
       </div>

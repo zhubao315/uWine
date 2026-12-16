@@ -1,10 +1,13 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { KNOWLEDGE_MODULES, getVariables } from '../../lib/data';
+import { KNOWLEDGE_MODULES, getVariables, getRegions, getWineries, getGrapes } from '../../lib/data';
 
 const modules = KNOWLEDGE_MODULES;
 const variables = getVariables();
 const varById = new Map(variables.map((v) => [v.id, v]));
+// Live counts (never hard-code entity totals).
+const allRegions = getRegions();
+const atlasLine = `${allRegions.filter((e) => e.entity_type === 'country').length} 国 · ${allRegions.filter((e) => e.entity_type === 'region').length} 大区 · ${allRegions.filter((e) => e.entity_type === 'appellation').length} 法定产区 · ${getWineries().length} 酒庄`;
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
 ---
@@ -20,11 +23,11 @@ const href = (p: string) => `${base}${p}`;
     <h2 id="domains-heading" class="font-display text-xl font-bold">六大知识域</h2>
     <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {[
-        { no: '01', zh: '葡萄品种', en: 'Grape Varieties', desc: '起源、栽培、风味与典型产区；首期 20 个核心品种标准卡。', url: 'knowledge/grapes/' },
+        { no: '01', zh: '葡萄品种', en: 'Grape Varieties', desc: `起源、栽培、风味与典型产区；${getGrapes().length} 个品种档案。`, url: 'knowledge/grapes/' },
         { no: '02', zh: '葡萄栽培与风土', en: 'Viticulture & Terroir', desc: '气候、土壤、地形、人文四维；第 04 变量的系统展开。', url: 'framework/#v-v04-terroir' },
         { no: '03', zh: '酿造工艺', en: 'Winemaking', desc: '从葡萄到酒瓶：工艺流程与关键技术卡（为什么/怎么做/影响/风险）。', url: 'knowledge/winemaking/' },
         { no: '04', zh: '葡萄酒历史', en: 'Wine History', desc: '世界与中国两条时间线；考古/文献/推断/争议逐条分级。', url: 'knowledge/history/' },
-        { no: '05', zh: '世界产区', en: 'Regions (Atlas)', desc: '国家—大区—子产区—酒庄的地理探索，239 个实体可下钻。', url: 'atlas/' },
+        { no: '05', zh: '世界产区', en: 'Regions (Atlas)', desc: `国家—大区—子产区—酒庄的地理探索（${atlasLine}），均可地图下钻。`, url: 'atlas/' },
         { no: '06', zh: '品鉴与术语', en: 'Tasting & Vocabulary', desc: '术语锁、对照实验与个人品鉴实验室（本地记录）。', url: 'discovery/' },
       ].map((d) => (
         <a href={href(d.url)} class="rounded-lg border border-sun bg-white/70 p-5 hover:border-vine-dark">

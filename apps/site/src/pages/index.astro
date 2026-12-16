@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
-import { getHomePicks, getVariables, getImages, type IntelPerspective } from '../lib/data';
+import { getHomePicks, getVariables, getImages, getRegions, getWineries, getGrapes, type IntelPerspective } from '../lib/data';
 
 const picks = getHomePicks(3);
 const perspectiveMeta: Record<IntelPerspective, { label: string; desc: string }> = {
@@ -10,6 +10,14 @@ const perspectiveMeta: Record<IntelPerspective, { label: string; desc: string }>
   winery: { label: '酒庄视角', desc: '产区、年份与品牌动态' },
 };
 const variables = getVariables();
+// Live entity counts (never hard-code: seeds grow every wave).
+const allRegions = getRegions();
+const countryCount = allRegions.filter((e) => e.entity_type === 'country').length;
+const regionCount = allRegions.filter((e) => e.entity_type === 'region').length;
+const appellationCount = allRegions.filter((e) => e.entity_type === 'appellation').length;
+const wineryCount = getWineries().length;
+const grapeCount = getGrapes().length;
+const atlasLine = `${countryCount} 国 · ${regionCount} 大区 · ${appellationCount} 法定产区 · ${wineryCount} 酒庄档案`;
 // Licensed hero photograph (Wikimedia Commons via data/seed/images.json, credit in caption).
 const heroImg = getImages()['appellation-saint-emilion'];
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
@@ -18,7 +26,7 @@ const href = (p: string) => `${base}${p}`;
 const layers = [
   { no: '01', en: 'KNOWLEDGE', zh: '葡萄酒知识、变量方法论、专业研究', path: 'knowledge/' },
   { no: '02', en: 'RADAR', zh: '全球行业动态、可信信号、市场研究', path: 'radar/' },
-  { no: '03', en: 'DISCOVERY', zh: '酒款、品鉴、收藏、个人酒窖', path: 'framework/', note: '第二阶段' },
+  { no: '03', en: 'DISCOVERY', zh: '个人品鉴记录与观察实验（本地保存；AI 侍酒师与云同步规划中）', path: 'discovery/', note: '本地版已开放' },
   { no: '04', en: 'NETWORK', zh: '大师、爱好者、酒庄、商家连接', path: 'business/', note: '试点推进中' },
 ];
 
@@ -86,6 +94,23 @@ const roles = [
     )}
   </section>
 
+  <section class="mt-12" aria-labelledby="tasks-heading">
+    <SectionHeading id="tasks-heading" title="你现在想做什么？" />
+    <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      {[
+        ['学习葡萄酒', '知识体系与 12 变量方法论', 'knowledge/'],
+        ['探索世界产区', atlasLine, 'atlas/'],
+        ['查看行业情报', 'Wine Radar 每日动态与历史归档', 'radar/'],
+        ['记录个人品鉴', '本地品鉴实验室（不上传）', 'discovery/'],
+      ].map(([t, d, u]) => (
+        <a href={href(u)} class="card card-hover block">
+          <p class="font-display text-lg font-bold text-ink">{t}</p>
+          <p class="mt-1 text-sm text-ink/70">{d}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
   <section class="mt-12" aria-labelledby="layers-heading">
     <SectionHeading id="layers-heading" title="四层产品架构" />
     <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -108,11 +133,11 @@ const roles = [
     </SectionHeading>
     <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {[
-        ['葡萄品种', '20 个核心品种标准卡', 'knowledge/grapes/'],
+        ['葡萄品种', `${grapeCount} 个品种档案（起源·风味·典型产区）`, 'knowledge/grapes/'],
         ['葡萄栽培与风土', '第 04 变量的系统展开', 'framework/#v-v04-terroir'],
         ['酿造工艺', '从葡萄到酒瓶全流程', 'knowledge/winemaking/'],
         ['葡萄酒历史', '世界与中国双时间线', 'knowledge/history/'],
-        ['世界产区', '239 个实体地图下钻', 'atlas/'],
+        ['世界产区', atlasLine, 'atlas/'],
         ['品鉴与术语', '术语锁 + 个人品鉴实验室', 'discovery/'],
       ].map(([t, d, u]) => (
         <a href={href(u)} class="rounded-lg border border-sun bg-white/70 p-4 hover:border-vine-dark">

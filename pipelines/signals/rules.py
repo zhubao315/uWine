@@ -50,9 +50,13 @@ def build_candidates(records, *, sources, evidence_by_id=None):
         requested = "S2" if kind in ("market_signal", "trade_signal") else "S1"
         tier = cap_tier(requested, verdict.max_tier)
         title = rec.get("title") or rec.get("fact") or "未命名信号"
+        # Include the record's own stable identity when present so that two
+        # distinct records sharing title/kind/time/source cannot collide
+        # into one signal_id (idempotence is preserved: same record -> same id).
         fingerprint = stable_hash({
             "title": title, "kind": kind,
             "event_time": rec.get("event_time"), "source_id": rec.get("source_id"),
+            "record_id": rec.get("item_id") or rec.get("record_id") or rec.get("id"),
         })
         stype = kind if (kind.endswith("_event") or kind.endswith("_signal")) else "other"
         candidates.append({

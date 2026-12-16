@@ -53,6 +53,7 @@ export interface Signal {
 export interface RegionEntity {
   entity_type: string;
   id: string;
+  updated_at?: string;
   name: { zh: string; en?: string; aliases?: string[] };
   parent_ids: string[];
   related_ids?: string[];

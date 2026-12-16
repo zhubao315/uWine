@@ -102,5 +102,57 @@ class TestPriceGate(unittest.TestCase):
         self.assertEqual(comparable_price_groups(obs), {})
 
 
+class TestSampleLoaderScope(unittest.TestCase):
+    """Regression (2026-12-16 CI failure): verification dumps in data/raw
+    (wikidata-*.json rows, *-verification.json reports) must never be
+    ingested as pipeline records; their all-empty fields collided into
+    duplicate signal IDs (325 records / 189 unique)."""
+
+    def test_loader_only_reads_sample_fixtures_with_source(self):
+        import json as _json
+        import tempfile
+
+        from pipelines.collectors.sample import load_sample_records
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "sample-sources.json").write_text(_json.dumps({"records": [
+                {"id": "r1", "source_id": "src-synthetic-sample", "kind": "award_event", "title": "示例"},
+                {"id": "r2", "kind": "award_event", "title": "无来源记录应被跳过"},
+            ]}), encoding="utf-8")
+            (root / "wikidata-regions.json").write_text(_json.dumps([
+                {"qid": "Q1", "title": "Sherry"}, {"qid": "Q1", "title": "Sherry"},
+            ]), encoding="utf-8")
+            (root / "profile-verification.json").write_text(_json.dumps({"records": [
+                {"id": "x", "result": "VERIFIED"},
+            ]}), encoding="utf-8")
+            records = load_sample_records(root)
+        self.assertEqual([r["id"] for r in records], ["r1"])
+
+    def test_fingerprint_uses_record_identity(self):
+        base = {"kind": "award_event", "title": "同一标题", "event_time": "2026-12-10",
+                "source_id": "src-oiv", "verification_status": "pending", "fact": "事实"}
+        a = build_candidates([{**base, "item_id": "item-1"}], sources=SOURCES)
+        b = build_candidates([{**base, "item_id": "item-2"}], sources=SOURCES)
+        self.assertNotEqual(a[0]["signal_id"], b[0]["signal_id"])
+        again = build_candidates([{**base, "item_id": "item-1"}], sources=SOURCES)
+        self.assertEqual(a[0]["signal_id"], again[0]["signal_id"], "same record must stay idempotent")
+
+    def test_dry_run_command_passes_integrity(self):
+        import contextlib
+        import io
+        from types import SimpleNamespace
+
+        from pipelines.cli import cmd_run
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = cmd_run(SimpleNamespace(dry_run=True))
+        self.assertEqual(rc, 0)
+        out = buf.getvalue()
+        self.assertIn('"processed"', out)
+        self.assertIn("(dry-run: no files written, bookmark not advanced)", out)
+
+
 if __name__ == "__main__":
     unittest.main()

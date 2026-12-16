@@ -1,7 +1,7 @@
 ---
-// Mobile bottom navigation (Round-06). Five thumb-friendly destinations;
-// hidden at md+ where the header nav takes over. The "我的" entry points to
-// the honest preview page (/me/) — no account features exist yet.
+// Mobile bottom navigation: 首页 / 情报 / 产区 / 知识 / 品鉴 (unified
+// 2026-12-16). 品鉴 (/discovery/, local tasting lab) takes the slot the
+// not-yet-functional "我的" preview held; /me/ stays reachable via footer.
 interface Props {
   base: string;
   pathname: string;
@@ -13,9 +13,9 @@ const href = (p: string) => `${base}${p}`;
 const items = [
   { label: '首页', path: '', match: (p: string) => p === base || p === `${base}index.html` },
   { label: '情报', path: 'radar/', match: (p: string) => p.startsWith(`${base}radar/`) },
-  { label: '地图', path: 'atlas/', match: (p: string) => p.startsWith(`${base}atlas/`) },
+  { label: '产区', path: 'atlas/', match: (p: string) => p.startsWith(`${base}atlas/`) },
   { label: '知识', path: 'knowledge/', match: (p: string) => p.startsWith(`${base}knowledge/`) },
-  { label: '我的', path: 'me/', match: (p: string) => p.startsWith(`${base}me/`) },
+  { label: '品鉴', path: 'discovery/', match: (p: string) => p.startsWith(`${base}discovery/`) },
 ] as const;
 
 const iconCls = 'h-[22px] w-[22px]';
@@ -52,7 +52,7 @@ const iconCls = 'h-[22px] w-[22px]';
               <path d="M12 12 16.5 7.5" />
             </svg>
           )}
-          {item.label === '地图' && (
+          {item.label === '产区' && (
             <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 21s-6.5-5.2-6.5-10A6.5 6.5 0 0 1 12 4.5a6.5 6.5 0 0 1 6.5 6.5c0 4.8-6.5 10-6.5 10Z" />
               <circle cx="12" cy="11" r="2.3" />
@@ -64,10 +64,11 @@ const iconCls = 'h-[22px] w-[22px]';
               <path d="M12 6v14" />
             </svg>
           )}
-          {item.label === '我的' && (
-            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-              <circle cx="12" cy="8" r="3.6" />
-              <path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5" />
+          {item.label === '品鉴' && (
+            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 3h10v4.5a5 5 0 0 1-10 0V3Z" />
+              <path d="M12 12.5V20" />
+              <path d="M8 21h8" />
             </svg>
           )}
           <span>{item.label}</span>

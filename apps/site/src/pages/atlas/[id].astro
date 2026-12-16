@@ -276,6 +276,8 @@ const image = getImages()[entity.id];
       <div><dt class="inline font-semibold text-ink">档案状态：</dt><dd class="inline">{(a.verification?.profile?.status ?? entity.verification_status) === 'verified' ? '已核验（对照维基百科条目交叉核验，二级来源）' : `待复核（${a.verification?.profile?.note ?? '待各产区官方来源逐条复核'}）`}</dd></div>
       <div><dt class="inline font-semibold text-ink">示意范围：</dt><dd class="inline">{a.schematic_extent ? `近似轮廓（约 ${a.schematic_extent.approx_radius_km} km 半径量级，非官方边界）` : '国家级条目无色块'}</dd></div>
       <div><dt class="inline font-semibold text-ink">数据来源：</dt><dd class="inline font-mono text-xs">{entity.source_ids.join(', ')}</dd></div>
+      <div><dt class="inline font-semibold text-ink">档案更新：</dt><dd class="inline">{entity.updated_at?.slice(0, 10) ?? '—'}</dd></div>
+      <div><dt class="inline font-semibold text-ink">图片授权：</dt><dd class="inline">页面图片逐图署名（自由许可）；地图底图 © OpenStreetMap contributors。示意色块非官方边界，官方法规核验另行进行。</dd></div>
     </dl>
     {entity.notes && <p class="mt-3 text-sm text-ink/70">{entity.notes}</p>}
   </section>

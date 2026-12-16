@@ -34,16 +34,24 @@ const base = import.meta.env.BASE_URL.endsWith('/')
     <input
       data-search-input
       type="search"
-      placeholder="搜索产区、酒庄、变量、信号…"
+      placeholder="搜索产区、酒庄、变量、葡萄品种、新闻…"
       aria-label="搜索关键词"
+      role="combobox"
+      aria-expanded="true"
+      aria-controls="search-results-list"
+      aria-autocomplete="list"
       autocomplete="off"
       class="w-full bg-transparent text-base text-ink outline-none placeholder:text-ink/40"
     />
     <button type="button" data-search-close aria-label="关闭搜索" class="shrink-0 rounded-full px-2 py-1 text-sm text-ink/60 hover:text-ink">Esc</button>
   </div>
   <p data-search-empty class="hidden px-4 py-6 text-center text-sm text-ink/60">没有匹配的结果。试试产区名（如「波尔多」）、酒庄名或变量名（如「风土」）。</p>
-  <ul data-search-results class="max-h-[55vh] overflow-y-auto p-2" role="listbox" aria-label="搜索结果"></ul>
-  <p class="border-t border-sun/60 px-4 py-2 text-[11px] text-ink/50">↑↓ 选择 · Enter 打开 · Esc 关闭 · 索引由站点构建数据生成</p>
+  <div data-search-error class="hidden px-4 py-6 text-center text-sm text-ink/70" role="alert">
+    <p>搜索索引加载失败。</p>
+    <button type="button" data-search-retry class="mt-2 rounded border border-vine-dark px-3 py-1 text-sm font-semibold text-vine-dark hover:bg-vine hover:text-ivory">重试</button>
+  </div>
+  <ul data-search-results id="search-results-list" class="max-h-[55vh] overflow-y-auto p-2" role="listbox" aria-label="搜索结果"></ul>
+  <p class="border-t border-sun/60 px-4 py-2 text-[11px] text-ink/50">↑↓ 选择 · Enter 打开 · Esc 关闭 · 索引覆盖产区/酒庄/变量/品种与待核验新闻线索（合成样例不入索引）</p>
 </dialog>
 
 <script>
@@ -53,21 +61,25 @@ const base = import.meta.env.BASE_URL.endsWith('/')
   const list = document.querySelector<HTMLUListElement>('[data-search-results]');
   const empty = document.querySelector<HTMLElement>('[data-search-empty]');
   const closeBtn = document.querySelector<HTMLButtonElement>('[data-search-close]');
-  if (!openBtn || !dialog || !input || !list || !empty) throw new Error('search elements missing');
+  const errorEl = document.querySelector<HTMLElement>('[data-search-error]');
+  const retryBtn = document.querySelector<HTMLButtonElement>('[data-search-retry]');
+  if (!openBtn || !dialog || !input || !list || !empty || !errorEl) throw new Error('search elements missing');
   // Non-null aliases: TS does not preserve narrowing inside closures.
   const dialogEl = dialog;
   const inputEl = input;
   const listEl = list;
   const emptyEl = empty;
+  const errorBoxEl = errorEl;
 
   type Entry = { title: string; sub: string; type: string; url: string; hay: string };
   let index: Entry[] | null = null;
   let shown: Entry[] = [];
   let active = 0;
 
-  async function loadIndex() {
-    if (index) return index;
+  async function loadIndex(force = false) {
+    if (index && !force) return index;
     const res = await fetch(dialogEl.dataset.indexUrl ?? 'search-index.json');
+    if (!res.ok) throw new Error(`search index HTTP ${res.status}`);
     index = (await res.json()) as Entry[];
     return index;
   }
@@ -89,7 +101,7 @@ const base = import.meta.env.BASE_URL.endsWith('/')
   }
 
   function render() {
-    listEl.innerHTML = '';
+    listEl.replaceChildren();
     emptyEl.classList.toggle('hidden', shown.length > 0);
     shown.slice(0, 24).forEach((e, i) => {
       const li = document.createElement('li');
@@ -98,10 +110,22 @@ const base = import.meta.env.BASE_URL.endsWith('/')
       a.setAttribute('role', 'option');
       a.id = `search-opt-${i}`;
       a.className = 'flex items-center gap-3 rounded-lg px-3 py-2.5 no-underline';
-      a.innerHTML =
-        `<span class="shrink-0 rounded-full px-2 py-0.5 text-[11px] font-semibold text-ivory ${e.type === '信号' ? 'bg-sky text-ink' : 'bg-vine-dark'}">${e.type}</span>` +
-        `<span class="min-w-0"><span class="block truncate font-display font-bold text-ink">${e.title}</span>` +
-        `<span class="block truncate text-xs text-ink/60">${e.sub}</span></span>`;
+      // SECURITY: index entries include external news titles/summaries.
+      // Build every text node via textContent — never innerHTML — so
+      // imported markup can never execute.
+      const badge = document.createElement('span');
+      badge.className = `shrink-0 rounded-full px-2 py-0.5 text-[11px] font-semibold text-ivory ${e.type === '新闻' ? 'bg-sky text-ink' : 'bg-vine-dark'}`;
+      badge.textContent = e.type;
+      const titleLine = document.createElement('span');
+      titleLine.className = 'block truncate font-display font-bold text-ink';
+      titleLine.textContent = e.title;
+      const subLine = document.createElement('span');
+      subLine.className = 'block truncate text-xs text-ink/60';
+      subLine.textContent = e.sub;
+      const texts = document.createElement('span');
+      texts.className = 'min-w-0';
+      texts.append(titleLine, subLine);
+      a.append(badge, texts);
       a.addEventListener('mouseenter', () => setActive(i));
       li.appendChild(a);
       listEl.appendChild(li);
@@ -119,11 +143,26 @@ const base = import.meta.env.BASE_URL.endsWith('/')
 
   async function runQuery() {
     const q = inputEl.value.trim().toLowerCase();
-    const all = await loadIndex();
+    let all: Entry[];
+    try {
+      all = await loadIndex();
+    } catch {
+      shown = [];
+      listEl.replaceChildren();
+      emptyEl.classList.add('hidden');
+      errorBoxEl.classList.remove('hidden');
+      inputEl.setAttribute('aria-activedescendant', '');
+      return;
+    }
+    errorBoxEl.classList.add('hidden');
     shown = q ? all.filter((e) => e.hay.includes(q)) : all.slice(0, 12);
     active = 0;
     render();
   }
+
+  retryBtn?.addEventListener('click', () => {
+    void loadIndex(true).then(() => runQuery()).catch(() => runQuery());
+  });
 
   async function open() {
     if (typeof dialogEl.showModal === 'function') dialogEl.showModal();

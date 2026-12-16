@@ -57,6 +57,14 @@
 | R35 | /data/BetterWine 56 文件批量拆解 | 全量盘点（文本提取+扫描件转图识别+长图分段读图）；逐文件处置清单 `docs/qa/betterwine-disposition.json` | 建档：21 家酒庄（Thörle 15款/El Coto 5款/Val des Pins 8款/O:Tu 价格列剔除后10款/阿根廷峰会10家等）、W7 七实体（San Juan/Pedernal/Pantelleria/Saulheim/鲁西荣村庄/Grès/Saint-Drézéry）、6 新品种（Verdejo/Scheurebe/Carricante/Muscat of Alexandria/Graciano/Torrontés Riojano）、8 产区页大师班补丁（Rioja/Ribera/Rueda/阿根廷海拔51条/贺兰山/莱茵黑森/尼亚加拉/美国AVA组群）。排除：价格7、烈酒4、奶酪1、隐私名片1；重复合并3；待OCR扫描件3（翠帝重复件/马尔贝克日讲义/如意顶汇画册）；线索登记：郑州腾安7家德国酒庄名录、寻醴进口商 |
 | R35b | 核验与回归 | verify_grapes 全量（36/36 二手锚点过）、verify_profiles W7（2/7 过）、verify_regions 坐标对账 277 实体、补采品种图（果串32/36、叶片26/36；卡利坎特/特浓情 Commons 零结果如实缺） | 67 项测试通过；构建后复核页数/内链/Docker |
 
+## 第五批迭代（R36–R38，2026-12-16）：外部审查整改（导航/搜索/品鉴/CI）
+
+| 轮 | 主题 | 动作 | 结果 |
+|---|---|---|---|
+| R36 | P0 修复 | 首页 Discovery 卡片由 `/framework/`+「第二阶段」改为 `/discovery/`+「本地版已开放」（AI/云同步仍标规划中）；移动底栏「我的」→「品鉴」并「地图」更名「产区」；搜索结果改 DOM textContent 构建（禁 innerHTML 拼外部标题）、加加载失败+重试、ARIA combobox、文案与索引范围对齐；首页/知识页硬编码「239 实体」改构建时动态计数 | 逐项以源码核对（审查结论属实）；构建 454 页、内链零断链 |
+| R37 | CI 管线根因修复 | `load_sample_records` 误吞 `data/raw/` 核验转储（324 条无来源记录指纹全同，325/189）→ 加载器只读 `sample-*.json` 且要求 `source_id` 形状；信号指纹纳入记录自身身份（幂等不变） | dry-run 退出 0（3 条真样本→1 候选、不写状态）；完整性检查未放宽；新增 3 项回归测试，全量 70 通过 |
+| R38 | 导航统一 + 品鉴实验室升级 | PC 一级导航统一为 知识/产区/情报/12变量/品鉴/产业合作（Docs/About/我的移页脚，父栏目高亮）；首页新增「你现在想做什么？」四任务入口；TastingLab 增加编辑、删除确认、JSON 导入（变量/日期/必填/去重校验）、v2 信封+旧版兼容、存储不可用告警、按变量筛选、稳定 UUID | 知识/12变量/品鉴三者概念分工入 `docs/ux/navigation-architecture.md`；Atlas 核验区补更新时间/图片授权行 |
+
 ## 遗留（不掩盖）
 
 - 叶片图仍缺 7 个品种（chenin-blanc/gewurztraminer/albarino/assyrtiko/nerello-mascalese/mencia/pinot-gris）——详情页只显示已有槽位，不凑数；pinot-gris 曾误配泛葡萄叶图已剔除。
