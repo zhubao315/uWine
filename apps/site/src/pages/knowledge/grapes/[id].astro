@@ -1,39 +1,46 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { getGrapes, getRegions, getVariables } from '../../../lib/data';
+import AtlasMap from '../../../components/AtlasMap';
+import { getGrapes, getGrapeImages, getRegions, getImages, getVariables } from '../../../lib/data';
+import type { GrapeVariety } from '../../../lib/data';
 
 export function getStaticPaths() {
   return getGrapes().map((g) => ({ params: { id: g.id }, props: { grape: g } }));
 }
 
-const { grape: g } = Astro.props;
-const regions = getRegions();
+const { grape: g } = Astro.props as { grape: GrapeVariety };
+const allRegions = getRegions();
+const regionById = new Map(allRegions.map((r) => [r.id, r]));
 const variables = getVariables();
-const regionById = new Map(regions.map((r) => [r.id, r]));
 const varById = new Map(variables.map((v) => [v.id, v]));
+const grapeImages = getGrapeImages()[g.id];
+const regionImages = getImages();
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
 
-function levelPct(v?: string): number {
-  if (!v) return 0;
-  const s = v;
-  if (s.includes('无')) return 4;
-  if (s.includes('高') && s.includes('至')) return 78;
-  if (s.includes('高')) return 88;
-  if (s.includes('低') && s.includes('至')) return 35;
-  if (s.includes('低')) return 18;
-  if (s.includes('轻')) return 28;
-  if (s.includes('重')) return 82;
-  return 55; // 中 / 中至重 等中间档
+const typicalRegions = (g.typical_regions ?? [])
+  .map((id) => regionById.get(id))
+  .filter(Boolean) as NonNullable<ReturnType<typeof regionById.get>>[];
+const vineyardImgEntry = typicalRegions.map((r) => regionImages[r.id]).find(Boolean);
+const vineyardRegion = typicalRegions.find((r) => regionImages[r.id]);
+
+function barPct(v?: number): number {
+  return Math.max(4, Math.min(100, (v ?? 0) * 10));
 }
-const flavorRows = [
-  { label: '酸度', value: g.flavor?.acidity },
-  { label: '单宁（触感）', value: g.flavor?.tannin },
-  { label: '酒体', value: g.flavor?.body },
+const sensoryRows = [
+  { label: '酸度', value: g.sensory?.acidity },
+  { label: '单宁（触感）', value: g.sensory?.tannin },
+  { label: '酒体', value: g.sensory?.body },
+  { label: '酒精度倾向', value: g.sensory?.alcohol },
+  { label: '陈年潜力', value: g.sensory?.aging },
 ];
+const tierLabels: Record<number, string> = { 1: 'Tier 1 · 国际贵族品种', 2: 'Tier 2 · 产区旗舰品种', 3: 'Tier 3 · 珍稀本土品种' };
 ---
 
-<BaseLayout title={`${g.zh}（${g.en}）葡萄品种`} description={`${g.zh}（${g.en}）：起源、栽培、风味结构、典型产区与酿造取向，关联 12 变量框架。`}>
+<BaseLayout
+  title={`${g.zh}（${g.en}）葡萄品种深度档案`}
+  description={`${g.zh}（${g.en}）：栽培物候、酿造路径、风味图谱、全球产区、餐酒搭配与常见误区——MW 级标准化档案。`}
+>
   <nav class="text-sm text-ink/60" aria-label="面包屑">
     <a class="hover:text-vine-dark" href={href('knowledge/')}>Knowledge</a>
     <span> › <a class="hover:text-vine-dark" href={href('knowledge/grapes/')}>葡萄品种</a></span>
@@ -42,77 +49,216 @@ const flavorRows = [
 
   <header class="mt-4 flex flex-wrap items-start justify-between gap-3">
     <div>
-      <p class="text-xs font-bold uppercase tracking-[0.25em] text-vine-dark">{g.color === 'red' ? '红葡萄' : '白葡萄'} · Grape Variety</p>
+      <p class="text-xs font-bold uppercase tracking-[0.25em] text-vine-dark">
+        {g.color === 'red' ? '红葡萄 Noir' : '白葡萄 Blanc'} · {g.tier ? tierLabels[g.tier] : '核心品种'} · Grape Variety
+      </p>
       <h1 class="mt-1 font-display text-4xl font-bold text-ink">{g.zh} <span class="text-xl font-sans font-normal text-ink/55">{g.en}</span></h1>
       {(g.synonyms?.length ?? 0) > 1 && <p class="mt-1 text-sm text-ink/60">同义名：{(g.synonyms ?? []).join(' · ')}</p>}
     </div>
-    <span class="rounded bg-sun/70 px-2 py-0.5 text-xs font-semibold text-ink">待官方复核</span>
+    <span class="rounded bg-sun/70 px-2 py-0.5 text-xs font-semibold text-ink">待官方复核（OIV/VIVC）</span>
   </header>
 
-  <section class="mt-8 grid gap-4 lg:grid-cols-2" aria-label="品种档案">
-    <article class="rounded-lg bg-parchment p-6 text-sm">
-      <h2 class="font-display text-lg font-bold">身份与起源</h2>
-      <dl class="mt-3 space-y-2">
-        <div><dt class="inline font-semibold">起源：</dt><dd class="inline text-ink/85">{g.origin ?? '待核'}</dd></div>
-        <div><dt class="inline font-semibold">亲本关系：</dt><dd class="inline text-ink/85">{g.parents ?? '未定（待核）'}</dd></div>
-        <div><dt class="inline font-semibold">植物学性状：</dt><dd class="inline text-ink/85">{g.traits?.berry ?? '待核'}</dd></div>
-        <div><dt class="inline font-semibold">气候适应：</dt><dd class="inline text-ink/85">{g.traits?.climate ?? '待核'}</dd></div>
-        <div><dt class="inline font-semibold">栽培要点：</dt><dd class="inline text-ink/85">{g.cultivation ?? '待核'}</dd></div>
-      </dl>
-    </article>
-
-    <article class="rounded-lg border border-sun bg-white/70 p-6 text-sm">
-      <h2 class="font-display text-lg font-bold">风味结构（定性标尺）</h2>
-      {(g.flavor?.aroma?.length ?? 0) > 0 && (
-        <p class="mt-2"><span class="font-semibold">典型香气：</span>{(g.flavor?.aroma ?? []).map((a) => <span class="mr-1 inline-block rounded bg-vine/10 px-2 py-0.5 text-xs font-semibold text-vine-dark">{a}</span>)}</p>
+  {/* 1. Ampelographic profile & real imagery */}
+  <section class="mt-8" aria-labelledby="profile-heading">
+    <h2 id="profile-heading" class="font-display text-2xl font-bold">1 · 品种档案与图鉴</h2>
+    <div class="mt-4 grid gap-4 md:grid-cols-3">
+      {grapeImages?.cluster && (
+        <figure>
+          <img src={grapeImages.cluster.thumb_url} alt={`${g.zh}果串`} loading="lazy" class="h-48 w-full rounded-lg border border-sun object-cover" />
+          <figcaption class="mt-1 text-xs text-ink/60">
+            果串/果实线索图 · <a class="underline hover:text-vine-dark" href={grapeImages.cluster.page_url} target="_blank" rel="noopener noreferrer">{grapeImages.cluster.license}</a> · {grapeImages.cluster.credit}
+          </figcaption>
+        </figure>
       )}
-      <div class="mt-4 space-y-3">
-        {flavorRows.map((row) => (
+      {grapeImages?.leaf && (
+        <figure>
+          <img src={grapeImages.leaf.thumb_url} alt={`${g.zh}叶片`} loading="lazy" class="h-48 w-full rounded-lg border border-sun object-cover" />
+          <figcaption class="mt-1 text-xs text-ink/60">
+            叶片线索图 · <a class="underline hover:text-vine-dark" href={grapeImages.leaf.page_url} target="_blank" rel="noopener noreferrer">{grapeImages.leaf.license}</a> · {grapeImages.leaf.credit}
+          </figcaption>
+        </figure>
+      )}
+      {vineyardImgEntry && vineyardRegion && (
+        <figure>
+          <img src={vineyardImgEntry.thumb_url} alt={`${vineyardRegion.name.zh}产区图景`} loading="lazy" class="h-48 w-full rounded-lg border border-sun object-cover" />
+          <figcaption class="mt-1 text-xs text-ink/60">
+            典型产区图景：{vineyardRegion.name.zh} · <a class="underline hover:text-vine-dark" href={vineyardImgEntry.page_url} target="_blank" rel="noopener noreferrer">{vineyardImgEntry.license}</a> · {vineyardImgEntry.credit}
+          </figcaption>
+        </figure>
+      )}
+    </div>
+    {(!grapeImages?.cluster && !grapeImages?.leaf) && (
+      <p class="mt-2 text-sm text-ink/60">本品种尚无已核授权果串/叶片图（采集管线持续补齐中），不以生成图冒充。</p>
+    )}
+    <dl class="mt-4 grid gap-x-8 gap-y-2 rounded-lg bg-parchment p-5 text-sm sm:grid-cols-2">
+      <div><dt class="inline font-semibold">起源：</dt><dd class="inline text-ink/85">{g.origin ?? '待核'}</dd></div>
+      <div><dt class="inline font-semibold">DNA 亲本：</dt><dd class="inline text-ink/85">{g.parents ?? '未定（待核）'}</dd></div>
+      <div><dt class="inline font-semibold">气候偏好：</dt><dd class="inline text-ink/85">{{ cool: '凉爽', moderate: '温和', warm: '炎热' }[g.climate_pref ?? ''] ?? '—'}</dd></div>
+      <div><dt class="inline font-semibold">成熟期：</dt><dd class="inline text-ink/85">{g.phenology?.ripening ?? '待核'}</dd></div>
+    </dl>
+  </section>
+
+  {/* 2. Viticulture */}
+  <section class="mt-10" aria-labelledby="viticulture-heading">
+    <h2 id="viticulture-heading" class="font-display text-2xl font-bold">2 · 葡萄栽培学特性</h2>
+    <div class="mt-4 grid gap-4 md:grid-cols-2">
+      <article class="rounded-lg border border-sun bg-white/70 p-5 text-sm">
+        <h3 class="font-bold text-vine-dark">物候期与树势</h3>
+        <dl class="mt-2 space-y-1.5">
+          <div><dt class="inline font-semibold">发芽：</dt><dd class="inline text-ink/85">{g.phenology?.budbreak ?? '待核'}（决定春霜风险）</dd></div>
+          <div><dt class="inline font-semibold">转色：</dt><dd class="inline text-ink/85">{g.phenology?.veraison ?? '待核'}</dd></div>
+          <div><dt class="inline font-semibold">成熟：</dt><dd class="inline text-ink/85">{g.phenology?.ripening ?? '待核'}（决定秋雨腐烂风险）</dd></div>
+          <div><dt class="inline font-semibold">树势/修剪/砧木：</dt><dd class="inline text-ink/85">{g.vigor_pruning ?? '待核'}</dd></div>
+        </dl>
+      </article>
+      <article class="rounded-lg border border-sun bg-white/70 p-5 text-sm">
+        <h3 class="font-bold text-vine-dark">环境、病害与土壤逻辑</h3>
+        <dl class="mt-2 space-y-1.5">
+          <div><dt class="inline font-semibold">病害敏感度：</dt><dd class="inline text-ink/85">{g.diseases ?? '待核'}</dd></div>
+          <div><dt class="inline font-semibold">果实性状：</dt><dd class="inline text-ink/85">{g.traits?.berry ?? '待核'}</dd></div>
+          <div><dt class="inline font-semibold">气候适应：</dt><dd class="inline text-ink/85">{g.traits?.climate ?? g.cultivation ?? '待核'}</dd></div>
+          <div><dt class="inline font-semibold">土壤与水热逻辑：</dt><dd class="inline text-ink/85">{g.soil_logic ?? '待核'}</dd></div>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  {/* 3. Oenology */}
+  <section class="mt-10" aria-labelledby="oenology-heading">
+    <h2 id="oenology-heading" class="font-display text-2xl font-bold">3 · 酿酒学与工艺路径</h2>
+    <div class="rounded-lg border border-sun bg-white/70 p-6 text-sm">
+      <p class="text-ink/85">{g.chemistry ?? g.winemaking ?? '待核'}</p>
+      {(g.interventions?.length ?? 0) > 0 && (
+        <>
+          <h3 class="mt-4 font-bold text-vine-dark">主流干预（均为可选路径，非统一配方）</h3>
+          <ul class="mt-1 list-disc space-y-1 pl-5 text-ink/85">
+            {(g.interventions ?? []).map((s) => <li>{s}</li>)}
+          </ul>
+        </>
+      )}
+      <p class="mt-3">
+        <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/winemaking/')}>查看完整工艺体系（浸皮/发酵/陈酿/装瓶）→</a>
+      </p>
+    </div>
+  </section>
+
+  {/* 4. Sensory */}
+  <section class="mt-10" aria-labelledby="sensory-heading">
+    <h2 id="sensory-heading" class="font-display text-2xl font-bold">4 · 感官特征与风味图谱</h2>
+    <div class="mt-4 grid gap-4 lg:grid-cols-2">
+      <article class="rounded-lg border border-sun bg-white/70 p-6">
+        <h3 class="font-bold text-vine-dark">结构雷达（定性标尺 0–10，非实验室测量）</h3>
+        <div class="mt-3 space-y-2.5">
+          {sensoryRows.map((row) => (
+            <div>
+              <div class="flex justify-between text-xs"><span class="font-semibold">{row.label}</span><span class="text-ink/55">{row.value ?? '—'} / 10</span></div>
+              <div class="mt-1 h-2 rounded bg-sun/50"><div class="h-2 rounded bg-vine" style={`width:${barPct(row.value)}%`}></div></div>
+            </div>
+          ))}
+        </div>
+        <p class="mt-2 text-xs text-ink/55">由口径表定性档（高/中/低、轻/中/重）映射，仅作相对比较；单宁为触感。</p>
+      </article>
+      <article class="rounded-lg border border-sun bg-white/70 p-6 text-sm">
+        <h3 class="font-bold text-vine-dark">香气分层</h3>
+        <dl class="mt-2 space-y-2">
           <div>
-            <div class="flex justify-between text-xs"><span class="font-semibold text-ink">{row.label}</span><span class="text-ink/60">{row.value ?? '—'}</span></div>
-            <div class="mt-1 h-2 rounded bg-sun/50"><div class="h-2 rounded bg-vine" style={`width:${levelPct(row.value)}%`}></div></div>
+            <dt class="font-semibold">一类香气（品种/果香）：</dt>
+            <dd class="mt-1 flex flex-wrap gap-1">
+              {(g.aroma_compounds?.primary ?? []).map((a) => (
+                <span class="rounded bg-vine/10 px-2 py-0.5 text-xs font-semibold text-vine-dark">{a.name}{a.compound && a.compound !== '—' ? ` · ${a.compound}` : ''}</span>
+              ))}
+              {(g.aroma_compounds?.primary?.length ?? 0) === 0 && (g.flavor?.aroma ?? []).map((a) => (
+                <span class="rounded bg-vine/10 px-2 py-0.5 text-xs font-semibold text-vine-dark">{a}</span>
+              ))}
+            </dd>
           </div>
-        ))}
+          {(g.aroma_compounds?.secondary?.length ?? 0) > 0 && <div><dt class="font-semibold">二类香气（发酵/橡木）：</dt><dd class="text-ink/85">{(g.aroma_compounds?.secondary ?? []).join('、')}</dd></div>}
+          {(g.aroma_compounds?.tertiary?.length ?? 0) > 0 && <div><dt class="font-semibold">三类香气（瓶陈）：</dt><dd class="text-ink/85">{(g.aroma_compounds?.tertiary ?? []).join('、')}</dd></div>}
+          <div><dt class="font-semibold">适饮温度：</dt><dd class="text-ink/85">{g.serving_temp ?? '见框架第 06 章区间'}</dd></div>
+        </dl>
+      </article>
+    </div>
+    {(g.climate_spectrum?.cool || g.climate_spectrum?.warm) && (
+      <div class="mt-4 overflow-x-auto">
+        <table class="w-full min-w-[640px] border-collapse text-left text-sm">
+          <thead><tr class="border-b-2 border-vine-dark text-vine-dark"><th class="py-2 pr-4">气候谱系</th><th class="py-2 pr-4">凉爽气候表达</th><th class="py-2">炎热气候表达</th></tr></thead>
+          <tbody><tr class="divide-y divide-sun/60"><td class="py-2 pr-4 font-bold">{g.zh}的气候分化</td><td class="py-2 pr-4 text-ink/85">{g.climate_spectrum?.cool ?? '—'}</td><td class="py-2 text-ink/85">{g.climate_spectrum?.warm ?? '—'}</td></tr></tbody>
+        </table>
       </div>
-      <p class="mt-3 text-xs text-ink/55">标尺说明：酸度/单宁/酒体为相对倾向（高/中/低、轻/中/重），单宁是触感不是味道——引《一杯酒的变量》统一口径表。</p>
-    </article>
+    )}
   </section>
 
-  <section class="mt-8" aria-labelledby="regions-heading">
-    <h2 id="regions-heading" class="font-display text-xl font-bold">典型产区</h2>
-    <p class="mt-3 flex flex-wrap gap-1.5">
-      {(g.typical_regions ?? []).map((rid) => {
-        const r = regionById.get(rid);
-        return r ? (
-          <a class="rounded-full bg-vine/10 px-2.5 py-1 text-xs font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href(`atlas/${rid}/`)}>{r.name.zh} · {r.name.en}</a>
-        ) : <span class="rounded-full bg-sun/60 px-2.5 py-1 text-xs text-ink/70">{rid}</span>;
-      })}
-    </p>
+  {/* 5. Terroir & appellations */}
+  <section class="mt-10" aria-labelledby="terroir-heading">
+    <h2 id="terroir-heading" class="font-display text-2xl font-bold">5 · 全球经典产区与风土表达</h2>
+    <p class="mt-2 text-sm text-ink/70">下图仅显示本站收录且与该品种关联的产区（示意色块，非官方边界）；点击色块进入产区档案。</p>
+    <div class="mt-3">
+      <AtlasMap regions={typicalRegions} focusId={typicalRegions[0]?.id} />
+    </div>
+    <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {typicalRegions.map((r) => (
+        <a href={href(`atlas/${r.id}/`)} class="rounded-lg border border-sun bg-white/70 p-4 hover:border-vine-dark">
+          <p class="font-display font-bold text-ink">{r.name.zh} <span class="text-sm font-normal text-ink/55">{r.name.en}</span></p>
+          <p class="mt-1 text-sm text-ink/70">{r.attributes?.terroir?.climate ?? r.notes ?? ''}</p>
+        </a>
+      ))}
+    </div>
+    {(g.benchmarks?.length ?? 0) > 0 && (
+      <>
+        <h3 class="mt-8 font-display text-lg font-bold">标杆酒庄（教科书级，待逐家复核）</h3>
+        <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-ink/85">
+          {(g.benchmarks ?? []).map((b) => (
+            <li>
+              {b.name}
+              {b.region_id && regionById.get(b.region_id) && (
+                <>（<a class="text-vine-dark underline-offset-4 hover:underline" href={href(`atlas/${b.region_id}/`)}>{regionById.get(b.region_id)?.name.zh}</a>）</>
+              )}
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
   </section>
 
-  <section class="mt-8 grid gap-4 md:grid-cols-2">
-    <article class="rounded-lg border border-sun bg-white/70 p-6 text-sm">
-      <h2 class="font-display text-lg font-bold">酿造取向</h2>
-      <p class="mt-2 text-ink/85">{g.winemaking ?? '待核'}</p>
-      <p class="mt-3"><a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/winemaking/')}>查看酿造工艺体系 →</a></p>
-    </article>
-    <article class="rounded-lg border border-sun bg-white/70 p-6 text-sm">
-      <h2 class="font-display text-lg font-bold">关联 12 变量</h2>
-      <ul class="mt-2 space-y-1">
-        {(g.related_variables ?? []).map((vid) => {
-          const v = varById.get(vid);
-          return v ? <li><a class="text-vine-dark underline-offset-4 hover:underline" href={`${href('framework/')}#v-${vid}`}>第 {v.chapter} 章 · {v.chapter_name ?? v.zh}</a></li> : null;
-        })}
+  {/* 6. Pairing */}
+  {(g.pairing?.logic || g.pairing?.chinese?.length) && (
+    <section class="mt-10" aria-labelledby="pairing-heading">
+      <h2 id="pairing-heading" class="font-display text-2xl font-bold">6 · 餐酒搭配科学</h2>
+      <div class="mt-4 rounded-lg border border-sun bg-white/70 p-6 text-sm">
+        <p class="text-ink/85">{g.pairing?.logic}</p>
+        <div class="mt-3 grid gap-4 md:grid-cols-3">
+          <div><h3 class="font-bold text-vine-dark">中餐案例</h3><ul class="mt-1 list-disc pl-5 text-ink/85">{(g.pairing?.chinese ?? []).map((d) => <li>{d}</li>)}</ul></div>
+          <div><h3 class="font-bold text-vine-dark">西餐案例</h3><ul class="mt-1 list-disc pl-5 text-ink/85">{(g.pairing?.western ?? []).map((d) => <li>{d}</li>)}</ul></div>
+          <div><h3 class="font-bold text-vine-dark">避坑</h3><ul class="mt-1 list-disc pl-5 text-ink/85">{(g.pairing?.pitfalls ?? []).map((d) => <li>{d}</li>)}</ul></div>
+        </div>
+        <p class="mt-3 text-xs text-ink/55">原理锚点：第 10 章酸度（配餐第一变量）与第 01 章场景坐标——搭配结论随菜式与酒款状态变化，不作绝对推荐。</p>
+      </div>
+    </section>
+  )}
+
+  {/* 7. Trivia */}
+  {(g.trivia?.length ?? 0) > 0 && (
+    <section class="mt-10" aria-labelledby="trivia-heading">
+      <h2 id="trivia-heading" class="font-display text-2xl font-bold">7 · 常见误区与冷知识（MW Exam Insights）</h2>
+      <ul class="mt-3 list-disc space-y-1.5 pl-5 text-ink/85">
+        {(g.trivia ?? []).map((t) => <li>{t}</li>)}
       </ul>
-      <p class="mt-3"><a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/grapes/')}>← 返回品种库</a></p>
-    </article>
-  </section>
+    </section>
+  )}
 
-  <section class="mt-8 rounded bg-parchment p-5 text-sm text-ink/75" aria-labelledby="verify-heading">
-    <h2 id="verify-heading" class="font-bold text-ink">核验说明</h2>
-    <p class="mt-1">
-      本页为本站原创摘要（状态：待官方复核）。起源、亲本与栽培细节下一步对照 OIV 品种描述符 / VIVC 数据库逐条复核；
-      未确证处已在文中标「待核」，不作定论。
+  <section class="mt-10 rounded-lg bg-parchment p-6 text-sm" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="font-display text-lg font-bold">关联知识</h2>
+    <p class="mt-2 flex flex-wrap gap-2">
+      {(g.related_variables ?? []).map((vid) => {
+        const v = varById.get(vid);
+        return v ? <a class="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={`${href('framework/')}#v-${vid}`}>第 {v.chapter} 章 · {v.chapter_name ?? v.zh}</a> : null;
+      })}
+      <a class="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href('knowledge/winemaking/')}>酿造工艺体系</a>
+      <a class="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href('discovery/')}>品鉴实验室</a>
+      <a class="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href('knowledge/grapes/')}>← 返回品种库</a>
+    </p>
+    <p class="mt-3 text-xs text-ink/60">
+      核验状态：待官方复核。起源/亲本/栽培细节下一步对照 OIV 品种描述符与 VIVC 目录逐条升级；图片为真实摄影（维基共享授权，逐图署名），不使用生成图。
     </p>
   </section>
 </BaseLayout>

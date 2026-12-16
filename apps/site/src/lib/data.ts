@@ -298,11 +298,51 @@ export interface GrapeVariety {
   related_variables?: string[];
   wiki_title?: string;
   verification_status?: string;
+  // Deep fields merged from data/seed/grapes-deep.json
+  tier?: number;
+  climate_pref?: string;
+  phenology?: { budbreak?: string; veraison?: string; ripening?: string };
+  vigor_pruning?: string;
+  diseases?: string;
+  soil_logic?: string;
+  chemistry?: string;
+  interventions?: string[];
+  sensory?: { acidity?: number; tannin?: number; body?: number; alcohol?: number; aging?: number };
+  aroma_compounds?: {
+    primary?: { name: string; compound?: string }[];
+    secondary?: string[];
+    tertiary?: string[];
+  };
+  climate_spectrum?: { cool?: string; warm?: string };
+  pairing?: { logic?: string; chinese?: string[]; western?: string[]; pitfalls?: string[] };
+  trivia?: string[];
+  benchmarks?: { name: string; region_id?: string }[];
+  serving_temp?: string;
+}
+
+export interface GrapeImageEntry {
+  thumb_url: string;
+  page_url?: string;
+  license: string;
+  credit: string;
+  file_title?: string;
+}
+
+export type GrapeImages = Record<string, { cluster?: GrapeImageEntry; leaf?: GrapeImageEntry }>;
+
+export function getGrapeImages(): GrapeImages {
+  return readJson<GrapeImages>('data/seed/grape-images.json', {});
 }
 
 export function getGrapes(): GrapeVariety[] {
-  const data = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes.json', { varieties: [] });
-  return data.varieties ?? [];
+  const base = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes.json', { varieties: [] }).varieties ?? [];
+  const extra = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-new.json', { varieties: [] }).varieties ?? [];
+  const deep = readJson<{ deep: Record<string, Partial<GrapeVariety>> }>('data/seed/grapes-deep.json', { deep: {} }).deep ?? {};
+  const merged = new Map<string, GrapeVariety>();
+  for (const g of [...base, ...extra]) {
+    merged.set(g.id, { ...g, ...(deep[g.id] ?? {}) });
+  }
+  return [...merged.values()];
 }
 
 export interface WinemakingTechnique {
