@@ -26,9 +26,24 @@
 | R19 | 部署回归 | Docker 重建并重启容器；公网 IP 五路由抽测 | healthy；/knowledge/grapes/ 等五页公网 200 ✓ |
 | R20 | 收尾提交 | 本日志 + CHANGELOG 同步 + 提交 | 见 git log 末次提交 |
 
+## 第二批迭代（R21–R30，2026-12-16）
+
+| 轮 | 主题 | 动作 | 结果 |
+|---|---|---|---|
+| R21 | 品种全文核验 | verify_grapes.py 逐标题抓维基全文校存在性+英文名+已记载亲本词条 | 24/24 通过，报告 data/raw/grape-verification.json；徽标改「已交叉核验」 |
+| R22 | 图片二轮补采 | collect_grape_images2.py 多语检索补叶片/果串 | 补 11 槽；检出 9 处误配（PDF 文档图、书扫描件、混杂名图） |
+| R23 | 图片规则收紧 | 叶片须含 leaf/blatt 等词、禁 PDF/SVG 原文件、禁 Muscat 混杂名；回溯清误报后重采 | 最终 24/24 果串图、17/24 叶片图，全部 CC 授权并逐图标注 |
+| R24 | 结构化数据 | 品种详情页加 JSON-LD DefinedTerm | dist 产物命中 ld+json |
+| R25 | 产区↔品种互链 | Atlas 详情页新增「知识库关联品种」反查区 | 波尔多页可直达赤霞珠等档案 |
+| R26 | 实验室模板 | 一键填入实验模板（控制/改变变量句式） | 发现页产物含模板按钮 |
+| R27 | 工艺步骤锚点 | 流程步骤关键词链接下方技术卡 | 产物检出 8+ #tech-* 锚点 |
+| R28 | 无障碍 | 感官条加 role=img + aria-label | grep 命中结构倾向标签 |
+| R29 | 周报生成 | collect 新增 weekly-latest.md（近 7 天按源分组） | 文件生成（32 条窗口） |
+| R30 | VIVC/公顷探针 | VIVC 表单 CSRF+PJAX 网格无服务端结果行（多次尝试 400/空结果）；OIV 专刊直链返回统一页面壳 | 如实记阻断：一手复核与公顷数需人工浏览器/授权下载，不编造 |
+
 ## 遗留（不掩盖）
 
-- 叶片图仍缺 9 个品种（搜索无可靠授权图）——详情页只显示已有槽位，不凑数。
+- 叶片图仍缺 7 个品种（chenin-blanc/gewurztraminer/albarino/assyrtiko/nerello-mascalese/mencia/pinot-gris）——详情页只显示已有槽位，不凑数；pinot-gris 曾误配泛葡萄叶图已剔除。
 - 品种文字档案为二级来源交叉核验（维基），OIV/VIVC 一手复核未完成，页内已标「待官方复核（升级路径）」。
 - 28 个小产区档案仍待官方源补核（见 data/raw/profile-verification.json 的 pending 名单）。
 - 种植公顷数未入库：需 OIV/Kym Anderson 授权数据逐项接入，地图目前只做产区分布不做面积热力（避免编数）。
