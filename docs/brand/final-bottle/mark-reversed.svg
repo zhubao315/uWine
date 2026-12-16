@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="uWine bottle mark reversed for dark backgrounds">
+  <title>uWine mark — reversed bottle (for dark backgrounds)</title>
+  <defs>
+    <clipPath id="bottle-rev-clip">
+      <path d="M27.5 3 h9 v4.5 h-1.8 v18 c4.2 1.2 7.9 3.4 10.3 6.7 1.8 2.4 2.5 5.3 2.5 8.8 V50 a7 7 0 0 1 -7 7 H23.5 a7 7 0 0 1 -7 -7 V41 c0 -3.5 0.7 -6.4 2.5 -8.8 2.4 -3.3 6.1 -5.5 10.3 -6.7 V8 h-1.8 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M27.5 3 h9 v4.5 h-1.8 v18 c4.2 1.2 7.9 3.4 10.3 6.7 1.8 2.4 2.5 5.3 2.5 8.8 V50 a7 7 0 0 1 -7 7 H23.5 a7 7 0 0 1 -7 -7 V41 c0 -3.5 0.7 -6.4 2.5 -8.8 2.4 -3.3 6.1 -5.5 10.3 -6.7 V8 h-1.8 Z" fill="#FFF8EC"/>
+  <g clip-path="url(#bottle-rev-clip)">
+    <rect x="26" y="2" width="12" height="13" fill="#F2B544"/>
+    <rect x="21" y="44.4" width="22" height="2.4" rx="1.2" fill="#263A34"/>
+    <rect x="24.5" y="50" width="15" height="2.4" rx="1.2" fill="#263A34" opacity="0.85"/>
+  </g>
+  <path d="M25.5 44.4 A6.5 6.5 0 0 1 38.5 44.4 Z" fill="#F2B544"/>
+</svg>

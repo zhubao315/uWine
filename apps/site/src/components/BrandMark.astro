@@ -1,6 +1,6 @@
 ---
-// Inline u + Sunrise mark (direction A, docs/brand/final). Geometry grid 64:
-// horizon y=36 x8-56, sun semicircle r11 at (32,36), u arms x=15/49 stroke 7.
+// Inline bottle mark (V1c final, docs/brand/final-bottle): Bordeaux bottle in
+// vine green with gold foil capsule, sun over vineyard rows. Grid 64.
 interface Props {
   size?: number;
   tone?: 'color' | 'reversed' | 'mono';
@@ -9,27 +9,26 @@ interface Props {
 
 const { size = 32, tone = 'color', class: klass = '' } = Astro.props;
 
-const uStroke = tone === 'color' ? '#4F8066' : '#263A34';
-const horizonStroke = tone === 'reversed' ? '#FFF8EC' : '#263A34';
-const sunFill = tone === 'mono' ? '#263A34' : '#F2B544';
+const bottleFill = tone === 'color' ? '#4F8066' : tone === 'reversed' ? '#FFF8EC' : '#263A34';
+const rowFill = tone === 'color' ? '#FFF8EC' : tone === 'reversed' ? '#263A34' : '#FFF8EC';
+const sunFill = tone === 'mono' ? '#FFF8EC' : '#F2B544';
+const foilFill = tone === 'mono' ? '#263A34' : '#F2B544';
+const clipId = `bottle-clip-${Math.random().toString(36).slice(2, 8)}`;
+const bottlePath =
+  'M27.5 3 h9 v4.5 h-1.8 v18 c4.2 1.2 7.9 3.4 10.3 6.7 1.8 2.4 2.5 5.3 2.5 8.8 V50 a7 7 0 0 1 -7 7 H23.5 a7 7 0 0 1 -7 -7 V41 c0 -3.5 0.7 -6.4 2.5 -8.8 2.4 -3.3 6.1 -5.5 10.3 -6.7 V8 h-1.8 Z';
 ---
 
-<svg
-  width={size}
-  height={size}
-  viewBox="0 0 64 64"
-  class={klass}
-  role="img"
-  aria-label="uWine"
-  focusable="false"
->
-  <line x1="8" y1="36" x2="56" y2="36" stroke={horizonStroke} stroke-width="4" stroke-linecap="round" />
-  <path d="M21 36 A11 11 0 0 1 43 36 Z" fill={sunFill} />
-  <path
-    d="M15 16 V39 a17 17 0 0 0 34 0 V16"
-    fill="none"
-    stroke={uStroke}
-    stroke-width="7"
-    stroke-linecap="round"
-  />
+<svg width={size} height={size} viewBox="0 0 64 64" class={klass} role="img" aria-label="uWine" focusable="false">
+  <defs>
+    <clipPath id={clipId}><path d={bottlePath} /></clipPath>
+  </defs>
+  <path d={bottlePath} fill={bottleFill} />
+  <rect x="26" y="2" width="12" height="13" fill={foilFill} clip-path={`url(#${clipId})`} />
+  {tone !== 'mono' && (
+    <>
+      <rect x="21" y="44.4" width="22" height="2.4" rx="1.2" fill={rowFill} />
+      <rect x="24.5" y="50" width="15" height="2.4" rx="1.2" fill={rowFill} opacity="0.85" />
+    </>
+  )}
+  <path d="M25.5 44.4 A6.5 6.5 0 0 1 38.5 44.4 Z" fill={sunFill} />
 </svg>

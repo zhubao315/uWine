@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="uWine bottle mark small-size simplified">
+  <title>uWine mark — small-size simplified (silhouette + foil only)</title>
+  <desc>For sizes below 32px: sun and rows dropped, bottle silhouette and gold foil retained.</desc>
+  <defs>
+    <clipPath id="bottle-sm-clip">
+      <path d="M27.5 3 h9 v4.5 h-1.8 v18 c4.2 1.2 7.9 3.4 10.3 6.7 1.8 2.4 2.5 5.3 2.5 8.8 V50 a7 7 0 0 1 -7 7 H23.5 a7 7 0 0 1 -7 -7 V41 c0 -3.5 0.7 -6.4 2.5 -8.8 2.4 -3.3 6.1 -5.5 10.3 -6.7 V8 h-1.8 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M27.5 3 h9 v4.5 h-1.8 v18 c4.2 1.2 7.9 3.4 10.3 6.7 1.8 2.4 2.5 5.3 2.5 8.8 V50 a7 7 0 0 1 -7 7 H23.5 a7 7 0 0 1 -7 -7 V41 c0 -3.5 0.7 -6.4 2.5 -8.8 2.4 -3.3 6.1 -5.5 10.3 -6.7 V8 h-1.8 Z" fill="#4F8066"/>
+  <rect x="26" y="2" width="12" height="13" fill="#F2B544" clip-path="url(#bottle-sm-clip)"/>
+</svg>
