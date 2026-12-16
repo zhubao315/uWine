@@ -108,118 +108,29 @@ const grouped = countries
     <p class="mt-1 text-xs text-ink/60">金色点为酒庄样板层（放大至产区级别可见，县级近似位置，待逐条核验）。</p>
   </section>
 
-  <section class="mt-10" aria-labelledby="regions-heading">
-    <h2 id="regions-heading" class="font-display text-xl font-bold">产区档案（按国家分组）</h2>
-    {grouped.map((g) => (
-      <div class="mt-8" id={`country-${g.country.id}`}>
-        <h3 class="font-display text-lg font-bold text-vine-dark">
-          {g.country.name.zh} <span class="text-sm font-sans font-normal text-ink/60">{g.country.name.en} · {g.items.length} 个产区</span>
-        </h3>
-        <div class="mt-4 grid gap-4 lg:grid-cols-2">
-          {g.items.map((r) => {
-            const a = r.attributes ?? {};
-            const t = a.terroir;
-            return (
-              <article class="rounded-lg border border-sun/70 bg-white/70 p-5" id={r.id}>
-                {images[r.id] && (
-                  <img src={images[r.id].thumb_url} alt={`${r.name.zh}示意图`} loading="lazy" class="mb-3 h-44 w-full rounded object-cover" />
-                )}
-                <div class="flex flex-wrap items-start justify-between gap-2">
-                  <h4 class="font-display text-xl font-bold text-ink">
-                    <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`atlas/${r.id}/`)}>{r.name.zh}</a> <span class="text-sm font-sans font-normal text-ink/55">{r.name.en}</span>
-                  </h4>
-                  <StatusPill status={r.verification_status} tier={r.entity_type === 'appellation' ? '法定产区' : '产区'} />
-                </div>
-                <p class="mt-1 font-mono text-xs text-ink/50">{r.id} · 上级：{parentLabel(r)} · 中心点：{a.centroid ? `${a.centroid[1].toFixed(2)}°, ${a.centroid[0].toFixed(2)}°` : '—'}（{a.centroid_source ?? '—'}）</p>
-
-                {(a.grapes?.length ?? 0) > 0 && (
-                  <p class="mt-3 text-sm">
-                    <span class="font-semibold text-ink">主要品种：</span>
-                    {(a.grapes ?? []).map((gr) => (
-                      <span class="mr-1 inline-block rounded bg-vine/10 px-2 py-0.5 text-xs font-semibold text-ink">{gr.zh}</span>
-                    ))}
-                  </p>
-                )}
-                {(a.styles?.length ?? 0) > 0 && (
-                  <p class="mt-2 text-sm text-ink/80"><span class="font-semibold text-ink">风格要点：</span>{(a.styles ?? []).join('；')}</p>
-                )}
-
-                {t && (
-                  <dl class="mt-3 grid gap-2 text-sm sm:grid-cols-2">
-                    {(['climate', 'soil', 'terrain', 'human'] as const).map((k) => t[k] && (
-                      <div class="rounded bg-ivory p-2.5">
-                        <dt class="font-semibold text-vine-dark">{{ climate: '气候', soil: '土壤', terrain: '地形', human: '人文' }[k]}</dt>
-                        <dd class="mt-0.5 text-ink/80">{t[k]}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                )}
-
-                {a.classification && (
-                  <p class="mt-3 text-sm text-ink/80">
-                    <span class="font-semibold text-ink">分级与口径：</span>
-                    {a.classification.summary}
-                    {a.classification.qualifier && <span class="text-ink/60">（{a.classification.qualifier}）</span>}
-                  </p>
-                )}
-                {r.notes && <p class="mt-2 text-xs text-ink/60">{r.notes}</p>}
-                <p class="mt-2 font-mono text-[11px] text-ink/45">来源：{r.source_ids.join(', ')}</p>
-              </article>
-            );
-          })}
-        </div>
-      </div>
-    ))}
-  </section>
-
-  {(() => {
-    const countryIds = new Set(countries.map((c) => c.id));
-    const nestedItems = regions.filter((r) => !r.parent_ids.some((p) => countryIds.has(p)));
-    return nestedItems.length > 0 && (
-      <section class="mt-10" aria-labelledby="nested-heading">
-        <h2 id="nested-heading" class="font-display text-xl font-bold">子产区与法定产区</h2>
-        <div class="mt-4 grid gap-4 sm:grid-cols-2">
-          {nestedItems.map((r) => (
-            <article class="rounded-lg border border-sun/70 bg-white/70 p-4" id={r.id}>
-              {images[r.id] && (
-                <img src={images[r.id].thumb_url} alt={`${r.name.zh}示意图`} loading="lazy" class="mb-3 h-32 w-full rounded object-cover" />
-              )}
-              <div class="flex flex-wrap items-start justify-between gap-2">
-                <h3 class="font-display text-lg font-bold text-ink"><a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`atlas/${r.id}/`)}>{r.name.zh}</a> <span class="text-sm font-sans font-normal text-ink/55">{r.name.en}</span></h3>
-                <StatusPill status={r.verification_status} tier={r.entity_type} />
-              </div>
-              <p class="mt-1 font-mono text-xs text-ink/50">{r.id} · 上级：{parentLabel(r)}</p>
-              {(r.attributes?.grapes?.length ?? 0) > 0 && (
-                <p class="mt-2 text-sm"><span class="font-semibold text-ink">主要品种：</span>{(r.attributes?.grapes ?? []).map((g) => <span class="mr-1 inline-block rounded bg-vine/10 px-2 py-0.5 text-xs font-semibold text-ink">{g.zh}</span>)}</p>
-              )}
-              {r.attributes?.terroir?.climate && <p class="mt-2 text-sm text-ink/80">{r.attributes.terroir.climate}</p>}
-              {r.notes && <p class="mt-2 text-xs text-ink/60">{r.notes}</p>}
-            </article>
-          ))}
-        </div>
-      </section>
-    );
-  })()}
-
-  <section class="mt-12" aria-labelledby="wineries-heading">
-    <h2 id="wineries-heading" class="font-display text-xl font-bold">酒庄样板（宁夏 · 新疆）</h2>
-    <p class="mt-1 text-sm text-ink/70">
-      酒庄层为样板骨架：位置为县级近似中心，品种为产区常见种植，创立年份、地块与评分等具体档案待酒庄官方资料逐条核验后填充，不虚构。
+  <section class="mt-10" aria-labelledby="countries-heading">
+    <h2 id="countries-heading" class="font-display text-xl font-bold">按国家浏览产区</h2>
+    <p class="mt-2 text-sm text-ink/70">
+      点击国家卡片查看该国所有产区档案。地图支持分级展开：世界视角→大产区→子产区→酒庄。
     </p>
     <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {wineries.map((w) => (
-        <article class="rounded-lg border border-sun/70 bg-white/70 p-4" id={w.id}>
-          <div class="flex flex-wrap items-start justify-between gap-2">
-            <h3 class="font-display text-lg font-bold text-ink"><a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`atlas/${w.id}/`)}>{w.name.zh}</a></h3>
-            <StatusPill status={w.verification_status} tier="酒庄" />
-          </div>
-          <p class="text-sm text-ink/55">{w.name.en}</p>
-          <p class="mt-1 font-mono text-xs text-ink/50">{w.id} · 上级：{parentLabel(w)}</p>
-          {(w.attributes?.grapes?.length ?? 0) > 0 && (
-            <p class="mt-2 text-sm"><span class="font-semibold text-ink">产区常见品种：</span>{(w.attributes?.grapes ?? []).map((g) => <span class="mr-1 inline-block rounded bg-sun/30 px-2 py-0.5 text-xs font-semibold text-ink">{g.zh}</span>)}</p>
+      {grouped.map((g) => (
+        <a 
+          href={href(`atlas/country/${g.country.id}/`)} 
+          class="rounded-lg border border-sun/70 bg-white/70 p-5 transition hover:border-vine-dark hover:shadow-md"
+          id={`country-${g.country.id}`}
+        >
+          <h3 class="font-display text-lg font-bold text-vine-dark">
+            {g.country.name.zh}
+          </h3>
+          <p class="mt-1 text-sm text-ink/60">{g.country.name.en}</p>
+          <p class="mt-2 text-sm font-semibold text-ink">
+            {g.items.length} 个产区/法定产区
+          </p>
+          {g.country.attributes?.terroir?.climate && (
+            <p class="mt-2 text-xs text-ink/70 line-clamp-2">{g.country.attributes.terroir.climate}</p>
           )}
-          {w.notes && <p class="mt-2 text-xs text-ink/60">{w.notes}</p>}
-        </article>
+        </a>
       ))}
     </div>
   </section>
