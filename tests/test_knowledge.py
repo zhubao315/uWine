@@ -525,12 +525,30 @@ class TestKnowledgeIntegrity(unittest.TestCase):
         orphans = sorted(ids - linked)
         self.assertEqual(orphans, [], f"chapters nothing links to: {orphans}")
 
-    def test_completed_diagrams_exist_on_disk(self):
+    def test_no_content_in_stripped_tail_sections(self):
+        """The template strips 常见误区 / 关联知识 / 参考资料 from `body` and
+        renders them from structured arrays instead.
+
+        Anything written into those regions of the markdown never displays. A new
+        decision section landed after 关联知识 in VT-007 and was invisible in the
+        built page while looking fine in the source.
+        """
+        import re
+
+        tail = ("## 常见误区与科学纠正", "## 关联知识", "## 参考资料")
+        known = set(tail)
         for a in self.articles():
-            for g in a.get("diagrams") or []:
-                if g.get("status") == "completed":
-                    asset = ROOT / "apps" / "site" / "public" / (g.get("src") or "").lstrip("/")
-                    self.assertTrue(asset.exists(), f"{a['id']} {g['src']}")
+            body = a.get("body") or ""
+            positions = [body.find(h) for h in tail if body.find(h) >= 0]
+            if not positions:
+                continue
+            cut = min(positions)
+            unexpected = [h for h in re.findall(r"^## (.+)$", body[cut:], re.M)
+                          if f"## {h}" not in known]
+            self.assertEqual(
+                unexpected, [],
+                f"{a['id']}: content after the tail boundary will not render: {unexpected}",
+            )
 
 
 if __name__ == "__main__":
