@@ -24,7 +24,7 @@ const href = (p: string) => `${base}${p}`;
   <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: 'Wine Radar 情报' }]} />
   <h1 class="mt-4 font-display text-3xl font-bold text-ink">Wine Radar <span class="text-lg font-sans font-normal text-ink/78">全球行业情报 · 每日采集</span></h1>
   <p class="mt-3 max-w-3xl text-ink/80">
-    上半部分为每日自动采集的行业动态（订阅源标题与摘要线索，逐条保留来源、发布时间与待核验状态，请打开原文核验）；
+    上半部分为每日自动采集的行业动态（订阅源标题与摘要线索，逐条保留来源、发布时间与关联实体）；
     下半部分为证据分级信号系统：每条信号保留来源、证据、置信度并生成爱好者、商家、酒庄三个视角。
     奖项不等于需求，评分不等于价格；信号给出证据与适用范围，不替任何人做交易决定。
   </p>
@@ -47,7 +47,7 @@ const href = (p: string) => `${base}${p}`;
     })()}
     {dayGroups.map(([day, dayItems]) => (
       <section class="mt-6" aria-label={`${day} 的采集条目`}>
-        <h3 class="font-display text-lg font-bold text-vine-dark">{day}<span class="ml-2 font-sans text-sm font-normal text-ink/75">{dayItems.length} 条 · 待核验线索（点标题看中文简述与原文出处）</span></h3>
+        <h3 class="font-display text-lg font-bold text-vine-dark">{day}<span class="ml-2 font-sans text-sm font-normal text-ink/75">{dayItems.length} 条 · 采集线索（点标题看中文简述与原文出处）</span></h3>
         <ol class="relative ml-1 mt-3 space-y-3 border-l-2 border-sun/80 pl-5">
           {dayItems.map((it) => (
             <li class="relative">

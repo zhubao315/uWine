@@ -24,7 +24,7 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
 
 <BaseLayout
   title={`${displayTitle} · Wine Radar`}
-  description={item.summary_zh ? item.summary_zh.slice(0, 150) : `${item.publisher} 发布的葡萄酒行业动态（待核验线索）。`}
+  description={item.summary_zh ? item.summary_zh.slice(0, 150) : `${item.publisher} 发布的葡萄酒行业动态（采集线索）。`}
 >
   <Breadcrumbs items={[
     { label: 'Wine Radar', href: href('radar/') },
@@ -67,11 +67,11 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
         <div><dt class="inline font-semibold text-ink">发布方：</dt><dd class="inline">{item.publisher}</dd></div>
         <div><dt class="inline font-semibold text-ink">发布时间：</dt><dd class="inline">{item.published_at ?? '（源未提供）'}</dd></div>
         <div><dt class="inline font-semibold text-ink">采集时间：</dt><dd class="inline">{item.captured_at ?? '—'}</dd></div>
-        <div><dt class="inline font-semibold text-ink">事件发生时间：</dt><dd class="inline text-ink/78">待核验（源数据未提供独立事件时间字段；引用前请以原文表述为准）</dd></div>
+        <div><dt class="inline font-semibold text-ink">事件发生时间：</dt><dd class="inline text-ink/78">源数据未提供独立事件时间字段，请以原文表述为准</dd></div>
         <div><dt class="inline font-semibold text-ink">条目语言：</dt><dd class="inline">{item.language ?? '—'}</dd></div>
         <div class="sm:col-span-2">
-          <dt class="inline font-semibold text-ink">核验状态：</dt>
-          <dd class="inline">待核验（S1 信息动态线索）——请打开原文核实后再引用为事实。</dd>
+          <dt class="inline font-semibold text-ink">条目状态：</dt>
+          <dd class="inline">S1 信息动态线索——引用为事实前请打开原文核实。</dd>
         </div>
       </dl>
       <p class="mt-4">

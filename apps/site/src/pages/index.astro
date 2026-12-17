@@ -107,7 +107,7 @@ const href = (p: string) => `${base}${p}`;
     <SectionHeading id="radar-heading" title="Wine Radar · 每日精选">
       <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('radar/')}>全部每日情报与信号系统 →</a>
     </SectionHeading>
-    <p class="mt-2 text-sm text-ink/72">每日更新，均为待核验线索。</p>
+    <p class="mt-2 text-sm text-ink/72">每日更新，均为采集线索。</p>
     <div class="mt-5 grid gap-4 md:grid-cols-3">
       {(Object.keys(perspectiveMeta) as IntelPerspective[]).map((persp) => (
         <div class="rounded-lg border border-sun bg-white/70 p-5">

@@ -13,7 +13,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 const href = (p: string) => `${base}${p}`;
 ---
 
-<BaseLayout title={`${date} 每日情报归档`} description={`${date} 的 Wine Radar 采集条目：中文标题、简述与原文链接，全部为待核验线索。`}>
+<BaseLayout title={`${date} 每日情报归档`} description={`${date} 的 Wine Radar 采集条目：中文标题、简述与原文链接，全部为采集线索。`}>
   <Breadcrumbs items={[
     { label: 'Wine Radar', href: href('radar/') },
     { label: '历史归档', href: href('radar/history/') },
@@ -21,7 +21,7 @@ const href = (p: string) => `${base}${p}`;
   ]} />
 
   <h1 class="mt-4 font-display text-3xl font-bold text-ink">{date} <span class="text-lg font-sans font-normal text-ink/78">每日情报 · {items.length} 条</span></h1>
-  <p class="mt-2 text-sm text-ink/80">点击标题进入详情页（中文简述 + 出处 + 关联产区）。条目为待核验采集线索，请以原文为准。</p>
+  <p class="mt-2 text-sm text-ink/80">点击标题进入详情页（中文简述 + 出处 + 关联产区）。条目为采集线索，请以原文为准。</p>
 
   <div class="mt-6 grid gap-3">
     {items.map((it) => (
