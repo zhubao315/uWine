@@ -143,4 +143,40 @@ const href = (p: string) => `${base}${p}`;
       进入框架页
     </a>
   </section>
+
+  <section class="mt-14" aria-labelledby="sommelier-heading">
+    <SectionHeading id="sommelier-heading" title="AI 侍酒师 · 懂酒，更懂生活" meta="Know Wine. Understand Life.">
+      <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('sommelier/')}>进入诗酒师 →</a>
+    </SectionHeading>
+    <p class="mt-2 max-w-2xl text-sm text-ink/75">
+      专业是底座，推荐是核心，诗意是差异化体验。餐酒搭配、侍酒服务、品鉴框架——
+      全部基于可核验的知识数据，不编造酒款与评分。
+    </p>
+    <div class="mt-4 grid gap-3 sm:grid-cols-3">
+      {[
+        ['餐酒搭配', '酸度-脂肪、单宁-蛋白、甜度-辣度的机理解释', 'sommelier/'],
+        ['侍酒服务', '温度区间、杯型、醒酒理由与适饮窗口', 'sommelier/'],
+        ['诗酒意趣', '基于真实酒款属性的风格化表达（非品鉴结论）', 'sommelier/'],
+      ].map(([t, d, u]) => (
+        <a href={href(u)} class="rounded-lg border border-sun bg-white/70 p-4 hover:border-vine-dark">
+          <p class="font-display font-bold text-ink">{t}</p>
+          <p class="mt-1 text-sm text-ink/75">{d}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="mt-14" aria-labelledby="network-heading">
+    <SectionHeading id="network-heading" title="连接产区与产业" />
+    <div class="mt-4 grid gap-3 sm:grid-cols-2">
+      <a href={href('business/')} class="card card-hover block">
+        <p class="font-display text-lg font-bold text-ink">产业合作</p>
+        <p class="mt-1 text-sm text-ink/75">酒庄档案、商务联络与平台合作入口。</p>
+      </a>
+      <a href={href('about/')} class="card card-hover block">
+        <p class="font-display text-lg font-bold text-ink">关于 uWine</p>
+        <p class="mt-1 text-sm text-ink/75">方法论、数据来源与团队愿景。</p>
+      </a>
+    </div>
+  </section>
 </BaseLayout>
