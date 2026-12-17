@@ -47,11 +47,17 @@ def extract_event_time(text: str, published_date: datetime) -> Tuple[Optional[da
     
     # Pattern 1: Explicit dates with month names
     # "November 20", "20th of November", "on Nov 20"
+    #
+    # The day capture must NOT be followed by another digit: without the
+    # lookahead, "December 2026" matches as month=December day=20 (taking the
+    # first two digits of the year), fabricating a date that appears nowhere
+    # in the text. Caught on real CI-collected data, not in unit tests.
     explicit_patterns = [
-        # Month Day format: "November 20", "Nov 20th"
-        (r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:st|nd|rd|th)?', 'month_day'),
-        # Day Month format: "20th of November", "20 November"
-        (r'(\d{1,2})(?:st|nd|rd|th)?\s+(?:of\s+)?(January|February|March|April|May|June|July|August|September|October|November|December)', 'day_month'),
+        # Month Day format: "November 20", "Nov 20th" — but not "December 2026"
+        (r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:st|nd|rd|th)?(?!\d)', 'month_day'),
+        # Day Month format: "20th of November", "20 November" — day must be a
+        # complete number, not a year prefix ("2026 November" is not a date).
+        (r'(\d{1,2})(?:st|nd|rd|th)?\s+(?:of\s+)?(January|February|March|April|May|June|July|August|September|October|November|December)(?!\d)', 'day_month'),
     ]
     
     for pattern, format_type in explicit_patterns:

@@ -9,6 +9,28 @@ from pipelines.event_time import extract_event_time
 class TestEventTimeExtraction(unittest.TestCase):
     """Validate event time extraction from article text."""
     
+    def test_year_after_month_is_not_a_day(self):
+        """Regression from real CI data: 'December 2026 issue' matched the
+        month-day pattern as December **20** (first two digits of the year),
+        fabricating event_at 2026-12-20 with high confidence. A year is not
+        a day; the lookahead (?!\d) prevents it."""
+        text = "Take a sneak peek inside Decanter magazine's December 2026 issue"
+        published = datetime(2026, 12, 17)
+
+        event_dt, confidence = extract_event_time(text, published)
+
+        self.assertIsNone(event_dt, "'December 2026' must not yield a date")
+
+    def test_explicit_date_still_extracts(self):
+        """The fix must not break genuine dates."""
+        text = "Harvest started on November 20th in Bordeaux"
+        published = datetime(2026, 12, 15)
+
+        event_dt, confidence = extract_event_time(text, published)
+
+        self.assertEqual(confidence, 'high')
+        self.assertEqual((event_dt.month, event_dt.day), (11, 20))
+
     def test_explicit_date_high_confidence(self):
         """Explicit dates should return high confidence."""
         text = "Harvest started on November 20th in Bordeaux"
