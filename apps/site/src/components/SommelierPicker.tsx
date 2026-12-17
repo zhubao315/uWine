@@ -310,18 +310,32 @@ export default function SommelierPicker({ candidates }: Props) {
         </label>
       </div>
 
-      <button
-        type="button"
-        onClick={() => setSubmitted(true)}
-        className="mt-4 rounded bg-vine-dark px-5 py-2 font-semibold text-white transition hover:opacity-90"
-      >
-        获取推荐
-      </button>
+      <div className="mt-4 flex flex-wrap gap-2">
+        <button
+          type="button"
+          onClick={() => setSubmitted(true)}
+          className="rounded bg-vine-dark px-5 py-2 font-semibold text-white transition hover:opacity-90"
+        >
+          获取推荐
+        </button>
+        {submitted && (
+          <button
+            type="button"
+            onClick={() => {
+              setPrefs({ color: '', body: '', tannin: '', acidity: '', food: '' });
+              setSubmitted(false);
+            }}
+            className="rounded border border-vine-dark/40 bg-white px-5 py-2 font-semibold text-vine-dark transition hover:bg-vine-dark hover:text-white"
+          >
+            重置
+          </button>
+        )}
+      </div>
 
       {submitted && (
         <div className="mt-6">
           {recommendations.length === 0 ? (
-            <p className="text-ink/78">没有匹配的候选，请放宽条件。</p>
+            <p className="text-ink/78">没有匹配的候选，请放宽条件（例如取消颜色或酒体限制）。</p>
           ) : (
             <ul className="grid gap-3">
               {recommendations.map((rec, i) => {
