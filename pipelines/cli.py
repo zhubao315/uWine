@@ -217,13 +217,38 @@ def cmd_run(args) -> int:
 
 def cmd_collect(args) -> int:
     from pipelines.intelligence import collect
+    from pipelines.intelligence_grading import grade_all_items, generate_daily_digest
 
     reg = _load_registry()
     result = collect(reg["by_id"], dry_run=args.dry_run, today=args.date)
+    
+    # Grade items if not dry-run and we have items
+    graded_count = 0
+    digest_path = None
+    if not args.dry_run and result.get("items"):
+        graded_items = grade_all_items(result["items"])
+        
+        # Write graded version
+        graded_path = ROOT / "data" / "intelligence" / "graded-latest.json"
+        graded_path.write_text(
+            json.dumps(graded_items, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8"
+        )
+        graded_count = len(graded_items)
+        
+        # Generate daily digest
+        digest = generate_daily_digest(graded_items, top_n=10)
+        digest_path = ROOT / "data" / "intelligence" / "daily-digest.json"
+        digest_path.write_text(
+            json.dumps(digest, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8"
+        )
+
     print(json.dumps(
         {
             "date": result["date"],
             "new_items": result["new_items"],
+            "graded_items": graded_count,
             "dry_run": result["dry_run"],
             "sources": [
                 {"source_id": s["source_id"], "ok": s["ok"], "fetched": s["fetched"], "kept": s["kept"], "error": s["error"]}
@@ -236,6 +261,9 @@ def cmd_collect(args) -> int:
     if args.dry_run:
         for item in result["items"][:10]:
             print(f"- [{item['source_id']}] {item['title']} ({item['published_at']})")
+    elif graded_count > 0:
+        print(f"\n✅ Graded {graded_count} items → {graded_path.relative_to(ROOT)}")
+        print(f"📊 Daily digest → {digest_path.relative_to(ROOT)}")
     return 0
 
 

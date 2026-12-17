@@ -37,21 +37,31 @@ jobs:
         run: |
           python -m pipelines.cli validate
           python -m unittest discover -s tests -v
-      - name: Open review PR if candidates changed
+      - name: Commit and push collected intelligence
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- data/intelligence docs/radar data/candidates; then
-            echo "No candidate changes."
+          if git diff --quiet -- data/intelligence docs/radar; then
+            echo "No changes to commit."
             exit 0
           fi
+          
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          branch="radar/daily-$(date +%Y%m%d)"
-          git checkout -b "$branch"
-          git add data/intelligence docs/radar data/candidates
-          git commit -m "data(radar): daily intelligence candidates for review"
-          git push origin "$branch"
-          gh pr create --title "Daily Radar candidates for review" \
-            --body "Automated daily collection only (status=pending leads from configured RSS sources). Verify at original publishers before merging/promoting any item to a signal." \
-            --base main --head "$branch"
+          
+          # Commit directly to main (simpler than PR workflow)
+          git add data/intelligence docs/radar
+          git commit -m "data(radar): daily intelligence collection for $(date +%Y-%m-%d)"
+          
+          # Push with retry logic
+          for i in 1 2 3; do
+            if git push origin main; then
+              echo "✅ Pushed successfully"
+              exit 0
+            fi
+            echo "Push attempt $i failed, retrying in 5s..."
+            sleep 5
+          done
+          
+          echo "❌ Failed to push after 3 attempts"
+          exit 1

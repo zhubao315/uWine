@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-17",
+  "recommended": [
+    {
+      "item_id": "intel-6e357702d488a386",
+      "title": "Decanter magazine December 2026 issue: See what's inside",
+      "title_zh": "《醇鉴》杂志 2026 年 12 月刊：查看本期内容",
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 54,
+      "url": "https://www.decanter.com/wine/decanter-magazine-december-2026-issue-see-whats-inside/"
+    },
+    {
+      "item_id": "intel-2f510a38334c3bc6",
+      "title": "Tasting Challenge: The Most Famous Gamay – Beaujolais",
+      "title_zh": "品鉴挑战：最著名的佳美葡萄酒——博若莱",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 49,
+      "url": "https://winefolly.com/tips/tasting-challenge-beaujolais/"
+    },
+    {
+      "item_id": "intel-23aafc44fc898000",
+      "title": "Tasting Challenge: A Wallet-Friendly Spanish Cava",
+      "title_zh": "品鉴挑战：一款经济实惠的西班牙卡瓦酒",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 49,
+      "url": "https://winefolly.com/tips/tasting-challenge-a-wallet-friendly-spanish-cava/"
+    },
+    {
+      "item_id": "intel-d0a252ab8d301604",
+      "title": "Napa Valley – Quench The Wildfires With Wine",
+      "title_zh": "纳帕谷——用葡萄酒扑灭山火",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 46,
+      "url": "https://winefolly.com/tips/napa-valley-wildfires-2020/"
+    },
+    {
+      "item_id": "intel-5a01c6ba06449c87",
+      "title": "Wine Advent Calendar of France (in 12 Bottles)",
+      "title_zh": "法国葡萄酒圣诞倒数日历（12 瓶装）",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 45,
+      "url": "https://winefolly.com/wine-club/french-wine-advent-calendar/"
+    },
+    {
+      "item_id": "intel-c42755bef8e66aef",
+      "title": "Tasting Challenge: Chianti – A Glass of Italy",
+      "title_zh": "品鉴挑战：基安蒂——一杯意大利",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 45,
+      "url": "https://winefolly.com/tips/tasting-challenge-chianti/"
+    },
+    {
+      "item_id": "intel-9913e0d82ffc8c05",
+      "title": "8 Dark Horse Red Wines from Southern Italy",
+      "title_zh": "来自意大利南部的 8 款黑马红葡萄酒",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 45,
+      "url": "https://winefolly.com/deep-dive/8-dark-horse-red-wines-from-southern-italy/"
+    },
+    {
+      "item_id": "intel-ab26b688f75d7b17",
+      "title": "A very Aussie Christmas: Five winemakers share their Christmas Day wine pairings",
+      "title_zh": "浓浓澳式风情的圣诞节：五位酿酒师分享他们的圣诞节葡萄酒搭配",
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 42,
+      "url": "https://www.decanter.com/wine/australia/a-very-aussie-christmas-five-winemakers-share-their-wine-and-christmas-day-pairings/"
+    },
+    {
+      "item_id": "intel-fbea81392a585a63",
+      "title": "Expand Your Palate With The Wine Tasting Challenge",
+      "title_zh": "通过葡萄酒品鉴挑战拓宽您的味蕾",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 42,
+      "url": "https://winefolly.com/tips/expand-your-palate-with-the-wine-tasting-challenge/"
+    },
+    {
+      "item_id": "intel-746c2095f9c6f798",
+      "title": "2020 Wine Buying Guide (Red, White, and Rosé)",
+      "title_zh": "2020年葡萄酒选购指南（红葡萄酒、白葡萄酒和桃红葡萄酒）",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 42,
+      "url": "https://winefolly.com/tips/2020-wine-buying-guide-red-white-and-rose/"
+    }
+  ],
+  "stats": {
+    "total_items": 14,
+    "grade_distribution": {
+      "D": 14
+    },
+    "unique_entities": 8,
+    "top_sources": [
+      "Wine Folly",
+      "Decanter"
+    ]
+  }
+}
