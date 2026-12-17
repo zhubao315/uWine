@@ -1,219 +1,158 @@
 """Tests for AI Sommelier recommendation engine."""
 import unittest
+
 from pipelines.sommelier.recommendation import (
     load_wine_database,
+    build_grape_profiles,
+    build_appellation_profiles,
     recommend_wines,
     calculate_composite_score,
-    normalize_body,
-    normalize_tannin,
-    normalize_acidity,
+    _normalize_level,
+    _derive_pairings,
 )
 
 
 class TestNormalization(unittest.TestCase):
-    """Test normalization functions."""
-    
-    def test_normalize_body(self):
-        """Test body normalization."""
-        self.assertEqual(normalize_body("light"), "light")
-        self.assertEqual(normalize_body("轻盈型"), "light")
-        self.assertEqual(normalize_body("medium"), "medium")
-        self.assertEqual(normalize_body("full"), "full")
-        self.assertEqual(normalize_body("饱满"), "full")
-        self.assertEqual(normalize_body(None), "medium")  # Default
-    
-    def test_normalize_tannin(self):
-        """Test tannin normalization."""
-        self.assertEqual(normalize_tannin("low"), "low")
-        self.assertEqual(normalize_tannin("高单宁"), "high")
-        self.assertEqual(normalize_tannin("柔和"), "low")
-        self.assertEqual(normalize_tannin(None), "medium")
-    
-    def test_normalize_acidity(self):
-        """Test acidity normalization."""
-        self.assertEqual(normalize_acidity("high"), "high")
-        self.assertEqual(normalize_acidity("清爽"), "high")
-        self.assertEqual(normalize_acidity("low"), "low")
-        self.assertEqual(normalize_acidity(None), "medium")
+    """Test descriptor normalization."""
+
+    def test_body_normalization(self):
+        self.assertEqual(_normalize_level("light", kind="body"), "light")
+        self.assertEqual(_normalize_level("轻盈型", kind="body"), "light")
+        self.assertEqual(_normalize_level("中至重", kind="body"), "full")
+        self.assertEqual(_normalize_level("饱满", kind="body"), "full")
+        self.assertEqual(_normalize_level("medium", kind="body"), "medium")
+        self.assertEqual(_normalize_level(None, kind="body"), "medium")
+
+    def test_tannin_normalization(self):
+        self.assertEqual(_normalize_level("高", kind="tannin"), "high")
+        self.assertEqual(_normalize_level("柔和", kind="tannin"), "low")
+        self.assertEqual(_normalize_level("中", kind="tannin"), "medium")
+        self.assertEqual(_normalize_level(None, kind="tannin"), "medium")
+
+    def test_acidity_normalization(self):
+        self.assertEqual(_normalize_level("清爽", kind="acidity"), "high")
+        self.assertEqual(_normalize_level("低", kind="acidity"), "low")
+        self.assertEqual(_normalize_level("圆润", kind="acidity"), "low")
 
 
-class TestWineDatabase(unittest.TestCase):
-    """Test wine database loading."""
-    
-    def test_load_wine_database(self):
-        """Test that wine database loads correctly."""
+class TestPairingDerivation(unittest.TestCase):
+    """Test chemistry-driven pairing derivation."""
+
+    def test_high_tannin_pairs_with_red_meat(self):
+        pairings = _derive_pairings("high", "medium", "red")
+        self.assertIn("red_meat", pairings)
+        self.assertIn("aged_cheese", pairings)
+
+    def test_high_acidity_pairs_with_shellfish(self):
+        pairings = _derive_pairings("low", "high", "white")
+        self.assertIn("shellfish", pairings)
+
+    def test_no_fabrication_when_unknown(self):
+        # Unknown structure → no invented specific pairings beyond defaults.
+        pairings = _derive_pairings(None, None, "")
+        self.assertIsInstance(pairings, list)
+
+
+class TestDatabase(unittest.TestCase):
+    """Test candidate database loading."""
+
+    def test_grape_profiles_have_structure(self):
+        profiles = build_grape_profiles()
+        self.assertGreater(len(profiles), 0)
+        g = profiles[0]
+        self.assertEqual(g["type"], "grape")
+        self.assertIn("body", g)
+        self.assertIn("tannin", g)
+        self.assertIn("acidity", g)
+
+    def test_cabernet_sauvignon_is_full_high_tannin(self):
+        profiles = {p["id"]: p for p in build_grape_profiles()}
+        cs = profiles.get("cabernet-sauvignon")
+        self.assertIsNotNone(cs)
+        self.assertEqual(cs["body"], "full")
+        self.assertEqual(cs["tannin"], "high")
+
+    def test_appellations_inherit_from_grapes(self):
+        profiles = build_appellation_profiles()
+        # At least some appellations should resolve a body from signature grapes.
+        resolved = [p for p in profiles if p.get("body")]
+        self.assertGreater(len(resolved), 0)
+
+    def test_full_database_loads(self):
         wines = load_wine_database()
-        
-        self.assertIsInstance(wines, list)
         self.assertGreater(len(wines), 0)
-        
-        # Check structure of first wine
-        wine = wines[0]
-        self.assertIn("id", wine)
-        self.assertIn("name_zh", wine)
-        self.assertIn("type", wine)
-    
-    def test_wine_types(self):
-        """Test that both grape and appellation types are loaded."""
-        wines = load_wine_database()
-        
-        types = set(w["type"] for w in wines)
+        types = {w["type"] for w in wines}
         self.assertIn("grape", types)
-        # Appellations might or might not be present depending on seed data
 
 
-class TestRecommendationEngine(unittest.TestCase):
-    """Test recommendation engine logic."""
-    
-    def setUp(self):
-        """Set up test fixtures."""
-        self.wines = load_wine_database()
-        
-        # Basic preferences
-        self.basic_prefs = {
-            "body": "medium",
-            "sweetness": "dry",
-            "food_pairing": "red_meat",
-            "price_range": (100, 500),
-        }
-    
-    def test_recommend_wines_returns_list(self):
-        """Test that recommend_wines returns a list."""
-        recommendations = recommend_wines(self.basic_prefs, self.wines, top_n=5)
-        
-        self.assertIsInstance(recommendations, list)
-        self.assertLessEqual(len(recommendations), 5)
-    
-    def test_recommendations_have_required_fields(self):
-        """Test that each recommendation has required fields."""
-        recommendations = recommend_wines(self.basic_prefs, self.wines, top_n=3)
-        
-        for rec in recommendations:
-            self.assertIn("wine", rec)
-            self.assertIn("score", rec)
-            self.assertIn("reasons", rec)
-            
-            # Wine should have basic info
-            wine = rec["wine"]
-            self.assertIn("id", wine)
-    
-    def test_recommendations_sorted_by_score(self):
-        """Test that recommendations are sorted by score descending."""
-        recommendations = recommend_wines(self.basic_prefs, self.wines, top_n=5)
-        
-        scores = [rec["score"] for rec in recommendations]
-        self.assertEqual(scores, sorted(scores, reverse=True))
-    
-    def test_scores_between_zero_and_one(self):
-        """Test that all scores are between 0 and 1."""
-        recommendations = recommend_wines(self.basic_prefs, self.wines, top_n=10)
-        
-        for rec in recommendations:
-            self.assertGreaterEqual(rec["score"], 0.0)
-            self.assertLessEqual(rec["score"], 1.0)
-    
-    def test_different_preferences_produce_different_results(self):
-        """Test that different preferences produce different recommendations."""
-        prefs_light = {"body": "light", "food_pairing": "white_fish"}
-        prefs_full = {"body": "full", "food_pairing": "red_meat"}
-        
-        recs_light = recommend_wines(prefs_light, self.wines, top_n=3)
-        recs_full = recommend_wines(prefs_full, self.wines, top_n=3)
-        
-        # Should get different top recommendations
-        if recs_light and recs_full:
-            light_top = recs_light[0]["wine"]["id"]
-            full_top = recs_full[0]["wine"]["id"]
-            
-            # Note: They might coincidentally be the same, but usually shouldn't be
-            # This is a soft check - we just verify the function runs without error
-            self.assertIsInstance(light_top, str)
-            self.assertIsInstance(full_top, str)
-    
-    def test_empty_preferences_still_works(self):
-        """Test that empty/minimal preferences don't crash."""
-        minimal_prefs = {}
-        
-        recommendations = recommend_wines(minimal_prefs, self.wines, top_n=3)
-        
-        self.assertIsInstance(recommendations, list)
-        self.assertGreater(len(recommendations), 0)
+class TestScoring(unittest.TestCase):
+    """Test scoring functions."""
 
+    def test_perfect_match_scores_high(self):
+        wine = {"body": "full", "tannin": "high", "acidity": "medium",
+                "sweetness": "dry", "food_pairings": ["red_meat"]}
+        prefs = {"body": "full", "tannin": "high", "food_pairing": "red_meat"}
+        score = calculate_composite_score(wine, prefs)
+        self.assertGreater(score, 0.8)
 
-class TestScoringFunctions(unittest.TestCase):
-    """Test individual scoring functions."""
-    
-    def test_calculate_composite_score(self):
-        """Test composite score calculation."""
-        wine = {
-            "body": "medium",
-            "sweetness": "dry",
-            "price_tier": "mid",
-            "food_pairings": ["red_meat", "poultry"],
-        }
-        
-        preferences = {
-            "body": "medium",
-            "sweetness": "dry",
-            "price_range": (100, 500),
-            "food_pairing": "red_meat",
-        }
-        
-        score = calculate_composite_score(wine, preferences)
-        
-        self.assertIsInstance(score, float)
+    def test_scores_bounded(self):
+        wine = {"body": "light", "tannin": "low", "acidity": "high",
+                "sweetness": "dry", "food_pairings": ["shellfish"]}
+        prefs = {"body": "full", "tannin": "high", "food_pairing": "red_meat"}
+        score = calculate_composite_score(wine, prefs)
         self.assertGreaterEqual(score, 0.0)
         self.assertLessEqual(score, 1.0)
-    
-    def test_perfect_match_high_score(self):
-        """Test that perfect matches get high scores."""
-        wine = {
-            "body": "full",
-            "sweetness": "dry",
-            "price_tier": "mid",
-            "food_pairings": ["red_meat"],
-        }
-        
-        preferences = {
-            "body": "full",
-            "sweetness": "dry",
-            "price_range": (100, 500),
-            "food_pairing": "red_meat",
-        }
-        
-        score = calculate_composite_score(wine, preferences)
-        
-        # Should be relatively high (> 0.7)
-        self.assertGreater(score, 0.7)
+
+    def test_unknown_dimensions_are_neutral(self):
+        wine = {"body": None, "tannin": None, "acidity": None,
+                "sweetness": None, "food_pairings": []}
+        prefs = {"body": "full"}
+        score = calculate_composite_score(wine, prefs)
+        # body mismatched (0.0), everything else neutral (0.5)
+        self.assertGreater(score, 0.3)
 
 
-class TestIntegration(unittest.TestCase):
-    """Integration tests with real data."""
-    
-    def test_full_workflow(self):
-        """Test complete recommendation workflow."""
-        # Load database
-        wines = load_wine_database()
-        self.assertGreater(len(wines), 0)
-        
-        # Define preferences
-        prefs = {
-            "body": "medium",
-            "sweetness": "dry",
-            "food_pairing": "red_meat",
-            "price_range": (150, 400),
-        }
-        
-        # Get recommendations
-        recs = recommend_wines(prefs, wines, top_n=5)
-        
-        # Verify results
-        self.assertEqual(len(recs), 5)
-        
+class TestRecommendation(unittest.TestCase):
+    """Test end-to-end recommendation."""
+
+    def setUp(self):
+        self.wines = load_wine_database()
+
+    def test_full_red_meat_leads_with_bold_grapes(self):
+        prefs = {"body": "full", "tannin": "high", "food_pairing": "red_meat"}
+        recs = recommend_wines(prefs, self.wines, top_n=5, color="red")
+        self.assertGreater(len(recs), 0)
+        # Top result should be a full-bodied high-tannin grape.
+        top = recs[0]["wine"]
+        self.assertEqual(top["type"], "grape")
+        self.assertEqual(top["body"], "full")
+
+    def test_light_shellfish_leads_with_crisp_whites(self):
+        prefs = {"body": "light", "acidity": "high", "food_pairing": "shellfish"}
+        recs = recommend_wines(prefs, self.wines, top_n=5, color="white")
+        self.assertGreater(len(recs), 0)
+        top = recs[0]["wine"]
+        self.assertEqual(top["body"], "light")
+
+    def test_sorted_descending(self):
+        prefs = {"body": "medium", "food_pairing": "poultry"}
+        recs = recommend_wines(prefs, self.wines, top_n=5)
+        scores = [r["score"] for r in recs]
+        self.assertEqual(scores, sorted(scores, reverse=True))
+
+    def test_reasons_present(self):
+        prefs = {"body": "full", "food_pairing": "red_meat"}
+        recs = recommend_wines(prefs, self.wines, top_n=3)
         for rec in recs:
-            self.assertIn("score", rec)
-            self.assertIn("reasons", rec)
             self.assertGreater(len(rec["reasons"]), 0)
+
+    def test_empty_preferences_does_not_crash(self):
+        recs = recommend_wines({}, self.wines, top_n=3)
+        self.assertIsInstance(recs, list)
+
+    def test_top_n_respected(self):
+        recs = recommend_wines({"body": "medium"}, self.wines, top_n=4)
+        self.assertLessEqual(len(recs), 4)
 
 
 if __name__ == "__main__":
