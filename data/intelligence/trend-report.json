@@ -1,19 +1,31 @@
 {
   "analysis_date": "2026-12-17",
   "period_days": 7,
-  "total_items_analyzed": 198,
+  "total_items_analyzed": 212,
   "entity_trends": {
     "top_entities": [
       {
         "entity": "新西兰",
-        "count": 7
-      },
-      {
-        "entity": "波尔多",
-        "count": 7
+        "count": 8
       },
       {
         "entity": "意大利",
+        "count": 8
+      },
+      {
+        "entity": "波尔多",
+        "count": 8
+      },
+      {
+        "entity": "法国",
+        "count": 8
+      },
+      {
+        "entity": "香槟",
+        "count": 6
+      },
+      {
+        "entity": "西班牙",
         "count": 6
       },
       {
@@ -21,11 +33,11 @@
         "count": 6
       },
       {
-        "entity": "阿根廷",
+        "entity": "纳帕谷",
         "count": 6
       },
       {
-        "entity": "法国",
+        "entity": "阿根廷",
         "count": 6
       },
       {
@@ -41,20 +53,8 @@
         "count": 5
       },
       {
-        "entity": "西班牙",
-        "count": 5
-      },
-      {
-        "entity": "纳帕谷",
-        "count": 5
-      },
-      {
         "entity": "加利福尼亚",
         "count": 5
-      },
-      {
-        "entity": "香槟",
-        "count": 4
       },
       {
         "entity": "夏布利",
@@ -79,34 +79,34 @@
         "trend": "emerging"
       }
     ],
-    "total_unique_entities": 35
+    "total_unique_entities": 36
   },
   "source_diversity": {
     "source_distribution": [
       {
-        "source_id": "src-decanter",
-        "count": 72,
-        "percentage": 36.4
+        "source_id": "src-winefolly",
+        "count": 84,
+        "percentage": 39.6
       },
       {
-        "source_id": "src-winefolly",
-        "count": 72,
-        "percentage": 36.4
+        "source_id": "src-decanter",
+        "count": 74,
+        "percentage": 34.9
       },
       {
         "source_id": "src-jancis-robinson",
         "count": 38,
-        "percentage": 19.2
+        "percentage": 17.9
       },
       {
         "source_id": "src-oiv",
         "count": 10,
-        "percentage": 5.1
+        "percentage": 4.7
       },
       {
         "source_id": "src-google-news-ningxia",
         "count": 5,
-        "percentage": 2.5
+        "percentage": 2.4
       },
       {
         "source_id": "src-google-news-china-wine",
@@ -116,12 +116,12 @@
     ],
     "publisher_distribution": [
       {
-        "publisher": "Decanter",
-        "count": 72
+        "publisher": "Wine Folly",
+        "count": 84
       },
       {
-        "publisher": "Wine Folly",
-        "count": 72
+        "publisher": "Decanter",
+        "count": 74
       },
       {
         "publisher": "Jancis Robinson",
@@ -152,7 +152,7 @@
         "count": 1
       }
     ],
-    "diversity_score": 0.74,
+    "diversity_score": 0.73,
     "unique_sources": 6,
     "unique_publishers": 9
   },
@@ -160,8 +160,8 @@
     "grade_distribution": {},
     "average_confidence": 0,
     "average_entities_per_item": 0.6,
-    "items_with_entities": 105,
-    "items_without_entities": 93
+    "items_with_entities": 113,
+    "items_without_entities": 99
   },
   "coverage_gaps": {
     "missing_major_regions": [
@@ -179,32 +179,32 @@
     ],
     "undercovered_regions": [],
     "region_coverage": {
-      "波尔多": 7,
+      "波尔多": 8,
+      "香槟": 6,
       "勃艮第": 6,
-      "纳帕谷": 5,
+      "纳帕谷": 6,
       "加利福尼亚": 5,
-      "香槟": 4,
       "夏布利": 4,
       "贺兰山东麓（宁夏）": 3,
       "普罗旺斯": 3,
+      "博若莱": 3,
       "里奥哈": 3,
       "托卡伊": 2,
       "杜罗河岸": 2,
-      "博若莱": 2,
       "索甸（苏玳）": 2,
       "达尔马提亚": 1,
       "马尔堡": 1,
       "圣托里尼": 1
     },
     "country_coverage": {
-      "新西兰": 7,
-      "意大利": 6,
+      "新西兰": 8,
+      "意大利": 8,
+      "法国": 8,
+      "西班牙": 6,
       "阿根廷": 6,
-      "法国": 6,
       "南非": 6,
       "奥地利": 6,
       "中国": 5,
-      "西班牙": 5,
       "巴西": 4,
       "智利": 4,
       "希腊": 3,

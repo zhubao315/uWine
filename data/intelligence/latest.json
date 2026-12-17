@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T10:15:47Z",
+  "generated_at": "2026-12-17T10:45:13Z",
   "window_days": 7,
   "sources": [
     {
       "source_id": "src-decanter",
       "ok": true,
       "fetched": 50,
-      "kept": 12,
+      "kept": 2,
       "error": null,
       "filtered": 0
     },
@@ -21,7 +21,7 @@
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 8,
+      "fetched": 7,
       "kept": 0,
       "error": null,
       "filtered": 3
@@ -83,7 +83,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Protecting Prošek – Dalmatia's sweet wine\nA Croatian tradition well worth preserving – and seeking out.\n（发布时间 2026-12-17 · 涉及 达尔马提亚、克罗地亚）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：达尔马提亚, 克罗地亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：保护普罗舍克——达尔马提亚的甜葡萄酒\n一个值得传承和探寻的克罗地亚传统。\n（发布时间 2026-12-17 · 涉及 达尔马提亚、克罗地亚）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：达尔马提亚, 克罗地亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
+      "title_zh": "保护普罗舍克——达尔马提亚的甜葡萄酒",
+      "excerpt_zh": "一个值得传承和探寻的克罗地亚传统。"
     },
     {
       "item_id": "intel-2248aceb82d0e4d4",
@@ -498,7 +500,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Festive gifts 2026 – wine books\nBooks for wine-loving travellers, cyclists, cynics and map geeks; for mystery-lovers, thrill-seekers, philosophers and history buffs – and wines to… …\n（发布时间 2026-12-15）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：2026 年节日礼品——葡萄酒书籍\n适合葡萄酒爱好者、骑行者、愤世嫉俗者和地图迷的图书；适合悬疑爱好者、刺激寻求者、哲学家和历史迷的图书——以及适合……的葡萄酒。\n（发布时间 2026-12-15）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：2 天内发布，仍具参考价值。",
+      "title_zh": "2026 年节日礼品——葡萄酒书籍",
+      "excerpt_zh": "适合葡萄酒爱好者、骑行者、愤世嫉俗者和地图迷的图书；适合悬疑爱好者、刺激寻求者、哲学家和历史迷的图书——以及适合……的葡萄酒。"
     },
     {
       "item_id": "intel-0a0aa0a1b00369b8",
@@ -516,7 +520,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：International Pinot Meunier Day: 15 to try\nPinot Meunier Day 15 wines to try\n（发布时间 2026-12-15）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：国际莫尼耶黑皮诺日：15款值得品尝的葡萄酒\n莫尼耶皮诺日：值得品尝的 15 款葡萄酒\n（发布时间 2026-12-15）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：2 天内发布，仍具参考价值。",
+      "title_zh": "国际莫尼耶黑皮诺日：15款值得品尝的葡萄酒",
+      "excerpt_zh": "莫尼耶皮诺日：值得品尝的 15 款葡萄酒"
     },
     {
       "item_id": "intel-bc0591474a6d9754",
@@ -541,7 +547,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Q&A with Sarah Knowles MW: DWWA 2027 Regional Chair for Northern Italy\nThe Wine Society buyer and Master of Wine takes charge of the Northern Italy panels for 2027. She talks precision whites, Friuli’s overlooked reds and the question she still asks of every wine.\n（发布时间 2026-12-15 · 涉及 意大利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：与莎拉·诺尔斯 MW 的问答：2027 年 DWWA 意大利北部地区主席\nThe Wine Society 的采购员兼葡萄酒大师将负责 2027 年的意大利北部评审团。她谈到了精准的白葡萄酒、被忽视的弗留利红葡萄酒，以及她对每款葡萄酒仍会提出的问题。\n（发布时间 2026-12-15 · 涉及 意大利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。",
+      "title_zh": "与莎拉·诺尔斯 MW 的问答：2027 年 DWWA 意大利北部地区主席",
+      "excerpt_zh": "The Wine Society 的采购员兼葡萄酒大师将负责 2027 年的意大利北部评审团。她谈到了精准的白葡萄酒、被忽视的弗留利红葡萄酒，以及她对每款葡萄酒仍会提出的问题。"
     },
     {
       "item_id": "intel-a7bad0a2e2bac2fe",
@@ -559,7 +567,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Joel Stein: Why I'm taking wine inspiration from A Charlie Brown Christmas\n'Christmas is different...'\n（发布时间 2026-12-14）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：Joel Stein：我为什么从《查理·布朗的圣诞节》中汲取葡萄酒灵感\n“圣诞节不一样……”\n（发布时间 2026-12-14）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：2 天内发布，仍具参考价值。",
+      "title_zh": "Joel Stein：我为什么从《查理·布朗的圣诞节》中汲取葡萄酒灵感",
+      "excerpt_zh": "“圣诞节不一样……”"
     },
     {
       "item_id": "intel-f1b35574548f56ff",
@@ -584,7 +594,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Chablis 2025: Score tables\nA first taste of the new Chablis vintage...\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：夏布利 2025：评分表\n品尝新酿夏布利葡萄酒的第一口……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。",
+      "title_zh": "夏布利 2025：评分表",
+      "excerpt_zh": "品尝新酿夏布利葡萄酒的第一口……"
     },
     {
       "item_id": "intel-24c258d6ccb9f160",
@@ -609,7 +621,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Smart 2024 bordeaux assessed\nFinding the bright spots in a gloomy vintage.\n（发布时间 2026-12-14 · 涉及 波尔多）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：2024 年波尔多智能评估\n在黯淡的年份中寻找亮点。\n（发布时间 2026-12-14 · 涉及 波尔多）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。",
+      "title_zh": "2024 年波尔多智能评估",
+      "excerpt_zh": "在黯淡的年份中寻找亮点。"
     },
     {
       "item_id": "intel-5775708c9ab2fe4d",
@@ -627,7 +641,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Under 30s Wine Trade Sips: Isobel, 26\nTo help spread the word that wine is for everyone, we ask Zoomers working in the wine industry – bars, restaurants, cellars and retail – to share their experience of a bottle they love.\n（发布时间 2026-12-14）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：30 岁以下葡萄酒行业人士小酌：Isobel，26 岁\n为了帮助传播葡萄酒适合所有人的理念，我们请在葡萄酒行业（酒吧、餐厅、酒窖和零售店）工作的 Z 世代分享他们对一瓶心仪葡萄酒的体验。\n（发布时间 2026-12-14）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：3 天内发布，仍具参考价值。",
+      "title_zh": "30 岁以下葡萄酒行业人士小酌：Isobel，26 岁",
+      "excerpt_zh": "为了帮助传播葡萄酒适合所有人的理念，我们请在葡萄酒行业（酒吧、餐厅、酒窖和零售店）工作的 Z 世代分享他们对一瓶心仪葡萄酒的体验。"
     },
     {
       "item_id": "intel-ab222882b6fc747e",
@@ -652,7 +668,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Inside Chablis 2025: The winemakers shaping the region's future\nStandout young talent and defining domaines...\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：深入了解夏布利 2025：塑造该产区未来的酿酒师\n出类拔萃的青年才俊和标志性的酒庄……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。",
+      "title_zh": "深入了解夏布利 2025：塑造该产区未来的酿酒师",
+      "excerpt_zh": "出类拔萃的青年才俊和标志性的酒庄……"
     },
     {
       "item_id": "intel-aaef4fa90995b38c",
@@ -677,7 +695,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Finding value in the 2025 Chablis vintage: Top tips and top picks\nBouncing back brings opportunities...\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：在2025年夏布利年份酒中发现价值：顶级建议和精选佳酿\n东山再起将带来机遇……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。",
+      "title_zh": "在2025年夏布利年份酒中发现价值：顶级建议和精选佳酿",
+      "excerpt_zh": "东山再起将带来机遇……"
     },
     {
       "item_id": "intel-8aaebeaf3324c434",
@@ -702,7 +722,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Chablis 2025 Vintage Report: A sun-kissed harvest of surprising balance\nA vintage to celebrate...\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
+      "summary_zh": "【内容摘要】据Decanter报道：2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的均衡风味\n值得庆祝的年份……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。",
+      "title_zh": "2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的均衡风味",
+      "excerpt_zh": "值得庆祝的年份……"
     },
     {
       "item_id": "intel-289b953dc2b4d670",
@@ -720,7 +742,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：The fortunes of fizz and food in Finland\nNick enjoys a delicious long weekend in Helsinki – and returns with a bread recipe.\n（发布时间 2026-12-13）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：芬兰的汽水和美食的命运\nNick 在赫尔辛基度过了愉快的长周末，并带回了一款面包食谱。\n（发布时间 2026-12-13）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：4 天内发布，仍具参考价值。",
+      "title_zh": "芬兰的汽水和美食的命运",
+      "excerpt_zh": "Nick 在赫尔辛基度过了愉快的长周末，并带回了一款面包食谱。"
     },
     {
       "item_id": "intel-df99963f54ac265c",
@@ -738,7 +762,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Wines for the 2026 festivities - whites, pinks and oranges\nA wealth of different styles to choose from at prices from under £8 to £70.50.\n（发布时间 2026-12-12）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：2026 年节日佳酿——白葡萄酒、桃红葡萄酒和橙酒\n款式丰富多样，价格从不到8英镑到70.50英镑不等。\n（发布时间 2026-12-12）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：5 天内发布，仍具参考价值。",
+      "title_zh": "2026 年节日佳酿——白葡萄酒、桃红葡萄酒和橙酒",
+      "excerpt_zh": "款式丰富多样，价格从不到8英镑到70.50英镑不等。"
     },
     {
       "item_id": "intel-eecc64f498edf47f",
@@ -756,7 +782,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Spirits briefing: Bar Humbug guide to festive cocktails\nWill it be a Polar Espresso Martini or Clove, Actually...\n（发布时间 2026-12-11）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：5 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。"
+      "summary_zh": "【内容摘要】据Decanter报道：烈酒简讯：Bar Humbug的节日鸡尾酒指南\n是极地浓缩咖啡马提尼还是丁香，其实……\n（发布时间 2026-12-11）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：6 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。",
+      "title_zh": "烈酒简讯：Bar Humbug的节日鸡尾酒指南",
+      "excerpt_zh": "是极地浓缩咖啡马提尼还是丁香，其实……"
     },
     {
       "item_id": "intel-5188bda5087f3cb8",
@@ -781,7 +809,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Dream Destination: Seeleiten Lake Spa Hotel in South Tyrol, Italy\nItaly, with a German accent...\n（发布时间 2026-12-11 · 涉及 意大利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：梦幻目的地：意大利南蒂罗尔的 Seeleiten Lake Spa Hotel\n意大利，带着德国口音……\n（发布时间 2026-12-11 · 涉及 意大利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "title_zh": "梦幻目的地：意大利南蒂罗尔的 Seeleiten Lake Spa Hotel",
+      "excerpt_zh": "意大利，带着德国口音……"
     },
     {
       "item_id": "intel-cae58a979a8b30bb",
@@ -799,7 +829,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Rhône 2025 vintage: Score tables\nOver 400 wines in one place...\n（发布时间 2026-12-11）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：罗讷河谷 2025 年份酒：评分表\n400 多种葡萄酒汇聚一堂……\n（发布时间 2026-12-11）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：6 天内发布，仍具参考价值。",
+      "title_zh": "罗讷河谷 2025 年份酒：评分表",
+      "excerpt_zh": "400 多种葡萄酒汇聚一堂……"
     },
     {
       "item_id": "intel-acd19bdec177a5ea",
@@ -824,7 +856,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：A bordeaux bargain\nA Cabernet Sauvignon-led red that lives up to its Exceptionnel status – from just £26.50 (2022 vintage), $19.93 (2019).\n（发布时间 2026-12-11 · 涉及 波尔多）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：超值波尔多葡萄酒\n一款以赤霞珠为主的红葡萄酒，不负其“卓越”之名——仅需 26.50 英镑（2022 年份酒）、19.93 美元（2019 年份酒）。\n（发布时间 2026-12-11 · 涉及 波尔多）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "title_zh": "超值波尔多葡萄酒",
+      "excerpt_zh": "一款以赤霞珠为主的红葡萄酒，不负其“卓越”之名——仅需 26.50 英镑（2022 年份酒）、19.93 美元（2019 年份酒）。"
     },
     {
       "item_id": "intel-e2f815e65edebb00",
@@ -849,7 +883,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Burgundy 2025 – an overview\nMuch good news from our man in Burgundy, to prepare buyers for the vintage’s release in January.\n（发布时间 2026-12-11 · 涉及 勃艮第）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：勃艮第 2025 – 概览\n来自勃艮第的专员带来了许多好消息，以便让买家为 1 月份的年份酒上市做好准备。\n（发布时间 2026-12-11 · 涉及 勃艮第）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "title_zh": "勃艮第 2025 – 概览",
+      "excerpt_zh": "来自勃艮第的专员带来了许多好消息，以便让买家为 1 月份的年份酒上市做好准备。"
     },
     {
       "item_id": "intel-39030d803893f168",
@@ -867,7 +903,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Decanter photography competition 2026 winners revealed\nSee the winners and runners up...\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：2026 年 Decanter 摄影大赛获奖者揭晓\n查看获奖者和亚军……\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：6 天内发布，仍具参考价值。",
+      "title_zh": "2026 年 Decanter 摄影大赛获奖者揭晓",
+      "excerpt_zh": "查看获奖者和亚军……"
     },
     {
       "item_id": "intel-35823706c4e2f664",
@@ -885,7 +923,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Ever wanted to visit a wine region in a Ferrari? Here's how\nVroooom, vrooom, vrooom...\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：7 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：有没有想过驾驶法拉利游览葡萄酒产区？方法如下\n轰隆隆，轰隆隆，轰隆隆……\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：7 天内发布，仍具参考价值。",
+      "title_zh": "有没有想过驾驶法拉利游览葡萄酒产区？方法如下",
+      "excerpt_zh": "轰隆隆，轰隆隆，轰隆隆……"
     },
     {
       "item_id": "intel-b02c722442ff0b12",
@@ -910,7 +950,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Visiting Napa Valley: The top places to dine, stay, sip and socialise in your 30s\nGet the most of travelling to wine country – even with small children...\n（发布时间 2026-12-10 · 涉及 纳帕谷）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：游览纳帕谷：30多岁人士的最佳用餐、住宿、品酒和社交场所\n即使带着幼儿，也能尽情享受葡萄酒产区的旅行……\n（发布时间 2026-12-10 · 涉及 纳帕谷）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
+      "title_zh": "游览纳帕谷：30多岁人士的最佳用餐、住宿、品酒和社交场所",
+      "excerpt_zh": "即使带着幼儿，也能尽情享受葡萄酒产区的旅行……"
     },
     {
       "item_id": "intel-fd9d2566f7a0e453",
@@ -935,7 +977,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Château Simone: A rare visit to Provence’s most secretive wine estate\nA peek behind the vine-robed curtain...\n（发布时间 2026-12-10 · 涉及 普罗旺斯）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：普罗旺斯。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：西蒙酒庄：难得一见的普罗旺斯最神秘酒庄之旅\n透过藤蔓帷幕一探究竟……\n（发布时间 2026-12-10 · 涉及 普罗旺斯）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：普罗旺斯。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
+      "title_zh": "西蒙酒庄：难得一见的普罗旺斯最神秘酒庄之旅",
+      "excerpt_zh": "透过藤蔓帷幕一探究竟……"
     },
     {
       "item_id": "intel-f64c177f46b64ed6",
@@ -953,7 +997,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Adventures in wine and cheese – an alternative festive selection\nA little Wham, a dance round the standing stones and back to mine for a goodly pile of festive cheese… …\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：7 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：葡萄酒与奶酪的奇妙之旅——别具一格的节日精选\n一点点Wham，在立石周围跳一圈舞，然后回到我的地方，享用一大堆节日奶酪……\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：7 天内发布，仍具参考价值。",
+      "title_zh": "葡萄酒与奶酪的奇妙之旅——别具一格的节日精选",
+      "excerpt_zh": "一点点Wham，在立石周围跳一圈舞，然后回到我的地方，享用一大堆节日奶酪……"
     },
     {
       "item_id": "intel-704c16ab8aabbb00",
@@ -971,7 +1017,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Napa's 2016 Cabernets at 10 years old\nA fresh look at a heralded vintage – and some of the best wines are still available to purchase.\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：7 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：纳帕 2016 年份赤霞珠 10 年陈酿\n以全新视角看待备受瞩目的年份——一些顶级葡萄酒仍可供选购。\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：7 天内发布，仍具参考价值。",
+      "title_zh": "纳帕 2016 年份赤霞珠 10 年陈酿",
+      "excerpt_zh": "以全新视角看待备受瞩目的年份——一些顶级葡萄酒仍可供选购。"
     }
   ]
 }

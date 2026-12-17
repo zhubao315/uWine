@@ -1,6 +1,6 @@
 # Wine Radar 周报汇总（近 7 天滚动）
 
-> Generated: 2026-12-17T10:15:47Z · 条目为采集线索（S1），引用前请打开原文核验。
+> Generated: 2026-12-17T10:45:13Z · 条目为采集线索（S1），引用前请打开原文核验。
 > 本周窗口条目: 40
 
 ## src-decanter（23 条）
@@ -13,21 +13,21 @@
 - [2026-12-16] DWWA成功案例：Balfour荣获DWWA“全场最佳”的影响 — Decanter
 - [2026-12-15] “今天的火灾与以往不同，”Comando G的丹尼尔·兰迪（Daniel Landi）说道。 — Decanter
 - [2026-12-15] 《醇鉴》西班牙与葡萄牙风味 — Decanter
-- [2026-12-15] International Pinot Meunier Day: 15 to try — Decanter
-- [2026-12-15] Q&A with Sarah Knowles MW: DWWA 2027 Regional Chair for Northern Italy — Decanter
-- [2026-12-14] Joel Stein: Why I'm taking wine inspiration from A Charlie Brown Christmas — Decanter
-- [2026-12-14] Chablis 2025: Score tables — Decanter
-- [2026-12-14] Under 30s Wine Trade Sips: Isobel, 26 — Decanter
-- [2026-12-14] Inside Chablis 2025: The winemakers shaping the region's future — Decanter
-- [2026-12-14] Finding value in the 2025 Chablis vintage: Top tips and top picks — Decanter
-- [2026-12-14] Chablis 2025 Vintage Report: A sun-kissed harvest of surprising balance — Decanter
-- [2026-12-11] Spirits briefing: Bar Humbug guide to festive cocktails — Decanter
-- [2026-12-11] Dream Destination: Seeleiten Lake Spa Hotel in South Tyrol, Italy — Decanter
-- [2026-12-11] Rhône 2025 vintage: Score tables — Decanter
-- [2026-12-10] Decanter photography competition 2026 winners revealed — Decanter
-- [2026-12-10] Ever wanted to visit a wine region in a Ferrari? Here's how — Decanter
-- [2026-12-10] Visiting Napa Valley: The top places to dine, stay, sip and socialise in your 30s — Decanter
-- [2026-12-10] Château Simone: A rare visit to Provence’s most secretive wine estate — Decanter
+- [2026-12-15] 国际莫尼耶黑皮诺日：15款值得品尝的葡萄酒 — Decanter
+- [2026-12-15] 与莎拉·诺尔斯 MW 的问答：2027 年 DWWA 意大利北部地区主席 — Decanter
+- [2026-12-14] Joel Stein：我为什么从《查理·布朗的圣诞节》中汲取葡萄酒灵感 — Decanter
+- [2026-12-14] 夏布利 2025：评分表 — Decanter
+- [2026-12-14] 30 岁以下葡萄酒行业人士小酌：Isobel，26 岁 — Decanter
+- [2026-12-14] 深入了解夏布利 2025：塑造该产区未来的酿酒师 — Decanter
+- [2026-12-14] 在2025年夏布利年份酒中发现价值：顶级建议和精选佳酿 — Decanter
+- [2026-12-14] 2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的均衡风味 — Decanter
+- [2026-12-11] 烈酒简讯：Bar Humbug的节日鸡尾酒指南 — Decanter
+- [2026-12-11] 梦幻目的地：意大利南蒂罗尔的 Seeleiten Lake Spa Hotel — Decanter
+- [2026-12-11] 罗讷河谷 2025 年份酒：评分表 — Decanter
+- [2026-12-10] 2026 年 Decanter 摄影大赛获奖者揭晓 — Decanter
+- [2026-12-10] 有没有想过驾驶法拉利游览葡萄酒产区？方法如下 — Decanter
+- [2026-12-10] 游览纳帕谷：30多岁人士的最佳用餐、住宿、品酒和社交场所 — Decanter
+- [2026-12-10] 西蒙酒庄：难得一见的普罗旺斯最神秘酒庄之旅 — Decanter
 
 ## src-google-news-china-wine（1 条）
 
@@ -43,17 +43,17 @@
 
 ## src-jancis-robinson（11 条）
 
-- [2026-12-17] Protecting Prošek – Dalmatia's sweet wine — Jancis Robinson
+- [2026-12-17] 保护普罗舍克——达尔马提亚的甜葡萄酒 — Jancis Robinson
 - [2026-12-16] 希腊葡萄酒产区分布 — Jancis Robinson
 - [2026-12-16] 专注于希腊大陆葡萄酒 — Jancis Robinson
-- [2026-12-15] Festive gifts 2026 – wine books — Jancis Robinson
-- [2026-12-14] Smart 2024 bordeaux assessed — Jancis Robinson
-- [2026-12-13] The fortunes of fizz and food in Finland — Jancis Robinson
-- [2026-12-12] Wines for the 2026 festivities - whites, pinks and oranges — Jancis Robinson
-- [2026-12-11] A bordeaux bargain — Jancis Robinson
-- [2026-12-11] Burgundy 2025 – an overview — Jancis Robinson
-- [2026-12-10] Adventures in wine and cheese – an alternative festive selection — Jancis Robinson
-- [2026-12-10] Napa's 2016 Cabernets at 10 years old — Jancis Robinson
+- [2026-12-15] 2026 年节日礼品——葡萄酒书籍 — Jancis Robinson
+- [2026-12-14] 2024 年波尔多智能评估 — Jancis Robinson
+- [2026-12-13] 芬兰的汽水和美食的命运 — Jancis Robinson
+- [2026-12-12] 2026 年节日佳酿——白葡萄酒、桃红葡萄酒和橙酒 — Jancis Robinson
+- [2026-12-11] 超值波尔多葡萄酒 — Jancis Robinson
+- [2026-12-11] 勃艮第 2025 – 概览 — Jancis Robinson
+- [2026-12-10] 葡萄酒与奶酪的奇妙之旅——别具一格的节日精选 — Jancis Robinson
+- [2026-12-10] 纳帕 2016 年份赤霞珠 10 年陈酿 — Jancis Robinson
 
 ---
 
