@@ -2,7 +2,7 @@
  * AUTO-GENERATED FILE — DO NOT EDIT MANUALLY
  * 
  * Generated from: docs/product/feature-status.yaml
- * Generated at: 2026-12-17T18:02:43.763655
+ * Generated at: 2026-12-17T18:33:04.597677
  * 
  * To update: Modify the YAML file and re-run this script.
  */
@@ -184,7 +184,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "appellation-boundaries",
           "name": "法定产区边界",
-          "status": "partial",
+          "status": "in-progress",
           "verified": false,
           "limitations": [
             "显示的多边形为示意范围，非官方 GIS 边界",
@@ -198,7 +198,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "mobile-experience",
           "name": "移动端体验",
-          "status": "partial",
+          "status": "in-progress",
           "verified": false,
           "limitations": [
             "小屏幕下地图控件拥挤",
@@ -274,7 +274,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "entity-linking",
           "name": "实体关联",
-          "status": "partial",
+          "status": "in-progress",
           "verified": false,
           "limitations": [
             "38 条滚动情报中仅 19 条有实体关联（50% recall）",
@@ -470,7 +470,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "history-filtering",
           "name": "历史记录筛选",
-          "status": "partial",
+          "status": "in-progress",
           "verified": false,
           "limitations": [
             "不支持全文搜索笔记内容",
@@ -558,10 +558,13 @@ export const FEATURE_MATRIX: FeatureMatrix = {
           ]
         }
       ]
-    }
-  },
-  "cross_cutting": {
-    "search_navigation": {
+    },
+    "cross_search_navigation": {
+      "name": "跨模块 · search_navigation",
+      "name_en": "search_navigation",
+      "status": "live",
+      "maturity": 7.0,
+      "description": "跨模块共享能力（搜索、导航等），由全站统一维护。",
       "features": [
         {
           "id": "site-wide-search",
@@ -594,15 +597,14 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "navigation-menu-pc",
           "name": "PC 导航菜单",
-          "status": "partial",
-          "verified": false,
+          "status": "completed",
+          "verified": true,
           "limitations": [
-            "**死链**: /radar/news/ 不存在",
-            "Knowledge 下拉缺少'葡萄栽培与风土'入口"
+            "移动端 12变量/产业合作入口依赖首页与知识菜单（设计如此）"
           ],
           "next_steps": [
-            "**P0 FIX**: 修复或移除死链",
-            "补充缺失的知识域链接"
+            "真机验证 iOS safe-area",
+            "下拉菜单键盘导航实测"
           ]
         },
         {
@@ -621,7 +623,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "breadcrumbs",
           "name": "面包屑导航",
-          "status": "partial",
+          "status": "in-progress",
           "verified": false,
           "limitations": [
             "动态 Radar 路由缺少 breadcrumb 组件",
@@ -634,7 +636,12 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         }
       ]
     },
-    "ai_sommelier": {
+    "cross_ai_sommelier": {
+      "name": "跨模块 · ai_sommelier",
+      "name_en": "ai_sommelier",
+      "status": "live",
+      "maturity": 7.0,
+      "description": "跨模块共享能力（搜索、导航等），由全站统一维护。",
       "features": [
         {
           "id": "intent-classification",

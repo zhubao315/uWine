@@ -19,14 +19,35 @@ from datetime import datetime
 
 
 def load_feature_matrix():
-    """Load and parse the feature status YAML file."""
+    """Load and parse the feature status YAML file.
+
+    The YAML has a top-level ``cross_cutting`` block (features that span
+    modules, e.g. site-wide search) alongside ``modules``. The generated TS
+    interface only declares ``modules``, so cross_cutting is folded into
+    modules under its own key here rather than leaking an unknown property.
+    """
     yaml_path = Path("docs/product/feature-status.yaml")
-    
+
     if not yaml_path.exists():
         raise FileNotFoundError(f"Feature matrix not found: {yaml_path}")
-    
+
     with open(yaml_path, 'r', encoding='utf-8') as f:
-        return yaml.safe_load(f)
+        data = yaml.safe_load(f)
+
+    cross_cutting = data.pop('cross_cutting', None) or {}
+    for key, block in cross_cutting.items():
+        # Each cross-cutting group carries a flat list of features; wrap it so
+        # it matches the Module shape (name/name_en/status/maturity/description).
+        data['modules'][f'cross_{key}'] = {
+            'name': f'跨模块 · {key}',
+            'name_en': key,
+            'status': 'live',
+            'maturity': 7.0,
+            'description': '跨模块共享能力（搜索、导航等），由全站统一维护。',
+            'features': block.get('features', []),
+        }
+    return data
+
 
 
 def generate_typescript(matrix):

@@ -130,7 +130,10 @@ export function hasCompletedOnboarding(): boolean {
  * If no profile exists, creates new one with generated ID.
  */
 export function saveUserProfile(
-  data: Partial<UserProfile> & { nickname: string },
+  data: { nickname: string } & Partial<Omit<UserProfile, 'preferences' | 'privacy'>> & {
+    preferences?: Partial<TastePreferences>;
+    privacy?: Partial<PrivacySettings>;
+  },
 ): UserProfile {
   const existing = loadProfile();
   
@@ -359,31 +362,21 @@ export function processOnboardingAnswers(
     throw new Error('Must confirm legal drinking age');
   }
   
-  const preferences: Partial<TastePreferences> = {};
-  
-  if (answers.experienceLevel) {
-    preferences.experienceLevel = answers.experienceLevel as TastePreferences['experienceLevel'];
-  }
-  
-  if (answers.bodyPreference) {
-    preferences.bodyPreference = answers.bodyPreference as TastePreferences['bodyPreference'];
-  }
-  
-  if (answers.tanninPreference) {
-    preferences.tanninPreference = answers.tanninPreference as TastePreferences['tanninPreference'];
-  }
-  
-  if (answers.acidityPreference) {
-    preferences.acidityPreference = answers.acidityPreference as TastePreferences['acidityPreference'];
-  }
-  
-  if (answers.sweetnessPreference) {
-    preferences.sweetnessPreference = answers.sweetnessPreference as TastePreferences['sweetnessPreference'];
-  }
-  
+  // Build a partial object; saveUserProfile merges with DEFAULT_PREFERENCES,
+  // which supplies favoriteGrapes/favoriteRegions/experienceLevel defaults.
+  const preferences = {
+    ...(answers.experienceLevel ? { experienceLevel: answers.experienceLevel as TastePreferences['experienceLevel'] } : {}),
+    ...(answers.bodyPreference ? { bodyPreference: answers.bodyPreference as TastePreferences['bodyPreference'] } : {}),
+    ...(answers.tanninPreference ? { tanninPreference: answers.tanninPreference as TastePreferences['tanninPreference'] } : {}),
+    ...(answers.acidityPreference ? { acidityPreference: answers.acidityPreference as TastePreferences['acidityPreference'] } : {}),
+    ...(answers.sweetnessPreference ? { sweetnessPreference: answers.sweetnessPreference as TastePreferences['sweetnessPreference'] } : {}),
+  };
+
   return saveUserProfile({
     nickname,
-    preferences,
+    // Cast is safe: DEFAULT_PREFERENCES fills every required field before the
+    // spread in saveUserProfile resolves the final object.
+    preferences: preferences as Partial<TastePreferences>,
   });
 }
 
