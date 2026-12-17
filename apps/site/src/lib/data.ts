@@ -157,6 +157,12 @@ export interface IntelItem {
   url: string;
   published_at?: string | null;
   captured_at?: string;
+  /** When the reported event actually occurred — only present when the source
+   *  text states it explicitly. Never inferred from published_at/captured_at. */
+  event_at?: string | null;
+  /** Provenance of event_at: 'high' = explicit date in source; 'window:*' /
+   *  'seasonal-only' = recency hint with no timestamp (event_at stays null). */
+  event_at_confidence?: string | null;
   language?: string;
   entities?: { id: string; name_zh: string; name_en: string }[];
   status: string;
@@ -248,15 +254,54 @@ export function intelPerspectives(it: IntelItem): IntelPerspective[] {
   return out.length ? out : ['enthusiast'];
 }
 
+/** Categories whose subject is outside the wine industry — mirrors
+ *  pipelines/relevance_classifier.py DEMOTED_CATEGORIES. Kept in TS because
+ *  homepage picks are computed at build time; the Python classifier remains
+ *  the source of truth for pipeline-side filtering and tests assert parity. */
+const HOMEPAGE_DEMOTED_KEYWORDS: { category: string; keywords: string[] }[] = [
+  { category: 'wine_tourism', keywords: ['旅游', 'tourism', 'hospitality', 'hotel', 'resort', 'itinerary', 'travel guide', "gourmet's travel", 'spa'] },
+  { category: 'spirits_other', keywords: ['烈酒', 'spirits', 'whisky', 'whiskey', 'vodka', 'gin ', 'rum', 'brandy', 'cognac', 'beer', 'brewery', 'sake', 'soju'] },
+];
+
+function isDemotedForHomepage(it: IntelItem): boolean {
+  const text = `${it.title ?? ''} ${it.summary_excerpt ?? ''}`.toLowerCase();
+  return HOMEPAGE_DEMOTED_KEYWORDS.some(({ keywords }) =>
+    keywords.some((kw) => {
+      // Whole-word match for Latin keywords (mirrors the Python boundary rule);
+      // CJK keywords have no word boundaries and match as substrings.
+      if (/[\u4e00-\u9fff]/.test(kw)) return text.includes(kw);
+      const escaped = kw.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return new RegExp(`(?<![a-z0-9])${escaped}(?![a-z0-9])`, 'i').test(text);
+    }),
+  );
+}
+
 /**
  * Homepage curation: same-day sync with the Radar page (single source of
  * truth = data/intelligence/latest.json + daily archives). Items are
  * scored by recency, entity links and source authority, then split into
  * enthusiast / merchant / winery perspective columns.
+ *
+ * Two filters apply before scoring:
+ * 1. Relevance — off-topic content (tourism/hospitality, spirits-only) is
+ *    excluded, mirroring pipelines/relevance_classifier.py. Losing a genuine
+ *    industry story is worse than showing one off-topic item, so only clearly
+ *    demoted categories are filtered; everything else passes.
+ * 2. Freshness — items older than 30 days by published_at are excluded from
+ *    homepage picks (they remain browsable in the Radar archive). A rediscovered
+ *    2021 article must not read as today's news.
  */
 export function getHomePicks(perPerspective = 3): Record<IntelPerspective, IntelItem[]> {
-  const items = getIntelItemsAll().slice(0, 40);
   const now = Date.now();
+  const FRESHNESS_CUTOFF_DAYS = 30;
+  const items = getIntelItemsAll()
+    .filter((it) => !isDemotedForHomepage(it))
+    .filter((it) => {
+      const ts = Date.parse(it.published_at ?? it.captured_at ?? '');
+      if (!Number.isFinite(ts)) return true; // undated: keep, archive handles the rest
+      return (now - ts) / 86400000 <= FRESHNESS_CUTOFF_DAYS;
+    })
+    .slice(0, 40);
   const scored = items.map((it) => {
     const ts = Date.parse(it.published_at ?? it.captured_at ?? '');
     const ageDays = Number.isFinite(ts) ? Math.max(0, (now - ts) / 86400000) : 30;
