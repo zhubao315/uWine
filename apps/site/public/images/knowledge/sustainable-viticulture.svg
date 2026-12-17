@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="580" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .stage { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1.5; rx: 6; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+      .progression-bar { fill: #e5e7eb; rx: 4; }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">可持续葡萄栽培：从有机到再生的转型路径</text>
+
+  <!-- Progression Spectrum -->
+  <g transform="translate(30, 60)">
+    <rect width="860" height="100" class="stage"/>
+    <text x="430" y="25" text-anchor="middle" class="label">实践深度光谱（非等级，而是介入程度）</text>
+    
+    <!-- Spectrum bar -->
+    <rect x="40" y="40" width="780" height="16" class="progression-bar"/>
+    
+    <!-- Four stages along spectrum -->
+    <g transform="translate(40, 40)">
+      <!-- Conventional -->
+      <rect x="0" y="0" width="195" height="16" fill="#fca5a5" opacity="0.6"/>
+      <text x="97" y="-8" text-anchor="middle" class="caption">常规农业</text>
+      <text x="97" y="32" text-anchor="middle" class="detail">合成投入品优先</text>
+      
+      <!-- Organic -->
+      <rect x="195" y="0" width="195" height="16" fill="#fde047" opacity="0.6"/>
+      <text x="292" y="-8" text-anchor="middle" class="caption">有机认证</text>
+      <text x="292" y="32" text-anchor="middle" class="detail">禁用合成化学品</text>
+      
+      <!-- Biodynamic -->
+      <rect x="390" y="0" width="195" height="16" fill="#86efac" opacity="0.6"/>
+      <text x="487" y="-8" text-anchor="middle" class="caption">生物动力法</text>
+      <text x="487" y="32" text-anchor="middle" class="detail">宇宙历法 + 封闭循环</text>
+      
+      <!-- Regenerative -->
+      <rect x="585" y="0" width="195" height="16" fill="#93c5fd" opacity="0.6"/>
+      <text x="682" y="-8" text-anchor="middle" class="caption">再生农业</text>
+      <text x="682" y="32" text-anchor="middle" class="detail">土壤健康优先 + 碳封存</text>
+    </g>
+    
+    <text x="430" y="90" text-anchor="middle" class="caption">
+      从左到右：人为干预减少，生态系统自主性增加 — 但再生农业并非「更有机」，而是目标不同
+    </text>
+  </g>
+
+  <!-- Certification Comparison -->
+  <g transform="translate(30, 180)">
+    <rect width="420" height="200" class="stage"/>
+    <text x="210" y="25" text-anchor="middle" class="label">认证标准核心差异</text>
+    
+    <!-- Comparison table -->
+    <g transform="translate(20, 40)">
+      <!-- Headers -->
+      <text x="0" y="12" class="detail" font-weight="600">维度</text>
+      <text x="120" y="12" class="detail" font-weight="600">有机</text>
+      <text x="240" y="12" class="detail" font-weight="600">生物动力</text>
+      <text x="350" y="12" class="detail" font-weight="600">再生</text>
+      
+      <!-- Line separator -->
+      <line x1="0" y1="20" x2="400" y2="20" stroke="#e5e7eb" stroke-width="1"/>
+      
+      <!-- Row 1: Input restrictions -->
+      <text x="0" y="38" class="caption">投入品限制</text>
+      <text x="120" y="38" class="caption">禁用合成</text>
+      <text x="240" y="38" class="caption">禁用 + 特定制剂</text>
+      <text x="350" y="38" class="caption">无强制清单</text>
+      
+      <!-- Row 2: Certification body -->
+      <text x="0" y="58" class="caption">认证机构</text>
+      <text x="120" y="58" class="caption">第三方审计</text>
+      <text x="240" y="58" class="caption">Demeter/Biodyvin</text>
+      <text x="350" y="58" class="caption">多框架并存</text>
+      
+      <!-- Row 3: Core focus -->
+      <text x="0" y="78" class="caption">核心关注</text>
+      <text x="120" y="78" class="caption">避免合成残留</text>
+      <text x="240" y="78" class="caption">农场整体性</text>
+      <text x="350" y="78" class="caption">土壤碳 + 水</text>
+      
+      <!-- Row 4: Conversion period -->
+      <text x="0" y="98" class="caption">转换期</text>
+      <text x="120" y="98" class="caption">3 年</text>
+      <text x="240" y="98" class="caption">3 年 + 制剂预备</text>
+      <text x="350" y="98" class="caption">无固定要求</text>
+      
+      <!-- Row 5: Flexibility -->
+      <text x="0" y="118" class="caption">灵活性</text>
+      <text x="120" y="118" class="caption">低（清单管理）</text>
+      <text x="240" y="118" class="caption">极低（历法约束）</text>
+      <text x="350" y="118" class="caption">高（原则导向）</text>
+    </g>
+    
+    <text x="210" y="185" text-anchor="middle" class="detail">再生农业无统一认证 — 不同机构标准差异大，需仔细核查具体指标</text>
+  </g>
+
+  <!-- Regenerative Agriculture Principles -->
+  <g transform="translate(480, 180)">
+    <rect width="410" height="200" class="stage"/>
+    <text x="205" y="25" text-anchor="middle" class="label">再生农业四大原则</text>
+    
+    <!-- Four principles -->
+    <g transform="translate(20, 40)">
+      <!-- Principle 1 -->
+      <rect x="0" y="0" width="180" height="55" fill="#dbeafe" stroke="#3b82f6" rx="4"/>
+      <text x="90" y="18" text-anchor="middle" class="detail">① 最小土壤扰动</text>
+      <text x="10" y="35" class="caption">替代传统翻耕 → 免耕或少耕</text>
+      <text x="10" y="48" class="caption">保护菌根网络与土壤结构</text>
+      
+      <!-- Principle 2 -->
+      <rect x="200" y="0" width="180" height="55" fill="#d1fae5" stroke="#10b981" rx="4"/>
+      <text x="290" y="18" text-anchor="middle" class="detail">② 保持土壤覆盖</text>
+      <text x="210" y="35" class="caption">全年生草或覆盖作物轮作</text>
+      <text x="210" y="48" class="caption">防侵蚀 + 增加有机质</text>
+      
+      <!-- Principle 3 -->
+      <rect x="0" y="70" width="180" height="55" fill="#fef3c7" stroke="#f59e0b" rx="4"/>
+      <text x="90" y="88" text-anchor="middle" class="detail">③ 增加作物多样性</text>
+      <text x="10" y="105" class="caption">行间草本混合物（禾本科 + 豆科）</text>
+      <text x="10" y="118" class="caption">吸引传粉昆虫和天敌</text>
+      
+      <!-- Principle 4 -->
+      <rect x="200" y="70" width="180" height="55" fill="#ede9fe" stroke="#8b5cf6" rx="4"/>
+      <text x="290" y="88" text-anchor="middle" class="detail">④ 促进整合循环</text>
+      <text x="210" y="105" class="caption">庄园内堆肥 + 动物集成</text>
+      <text x="210" y="118" class="caption">闭合养分循环路径</text>
+    </g>
+    
+    <text x="205" y="175" text-anchor="middle" class="detail">证据：美国罗迪岥长期试验 — 5 年有机质提升 0.5%，保水量增加 30%</text>
+    <text x="205" y="190" text-anchor="middle" class="caption">但产量第一年可能下降 10-15% → 需过渡期规划</text>
+  </g>
+
+  <!-- Decision Framework -->
+  <g transform="translate(30, 400)">
+    <rect width="860" height="120" fill="#f9fafb" stroke="#e5e7eb" rx="6"/>
+    <text x="20" y="25" class="label">转型路径选择判断</text>
+    
+    <!-- Left: constraints -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail" fill="#ef4444">硬约束（排除性）</text>
+      <text x="0" y="33" class="caption">• 市场需求：目标市场是否认可该认证？</text>
+      <text x="0" y="48" class="caption">• 法规要求：某些产区有最低可持续标准</text>
+      <text x="0" y="63" class="caption">• 劳动力：生物动力法的历法约束是否可执行？</text>
+    </g>
+    
+    <!-- Right: goals -->
+    <g transform="translate(450, 40)">
+      <text x="0" y="15" class="detail" fill="#10b981">目标导向（优化性）</text>
+      <text x="0" y="33" class="caption">• 土壤退化严重 → 再生农业优先</text>
+      <text x="0" y="48" class="caption">• 品牌差异化需求 → 生物动力法认知度高</text>
+      <text x="0" y="63" class="caption">• 成本控制 → 有机转换期最短、最可预测</text>
+    </g>
+    
+    <!-- Bottom: common mistake -->
+    <text x="430" y="95" text-anchor="middle" class="detail">
+      常见误区：认为「再生」比「有机」更高级 — 两者目标不同，再生关注土壤健康与碳循环，有机制约投入品使用
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="545" text-anchor="middle" class="caption">
+    可持续栽培不是单一标准而是多维选择 — 成功转型取决于庄园条件、市场定位与可用资源的匹配
+  </text>
+</svg>

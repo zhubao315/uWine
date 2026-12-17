@@ -42,7 +42,15 @@
     "滴灌水分利用效率达 85-95%，远高于漫灌的40-50%",
     "氮肥施用后土壤N₂O释放GWP=298倍CO₂当量，是葡萄园主要碳源之一"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "VT-009-D1",
+      "title_zh": "可持续栽培路径与认证对比",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/sustainable-viticulture.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "有机转换期时长",
