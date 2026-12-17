@@ -75,7 +75,7 @@
       "metric": "新橡木桶单宁释放倍数",
       "value": "3-5×",
       "unit": "relative to old barrels",
-      "conditions": "第一年使用的法国橡木桶 compared to neutral second-year barrels",
+      "conditions": "对照组为使用过的旧桶（neutral second-year barrels）",
       "source": "Enology Department, UC Davis",
       "date": "2023",
       "provenance": "cited"
@@ -117,12 +117,20 @@
     {
       "type": "article",
       "id": "VT-010",
-      "relation": "seed_maturity_determines_crush_risk_threshold"
+      "relation": "seed_maturity_determines_crush_risk_threshold",
+      "relation_zh": "种子成熟度决定破溃风险阈值"
     },
     {
       "type": "article",
       "id": "WM-001",
-      "relation": "temperature_control_synergy_with_fermentation"
+      "relation": "temperature_control_synergy_with_fermentation",
+      "relation_zh": "温度控制与发酵过程相互制约"
+    },
+    {
+      "type": "article",
+      "id": "WM-008",
+      "relation": "contrasted_with_alternative_maceration_of",
+      "relation_zh": "与之对照：不靠浸皮的萃取路径"
     }
   ],
   "framework_variables": [
@@ -152,14 +160,14 @@
     },
     {
       "source": "UC Davis Department of Viticulture and Enology",
-      "title": "Cap Management and Extraction Efficiency Technical Guide",
+      "title": "酒帽管理与萃取效率公开资料",
       "url": "https://wineserver.ucdavis.edu/",
       "type": "institution",
       "accessed": "2026-12-17"
     },
     {
       "source": "AWRI (Australian Wine Research Institute)",
-      "title": "Tannin Extraction and Management in Red Varieties: Best Practice Manual",
+      "title": "红品种单宁萃取与管理公开资料",
       "url": "https://www.awri.com.au/",
       "type": "institution",
       "accessed": "2026-12-17"

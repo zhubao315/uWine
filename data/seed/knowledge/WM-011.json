@@ -87,7 +87,7 @@
       "correction": "肉眼可见需>10⁶ CFU/cm²；ATP检测可捕捉低至10²的早期定殖；应依赖仪器而非主观判断"
     },
     {
-      "misconception": "氯基消毒普遍适用 effective",
+      "misconception": "氯基消毒普遍有效",
       "correction": "奥氏体不锈钢在>50°C含氯环境有CSCC风险；PAA/ClO₂因无残留问题逐渐取代传统漂白水"
     },
     {
@@ -108,12 +108,14 @@
     {
       "type": "article",
       "id": "WM-004",
-      "relation": "lactic_acid_bacteria_dual_role_beneficial_vs_spoilage"
+      "relation": "lactic_acid_bacteria_dual_role_beneficial_vs_spoilage",
+      "relation_zh": "乳酸菌的双重角色：有益或腐败"
     },
     {
       "type": "article",
       "id": "WM-009",
-      "relation": "lees_separation_resets_microbial_load_trajectory"
+      "relation": "lees_separation_resets_microbial_load_trajectory",
+      "relation_zh": "分离酒泥会重置微生物负载轨迹"
     },
     {
       "type": "article",
@@ -142,21 +144,21 @@
     },
     {
       "source": "OIV (International Organisation of Vine and Wine)",
-      "title": "OIV International Code of Oenological Practices: Sanitation and Disinfection Guidelines",
+      "title": "国际酿酒法规汇编（清洁与消毒部分）",
       "url": "https://www.oiv.int/",
       "type": "official_document",
       "accessed": "2026-12-17"
     },
     {
       "source": "UC Davis Department of Viticulture and Enology",
-      "title": "Biofilm Prevention in Wine Facilities Technical Manual",
+      "title": "酒厂生物膜防控公开资料",
       "url": "https://wineserver.ucdavis.edu/",
       "type": "institution",
       "accessed": "2026-12-17"
     },
     {
       "source": "AWRI (Australian Wine Research Institute)",
-      "title": "Brettanomyces Management Strategies for Premium Wine Production Best Practice Guide",
+      "title": "Brettanomyces 管理策略公开资料",
       "url": "https://www.awri.com.au/",
       "type": "institution",
       "accessed": "2026-12-17"

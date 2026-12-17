@@ -115,12 +115,14 @@
     {
       "type": "article",
       "id": "VT-001",
-      "relation": "applies_physiology_of"
+      "relation": "applies_physiology_of",
+      "relation_zh": "农事历每一项操作都作用于这一章的生理过程"
     },
     {
       "type": "article",
       "id": "VT-010",
-      "relation": "optimizes_ripening_for"
+      "relation": "optimizes_ripening_for",
+      "relation_zh": "冠层调控直接影响采收时的成熟状态"
     },
     {
       "type": "article",
@@ -148,14 +150,14 @@
     },
     {
       "source": "OIV (International Organisation of Vine and Wine)",
-      "title": "Sustainable Vitiviniculture Guidelines: Canopy Management Module",
+      "title": "可持续葡萄栽培公开指引（冠层管理部分）",
       "url": "https://www.oiv.int/",
       "type": "official_document",
       "accessed": "2026-12-17"
     },
     {
       "source": "UC Davis Department of Viticulture and Enology",
-      "title": "Vineyard Water Management Decision Support Tools",
+      "title": "葡萄园水分管理公开资料",
       "url": "https://wineserver.ucdavis.edu/",
       "type": "institution",
       "accessed": "2026-12-17"

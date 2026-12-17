@@ -115,12 +115,14 @@
     {
       "type": "article",
       "id": "VT-004",
-      "relation": "modulates_macroclimate_of"
+      "relation": "modulates_macroclimate_of",
+      "relation_zh": "地形把宏观气候改写成地块尺度"
     },
     {
       "type": "article",
       "id": "VT-005",
-      "relation": "influences_soil_distribution_of"
+      "relation": "influences_soil_distribution_of",
+      "relation_zh": "坡度与坡向决定土壤的分布与厚度"
     },
     {
       "type": "article",
@@ -148,7 +150,7 @@
     },
     {
       "source": "OIV (International Organisation of Vine and Wine)",
-      "title": "Climate, Terroir and Vit-zones: Guidelines for Zoning",
+      "title": "气候、风土与种植分区指引",
       "url": "https://www.oiv.int/",
       "type": "official_document",
       "accessed": "2026-12-17"

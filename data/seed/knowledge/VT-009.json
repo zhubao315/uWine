@@ -108,12 +108,14 @@
     {
       "type": "article",
       "id": "VT-005",
-      "relation": "improves_soil_health_of"
+      "relation": "improves_soil_health_of",
+      "relation_zh": "改善这一章所述的土壤健康"
     },
     {
       "type": "article",
       "id": "VT-003",
-      "relation": "integrates_with_canopy_management_of"
+      "relation": "integrates_with_canopy_management_of",
+      "relation_zh": "与冠层管理配合实施"
     },
     {
       "type": "article",
@@ -142,7 +144,7 @@
     },
     {
       "source": "OIV (International Organisation of Vine and Wine)",
-      "title": "Sustainable Vitiviniculture Guidelines: Climate Resilience Module",
+      "title": "可持续葡萄栽培公开指引（气候韧性部分）",
       "url": "https://www.oiv.int/",
       "type": "official_document",
       "accessed": "2026-12-17"

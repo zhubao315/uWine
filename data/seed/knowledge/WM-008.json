@@ -108,12 +108,14 @@
     {
       "type": "article",
       "id": "WM-002",
-      "relation": "conventional_maceration_vs_carbonic_maceration_comparison"
+      "relation": "conventional_maceration_vs_carbonic_maceration_comparison",
+      "relation_zh": "常规浸皮与二氧化碳浸渍的对照"
     },
     {
       "type": "article",
       "id": "WM-005",
-      "relation": "oak_aging_context_for_flor_and_oxidative_styles"
+      "relation": "oak_aging_context_for_flor_and_oxidative_styles",
+      "relation_zh": "Flor 与氧化风格都在桶中形成"
     },
     {
       "type": "article",
@@ -136,21 +138,21 @@
     },
     {
       "source": "OIV (International Organisation of Vine and Wine)",
-      "title": "OIV International Code of Oenological Practices: Traditional Winemaking Techniques",
+      "title": "国际酿酒法规汇编（传统酿造技术部分）",
       "url": "https://www.oiv.int/",
       "type": "official_document",
       "accessed": "2026-12-17"
     },
     {
       "source": "UC Davis Department of Viticulture and Enology",
-      "title": "Orange Wine and Flor Aging Technical Manuals",
+      "title": "橙酒与 Flor 陈年公开资料",
       "url": "https://wineserver.ucdavis.edu/",
       "type": "institution",
       "accessed": "2026-12-17"
     },
     {
       "source": "AWRI (Australian Wine Research Institute)",
-      "title": "Carbonic Maceration Best Practice Guide for Cool Climate Reds",
+      "title": "二氧化碳浸渍工艺公开资料",
       "url": "https://www.awri.com.au/",
       "type": "institution",
       "accessed": "2026-12-17"

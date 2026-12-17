@@ -118,7 +118,8 @@
     {
       "type": "article",
       "id": "VT-001",
-      "relation": "influenced_by"
+      "relation": "influenced_by",
+      "relation_zh": "气候决定这一章所述生理过程的速率"
     },
     {
       "type": "article",
@@ -137,6 +138,12 @@
       "id": "WM-007",
       "relation": "enables",
       "relation_zh": "是其所指条件的产物"
+    },
+    {
+      "type": "article",
+      "id": "VT-006",
+      "relation": "modulated_by_topography_of",
+      "relation_zh": "同一气候带内，地形决定实际可达的微气候"
     }
   ],
   "framework_variables": [

@@ -35,7 +35,7 @@
     }
   ],
   "scientific_principles": [
-    "多数真菌病害爆发需感病组织、inoculum 与适宜天气三要素时空重合；打破任一条件即可中断循环",
+    "多数真菌病害爆发需感病组织、初始菌源与适宜天气三要素在同一时空重合；打破任一条件即可中断循环",
     "霜霉病侵染需叶面湿润（数小时以上），白粉病分生孢子可直接侵染不需水膜——两者施药时机决策依据不同",
     "灰霉病的双面性取决于湿度持续时间与通风组合，而非菌株本身的善恶",
     "根瘤蚜无有效化学防治手段；欧洲葡萄依赖嫁接美洲砧木，这是19世纪危机的解决路径且至今未被替代",
@@ -112,22 +112,26 @@
     {
       "type": "article",
       "id": "VT-003",
-      "relation": "canopy_management_directly_affects_disease_pressure"
+      "relation": "canopy_management_directly_affects_disease_pressure",
+      "relation_zh": "冠层管理直接改变病害压力"
     },
     {
       "type": "article",
       "id": "VT-009",
-      "relation": "certification_rules_on_substance_use"
+      "relation": "certification_rules_on_substance_use",
+      "relation_zh": "认证规则限制可用物质"
     },
     {
       "type": "article",
       "id": "VT-011",
-      "relation": "disease_geography_shift_under_warming"
+      "relation": "disease_geography_shift_under_warming",
+      "relation_zh": "病害地理分布随气候移动"
     },
     {
       "type": "article",
       "id": "WM-011",
-      "relation": "post_harvest_microbial_management_continuity"
+      "relation": "post_harvest_microbial_management_continuity",
+      "relation_zh": "从田间到酿造间的微生物管理连续性"
     }
   ],
   "framework_variables": [

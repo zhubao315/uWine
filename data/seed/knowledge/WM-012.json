@@ -16,7 +16,7 @@
     {
       "term_zh": "地块级精细表达（Cru-level Precision）",
       "term_en": "Cru-Specific Winemaking",
-      "definition": "勃艮第特级园针对单一地块特性定制工艺路径的做法，体现 minimal intervention哲学"
+      "definition": "勃艮第特级园针对单一地块特性定制工艺路径的做法，体现最小干预（minimal intervention）理念"
     },
     {
       "term_zh": "Appassimento风干法",
@@ -103,7 +103,8 @@
     {
       "type": "article",
       "id": "VT-012",
-      "relation": "viticulture_case_studies_complementary_to_winemaking_perspectives"
+      "relation": "viticulture_case_studies_complementary_to_winemaking_perspectives",
+      "relation_zh": "酿造视角与风土视角互补"
     },
     {
       "type": "variable",
@@ -113,7 +114,8 @@
     {
       "type": "article",
       "id": "WM-001",
-      "relation": "fermentation_science_principles_applied_across_regions"
+      "relation": "fermentation_science_principles_applied_across_regions",
+      "relation_zh": "发酵原理在各产区的应用"
     }
   ],
   "framework_variables": [

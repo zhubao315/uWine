@@ -405,25 +405,125 @@ class TestKnowledgeIntegrity(unittest.TestCase):
         English word sitting inside a Chinese clause is not. Code fences and the
         reference list are excluded — those are supposed to be in the source's
         original language.
+
+        Scans every string field, not just `body`: a second audit found 12 more
+        splices hiding in scientific_principles, key_concepts and
+        common_misconceptions that this guard had walked straight past.
         """
         import re
 
         pat = re.compile(r"[\u4e00-\u9fff] +[a-z]{4,}|[a-z]{4,} +[\u4e00-\u9fff]")
         # Variety and place names that legitimately straddle the two scripts.
+        # The genus names appear because the pattern grabs a word tail; they are
+        # binomials and stay in the original language by design.
         allow = {
             "auvignon", "iesling", "lanc", "uscat", "uyot", "blanc", "noir",
             "chardonnay", "sauvignon", "muscat", "guyot", "terroir",
             # "12 Variables" — the regex catches the tail of the word.
             "ariables",
+            "rettanomyces", "otrytis", "enococcus", "accharomyces",
         }
+
+        def walk(o):
+            if isinstance(o, dict):
+                for v in o.values():
+                    yield from walk(v)
+            elif isinstance(o, list):
+                for v in o:
+                    yield from walk(v)
+            elif isinstance(o, str):
+                yield o
+
         for a in self.articles():
-            body = re.sub(r"```.*?```", "", a.get("body") or "", flags=re.S)
-            body = re.sub(r"## 参考资料.*$", "", body, flags=re.S)
-            for m in pat.finditer(body):
-                found = {w for w in re.findall(r"[a-z]{4,}", m.group(0)) if w not in allow}
-                self.assertEqual(
-                    found, set(), f"{a['id']}: {m.group(0)!r}"
-                )
+            for raw in walk(a):
+                body = re.sub(r"```.*?```", "", raw, flags=re.S)
+                body = re.sub(r"## 参考资料.*$", "", body, flags=re.S)
+                for m in pat.finditer(body):
+                    found = {w for w in re.findall(r"[a-z]{4,}", m.group(0)) if w not in allow}
+                    self.assertEqual(found, set(), f"{a['id']}: {m.group(0)!r}")
+
+    def test_references_are_not_template_generated(self):
+        """36 citations were built from a template: "<institution> <topic>
+        Technical Manual / Best Practice Guide". The institutions are real and
+        the topics match, but those document titles do not exist — a reader who
+        searches for one finds nothing and stops trusting the rest.
+
+        Institutional attributions are fine; invented document names are not.
+        """
+        import re
+
+        pat = re.compile(
+            r"(Technical Manual|Best Practice Guide|Best Practice Manual"
+            r"|Technical Guide|Decision Support Tools)$"
+        )
+        bad = []
+        for a in self.articles():
+            for r in a.get("references") or []:
+                t = r.get("title") or ""
+                if pat.search(t):
+                    bad.append(f"{a['id']}: {t}")
+        self.assertEqual(bad[:5], [], f"{len(bad)} template-shaped titles, e.g. {bad[:3]}")
+
+    def test_no_invented_commercial_strain_codes(self):
+        """Two MLF strain designations in a process table matched no real product.
+
+        Real strains are named by supplier catalogue code. Inventing one is the
+        same class of error as inventing a price: it looks specific, which is
+        exactly why it is dangerous.
+        """
+        import re
+
+        # No \b here: between a CJK character and a Latin letter Python sees two
+        # word characters, so there is no boundary and the pattern never fires.
+        # That silent failure is why this guard was written with explicit
+        # lookahead/lookbehind instead.
+        invented = [r"MStrain", r"Cyona\s*\d{3}"]
+        pat = re.compile("|".join(invented))
+
+        def walk(o):
+            if isinstance(o, dict):
+                for v in o.values():
+                    yield from walk(v)
+            elif isinstance(o, list):
+                for v in o:
+                    yield from walk(v)
+            elif isinstance(o, str):
+                yield o
+
+        hits = []
+        for a in self.articles():
+            for s in walk(a):
+                for m in pat.finditer(s):
+                    hits.append(f"{a['id']}: {m.group(0)}")
+        self.assertEqual(hits, [], f"invented strain codes: {hits}")
+
+    def test_every_article_relation_explains_itself(self):
+        """A related-chapter link with no reason renders as a bare title.
+
+        48 of 73 article relations carried only a machine key such as
+        `applies_biology_of`. The template shows `relation_zh` when present and
+        nothing otherwise, so readers got a list of titles with no statement of
+        why they were related.
+        """
+        bad = []
+        for a in self.articles():
+            for r in a.get("related_entities") or []:
+                if r.get("type") != "article":
+                    continue
+                if not (r.get("relation_zh") or "").strip():
+                    bad.append(f"{a['id']} → {r['id']} ({r.get('relation')})")
+        self.assertEqual(bad[:5], [], f"{len(bad)} unlabelled relations, e.g. {bad[:3]}")
+
+    def test_no_orphan_chapters(self):
+        """VT-006 and WM-008 had zero inlinks — reachable only by searching."""
+        ids = {a["id"] for a in self.articles()}
+        linked = set()
+        for a in self.articles():
+            for r in a.get("related_entities") or []:
+                if r.get("type") == "article" and r.get("id") in ids:
+                    linked.add(r["id"])
+        orphans = sorted(ids - linked)
+        self.assertEqual(orphans, [], f"chapters nothing links to: {orphans}")
 
     def test_completed_diagrams_exist_on_disk(self):
         for a in self.articles():

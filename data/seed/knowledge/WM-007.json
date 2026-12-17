@@ -31,7 +31,7 @@
     {
       "term_zh": "糖 - 酸平衡原则",
       "term_en": "Sugar-Acid Balance Principle",
-      "definition": "顶级甜酒的关键不在于绝对 sweetness level 而在于高酸对残糖的缓冲与清爽感维持"
+      "definition": "顶级甜酒的关键不在于绝对甜度高低，而在于高酸对残糖的缓冲与清爽感维持"
     }
   ],
   "scientific_principles": [
@@ -108,12 +108,14 @@
     {
       "type": "article",
       "id": "VT-010",
-      "relation": "harvest_timing_decisions_for_noble_rot_detection"
+      "relation": "harvest_timing_decisions_for_noble_rot_detection",
+      "relation_zh": "贵腐识别本身就是采收决策"
     },
     {
       "type": "article",
       "id": "WM-004",
-      "relation": "MLF_avoidance_strategy_to_preserve_acidity_balance"
+      "relation": "MLF_avoidance_strategy_to_preserve_acidity_balance",
+      "relation_zh": "避开 MLF 以保住酸度平衡"
     },
     {
       "type": "article",
@@ -142,21 +144,21 @@
     },
     {
       "source": "OIV (International Organisation of Vine and Wine)",
-      "title": "OIV International Code of Oenological Practices: Sweet Wine Production Methods",
+      "title": "国际酿酒法规汇编（甜型葡萄酒生产方法部分）",
       "url": "https://www.oiv.int/",
       "type": "official_document",
       "accessed": "2026-12-17"
     },
     {
       "source": "UC Davis Department of Viticulture and Enology",
-      "title": "Botrytis Cinerea Management and Ice Wine Protocols Technical Manual",
+      "title": "贵腐管理与冰酒工艺公开资料",
       "url": "https://wineserver.ucdavis.edu/",
       "type": "institution",
       "accessed": "2026-12-17"
     },
     {
       "source": "AWRI (Australian Wine Research Institute)",
-      "title": "Appassimento Techniques for Concentrated Flavors Best Practice Guide",
+      "title": "风干浓缩工艺公开资料",
       "url": "https://www.awri.com.au/",
       "type": "institution",
       "accessed": "2026-12-17"

@@ -84,7 +84,7 @@
       "metric": "新橡木桶单宁释放倍数",
       "value": "3-5×",
       "unit": "relative to old barrels",
-      "conditions": "第一年使用的法国橡木桶 compared to neutral second-year barrels",
+      "conditions": "对照组为使用过的旧桶（neutral second-year barrels）",
       "source": "Enology Department, UC Davis",
       "date": "2023",
       "provenance": "cited"
@@ -117,12 +117,14 @@
     {
       "type": "article",
       "id": "VT-010",
-      "relation": "harvest_timing_affects_YAN_initial_level"
+      "relation": "harvest_timing_affects_YAN_initial_level",
+      "relation_zh": "采收时机决定初始酵母营养状况"
     },
     {
       "type": "article",
       "id": "WM-004",
-      "relation": "MLF_synchronization_with_alcoholic_fermentation"
+      "relation": "MLF_synchronization_with_alcoholic_fermentation",
+      "relation_zh": "两个发酵在时间上重叠，需一并考虑"
     }
   ],
   "framework_variables": [
@@ -152,14 +154,14 @@
     },
     {
       "source": "UC Davis Department of Viticulture and Enology",
-      "title": "Fermentation Temperature Management Technical Guide",
+      "title": "发酵温度管理公开资料",
       "url": "https://wineserver.ucdavis.edu/",
       "type": "institution",
       "accessed": "2026-12-17"
     },
     {
       "source": "AWRI (Australian Wine Research Institute)",
-      "title": "Nitrogen Nutrition for Grapes and Wine: Best Practice Manual",
+      "title": "葡萄与葡萄酒氮营养公开资料",
       "url": "https://www.awri.com.au/",
       "type": "institution",
       "accessed": "2026-12-17"

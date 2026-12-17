@@ -115,12 +115,14 @@
     {
       "type": "article",
       "id": "VT-001",
-      "relation": "applies_biology_of"
+      "relation": "applies_biology_of",
+      "relation_zh": "把藤蔓生物学用于选址与定植决策"
     },
     {
       "type": "article",
       "id": "VT-005",
-      "relation": "depends_on_soil_of"
+      "relation": "depends_on_soil_of",
+      "relation_zh": "定植前必须已知的土壤条件"
     },
     {
       "type": "article",
@@ -155,14 +157,14 @@
     },
     {
       "source": "Wine Australia",
-      "title": "Vineyard Density and Training Systems Technical Manual",
+      "title": "种植密度与架式系统公开资料",
       "url": "https://www.wineaustralia.com/",
       "type": "institution",
       "accessed": "2026-12-17"
     },
     {
       "source": "AWRI (Australian Wine Research Institute)",
-      "title": "Phylloxera Resistance Monitoring and Management Strategies",
+      "title": "抗根瘤蚜监测与管理公开资料",
       "url": "https://www.awri.com.au/",
       "type": "institution",
       "accessed": "2026-12-17"
