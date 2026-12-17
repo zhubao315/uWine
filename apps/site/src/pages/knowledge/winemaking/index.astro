@@ -1,11 +1,13 @@
 ---
-import Layout from '../../../layouts/Layout.astro';
-import { SITE_BASE } from '../../../utils/constants';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import { getKnowledgeModule } from '../../../lib/data';
 
-const BASE_URL = SITE_BASE;
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
 
-// 12章导航结构 — href/status are resolved from the article data, not hard-coded.
+// Chapter order and titles live here; links and status come from the data so a
+// chapter can never be advertised as live before its article exists.
 const chapterMeta = [
   { id: 'WM-001', title_zh: '发酵科学基础：从糖到酒精的生化路径' },
   { id: 'WM-002', title_zh: '红葡萄酒酿造工艺：浸皮、萃取与单宁管理' },
@@ -22,16 +24,16 @@ const chapterMeta = [
 ];
 
 const STATUS_LABEL: Record<string, string> = {
-  basic: '基础知识',
-  research: '专业研究',
-  case_study: '案例分析',
+  basic: '基础',
+  research: '研究',
+  case_study: '案例',
   pending_verification: '待核验',
 };
 const STATUS_CLS: Record<string, string> = {
-  basic: 'bg-green-100 text-green-800',
-  research: 'bg-blue-100 text-blue-800',
-  case_study: 'bg-yellow-100 text-yellow-800',
-  pending_verification: 'bg-red-100 text-red-800',
+  basic: 'bg-vine/15 text-vine-dark',
+  research: 'bg-sky/25 text-ink/70',
+  case_study: 'bg-sun/30 text-ink/70',
+  pending_verification: 'bg-ink/10 text-ink/60',
 };
 
 const articleById = new Map(getKnowledgeModule('winemaking').map((a) => [a.id, a]));
@@ -40,168 +42,59 @@ const chapters = chapterMeta.map((c) => {
   const art = articleById.get(c.id);
   return {
     ...c,
-    href: art ? `${BASE_URL}/knowledge/${art.id.toLowerCase()}` : null,
+    href: art ? href(`knowledge/${art.id.toLowerCase()}`) : null,
     status: art ? (STATUS_LABEL[art.review_status] ?? '待核验') : '撰写中',
     statusCls: art ? (STATUS_CLS[art.review_status] ?? STATUS_CLS.pending_verification) : '',
   };
 });
 
-// 6种风格流程预览（来自winemaking.json）
-const flows = [
-  { id: 'flow-red', name_zh: '红葡萄酒', steps_count: 9, key_steps: ['浸皮/发酵', '压榨分离', 'MLF可选'] },
-  { id: 'flow-white', name_zh: '白葡萄酒', steps_count: 9, key_steps: ['压榨取汁', '控温发酵', '酒泥管理'] },
-  { id: 'flow-rose', name_zh: '桃红葡萄酒', steps_count: 6, key_steps: ['直接压榨/短浸皮', '低温发酵'] },
-  { id: 'flow-sparkling-traditional', name_zh: '起泡酒（传统法）', steps_count: 7, key_steps: ['瓶中二次发酵', '转瓶吐泥', '补液'] },
-  { id: 'flow-sparkling-tank', name_zh: '起泡酒（罐式法）', steps_count: 4, key_steps: ['罐中二发', '等压装瓶'] },
-  { id: 'flow-sweet', name_zh: '甜葡萄酒', steps_count: 5, key_steps: ['原料浓缩', '人为中止发酵'] }
-];
-
-// 15项技术卡分类统计
-const techniques = [
-  { category: '基础工艺', count: 4, items: ['酒精发酵', 'MLF', '压榨澄清', '采收分选'] },
-  { category: '浸皮萃取', count: 3, items: ['浸皮', '酒帽管理', 'CO2浸渍'] },
-  { category: '熟成技术', count: 4, items: ['橡木桶', '酒泥陈年', 'Flor雪莉', '橙酒'] },
-  { category: '特殊路径', count: 3, items: ['贵腐', '冰酒', '风干'] },
-  { category: '稳定处理', count: 1, items: ['澄清过滤'] }
-];
+const published = chapters.filter((c) => c.href).length;
 ---
 
-<Layout title="03 Winemaking | uWine Knowledge">
-  <main class="container mx-auto px-4 py-8 max-w-7xl">
-    <!-- Hero Section -->
-    <section class="mb-12 text-center">
-      <h1 class="text-4xl font-bold mb-4" style="color: #722F37;">03 Winemaking</h1>
-      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-        从葡萄破碎到成品装瓶的完整酿造科学体系。理解每一步操作的生化机制、工艺选择逻辑与风险控制要点，是打造高品质葡萄酒的基础。
-      </p>
-      <div class="mt-6 flex gap-4 justify-center flex-wrap">
-        <span class="px-4 py-2 bg-[#C9A86A] text-white rounded-full text-sm font-medium">12章系统课程</span>
-        <span class="px-4 py-2 bg-[#5B6236] text-white rounded-full text-sm font-medium">6种风格流程</span>
-        <span class="px-4 py-2 bg-[#722F37] text-white rounded-full text-sm font-medium">15项核心技术</span>
-      </div>
-    </section>
+<BaseLayout
+  title="03 · Winemaking 酿造工艺"
+  description="从葡萄破碎到装瓶的完整酿造工艺：发酵、浸皮萃取、熟成、稳定化与微生物控制。"
+>
+  <Breadcrumbs items={[
+    { label: '首页', href: href('') },
+    { label: '知识体系', href: href('knowledge/') },
+    { label: '03 · 酿造工艺' },
+  ]} />
 
-    <!-- Learning Path Recommendation -->
-    <section class="mb-12 bg-gradient-to-r from-[#FAF6EF] to-white p-8 rounded-lg border-l-4 border-[#C9A86A]">
-      <h2 class="text-2xl font-bold mb-4" style="color: #722F37;">📚 推荐学习路径</h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div>
-          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">初学者路线</h3>
-          <p class="text-sm text-gray-600">WM-001 → WM-002/003 → WM-004 → WM-006</p>
-          <p class="text-xs text-gray-500 mt-1">先掌握发酵基础，再分头深入红白主线</p>
-        </div>
-        <div>
-          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">进阶者路线</h3>
-          <p class="text-sm text-gray-600">WM-005 → WM-007 → WM-008 → WM-009</p>
-          <p class="text-xs text-gray-500 mt-1">聚焦熟成技术与特殊工艺路径</p>
-        </div>
-        <div>
-          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">实战导向路线</h3>
-          <p class="text-sm text-gray-600">WM-010 → WM-011 → WM-012</p>
-          <p class="text-xs text-gray-500 mt-1">从稳定化处理到产区案例整合</p>
-        </div>
-      </div>
-    </section>
+  <header class="mt-6">
+    <h1 class="font-display text-4xl font-bold text-ink">酿造工艺</h1>
+    <p class="mt-3 max-w-2xl text-lg leading-relaxed text-ink/75">
+      每一步操作都有机制、代价和风险。{published} / {chapters.length} 章已完成。
+    </p>
+  </header>
 
-    <!-- 12 Chapters Grid -->
-    <section class="mb-12">
-      <h2 class="text-3xl font-bold mb-6 text-center" style="color: #722F37;">📖 12章知识体系</h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {chapters.map((chapter) => (
-          chapter.href ? (
-            <a href={chapter.href} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
-              <div class="flex items-start justify-between mb-3">
-                <span class="text-xs font-mono text-[#C9A86A]">{chapter.id}</span>
-                <span class={`text-xs px-2 py-1 rounded ${chapter.statusCls}`}>{chapter.status}</span>
-              </div>
-              <h3 class="font-semibold text-lg mb-2" style="color: #722F37;">{chapter.title_zh}</h3>
-            </a>
-          ) : (
-            <div class="block p-6 bg-white/50 rounded-lg border border-dashed border-gray-300" aria-disabled="true">
-              <div class="flex items-start justify-between mb-3">
-                <span class="text-xs font-mono text-gray-400">{chapter.id}</span>
-                <span class="text-xs px-2 py-1 bg-gray-100 text-gray-500 rounded">{chapter.status}</span>
-              </div>
-              <h3 class="font-semibold text-lg mb-2 text-gray-500">{chapter.title_zh}</h3>
-            </div>
-          )
-        ))}
-      </div>
-    </section>
-
-    <!-- Style Flows Overview -->
-    <section class="mb-12">
-      <h2 class="text-3xl font-bold mb-6 text-center" style="color: #722F37;">🔄 6种风格流程</h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {flows.map((flow) => (
-          <div class="p-6 bg-white rounded-lg shadow border border-gray-200">
-            <h3 class="font-semibold text-xl mb-4" style="color: #5B6236;">{flow.name_zh}</h3>
-            <div class="space-y-2">
-              <p class="text-sm text-gray-600">
-                <span class="font-medium">步骤数:</span> {flow.steps_count}步
-              </p>
-              <div class="flex flex-wrap gap-2 mt-3">
-                {flow.key_steps.map((step) => (
-                  <span class="text-xs px-2 py-1 bg-[#FAF6EF] text-gray-700 rounded">{step}</span>
-                ))}
-              </div>
-            </div>
+  <section class="mt-10" aria-labelledby="chapters-heading">
+    <h2 id="chapters-heading" class="sr-only">章节</h2>
+    <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {chapters.map((chapter) => (
+        chapter.href ? (
+          <a href={chapter.href} class="card card-hover block">
+            <p class="flex items-center justify-between text-xs">
+              <span class="font-mono text-vine-dark">{chapter.id}</span>
+              <span class={`rounded px-1.5 py-0.5 font-semibold ${chapter.statusCls}`}>{chapter.status}</span>
+            </p>
+            <h3 class="mt-2 font-display text-base font-bold leading-snug text-ink">{chapter.title_zh}</h3>
+          </a>
+        ) : (
+          <div class="rounded-lg border border-dashed border-sun/60 p-5" aria-disabled="true">
+            <p class="flex items-center justify-between text-xs">
+              <span class="font-mono text-ink/40">{chapter.id}</span>
+              <span class="rounded bg-ink/5 px-1.5 py-0.5 text-ink/40">{chapter.status}</span>
+            </p>
+            <h3 class="mt-2 font-display text-base font-bold leading-snug text-ink/40">{chapter.title_zh}</h3>
           </div>
-        ))}
-      </div>
-    </section>
+        )
+      ))}
+    </div>
+  </section>
 
-    <!-- Techniques Categories -->
-    <section class="mb-12">
-      <h2 class="text-3xl font-bold mb-6 text-center" style="color: #722F37;">🛠️ 15项核心技术分类</h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-4">
-        {techniques.map((tech) => (
-          <div class="p-4 bg-white rounded-lg shadow border border-gray-200 text-center">
-            <div class="text-3xl font-bold mb-2" style="color: #C9A86A;">{tech.count}</div>
-            <h3 class="font-semibold mb-2" style="color: #5B6236;">{tech.category}</h3>
-            <p class="text-xs text-gray-500">{tech.items.join(' · ')}</p>
-          </div>
-        ))}
-      </div>
-    </section>
-
-    <!-- Quality Assurance Note -->
-    <section class="bg-[#FAF6EF] p-8 rounded-lg border-l-4 border-[#722F37]">
-      <h2 class="text-2xl font-bold mb-4" style="color: #722F37;">⚠️ 内容质量说明</h2>
-      <p class="text-gray-700 leading-relaxed">
-        当前Winemaking模块的15项技术卡与6种风格流程均基于通用酿造原理整理，<strong>尚未完成逐条权威来源核验</strong>（verification_status: pending）。我们承诺：
-      </p>
-      <ul class="list-disc list-inside mt-4 space-y-2 text-gray-700">
-        <li>所有关键数据将在Round 8-9中对照AWRI/OIV/UC Davis等权威资料逐条核验</li>
-        <li>未核验前不标注「已验证」，保持透明诚实</li>
-        <li>不使用任何酒庄专属参数作为行业标准（避免以偏概全）</li>
-        <li>争议工艺保留不同观点（如过度过滤是否损失风味）</li>
-      </ul>
-    </section>
-
-    <!-- Cross-Module Links -->
-    <section class="mt-12 pt-8 border-t border-gray-300">
-      <h2 class="text-2xl font-bold mb-4" style="color: #722F37;">🔗 关联知识模块</h2>
-      <div class="grid md:grid-cols-2 gap-6">
-        <a href={`${BASE_URL}/knowledge/viticulture`} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
-          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">← 02 Viticulture & Terroir</h3>
-          <p class="text-sm text-gray-600">从葡萄园到酿酒车间的前置知识：气候、土壤、品种与成熟度管理</p>
-        </a>
-        <a href={`${BASE_URL}/framework/`} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
-          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">→ 12 Variables Framework</h3>
-          <p class="text-sm text-gray-600">理解酿造决策如何影响最终风格的12个关键变量</p>
-        </a>
-      </div>
-    </section>
-  </main>
-</Layout>
-
-<style is:global>
-  /* Brand palette consistency */
-  :root {
-    --burgundy: #722F37;
-    --gold: #C9A86A;
-    --ivory: #FAF6EF;
-    --olive: #5B6236;
-  }
-</style>
+  <p class="rule-top mt-12 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+    <a href={href('knowledge/viticulture/')} class="text-vine-dark underline-offset-4 hover:underline">← 葡萄栽培与风土</a>
+    <a href={href('framework/')} class="text-vine-dark underline-offset-4 hover:underline">12 Variables 框架</a>
+  </p>
+</BaseLayout>

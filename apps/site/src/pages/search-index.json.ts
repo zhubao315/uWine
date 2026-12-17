@@ -1,9 +1,9 @@
 import type { APIRoute } from 'astro';
-import { getRegions, getWineries, getVariables, getIntelItemsAll, getGrapes } from '../lib/data';
+import { getRegions, getWineries, getVariables, getIntelItemsAll, getGrapes, getKnowledgeArticles } from '../lib/data';
 
-// Static search index (UX8): built once at build time from the same data
-// getters the pages use — no backend, no fake live results. Countries link
-// to their atlas section anchor (they have no detail page by design).
+// Static search index: built once at build time from the same data getters the
+// pages use — no backend, no fake live results. Countries link to their atlas
+// section anchor (they have no detail page by design).
 export const GET: APIRoute = () => {
   const base = import.meta.env.BASE_URL.endsWith('/')
     ? import.meta.env.BASE_URL
@@ -57,6 +57,24 @@ export const GET: APIRoute = () => {
       type: '葡萄品种',
       url: `${base}knowledge/grapes/${g.id}/`,
       hay: [g.zh, g.en, ...(g.synonyms ?? []), g.id].join(' ').toLowerCase(),
+    });
+  }
+  // Knowledge chapters. Body text is deliberately NOT indexed — it would make
+  // every article match almost any query. Title, summary and concepts only.
+  for (const a of getKnowledgeArticles()) {
+    entries.push({
+      title: a.title_zh,
+      sub: `${a.chapter} · ${a.category === 'viticulture' ? '葡萄栽培与风土' : '酿造工艺'}`,
+      type: '知识',
+      url: `${base}knowledge/${a.id.toLowerCase()}`,
+      hay: [
+        a.title_zh,
+        a.title_en ?? '',
+        a.summary ?? '',
+        ...(a.key_concepts ?? []).flatMap((c) => [c.term_zh, c.term_en ?? '']),
+        a.id,
+        a.chapter,
+      ].join(' ').toLowerCase(),
     });
   }
   // NOTE: synthetic demo signals are deliberately excluded from search

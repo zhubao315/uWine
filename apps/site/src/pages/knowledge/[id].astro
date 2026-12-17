@@ -56,7 +56,7 @@ function renderBody(md: string): string {
 
     if (line.trim().startsWith('```')) {
       closeList(); closeTable();
-      out.push(inCode ? '</code></pre>' : '<pre class="my-4 overflow-x-auto rounded-lg bg-parchment p-4 text-xs leading-relaxed"><code>');
+      out.push(inCode ? '</code></pre>' : '<pre class="my-5 overflow-x-auto rounded-lg bg-parchment/70 p-4 text-[13px] leading-relaxed"><code>');
       inCode = !inCode;
       continue;
     }
@@ -66,46 +66,69 @@ function renderBody(md: string): string {
       const cells = line.split('|').slice(1, -1).map((c) => c.trim());
       const isSep = cells.every((c) => /^:?-{2,}:?$/.test(c));
       if (isSep) continue;
+      // Tables use rules between rows only. Full cell borders on every side
+      // turn dense data into a grid of boxes and destroy the reading rhythm.
       if (!inTable) {
         closeList();
-        out.push('<div class="my-5 overflow-x-auto"><table class="w-full border-collapse text-sm"><thead><tr>');
-        for (const c of cells) out.push(`<th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">${inline(c)}</th>`);
+        out.push('<div class="my-6 overflow-x-auto"><table class="w-full border-collapse text-sm"><thead><tr class="border-b border-sun">');
+        for (const c of cells) out.push(`<th class="py-2 pr-5 text-left font-semibold text-ink/55">${inline(c)}</th>`);
         out.push('</tr></thead><tbody>');
         inTable = true;
       } else {
-        out.push('<tr>');
-        for (const c of cells) out.push(`<td class="border border-sun px-3 py-2 align-top text-ink/80">${inline(c)}</td>`);
+        out.push('<tr class="border-b border-sun/40">');
+        for (const c of cells) out.push(`<td class="py-2.5 pr-5 align-top text-ink/80">${inline(c)}</td>`);
         out.push('</tr>');
       }
       continue;
     }
     closeTable();
 
-    if (/^####\s+/.test(line)) { closeList(); out.push(`<h4 class="mt-5 font-display text-base font-bold text-ink">${inline(line.replace(/^####\s+/, ''))}</h4>`); continue; }
-    if (/^###\s+/.test(line)) { closeList(); out.push(`<h3 class="mt-6 font-display text-lg font-bold text-ink">${inline(line.replace(/^###\s+/, ''))}</h3>`); continue; }
-    if (/^##\s+/.test(line))  { closeList(); out.push(`<h2 class="mt-8 border-b border-sun pb-2 font-display text-xl font-bold text-vine-dark">${inline(line.replace(/^##\s+/, ''))}</h2>`); continue; }
-    if (/^#\s+/.test(line))   { closeList(); out.push(`<h2 class="mt-8 font-display text-2xl font-bold text-ink">${inline(line.replace(/^#\s+/, ''))}</h2>`); continue; }
+    if (/^####\s+/.test(line)) { closeList(); out.push(`<h4 class="mt-6 font-display text-base font-bold text-ink">${inline(line.replace(/^####\s+/, ''))}</h4>`); continue; }
+    if (/^###\s+/.test(line)) { closeList(); out.push(`<h3 class="mt-7 font-display text-lg font-bold text-ink">${inline(line.replace(/^###\s+/, ''))}</h3>`); continue; }
+    if (/^##\s+/.test(line))  { closeList(); out.push(`<h2 class="mt-12 font-display text-2xl font-bold text-ink">${inline(line.replace(/^##\s+/, ''))}</h2>`); continue; }
+    if (/^#\s+/.test(line))   { closeList(); out.push(`<h2 class="mt-12 font-display text-2xl font-bold text-ink">${inline(line.replace(/^#\s+/, ''))}</h2>`); continue; }
 
     if (/^\s*[-*]\s+/.test(line)) {
-      if (!inList) { out.push('<ul class="my-3 list-disc space-y-1.5 pl-6 text-ink/80">'); inList = true; }
-      out.push(`<li>${inline(line.replace(/^\s*[-*]\s+/, ''))}</li>`);
+      if (!inList) { out.push('<ul class="my-4 space-y-2 pl-5 text-ink/85">'); inList = true; }
+      out.push(`<li class="relative pl-1 before:absolute before:-left-4 before:top-[0.7em] before:h-1 before:w-1 before:rounded-full before:bg-sun">${inline(line.replace(/^\s*[-*]\s+/, ''))}</li>`);
       continue;
     }
     if (/^\s*\d+\.\s+/.test(line)) {
       closeList();
-      out.push(`<p class="my-2 pl-6 text-ink/80 -indent-6">${inline(line)}</p>`);
+      out.push(`<p class="my-2 pl-6 text-ink/85 -indent-6">${inline(line)}</p>`);
       continue;
     }
 
     closeList();
 
     if (line.trim() === '') continue;
-    out.push(`<p class="my-3 leading-relaxed text-ink/85">${inline(line)}</p>`);
+    out.push(`<p class="my-4 leading-[1.8] text-ink/85">${inline(line)}</p>`);
   }
 
   closeList(); closeTable();
   if (inCode) out.push('</code></pre>');
   return out.join('\n');
+}
+
+// Status glyphs in article tables carry real meaning (yes / no / caution), but
+// emoji render differently across platforms and vanish entirely in some fonts.
+// Swap them for short text labels so the meaning survives everywhere.
+const STATUS_GLYPH: Array<[RegExp, string]> = [
+  [/✅\s*/g, '<span class="font-semibold text-success">是</span>'],
+  [/❌\s*/g, '<span class="font-semibold text-danger">否</span>'],
+  [/⚠️?\s*/g, '<span class="font-semibold text-sun-dark">注意</span>'],
+  [/🔴\s*/g, '<span class="font-semibold text-danger">高</span>'],
+  [/🟠\s*/g, '<span class="font-semibold text-sun-dark">偏高</span>'],
+  [/🟡\s*/g, '<span class="font-semibold text-ink/60">中</span>'],
+  [/🟢\s*/g, '<span class="font-semibold text-success">低</span>'],
+  [/💡\s*/g, ''],
+  [/🌱\s*/g, ''],
+];
+
+function normalizeGlyphs(html: string): string {
+  let out = html;
+  for (const [re, replacement] of STATUS_GLYPH) out = out.replace(re, replacement);
+  return out;
 }
 
 const bodyHtml = article.body ? renderBody(article.body) : '';
@@ -154,7 +177,7 @@ function withAnchors(html: string): string {
   });
 }
 const seenIds = new Set<string>();
-const bodyWithAnchors = withAnchors(bodyHtml);
+const bodyWithAnchors = normalizeGlyphs(withAnchors(bodyHtml));
 
 // Sibling navigation within the same module
 const siblings = getKnowledgeArticles()
@@ -164,17 +187,34 @@ const idx = siblings.findIndex((a) => a.id === article.id);
 const prev = idx > 0 ? siblings[idx - 1] : undefined;
 const next = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : undefined;
 
-// Resolve related entities to internal links where possible
-function relatedHref(rel: { type: string; id: string }): string | null {
-  if (rel.type === 'article') return href(`knowledge/${rel.id.toLowerCase()}`);
-  if (rel.type === 'variable') return href(`framework#${rel.id}`);
+// Resolve related entities to real titles. "文章 VT-004" tells the reader
+// nothing; the chapter title does.
+const allArticles = getKnowledgeArticles();
+function relatedLink(rel: { type: string; id: string }): { href: string; label: string } | null {
+  if (rel.type === 'article') {
+    const target = allArticles.find((a) => a.id === rel.id);
+    return {
+      href: href(`knowledge/${rel.id.toLowerCase()}`),
+      label: target ? `${target.chapter} ${target.title_zh}` : rel.id,
+    };
+  }
+  if (rel.type === 'variable') {
+    return { href: href(`framework#${rel.id}`), label: `12 Variables · ${rel.id}` };
+  }
   return null;
 }
 
 const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}` : ''} · uWine Knowledge`;
+
+// Which sections are worth surfacing in the outline. Boilerplate that every
+// article shares is not navigation — it is furniture.
+const NAV_SKIP = new Set(['常见误区与科学纠正', '参考资料', '关联知识']);
+const navOutline = outline.filter((h) => !NAV_SKIP.has(h));
 ---
 
 <BaseLayout title={title} description={article.summary ?? ''}>
+  <div class="read-progress" data-read-progress aria-hidden="true"></div>
+
   <Breadcrumbs items={[
     { label: '首页', href: href('') },
     { label: '知识体系', href: href('knowledge/') },
@@ -182,168 +222,137 @@ const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}`
     { label: article.chapter },
   ]} />
 
-  <article class="mx-auto mt-6 max-w-4xl">
-    <!-- Header -->
-    <header class="mb-8">
-      <div class="flex flex-wrap items-center gap-3 text-sm text-ink/60">
+  <article class="mx-auto mt-6 max-w-3xl">
+    <!-- Header: identity first, metadata second, nothing decorative. -->
+    <header class="mb-10">
+      <p class="flex items-center gap-2 text-sm text-ink/55">
         <span class="font-mono">{article.chapter}</span>
-        <span aria-hidden="true">·</span>
-        <span class={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${status.cls}`}>{status.label}</span>
-        {article.reading_time_minutes && (
-          <>
-            <span aria-hidden="true">·</span>
-            <span>阅读约 {article.reading_time_minutes} 分钟</span>
-          </>
-        )}
-      </div>
+        <span class={`rounded px-1.5 py-0.5 text-xs font-semibold ${status.cls}`}>{status.label}</span>
+      </p>
 
-      <h1 class="mt-3 font-display text-3xl font-bold leading-tight text-ink">{article.title_zh}</h1>
-      {article.title_en && <p class="mt-1 text-lg text-ink/60">{article.title_en}</p>}
-      {article.summary && <p class="mt-4 max-w-3xl text-ink/80">{article.summary}</p>}
-
-      <div class="mt-4 flex flex-wrap items-center gap-4 text-xs text-ink/50">
-        {article.updated_at && <span>更新于 {article.updated_at.slice(0, 10)}</span>}
-        <span>ID: {article.id}</span>
-      </div>
+      <h1 class="mt-3 font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">{article.title_zh}</h1>
+      {article.summary && <p class="mt-4 text-lg leading-relaxed text-ink/75">{article.summary}</p>}
 
       {article.review_status === 'pending_verification' && (
-        <p class="mt-4 rounded-lg border-l-4 border-red-400 bg-red-50 p-4 text-sm text-red-900">
-          本章节内容<strong>尚待官方资料核验</strong>。数据点标注了来源与测量条件，但未经独立复核前请勿作为决策依据。
+        <p class="mt-5 border-l-2 border-danger pl-3 text-sm text-ink/70">
+          本章尚待核验，请勿作为决策依据。
         </p>
       )}
     </header>
 
-    {/* ---- 总：本篇导读（先给结论与结构，再进入分述） ---- */}
-    <nav class="mb-10 rounded-xl border border-sun bg-parchment/60 p-5 sm:p-6" aria-labelledby="overview-heading">
-      <h2 id="overview-heading" class="font-display text-lg font-bold text-vine-dark">本篇导读</h2>
+    {/* ---- 总：先给结论 ---- */}
+    {(article.scientific_principles ?? []).length > 0 && (
+      <section class="mb-10" aria-labelledby="takeaways">
+        <h2 id="takeaways" class="sr-only">要点</h2>
+        <ul class="space-y-3 border-l-2 border-sun pl-5">
+          {(article.scientific_principles ?? []).slice(0, 3).map((p) => (
+            <li class="leading-relaxed text-ink/85">{p}</li>
+          ))}
+        </ul>
+      </section>
+    )}
 
-      {(article.scientific_principles ?? []).length > 0 && (
-        <>
-          <p class="mt-3 text-sm font-semibold text-ink/70">先记住这几点</p>
-          <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-ink/85">
-            {(article.scientific_principles ?? []).slice(0, 3).map((p) => (
-              <li class="flex gap-2">
-                <span aria-hidden="true" class="mt-1 shrink-0 text-vine-dark">▸</span>
-                <span>{p}</span>
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
-
-      {outline.length > 0 && (
-        <>
-          <p class="mt-5 text-sm font-semibold text-ink/70">本章结构</p>
-          <ol class="mt-2 grid gap-1.5 sm:grid-cols-2">
-            {outline.map((h, i) => (
-              <li class="text-sm">
-                <a href={`#${slugify(h)}`} class="text-ink/80 underline-offset-4 hover:text-vine-dark hover:underline">
-                  <span class="mr-1.5 font-mono text-xs text-vine-dark">{String(i + 1).padStart(2, '0')}</span>
-                  {h}
-                </a>
-              </li>
-            ))}
-          </ol>
-        </>
-      )}
-
-      <div class="mt-5 flex flex-wrap gap-x-6 gap-y-1 border-t border-sun/70 pt-4 text-xs text-ink/60">
-        {(article.key_concepts ?? []).length > 0 && <span>{(article.key_concepts ?? []).length} 个核心概念</span>}
-        {(article.data_points ?? []).length > 0 && <span>{(article.data_points ?? []).length} 个关键数据点</span>}
-        {(article.common_misconceptions ?? []).length > 0 && <span>{(article.common_misconceptions ?? []).length} 条误区纠正</span>}
-        {(article.references ?? []).length > 0 && <span>{(article.references ?? []).length} 条参考资料</span>}
-      </div>
-    </nav>
+    {/* ---- 总：本章结构（可折叠，默认收起）---- */}
+    {navOutline.length > 1 && (
+      <details class="reveal mb-10">
+        <summary class="flex items-center gap-2 text-sm font-semibold text-vine-dark">
+          <svg class="reveal-caret h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 6 6 6-6 6" />
+          </svg>
+          本章 {navOutline.length} 节
+        </summary>
+        <div class="reveal-body">
+          <div>
+            <ol class="mt-3 space-y-1.5 pl-6 text-sm">
+              {navOutline.map((h) => (
+                <li>
+                  <a href={`#${slugify(h)}`} class="text-ink/70 underline-offset-4 hover:text-vine-dark hover:underline">{h}</a>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </details>
+    )}
 
     {/* ---- 分：图示 ---- */}
-    {(article.diagrams ?? []).length > 0 && (
+    {(article.diagrams ?? []).filter((g) => g.src && g.status === 'completed').length > 0 && (
       <section class="mb-10" aria-labelledby="diagrams-heading">
-        <h2 id="diagrams-heading" class="font-display text-xl font-bold text-ink">图示</h2>
-        <div class="mt-4 space-y-6">
-          {(article.diagrams ?? []).filter((g) => g.src && g.status === 'completed').map((g) => (
-            <figure class="overflow-hidden rounded-lg border border-sun bg-white/70">
-              <a href={href((g.src as string).replace(/^\//, ''))} class="block bg-parchment/50 p-4" title="点击查看原图">
-                <img
-                  src={href((g.src as string).replace(/^\//, ''))}
-                  alt={g.alt}
-                  loading="lazy"
-                  class="mx-auto h-auto w-full max-w-3xl"
-                />
-              </a>
-              <figcaption class="border-t border-sun px-4 py-3 text-sm">
-                <p class="font-semibold text-ink">{g.title_zh}</p>
-                {g.caption && <p class="mt-1 text-ink/75">{g.caption}</p>}
-                <p class="mt-2 text-xs text-ink/50">
-                  原创示意图 · uWine Knowledge Team · CC BY-SA 4.0
-                  {g.status === 'completed' ? '' : ' · 制作中'}
-                </p>
-              </figcaption>
-            </figure>
-          ))}
-        </div>
+        <h2 id="diagrams-heading" class="sr-only">图示</h2>
+        {(article.diagrams ?? []).filter((g) => g.src && g.status === 'completed').map((g) => (
+          <figure class="mb-6">
+            <img
+              src={href((g.src as string).replace(/^\//, ''))}
+              alt={g.alt}
+              loading="lazy"
+              class="mx-auto h-auto w-full rounded-lg border border-sun/50 bg-white"
+            />
+            <figcaption class="mt-2 text-sm leading-relaxed text-ink/70">
+              {g.caption ?? g.title_zh}
+              <span class="ml-1 text-ink/45">CC BY-SA 4.0</span>
+            </figcaption>
+          </figure>
+        ))}
       </section>
     )}
 
-    {/* ---- 分：核心概念 ---- */}
-    {(article.key_concepts ?? []).length > 0 && (
-      <section class="mb-10" aria-labelledby="concepts">
-        <h2 id="concepts" class="font-display text-xl font-bold text-ink">核心概念</h2>
-        <dl class="mt-4 grid gap-4 sm:grid-cols-2">
-          {(article.key_concepts ?? []).map((c) => (
-            <div class="rounded-lg border border-sun bg-white/70 p-4">
-              <dt class="font-semibold text-vine-dark">{c.term_zh}</dt>
-              {c.term_en && <dd class="mt-0.5 text-xs text-ink/50">{c.term_en}</dd>}
-              <dd class="mt-2 text-sm leading-relaxed text-ink/80">{c.definition}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-    )}
-
-    <!-- Body -->
+    {/* ---- 分：正文 ---- */}
     {bodyHtml && (
       <div class="max-w-none" set:html={bodyWithAnchors} />
     )}
 
-    <!-- Scientific principles -->
-    {(article.scientific_principles ?? []).length > 0 && (
-      <section class="mt-10 rounded-lg border-l-4 border-vine-dark bg-parchment p-5" aria-labelledby="principles">
-        <h2 id="principles" class="font-display text-lg font-bold text-vine-dark">科学原理要点</h2>
-        <ol class="mt-3 list-decimal space-y-2 pl-6 text-sm leading-relaxed text-ink/80">
-          {(article.scientific_principles ?? []).map((p) => <li>{p}</li>)}
-        </ol>
-      </section>
+    {/* ---- 分：核心概念（按需展开，不占首屏）---- */}
+    {(article.key_concepts ?? []).length > 0 && (
+      <details class="reveal rule-top mt-12">
+        <summary class="flex items-center gap-2 font-display text-lg font-bold text-ink">
+          <svg class="reveal-caret h-4 w-4 text-vine-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 6 6 6-6 6" />
+          </svg>
+          核心概念 {(article.key_concepts ?? []).length} 条
+        </summary>
+        <div class="reveal-body">
+          <div>
+            <dl class="mt-4 space-y-4">
+              {(article.key_concepts ?? []).map((c) => (
+                <div>
+                  <dt class="font-semibold text-ink">{c.term_zh}</dt>
+                  <dd class="mt-1 text-sm leading-relaxed text-ink/75">{c.definition}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
+      </details>
     )}
 
-    <!-- Data points -->
+    {/* ---- 分：关键数据点 ---- */}
     {(article.data_points ?? []).length > 0 && (
-      <section class="mt-10" aria-labelledby="datapoints">
-        <h2 id="datapoints" class="font-display text-xl font-bold text-ink">关键数据点</h2>
-        <p class="mt-1 text-sm text-ink/60">每项数据均标注数值、单位、测量条件与来源。</p>
+      <section class="rule-top mt-12" aria-labelledby="datapoints">
+        <h2 id="datapoints" class="font-display text-lg font-bold text-ink">关键数据</h2>
         <div class="mt-4 overflow-x-auto">
           <table class="w-full border-collapse text-sm">
             <thead>
-              <tr>
-                <th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">指标</th>
-                <th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">数值</th>
-                <th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">测量条件</th>
-                <th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">来源 / 日期</th>
+              <tr class="border-b border-sun">
+                <th class="py-2 pr-4 text-left font-semibold text-ink/60">指标</th>
+                <th class="py-2 pr-4 text-left font-semibold text-ink/60">数值</th>
+                <th class="py-2 pr-4 text-left font-semibold text-ink/60">条件</th>
+                <th class="py-2 text-left font-semibold text-ink/60">来源</th>
               </tr>
             </thead>
             <tbody>
               {(article.data_points ?? []).map((d) => (
-                <tr>
-                  <td class="border border-sun px-3 py-2 align-top text-ink/80">{d.metric}</td>
-                  <td class="border border-sun px-3 py-2 align-top font-mono whitespace-nowrap text-vine-dark">
+                <tr class="border-b border-sun/40 align-top">
+                  <td class="py-2.5 pr-4 text-ink/80">{d.metric}</td>
+                  <td class="whitespace-nowrap py-2.5 pr-4 font-mono text-vine-dark">
                     {d.value}{d.unit ? ` ${d.unit}` : ''}
                   </td>
-                  <td class="border border-sun px-3 py-2 align-top text-ink/70">{d.conditions ?? '—'}</td>
-                  <td class="border border-sun px-3 py-2 align-top text-ink/60">
+                  <td class="py-2.5 pr-4 text-ink/60">{d.conditions ?? '—'}</td>
+                  <td class="py-2.5 text-ink/60">
                     {d.source ?? '未标注'}{d.date ? ` · ${d.date}` : ''}
                     {d.provenance && d.provenance !== 'cited' && (
                       <span
-                        class={`ml-1.5 inline-block rounded px-1.5 py-0.5 text-[10px] font-semibold align-middle ${
-                          d.provenance === 'institution' ? 'bg-amber-100 text-amber-800' : 'bg-gray-200 text-gray-700'
+                        class={`ml-1 whitespace-nowrap rounded px-1 py-0.5 text-[10px] font-semibold ${
+                          d.provenance === 'institution' ? 'bg-sun/25 text-ink/70' : 'bg-ink/10 text-ink/60'
                         }`}
                         title={PROVENANCE_NOTE[d.provenance]}
                       >
@@ -359,82 +368,128 @@ const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}`
       </section>
     )}
 
-    <!-- Misconceptions -->
+    {/* ---- 分：误区纠正（按需展开）---- */}
     {(article.common_misconceptions ?? []).length > 0 && (
-      <section class="mt-10" aria-labelledby="misconceptions">
-        <h2 id="misconceptions" class="font-display text-xl font-bold text-ink">常见误区与纠正</h2>
-        <div class="mt-4 space-y-3">
-          {(article.common_misconceptions ?? []).map((m) => (
-            <div class="rounded-lg border border-sun bg-white/70 p-4">
-              <p class="text-sm font-semibold text-red-800">✗ {m.misconception}</p>
-              <p class="mt-2 text-sm leading-relaxed text-ink/80">→ {m.correction}</p>
-            </div>
-          ))}
+      <details class="reveal rule-top mt-12">
+        <summary class="flex items-center gap-2 font-display text-lg font-bold text-ink">
+          <svg class="reveal-caret h-4 w-4 text-vine-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 6 6 6-6 6" />
+          </svg>
+          常见误区 {(article.common_misconceptions ?? []).length} 条
+        </summary>
+        <div class="reveal-body">
+          <div>
+            <dl class="mt-4 space-y-5">
+              {(article.common_misconceptions ?? []).map((m) => (
+                <div>
+                  <dt class="text-sm font-semibold text-ink">{m.misconception}</dt>
+                  <dd class="mt-1 text-sm leading-relaxed text-ink/75">{m.correction}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </div>
-      </section>
+      </details>
     )}
 
-    <!-- Related knowledge -->
-    {(article.related_entities ?? []).length > 0 && (
-      <section class="mt-12 border-t border-sun pt-8" aria-labelledby="related">
-        <h2 id="related" class="font-display text-xl font-bold text-ink">相关知识</h2>
-        <div class="mt-4 grid gap-3 sm:grid-cols-2">
-          {(article.related_entities ?? []).map((rel) => {
-            const h = relatedHref(rel);
-            const label = rel.type === 'article' ? `文章 ${rel.id}` : rel.type === 'variable' ? `12 Variables · ${rel.id}` : rel.id;
-            return h ? (
-              <a href={h} class="rounded-lg border border-sun bg-white/70 p-4 text-sm transition hover:border-vine-dark">
-                <span class="font-semibold text-vine-dark">{label}</span>
-                {rel.relation && <span class="mt-1 block text-xs text-ink/60">{rel.relation}</span>}
-              </a>
-            ) : (
-              <div class="rounded-lg border border-sun bg-white/40 p-4 text-sm text-ink/60">
-                <span>{label}</span>
-                {rel.relation && <span class="mt-1 block text-xs">{rel.relation}</span>}
-              </div>
-            );
-          })}
-        </div>
-      </section>
-    )}
-
-    <!-- References -->
+    {/* ---- 分：参考资料（按需展开）---- */}
     {(article.references ?? []).length > 0 && (
-      <section class="mt-8 border-t border-sun pt-6" aria-labelledby="refs">
-        <h2 id="refs" class="font-display text-lg font-bold text-ink">参考资料</h2>
-        <ol class="mt-3 list-decimal space-y-2 pl-5 text-sm text-ink/70">
-          {(article.references ?? []).map((r) => (
-            <li>
-              {r.url
-                ? <a href={r.url} rel="noopener noreferrer" class="text-vine-dark underline hover:text-ink">{r.source}</a>
-                : <span>{r.source}</span>}
-              {r.title && <span> — </span>}
-              {r.title && <em>{r.title}</em>}
-              {r.date && <span> ({r.date})</span>}
-              {r.accessed && <span class="text-ink/50"> · 访问于 {r.accessed}</span>}
-            </li>
-          ))}
-        </ol>
-      </section>
+      <details class="reveal rule-top mt-12">
+        <summary class="flex items-center gap-2 font-display text-lg font-bold text-ink">
+          <svg class="reveal-caret h-4 w-4 text-vine-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 6 6 6-6 6" />
+          </svg>
+          参考资料 {(article.references ?? []).length} 条
+        </summary>
+        <div class="reveal-body">
+          <div>
+            <ol class="mt-4 space-y-2 pl-5 text-sm text-ink/70">
+              {(article.references ?? []).map((r) => (
+                <li class="list-decimal">
+                  {r.url
+                    ? <a href={r.url} rel="noopener noreferrer" class="text-vine-dark underline-offset-4 hover:underline">{r.source}</a>
+                    : <span>{r.source}</span>}
+                  {r.title && <span> — </span>}
+                  {r.title && <em>{r.title}</em>}
+                  {r.date && <span> ({r.date})</span>}
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </details>
     )}
 
-    <!-- Prev / next -->
-    <nav class="mt-12 flex items-center justify-between gap-4 border-t border-sun pt-6 text-sm">
+    {/* ---- 分：延伸阅读（按需展开）---- */}
+    {(article.related_entities ?? []).length > 0 && (
+      <details class="reveal rule-top mt-12">
+        <summary class="flex items-center gap-2 font-display text-lg font-bold text-ink">
+          <svg class="reveal-caret h-4 w-4 text-vine-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 6 6 6-6 6" />
+          </svg>
+          延伸阅读 {(article.related_entities ?? []).length} 篇
+        </summary>
+        <div class="reveal-body">
+          <div>
+            <ul class="mt-4 space-y-2">
+              {(article.related_entities ?? []).map((rel) => {
+                const link = relatedLink(rel);
+                return link ? (
+                  <li>
+                    <a href={link.href} class="text-sm text-vine-dark underline-offset-4 hover:underline">{link.label}</a>
+                  </li>
+                ) : null;
+              })}
+            </ul>
+          </div>
+        </div>
+      </details>
+    )}
+
+    {/* ---- Prev / next：唯一的主行动区 ---- */}
+    <nav class="rule-top mt-12 flex items-stretch justify-between gap-6" aria-label="章节导航">
       <div class="min-w-0 flex-1">
         {prev && (
-          <a href={href(`knowledge/${prev.id.toLowerCase()}`)} class="block truncate text-vine-dark underline hover:text-ink">
-            ← {prev.chapter} {prev.title_zh}
+          <a href={href(`knowledge/${prev.id.toLowerCase()}`)} class="btn-quiet h-full w-full flex-col !items-start !px-4 !py-3 text-left">
+            <span class="text-xs font-normal text-ink/50">上一章</span>
+            <span class="mt-0.5 line-clamp-2 font-semibold">{prev.title_zh}</span>
           </a>
         )}
       </div>
-      <a href={href(moduleHref)} class="shrink-0 text-vine-dark underline hover:text-ink">返回模块 →</a>
-      <div class="min-w-0 flex-1 text-right">
+      <div class="min-w-0 flex-1">
         {next && (
-          <a href={href(`knowledge/${next.id.toLowerCase()}`)} class="block truncate text-vine-dark underline hover:text-ink">
-            {next.chapter} {next.title_zh} →
+          <a href={href(`knowledge/${next.id.toLowerCase()}`)} class="btn-primary h-full w-full flex-col !items-end !px-4 !py-3 text-right">
+            <span class="text-xs font-normal opacity-70">下一章</span>
+            <span class="mt-0.5 line-clamp-2">{next.title_zh}</span>
           </a>
         )}
       </div>
     </nav>
+
+    <p class="mt-6 text-center">
+      <a href={href(moduleHref)} class="text-sm text-ink/55 underline-offset-4 hover:text-vine-dark hover:underline">
+        返回{moduleLabel}
+      </a>
+    </p>
   </article>
+
+  <script>
+    // Reading progress: one scroll listener, rAF-throttled. The bar answers
+    // "how far along am I" without a percentage readout.
+    const bar = document.querySelector<HTMLElement>('[data-read-progress]');
+    if (bar) {
+      let ticking = false;
+      const update = () => {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        bar.style.setProperty('--read', String(ratio));
+        ticking = false;
+      };
+      window.addEventListener('scroll', () => {
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      update();
+    }
+  </script>
 </BaseLayout>

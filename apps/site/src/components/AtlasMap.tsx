@@ -357,8 +357,7 @@ export default function AtlasMap({
 
   return (
     <div>
-      <div className="mb-2 flex flex-wrap items-center gap-2" role="group" aria-label="地图层级开关">
-        <span className="text-xs font-bold uppercase tracking-widest text-vine-dark">分级展开</span>
+      <div className="mb-2 flex flex-wrap items-center gap-2" role="group" aria-label="地图层级">
         {MODE_BUTTONS.map((b) => (
           <button
             key={b.key}

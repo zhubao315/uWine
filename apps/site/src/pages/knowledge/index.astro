@@ -34,7 +34,7 @@ const href = (p: string) => `${base}${p}`;
       ].map((d) => (
         <a href={href(d.url)} class="group rounded-lg border border-sun bg-white/70 p-5 hover:border-vine-dark">
           <div class="flex items-start justify-between gap-2">
-            <p class="text-xs font-bold tracking-widest text-vine-dark">{d.no} · {d.en}</p>
+            <p class="text-xs font-semibold text-vine-dark">{d.no}</p>
             {d.meta && (
               <span class="shrink-0 rounded-full bg-parchment px-2 py-0.5 text-[11px] font-semibold text-ink/60">{d.meta}</span>
             )}
@@ -96,11 +96,8 @@ const href = (p: string) => `${base}${p}`;
         const v = varById.get(m.variableId);
         return (
           <article class="rounded-lg border border-sun/70 bg-white/70 p-5">
-            <p class="text-xs font-bold uppercase tracking-widest text-vine-dark">第 {m.chapter} 章 · {v?.concept ?? ''}</p>
-            <h3 class="mt-1 font-display text-lg font-bold text-ink">{m.title}</h3>
-            <p class="mt-1 font-mono text-xs text-ink/60">{m.manual}.md</p>
-            <p class="mt-2 text-sm text-ink/80">{v?.plain ?? ''}</p>
-            <p class="mt-1 text-sm text-ink/70">实验：{v?.experiment ?? '—'}</p>
+            <h3 class="font-display text-lg font-bold text-ink">{m.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/80">{v?.plain ?? ''}</p>
             <a class="mt-3 inline-block text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={`${href('framework/')}#v-${m.variableId}`}>
               查看变量定义 →
             </a>

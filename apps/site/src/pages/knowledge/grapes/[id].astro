@@ -273,10 +273,10 @@ const jsonLd = {
       <a class="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href('discovery/')}>品鉴实验室</a>
       <a class="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href('knowledge/grapes/')}>← 返回品种库</a>
     </p>
-    <p class="mt-3 text-xs text-ink/60">
+    <p class="mt-3 text-xs text-ink/55">
       {g.verification_status === 'verified'
-        ? `核验状态：已交叉核验（对照维基百科条目，证据见 data/raw/grape-verification.json）。${g.verification_evidence ?? ''} ${g.vivc ? 'OIV 描述符复核仍为升级路径。' : 'OIV/VIVC 一手复核为后续升级路径。'}图片为真实摄影（维基共享授权，逐图署名），不使用生成图。`
-        : '核验状态：待官方复核。起源/亲本/栽培细节下一步对照 OIV 品种描述符与 VIVC 目录逐条升级；图片为真实摄影（维基共享授权，逐图署名），不使用生成图。'}
+        ? `已对照维基百科条目交叉核验${g.verification_evidence ? `（${g.verification_evidence}）` : ''}。图片为真实摄影，逐图署名。`
+        : '待官方复核：起源、亲本与栽培细节尚需对照 OIV 品种描述符与 VIVC 目录逐条确认。'}
     </p>
     {g.vivc && (
       <div class="mt-3 rounded-lg border border-success/40 bg-success/5 p-3 text-xs">

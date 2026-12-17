@@ -70,16 +70,29 @@ table {
   border-radius: 4px;
 }
 
-/* UX2: consistent micro-transitions on interactive elements.
-   Transform-free by default so layout never shifts; hover lifts live on .card-hover. */
+/* ---- Motion system -------------------------------------------------------
+   Two curves, each with a job:
+   --ease-out   enter/expand — fast start, soft land (things arriving)
+   --ease-in    leave/collapse — slow start, quick exit (things going away)
+   Nothing uses linear or bounce. Durations are short enough that repeated
+   interaction never feels laggy, long enough to read as continuous. */
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+}
+
+/* Interactive elements change state without moving layout. */
 a,
 button,
 select,
 input,
 summary {
   transition-property: color, background-color, border-color, opacity;
-  transition-duration: 0.15s;
-  transition-timing-function: ease;
+  transition-duration: var(--dur-fast);
+  transition-timing-function: var(--ease-out);
 }
 
 /* UX2: honour reduced-motion preferences. */
@@ -93,6 +106,101 @@ summary {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+}
+
+/* ---- Disclosure (二级功能按需展开) ----------------------------------------
+   <details> animates open/close via grid-template-rows so height changes are
+   continuous instead of snapping. The chevron rotates with the same curve, so
+   state is readable at a glance rather than only from the text. */
+.reveal > summary {
+  cursor: pointer;
+  list-style: none;
+}
+.reveal > summary::-webkit-details-marker {
+  display: none;
+}
+.reveal > summary .reveal-caret {
+  transition: transform var(--dur-base) var(--ease-out);
+}
+.reveal[open] > summary .reveal-caret {
+  transform: rotate(90deg);
+}
+.reveal-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--dur-slow) var(--ease-out);
+}
+.reveal[open] > .reveal-body {
+  grid-template-rows: 1fr;
+}
+.reveal-body > * {
+  overflow: hidden;
+  min-height: 0;
+}
+
+/* ---- Reading progress (长文的空间连续性) ----------------------------------
+   A thin rule under the header showing how far through the article you are.
+   Answers "how much is left" without a number or a widget. */
+.read-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(var(--read, 0));
+  background: var(--color-sun, #f2b544);
+  z-index: 40;
+  pointer-events: none;
+}
+
+/* ---- Active-section highlight in the article outline --------------------- */
+.toc-link[aria-current='true'] {
+  color: var(--color-vine-dark, #3e6350);
+  font-weight: 600;
+}
+
+/* ---- Search dialog -------------------------------------------------------
+   Scales up from 96% and fades in, so it reads as expanding out of the search
+   button rather than materialising. Closing reverses on the faster curve. */
+dialog[data-search-dialog] {
+  opacity: 0;
+  transform: scale(0.96);
+  transition: opacity var(--dur-fast) var(--ease-out),
+    transform var(--dur-base) var(--ease-out),
+    overlay allow-discrete, display allow-discrete;
+}
+dialog[data-search-dialog][open] {
+  opacity: 1;
+  transform: scale(1);
+}
+@starting-style {
+  dialog[data-search-dialog][open] {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+/* ---- Nav dropdown --------------------------------------------------------
+   Enters from 4px above its resting position and settles down; leaves by
+   reversing. The caret rotates on the same curve so trigger and panel move as
+   one object. */
+.nav-caret {
+  display: inline-block;
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+.nav-panel {
+  transform: translateY(-4px);
+  transition: opacity var(--dur-fast) var(--ease-out),
+    transform var(--dur-base) var(--ease-out), visibility var(--dur-base);
+}
+.group:hover > a > .nav-caret,
+.group:focus-within > a > .nav-caret {
+  transform: rotate(180deg);
+}
+.group:hover > .nav-panel,
+.group:focus-within > .nav-panel {
+  transform: translateY(0);
 }
 
 /* MapLibre attribution (R3): keep credits inside the map box on narrow
@@ -113,18 +221,46 @@ summary {
 }
 
 @layer components {
-  /* UX5: unified card surface. */
+  /* Unified card surface. One border, one background — no nested cards. */
   .card {
     @apply rounded-lg border border-sun/70 bg-white/70 p-5;
   }
+  /* Hover lift is 2px and paired with a border change, so the affordance is
+     visible without relying on shadow alone (works in high-contrast mode). */
   .card-hover {
-    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    transition: transform var(--dur-base) var(--ease-out),
+      border-color var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
   }
   .card-hover:hover {
     transform: translateY(-2px);
     @apply border-vine shadow-md;
   }
-  /* UX4: hero sunrise glow over ink (decorative, no photography required). */
+
+  /* Section rule instead of a boxed container: separates content without
+     adding another surface layer. */
+  .rule-top {
+    @apply border-t border-sun/60 pt-8;
+  }
+
+  /* Primary vs secondary action. Only one primary per view. */
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded bg-vine-dark px-5 py-2.5 font-semibold text-ivory;
+    transition: background-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+  }
+  .btn-primary:hover {
+    @apply bg-ink;
+  }
+  .btn-primary:active {
+    transform: translateY(1px);
+  }
+  .btn-quiet {
+    @apply inline-flex items-center justify-center rounded border border-sun/70 px-5 py-2.5 font-semibold text-ink/80;
+  }
+  .btn-quiet:hover {
+    @apply border-vine-dark text-vine-dark;
+  }
+
+  /* Hero sunrise glow over ink (decorative, no photography required). */
   .hero-sunrise {
     background:
       radial-gradient(120% 150% at 88% -10%, rgba(242, 181, 68, 0.32), transparent 55%),

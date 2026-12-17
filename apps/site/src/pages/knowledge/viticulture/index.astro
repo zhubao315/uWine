@@ -63,100 +63,22 @@ const caseStudies = [
     { label: '02 · 葡萄栽培与风土' },
   ]} />
 
-  <!-- Hero Section -->
-  <section class="mt-6">
-    <div class="rounded-lg bg-gradient-to-br from-vine-dark/5 to-parchment p-8">
-      <div class="flex items-center gap-3 text-sm text-ink/60">
-        <span class="font-mono font-semibold">KNOWLEDGE / 02</span>
-        <span>·</span>
-        <span>VITICULTURE & TERROIR</span>
-      </div>
-      
-      <h1 class="mt-3 font-display text-4xl font-bold text-ink">
-        葡萄栽培与风土
-      </h1>
-      <p class="mt-2 text-xl text-ink/60">Viticulture & Terroir</p>
-      
-      <p class="mt-4 max-w-3xl text-ink/80">
-        从葡萄藤的生命活动，到葡萄园的生态环境，再到葡萄酒的原料质量。
-        理解气候、土壤、地形和人类活动如何共同影响葡萄生长，以及这些因素如何通过葡萄果实的成熟过程影响最终葡萄酒。
-      </p>
-
-      {terroirVar && (
-        <div class="mt-6 rounded-lg border border-sun bg-white/70 p-5">
-          <h2 class="font-display text-lg font-bold text-vine-dark">12 Variables 第 04 变量：风土</h2>
-          <p class="mt-2 text-sm text-ink/80">{terroirVar.definition}</p>
-          <a href={href(`framework/#${terroirVar.id}`)} class="mt-3 inline-block text-sm text-vine-dark underline hover:text-ink">
-            查看完整定义 →
-          </a>
-        </div>
-      )}
-    </div>
-  </section>
-
-  <!-- Four Dimensions of Terroir -->
-  <section class="mt-12" aria-labelledby="dimensions-heading">
-    <h2 id="dimensions-heading" class="font-display text-2xl font-bold text-ink">风土四维模型</h2>
-    <p class="mt-2 max-w-3xl text-ink/70">
-      风土不是单一因素，而是气候、土壤、地形和人文四个维度共同作用的系统。
-      每个维度都影响葡萄藤的生长、果实的成熟和最终葡萄酒的风格表达。
+  <header class="mt-6">
+    <h1 class="font-display text-4xl font-bold text-ink">葡萄栽培与风土</h1>
+    <p class="mt-3 max-w-2xl text-lg leading-relaxed text-ink/75">
+      气候、土壤、地形和人的选择，共同决定葡萄能表达什么。
     </p>
-
-    <div class="mt-6 grid gap-6 sm:grid-cols-2">
-      <article class="rounded-lg border border-sun/70 bg-white/70 p-6">
-        <div class="flex items-center gap-3">
-          <span class="text-3xl">🌡️</span>
-          <h3 class="font-display text-xl font-bold text-vine-dark">气候 Climate</h3>
-        </div>
-        <p class="mt-3 text-sm text-ink/80">
-          温度、日照、降雨和昼夜温差决定葡萄的成熟速度、糖分积累和酸度保持。
-          大尺度气候带决定适宜品种，微气候影响地块表达。
-        </p>
-        <a href={href(`knowledge/vt-004`)} class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">深入学习 →</a>
-      </article>
-
-      <article class="rounded-lg border border-sun/70 bg-white/70 p-6">
-        <div class="flex items-center gap-3">
-          <span class="text-3xl">🪨</span>
-          <h3 class="font-display text-xl font-bold text-vine-dark">土壤 Soil</h3>
-        </div>
-        <p class="mt-3 text-sm text-ink/80">
-          土壤质地、排水性、深度和养分影响根系分布和水分吸收。
-          母质类型（石灰岩、花岗岩、片岩等）间接影响葡萄藤的生理状态。
-        </p>
-        <a href={href(`knowledge/vt-005`)} class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">深入学习 →</a>
-      </article>
-
-      <article class="rounded-lg border border-sun/70 bg-white/70 p-6">
-        <div class="flex items-center gap-3">
-          <span class="text-3xl">⛰️</span>
-          <h3 class="font-display text-xl font-bold text-vine-dark">地形 Topography</h3>
-        </div>
-        <p class="mt-3 text-sm text-ink/80">
-          海拔、坡度、坡向影响日照接收、空气流通和冷空气汇聚。
-          山谷、山坡和平原形成不同的微气候条件。
-        </p>
-        <a href={href(`knowledge/vt-006`)} class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">深入学习 →</a>
-      </article>
-
-      <article class="rounded-lg border border-sun/70 bg-white/70 p-6">
-        <div class="flex items-center gap-3">
-          <span class="text-3xl">👨‍🌾</span>
-          <h3 class="font-display text-xl font-bold text-vine-dark">人文 Human Factors</h3>
-        </div>
-        <p class="mt-3 text-sm text-ink/80">
-          种植传统、品种选择、架式修剪、采收策略和法定产区法规共同塑造葡萄园的管理方式。
-          生产者的决策直接影响葡萄质量与风格表达。
-        </p>
-        <a href={href(`knowledge/vt-007`)} class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">深入学习 →</a>
-      </article>
-    </div>
-  </section>
+    {terroirVar && (
+      <p class="mt-4 text-sm text-ink/60">
+        对应 12 Variables
+        <a href={href(`framework/#${terroirVar.id}`)} class="text-vine-dark underline-offset-4 hover:underline">第 04 变量 · 风土</a>
+      </p>
+    )}
+  </header>
 
   <!-- 12 Chapters Navigation -->
   <section class="mt-12" aria-labelledby="chapters-heading">
     <h2 id="chapters-heading" class="font-display text-2xl font-bold text-ink">12 个知识章节</h2>
-    <p class="mt-2 text-ink/70">系统学习葡萄栽培与风土的完整知识体系</p>
 
     <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {chapters.map((ch) => {

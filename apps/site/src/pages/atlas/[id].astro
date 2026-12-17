@@ -49,6 +49,16 @@ const mapRegions = parentRegion ? [parentRegion] : [];
 const mapWineries =
   entity.entity_type === 'winery' ? [entity] : childWineries;
 
+// Evidence strings come in two shapes: a human-readable source
+// ("Rioja wine region | Q1569384 | https://…") or an internal pipeline path
+// ("data/raw/wikidata-fallback.json key=bordeaux"). The second means nothing to
+// a reader and leaks how the data was built, so only the subject renders.
+function readableEvidence(raw: string | null | undefined): string {
+  if (!raw) return 'Wikidata';
+  const m = raw.match(/^(?:data\/\S+\.json)\s*(?:title|key)=(.+)$/);
+  return m ? `${m[1]}（Wikidata）` : raw;
+}
+
 const coordStatus = a.verification?.coordinates?.status ?? 'unverified';
 const typeLabel =
   entity.entity_type === 'region' ? '产区' : entity.entity_type === 'appellation' ? '法定产区' : '酒庄';
@@ -69,8 +79,7 @@ const image = getImages()[entity.id];
   <header class="mt-4">
     <div class="flex flex-wrap items-start justify-between gap-3">
       <div>
-        <p class="text-xs font-bold uppercase tracking-[0.25em] text-vine-dark">{typeLabel}档案 · {entity.id}</p>
-        <h1 class="mt-1 font-display text-4xl font-bold text-ink">
+        <h1 class="font-display text-4xl font-bold text-ink">
           {entity.name.zh} <span class="text-xl font-sans font-normal text-ink/55">{entity.name.en}</span>
         </h1>
       </div>
@@ -268,24 +277,32 @@ const image = getImages()[entity.id];
     </section>
   )}
 
-  <section class="mt-10 rounded-lg bg-parchment p-6" aria-labelledby="verify-heading">
-    <h2 id="verify-heading" class="font-display text-xl font-bold">核验状态与来源</h2>
-    <dl class="mt-3 grid gap-x-8 gap-y-2 text-sm sm:grid-cols-2">
-      <div><dt class="inline font-semibold text-ink">中心点坐标：</dt><dd class="inline">{a.centroid ? `${a.centroid[1].toFixed(4)}°, ${a.centroid[0].toFixed(4)}°` : '—'}</dd></div>
-      <div><dt class="inline font-semibold text-ink">坐标来源：</dt><dd class="inline">{a.centroid_source ?? '—'}{a.qid ? ` · Wikidata ${a.qid}` : ''}</dd></div>
-      <div><dt class="inline font-semibold text-ink">坐标核验：</dt><dd class="inline">{coordStatus === 'verified' ? `已核验（${a.verification?.coordinates?.evidence ?? 'Wikidata'}）` : '近似中心，未核验'}</dd></div>
-      <div><dt class="inline font-semibold text-ink">档案状态：</dt><dd class="inline">{(a.verification?.profile?.status ?? entity.verification_status) === 'verified' ? '已核验（对照维基百科条目交叉核验，二级来源）' : `待复核（${a.verification?.profile?.note ?? '待各产区官方来源逐条复核'}）`}</dd></div>
-      <div><dt class="inline font-semibold text-ink">示意范围：</dt><dd class="inline">{a.schematic_extent ? `近似轮廓（约 ${a.schematic_extent.approx_radius_km} km 半径量级，非官方边界）` : '国家级条目无色块'}</dd></div>
-      <div><dt class="inline font-semibold text-ink">数据来源：</dt><dd class="inline font-mono text-xs">{entity.source_ids.join(', ')}</dd></div>
-      <div><dt class="inline font-semibold text-ink">档案更新：</dt><dd class="inline">{entity.updated_at?.slice(0, 10) ?? '—'}</dd></div>
-      <div><dt class="inline font-semibold text-ink">图片授权：</dt><dd class="inline">页面图片逐图署名（自由许可）；地图底图 © OpenStreetMap contributors。示意色块非官方边界，官方法规核验另行进行。</dd></div>
-    </dl>
-    {entity.notes && <p class="mt-3 text-sm text-ink/70">{entity.notes}</p>}
-  </section>
+  <details class="reveal mt-10">
+    <summary class="flex items-center gap-2 text-sm font-semibold text-vine-dark">
+      <svg class="reveal-caret h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m9 6 6 6-6 6" />
+      </svg>
+      数据来源与核验状态
+    </summary>
+    <div class="reveal-body">
+      <div>
+        <dl class="mt-3 grid gap-x-8 gap-y-2 text-sm sm:grid-cols-2">
+          <div><dt class="inline font-semibold text-ink">中心点坐标：</dt><dd class="inline">{a.centroid ? `${a.centroid[1].toFixed(4)}°, ${a.centroid[0].toFixed(4)}°` : '—'}</dd></div>
+          <div><dt class="inline font-semibold text-ink">坐标来源：</dt><dd class="inline">{a.centroid_source ?? '—'}{a.qid ? ` · Wikidata ${a.qid}` : ''}</dd></div>
+          <div><dt class="inline font-semibold text-ink">坐标核验：</dt><dd class="inline">{coordStatus === 'verified' ? `已核验（${readableEvidence(a.verification?.coordinates?.evidence)}）` : '近似中心，未核验'}</dd></div>
+          <div><dt class="inline font-semibold text-ink">档案状态：</dt><dd class="inline">{(a.verification?.profile?.status ?? entity.verification_status) === 'verified' ? '已核验（对照维基百科条目交叉核验，二级来源）' : `待复核（${a.verification?.profile?.note ?? '待各产区官方来源逐条复核'}）`}</dd></div>
+          <div><dt class="inline font-semibold text-ink">示意范围：</dt><dd class="inline">{a.schematic_extent ? `近似轮廓（约 ${a.schematic_extent.approx_radius_km} km 半径量级，非官方边界）` : '国家级条目无色块'}</dd></div>
+          <div><dt class="inline font-semibold text-ink">数据来源：</dt><dd class="inline font-mono text-xs">{entity.source_ids.join(', ')}</dd></div>
+          <div><dt class="inline font-semibold text-ink">档案更新：</dt><dd class="inline">{entity.updated_at?.slice(0, 10) ?? '—'}</dd></div>
+        </dl>
+        {entity.notes && <p class="mt-3 text-sm text-ink/70">{entity.notes}</p>}
+      </div>
+    </div>
+  </details>
 
   {children.length > 0 && (
     <section class="mt-10" aria-labelledby="children-heading">
-      <h2 id="children-heading" class="font-display text-2xl font-bold">下属产区/法定产区</h2>
+      <h2 id="children-heading" class="font-display text-xl font-bold">下属产区</h2>
       <div class="mt-3 flex flex-wrap gap-2">
         {children.map((c) => (
           <a class="rounded border border-vine-dark/40 bg-white/70 px-3 py-1.5 text-sm font-semibold text-vine-dark hover:bg-vine-dark hover:text-ivory" href={href(`atlas/${c.id}/`)}>{c.name.zh}</a>
@@ -296,13 +313,12 @@ const image = getImages()[entity.id];
 
   {childWineries.length > 0 && (
     <section class="mt-10" aria-labelledby="wineries-heading">
-      <h2 id="wineries-heading" class="font-display text-2xl font-bold">酒庄样板</h2>
+      <h2 id="wineries-heading" class="font-display text-xl font-bold">酒庄</h2>
       <div class="mt-3 grid gap-3 sm:grid-cols-2">
         {childWineries.map((w) => (
           <a class="rounded-lg border border-sun/70 bg-white/70 p-4 hover:border-vine-dark" href={href(`atlas/${w.id}/`)}>
             <span class="font-display text-lg font-bold text-ink">{w.name.zh}</span>
             <span class="ml-2 text-sm text-ink/55">{w.name.en}</span>
-            <span class="mt-1 block text-xs text-ink/60">县级近似位置 · 待官方档案核验 →</span>
           </a>
         ))}
       </div>
@@ -310,17 +326,26 @@ const image = getImages()[entity.id];
   )}
 
   {neighbors.length > 0 && (
-    <section class="mt-10" aria-labelledby="neighbors-heading">
-      <h2 id="neighbors-heading" class="font-display text-2xl font-bold">邻近产区（按中心点距离计算）</h2>
-      <div class="mt-3 flex flex-wrap gap-2">
-        {neighbors.map(({ e, km }) => (
-          <a class="rounded border border-sun bg-white/70 px-3 py-1.5 text-sm text-ink hover:border-vine-dark hover:text-vine-dark" href={href(`atlas/${e.id}/`)}>
-            {e.name.zh} <span class="text-ink/50">约 {Math.round(km)} km</span>
-          </a>
-        ))}
+    <details class="reveal mt-10">
+      <summary class="flex items-center gap-2 text-sm font-semibold text-vine-dark">
+        <svg class="reveal-caret h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 6 6 6-6 6" />
+        </svg>
+        邻近产区 {neighbors.length} 个
+      </summary>
+      <div class="reveal-body">
+        <div>
+          <div class="mt-3 flex flex-wrap gap-2">
+            {neighbors.map(({ e, km }) => (
+              <a class="rounded border border-sun bg-white/70 px-3 py-1.5 text-sm text-ink hover:border-vine-dark hover:text-vine-dark" href={href(`atlas/${e.id}/`)}>
+                {e.name.zh} <span class="text-ink/50">约 {Math.round(km)} km</span>
+              </a>
+            ))}
+          </div>
+          <p class="mt-2 text-xs text-ink/50">中心点距离，非边界间距。</p>
+        </div>
       </div>
-      <p class="mt-2 text-xs text-ink/55">距离为两条目中心点球面距离的计算值，非产区边界间距。</p>
-    </section>
+    </details>
   )}
 
   <p class="mt-10 text-sm">

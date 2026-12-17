@@ -83,10 +83,8 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
 
         {selected && (
           <section className="rounded-lg border border-sun bg-white/80 p-5 lg:col-span-2" aria-live="polite">
-            <p className="text-xs font-bold uppercase tracking-widest text-vine-dark">
-              第 {selected.chapter} 章 · {selected.concept} · {selected.control} 层
-            </p>
-            <h3 className="mt-1 font-display text-2xl font-bold text-ink">{selected.chapter_name ?? selected.zh}</h3>
+            <h3 className="font-display text-2xl font-bold text-ink">{selected.chapter_name ?? selected.zh}</h3>
+            <p className="mt-1 text-sm text-ink/60">第 {selected.chapter} 章 · {selected.concept} · {selected.control} 层</p>
             {selected.chapter_name && selected.chapter_name !== selected.zh && (
               <p className="text-xs text-ink/50">统一规范标准名：{selected.zh}</p>
             )}
