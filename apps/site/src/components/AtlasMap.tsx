@@ -55,7 +55,7 @@ const INLINE_STYLE: maplibregl.StyleSpecification = {
     },
   },
   layers: [
-    { id: 'bg', type: 'background', paint: { 'background-color': '#F7EEDD' } },
+    { id: 'bg', type: 'background', paint: { 'background-color': '#EEF1F0' } },
     { id: 'osm', type: 'raster', source: 'osm' },
   ],
 };
@@ -237,7 +237,7 @@ export default function AtlasMap({
         el.textContent = country.name.zh;
         el.setAttribute('aria-label', `展开${country.name.zh}产区`);
         el.style.cssText =
-          'background:rgba(38,58,52,.92);border:1px solid rgba(255,248,236,.7);color:#FFF8EC;' +
+          'background:rgba(38,58,52,.92);border:1px solid rgba(248,249,250,.7);color:#F8F9FA;' +
           'font-size:12px;font-weight:700;line-height:1;padding:5px 10px;border-radius:9999px;cursor:pointer;white-space:nowrap;letter-spacing:.05em';
         el.addEventListener('click', (ev) => {
           ev.stopPropagation();
@@ -276,7 +276,7 @@ export default function AtlasMap({
         el.textContent = region.name.zh;
         el.setAttribute('aria-label', `查看${region.name.zh}资料`);
         el.style.cssText =
-          'background:rgba(255,248,236,.88);border:1px solid rgba(79,128,102,.55);color:#263A34;' +
+          'background:rgba(248,249,250,.88);border:1px solid rgba(79,128,102,.55);color:#263A34;' +
           'font-size:11px;font-weight:600;line-height:1;padding:3px 6px;border-radius:9999px;cursor:pointer;white-space:nowrap';
         el.addEventListener('click', (ev) => {
           ev.stopPropagation();
@@ -301,7 +301,7 @@ export default function AtlasMap({
         const label = document.createElement('span');
         label.textContent = winery.name.zh;
         label.style.cssText =
-          'background:rgba(255,248,236,.9);border:1px solid rgba(79,128,102,.6);color:#3E6350;' +
+          'background:rgba(248,249,250,.9);border:1px solid rgba(79,128,102,.6);color:#3E6350;' +
           'font-size:10px;font-weight:600;line-height:1;padding:2px 5px;border-radius:9999px;white-space:nowrap';
         dot.addEventListener('click', () => {
           new maplibregl.Popup({ offset: 14, maxWidth: '300px' })

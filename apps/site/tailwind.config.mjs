@@ -7,9 +7,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Canonical Sunny palette
-        ivory: '#FFF8EC',
-        parchment: '#F7EEDD',
+        // Canonical palette. Round-09 visual shift (2026-12-17): page surfaces
+        // moved from warm cream/beige to cool white/light gray per product
+        // direction — "清爽白色与轻冷灰，不要全站泛黄". Token NAMES are kept
+        // (ivory/parchment) to avoid breaking 51+ class references; only the
+        // values changed. Contrast vs ink and vine-dark verified at parity or
+        // better (see docs/brand/design-tokens.md).
+        ivory: '#F8F9FA',      // page background — cool near-white (was #FFF8EC)
+        parchment: '#EEF1F0',  // secondary surface — cool light gray (was #F7EEDD)
         vine: { DEFAULT: '#4F8066', dark: '#3E6350', light: '#6FA287' },
         sun: { DEFAULT: '#F2B544', dark: '#D99A26' },
         sky: '#83B9D5',

@@ -41,7 +41,9 @@ html {
 }
 
 body {
-  background-color: #fff8ec;
+  /* Round-09: cool near-white page background (was warm cream #fff8ec).
+     Vine green + champagne gold accents unchanged. */
+  background-color: #f8f9fa;
   color: #263a34;
   /* UX1: comfortable CJK reading line-height. */
   line-height: 1.65;

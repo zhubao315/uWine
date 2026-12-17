@@ -9,9 +9,9 @@ interface Props {
 
 const { size = 32, tone = 'color', class: klass = '' } = Astro.props;
 
-const bottleFill = tone === 'color' ? '#4F8066' : tone === 'reversed' ? '#FFF8EC' : '#263A34';
-const rowFill = tone === 'color' ? '#FFF8EC' : tone === 'reversed' ? '#263A34' : '#FFF8EC';
-const sunFill = tone === 'mono' ? '#FFF8EC' : '#F2B544';
+const bottleFill = tone === 'color' ? '#4F8066' : tone === 'reversed' ? '#F8F9FA' : '#263A34';
+const rowFill = tone === 'color' ? '#F8F9FA' : tone === 'reversed' ? '#263A34' : '#F8F9FA';
+const sunFill = tone === 'mono' ? '#F8F9FA' : '#F2B544';
 const foilFill = tone === 'mono' ? '#263A34' : '#F2B544';
 const clipId = `bottle-clip-${Math.random().toString(36).slice(2, 8)}`;
 const bottlePath =
