@@ -82,18 +82,47 @@ function foodPairingScore(pairings: string[], pref: string): number {
 }
 
 function compositeScore(w: Candidate, prefs: Prefs): number {
-  const scores = {
-    body_match: prefs.body ? bodyScore(w.body, prefs.body) : 0.5,
-    tannin_match: prefs.tannin ? levelScore(w.tannin, prefs.tannin) : 0.5,
-    acidity_match: prefs.acidity ? levelScore(w.acidity, prefs.acidity) : 0.5,
-    sweetness_match: 0.5, // engine scores sweetness only when requested; UI omits it
-    food_pairing: prefs.food ? foodPairingScore(w.food_pairings, prefs.food) : 0.5,
-  };
+  const scores = dimensionScores(w, prefs);
   let total = 0;
   for (const dim of Object.keys(WEIGHTS) as (keyof typeof WEIGHTS)[]) {
     total += scores[dim] * WEIGHTS[dim];
   }
   return Math.round(total * 1000) / 1000;
+}
+
+interface DimensionScore {
+  key: keyof typeof WEIGHTS;
+  label: string;
+  value: number;
+  weight: number;
+}
+
+const DIM_LABELS: Record<keyof typeof WEIGHTS, string> = {
+  body_match: '酒体',
+  tannin_match: '单宁',
+  acidity_match: '酸度',
+  sweetness_match: '甜度',
+  food_pairing: '食物搭配',
+};
+
+function dimensionScores(w: Candidate, prefs: Prefs): Record<keyof typeof WEIGHTS, number> {
+  return {
+    body_match: prefs.body ? bodyScore(w.body, prefs.body) : 0.5,
+    tannin_match: prefs.tannin ? levelScore(w.tannin, prefs.tannin) : 0.5,
+    acidity_match: prefs.acidity ? levelScore(w.acidity, prefs.acidity) : 0.5,
+    sweetness_match: 0.5,
+    food_pairing: prefs.food ? foodPairingScore(w.food_pairings, prefs.food) : 0.5,
+  };
+}
+
+function breakdown(w: Candidate, prefs: Prefs): DimensionScore[] {
+  const scores = dimensionScores(w, prefs);
+  return (Object.keys(WEIGHTS) as (keyof typeof WEIGHTS)[]).map((key) => ({
+    key,
+    label: DIM_LABELS[key],
+    value: scores[key],
+    weight: WEIGHTS[key],
+  }));
 }
 
 function reasons(w: Candidate, prefs: Prefs): string[] {
@@ -322,6 +351,32 @@ export default function SommelierPicker({ candidates }: Props) {
                     <ul className="mt-2 list-disc pl-5 text-sm text-ink/80">
                       {reasons(w, prefs).map((r, ri) => <li key={ri}>{r}</li>)}
                     </ul>
+                    <details className="mt-2 text-sm">
+                      <summary className="cursor-pointer font-medium text-vine-dark hover:underline">
+                        查看评分依据
+                      </summary>
+                      <div className="mt-2 grid gap-1 rounded bg-white/60 p-3">
+                        {breakdown(w, prefs).map((d) => (
+                          <div key={d.key} className="flex items-center justify-between text-xs">
+                            <span className="text-ink/78">{d.label}</span>
+                            <span className="flex items-center gap-2">
+                              <span className="inline-block h-1.5 w-16 overflow-hidden rounded-full bg-sun/30">
+                                <span
+                                  className="block h-full rounded-full bg-vine-dark"
+                                  style={{ width: `${Math.round(d.value * 100)}%` }}
+                                />
+                              </span>
+                              <span className="w-10 text-right font-mono text-ink/78">
+                                {Math.round(d.value * 100)}%
+                              </span>
+                              <span className="w-12 text-right text-ink/78">
+                                ×{d.weight.toFixed(2)}
+                              </span>
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+                    </details>
                   </li>
                 );
               })}
