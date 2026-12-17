@@ -573,3 +573,31 @@ export const KNOWLEDGE_MODULES: { chapter: number; manual: string; variableId: s
   { chapter: 11, manual: '买酒实操手册', variableId: 'v11-decision-context', title: '买酒：三套算法' },
   { chapter: 12, manual: '微醺实操手册', variableId: 'v12-person-dose', title: '微醺：把酒还给人' },
 ];
+
+// ---------------------------------------------------------------------------
+// AI Sommelier candidates (exported at build time by pipelines/sommelier/export.py)
+// ---------------------------------------------------------------------------
+
+export interface SommelierCandidate {
+  id: string;
+  name_zh: string | null;
+  name_en: string | null;
+  type: 'grape' | 'appellation';
+  color: 'red' | 'white' | null;
+  body: 'light' | 'medium' | 'full' | null;
+  tannin: 'low' | 'medium' | 'high' | null;
+  acidity: 'low' | 'medium' | 'high' | null;
+  sweetness: string;
+  food_pairings: string[];
+  aroma: string[];
+  signature_grapes: string[];
+  styles: string[];
+}
+
+export function getSommelierCandidates(): SommelierCandidate[] {
+  const data = readJson<{ grapes: SommelierCandidate[]; appellations: SommelierCandidate[] }>(
+    'data/seed/sommelier-candidates.json',
+    { grapes: [], appellations: [] },
+  );
+  return [...data.grapes, ...data.appellations];
+}

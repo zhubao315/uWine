@@ -1,0 +1,4181 @@
+{
+  "version": 1,
+  "generated_from": "pipelines/sommelier/recommendation.py",
+  "count": 172,
+  "grapes": [
+    {
+      "id": "cabernet-sauvignon",
+      "name_zh": "赤霞珠",
+      "name_en": "Cabernet Sauvignon",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "黑加仑",
+        "雪松",
+        "青椒（未全熟）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "merlot",
+      "name_zh": "梅洛",
+      "name_en": "Merlot",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [
+        "李子",
+        "黑樱桃",
+        "草本（凉爽年）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "pinot-noir",
+      "name_zh": "黑皮诺",
+      "name_en": "Pinot Noir",
+      "type": "grape",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [
+        "红樱桃",
+        "覆盆子",
+        "玫瑰"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "syrah",
+      "name_zh": "西拉",
+      "name_en": "Syrah",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "黑莓",
+        "胡椒",
+        "烟熏（成熟后）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "grenache",
+      "name_zh": "歌海娜",
+      "name_en": "Grenache",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [
+        "草莓",
+        "白胡椒",
+        "香料"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "tempranillo",
+      "name_zh": "丹魄",
+      "name_en": "Tempranillo",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "红樱桃",
+        "李子",
+        "皮革（陈年后）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "sangiovese",
+      "name_zh": "桑娇维塞",
+      "name_en": "Sangiovese",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "creamy_sauce",
+        "fried_food",
+        "game",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "红樱桃",
+        "番茄叶",
+        "香料"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "nebbiolo",
+      "name_zh": "内比奥罗",
+      "name_en": "Nebbiolo",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "creamy_sauce",
+        "fried_food",
+        "game",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "玫瑰",
+        "樱桃",
+        "沥青/焦油（陈年后，产区叙事）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "malbec",
+      "name_zh": "马尔贝克",
+      "name_en": "Malbec",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "李子",
+        "黑莓",
+        "紫罗兰"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "cabernet-franc",
+      "name_zh": "品丽珠",
+      "name_en": "Cabernet Franc",
+      "type": "grape",
+      "color": "red",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "红醋栗",
+        "青椒（凉爽年）",
+        "紫罗兰"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "chardonnay",
+      "name_zh": "霞多丽",
+      "name_en": "Chardonnay",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "柑橘",
+        "梨",
+        "烘焙（橡木桶熟成后）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "sauvignon-blanc",
+      "name_zh": "长相思",
+      "name_en": "Sauvignon Blanc",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "葡萄柚",
+        "青草",
+        "百香果（新世界典型）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "riesling",
+      "name_zh": "雷司令",
+      "name_en": "Riesling",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "青柠",
+        "青苹果",
+        "汽油/矿感（陈年后，产区叙事）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "chenin-blanc",
+      "name_zh": "白诗南",
+      "name_en": "Chenin Blanc",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "梨",
+        "蜂蜜",
+        "蜂蜡（甜型）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "pinot-gris",
+      "name_zh": "灰皮诺",
+      "name_en": "Pinot Gris",
+      "type": "grape",
+      "color": "white",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "梨",
+        "柑橘皮",
+        "杏"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "gewurztraminer",
+      "name_zh": "琼瑶浆",
+      "name_en": "Gewürztraminer",
+      "type": "grape",
+      "color": "white",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "荔枝",
+        "玫瑰",
+        "香料"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "viognier",
+      "name_zh": "维欧尼",
+      "name_en": "Viognier",
+      "type": "grape",
+      "color": "white",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "杏桃",
+        "紫罗兰",
+        "橙花"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "semillon",
+      "name_zh": "赛美蓉",
+      "name_en": "Sémillon",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "柠檬皮",
+        "羊毛脂（己陈，描述词待核）",
+        "蜂蜜（甜型）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "albarino",
+      "name_zh": "阿尔巴利诺",
+      "name_en": "Albariño",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "白桃",
+        "柑橘",
+        "海盐（滨海叙事）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "gruner-veltliner",
+      "name_zh": "绿维特利纳",
+      "name_en": "Grüner Veltliner",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "白胡椒",
+        "青苹果",
+        "柑橘"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "verdejo",
+      "name_zh": "弗德乔",
+      "name_en": "Verdejo",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "蜜瓜",
+        "桃子",
+        "灌木草本",
+        "干草与茴香"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "scheurebe",
+      "name_zh": "施埃博",
+      "name_en": "Scheurebe",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "成熟黄果",
+        "甜香（晚收浓缩）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "carricante",
+      "name_zh": "卡利坎特",
+      "name_en": "Carricante",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "白花",
+        "柑橘",
+        "火山矿物感（通则叙事，待品鉴档案复核）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "muscat-of-alexandria",
+      "name_zh": "亚历山大麝香",
+      "name_en": "Muscat of Alexandria",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "葡萄与麝香甜香",
+        "干果与蜂蜜（甜酒风格）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "graciano",
+      "name_zh": "格拉西亚诺",
+      "name_en": "Graciano",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "creamy_sauce",
+        "fried_food",
+        "game",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "黑果",
+        "香料",
+        "烟草（陈年）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "torrontes-riojano",
+      "name_zh": "特浓情里奥哈诺",
+      "name_en": "Torrontés Riojano",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "白花",
+        "麝香葡萄",
+        "桃杏"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "assyrtiko",
+      "name_zh": "阿斯提克",
+      "name_en": "Assyrtiko",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "柑橘",
+        "海盐",
+        "矿物感"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "nerello-mascalese",
+      "name_zh": "内雷洛-马斯卡莱塞",
+      "name_en": "Nerello Mascalese",
+      "type": "grape",
+      "color": "red",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "红樱桃",
+        "草莓",
+        "火山矿物感"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "mencia",
+      "name_zh": "门西亚",
+      "name_en": "Mencía",
+      "type": "grape",
+      "color": "red",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "紫罗兰",
+        "红果",
+        "香料"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "carmenere",
+      "name_zh": "佳美娜",
+      "name_en": "Carménère",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "黑樱桃",
+        "青椒（未全熟）",
+        "香料"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "nero-davola",
+      "name_zh": "黑珍珠",
+      "name_en": "Nero d'Avola",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "红色水果",
+        "樱桃",
+        "草莓",
+        "辛香料"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "grillo",
+      "name_zh": "格里洛",
+      "name_en": "Grillo",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "草本",
+        "花香",
+        "柑橘"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "catarratto",
+      "name_zh": "卡塔拉托",
+      "name_en": "Catarratto",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "果香（轻）",
+        "花香（轻）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "inzolia",
+      "name_zh": "尹卓莉亚",
+      "name_en": "Inzolia",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "品种自身香气（演示材料：中性偏芳香）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "frappato",
+      "name_zh": "弗拉帕托",
+      "name_en": "Frappato",
+      "type": "grape",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [
+        "花香",
+        "红果",
+        "酒香"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "perricone",
+      "name_zh": "佩里科内",
+      "name_en": "Perricone",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "酒香",
+        "红果"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    }
+  ],
+  "appellations": [
+    {
+      "id": "appellation-pauillac",
+      "name_zh": "波亚克",
+      "name_en": "Pauillac",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "梅洛"
+      ],
+      "styles": [
+        "骨架紧致、陈年潜力长"
+      ]
+    },
+    {
+      "id": "appellation-margaux",
+      "name_zh": "玛歌",
+      "name_en": "Margaux",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "梅洛"
+      ],
+      "styles": [
+        "香气细腻优雅（优雅=酒体轻+单宁细+香气清，口径表）"
+      ]
+    },
+    {
+      "id": "appellation-saint-estephe",
+      "name_zh": "圣埃斯泰夫",
+      "name_en": "Saint-Estèphe",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "梅洛"
+      ],
+      "styles": [
+        "结构扎实"
+      ]
+    },
+    {
+      "id": "appellation-saint-julien",
+      "name_zh": "圣于连",
+      "name_en": "Saint-Julien",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "梅洛"
+      ],
+      "styles": [
+        "平衡细腻"
+      ]
+    },
+    {
+      "id": "appellation-pessac-leognan",
+      "name_zh": "佩萨克-莱奥尼昂",
+      "name_en": "Pessac-Léognan",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "长相思",
+        "赛美蓉"
+      ],
+      "styles": [
+        "干白的青草与柑橘"
+      ]
+    },
+    {
+      "id": "appellation-saint-emilion",
+      "name_zh": "圣埃美隆",
+      "name_en": "Saint-Émilion",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "梅洛",
+        "品丽珠"
+      ],
+      "styles": [
+        "丰满果香"
+      ]
+    },
+    {
+      "id": "appellation-pomerol",
+      "name_zh": "波美侯",
+      "name_en": "Pomerol",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "梅洛",
+        "品丽珠"
+      ],
+      "styles": [
+        "浓郁天鹅绒感"
+      ]
+    },
+    {
+      "id": "appellation-graves",
+      "name_zh": "格拉夫",
+      "name_en": "Graves",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "赛美蓉"
+      ],
+      "styles": [
+        "砾石土的清爽"
+      ]
+    },
+    {
+      "id": "appellation-cote-de-nuits",
+      "name_zh": "夜丘（金丘北段）",
+      "name_en": "Côte de Nuits",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺"
+      ],
+      "styles": [
+        "结构细腻、陈年潜力长"
+      ]
+    },
+    {
+      "id": "appellation-cote-de-beaune",
+      "name_zh": "伯恩丘（金丘南段）",
+      "name_en": "Côte de Beaune",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "霞多丽",
+        "黑皮诺"
+      ],
+      "styles": [
+        "白葡萄酒的矿物感（酸度+质地，后文口径）"
+      ]
+    },
+    {
+      "id": "appellation-gevrey-chambertin",
+      "name_zh": "热夫雷-香贝丹",
+      "name_en": "Gevrey-Chambertin",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺"
+      ],
+      "styles": [
+        "浓郁深邃"
+      ]
+    },
+    {
+      "id": "appellation-vosne-romanee",
+      "name_zh": "沃恩-罗曼尼",
+      "name_en": "Vosne-Romanée",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺"
+      ],
+      "styles": [
+        "香料与花香层次"
+      ]
+    },
+    {
+      "id": "appellation-puligny-montrachet",
+      "name_zh": "普里尼-蒙哈榭",
+      "name_en": "Puligny-Montrachet",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "霞多丽"
+      ],
+      "styles": [
+        "柑橘白花与矿物"
+      ]
+    },
+    {
+      "id": "appellation-meursault",
+      "name_zh": "默尔索",
+      "name_en": "Meursault",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "霞多丽"
+      ],
+      "styles": [
+        "丰满果核香"
+      ]
+    },
+    {
+      "id": "appellation-volnay",
+      "name_zh": "沃尔奈",
+      "name_en": "Volnay",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺"
+      ],
+      "styles": [
+        "清雅花香"
+      ]
+    },
+    {
+      "id": "appellation-pommard",
+      "name_zh": "波玛",
+      "name_en": "Pommard",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺"
+      ],
+      "styles": [
+        "结构扎实"
+      ]
+    },
+    {
+      "id": "appellation-maconnais",
+      "name_zh": "马贡内（白葡萄酒带）",
+      "name_en": "Mâconnais",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "霞多丽"
+      ],
+      "styles": [
+        "果香清爽"
+      ]
+    },
+    {
+      "id": "appellation-cote-chalonnaise",
+      "name_zh": "沙隆丘",
+      "name_en": "Côte Chalonnaise",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "朴实果香"
+      ]
+    },
+    {
+      "id": "appellation-hermitage",
+      "name_zh": "埃米塔日",
+      "name_en": "Hermitage",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "西拉",
+        "玛珊"
+      ],
+      "styles": [
+        "烟熏胡椒与深色水果"
+      ]
+    },
+    {
+      "id": "appellation-cote-rotie",
+      "name_zh": "罗蒂丘",
+      "name_en": "Côte-Rôtie",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "西拉",
+        "维欧尼"
+      ],
+      "styles": [
+        "紫罗兰与胡椒"
+      ]
+    },
+    {
+      "id": "appellation-chateauneuf-du-pape",
+      "name_zh": "教皇新堡",
+      "name_en": "Châteauneuf-du-Pape",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "歌海娜",
+        "西拉"
+      ],
+      "styles": [
+        "成熟香料与温暖酒体"
+      ]
+    },
+    {
+      "id": "appellation-gigondas",
+      "name_zh": "吉贡达斯",
+      "name_en": "Gigondas",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "歌海娜",
+        "西拉"
+      ],
+      "styles": [
+        "香料与成熟果"
+      ]
+    },
+    {
+      "id": "appellation-condrieu",
+      "name_zh": "孔得里约",
+      "name_en": "Condrieu",
+      "type": "appellation",
+      "color": "white",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "维欧尼"
+      ],
+      "styles": [
+        "杏桃与花香"
+      ]
+    },
+    {
+      "id": "appellation-crozes-hermitage",
+      "name_zh": "克罗兹-埃米塔日",
+      "name_en": "Crozes-Hermitage",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "西拉"
+      ],
+      "styles": [
+        "清爽果香"
+      ]
+    },
+    {
+      "id": "appellation-pouilly-fume",
+      "name_zh": "普伊-富美",
+      "name_en": "Pouilly-Fumé",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "长相思"
+      ],
+      "styles": [
+        "燧石矿物与青草柑橘"
+      ]
+    },
+    {
+      "id": "appellation-vouvray",
+      "name_zh": "武弗雷",
+      "name_en": "Vouvray",
+      "type": "appellation",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "白诗南"
+      ],
+      "styles": [
+        "蜂蜜梨香与高酸"
+      ]
+    },
+    {
+      "id": "appellation-muscadet",
+      "name_zh": "米斯卡岱",
+      "name_en": "Muscadet",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "梅隆"
+      ],
+      "styles": [
+        "海盐柑橘、清爽干白"
+      ]
+    },
+    {
+      "id": "appellation-saumur",
+      "name_zh": "索米尔",
+      "name_en": "Saumur",
+      "type": "appellation",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "白诗南",
+        "品丽珠"
+      ],
+      "styles": [
+        "干白的清爽与起泡的细腻"
+      ]
+    },
+    {
+      "id": "appellation-anjou",
+      "name_zh": "安茹",
+      "name_en": "Anjou",
+      "type": "appellation",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "白诗南",
+        "品丽珠"
+      ],
+      "styles": [
+        "桃红的红果清爽"
+      ]
+    },
+    {
+      "id": "appellation-morgon",
+      "name_zh": "莫尔贡（博若莱特级村）",
+      "name_en": "Morgon",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "佳美"
+      ],
+      "styles": [
+        "深色樱桃与结构感"
+      ]
+    },
+    {
+      "id": "appellation-montagne-de-reims",
+      "name_zh": "兰斯山",
+      "name_en": "Montagne de Reims",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "结构型基酒"
+      ]
+    },
+    {
+      "id": "appellation-cote-des-blancs",
+      "name_zh": "白丘（科多布朗）",
+      "name_en": "Côte des Blancs",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "霞多丽"
+      ],
+      "styles": [
+        "清瘦高酸"
+      ]
+    },
+    {
+      "id": "appellation-vallee-de-la-marne",
+      "name_zh": "马恩河谷",
+      "name_en": "Vallée de la Marne",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "莫尼耶皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "果香圆润"
+      ]
+    },
+    {
+      "id": "appellation-picpoul-de-pinet",
+      "name_zh": "皮诺葡萄酒（皮克普勒）",
+      "name_en": "Picpoul de Pinet",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "皮克普勒白"
+      ],
+      "styles": [
+        "海盐柑橘"
+      ]
+    },
+    {
+      "id": "appellation-corbieres",
+      "name_zh": "科比埃",
+      "name_en": "Corbières",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "歌海娜",
+        "西拉",
+        "佳丽酿"
+      ],
+      "styles": [
+        "香料与成熟果"
+      ]
+    },
+    {
+      "id": "appellation-minervois",
+      "name_zh": "米内瓦",
+      "name_en": "Minervois",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "歌海娜",
+        "西拉"
+      ],
+      "styles": [
+        "温暖丰满"
+      ]
+    },
+    {
+      "id": "appellation-pic-saint-loup",
+      "name_zh": "圣卢峰",
+      "name_en": "Pic Saint-Loup",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "歌海娜",
+        "西拉",
+        "佳丽酿"
+      ],
+      "styles": [
+        "凉爽清爽"
+      ]
+    },
+    {
+      "id": "appellation-tavel",
+      "name_zh": "塔韦尔",
+      "name_en": "Tavel",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "歌海娜",
+        "神索"
+      ],
+      "styles": [
+        "深色桃红、结构感"
+      ]
+    },
+    {
+      "id": "appellation-barbaresco",
+      "name_zh": "巴巴莱斯科",
+      "name_en": "Barbaresco",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "creamy_sauce",
+        "fried_food",
+        "game",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "内比奥罗"
+      ],
+      "styles": [
+        "玫瑰胡椒"
+      ]
+    },
+    {
+      "id": "appellation-brunello-montalcino",
+      "name_zh": "蒙塔奇诺布鲁奈罗",
+      "name_en": "Brunello di Montalcino",
+      "type": "appellation",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "creamy_sauce",
+        "fried_food",
+        "game",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "桑娇维塞"
+      ],
+      "styles": [
+        "红樱桃与皮革（陈年后）"
+      ]
+    },
+    {
+      "id": "appellation-bolgheri",
+      "name_zh": "保格利",
+      "name_en": "Bolgheri",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "梅洛",
+        "品丽珠"
+      ],
+      "styles": [
+        "黑加仑与香料"
+      ]
+    },
+    {
+      "id": "appellation-amarone-valpolicella",
+      "name_zh": "瓦波利切拉阿玛罗尼",
+      "name_en": "Amarone della Valpolicella",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "科维娜",
+        "罗迪内拉"
+      ],
+      "styles": [
+        "浓缩李子与巧克力"
+      ]
+    },
+    {
+      "id": "appellation-prosecco-superiore",
+      "name_zh": "普罗塞克优越产区（瓦尔多比亚德内）",
+      "name_en": "Prosecco Superiore (Conegliano-Valdobbiadene)",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "格拉雷"
+      ],
+      "styles": [
+        "细腻气泡与青柠"
+      ]
+    },
+    {
+      "id": "appellation-etna",
+      "name_zh": "埃特纳",
+      "name_en": "Etna",
+      "type": "appellation",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "内雷洛卡普乔",
+        "卡里坎特"
+      ],
+      "styles": [
+        "火山咸鲜与红色水果"
+      ]
+    },
+    {
+      "id": "appellation-montepulciano-abruzzo",
+      "name_zh": "阿布鲁佐蒙特普齐亚诺",
+      "name_en": "Montepulciano d'Abruzzo",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "蒙特普齐亚诺"
+      ],
+      "styles": [
+        "樱桃与香料"
+      ]
+    },
+    {
+      "id": "appellation-soave",
+      "name_zh": "索阿韦",
+      "name_en": "Soave",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "加尔加内加"
+      ],
+      "styles": [
+        "杏仁柑橘"
+      ]
+    },
+    {
+      "id": "appellation-gavi",
+      "name_zh": "加维",
+      "name_en": "Gavi",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "科尔泰塞"
+      ],
+      "styles": [
+        "青苹果与柑橘"
+      ]
+    },
+    {
+      "id": "appellation-verdicchio-jesi",
+      "name_zh": "耶西维尔迪基奥",
+      "name_en": "Verdicchio dei Castelli di Jesi",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "维尔迪基奥"
+      ],
+      "styles": [
+        "杏桃与海盐"
+      ]
+    },
+    {
+      "id": "appellation-barbera-asti",
+      "name_zh": "阿斯蒂巴贝拉",
+      "name_en": "Barbera d'Asti",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "巴贝拉"
+      ],
+      "styles": [
+        "高酸红樱桃"
+      ]
+    },
+    {
+      "id": "appellation-rioja-alta",
+      "name_zh": "上里奥哈",
+      "name_en": "Rioja Alta",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "丹魄",
+        "歌海娜"
+      ],
+      "styles": [
+        "陈年香料感"
+      ]
+    },
+    {
+      "id": "appellation-rioja-oriental",
+      "name_zh": "东里奥哈",
+      "name_en": "Rioja Oriental",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "丹魄",
+        "歌海娜"
+      ],
+      "styles": [
+        "成熟果香"
+      ]
+    },
+    {
+      "id": "appellation-bierzo",
+      "name_zh": "比耶尔索",
+      "name_en": "Bierzo",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "门西亚"
+      ],
+      "styles": [
+        "红花香与清爽单宁"
+      ]
+    },
+    {
+      "id": "appellation-montilla-moriles",
+      "name_zh": "蒙蒂利亚-莫里莱斯",
+      "name_en": "Montilla-Moriles",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "佩德罗-希梅内斯"
+      ],
+      "styles": [
+        "葡萄干香甜型"
+      ]
+    },
+    {
+      "id": "appellation-cava",
+      "name_zh": "卡瓦（佩内德斯起泡）",
+      "name_en": "Cava (Penedès)",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "麦卡贝奥",
+        "查雷洛"
+      ],
+      "styles": [
+        "细泡柑橘"
+      ]
+    },
+    {
+      "id": "appellation-jerez-xeres-sherry",
+      "name_zh": "赫雷斯-克塞雷斯-雪莉",
+      "name_en": "Jerez-Xérès-Sherry",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "帕洛米诺",
+        "佩德罗-希梅内斯"
+      ],
+      "styles": [
+        "坚果咸鲜（fino）至深琥珀（oloroso）"
+      ]
+    },
+    {
+      "id": "appellation-navarra",
+      "name_zh": "纳瓦拉",
+      "name_en": "Navarra",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "丹魄",
+        "歌海娜"
+      ],
+      "styles": [
+        "桃红清爽"
+      ]
+    },
+    {
+      "id": "appellation-campo-de-borja",
+      "name_zh": "博尔哈平原",
+      "name_en": "Campo de Borja",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "歌海娜"
+      ],
+      "styles": [
+        "浓缩红果"
+      ]
+    },
+    {
+      "id": "appellation-calatayud",
+      "name_zh": "卡拉塔尤德",
+      "name_en": "Calatayud",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "歌海娜"
+      ],
+      "styles": [
+        "高原清爽红"
+      ]
+    },
+    {
+      "id": "appellation-somontano",
+      "name_zh": "索蒙塔诺",
+      "name_en": "Somontano",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "莫雷尔",
+        "霞多丽"
+      ],
+      "styles": [
+        "山地清爽"
+      ]
+    },
+    {
+      "id": "appellation-val-do-salnes",
+      "name_zh": "萨尔内斯谷（下海湾子区）",
+      "name_en": "Val do Salnés",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "阿尔巴利诺"
+      ],
+      "styles": [
+        "柑橘白花高酸"
+      ]
+    },
+    {
+      "id": "appellation-porto",
+      "name_zh": "波特酒产区（杜罗河口）",
+      "name_en": "Porto (Port Wine)",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "国产多瑞加",
+        "罗丽红"
+      ],
+      "styles": [
+        "深色甜润与陈年坚果香"
+      ]
+    },
+    {
+      "id": "appellation-setubal",
+      "name_zh": "塞图巴尔（莫斯卡特尔）",
+      "name_en": "Setúbal (Moscatel)",
+      "type": "appellation",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "亚历山大麝香"
+      ],
+      "styles": [
+        "橙花蜂蜜甜"
+      ]
+    },
+    {
+      "id": "appellation-moncao-melgaco",
+      "name_zh": "蒙桑-梅尔加索",
+      "name_en": "Monção e Melgaço",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "阿尔韦利诺"
+      ],
+      "styles": [
+        "高香气干白"
+      ]
+    },
+    {
+      "id": "region-ahr",
+      "name_zh": "阿赫尔（德国）",
+      "name_en": "Ahr",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "雷司令"
+      ],
+      "styles": [
+        "轻盈红"
+      ]
+    },
+    {
+      "id": "region-mittelrhein",
+      "name_zh": "中莱茵",
+      "name_en": "Mittelrhein",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "雷司令"
+      ],
+      "styles": [
+        "高酸青柠"
+      ]
+    },
+    {
+      "id": "region-saale-unstrut",
+      "name_zh": "萨勒-翁斯特鲁特",
+      "name_en": "Saale-Unstrut",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "雷司令",
+        "白皮诺"
+      ],
+      "styles": [
+        "精细高酸"
+      ]
+    },
+    {
+      "id": "region-hessische-bergstrasse",
+      "name_zh": "黑森山路",
+      "name_en": "Hessische Bergstraße",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "雷司令",
+        "黑皮诺"
+      ],
+      "styles": [
+        "清爽干白"
+      ]
+    },
+    {
+      "id": "region-kamptal",
+      "name_zh": "坎普塔尔",
+      "name_en": "Kamptal",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "绿维特利纳",
+        "雷司令"
+      ],
+      "styles": [
+        "胡椒与柑橘"
+      ]
+    },
+    {
+      "id": "region-kremstal",
+      "name_zh": "克雷姆斯塔尔（石柱谷）",
+      "name_en": "Kremstal",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "绿维特利纳",
+        "雷司令"
+      ],
+      "styles": [
+        "白胡椒与石果"
+      ]
+    },
+    {
+      "id": "region-wagram",
+      "name_zh": "瓦格拉姆",
+      "name_en": "Wagram",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "绿维特利纳",
+        "黑皮诺"
+      ],
+      "styles": [
+        "丰满果味"
+      ]
+    },
+    {
+      "id": "region-neusiedlersee",
+      "name_zh": "诺伊齐德勒湖（布尔根兰）",
+      "name_en": "Neusiedlersee",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "霞多丽",
+        "蓝弗兰克"
+      ],
+      "styles": [
+        "贵腐蜂蜜甜"
+      ]
+    },
+    {
+      "id": "region-rust",
+      "name_zh": "鲁斯特（布尔根兰）",
+      "name_en": "Rust",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "霞多丽",
+        "麝香葡萄"
+      ],
+      "styles": [
+        "贵腐杏香"
+      ]
+    },
+    {
+      "id": "appellation-oakville",
+      "name_zh": "奥克维尔",
+      "name_en": "Oakville",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠"
+      ],
+      "styles": [
+        "黑加仑与雪松"
+      ]
+    },
+    {
+      "id": "appellation-rutherford",
+      "name_zh": "卢瑟福",
+      "name_en": "Rutherford",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠"
+      ],
+      "styles": [
+        "红土与香料"
+      ]
+    },
+    {
+      "id": "appellation-howell-mountain",
+      "name_zh": "豪厄尔山",
+      "name_en": "Howell Mountain",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠"
+      ],
+      "styles": [
+        "浓缩黑果与高单宁"
+      ]
+    },
+    {
+      "id": "appellation-stags-leap",
+      "name_zh": "鹿跃区（雄鹿飞跃）",
+      "name_en": "Stags Leap District",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠"
+      ],
+      "styles": [
+        "紫罗兰与细腻单宁"
+      ]
+    },
+    {
+      "id": "appellation-russian-river-valley",
+      "name_zh": "俄国河谷",
+      "name_en": "Russian River Valley",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "红果与柑橘"
+      ]
+    },
+    {
+      "id": "appellation-dry-creek-valley",
+      "name_zh": "干溪谷",
+      "name_en": "Dry Creek Valley",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "金粉黛",
+        "赤霞珠"
+      ],
+      "styles": [
+        "黑莓与香料"
+      ]
+    },
+    {
+      "id": "appellation-alexander-valley",
+      "name_zh": "亚历山大谷",
+      "name_en": "Alexander Valley",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "霞多丽"
+      ],
+      "styles": [
+        "成熟果香"
+      ]
+    },
+    {
+      "id": "appellation-santa-lucia-highlands",
+      "name_zh": "圣卢西亚高地",
+      "name_en": "Santa Lucia Highlands",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "浓缩红果"
+      ]
+    },
+    {
+      "id": "appellation-walla-walla",
+      "name_zh": "沃拉沃拉谷",
+      "name_en": "Walla Walla Valley",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "西拉",
+        "赤霞珠"
+      ],
+      "styles": [
+        "胡椒与黑果"
+      ]
+    },
+    {
+      "id": "appellation-dundee-hills",
+      "name_zh": "邓迪山",
+      "name_en": "Dundee Hills",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺"
+      ],
+      "styles": [
+        "红樱桃与泥土"
+      ]
+    },
+    {
+      "id": "appellation-north-fork-long-island",
+      "name_zh": "长岛北岔",
+      "name_en": "North Fork of Long Island",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "梅洛",
+        "品丽珠"
+      ],
+      "styles": [
+        "草本清爽"
+      ]
+    },
+    {
+      "id": "appellation-eden-valley",
+      "name_zh": "伊甸谷",
+      "name_en": "Eden Valley",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "雷司令",
+        "设拉子"
+      ],
+      "styles": [
+        "青柠高酸"
+      ]
+    },
+    {
+      "id": "appellation-mornington-peninsula",
+      "name_zh": "莫宁顿半岛",
+      "name_en": "Mornington Peninsula",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "红果细腻"
+      ]
+    },
+    {
+      "id": "appellation-mount-barker",
+      "name_zh": "巴克山（大南部）",
+      "name_en": "Mount Barker (Great Southern)",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "雷司令",
+        "黑皮诺"
+      ],
+      "styles": [
+        "清瘦高酸"
+      ]
+    },
+    {
+      "id": "appellation-padthaway",
+      "name_zh": "帕德斯韦",
+      "name_en": "Padthaway",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "霞多丽",
+        "设拉子"
+      ],
+      "styles": [
+        "清爽"
+      ]
+    },
+    {
+      "id": "appellation-langhorne-creek",
+      "name_zh": "兰霍恩溪",
+      "name_en": "Langhorne Creek",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "设拉子",
+        "赤霞珠"
+      ],
+      "styles": [
+        "黑莓香料"
+      ]
+    },
+    {
+      "id": "appellation-heathcote",
+      "name_zh": "希思科特",
+      "name_en": "Heathcote",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "设拉子"
+      ],
+      "styles": [
+        "深浓黑果"
+      ]
+    },
+    {
+      "id": "appellation-rutherglen",
+      "name_zh": "拉瑟格伦",
+      "name_en": "Rutherglen",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "麝香葡萄",
+        "马斯卡黛"
+      ],
+      "styles": [
+        "葡萄干蜂蜜甜"
+      ]
+    },
+    {
+      "id": "appellation-awatere-valley",
+      "name_zh": "阿瓦特雷谷（马尔堡）",
+      "name_en": "Awatere Valley",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "长相思"
+      ],
+      "styles": [
+        "矿物感（酸度+质地）"
+      ]
+    },
+    {
+      "id": "appellation-gibbston",
+      "name_zh": "吉布斯顿（中奥塔哥）",
+      "name_en": "Gibbston",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺"
+      ],
+      "styles": [
+        "深色樱桃"
+      ]
+    },
+    {
+      "id": "appellation-gimblett-gravels",
+      "name_zh": "金布利特砾石带（霍克湾）",
+      "name_en": "Gimblett Gravels",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "梅洛",
+        "西拉"
+      ],
+      "styles": [
+        "浓郁结构"
+      ]
+    },
+    {
+      "id": "appellation-waipara-valley",
+      "name_zh": "怀帕拉谷",
+      "name_en": "Waipara Valley",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "雷司令"
+      ],
+      "styles": [
+        "清爽红果"
+      ]
+    },
+    {
+      "id": "appellation-martinborough",
+      "name_zh": "马丁堡（怀拉拉帕）",
+      "name_en": "Martinborough",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "细腻红果"
+      ]
+    },
+    {
+      "id": "appellation-alto-maipo",
+      "name_zh": "上麦波",
+      "name_en": "Alto Maipo",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠"
+      ],
+      "styles": [
+        "高酸黑果"
+      ]
+    },
+    {
+      "id": "appellation-apalta",
+      "name_zh": "阿帕尔塔（科尔查瓜）",
+      "name_en": "Apalta",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "佳美娜"
+      ],
+      "styles": [
+        "浓郁香料"
+      ]
+    },
+    {
+      "id": "appellation-itata",
+      "name_zh": "伊塔塔（比奥比奥）",
+      "name_en": "Itata",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "派斯",
+        "神索"
+      ],
+      "styles": [
+        "清爽老藤红"
+      ]
+    },
+    {
+      "id": "appellation-biobio",
+      "name_zh": "比奥比奥",
+      "name_en": "Biobío",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "派斯",
+        "霞多丽"
+      ],
+      "styles": [
+        "清爽"
+      ]
+    },
+    {
+      "id": "appellation-lujan-de-cuyo",
+      "name_zh": "卢汉德库约",
+      "name_en": "Luján de Cuyo",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "马尔贝克"
+      ],
+      "styles": [
+        "李子与紫罗兰"
+      ]
+    },
+    {
+      "id": "appellation-gualtallary",
+      "name_zh": "瓜尔塔利亚里（乌科谷）",
+      "name_en": "Gualtallary",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "马尔贝克"
+      ],
+      "styles": [
+        "高酸矿物"
+      ]
+    },
+    {
+      "id": "appellation-altamira",
+      "name_zh": "阿尔塔米拉（乌科谷）",
+      "name_en": "Altamira",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "马尔贝克"
+      ],
+      "styles": [
+        "紧致酸度"
+      ]
+    },
+    {
+      "id": "appellation-paar",
+      "name_zh": "帕尔",
+      "name_en": "Paarl",
+      "type": "appellation",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "白诗南",
+        "赤霞珠"
+      ],
+      "styles": [
+        "温暖果香"
+      ]
+    },
+    {
+      "id": "appellation-hemel-en-aarde",
+      "name_zh": "天堂与地（Hemel-en-Aarde）",
+      "name_en": "Hemel-en-Aarde",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "优雅红果（优雅口径：酒体轻+单宁细+香气清）"
+      ]
+    },
+    {
+      "id": "appellation-elgin",
+      "name_zh": "埃尔金",
+      "name_en": "Elgin",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "长相思",
+        "黑皮诺"
+      ],
+      "styles": [
+        "清爽高酸"
+      ]
+    },
+    {
+      "id": "appellation-nemea",
+      "name_zh": "尼米亚（Nemea）",
+      "name_en": "Nemea",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "阿吉奥吉提科"
+      ],
+      "styles": [
+        "红果香料"
+      ]
+    },
+    {
+      "id": "appellation-crete-heraklion",
+      "name_zh": "克里特（伊拉克利翁）",
+      "name_en": "Crete (Heraklion)",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "威迪里亚诺",
+        "曼迪拉里亚"
+      ],
+      "styles": [
+        "岛屿温暖果香"
+      ]
+    },
+    {
+      "id": "appellation-szekszard",
+      "name_zh": "塞克萨德",
+      "name_en": "Szekszárd",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "卡达卡",
+        "蓝弗兰克"
+      ],
+      "styles": [
+        "香料红果"
+      ]
+    },
+    {
+      "id": "appellation-dingac-postup",
+      "name_zh": "丁加奇-波斯图普（达尔马提亚）",
+      "name_en": "Dingač-Postup",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "普拉瓦茨-马里"
+      ],
+      "styles": [
+        "深浓咸鲜"
+      ]
+    },
+    {
+      "id": "appellation-niagara-on-the-lake",
+      "name_zh": "尼亚加拉湖畔",
+      "name_en": "Niagara-on-the-Lake",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "维达尔"
+      ],
+      "styles": [
+        "冰酒甜"
+      ]
+    },
+    {
+      "id": "appellation-naramata-bench",
+      "name_zh": "纳拉马塔台地",
+      "name_en": "Naramata Bench",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "清爽果香"
+      ]
+    },
+    {
+      "id": "appellation-yantai",
+      "name_zh": "烟台产区",
+      "name_en": "Yantai",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "霞多丽"
+      ],
+      "styles": [
+        "海洋清爽"
+      ]
+    },
+    {
+      "id": "appellation-manas",
+      "name_zh": "玛纳斯产区（新疆）",
+      "name_en": "Manas (Xinjiang)",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "马尔贝克"
+      ],
+      "styles": [
+        "干热成熟风"
+      ]
+    },
+    {
+      "id": "appellation-qingxu",
+      "name_zh": "清徐产区（太原）",
+      "name_en": "Qingxu (Taiyuan)",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠"
+      ],
+      "styles": [
+        "待子区档案"
+      ]
+    },
+    {
+      "id": "appellation-yili",
+      "name_zh": "伊犁河谷（新疆）",
+      "name_en": "Ili Valley (Xinjiang)",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "雷司令"
+      ],
+      "styles": [
+        "新拓区清爽取向"
+      ]
+    },
+    {
+      "id": "appellation-katsunuma",
+      "name_zh": "胜沼（山梨）",
+      "name_en": "Katsunuma (Yamanashi)",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "甲州"
+      ],
+      "styles": [
+        "柑橘白花"
+      ]
+    },
+    {
+      "id": "appellation-zahle",
+      "name_zh": "扎赫勒（贝卡谷地）",
+      "name_en": "Zahlé (Beqaa)",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "西拉"
+      ],
+      "styles": [
+        "温暖浓郁"
+      ]
+    },
+    {
+      "id": "appellation-goriska-brda",
+      "name_zh": "戈里什卡布尔达",
+      "name_en": "Goriška brda (Brda)",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "雷波拉",
+        "梅洛"
+      ],
+      "styles": [
+        "清爽"
+      ]
+    },
+    {
+      "id": "appellation-moscato-dasti",
+      "name_zh": "阿斯蒂莫斯卡托",
+      "name_en": "Moscato d'Asti",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "白麝香"
+      ],
+      "styles": [
+        "葡萄果香、微起泡甜"
+      ]
+    },
+    {
+      "id": "appellation-cotes-de-provence",
+      "name_zh": "普罗旺斯丘（桃红带）",
+      "name_en": "Côtes de Provence",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "歌海娜",
+        "神索"
+      ],
+      "styles": [
+        "浅色桃红"
+      ]
+    },
+    {
+      "id": "appellation-douro-superior",
+      "name_zh": "上杜罗（杜罗河谷东段）",
+      "name_en": "Douro Superior",
+      "type": "appellation",
+      "color": null,
+      "body": null,
+      "tannin": null,
+      "acidity": null,
+      "sweetness": "dry",
+      "food_pairings": [],
+      "aroma": [],
+      "signature_grapes": [
+        "国产多瑞加"
+      ],
+      "styles": [
+        "深浓"
+      ]
+    },
+    {
+      "id": "appellation-carneros",
+      "name_zh": "卡内罗斯",
+      "name_en": "Los Carneros",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "霞多丽"
+      ],
+      "styles": [
+        "清爽细腻"
+      ]
+    },
+    {
+      "id": "appellation-king-valley",
+      "name_zh": "金谷（维多利亚）",
+      "name_en": "King Valley",
+      "type": "appellation",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "creamy_sauce",
+        "fried_food",
+        "game",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "桑娇维塞",
+        "格拉雷"
+      ],
+      "styles": [
+        "意式清爽"
+      ]
+    },
+    {
+      "id": "appellation-nelson",
+      "name_zh": "纳尔逊",
+      "name_en": "Nelson",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "长相思",
+        "黑皮诺"
+      ],
+      "styles": [
+        "果香清爽"
+      ]
+    },
+    {
+      "id": "appellation-aconcagua-costa",
+      "name_zh": "阿空加瓜海岸",
+      "name_en": "Aconcagua Costa",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑皮诺",
+        "西拉"
+      ],
+      "styles": [
+        "凉爽清爽"
+      ]
+    },
+    {
+      "id": "appellation-sicilia-doc",
+      "name_zh": "西西里（Sicilia DOC 伞形法定产区）",
+      "name_en": "Sicilia DOC",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑珍珠",
+        "格里洛",
+        "卡塔拉托",
+        "弗拉帕托"
+      ],
+      "styles": []
+    },
+    {
+      "id": "appellation-cerasuolo-vittoria",
+      "name_zh": "维多利亚樱桃红（Cerasuolo di Vittoria）",
+      "name_en": "Cerasuolo di Vittoria",
+      "type": "appellation",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "弗拉帕托",
+        "黑珍珠"
+      ],
+      "styles": []
+    },
+    {
+      "id": "appellation-marsala",
+      "name_zh": "马萨拉",
+      "name_en": "Marsala",
+      "type": "appellation",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "格里洛",
+        "卡塔拉托",
+        "尹卓莉亚"
+      ],
+      "styles": []
+    },
+    {
+      "id": "region-california",
+      "name_zh": "加利福尼亚",
+      "name_en": "California",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "赤霞珠",
+        "梅洛",
+        "黑皮诺",
+        "霞多丽",
+        "长相思"
+      ],
+      "styles": []
+    },
+    {
+      "id": "region-san-juan",
+      "name_zh": "圣胡安省",
+      "name_en": "San Juan",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "西拉",
+        "马尔贝克",
+        "类比达"
+      ],
+      "styles": []
+    },
+    {
+      "id": "appellation-pedernal-valley",
+      "name_zh": "火石谷",
+      "name_en": "Pedernal Valley",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "西拉",
+        "马尔贝克"
+      ],
+      "styles": []
+    },
+    {
+      "id": "appellation-pantelleria",
+      "name_zh": "潘泰莱里亚",
+      "name_en": "Pantelleria",
+      "type": "appellation",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "亚历山大麝香"
+      ],
+      "styles": []
+    },
+    {
+      "id": "appellation-saulheim",
+      "name_zh": "绍尔海姆村",
+      "name_en": "Saulheim",
+      "type": "appellation",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "雷司令",
+        "黑皮诺",
+        "施埃博",
+        "霞多丽"
+      ],
+      "styles": []
+    },
+    {
+      "id": "appellation-cotes-du-roussillon-villages",
+      "name_zh": "鲁西荣村庄",
+      "name_en": "Côtes du Roussillon Villages",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "黑歌海娜",
+        "佳丽酿",
+        "西拉"
+      ],
+      "styles": []
+    },
+    {
+      "id": "appellation-gres-de-montpellier",
+      "name_zh": "蒙彼利埃砂岩",
+      "name_en": "Grès de Montpellier",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "西拉",
+        "歌海娜"
+      ],
+      "styles": []
+    },
+    {
+      "id": "appellation-saint-drezery",
+      "name_zh": "圣德泽伊",
+      "name_en": "Saint-Drézéry",
+      "type": "appellation",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "西拉",
+        "歌海娜"
+      ],
+      "styles": []
+    }
+  ]
+}
