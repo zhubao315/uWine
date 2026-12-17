@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:06:29Z",
+  "generated_at": "2026-12-17T06:18:51Z",
   "window_days": 7,
   "sources": [
     {
@@ -13,24 +13,24 @@
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 33,
+      "fetched": 40,
       "kept": 0,
       "error": null,
-      "filtered": 31
+      "filtered": 39
     },
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 3,
-      "kept": 0,
+      "fetched": 9,
+      "kept": 4,
       "error": null,
-      "filtered": 2
+      "filtered": 5
     },
     {
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 1,
+      "kept": 2,
       "error": null,
       "filtered": 0
     },
@@ -52,6 +52,267 @@
     }
   ],
   "items": [
+    {
+      "item_id": "intel-0acc4e68a3898821",
+      "content_hash": "0acc4e68a3898821ad7b20332ba776abe56b2158190e4cced555172d29b348ea",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "New Zealand Pinot Noir Report 2026",
+      "summary_excerpt": "Essential Kiwi Pinot...",
+      "url": "https://www.decanter.com/wine/new-zealand/new-zealand-pinot-noir-report-2026/",
+      "canonical_url": "https://www.decanter.com/wine/new-zealand/new-zealand-pinot-noir-report-2026",
+      "published_at": "2026-12-17T05:00:00Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-newzealand",
+          "name_zh": "新西兰",
+          "name_en": "New Zealand",
+          "matched": "New Zealand"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "2026 年新西兰黑皮诺报告",
+      "excerpt_zh": "经典新西兰黑皮诺……",
+      "summary_zh": "据Decanter报道：2026 年新西兰黑皮诺报告经典新西兰黑皮诺……该条目发布时间为 2026-12-17，涉及新西兰，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-ae97462be86ad69c",
+      "content_hash": "ae97462be86ad69c723b845221fbd74b58962ee4319fa25bb0906d4e9b26e0c1",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "A gourmet's travel guide to the west coast of Sweden",
+      "summary_excerpt": "A gourmet guide to this stretch of the Swedish coast...",
+      "url": "https://www.decanter.com/wine/wine-travel/a-gourmets-travel-guide-to-the-west-coast-of-sweden/",
+      "canonical_url": "https://www.decanter.com/wine/wine-travel/a-gourmets-travel-guide-to-the-west-coast-of-sweden",
+      "published_at": "2026-12-17T05:00:00Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "瑞典西海岸的美食家旅行指南",
+      "excerpt_zh": "瑞典海岸这一段的美食指南……",
+      "summary_zh": "据Decanter报道：瑞典西海岸的美食家旅行指南瑞典海岸这一段的美食指南……该条目发布时间为 2026-12-17，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-31486fcf45afa2d2",
+      "content_hash": "31486fcf45afa2d25b31524ffb0deba197e19d91754ce25831f32c0844ab6d54",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Panel tasting results: 'Rewarding' 2018 and 2019 Vintage Champagnes",
+      "summary_excerpt": "A spectacular brace of vintages...",
+      "url": "https://www.decanter.com/wine/champagne/panel-tasting-results-rewarding-2018-and-2019-vintage-champagnes/",
+      "canonical_url": "https://www.decanter.com/wine/champagne/panel-tasting-results-rewarding-2018-and-2019-vintage-champagnes",
+      "published_at": "2026-12-17T05:00:00Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-champagne",
+          "name_zh": "香槟",
+          "name_en": "Champagne",
+          "matched": "Champagne"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴小组品鉴结果：“令人愉悦”的 2018 年和 2019 年份香槟",
+      "excerpt_zh": "一对令人惊叹的年份酒……",
+      "summary_zh": "据Decanter报道：品鉴小组品鉴结果：“令人愉悦”的 2018 年和 2019 年份香槟一对令人惊叹的年份酒……该条目发布时间为 2026-12-17，涉及香槟，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-a32f621e88fd1175",
+      "content_hash": "a32f621e88fd1175da210541fd009b5f5b57e7bca2ce9fbc9511c1c69b92561c",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "This small Italian region is using a native grape to make thrillingly original sparkling wines",
+      "summary_excerpt": "Not just another metodo classico...",
+      "url": "https://www.decanter.com/wine/veneto/this-small-italian-region-is-using-a-native-grape-to-make-thrillingly-original-sparkling-wines/",
+      "canonical_url": "https://www.decanter.com/wine/veneto/this-small-italian-region-is-using-a-native-grape-to-make-thrillingly-original-sparkling-wines",
+      "published_at": "2026-12-17T05:00:00Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "这个意大利小产区使用本土葡萄酿造出令人惊艳的原创起泡酒",
+      "excerpt_zh": "不仅仅是另一种传统酿造法……",
+      "summary_zh": "据Decanter报道：这个意大利小产区使用本土葡萄酿造出令人惊艳的原创起泡酒不仅仅是另一种传统酿造法……该条目发布时间为 2026-12-17，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-5b00f3ba1efaeb2a",
+      "content_hash": "5b00f3ba1efaeb2a4cdfc25b8143599f2f5250e27baf9d85e98558170548e55d",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "My other passion: DJing with Jason Lede of Cliff Lede Vineyards",
+      "summary_excerpt": "I saw Mix Master Mike and said, “I want to learn to do that...”’",
+      "url": "https://www.decanter.com/wine/napa-valley/my-other-passion-djing-with-jason-lede-of-cliff-lede-vineyards/",
+      "canonical_url": "https://www.decanter.com/wine/napa-valley/my-other-passion-djing-with-jason-lede-of-cliff-lede-vineyards",
+      "published_at": "2026-12-16T14:50:42Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "我的另一大爱好：与Cliff Lede Vineyards的Jason Lede一起当DJ",
+      "excerpt_zh": "我看到Mix Master Mike，就说：‘我想学着做这个……’”",
+      "summary_zh": "据Decanter报道：我的另一大爱好：与Cliff Lede Vineyards的Jason Lede一起当DJ我看到Mix Master Mike，就说：‘我想学着做这个……’”该条目发布时间为 2026-12-16，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-2140e43b1f515dc4",
+      "content_hash": "2140e43b1f515dc44ed7fcaaff812da7d78fa59342db017064b9d0adbc05f081",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "Sohu",
+      "title": "宁夏首个水上全景餐酒船引游人 - Sohu",
+      "summary_excerpt": "宁夏首个水上全景餐酒船引游人 Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUM1enhtVUg0Mk10dUxTaWMwYTE3VzZCM0FsczFHZGVLRHBhTzNkRU5xOXdtRUJyOUZSR2h1OWRNN2V4Qng2ZEhVRFZ1XzJDelphRklNTk45cnczY1JyY3RuOERIVjJVR3ZHYVVRbHNhd0RZQnNYeU80WFhQNzU5TWp4R3liRzUw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUM1enhtVUg0Mk10dUxTaWMwYTE3VzZCM0FsczFHZGVLRHBhTzNkRU5xOXdtRUJyOUZSR2h1OWRNN2V4Qng2ZEhVRFZ1XzJDelphRklNTk45cnczY1JyY3RuOERIVjJVR3ZHYVVRbHNhd0RZQnNYeU80WFhQNzU5TWp4R3liRzUw?oc=5",
+      "published_at": "2026-12-16T12:57:08Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "宁夏"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "宁夏首个水上全景餐酒船引游人 - Sohu",
+      "excerpt_zh": "宁夏首个水上全景餐酒船引游人 Sohu",
+      "summary_zh": "据Sohu报道：宁夏首个水上全景餐酒船引游人 - Sohu宁夏首个水上全景餐酒船引游人 Sohu该条目发布时间为 2026-12-16，涉及贺兰山东麓（宁夏），详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-92b72c5773fbc3e7",
+      "content_hash": "92b72c5773fbc3e7a7cdb506580897721b5a947d2d056b64dd368670a3682681",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Greek wine appellations located",
+      "summary_excerpt": "A list of the 33 Greek PDOs with their regions and grape varieties.",
+      "url": "https://www.jancisrobinson.com/articles/greek-wine-appellations-located",
+      "canonical_url": "https://www.jancisrobinson.com/articles/greek-wine-appellations-located",
+      "published_at": "2026-12-16T08:45:00Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "希腊葡萄酒产区分布图",
+      "excerpt_zh": "33 个希腊 PDO 的清单，列明其产区和葡萄品种。",
+      "summary_zh": "据Jancis Robinson报道：希腊葡萄酒产区分布图33 个希腊 PDO 的清单，列明其产区和葡萄品种。该条目发布时间为 2026-12-16，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-5a67763354ab92dc",
+      "content_hash": "5a67763354ab92dc6b70a4873fe9f0afa446cf351478324df1be2ec1f13a1185",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Mainlining on mainland Greek wines",
+      "summary_excerpt": "A flu-like cold brings 91 exciting Greek wines to my sitting room.",
+      "url": "https://www.jancisrobinson.com/articles/mainlining-mainland-greek-wines",
+      "canonical_url": "https://www.jancisrobinson.com/articles/mainlining-mainland-greek-wines",
+      "published_at": "2026-12-16T08:45:00Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "专注于希腊本土葡萄酒",
+      "excerpt_zh": "一场类似流感的感冒将 91 款令人兴奋的希腊葡萄酒带到了我的客厅。",
+      "summary_zh": "据Jancis Robinson报道：专注于希腊本土葡萄酒一场类似流感的感冒将 91 款令人兴奋的希腊葡萄酒带到了我的客厅。该条目发布时间为 2026-12-16，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-4e68814e4a5e5342",
+      "content_hash": "4e68814e4a5e53420dcbed554d7532ce9e375770da2b96ce39b2d3d4f554585b",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "DWWA success story: The impact of Balfour’s DWWA Best in Show",
+      "summary_excerpt": "Balfour’s Blanc de Blancs 2018 in magnum won Best in Show at Decanter World Wine Awards 2026 – and sold out overnight. Director of wine Fergus Elias on magnums, family legacy and what the win means for English sparkling wine.",
+      "url": "https://www.decanter.com/decanter-awards/dwwa-success-story-the-impact-of-balfours-dwwa-best-in-show/",
+      "canonical_url": "https://www.decanter.com/decanter-awards/dwwa-success-story-the-impact-of-balfours-dwwa-best-in-show",
+      "published_at": "2026-12-16T08:00:00Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "DWWA成功案例：Balfour荣获DWWA全场最佳奖的影响",
+      "excerpt_zh": "Balfour 的 2018 年份大瓶装白中白起泡酒在 2026 年醇鉴世界葡萄酒大赛中荣获“最佳展品”奖，并在一夜之间售罄。酿酒总监 Fergus Elias 谈论大瓶装葡萄酒、家族传承以及这次获奖对英格兰起泡酒的意义。",
+      "summary_zh": "据Decanter报道：DWWA成功案例：Balfour荣获DWWA全场最佳奖的影响Balfour 的 2018 年份大瓶装白中白起泡酒在 2026 年醇鉴世界葡萄酒大赛中荣获“最佳展品”奖，并在一夜之间售罄。酿酒总监 Fergus Elias 谈论大瓶装葡萄酒、家族传承以及这次获奖对英格兰起泡酒的意义。该条目发布时间为 2026-12-16，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-a6097c4f5f760e24",
+      "content_hash": "a6097c4f5f760e247689b2d2e4f68d92113d2378918381c068121eed27eed9cf",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "Sohu",
+      "title": "【好评中国】贺兰山网评：“醉”美贺兰山，擦亮塞上紫色产业“名片” - Sohu",
+      "summary_excerpt": "【好评中国】贺兰山网评：“醉”美贺兰山，擦亮塞上紫色产业“名片” Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOallzVUxycEh0cEgwenlSdzJjNDN3MGNGdVZzUDZGRDlfTklhSzRvZzBteUJUV282dS16M2VhN0lkZjJnZEtnZFl0dHZkdl94eVlGUTF3WVNabzRqU3pDS2gwWFpJSjBYMXdxTW9TV0RPb09GYktlVUk0U25OcEZObUZJc2xxN0dSNTVCQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOallzVUxycEh0cEgwenlSdzJjNDN3MGNGdVZzUDZGRDlfTklhSzRvZzBteUJUV282dS16M2VhN0lkZjJnZEtnZFl0dHZkdl94eVlGUTF3WVNabzRqU3pDS2gwWFpJSjBYMXdxTW9TV0RPb09GYktlVUk0U25OcEZObUZJc2xxN0dSNTVCQQ?oc=5",
+      "published_at": "2026-12-16T07:04:05Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "【好评中国】贺兰山网评：“醉”美贺兰山，擦亮塞上紫色产业“名片” - Sohu",
+      "excerpt_zh": "【好评中国】贺兰山网评：“醉”美贺兰山，擦亮塞上紫色产业“名片” Sohu",
+      "summary_zh": "据Sohu报道：【好评中国】贺兰山网评：“醉”美贺兰山，擦亮塞上紫色产业“名片” - Sohu【好评中国】贺兰山网评：“醉”美贺兰山，擦亮塞上紫色产业“名片” Sohu该条目发布时间为 2026-12-16，涉及中国，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-0faef86c0a989cf0",
+      "content_hash": "0faef86c0a989cf0f07cb324c6ac2a1d3a172ec548838b5128129b72bf8887a0",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "凤凰网",
+      "title": "宁夏数字化服务站专家登上FAO讲台 分享中国产区智慧葡萄园实践经验 - 凤凰网",
+      "summary_excerpt": "宁夏数字化服务站专家登上FAO讲台 分享中国产区智慧葡萄园实践经验 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUzEzT3I5b2dHOHl0LUE2THJkTnBLb1l5NGZWZHlIektuSk03clJvVXVPZ3hic1JOZDRfY3h2MkcwYWhqNHktaVQzckE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUzEzT3I5b2dHOHl0LUE2THJkTnBLb1l5NGZWZHlIektuSk03clJvVXVPZ3hic1JOZDRfY3h2MkcwYWhqNHktaVQzckE?oc=5",
+      "published_at": "2026-12-16T01:29:30Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        },
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "宁夏"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "宁夏数字化服务站专家登上FAO讲台 分享中国产区智慧葡萄园实践经验 - 凤凰网",
+      "excerpt_zh": "宁夏数字化服务站专家登上FAO讲台 分享中国产区智慧葡萄园实践经验 凤凰网",
+      "summary_zh": "据凤凰网报道：宁夏数字化服务站专家登上FAO讲台 分享中国产区智慧葡萄园实践经验 - 凤凰网宁夏数字化服务站专家登上FAO讲台 分享中国产区智慧葡萄园实践经验 凤凰网该条目发布时间为 2026-12-16，涉及中国、贺兰山东麓（宁夏），详情请以原文为准（待核验线索）。"
+    },
     {
       "item_id": "intel-12d57b6a28a71f07",
       "content_hash": "12d57b6a28a71f07a71f55bacb00398c641239fe42a84a72a2e789de736cfbf8",
@@ -78,6 +339,33 @@
       "title_zh": "中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 - Vinetur",
       "excerpt_zh": "中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 Vinetur",
       "summary_zh": "据Vinetur报道：中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 - Vinetur中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 Vinetur该条目发布时间为 2026-12-15，涉及中国，详情请以原文为准（待核验线索）。"
+    },
+    {
+      "item_id": "intel-31a41a2ff2850a26",
+      "content_hash": "31a41a2ff2850a2648171e11ec837a221ef3ae2a1c5fa0e55ea86738dbfeb014",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "华人头条",
+      "title": "贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 - 华人头条",
+      "summary_excerpt": "贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 华人头条",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlR4Sl9mc1VDUEJ5aEx1RjJzSVlqUFJPckxINDJsbzlrUzRVT1FuTFM5ZHRRblBFenhmUGt2bWZ6MkpwRXoyaWVjaUtzNkh0amFrX2xjdmU0alNoQTNZTl9fRXptWENqSGowUHVFbXNndEV4YlUyX3E4TjVzQy1KU205ZEg3RUhI?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlR4Sl9mc1VDUEJ5aEx1RjJzSVlqUFJPckxINDJsbzlrUzRVT1FuTFM5ZHRRblBFenhmUGt2bWZ6MkpwRXoyaWVjaUtzNkh0amFrX2xjdmU0alNoQTNZTl9fRXptWENqSGowUHVFbXNndEV4YlUyX3E4TjVzQy1KU205ZEg3RUhI?oc=5",
+      "published_at": "2026-12-15T18:54:31Z",
+      "captured_at": "2026-12-17T06:18:51Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "贺兰山东麓"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 - 华人头条",
+      "excerpt_zh": "贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 华人头条",
+      "summary_zh": "据华人头条报道：贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 - 华人头条贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 华人头条该条目发布时间为 2026-12-15，涉及贺兰山东麓（宁夏），详情请以原文为准（待核验线索）。"
     },
     {
       "item_id": "intel-9b5d294a42df473c",
@@ -722,100 +1010,6 @@
       "title_zh": "纳帕2016年份赤霞珠10年陈酿",
       "excerpt_zh": "以全新视角看待备受瞩目的年份——一些顶级葡萄酒仍可购买。",
       "summary_zh": "据Jancis Robinson报道：纳帕2016年份赤霞珠10年陈酿以全新视角看待备受瞩目的年份——一些顶级葡萄酒仍可购买。该条目发布时间为 2026-12-10，详情请以原文为准（待核验线索）。"
-    },
-    {
-      "item_id": "intel-5c4f13920dca4c63",
-      "content_hash": "5c4f13920dca4c63a0309a3a8f8ed1b39f7464ae2ab590858d14d657a54957a6",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Call for pitches: Decanter Premium introduces monthly themes",
-      "summary_excerpt": "A new editorial direction...",
-      "url": "https://www.decanter.com/wine/call-for-pitches-decanter-premium-introduces-monthly-themes/",
-      "canonical_url": "https://www.decanter.com/wine/call-for-pitches-decanter-premium-introduces-monthly-themes",
-      "published_at": "2026-12-09T09:55:26Z",
-      "captured_at": "2026-12-16T01:48:05Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "征集投稿：Decanter Premium推出月度主题",
-      "excerpt_zh": "新的编辑方向……",
-      "summary_zh": "据Decanter报道：征集投稿：Decanter Premium推出月度主题新的编辑方向……该条目发布时间为 2026-12-09，详情请以原文为准（待核验线索）。"
-    },
-    {
-      "item_id": "intel-18bff07aaa90888c",
-      "content_hash": "18bff07aaa90888c4b0f886c8bf85a574f2f4dad572dce0999fab567baded2fe",
-      "source_id": "src-jancis-robinson",
-      "publisher": "Jancis Robinson",
-      "title": "Uruguayan wines on the radar",
-      "summary_excerpt": "A selection of great wines, up-and-coming producers and good value.",
-      "url": "https://www.jancisrobinson.com/articles/uruguayan-wines-radar",
-      "canonical_url": "https://www.jancisrobinson.com/articles/uruguayan-wines-radar",
-      "published_at": "2026-12-09T08:45:00Z",
-      "captured_at": "2026-12-16T01:30:16Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-uruguay",
-          "name_zh": "乌拉圭",
-          "name_en": "Uruguay",
-          "matched": "Uruguay"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "备受关注的乌拉圭葡萄酒",
-      "excerpt_zh": "精选优质葡萄酒、新兴酿酒商和物有所值的酒品。",
-      "summary_zh": "据Jancis Robinson报道：备受关注的乌拉圭葡萄酒精选优质葡萄酒、新兴酿酒商和物有所值的酒品。该条目发布时间为 2026-12-09，涉及乌拉圭，详情请以原文为准（待核验线索）。"
-    },
-    {
-      "item_id": "intel-09dbddd490085907",
-      "content_hash": "09dbddd490085907a79f16f373d64ace6fd7bb7299f5d02a9220de6b61435347",
-      "source_id": "src-jancis-robinson",
-      "publisher": "Jancis Robinson",
-      "title": "Noble Nine, ignoble?",
-      "summary_excerpt": "Henry Jeffreys points out a worrying lack of fact-checking and confusing narrative in this newly published book.",
-      "url": "https://www.jancisrobinson.com/articles/noble-nine-ignoble",
-      "canonical_url": "https://www.jancisrobinson.com/articles/noble-nine-ignoble",
-      "published_at": "2026-12-09T08:40:00Z",
-      "captured_at": "2026-12-16T01:30:16Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "“九大贵族”，不那么高贵？",
-      "excerpt_zh": "Henry Jeffreys指出，这本新出版的书籍存在令人担忧的事实核查缺失和叙述混乱的问题。",
-      "summary_zh": "据Jancis Robinson报道：“九大贵族”，不那么高贵？Henry Jeffreys指出，这本新出版的书籍存在令人担忧的事实核查缺失和叙述混乱的问题。该条目发布时间为 2026-12-09，详情请以原文为准（待核验线索）。"
-    },
-    {
-      "item_id": "intel-bb27461a8de4f6c1",
-      "content_hash": "bb27461a8de4f6c192f6c455236afedf3b104c940accfec9e2837965e211a624",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Aszú Day: 10 top award-winning wines to discover",
-      "summary_excerpt": "Top Tokaji Aszú wines to try from DWWA...",
-      "url": "https://www.decanter.com/wine/hungary/aszu-day-10-top-award-winning-wines-to-discover/",
-      "canonical_url": "https://www.decanter.com/wine/hungary/aszu-day-10-top-award-winning-wines-to-discover",
-      "published_at": "2026-12-09T08:00:00Z",
-      "captured_at": "2026-12-16T01:48:05Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-tokaj",
-          "name_zh": "托卡伊",
-          "name_en": "Tokaj",
-          "matched": "Tokaj"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "阿苏葡萄酒节：值得探索的 10 款获奖葡萄酒",
-      "excerpt_zh": "来自 DWWA 的顶级托卡伊阿苏葡萄酒……",
-      "summary_zh": "据Decanter报道：阿苏葡萄酒节：值得探索的 10 款获奖葡萄酒来自 DWWA 的顶级托卡伊阿苏葡萄酒……该条目发布时间为 2026-12-09，涉及托卡伊，详情请以原文为准（待核验线索）。"
     }
   ]
 }
