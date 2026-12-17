@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="580" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .stage { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1.5; rx: 6; }
+      .season { fill: #ffffff; stroke: #d1d5db; stroke-width: 1; rx: 4; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">全年农事历：关键操作与生理依据</text>
+
+  <!-- Seasonal Timeline -->
+  <g transform="translate(30, 60)">
+    <rect width="860" height="160" class="stage"/>
+    <text x="430" y="25" text-anchor="middle" class="label">北半球生长季农事节奏（简化）</text>
+    
+    <!-- Timeline bar -->
+    <rect x="40" y="45" width="780" height="12" fill="#e5e7eb" rx="6"/>
+    
+    <!-- Four seasons -->
+    <g transform="translate(40, 45)">
+      <!-- Winter -->
+      <rect x="0" y="0" width="195" height="12" fill="#93c5fd" opacity="0.6"/>
+      <text x="97" y="-8" text-anchor="middle" class="caption">冬季（12-2 月）</text>
+      <text x="97" y="28" text-anchor="middle" class="detail">休眠期 · 冬季修剪</text>
+      
+      <!-- Spring -->
+      <rect x="195" y="0" width="195" height="12" fill="#86efac" opacity="0.6"/>
+      <text x="292" y="-8" text-anchor="middle" class="caption">春季（3-5 月）</text>
+      <text x="292" y="28" text-anchor="middle" class="detail">萌芽 · 抹芽定梢</text>
+      
+      <!-- Summer -->
+      <rect x="390" y="0" width="195" height="12" fill="#fde047" opacity="0.6"/>
+      <text x="487" y="-8" text-anchor="middle" class="caption">夏季（6-8 月）</text>
+      <text x="487" y="28" text-anchor="middle" class="detail">开花 · 果实发育 · 冠层管理</text>
+      
+      <!-- Autumn -->
+      <rect x="585" y="0" width="195" height="12" fill="#fb923c" opacity="0.6"/>
+      <text x="682" y="-8" text-anchor="middle" class="caption">秋季（9-11 月）</text>
+      <text x="682" y="28" text-anchor="middle" class="detail">采收 · 落叶前管理</text>
+    </g>
+    
+    <!-- Key operations below timeline -->
+    <g transform="translate(40, 95)">
+      <text x="0" y="15" class="detail">冬季修剪目标：确定来年结果母枝数量与位置 → 控制产量潜力</text>
+      <text x="0" y="33" class="caption">时机：完全落叶后至伤流前（避免养分流失）· 技术：短梢/长梢修剪依品种与架式而定</text>
+      
+      <text x="450" y="15" class="detail">夏季冠层管理目标：优化光照分布与气流 → 平衡成熟与病害压力</text>
+      <text x="450" y="33" class="caption">时机：新梢快速生长期 · 技术：摘心、疏叶、垂柳 — 具体操作见下文</text>
+    </g>
+  </g>
+
+  <!-- Canopy Management Techniques -->
+  <g transform="translate(30, 240)">
+    <rect width="420" height="180" class="stage"/>
+    <text x="210" y="25" text-anchor="middle" class="label">冠层调控技术及其生理效应</text>
+    
+    <!-- Technique list -->
+    <g transform="translate(20, 40)">
+      <rect x="0" y="0" width="380" height="35" fill="#d1fae5" stroke="#10b981" rx="3"/>
+      <text x="10" y="15" class="detail">摘心（Topping）</text>
+      <text x="10" y="28" class="caption">去除新梢生长点 → 将养分转向果实与成熟，而非营养生长</text>
+      
+      <rect x="0" y="45" width="380" height="35" fill="#dbeafe" stroke="#3b82f6" rx="3"/>
+      <text x="10" y="60" class="detail">疏叶（Leaf Removal）</text>
+      <text x="10" y="73" class="caption">去除果实周围叶片 → 增加光照与气流，促进花色苷合成与减少病害</text>
+      
+      <rect x="0" y="90" width="380" height="35" fill="#fef3c7" stroke="#f59e0b" rx="3"/>
+      <text x="10" y="105" class="detail">垂柳（Shoot Positioning）</text>
+      <text x="10" y="118" class="caption">调整新梢方向 → 控制顶端优势，使养分分布更均匀</text>
+      
+      <rect x="0" y="135" width="380" height="35" fill="#ede9fe" stroke="#8b5cf6" rx="3"/>
+      <text x="10" y="150" class="detail">疏果（Green Harvest）</text>
+      <text x="10" y="163" class="caption">去除部分果串 → 降低产量、提升集中度（需权衡经济损失）</text>
+    </g>
+    
+    <text x="210" y="175" text-anchor="middle" class="detail">共同原则：减少无效营养生长，将资源导向果实成熟与品质形成</text>
+  </g>
+
+  <!-- Water Management -->
+  <g transform="translate(480, 240)">
+    <rect width="410" height="180" class="stage"/>
+    <text x="205" y="25" text-anchor="middle" class="label">水分管理机制（计划图示主题）</text>
+    
+    <!-- Water status indicators -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail">土壤水特征曲线关键点</text>
+      
+      <!-- Simplified curve -->
+      <line x1="0" y1="60" x2="180" y2="60" stroke="#e5e7eb" stroke-width="1"/>
+      <path d="M 10 55 Q 50 40 90 35 Q 130 32 170 30" stroke="#3b82f6" stroke-width="2" fill="none"/>
+      
+      <!-- Key points -->
+      <circle cx="30" cy="52" r="4" fill="#ef4444"/>
+      <text x="40" y="48" class="caption">田间持水量（FC）</text>
+      <text x="40" y="60" class="caption">重力排水后保持上限</text>
+      
+      <circle cx="120" cy="34" r="4" fill="#f59e0b"/>
+      <text x="130" y="30" class="caption">有效水范围</text>
+      <text x="130" y="42" class="caption">FC - 凋萎系数（PWP）</text>
+      
+      <circle cx="170" cy="30" r="4" fill="#10b981"/>
+      <text x="150" y="75" class="caption">管理目标：维持 FC 的 70-80%</text>
+    </g>
+    
+    <text x="205" y="115" text-anchor="middle" class="detail">胁迫阈值：轻度（-0.5至 -1.0 MPa）促酚类积累；重度（&lt;-1.5 MPa）致气孔关闭</text>
+    <text x="205" y="132" class="caption">监测手段：叶水势、茎干直径变化仪、红外测温</text>
+    
+    <text x="205" y="160" text-anchor="middle" class="detail">灌溉策略选择见 VT-005 土壤章节 — 本章聚焦冠层与水分交互</text>
+  </g>
+
+  <!-- Decision Timing -->
+  <g transform="translate(30, 440)">
+    <rect width="860" height="100" fill="#f9fafb" stroke="#e5e7eb" rx="6"/>
+    <text x="20" y="25" class="label">操作时机的判断依据</text>
+    
+    <!-- Left: phenological stage -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail" fill="#3b82f6">物候期判断</text>
+      <text x="0" y="33" class="caption">• 萌芽前：修剪最后窗口（伤流开始即停止）</text>
+      <text x="0" y="48" class="caption">• 开花前后：避免冠层扰动影响授粉</text>
+    </g>
+    
+    <!-- Right: weather conditions -->
+    <g transform="translate(450, 40)">
+      <text x="0" y="15" class="detail" fill="#10b981">天气条件</text>
+      <text x="0" y="33" class="caption">• 疏叶选择干燥晴朗日 → 伤口快速愈合减少感染</text>
+      <text x="0" y="48" class="caption">• 采收前避免降雨 → 防止稀释与腐烂风险</text>
+    </g>
+    
+    <!-- Bottom: principle -->
+    <text x="430" y="85" text-anchor="middle" class="detail">
+      原则：农事历不是固定日历而是物候期 + 天气 + 目标的动态组合 — 同一天气在不同年份可能对应不同操作窗口
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="565" text-anchor="middle" class="caption">
+    栽培管理的目标是平衡而非最大化 — 营养生长与生殖生长的权衡决定最终品质
+  </text>
+</svg>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="560" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .stage { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1.5; rx: 6; }
+      .factor { fill: #ffffff; stroke: #d1d5db; stroke-width: 1; rx: 4; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">人文因素：法规、决策与传统如何塑造葡萄园</text>
+
+  <!-- Human Factors Framework -->
+  <g transform="translate(30, 60)">
+    <rect width="860" height="140" class="stage"/>
+    <text x="430" y="25" text-anchor="middle" class="label">影响葡萄园决策的四类人文因素</text>
+    
+    <!-- Four factors -->
+    <g transform="translate(20, 40)">
+      <!-- Regulation -->
+      <rect x="0" y="0" width="195" height="85" class="factor"/>
+      <text x="97" y="20" text-anchor="middle" class="detail" font-weight="600">法规约束</text>
+      <text x="10" y="38" class="caption">• AOC/DOCG 对品种、产量、</text>
+      <text x="10" y="51" class="caption">  酒精度的法定限定</text>
+      <text x="10" y="64" class="caption">• 有机/生物动力认证标准</text>
+      <text x="10" y="77" class="caption">• 劳工与安全法规</text>
+      
+      <!-- Economic -->
+      <rect x="215" y="0" width="195" height="85" class="factor"/>
+      <text x="312" y="20" text-anchor="middle" class="detail" font-weight="600">经济可行性</text>
+      <text x="225" y="38" class="caption">• 劳动力成本与可用性</text>
+      <text x="225" y="51" class="caption">• 机械化适配度</text>
+      <text x="225" y="64" class="caption">• 市场定价与酒款定位</text>
+      <text x="225" y="77" class="caption">• 投资回收期</text>
+      
+      <!-- Tradition -->
+      <rect x="430" y="0" width="195" height="85" class="factor"/>
+      <text x="527" y="20" text-anchor="middle" class="detail" font-weight="600">传统与技艺</text>
+      <text x="440" y="38" class="caption">• 家族传承的种植智慧</text>
+      <text x="440" y="51" class="caption">• 地方性工艺（如脚踩破碎）</text>
+      <text x="440" y="64" class="caption">• 消费者认知的风格期待</text>
+      <text x="440" y="77" class="caption">• 历史路径依赖</text>
+      
+      <!-- Knowledge -->
+      <rect x="645" y="0" width="195" height="85" class="factor"/>
+      <text x="742" y="20" text-anchor="middle" class="detail" font-weight="600">科学认知</text>
+      <text x="655" y="38" class="caption">• 栽培学与酿造学进展</text>
+      <text x="655" y="51" class="caption">• 气候适应新技术</text>
+      <text x="655" y="64" class="caption">• 土壤与根系研究</text>
+      <text x="655" y="77" class="caption">• 消费者健康关注</text>
+    </g>
+    
+    <text x="430" y="130" text-anchor="middle" class="detail">
+      本章原则：人文因素不是背景而是决策变量 — 理解「为什么这里这样种」需要分析这四类因素的交互
+    </text>
+  </g>
+
+  <!-- Decision Interaction Example -->
+  <g transform="translate(30, 220)">
+    <rect width="420" height="180" class="stage"/>
+    <text x="210" y="25" text-anchor="middle" class="label">案例：勃艮第特级园的生产决策</text>
+    
+    <!-- Factor interactions -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail">法规约束（AOC）：</text>
+      <text x="10" y="33" class="caption">• 最高产量限定（如特级园 ≤35 hl/ha）</text>
+      <text x="10" y="48" class="caption">• 必须使用法定品种（黑皮诺/霞多丽）</text>
+      
+      <text x="0" y="70" class="detail">经济可行性：</text>
+      <text x="10" y="88" class="caption">• 特级园溢价可覆盖限产损失 → 限产可行</text>
+      <text x="10" y="103" class="caption">• 大区酒无法承受限产 → 转向效率优先</text>
+      
+      <text x="0" y="125" class="detail">传统 + 科学：</text>
+      <text x="10" y="143" class="caption">• 地块分异认知（climat 概念）→ 精准管理</text>
+    </g>
+    
+    <text x="210" y="175" text-anchor="middle" class="detail">结果：限产不是被迫而是主动选择 — 法规、经济与品质传统三者一致</text>
+  </g>
+
+  <!-- Contrast: Different Constraints -->
+  <g transform="translate(480, 220)">
+    <rect width="410" height="180" class="stage"/>
+    <text x="205" y="25" text-anchor="middle" class="label">对比：波尔多左岸的列级庄逻辑</text>
+    
+    <!-- Factor interactions -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail">历史路径（1855 分级）：</text>
+      <text x="10" y="33" class="caption">• 分级锁定市场期待与价格结构</text>
+      <text x="10" y="48" class="caption">• 新庄难以突破既有认知框架</text>
+      
+      <text x="0" y="70" class="detail">经济 + 科学响应：</text>
+      <text x="10" y="88" class="caption">• 技术投资提升品质以维持分级 → 正反馈</text>
+      <text x="10" y="103" class="caption">• 新桶比例提高（市场认可「陈年潜力」）</text>
+      
+      <text x="0" y="125" class="detail">法规弹性：</text>
+      <text x="10" y="143" class="caption">• AOC 允许品种范围较宽 → 混酿策略灵活</text>
+    </g>
+    
+    <text x="205" y="175" text-anchor="middle" class="detail">结果：工艺演化受历史分级约束 — 科学进步需与市场期待兼容才能实施</text>
+  </g>
+
+  <!-- Modern Tensions -->
+  <g transform="translate(30, 420)">
+    <rect width="860" height="100" fill="#f9fafb" stroke="#e5e7eb" rx="6"/>
+    <text x="20" y="25" class="label">当代张力：传统与变革的冲突点</text>
+    
+    <!-- Left: tradition side -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail" fill="#f59e0b">维护传统一方</text>
+      <text x="0" y="33" class="caption">• 「风土表达」反对过度干预 → 拒绝新技术</text>
+      <text x="0" y="48" class="caption">• 法规刚性保护地方品种 → 抑制品种多样化</text>
+    </g>
+    
+    <!-- Right: change side -->
+    <g transform="translate(450, 40)">
+      <text x="0" y="15" class="detail" fill="#3b82f6">推动变革一方</text>
+      <text x="0" y="33" class="caption">• 气候变化迫使调整 → 传统品种可能不再适配</text>
+      <text x="0" y="48" class="caption">• 市场需求变化 → 新兴产区挑战旧有分级</text>
+    </g>
+    
+    <!-- Bottom: resolution -->
+    <text x="430" y="85" text-anchor="middle" class="detail">
+      没有普适答案：成功酒庄往往在两者间找到动态平衡 — 核心品种保留传统，尝试新地块或副牌酒试验新技术
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="545" text-anchor="middle" class="caption">
+    葡萄园是自然系统也是人文系统 — 忽视法规、经济与传统的技术优化往往失败
+  </text>
+</svg>

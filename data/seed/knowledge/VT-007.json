@@ -42,7 +42,15 @@
     "植物根系对矿质元素有选择性吸收，土壤矿物不以可感知形态大量进入果实；「矿物感」与还原性含硫化合物、酸度及质地相关",
     "规模与品质无必然关联：小型酒庄可能因技术不足失手，大型企业也可能有卓越单一园产品"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "VT-007-D1",
+      "title_zh": "人文因素决策框架",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/human-factors-viticulture.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "PDO 规格书修订周期",
