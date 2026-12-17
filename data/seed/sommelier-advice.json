@@ -964,23 +964,23 @@
     },
     "appellation-campo-de-borja": {
       "t": [
-        12,
-        16
+        16,
+        18
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
     },
     "appellation-calatayud": {
       "t": [
-        12,
-        16
+        16,
+        18
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
     },
     "appellation-somontano": {
       "t": [
@@ -1284,13 +1284,13 @@
     },
     "appellation-heathcote": {
       "t": [
-        12,
-        16
+        16,
+        18
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
     },
     "appellation-rutherglen": {
       "t": [
@@ -2853,20 +2853,28 @@
       ]
     },
     "appellation-campo-de-borja": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "饱满酒体，酸度圆润。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "深宝石红的酒液，饱满酒体。",
+        "酸度圆润，单宁柔和——结构不急着讨好你，却把余味留得很长。",
         "这是博尔哈平原作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：饱满"
+      ]
     },
     "appellation-calatayud": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "饱满酒体，酸度圆润。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "深宝石红的酒液，饱满酒体。",
+        "酸度圆润，单宁柔和——结构不急着讨好你，却把余味留得很长。",
         "这是卡拉塔尤德作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：饱满"
+      ]
     },
     "appellation-somontano": {
       "one_line": "轻盈酒体，酸度清爽。",
@@ -3221,12 +3229,16 @@
       ]
     },
     "appellation-heathcote": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "饱满酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "深宝石红的酒液，饱满酒体。",
+        "酸度适中，单宁紧实——结构不急着讨好你，却把余味留得很长。",
         "这是希思科特作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：饱满"
+      ]
     },
     "appellation-rutherglen": {
       "one_line": "中等酒体，结构平衡。",
@@ -3721,10 +3733,10 @@
       ]
     },
     "appellation-cotes-du-roussillon-villages": {
-      "one_line": "饱满酒体，酸度适中。",
+      "one_line": "饱满酒体，酸度圆润。",
       "paragraph": [
         "深宝石红的酒液，饱满酒体。",
-        "酸度适中，单宁紧实——结构不急着讨好你，却把余味留得很长。",
+        "酸度圆润，单宁柔和——结构不急着讨好你，却把余味留得很长。",
         "这是鲁西荣村庄作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
       "basis": [

@@ -2242,12 +2242,15 @@
       "name_zh": "博尔哈平原",
       "name_en": "Campo de Borja",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "歌海娜"
@@ -2261,12 +2264,15 @@
       "name_zh": "卡拉塔尤德",
       "name_en": "Calatayud",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "low",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "歌海娜"
@@ -3046,12 +3052,16 @@
       "name_zh": "希思科特",
       "name_en": "Heathcote",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
       "aroma": [],
       "signature_grapes": [
         "设拉子"
@@ -4117,13 +4127,12 @@
       "type": "appellation",
       "color": "red",
       "body": "full",
-      "tannin": "high",
-      "acidity": "medium",
+      "tannin": "low",
+      "acidity": "low",
       "sweetness": "dry",
       "food_pairings": [
-        "aged_cheese",
-        "game",
-        "red_meat"
+        "vegetarian",
+        "white_fish"
       ],
       "aroma": [],
       "signature_grapes": [

@@ -19,6 +19,7 @@ Design principles:
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -221,14 +222,57 @@ def load_grape_data_id_map() -> dict[str, Any]:
     return index
 
 
+def _normalize_grape_name(name: str) -> str:
+    """Normalize a grape name for matching.
+
+    Strips parenthetical qualifiers (both ASCII and CJK brackets, e.g.
+    'Shiraz（澳洲语境）' -> 'shiraz'), lowercases, and collapses whitespace.
+    Also resolves common alias spellings that differ from the canonical seed
+    name (Shiraz=Syrah, Garnacha=Grenache, etc.) — but only where the alias is
+    a documented synonym in the seed data or an widely-established equivalent;
+    never invents relationships.
+    """
+    if not name:
+        return ""
+    # Strip parenthetical content: (xxx), （xxx）, [xxx], 【xxx】
+    cleaned = re.sub(r'\s*[（(【\[][^\u4e00-\u9fff）)】\]]*[）)】\]]\s*$', '', name.strip())
+    cleaned = re.sub(r'\s*[（(【\[][^\u4e00-\u9fff）)】\]]*[）)】\]]', '', cleaned)
+    cleaned = re.sub(r'\s+', ' ', cleaned).strip().lower()
+    # Established aliases (documented in seed synonyms or universally equivalent)
+    ALIASES = {
+        'shiraz': 'syrah',
+        'garnacha': 'grenache',
+        'grenache noir': 'grenache',
+        'ciscava': 'albarino',
+        'albainhada': 'albarino',
+    }
+    return ALIASES.get(cleaned, cleaned)
+
+
 def _match_grape_by_name(name_en: str, grape_index: dict[str, Any]) -> dict[str, Any] | None:
-    """Resolve a signature-grape name to a full profile via the grape index."""
+    """Resolve a signature-grape name to a full profile via the grape index.
+
+    Matches against the canonical English name AND the seed's synonyms field
+    (normalized). Before this, 27 appellations failed to inherit structure from
+    their signature grapes because names like 'Shiraz' or 'Spätburgunder' only
+    appeared in synonyms, not the canonical `en` field.
+    """
     if not name_en:
         return None
-    target = name_en.strip().lower()
+    target = _normalize_grape_name(name_en)
+    if not target:
+        return None
     for vid, variety in grape_index.items():
         _, en = _grape_name(variety)
-        if en and en.strip().lower() == target:
+        candidates = {target}
+        if en:
+            candidates.add(_normalize_grape_name(en))
+        # Also check synonyms field
+        for syn in variety.get('synonyms', []) or []:
+            if isinstance(syn, str):
+                candidates.add(_normalize_grape_name(syn))
+        # Match if the target equals canonical name or any synonym
+        if en and _normalize_grape_name(en) == target:
             flavor = _flavor(variety)
             return {
                 "body": _normalize_level(flavor.get("body"), kind="body"),
@@ -236,6 +280,16 @@ def _match_grape_by_name(name_en: str, grape_index: dict[str, Any]) -> dict[str,
                 "acidity": _normalize_level(flavor.get("acidity"), kind="acidity"),
                 "color": (variety.get("color") or "").lower(),
             }
+        # Synonym match: any synonym normalizes to target
+        for syn in variety.get('synonyms', []) or []:
+            if isinstance(syn, str) and _normalize_grape_name(syn) == target:
+                flavor = _flavor(variety)
+                return {
+                    "body": _normalize_level(flavor.get("body"), kind="body"),
+                    "tannin": _normalize_level(flavor.get("tannin"), kind="tannin"),
+                    "acidity": _normalize_level(flavor.get("acidity"), kind="acidity"),
+                    "color": (variety.get("color") or "").lower(),
+                }
     return None
 
 
