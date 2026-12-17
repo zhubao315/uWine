@@ -69,7 +69,7 @@ const caseStudies = [
       气候、土壤、地形和人的选择，共同决定葡萄能表达什么。
     </p>
     {terroirVar && (
-      <p class="mt-4 text-sm text-ink/60">
+      <p class="mt-4 text-sm text-ink/78">
         对应 12 Variables
         <a href={href(`framework/#${terroirVar.id}`)} class="text-vine-dark underline-offset-4 hover:underline">第 04 变量 · 风土</a>
       </p>
@@ -97,8 +97,8 @@ const caseStudies = [
             <h3 class="mt-2 font-display text-lg font-bold text-ink group-hover:text-vine-dark">
               {ch.zh}
             </h3>
-            <p class="mt-1 text-xs text-ink/60">{ch.en}</p>
-            <p class="mt-3 text-sm text-ink/70">{ch.desc}</p>
+            <p class="mt-1 text-xs text-ink/78">{ch.en}</p>
+            <p class="mt-3 text-sm text-ink/75">{ch.desc}</p>
           </a>
         ) : (
           <div
@@ -106,12 +106,12 @@ const caseStudies = [
             aria-disabled="true"
           >
             <div class="flex items-start justify-between">
-              <span class="font-mono text-sm font-semibold text-ink/40">{ch.no}</span>
-              <span class="text-xs text-ink/40">撰写中</span>
+              <span class="font-mono text-sm font-semibold text-ink/75">{ch.no}</span>
+              <span class="text-xs text-ink/75">撰写中</span>
             </div>
-            <h3 class="mt-2 font-display text-lg font-bold text-ink/50">{ch.zh}</h3>
-            <p class="mt-1 text-xs text-ink/40">{ch.en}</p>
-            <p class="mt-3 text-sm text-ink/50">{ch.desc}</p>
+            <h3 class="mt-2 font-display text-lg font-bold text-ink/72">{ch.zh}</h3>
+            <p class="mt-1 text-xs text-ink/75">{ch.en}</p>
+            <p class="mt-3 text-sm text-ink/72">{ch.desc}</p>
           </div>
         );
       })}
@@ -121,7 +121,7 @@ const caseStudies = [
   <!-- Case Studies Preview -->
   <section class="mt-12" aria-labelledby="cases-heading">
     <h2 id="cases-heading" class="font-display text-2xl font-bold text-ink">典型风土案例研究</h2>
-    <p class="mt-2 max-w-3xl text-ink/70">
+    <p class="mt-2 max-w-3xl text-ink/75">
       通过 9 个世界著名产区，将抽象的科学原理与真实的风土表达关联起来。
       每个案例深入解析地理、气候、土壤、品种和生产者的综合影响。
     </p>
@@ -130,9 +130,9 @@ const caseStudies = [
       {caseStudies.map((cs) => (
         <article class="rounded-lg border border-sun/70 bg-white/70 p-5">
           <h3 class="font-display text-lg font-bold text-vine-dark">{cs.region}</h3>
-          <p class="text-xs text-ink/60">{cs.en}</p>
+          <p class="text-xs text-ink/78">{cs.en}</p>
           <p class="mt-2 text-sm font-semibold text-ink">{cs.focus}</p>
-          <p class="mt-2 text-xs text-ink/70">{cs.key}</p>
+          <p class="mt-2 text-xs text-ink/75">{cs.key}</p>
         </article>
       ))}
     </div>
@@ -144,15 +144,15 @@ const caseStudies = [
     <div class="mt-4 grid gap-4 sm:grid-cols-3">
       <a href={href('knowledge/grapes/')} class="rounded-lg border border-sun/70 bg-white/70 p-4 hover:border-vine-dark">
         <h3 class="font-display font-bold text-vine-dark">01 · 葡萄品种</h3>
-        <p class="mt-1 text-xs text-ink/70">了解不同品种的生物学特性与适宜气候</p>
+        <p class="mt-1 text-xs text-ink/75">了解不同品种的生物学特性与适宜气候</p>
       </a>
       <a href={href('knowledge/winemaking/')} class="rounded-lg border border-sun/70 bg-white/70 p-4 hover:border-vine-dark">
         <h3 class="font-display font-bold text-vine-dark">03 · 酿造工艺</h3>
-        <p class="mt-1 text-xs text-ink/70">理解葡萄原料如何转化为葡萄酒</p>
+        <p class="mt-1 text-xs text-ink/75">理解葡萄原料如何转化为葡萄酒</p>
       </a>
       <a href={href('atlas/')} class="rounded-lg border border-sun/70 bg-white/70 p-4 hover:border-vine-dark">
         <h3 class="font-display font-bold text-vine-dark">05 · 世界产区</h3>
-        <p class="mt-1 text-xs text-ink/70">探索真实产区的地理与法规</p>
+        <p class="mt-1 text-xs text-ink/75">探索真实产区的地理与法规</p>
       </a>
     </div>
   </section>
@@ -181,7 +181,7 @@ const caseStudies = [
   </section>
 
   <!-- Sources & Standards -->
-  <section class="mt-8 text-sm text-ink/60">
+  <section class="mt-8 text-sm text-ink/78">
     <h2 class="font-display text-lg font-bold text-ink">资料来源与标准</h2>
     <p class="mt-2">
       本模块内容参考 OIV（国际葡萄与葡萄酒组织）、AWRI（澳大利亚葡萄酒研究所）、

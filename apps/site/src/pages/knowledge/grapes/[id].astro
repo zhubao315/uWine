@@ -61,8 +61,8 @@ const jsonLd = {
       <p class="text-xs font-bold uppercase tracking-[0.25em] text-vine-dark">
         {g.color === 'red' ? '红葡萄 Noir' : '白葡萄 Blanc'} · {g.tier ? tierLabels[g.tier] : '核心品种'} · Grape Variety
       </p>
-      <h1 class="mt-1 font-display text-4xl font-bold text-ink">{g.zh} <span class="text-xl font-sans font-normal text-ink/55">{g.en}</span></h1>
-      {(g.synonyms?.length ?? 0) > 1 && <p class="mt-1 text-sm text-ink/60">同义名：{(g.synonyms ?? []).join(' · ')}</p>}
+      <h1 class="mt-1 font-display text-4xl font-bold text-ink">{g.zh} <span class="text-xl font-sans font-normal text-ink/75">{g.en}</span></h1>
+      {(g.synonyms?.length ?? 0) > 1 && <p class="mt-1 text-sm text-ink/78">同义名：{(g.synonyms ?? []).join(' · ')}</p>}
     </div>
     {g.verification_status === 'verified' ? (
       <span class="flex flex-wrap items-center gap-1.5">
@@ -81,7 +81,7 @@ const jsonLd = {
       {grapeImages?.cluster && (
         <figure>
           <img src={grapeImages.cluster.thumb_url} alt={`${g.zh}果串`} loading="lazy" class="h-48 w-full rounded-lg border border-sun object-cover" />
-          <figcaption class="mt-1 text-xs text-ink/60">
+          <figcaption class="mt-1 text-xs text-ink/78">
             果串/果实线索图 · <a class="underline hover:text-vine-dark" href={grapeImages.cluster.page_url} target="_blank" rel="noopener noreferrer">{grapeImages.cluster.license}</a> · {grapeImages.cluster.credit}
           </figcaption>
         </figure>
@@ -89,7 +89,7 @@ const jsonLd = {
       {grapeImages?.leaf && (
         <figure>
           <img src={grapeImages.leaf.thumb_url} alt={`${g.zh}叶片`} loading="lazy" class="h-48 w-full rounded-lg border border-sun object-cover" />
-          <figcaption class="mt-1 text-xs text-ink/60">
+          <figcaption class="mt-1 text-xs text-ink/78">
             叶片线索图 · <a class="underline hover:text-vine-dark" href={grapeImages.leaf.page_url} target="_blank" rel="noopener noreferrer">{grapeImages.leaf.license}</a> · {grapeImages.leaf.credit}
           </figcaption>
         </figure>
@@ -97,14 +97,14 @@ const jsonLd = {
       {vineyardImgEntry && vineyardRegion && (
         <figure>
           <img src={vineyardImgEntry.thumb_url} alt={`${vineyardRegion.name.zh}产区图景`} loading="lazy" class="h-48 w-full rounded-lg border border-sun object-cover" />
-          <figcaption class="mt-1 text-xs text-ink/60">
+          <figcaption class="mt-1 text-xs text-ink/78">
             典型产区图景：{vineyardRegion.name.zh} · <a class="underline hover:text-vine-dark" href={vineyardImgEntry.page_url} target="_blank" rel="noopener noreferrer">{vineyardImgEntry.license}</a> · {vineyardImgEntry.credit}
           </figcaption>
         </figure>
       )}
     </div>
     {(!grapeImages?.cluster && !grapeImages?.leaf) && (
-      <p class="mt-2 text-sm text-ink/60">本品种尚无已核授权果串/叶片图（采集管线持续补齐中），不以生成图冒充。</p>
+      <p class="mt-2 text-sm text-ink/78">本品种尚无已核授权果串/叶片图（采集管线持续补齐中），不以生成图冒充。</p>
     )}
     <dl class="mt-4 grid gap-x-8 gap-y-2 rounded-lg bg-parchment p-5 text-sm sm:grid-cols-2">
       <div><dt class="inline font-semibold">起源：</dt><dd class="inline text-ink/85">{g.origin ?? '待核'}</dd></div>
@@ -167,12 +167,12 @@ const jsonLd = {
         <div class="mt-3 space-y-2.5" role="img" aria-label={`${g.zh}结构倾向条（酸度${g.sensory?.acidity ?? '—'}/单宁${g.sensory?.tannin ?? '—'}/酒体${g.sensory?.body ?? '—'}，定性标尺非测量值`}>
           {sensoryRows.map((row) => (
             <div>
-              <div class="flex justify-between text-xs"><span class="font-semibold">{row.label}</span><span class="text-ink/55">{row.value ?? '—'} / 10</span></div>
+              <div class="flex justify-between text-xs"><span class="font-semibold">{row.label}</span><span class="text-ink/75">{row.value ?? '—'} / 10</span></div>
               <div class="mt-1 h-2 rounded bg-sun/50"><div class="h-2 rounded bg-vine" style={`width:${barPct(row.value)}%`}></div></div>
             </div>
           ))}
         </div>
-        <p class="mt-2 text-xs text-ink/55">由口径表定性档（高/中/低、轻/中/重）映射，仅作相对比较；单宁为触感。</p>
+        <p class="mt-2 text-xs text-ink/75">由口径表定性档（高/中/低、轻/中/重）映射，仅作相对比较；单宁为触感。</p>
       </article>
       <article class="rounded-lg border border-sun bg-white/70 p-6 text-sm">
         <h3 class="font-bold text-vine-dark">香气分层</h3>
@@ -207,15 +207,15 @@ const jsonLd = {
   {/* 5. Terroir & appellations */}
   <section class="mt-10" aria-labelledby="terroir-heading">
     <h2 id="terroir-heading" class="font-display text-2xl font-bold">5 · 全球经典产区与风土表达</h2>
-    <p class="mt-2 text-sm text-ink/70">下图仅显示本站收录且与该品种关联的产区（示意色块，非官方边界）；点击色块进入产区档案。</p>
+    <p class="mt-2 text-sm text-ink/75">下图仅显示本站收录且与该品种关联的产区（示意色块，非官方边界）；点击色块进入产区档案。</p>
     <div class="mt-3">
       <AtlasMap regions={typicalRegions} focusId={typicalRegions[0]?.id} />
     </div>
     <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {typicalRegions.map((r) => (
         <a href={href(`atlas/${r.id}/`)} class="rounded-lg border border-sun bg-white/70 p-4 hover:border-vine-dark">
-          <p class="font-display font-bold text-ink">{r.name.zh} <span class="text-sm font-normal text-ink/55">{r.name.en}</span></p>
-          <p class="mt-1 text-sm text-ink/70">{r.attributes?.terroir?.climate ?? r.notes ?? ''}</p>
+          <p class="font-display font-bold text-ink">{r.name.zh} <span class="text-sm font-normal text-ink/75">{r.name.en}</span></p>
+          <p class="mt-1 text-sm text-ink/75">{r.attributes?.terroir?.climate ?? r.notes ?? ''}</p>
         </a>
       ))}
     </div>
@@ -247,7 +247,7 @@ const jsonLd = {
           <div><h3 class="font-bold text-vine-dark">西餐案例</h3><ul class="mt-1 list-disc pl-5 text-ink/85">{(g.pairing?.western ?? []).map((d) => <li>{d}</li>)}</ul></div>
           <div><h3 class="font-bold text-vine-dark">避坑</h3><ul class="mt-1 list-disc pl-5 text-ink/85">{(g.pairing?.pitfalls ?? []).map((d) => <li>{d}</li>)}</ul></div>
         </div>
-        <p class="mt-3 text-xs text-ink/55">原理锚点：第 10 章酸度（配餐第一变量）与第 01 章场景坐标——搭配结论随菜式与酒款状态变化，不作绝对推荐。</p>
+        <p class="mt-3 text-xs text-ink/75">原理锚点：第 10 章酸度（配餐第一变量）与第 01 章场景坐标——搭配结论随菜式与酒款状态变化，不作绝对推荐。</p>
       </div>
     </section>
   )}
@@ -273,7 +273,7 @@ const jsonLd = {
       <a class="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href('discovery/')}>品鉴实验室</a>
       <a class="rounded-full bg-white/80 px-2.5 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href('knowledge/grapes/')}>← 返回品种库</a>
     </p>
-    <p class="mt-3 text-xs text-ink/55">
+    <p class="mt-3 text-xs text-ink/75">
       {g.verification_status === 'verified'
         ? `已对照维基百科条目交叉核验${g.verification_evidence ? `（${g.verification_evidence}）` : ''}。图片为真实摄影，逐图署名。`
         : '待官方复核：起源、亲本与栽培细节尚需对照 OIV 品种描述符与 VIVC 目录逐条确认。'}
@@ -284,7 +284,7 @@ const jsonLd = {
         <ul class="mt-1.5 space-y-0.5 text-ink/75">
           <li>起源国家（VIVC 记录）：{g.vivc.origin_country}</li>
           <li>标记确认亲本：{g.vivc.pedigree_markers}{g.vivc.full_pedigree ? '（full pedigree）' : ''}</li>
-          {g.vivc.note && <li class="text-ink/60">注：{g.vivc.note}</li>}
+          {g.vivc.note && <li class="text-ink/78">注：{g.vivc.note}</li>}
         </ul>
       </div>
     )}

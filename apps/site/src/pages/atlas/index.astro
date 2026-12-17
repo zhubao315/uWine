@@ -45,7 +45,7 @@ const grouped = countries
   description="全面采集的世界葡萄酒产区档案：国家、产区与法定产区，含风土四维、主要品种与地图示意范围。状态均为待核验，逐条保留来源。"
 >
   <h1 class="font-display text-3xl font-bold text-ink">
-    Wine Atlas <span class="text-lg font-sans font-normal text-ink/60">世界葡萄酒产区（{regions.length} 个产区/法定产区）</span>
+    Wine Atlas <span class="text-lg font-sans font-normal text-ink/78">世界葡萄酒产区（{regions.length} 个产区/法定产区）</span>
   </h1>
   <p class="mt-3 max-w-2xl text-ink/75">
     色块为示意范围，非官方边界。点击任意产区进入详情页。
@@ -59,7 +59,7 @@ const grouped = countries
     </summary>
     <div class="reveal-body">
       <div>
-        <p class="mt-3 text-sm leading-relaxed text-ink/70">
+        <p class="mt-3 text-sm leading-relaxed text-ink/75">
           世界视角显示国家，放大后依次展开大产区、子产区与酒庄；也可用上方开关手动切换层级。
           面状色块由每产区采集的中心点坐标生成近似轮廓。详情页含风土四维、主要品种、风格与分级口径，
           以及逐产区的核验状态。坐标来自 Wikidata / Wikipedia。
@@ -107,17 +107,17 @@ const grouped = countries
         </tbody>
       </table>
     </div>
-    <p class="mt-2 text-xs text-ink/60">* 行业常用口径估算，数量随新产区获批与层级细分动态变化；正式引用请以 OIV 及各国官方名录逐项复核。本站逐家收录的是大区与重点法定产区样板（持续扩充中），并非数千条 GI 全量清单。</p>
+    <p class="mt-2 text-xs text-ink/78">* 行业常用口径估算，数量随新产区获批与层级细分动态变化；正式引用请以 OIV 及各国官方名录逐项复核。本站逐家收录的是大区与重点法定产区样板（持续扩充中），并非数千条 GI 全量清单。</p>
   </section>
 
   <section class="mt-4" aria-label="产区地图">
     <AtlasMap regions={regionsLite} countries={countriesLite} client:visible />
-    <p class="mt-1 text-xs text-ink/60">点击国家标签展开该国产区；金色点为酒庄样板层（放大至产区级别可见）。</p>
+    <p class="mt-1 text-xs text-ink/78">点击国家标签展开该国产区；金色点为酒庄样板层（放大至产区级别可见）。</p>
   </section>
 
   <section class="mt-10" aria-labelledby="countries-heading">
     <h2 id="countries-heading" class="font-display text-xl font-bold">按国家浏览产区</h2>
-    <p class="mt-2 text-sm text-ink/70">
+    <p class="mt-2 text-sm text-ink/75">
       点击国家卡片查看该国所有产区档案。地图支持分级展开：世界视角→大产区→子产区→酒庄。
     </p>
     <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -130,19 +130,19 @@ const grouped = countries
           <h3 class="font-display text-lg font-bold text-vine-dark">
             {g.country.name.zh}
           </h3>
-          <p class="mt-1 text-sm text-ink/60">{g.country.name.en}</p>
+          <p class="mt-1 text-sm text-ink/78">{g.country.name.en}</p>
           <p class="mt-2 text-sm font-semibold text-ink">
             {g.items.length} 个产区/法定产区
           </p>
           {g.country.attributes?.terroir?.climate && (
-            <p class="mt-2 text-xs text-ink/70 line-clamp-2">{g.country.attributes.terroir.climate}</p>
+            <p class="mt-2 text-xs text-ink/75 line-clamp-2">{g.country.attributes.terroir.climate}</p>
           )}
         </a>
       ))}
     </div>
   </section>
 
-  <p class="mt-10 text-sm text-ink/70">
+  <p class="mt-10 text-sm text-ink/75">
     知识关联规范：国家 → 产区 → 法定产区 → 酒庄 → 酒款 → 年份 → 品种 → 品鉴 → 专家观点 → 市场观察（当前已填充至酒庄样板层，酒款/年份待档案核验后填充）。
     产区数字（海拔、降雨、产量）一律带来源、时点与待核标记，不写裸数字。
   </p>

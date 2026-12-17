@@ -51,7 +51,7 @@ const sourceNames = getSourceNames();
 
   <h1 class="mt-2 font-display text-3xl font-bold text-ink">
     {country.name.zh} 
-    <span class="text-lg font-sans font-normal text-ink/60">{country.name.en}</span>
+    <span class="text-lg font-sans font-normal text-ink/78">{country.name.en}</span>
   </h1>
 
   <p class="mt-3 max-w-3xl text-ink/80">
@@ -112,11 +112,11 @@ const sourceNames = getSourceNames();
                   <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`atlas/${r.id}/`)}>
                     {r.name.zh}
                   </a> 
-                  <span class="text-sm font-sans font-normal text-ink/55">{r.name.en}</span>
+                  <span class="text-sm font-sans font-normal text-ink/75">{r.name.en}</span>
                 </h3>
                 <StatusPill status={r.verification_status} tier="产区" />
               </div>
-              <p class="mt-1 font-mono text-xs text-ink/50">
+              <p class="mt-1 font-mono text-xs text-ink/72">
                 {r.id} · 中心点：{a.centroid ? `${a.centroid[1].toFixed(2)}°, ${a.centroid[0].toFixed(2)}°` : '—'}
               </p>
 
@@ -153,9 +153,9 @@ const sourceNames = getSourceNames();
                 </dl>
               )}
 
-              {r.notes && <p class="mt-2 text-xs text-ink/60">{r.notes}</p>}
+              {r.notes && <p class="mt-2 text-xs text-ink/78">{r.notes}</p>}
               {(r.source_ids ?? []).length > 0 && (
-                <p class="mt-2 text-[11px] text-ink/45">来源：{(r.source_ids ?? []).map((id) => sourceNames[id] ?? id).join('、')}</p>
+                <p class="mt-2 text-[11px] text-ink/75">来源：{(r.source_ids ?? []).map((id) => sourceNames[id] ?? id).join('、')}</p>
               )}
             </article>
           );
@@ -183,11 +183,11 @@ const sourceNames = getSourceNames();
                 <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`atlas/${r.id}/`)}>
                   {r.name.zh}
                 </a> 
-                <span class="text-sm font-sans font-normal text-ink/55">{r.name.en}</span>
+                <span class="text-sm font-sans font-normal text-ink/75">{r.name.en}</span>
               </h3>
               <StatusPill status={r.verification_status} tier="法定产区" />
             </div>
-            <p class="mt-1 font-mono text-xs text-ink/50">{r.id}</p>
+            <p class="mt-1 font-mono text-xs text-ink/72">{r.id}</p>
             {(r.attributes?.grapes?.length ?? 0) > 0 && (
               <p class="mt-2 text-sm">
                 <span class="font-semibold text-ink">主要品种：</span>
@@ -207,7 +207,7 @@ const sourceNames = getSourceNames();
     </section>
   )}
 
-  <p class="mt-10 text-sm text-ink/70">
+  <p class="mt-10 text-sm text-ink/75">
     <a href={href('atlas/')} class="underline hover:text-vine-dark">← 返回世界产区地图</a>
   </p>
 </BaseLayout>

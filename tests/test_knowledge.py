@@ -354,6 +354,22 @@ class TestKnowledgeIntegrity(unittest.TestCase):
                     asset = ROOT / "apps" / "site" / "public" / (g.get("src") or "").lstrip("/")
                     self.assertTrue(asset.exists(), f"{a['id']} {g['src']}")
 
+    def test_text_opacity_meets_wcag_aa(self):
+        """ink at low opacity silently fails contrast on both brand backgrounds.
+
+        Measured: /55 -> 3.11, /60 -> 3.56, /70 -> 4.48 on parchment. AA needs
+        4.5 for body text. The floor is 72 (4.97 ivory / 4.76 parchment).
+        """
+        import re
+
+        src = ROOT / "apps" / "site" / "src"
+        offenders = []
+        for p in list(src.rglob("*.astro")) + list(src.rglob("*.tsx")):
+            for m in re.finditer(r"text-ink/(\d+)", p.read_text(encoding="utf-8")):
+                if int(m.group(1)) < 72:
+                    offenders.append(f"{p.name}: {m.group(0)}")
+        self.assertEqual(offenders[:10], [], f"{len(offenders)} below AA, e.g. {offenders[:5]}")
+
     def test_no_internal_ids_in_built_pages(self):
         """Guards the rendered output, not the source.
 

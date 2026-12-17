@@ -132,7 +132,7 @@ export default function GrapeExplorer({
             <option value="late">晚熟型</option>
           </select>
         </label>
-        <span className="ml-auto text-sm text-ink/60">显示 {filtered.length} / {grapes.length}</span>
+        <span className="ml-auto text-sm text-ink/78">显示 {filtered.length} / {grapes.length}</span>
       </div>
 
       {/* Cards */}
@@ -155,7 +155,7 @@ export default function GrapeExplorer({
                 <h3 className="mt-2 font-display text-xl font-bold text-ink">
                   <a className="underline-offset-4 hover:text-vine-dark hover:underline" href={`${base}knowledge/grapes/${g.id}/`}>{g.zh}</a>
                 </h3>
-                <p className="text-sm text-ink/55">{g.en}</p>
+                <p className="text-sm text-ink/75">{g.en}</p>
                 <p className="mt-2 text-sm text-ink/75">
                   酸度 {g.flavor?.acidity ?? '—'} · 单宁 {g.flavor?.tannin ?? '—'} · 酒体 {g.flavor?.body ?? '—'}
                 </p>
@@ -185,7 +185,7 @@ export default function GrapeExplorer({
         })}
       </div>
       {filtered.length === 0 && (
-        <p className="mt-4 rounded border border-sun bg-white/60 p-4 text-sm text-ink/65">没有符合全部条件的品种，放宽任一筛选试试。</p>
+        <p className="mt-4 rounded border border-sun bg-white/60 p-4 text-sm text-ink/80">没有符合全部条件的品种，放宽任一筛选试试。</p>
       )}
 
       {/* Comparison matrix */}
@@ -200,7 +200,7 @@ export default function GrapeExplorer({
                 <tr className="border-b-2 border-vine-dark text-vine-dark">
                   <th className="py-2 pr-4">维度</th>
                   {compareGrapes.map((g) => (
-                    <th key={g.id} className="py-2 pr-4">{g.zh}<span className="block text-xs font-normal text-ink/55">{g.en}</span></th>
+                    <th key={g.id} className="py-2 pr-4">{g.zh}<span className="block text-xs font-normal text-ink/75">{g.en}</span></th>
                   ))}
                 </tr>
               </thead>
@@ -235,7 +235,7 @@ export default function GrapeExplorer({
         <h3 id="grape-map-heading" className="font-display text-xl font-bold text-ink">
           全球种植分布 {mapGrape ? `— ${mapGrape.zh}（${mapGrape.en}）典型产区` : '总览（全部产区）'}
         </h3>
-        <p className="mt-1 text-sm text-ink/65">
+        <p className="mt-1 text-sm text-ink/80">
           {mapGrape
             ? '已按该品种典型产区收窄地图（示意色块仍为近似轮廓，非法定边界）；点击色块进入产区档案。再次点击卡片上的「分布地图」可恢复总览。'
             : '点击任意品种卡的「分布地图」，即可在此高亮它的全球核心产区。'}

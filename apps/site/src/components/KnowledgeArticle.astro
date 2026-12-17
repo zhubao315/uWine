@@ -40,7 +40,7 @@ const status = statusConfig[article.review_status];
   <article class="mt-6">
     <!-- Header -->
     <header class="mb-8">
-      <div class="flex items-center gap-3 text-sm text-ink/60">
+      <div class="flex items-center gap-3 text-sm text-ink/78">
         <span class="font-mono">{article.chapter}</span>
         <span>·</span>
         <span class={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${status.color}`}>
@@ -57,11 +57,11 @@ const status = statusConfig[article.review_status];
       <h1 class="mt-3 font-display text-3xl font-bold text-ink">
         {article.title_zh}
       </h1>
-      <p class="mt-1 text-lg text-ink/60">{article.title_en}</p>
+      <p class="mt-1 text-lg text-ink/78">{article.title_en}</p>
       
       <p class="mt-4 max-w-3xl text-ink/80">{article.summary}</p>
       
-      <div class="mt-4 flex items-center gap-4 text-xs text-ink/50">
+      <div class="mt-4 flex items-center gap-4 text-xs text-ink/72">
         <span>更新于 {article.updated_at}</span>
         <span>ID: {article.id}</span>
       </div>
@@ -106,7 +106,7 @@ const status = statusConfig[article.review_status];
     <!-- References -->
     <section class="mt-8 border-t border-sun pt-6">
       <h2 class="font-display text-lg font-bold text-ink">参考资料</h2>
-      <ol class="mt-3 list-decimal space-y-2 pl-5 text-sm text-ink/70">
+      <ol class="mt-3 list-decimal space-y-2 pl-5 text-sm text-ink/75">
         <slot name="references" />
       </ol>
     </section>
@@ -148,6 +148,6 @@ const status = statusConfig[article.review_status];
     @apply rounded bg-parchment px-1.5 py-0.5 font-mono text-sm;
   }
   .prose blockquote {
-    @apply mt-4 border-l-4 border-sun pl-4 italic text-ink/70;
+    @apply mt-4 border-l-4 border-sun pl-4 italic text-ink/75;
   }
 </style>

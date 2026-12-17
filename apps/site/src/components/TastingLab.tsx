@@ -285,13 +285,13 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
   }
 
   const inputCls =
-    'w-full rounded border border-sun bg-white/90 px-3 py-2 text-sm text-ink placeholder:text-ink/35 focus:border-vine-dark focus:outline-none';
+    'w-full rounded border border-sun bg-white/90 px-3 py-2 text-sm text-ink placeholder:text-ink/75 focus:border-vine-dark focus:outline-none';
 
   return (
     <div>
       <form id="tasting-lab-form" onSubmit={save} className="rounded-lg border border-sun bg-white/70 p-6">
-        <h3 className="font-display text-xl font-bold text-ink">{editingId ? '编辑品鉴/实验记录' : '新建品鉴/实验记录'}</h3>
-        <p className="mt-1 text-xs text-ink/60">
+        <h2 className="font-display text-xl font-bold text-ink">{editingId ? '编辑品鉴/实验记录' : '新建品鉴/实验记录'}</h2>
+        <p className="mt-1 text-xs text-ink/78">
           记录仅保存在本机浏览器（localStorage），不会上传。内容是个人感知，不是客观品质结论。
         </p>
         {!storageOk && (
@@ -299,7 +299,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
             注意：浏览器存储不可用或空间不足，记录仅保存在当前页面内存中，刷新后会丢失。请尽快导出 JSON 备份。
           </p>
         )}
-        <p className="mt-1 text-xs text-ink/55">
+        <p className="mt-1 text-xs text-ink/75">
           数据格式 v{SCHEMA_VERSION}；清除浏览器站点数据、隐私模式或换设备都可能丢失本地记录，建议定期导出 JSON 备份。
         </p>
         {notice && <p className="mt-2 text-sm font-semibold text-vine-dark" role="status">{notice}</p>}
@@ -352,7 +352,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
           </label>
         </div>
         {selected && (
-          <p className="mt-3 text-xs text-ink/60">
+          <p className="mt-3 text-xs text-ink/78">
             该变量对照实验：{selected.experiment} · 场景：{selected.scene}
           </p>
         )}
@@ -375,7 +375,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
             {editingId ? '保存修改到本机' : '保存到本机'}
           </button>
           {editingId && (
-            <button type="button" onClick={resetForm} className="rounded border border-sun px-4 py-2 text-sm font-semibold text-ink/70 hover:border-vine-dark">
+            <button type="button" onClick={resetForm} className="rounded border border-sun px-4 py-2 text-sm font-semibold text-ink/75 hover:border-vine-dark">
               取消编辑
             </button>
           )}
@@ -383,9 +383,9 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
       </form>
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-2">
-        <h3 className="font-display text-xl font-bold text-ink">我的记录（{records.length}）</h3>
+        <h2 className="font-display text-xl font-bold text-ink">我的记录（{records.length}）</h2>
         <div className="flex flex-wrap items-center gap-2">
-          <label className="text-xs text-ink/70">
+          <label className="text-xs text-ink/75">
             按变量筛选{' '}
             <select className="rounded border border-sun bg-white/90 px-2 py-1 text-sm" value={filterId} onChange={(e) => setFilterId(e.target.value)}>
               <option value="all">全部变量</option>
@@ -415,11 +415,11 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
         </div>
       </div>
       {records.length === 0 ? (
-        <p className="mt-3 rounded border border-sun bg-white/60 p-4 text-sm text-ink/65">
+        <p className="mt-3 rounded border border-sun bg-white/60 p-4 text-sm text-ink/80">
           还没有记录。选一个变量，先写一条实验设计——比如同一瓶酒三温度对照，条件和预期先写下，做完再改成「已做」。
         </p>
       ) : visible.length === 0 ? (
-        <p className="mt-3 rounded border border-sun bg-white/60 p-4 text-sm text-ink/65">该变量下暂无记录。</p>
+        <p className="mt-3 rounded border border-sun bg-white/60 p-4 text-sm text-ink/80">该变量下暂无记录。</p>
       ) : (
         <ul className="mt-3 grid gap-3">
           {visible.map((r) => {
@@ -432,18 +432,18 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
                     <span className="ml-2 rounded bg-sun/60 px-1.5 py-0.5 text-[11px] font-semibold text-ink/75">{r.experimentKind}</span>
                   </p>
                   <span className="flex gap-3">
-                    <button type="button" onClick={() => toggleCompare(r.id)} className={`text-xs font-semibold underline ${compareIds.includes(r.id) ? 'text-vine-dark' : 'text-ink/50 hover:text-vine-dark'}`} aria-label={compareIds.includes(r.id) ? '取消比较' : '加入比较'} aria-pressed={compareIds.includes(r.id)}>
+                    <button type="button" onClick={() => toggleCompare(r.id)} className={`text-xs font-semibold underline ${compareIds.includes(r.id) ? 'text-vine-dark' : 'text-ink/72 hover:text-vine-dark'}`} aria-label={compareIds.includes(r.id) ? '取消比较' : '加入比较'} aria-pressed={compareIds.includes(r.id)}>
                       {compareIds.includes(r.id) ? '✓ 比较中' : '比较'}
                     </button>
                     <button type="button" onClick={() => startEdit(r)} className="text-xs font-semibold text-vine-dark underline hover:text-ink" aria-label="编辑记录">
                       编辑
                     </button>
-                    <button type="button" onClick={() => remove(r.id)} className="text-xs text-ink/50 underline hover:text-red-700" aria-label="删除记录">
+                    <button type="button" onClick={() => remove(r.id)} className="text-xs text-ink/72 underline hover:text-red-700" aria-label="删除记录">
                       删除
                     </button>
                   </span>
                 </div>
-                <p className="mt-1 text-xs text-ink/55">{r.createdAt}{r.scenario ? ` · ${r.scenario}` : ''}{r.wineIdentity ? ` · ${r.wineIdentity}` : ''}</p>
+                <p className="mt-1 text-xs text-ink/75">{r.createdAt}{r.scenario ? ` · ${r.scenario}` : ''}{r.wineIdentity ? ` · ${r.wineIdentity}` : ''}</p>
                 {r.conditions && <p className="mt-1"><span className="font-semibold">条件：</span>{r.conditions}</p>}
                 {r.observations && <p className="mt-1"><span className="font-semibold">观察：</span>{r.observations}</p>}
                 {r.conclusion && <p className="mt-1"><span className="font-semibold">结论：</span>{r.conclusion}</p>}
@@ -473,13 +473,13 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
           <section className="mt-4 rounded-lg border border-vine-dark/30 bg-parchment p-4" aria-label="品鉴比较">
             <div className="flex items-center justify-between">
               <h3 className="font-display text-base font-bold text-ink">品鉴比较（个人记录对照，非客观评分）</h3>
-              <button type="button" onClick={() => setCompareIds([])} className="text-xs text-ink/50 underline hover:text-ink">清除比较</button>
+              <button type="button" onClick={() => setCompareIds([])} className="text-xs text-ink/72 underline hover:text-ink">清除比较</button>
             </div>
             <table className="mt-2 w-full border-collapse text-sm">
-              <thead><tr className="border-b border-sun text-left text-xs text-ink/60"><th className="py-1 pr-3">维度</th><th className="py-1 pr-3">记录 A</th><th className="py-1">记录 B</th></tr></thead>
+              <thead><tr className="border-b border-sun text-left text-xs text-ink/78"><th className="py-1 pr-3">维度</th><th className="py-1 pr-3">记录 A</th><th className="py-1">记录 B</th></tr></thead>
               <tbody>
                 {rows.map(([k, x, y]) => (
-                  <tr key={k} className="border-b border-sun/40 align-top"><td className="py-1.5 pr-3 font-semibold text-ink/70">{k}</td><td className="py-1.5 pr-3">{x}</td><td className="py-1.5">{y}</td></tr>
+                  <tr key={k} className="border-b border-sun/40 align-top"><td className="py-1.5 pr-3 font-semibold text-ink/75">{k}</td><td className="py-1.5 pr-3">{x}</td><td className="py-1.5">{y}</td></tr>
                 ))}
               </tbody>
             </table>
@@ -492,9 +492,9 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
         return (
           <section className="mt-4 rounded-lg border border-sun bg-white/60 p-4 text-sm" aria-label="个人偏好摘要">
             <h3 className="font-display text-base font-bold text-ink">个人记录摘要</h3>
-            <p className="mt-1 text-ink/70">共 {s.total} 条记录 · 已做 {s.done} · 设计中 {s.designing}（仅统计你自己的记录，不构成客观品质评价）</p>
+            <p className="mt-1 text-ink/75">共 {s.total} 条记录 · 已做 {s.done} · 设计中 {s.designing}（仅统计你自己的记录，不构成客观品质评价）</p>
             {s.top.length > 0 && (
-              <p className="mt-1 text-ink/70">记录最多的变量：{s.top.map((t) => `${t.label}（${t.count} 条）`).join('、')}</p>
+              <p className="mt-1 text-ink/75">记录最多的变量：{s.top.map((t) => `${t.label}（${t.count} 条）`).join('、')}</p>
             )}
           </section>
         );

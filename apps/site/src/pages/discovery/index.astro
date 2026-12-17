@@ -34,13 +34,13 @@ const href = (p: string) => `${base}${p}`;
               <td class="py-2 pr-4 font-bold">{String(v.chapter).padStart(2, '0')}</td>
               <td class="py-2 pr-4"><a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={`${href('framework/')}#v-${v.id}`}>{v.chapter_name ?? v.zh}</a></td>
               <td class="py-2 pr-4 text-ink/85">{v.experiment}</td>
-              <td class="py-2 text-ink/70">{v.scene}</td>
+              <td class="py-2 text-ink/75">{v.scene}</td>
             </tr>
           ))}
         </tbody>
       </table>
     </div>
-    <p class="mt-2 text-xs text-ink/55">实验章节与变量严格沿原书结构；本页只提供记录模板，不预填实验结果。</p>
+    <p class="mt-2 text-xs text-ink/75">实验章节与变量严格沿原书结构；本页只提供记录模板，不预填实验结果。</p>
   </section>
 
   <section class="mt-12 grid gap-4 md:grid-cols-2">

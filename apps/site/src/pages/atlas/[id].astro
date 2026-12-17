@@ -82,7 +82,7 @@ const image = getImages()[entity.id];
     <div class="flex flex-wrap items-start justify-between gap-3">
       <div>
         <h1 class="font-display text-4xl font-bold text-ink">
-          {entity.name.zh} <span class="text-xl font-sans font-normal text-ink/55">{entity.name.en}</span>
+          {entity.name.zh} <span class="text-xl font-sans font-normal text-ink/75">{entity.name.en}</span>
         </h1>
       </div>
       <div class="flex flex-wrap gap-2">
@@ -108,7 +108,7 @@ const image = getImages()[entity.id];
         loading="lazy"
         class="max-h-[420px] w-full rounded-lg border border-sun/70 object-cover"
       />
-      <figcaption class="mt-2 text-xs text-ink/60">
+      <figcaption class="mt-2 text-xs text-ink/78">
         图片：Wikimedia Commons ·
         {image.page_url && <a class="underline hover:text-vine-dark" href={image.page_url} target="_blank" rel="noopener noreferrer">原图页</a>}
         {' · '}{image.license} · 作者/来源：{image.credit}
@@ -149,7 +149,7 @@ const image = getImages()[entity.id];
     return linked.length > 0 && (
       <section class="mt-10" aria-labelledby="linked-grapes-heading">
         <h2 id="linked-grapes-heading" class="font-display text-2xl font-bold">知识库关联品种</h2>
-        <p class="mt-1 text-sm text-ink/65">以下品种档案把本产区列为典型产区——点击进入品种深度档案（栽培/酿造/感官/搭配）。</p>
+        <p class="mt-1 text-sm text-ink/80">以下品种档案把本产区列为典型产区——点击进入品种深度档案（栽培/酿造/感官/搭配）。</p>
         <div class="mt-3 flex flex-wrap gap-2">
           {linked.map((g) => (
             <a class={`rounded-full px-3 py-1 text-sm font-semibold hover:opacity-80 ${g.color === 'red' ? 'bg-vine text-ivory' : 'bg-sun text-ink'}`} href={href(`knowledge/grapes/${g.id}/`)}>
@@ -169,7 +169,7 @@ const image = getImages()[entity.id];
           <span class="rounded bg-vine/10 px-3 py-1 text-sm font-semibold text-ink">{g.zh}{g.en ? ` · ${g.en}` : ''}</span>
         ))}
       </div>
-      <p class="mt-2 text-xs text-ink/60">译名遵循《一杯酒的变量》统一口径表（赤霞珠、梅洛、黑皮诺、霞多丽、长相思、雷司令、西拉/设拉子、丹魄、歌海娜、桑娇维塞、内比奥罗、马尔贝克、佳美娜、金粉黛等）。</p>
+      <p class="mt-2 text-xs text-ink/78">译名遵循《一杯酒的变量》统一口径表（赤霞珠、梅洛、黑皮诺、霞多丽、长相思、雷司令、西拉/设拉子、丹魄、歌海娜、桑娇维塞、内比奥罗、马尔贝克、佳美娜、金粉黛等）。</p>
     </section>
   )}
 
@@ -180,11 +180,11 @@ const image = getImages()[entity.id];
         {(a.gallery ?? []).map((img) => (
           <figure>
             <img src={href(img.src.replace(/^\//, ''))} alt={`${entity.name.zh}图景`} loading="lazy" class="h-44 w-full rounded-lg border border-sun object-cover" />
-            {img.caption && <figcaption class="mt-1 text-xs text-ink/60">{img.caption}</figcaption>}
+            {img.caption && <figcaption class="mt-1 text-xs text-ink/78">{img.caption}</figcaption>}
           </figure>
         ))}
       </div>
-      <p class="mt-2 text-xs text-ink/55">图片来源：品牌演示材料（用户提供 PPT 拆解），仅作酒庄档案展示。</p>
+      <p class="mt-2 text-xs text-ink/75">图片来源：品牌演示材料（用户提供 PPT 拆解），仅作酒庄档案展示。</p>
     </section>
   )}
 
@@ -208,8 +208,8 @@ const image = getImages()[entity.id];
       <div class="mt-4 grid gap-4">
         {(a.wines ?? []).map((w) => (
           <article class="rounded-lg border border-sun bg-white/70 p-5 text-sm">
-            <h3 class="font-display text-lg font-bold text-ink">{w.name_zh} <span class="text-sm font-normal text-ink/55">{w.name_en}</span></h3>
-            <p class="mt-1 text-ink/65">{[w.type, w.appellation, w.grapes].filter(Boolean).join(' · ')}</p>
+            <h3 class="font-display text-lg font-bold text-ink">{w.name_zh} <span class="text-sm font-normal text-ink/75">{w.name_en}</span></h3>
+            <p class="mt-1 text-ink/80">{[w.type, w.appellation, w.grapes].filter(Boolean).join(' · ')}</p>
             <dl class="mt-3 space-y-1.5">
               {w.winemaking && <div><dt class="inline font-semibold text-vine-dark">酿造：</dt><dd class="inline text-ink/85">{w.winemaking}</dd></div>}
               {w.aroma && <div><dt class="inline font-semibold text-vine-dark">香气：</dt><dd class="inline text-ink/85">{w.aroma}</dd></div>}
@@ -227,21 +227,21 @@ const image = getImages()[entity.id];
           </article>
         ))}
       </div>
-      <p class="mt-2 text-xs text-ink/55">{a.wines_source ?? '酒款信息整理自品牌演示材料（2022 wine dinner），工艺与风味为演示方表述，待官方酒款页复核。'}</p>
+      <p class="mt-2 text-xs text-ink/75">{a.wines_source ?? '酒款信息整理自品牌演示材料（2022 wine dinner），工艺与风味为演示方表述，待官方酒款页复核。'}</p>
     </section>
   )}
 
   {a.masterclass && (
     <section class="mt-10" aria-labelledby="masterclass-heading">
       <h2 id="masterclass-heading" class="font-display text-2xl font-bold">大师班素材：{entity.name.zh}总览</h2>
-      <p class="mt-1 text-sm text-ink/65">来源：{a.masterclass.source}（数字为演示时点口径）</p>
+      <p class="mt-1 text-sm text-ink/80">来源：{a.masterclass.source}（数字为演示时点口径）</p>
       {(a.masterclass.stats?.length ?? 0) > 0 && (
         <div class="mt-4 overflow-x-auto">
           <table class="w-full min-w-[640px] border-collapse text-left text-sm">
             <thead><tr class="border-b-2 border-vine-dark text-vine-dark"><th class="py-2 pr-4">指标</th><th class="py-2 pr-4">数值</th><th class="py-2">口径</th></tr></thead>
             <tbody class="divide-y divide-sun/60">
               {(a.masterclass.stats ?? []).map((s) => (
-                <tr><td class="py-2 pr-4 font-bold">{s.label}</td><td class="py-2 pr-4">{s.value}</td><td class="py-2 text-ink/65">{s.qualifier}</td></tr>
+                <tr><td class="py-2 pr-4 font-bold">{s.label}</td><td class="py-2 pr-4">{s.value}</td><td class="py-2 text-ink/80">{s.qualifier}</td></tr>
               ))}
             </tbody>
           </table>
@@ -274,7 +274,7 @@ const image = getImages()[entity.id];
       <h2 id="class-heading" class="font-display text-2xl font-bold">分级与口径</h2>
       <p class="mt-2 max-w-3xl text-ink/85">
         {a.classification.summary}
-        {a.classification.qualifier && <span class="text-ink/60">（{a.classification.qualifier}）</span>}
+        {a.classification.qualifier && <span class="text-ink/78">（{a.classification.qualifier}）</span>}
       </p>
     </section>
   )}
@@ -297,7 +297,7 @@ const image = getImages()[entity.id];
           <div><dt class="inline font-semibold text-ink">数据来源：</dt><dd class="inline">{(entity.source_ids ?? []).map((id) => sourceNames[id] ?? id).join('、') || '—'}</dd></div>
           <div><dt class="inline font-semibold text-ink">档案更新：</dt><dd class="inline">{entity.updated_at?.slice(0, 10) ?? '—'}</dd></div>
         </dl>
-        {entity.notes && <p class="mt-3 text-sm text-ink/70">{entity.notes}</p>}
+        {entity.notes && <p class="mt-3 text-sm text-ink/75">{entity.notes}</p>}
       </div>
     </div>
   </details>
@@ -320,7 +320,7 @@ const image = getImages()[entity.id];
         {childWineries.map((w) => (
           <a class="rounded-lg border border-sun/70 bg-white/70 p-4 hover:border-vine-dark" href={href(`atlas/${w.id}/`)}>
             <span class="font-display text-lg font-bold text-ink">{w.name.zh}</span>
-            <span class="ml-2 text-sm text-ink/55">{w.name.en}</span>
+            <span class="ml-2 text-sm text-ink/75">{w.name.en}</span>
           </a>
         ))}
       </div>
@@ -340,11 +340,11 @@ const image = getImages()[entity.id];
           <div class="mt-3 flex flex-wrap gap-2">
             {neighbors.map(({ e, km }) => (
               <a class="rounded border border-sun bg-white/70 px-3 py-1.5 text-sm text-ink hover:border-vine-dark hover:text-vine-dark" href={href(`atlas/${e.id}/`)}>
-                {e.name.zh} <span class="text-ink/50">约 {Math.round(km)} km</span>
+                {e.name.zh} <span class="text-ink/72">约 {Math.round(km)} km</span>
               </a>
             ))}
           </div>
-          <p class="mt-2 text-xs text-ink/50">中心点距离，非边界间距。</p>
+          <p class="mt-2 text-xs text-ink/72">中心点距离，非边界间距。</p>
         </div>
       </div>
     </details>

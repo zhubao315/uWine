@@ -38,14 +38,14 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
       <span class="shrink-0"><StatusPill status="pending" tier="S1" /></span>
     </div>
     {item.title_zh && item.title_zh !== item.title && (
-      <p class="mt-2 text-sm text-ink/55">原文标题：{item.title}</p>
+      <p class="mt-2 text-sm text-ink/75">原文标题：{item.title}</p>
     )}
 
     {item.summary_zh && (
       <section class="mt-6 rounded-lg bg-parchment p-6" aria-labelledby="summary-heading">
         <h2 id="summary-heading" class="font-display text-lg font-bold text-vine-dark">简述</h2>
         <p class="mt-2 leading-relaxed text-ink/85">{item.summary_zh}</p>
-        <p class="mt-2 text-xs text-ink/50">自动摘要：由标题与源摘要翻译后抽取生成，不代表本平台观点；事实以原文为准。</p>
+        <p class="mt-2 text-xs text-ink/72">自动摘要：由标题与源摘要翻译后抽取生成，不代表本平台观点；事实以原文为准。</p>
       </section>
     )}
 
@@ -56,7 +56,7 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
           {item.excerpt_zh || item.summary_excerpt}
         </blockquote>
         {item.excerpt_zh && item.summary_excerpt && item.excerpt_zh !== item.summary_excerpt && (
-          <p class="mt-2 text-xs text-ink/50">原文摘录（源提供）：{item.summary_excerpt}</p>
+          <p class="mt-2 text-xs text-ink/72">原文摘录（源提供）：{item.summary_excerpt}</p>
         )}
       </section>
     )}
@@ -67,7 +67,7 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
         <div><dt class="inline font-semibold text-ink">发布方：</dt><dd class="inline">{item.publisher}</dd></div>
         <div><dt class="inline font-semibold text-ink">发布时间：</dt><dd class="inline">{item.published_at ?? '（源未提供）'}</dd></div>
         <div><dt class="inline font-semibold text-ink">采集时间：</dt><dd class="inline">{item.captured_at ?? '—'}</dd></div>
-        <div><dt class="inline font-semibold text-ink">事件发生时间：</dt><dd class="inline text-ink/60">待核验（源数据未提供独立事件时间字段；引用前请以原文表述为准）</dd></div>
+        <div><dt class="inline font-semibold text-ink">事件发生时间：</dt><dd class="inline text-ink/78">待核验（源数据未提供独立事件时间字段；引用前请以原文表述为准）</dd></div>
         <div><dt class="inline font-semibold text-ink">条目语言：</dt><dd class="inline">{item.language ?? '—'}</dd></div>
         <div class="sm:col-span-2">
           <dt class="inline font-semibold text-ink">核验状态：</dt>
@@ -91,7 +91,7 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
         <h2 id="entities-heading" class="font-display text-xl font-bold text-ink">关联产区/实体</h2>
         <p class="mt-3 flex flex-wrap gap-1.5">
           {(item.entities ?? []).map((e) => e.id.startsWith('country-') ? (
-            <span class="rounded-full bg-sun/60 px-2.5 py-1 text-xs font-semibold text-ink/70">{e.name_zh}</span>
+            <span class="rounded-full bg-sun/60 px-2.5 py-1 text-xs font-semibold text-ink/75">{e.name_zh}</span>
           ) : (
             <a class="rounded-full bg-vine/10 px-2.5 py-1 text-xs font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href(`atlas/${e.id}/`)}>{e.name_zh}</a>
           ))}
@@ -108,7 +108,7 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
               <a class="font-semibold text-ink underline-offset-4 hover:text-vine-dark hover:underline" href={newsUrl(r.item_id)}>
                 {r.title_zh || r.title}
               </a>
-              <span class="ml-2 text-xs text-ink/55">{r.publisher} · {(r.published_at ?? '').slice(0, 10)}</span>
+              <span class="ml-2 text-xs text-ink/75">{r.publisher} · {(r.published_at ?? '').slice(0, 10)}</span>
             </li>
           ))}
         </ul>

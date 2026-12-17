@@ -50,7 +50,7 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
             ))}
           </select>
         </label>
-        <span className="ml-auto text-sm text-ink/70">显示 {filtered.length} / 12 个章节变量</span>
+        <span className="ml-auto text-sm text-ink/75">显示 {filtered.length} / 12 个章节变量</span>
       </div>
 
       <div className="mt-5 grid gap-6 lg:grid-cols-5">
@@ -77,18 +77,18 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
             </li>
           ))}
           {filtered.length === 0 && (
-            <li className="text-sm text-ink/70">该组合下没有变量。方法与场景不应冒充变量，请放宽筛选。</li>
+            <li className="text-sm text-ink/75">该组合下没有变量。方法与场景不应冒充变量，请放宽筛选。</li>
           )}
         </ol>
 
         {selected && (
           <section className="rounded-lg border border-sun bg-white/80 p-5 lg:col-span-2" aria-live="polite">
             <h3 className="font-display text-2xl font-bold text-ink">{selected.chapter_name ?? selected.zh}</h3>
-            <p className="mt-1 text-sm text-ink/60">第 {selected.chapter} 章 · {selected.concept} · {selected.control} 层</p>
+            <p className="mt-1 text-sm text-ink/78">第 {selected.chapter} 章 · {selected.concept} · {selected.control} 层</p>
             {selected.chapter_name && selected.chapter_name !== selected.zh && (
-              <p className="text-xs text-ink/50">统一规范标准名：{selected.zh}</p>
+              <p className="text-xs text-ink/72">统一规范标准名：{selected.zh}</p>
             )}
-            <p className="text-sm text-ink/60">{selected.en}</p>
+            <p className="text-sm text-ink/78">{selected.en}</p>
             <dl className="mt-4 space-y-3 text-sm">
               <div>
                 <dt className="font-semibold text-vine-dark">严谨定义</dt>
@@ -112,7 +112,7 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
               </div>
               <div>
                 <dt className="font-semibold text-vine-dark">出处</dt>
-                <dd className="text-xs text-ink/60">{selected.source_note}（状态：{selected.status}）</dd>
+                <dd className="text-xs text-ink/78">{selected.source_note}（状态：{selected.status}）</dd>
               </div>
             </dl>
           </section>

@@ -374,7 +374,7 @@ export default function AtlasMap({
             {b.label}
           </button>
         ))}
-        <span className="text-xs text-ink/60">
+        <span className="text-xs text-ink/78">
           {MODE_BUTTONS.find((b) => b.key === levelMode)?.hint}；也可直接滚动放大展开
         </span>
       </div>
@@ -384,7 +384,7 @@ export default function AtlasMap({
         role="group"
         aria-label="世界葡萄酒产区示意图：分级显示国家、大区、子产区与酒庄。标签为按钮，可用 Tab 键遍历、Enter 查看详情；也可直接滚动缩放展开层级。"
       />
-      <p className="mt-2 text-xs text-ink/60">
+      <p className="mt-2 text-xs text-ink/78">
         底图 © OpenStreetMap contributors（瓦片不可达时仅显示纯色底，产区色块与标签不受影响）。
         葡萄酒色块为<b>示意范围</b>（虚线边框，非官方边界），金色点为酒庄样板（县级近似位置）。点击色块或标签查看主要品种与气候摘要；点击国家标签放大展开其大产区。键盘用户可用 Tab/Enter 操作标签。
       </p>
