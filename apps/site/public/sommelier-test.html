@@ -193,26 +193,46 @@
                 </div>
                 
                 <div class="form-group">
+                    <label for="color">颜色</label>
+                    <select id="color" name="color">
+                        <option value="">不限</option>
+                        <option value="red">红葡萄酒</option>
+                        <option value="white">白葡萄酒</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="tannin">单宁</label>
+                    <select id="tannin" name="tannin">
+                        <option value="">不限</option>
+                        <option value="low">柔和</option>
+                        <option value="medium">适中</option>
+                        <option value="high">充沛</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="acidity">酸度</label>
+                    <select id="acidity" name="acidity">
+                        <option value="">不限</option>
+                        <option value="low">圆润</option>
+                        <option value="medium">适中</option>
+                        <option value="high">清爽</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
                     <label for="food">食物搭配</label>
                     <select id="food" name="food">
                         <option value="">不限</option>
                         <option value="red_meat" selected>红肉（牛排、羊肉）</option>
                         <option value="white_fish">白肉/海鲜</option>
+                        <option value="shellfish">贝类</option>
                         <option value="poultry">禽类（鸡肉、鸭肉）</option>
                         <option value="vegetarian">素食</option>
                     </select>
                 </div>
-                
-                <div class="form-group">
-                    <label for="price_min">价格范围（元）</label>
-                    <input type="number" id="price_min" name="price_min" value="100" min="0" step="50">
-                </div>
-                
-                <div class="form-group">
-                    <label for="price_max">至</label>
-                    <input type="number" id="price_max" name="price_max" value="500" min="0" step="50">
-                </div>
-                
+
                 <button type="submit" class="btn">🔍 获取推荐</button>
             </form>
             

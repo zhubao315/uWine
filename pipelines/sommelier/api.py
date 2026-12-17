@@ -6,8 +6,15 @@ Uses the recommendation engine from pipelines/sommelier/recommendation.py
 from __future__ import annotations
 
 import json
+import sys
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
 from urllib.parse import parse_qs, urlparse
+
+# Ensure the repo root is importable regardless of how this script is invoked.
+_REPO_ROOT = Path(__file__).resolve().parents[2]
+if str(_REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(_REPO_ROOT))
 
 from pipelines.sommelier.recommendation import (
     load_wine_database,
@@ -32,49 +39,45 @@ class SommelierAPIHandler(BaseHTTPRequestHandler):
     def handle_recommendation(self, parsed):
         """Handle recommendation requests."""
         query = parse_qs(parsed.query)
-        
-        # Parse preferences from query parameters
-        preferences = {}
-        
-        if "body" in query:
-            preferences["body"] = query["body"][0]
-        
-        if "sweetness" in query:
-            preferences["sweetness"] = query["sweetness"][0]
-        
-        if "food" in query:
+
+        # Parse preferences from query parameters. Only dimensions the engine
+        # actually scores are accepted; unknown params are ignored.
+        preferences: dict = {}
+
+        for key in ("body", "tannin", "acidity", "sweetness"):
+            if key in query and query[key][0]:
+                preferences[key] = query[key][0]
+
+        if "food" in query and query["food"][0]:
             preferences["food_pairing"] = query["food"][0]
-        
-        if "price_min" in query and "price_max" in query:
-            try:
-                price_min = int(query["price_min"][0])
-                price_max = int(query["price_max"][0])
-                preferences["price_range"] = (price_min, price_max)
-            except ValueError:
-                pass
-        
+
         # Get top N recommendations
         top_n = 5
         if "top" in query:
             try:
-                top_n = int(query["top"][0])
+                top_n = max(1, min(int(query["top"][0]), 20))
             except ValueError:
                 pass
-        
+
+        color = query.get("color", [None])[0]
+        if color and color not in ("red", "white"):
+            color = None
+
         # Generate recommendations
         try:
             wines = load_wine_database()
-            recommendations = recommend_wines(preferences, wines, top_n=top_n)
-            
+            recommendations = recommend_wines(preferences, wines, top_n=top_n, color=color)
+
             # Send response
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Access-Control-Allow-Origin", "*")
             self.end_headers()
-            
+
             response = {
                 "status": "success",
                 "preferences": preferences,
+                "color_filter": color,
                 "recommendations": recommendations,
             }
             
