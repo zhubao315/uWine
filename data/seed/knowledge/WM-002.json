@@ -42,7 +42,16 @@
     "单宁聚合反应需在微氧化环境下进行，过量氧气会导致乙醛积累与香气衰退",
     "不同品种的最高耐受发酵温度差异达6-8°C（黑皮诺28-30°C vs 西拉32-34°C）"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "DIAG-MACERATION",
+      "src": "/images/knowledge/maceration-extraction.svg",
+      "title_zh": "浸皮萃取的三个可控变量",
+      "alt": "三块分别说明温度、酒精浓度与果实状态的作用，下方列出常见组合与结果。",
+      "caption": "工艺无法弥补采收判断；表中为机制描述，不含普适参数。",
+      "status": "completed"
+    }
+  ],
   "data_points": [
     {
       "metric": "理想种子破损率上限",

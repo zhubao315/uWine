@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
-  <!-- VT-001: Grapevine Anatomy Diagram -->
+  <!-- uWine Knowledge: Grapevine Anatomy Diagram -->
   <defs>
     <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#5B6236;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#722F37;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#4F8066;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3E6350;stop-opacity:1" />
     </linearGradient>
     <linearGradient id="grapeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#722F37;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#4A1E24;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#3E6350;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#263A34;stop-opacity:1" />
     </linearGradient>
   </defs>
 
   <!-- Background -->
-  <rect width="800" height="600" fill="#FAF6EF"/>
+  <rect width="800" height="600" fill="#FFF8EC"/>
   
   <!-- Title -->
-  <text x="400" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#722F37">葡萄藤解剖结构图 (Grapevine Anatomy)</text>
+  <text x="400" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#3E6350">葡萄藤解剖结构图 (Grapevine Anatomy)</text>
   
   <!-- Main vine trunk -->
   <path d="M 150 500 Q 160 400 180 300 Q 190 250 200 200" stroke="#8B4513" stroke-width="12" fill="none" stroke-linecap="round"/>
@@ -29,15 +29,15 @@
   <!-- Leaves -->
   <g transform="translate(320, 260)">
     <path d="M 0 0 Q 20 -15 40 0 Q 20 15 0 0 Z" fill="url(#leafGradient)" opacity="0.9"/>
-    <line x1="0" y1="0" x2="40" y2="0" stroke="#3A3F22" stroke-width="1"/>
+    <line x1="0" y1="0" x2="40" y2="0" stroke="#3E6350" stroke-width="1"/>
   </g>
   <g transform="translate(360, 160)">
     <path d="M 0 0 Q 25 -18 50 0 Q 25 18 0 0 Z" fill="url(#leafGradient)" opacity="0.9"/>
-    <line x1="0" y1="0" x2="50" y2="0" stroke="#3A3F22" stroke-width="1"/>
+    <line x1="0" y1="0" x2="50" y2="0" stroke="#3E6350" stroke-width="1"/>
   </g>
   <g transform="translate(350, 210)">
     <path d="M 0 0 Q 22 -16 44 0 Q 22 16 0 0 Z" fill="url(#leafGradient)" opacity="0.9"/>
-    <line x1="0" y1="0" x2="44" y2="0" stroke="#3A3F22" stroke-width="1"/>
+    <line x1="0" y1="0" x2="44" y2="0" stroke="#3E6350" stroke-width="1"/>
   </g>
   
   <!-- Grape cluster -->
@@ -63,36 +63,36 @@
   
   <!-- Labels with leader lines -->
   <!-- Trunk label -->
-  <line x1="170" y1="350" x2="80" y2="350" stroke="#722F37" stroke-width="1.5"/>
-  <text x="75" y="355" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#722F37">主干 (Trunk)</text>
+  <line x1="170" y1="350" x2="80" y2="350" stroke="#3E6350" stroke-width="1.5"/>
+  <text x="75" y="355" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#3E6350">主干 (Trunk)</text>
   
   <!-- Branch label -->
-  <line x1="280" y1="270" x2="180" y2="240" stroke="#722F37" stroke-width="1.5"/>
-  <text x="175" y="245" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#722F37">结果母枝 (Fruit-bearing cane)</text>
+  <line x1="280" y1="270" x2="180" y2="240" stroke="#3E6350" stroke-width="1.5"/>
+  <text x="175" y="245" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#3E6350">结果母枝 (Fruit-bearing cane)</text>
   
   <!-- Leaf label -->
-  <line x1="380" y1="160" x2="480" y2="130" stroke="#722F37" stroke-width="1.5"/>
-  <text x="485" y="135" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#722F37">叶片 (Leaf)</text>
+  <line x1="380" y1="160" x2="480" y2="130" stroke="#3E6350" stroke-width="1.5"/>
+  <text x="485" y="135" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#3E6350">叶片 (Leaf)</text>
   
   <!-- Grape label -->
-  <line x1="400" y1="200" x2="500" y2="220" stroke="#722F37" stroke-width="1.5"/>
-  <text x="505" y="225" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#722F37">果穗 (Grape cluster)</text>
+  <line x1="400" y1="200" x2="500" y2="220" stroke="#3E6350" stroke-width="1.5"/>
+  <text x="505" y="225" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#3E6350">果穗 (Grape cluster)</text>
   
   <!-- Root label -->
-  <line x1="150" y1="560" x2="80" y2="560" stroke="#722F37" stroke-width="1.5"/>
-  <text x="75" y="565" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#722F37">根系 (Root system)</text>
+  <line x1="150" y1="560" x2="80" y2="560" stroke="#3E6350" stroke-width="1.5"/>
+  <text x="75" y="565" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#3E6350">根系 (Root system)</text>
   
   <!-- Phenological stages timeline at bottom -->
   <g transform="translate(100, 580)">
-    <rect x="0" y="-15" width="600" height="30" fill="#E8DCC8" rx="5"/>
-    <text x="300" y="5" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#5B6236">物候周期: 休眠 → 萌芽 → 展叶 → 开花 → 坐果 → 转色 → 成熟 → 采收</text>
+    <rect x="0" y="-15" width="600" height="30" fill="#F7EEDD" rx="5"/>
+    <text x="300" y="5" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4F8066">物候周期: 休眠 → 萌芽 → 展叶 → 开花 → 坐果 → 转色 → 成熟 → 采收</text>
     <!-- Stage markers -->
-    <circle cx="50" cy="0" r="4" fill="#722F37"/>
-    <circle cx="150" cy="0" r="4" fill="#C9A86A"/>
-    <circle cx="250" cy="0" r="4" fill="#5B6236"/>
-    <circle cx="350" cy="0" r="4" fill="#722F37"/>
-    <circle cx="450" cy="0" r="4" fill="#C9A86A"/>
-    <circle cx="550" cy="0" r="4" fill="#5B6236"/>
+    <circle cx="50" cy="0" r="4" fill="#3E6350"/>
+    <circle cx="150" cy="0" r="4" fill="#F2B544"/>
+    <circle cx="250" cy="0" r="4" fill="#4F8066"/>
+    <circle cx="350" cy="0" r="4" fill="#3E6350"/>
+    <circle cx="450" cy="0" r="4" fill="#F2B544"/>
+    <circle cx="550" cy="0" r="4" fill="#4F8066"/>
   </g>
   
   <!-- Caption -->

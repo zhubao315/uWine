@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- uWine Knowledge · WM-006 传统法 vs 罐式法 -->
+<svg width="900" height="620" viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">传统法与罐式法的工艺对比</title>
+  <desc id="dsc">两种起泡酒方法的差异集中在二次发酵地点、压力来源与酒泥接触时长，这些差异决定最终风格。</desc>
+
+  <style>
+    .t   { font-family: Inter, "Noto Sans SC", sans-serif; }
+    .ttl { font-size: 24px; font-weight: 700; fill: #263A34; }
+    .sub { font-size: 13px; fill: #263A34; opacity: .7; }
+    .col { font-size: 15px; font-weight: 700; fill: #FFF8EC; }
+    .rows{ font-size: 12.5px; fill: #263A34; }
+    .key { font-size: 12px; font-weight: 600; fill: #3E6350; }
+    .note{ font-size: 11.5px; fill: #263A34; opacity: .78; }
+  </style>
+
+  <rect width="900" height="620" fill="#FFF8EC"/>
+  <text class="t ttl" x="48" y="46">差异在二次发酵发生在哪里</text>
+  <text class="t sub" x="48" y="70">瓶内还是罐内，决定了酒泥接触时长与最终的价格结构。</text>
+
+  <!-- column headers -->
+  <g transform="translate(56,110)">
+    <rect width="380" height="46" rx="8" fill="#3E6350"/>
+    <text class="t col" x="190" y="29" text-anchor="middle">传统法（瓶内二次发酵）</text>
+
+    <rect x="408" width="380" height="46" rx="8" fill="#4F8066"/>
+    <text class="t col" x="598" y="29" text-anchor="middle">罐式法（Charmat）</text>
+  </g>
+
+  <!-- rows -->
+  <g transform="translate(56,172)">
+    <g class="t key">
+      <text x="0"   y="26">二次发酵地点</text>
+      <text x="0"   y="86">压力来源</text>
+      <text x="0"   y="146">酒泥接触</text>
+      <text x="0"   y="206">转瓶除渣</text>
+      <text x="0"   y="266">典型香气</text>
+      <text x="0"   y="326">时间成本</text>
+    </g>
+
+    <g class="t rows">
+      <text x="196" y="26" text-anchor="middle">瓶内，逐瓶进行</text>
+      <text x="598" y="26" text-anchor="middle">密闭加压罐内</text>
+
+      <text x="196" y="86" text-anchor="middle">瓶内积累，约 5–6 atm</text>
+      <text x="598" y="86" text-anchor="middle">罐体承压，压力相近</text>
+
+      <text x="196" y="146" text-anchor="middle">数月后至数年</text>
+      <text x="598" y="146" text-anchor="middle">数周，随后分离</text>
+
+      <text x="196" y="206" text-anchor="middle">人工或转瓶机逐瓶操作</text>
+      <text x="598" y="206" text-anchor="middle">过滤即可，无需逐瓶</text>
+
+      <text x="196" y="266" text-anchor="middle">面包、坚果、自体溶产物</text>
+      <text x="598" y="266" text-anchor="middle">果香与花香保留更多</text>
+
+      <text x="196" y="326" text-anchor="middle">以年计</text>
+      <text x="598" y="326" text-anchor="middle">以周计</text>
+    </g>
+
+    <!-- row separators -->
+    <g stroke="#F2B544" stroke-opacity=".45">
+      <line x1="0" y1="46"  x2="788" y2="46"/>
+      <line x1="0" y1="106" x2="788" y2="106"/>
+      <line x1="0" y1="166" x2="788" y2="166"/>
+      <line x1="0" y1="226" x2="788" y2="226"/>
+      <line x1="0" y1="286" x2="788" y2="286"/>
+    </g>
+  </g>
+
+  <!-- the honest caveat -->
+  <g transform="translate(56,520)">
+    <rect width="788" height="76" rx="10" fill="#F7EEDD"/>
+    <text class="t key" x="20" y="26" font-size="13">两点常被混淆</text>
+    <g class="t note">
+      <text x="20" y="50">压力数值为常见区间，实际随糖度与温度变化；两种方法的气泡细腻度差异更多来自</text>
+      <text x="20" y="70">发酵速率与气泡总量，而非压力本身。方法选择是风格决策，不是质量等级。</text>
+    </g>
+  </g>
+</svg>

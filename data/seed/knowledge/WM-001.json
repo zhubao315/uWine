@@ -42,7 +42,16 @@
     "不同品种的最适发酵温度差异可达8-10°C（白12-18°C vs 浓郁红26-30°C）",
     "硫醇类物质在酒泥接触条件下从结合态释放，赋予黑醋栗/葡萄柚特征香气"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "DIAG-FERMENTATION-PATH",
+      "src": "/images/knowledge/alcoholic-fermentation-path.svg",
+      "title_zh": "酒精发酵的代谢路径与副产物",
+      "alt": "从己糖经丙酮酸到乙醇的主路径，下方列出高级醇、挥发酸与中链脂肪酸酯三类副产物。",
+      "caption": "主路径唯一，风味差异几乎全部来自副产物比例；温度是最强的单一杠杆。",
+      "status": "completed"
+    }
+  ],
   "data_points": [
     {
       "metric": "理想YAN浓度范围",

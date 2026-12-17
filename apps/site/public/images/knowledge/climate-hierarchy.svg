@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="900" height="700" viewBox="0 0 900 700" xmlns="http://www.w3.org/2000/svg">
-  <!-- VT-005: Climate Hierarchy Diagram -->
+  <!-- uWine Knowledge: Climate Hierarchy Diagram -->
   <defs>
     <linearGradient id="macroGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:0.8"/>
       <stop offset="100%" style="stop-color:#7B68EE;stop-opacity:0.8"/>
     </linearGradient>
     <linearGradient id="mesoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#50C878;stop-opacity:0.8"/>
-      <stop offset="100%" style="stop-color:#3CB371;stop-opacity:0.8"/>
+      <stop offset="0%" style="stop-color:#6FA287;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#4F8066;stop-opacity:0.8"/>
     </linearGradient>
     <linearGradient id="microGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#FFB6C1;stop-opacity:0.8"/>
-      <stop offset="100%" style="stop-color:#FF69B4;stop-opacity:0.8"/>
+      <stop offset="0%" style="stop-color:#F7EEDD;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#F2B544;stop-opacity:0.8"/>
     </linearGradient>
   </defs>
 
   <!-- Background -->
-  <rect width="900" height="700" fill="#FAF6EF"/>
+  <rect width="900" height="700" fill="#FFF8EC"/>
   
   <!-- Title -->
-  <text x="450" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#722F37">气候层级关系图 (Climate Hierarchy Model)</text>
+  <text x="450" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#3E6350">气候层级关系图 (Climate Hierarchy Model)</text>
   <text x="450" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#666">宏观 → 中观 → 微观：从全球气候带到葡萄园微环境的尺度嵌套</text>
   
   <!-- Three-tier hierarchy structure -->
@@ -49,8 +49,8 @@
   </g>
   
   <!-- Arrow connecting macro to meso -->
-  <path d="M 450 260 L 450 300" stroke="#C9A86A" stroke-width="3" marker-end="url(#arrowhead)"/>
-  <text x="470" y="285" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#722F37">地形调制</text>
+  <path d="M 450 260 L 450 300" stroke="#F2B544" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <text x="470" y="285" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#3E6350">地形调制</text>
   
   <!-- Mesoclimate (Middle tier) -->
   <g transform="translate(150, 300)">
@@ -61,75 +61,75 @@
     <!-- Key parameters in meso tier -->
     <g transform="translate(40, 80)">
       <rect x="0" y="0" width="160" height="45" fill="#FFF" rx="5" opacity="0.9"/>
-      <text x="80" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#50C878">坡向光照</text>
+      <text x="80" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6FA287">坡向光照</text>
       <text x="80" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">南北差异达60%</text>
     </g>
     <g transform="translate(220, 80)">
       <rect x="0" y="0" width="160" height="45" fill="#FFF" rx="5" opacity="0.9"/>
-      <text x="80" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#50C878">海拔梯度</text>
+      <text x="80" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6FA287">海拔梯度</text>
       <text x="80" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">-0.6°C/100m直减率</text>
     </g>
     <g transform="translate(400, 80)">
       <rect x="0" y="0" width="160" height="45" fill="#FFF" rx="5" opacity="0.9"/>
-      <text x="80" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#50C878">水体调节</text>
+      <text x="80" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6FA287">水体调节</text>
       <text x="80" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">有效距离5-10km</text>
     </g>
   </g>
   
   <!-- Arrow connecting meso to micro -->
-  <path d="M 450 440 L 450 480" stroke="#C9A86A" stroke-width="3" marker-end="url(#arrowhead)"/>
-  <text x="470" y="465" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#722F37">冠层管理</text>
+  <path d="M 450 440 L 450 480" stroke="#F2B544" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <text x="470" y="465" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#3E6350">冠层管理</text>
   
   <!-- Microclimate (Bottom tier) -->
   <g transform="translate(200, 480)">
     <rect x="0" y="0" width="500" height="140" fill="url(#microGrad)" rx="10" opacity="0.9"/>
     <text x="250" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFF">微观气候 (Microclimate)</text>
-    <text x="250" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#FFE4E1">葡萄园尺度：10m-1km | 行间/株间/果穗周围的小环境</text>
+    <text x="250" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#FFF8EC">葡萄园尺度：10m-1km | 行间/株间/果穗周围的小环境</text>
     
     <!-- Key parameters in micro tier -->
     <g transform="translate(30, 80)">
       <rect x="0" y="0" width="140" height="45" fill="#FFF" rx="5" opacity="0.9"/>
-      <text x="70" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FF69B4">叶面湿润时长</text>
+      <text x="70" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#F2B544">叶面湿润时长</text>
       <text x="70" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">病害触发阈值>6h</text>
     </g>
     <g transform="translate(190, 80)">
       <rect x="0" y="0" width="140" height="45" fill="#FFF" rx="5" opacity="0.9"/>
-      <text x="70" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FF69B4">冠层温度</text>
+      <text x="70" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#F2B544">冠层温度</text>
       <text x="70" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">比气温高2-3°C=胁迫</text>
     </g>
     <g transform="translate(350, 80)">
       <rect x="0" y="0" width="140" height="45" fill="#FFF" rx="5" opacity="0.9"/>
-      <text x="70" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FF69B4">光照穿透率</text>
+      <text x="70" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#F2B544">光照穿透率</text>
       <text x="70" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">理想30-50%直射光</text>
     </g>
   </g>
   
   <!-- Right side annotation: Scale comparison -->
   <g transform="translate(780, 200)">
-    <rect x="0" y="0" width="100" height="350" fill="#FFF" stroke="#C9A86A" stroke-width="2" rx="5"/>
-    <text x="50" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#722F37">尺度对比</text>
+    <rect x="0" y="0" width="100" height="350" fill="#FFF" stroke="#F2B544" stroke-width="2" rx="5"/>
+    <text x="50" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3E6350">尺度对比</text>
     
     <!-- Scale bars -->
     <line x1="20" y1="60" x2="80" y2="60" stroke="#4A90E2" stroke-width="8"/>
     <text x="50" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">100 km</text>
     
-    <line x1="30" y1="120" x2="70" y2="120" stroke="#50C878" stroke-width="6"/>
+    <line x1="30" y1="120" x2="70" y2="120" stroke="#6FA287" stroke-width="6"/>
     <text x="50" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">10 km</text>
     
-    <line x1="40" y1="180" x2="60" y2="180" stroke="#FF69B4" stroke-width="4"/>
+    <line x1="40" y1="180" x2="60" y2="180" stroke="#F2B544" stroke-width="4"/>
     <text x="50" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">1 km</text>
     
-    <line x1="45" y1="240" x2="55" y2="240" stroke="#FFB6C1" stroke-width="2"/>
+    <line x1="45" y1="240" x2="55" y2="240" stroke="#F7EEDD" stroke-width="2"/>
     <text x="50" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">100 m</text>
     
-    <circle cx="50" cy="300" r="3" fill="#FF69B4"/>
+    <circle cx="50" cy="300" r="3" fill="#F2B544"/>
     <text x="50" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">10 m</text>
   </g>
   
   <!-- Left side annotation: Management implications -->
   <g transform="translate(20, 200)">
-    <rect x="0" y="0" width="120" height="350" fill="#FFF" stroke="#C9A86A" stroke-width="2" rx="5"/>
-    <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#722F37">管理启示</text>
+    <rect x="0" y="0" width="120" height="350" fill="#FFF" stroke="#F2B544" stroke-width="2" rx="5"/>
+    <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3E6350">管理启示</text>
     
     <!-- Management points -->
     <g transform="translate(10, 50)">
@@ -137,27 +137,27 @@
       <text x="25" y="15" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#666">品种选择</text>
     </g>
     <g transform="translate(10, 90)">
-      <circle cx="10" cy="10" r="5" fill="#50C878"/>
+      <circle cx="10" cy="10" r="5" fill="#6FA287"/>
       <text x="25" y="15" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#666">砧木适配</text>
     </g>
     <g transform="translate(10, 130)">
-      <circle cx="10" cy="10" r="5" fill="#FF69B4"/>
+      <circle cx="10" cy="10" r="5" fill="#F2B544"/>
       <text x="25" y="15" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#666">冠层调控</text>
     </g>
     <g transform="translate(10, 170)">
-      <circle cx="10" cy="10" r="5" fill="#FFB6C1"/>
+      <circle cx="10" cy="10" r="5" fill="#F7EEDD"/>
       <text x="25" y="15" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#666">灌溉决策</text>
     </g>
     <g transform="translate(10, 210)">
-      <circle cx="10" cy="10" r="5" fill="#722F37"/>
+      <circle cx="10" cy="10" r="5" fill="#3E6350"/>
       <text x="25" y="15" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#666">采收时机</text>
     </g>
   </g>
   
   <!-- Key insight box at bottom -->
   <g transform="translate(100, 640)">
-    <rect x="0" y="0" width="700" height="50" fill="#FFF" stroke="#C9A86A" stroke-width="2" rx="5"/>
-    <text x="350" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#722F37">核心洞察</text>
+    <rect x="0" y="0" width="700" height="50" fill="#FFF" stroke="#F2B544" stroke-width="2" rx="5"/>
+    <text x="350" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3E6350">核心洞察</text>
     <text x="350" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">
       气候变化主要影响宏观气候带边界 | 中观气候通过地形放大或缓冲全球趋势 | 微观气候是酿酒师可直接操控的最后防线
     </text>

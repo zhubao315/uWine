@@ -42,7 +42,16 @@
     "部分保护性杀菌剂已出现田间抗性种群，需轮换作用机理而非增加剂量",
     "虫害伤口是灰霉病重要入口，防虫与防病不应割裂决策"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "DIAG-DISEASE-TRIANGLE",
+      "src": "/images/knowledge/disease-triangle.svg",
+      "title_zh": "病害三角与控制点",
+      "alt": "三角形三个顶点为感病组织、初始菌源与适宜天气，右侧列出打断各环节的农艺手段。",
+      "caption": "三角模型是解释框架而非预测工具；具体施药阈值需参照当地预测模型与法规。",
+      "status": "completed"
+    }
+  ],
   "data_points": [
     {
       "metric": "霜霉病与白粉病传入欧洲的时间",

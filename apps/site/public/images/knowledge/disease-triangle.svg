@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- uWine Knowledge · VT-008 病害三角 -->
+<svg width="900" height="560" viewBox="0 0 900 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">病害三角</title>
+  <desc id="dsc">感病组织、初始菌源与适宜天气三个条件必须在同一时空重合，病害才会发生；打断任一环节即可控制。</desc>
+
+  <style>
+    .t   { font-family: Inter, "Noto Sans SC", sans-serif; }
+    .ttl { font-size: 24px; font-weight: 700; fill: #263A34; }
+    .sub { font-size: 13px; fill: #263A34; opacity: .7; }
+    .node{ font-size: 15px; font-weight: 700; fill: #FFF8EC; }
+    .nodesub { font-size: 11.5px; fill: #FFF8EC; opacity: .85; }
+    .lbl { font-size: 12.5px; font-weight: 600; fill: #3E6350; }
+    .note{ font-size: 11.5px; fill: #263A34; opacity: .78; }
+  </style>
+
+  <rect width="900" height="560" fill="#FFF8EC"/>
+  <text class="t ttl" x="48" y="46">三个条件缺一即不发病</text>
+  <text class="t sub" x="48" y="70">病害三角说明控制点在哪里：每个环节都可以被农艺操作打断。</text>
+
+  <!-- triangle -->
+  <g transform="translate(250,300)">
+    <polygon points="0,-160 190,120 -190,120" fill="none" stroke="#F2B544" stroke-width="2" stroke-dasharray="7 5"/>
+
+    <!-- top: susceptible tissue -->
+    <g transform="translate(0,-160)">
+      <circle r="62" fill="#3E6350"/>
+      <text class="t node" y="-4" text-anchor="middle">感病组织</text>
+      <text class="t nodesub" y="16" text-anchor="middle">未成熟果皮、伤口</text>
+      <text class="t nodesub" y="32" text-anchor="middle">死残体、虫伤</text>
+    </g>
+
+    <!-- bottom-left: inoculum -->
+    <g transform="translate(-190,120)">
+      <circle r="62" fill="#4F8066"/>
+      <text class="t node" y="-4" text-anchor="middle">初始菌源</text>
+      <text class="t nodesub" y="16" text-anchor="middle">越冬孢子、菌核</text>
+      <text class="t nodesub" y="32" text-anchor="middle">气流带入的孢子</text>
+    </g>
+
+    <!-- bottom-right: weather -->
+    <g transform="translate(190,120)">
+      <circle r="62" fill="#D99A26"/>
+      <text class="t node" y="-4" text-anchor="middle">适宜天气</text>
+      <text class="t nodesub" y="16" text-anchor="middle">湿度、温度、</text>
+      <text class="t nodesub" y="32" text-anchor="middle">叶面水膜时长</text>
+    </g>
+
+    <!-- edge labels: what the interaction means -->
+    <text class="t lbl" x="-150" y="-24" text-anchor="middle">菌源侵染组织</text>
+    <text class="t lbl" x="150" y="-24" text-anchor="middle">天气利于传播</text>
+    <text class="t lbl" x="0" y="152" text-anchor="middle">湿度维持侵染窗口</text>
+
+    <!-- centre -->
+    <text class="t lbl" x="0" y="34" text-anchor="middle" font-size="14">三者同时重合</text>
+    <text class="t lbl" x="0" y="56" text-anchor="middle" font-size="14">→ 侵染成功</text>
+  </g>
+
+  <!-- control points -->
+  <g transform="translate(530,140)">
+    <rect width="322" height="300" rx="10" fill="#F7EEDD"/>
+    <text class="t lbl" x="20" y="30" font-size="14">对应的控制手段</text>
+
+    <g class="t note">
+      <text x="20" y="66" font-weight="600">打断「感病组织」</text>
+      <text x="20" y="86">疏除病果病叶、减少虫伤、避免</text>
+      <text x="20" y="104">雹伤后未及时保护性施药。</text>
+
+      <text x="20" y="136" font-weight="600">打断「初始菌源」</text>
+      <text x="20" y="156">清除落叶残体、行间通风、选用</text>
+      <text x="20" y="174">抗性砧木或抗性品种。</text>
+
+      <text x="20" y="206" font-weight="600">打断「适宜天气」</text>
+      <text x="20" y="226">冠层通风降低叶面湿度、雨后施药</text>
+      <text x="20" y="244">时机选择、行向调整。</text>
+
+      <text x="20" y="278" opacity=".8">霜霉病与白粉病的关键差别在此：</text>
+      <text x="20" y="296" opacity=".8">前者需要叶面水膜，后者不需要。</text>
+    </g>
+  </g>
+
+  <g transform="translate(48,486)">
+    <rect width="804" height="52" rx="8" fill="#FFF8EC" stroke="#F2B544"/>
+    <text class="t note" x="18" y="24">三角模型是解释框架，不是预测工具。实际侵染还受品种抗性、微气候与菌株差异影响；</text>
+    <text class="t note" x="18" y="42">具体施药阈值需参照各产区的预测模型（如 Mills 表）与当地法规。</text>
+  </g>
+</svg>

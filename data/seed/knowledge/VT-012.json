@@ -44,10 +44,10 @@
   ],
   "diagrams": [
     {
-      "id": "DIAG-VT-004",
+      "id": "DIAG-TERROIR-FOUR-DIM",
       "title_zh": "风土四维模型图",
       "title_en": "Terroir Four-Dimension Model",
-      "src": "/images/knowledge/vt-004-terroir-four-dimension.svg",
+      "src": "/images/knowledge/terroir-four-dimension.svg",
       "alt": "四个圆形节点分别代表气候、土壤、地形与人文管理，围绕中心的风土节点以虚线相连并标注交互关系",
       "caption": "风土不是单一因素决定论；四维度通过微气候调节、霜冻保护、根系适配与管理可行性相互作用。",
       "status": "completed"

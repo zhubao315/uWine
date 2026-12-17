@@ -42,7 +42,16 @@
     "罐式法autoclave工作压力5-6 atm，温度控制精度±0.2-0.5°C取决于规模",
     "基酒TA理想范围：凉爽气候8-12 g/L vs 温暖气候5-7 g/L，pH分别控制在2.8-3.0 vs 3.0-3.2"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "DIAG-SPARKLING-METHODS",
+      "src": "/images/knowledge/sparkling-methods.svg",
+      "title_zh": "传统法与罐式法的工艺对比",
+      "alt": "两列对照表：二次发酵地点、压力来源、酒泥接触、转瓶除渣、典型香气与时间成本。",
+      "caption": "方法选择是风格决策，不是质量等级；压力数值为常见区间。",
+      "status": "completed"
+    }
+  ],
   "data_points": [
     {
       "metric": "传统法酒泥接触时长下限",

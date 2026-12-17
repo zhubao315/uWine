@@ -42,7 +42,16 @@
     "DMDC推荐剂量100-200mg/L，需在装瓶前至少7天添加以确保降解完全",
     "山梨酸钾必须在MLF完全结束后添加，否则会被细菌代谢利用反而促进生长"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "DIAG-MLF-DECISION",
+      "src": "/images/knowledge/mlf-decision.svg",
+      "title_zh": "MLF 决策框架",
+      "alt": "决策树：目标风格是否需要柔化，分支指向允许 MLF 或抑制 MLF，下方标注常见错误。",
+      "caption": "「不主动促进」不等于「不用管」——必须确认菌株已抑制或去除。",
+      "status": "completed"
+    }
+  ],
   "data_points": [
     {
       "metric": "MLF降酸幅度",

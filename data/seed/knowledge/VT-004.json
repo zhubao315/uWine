@@ -44,10 +44,10 @@
   ],
   "diagrams": [
     {
-      "id": "DIAG-VT-005",
+      "id": "DIAG-CLIMATE-HIERARCHY",
       "title_zh": "气候层级关系图",
       "title_en": "Climate Hierarchy",
-      "src": "/images/knowledge/vt-005-climate-hierarchy.svg",
+      "src": "/images/knowledge/climate-hierarchy.svg",
       "alt": "三层嵌套结构图，自上而下为宏观气候、中观气候与微观气候，各层列出关键参数与尺度对比",
       "caption": "宏观气候决定品种可行性边界；中观气候经坡向、海拔、水体调制；微观气候是栽培可直接干预的层级。",
       "status": "completed"

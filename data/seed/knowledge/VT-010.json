@@ -48,6 +48,14 @@
       "title_zh": "葡萄成熟过程与糖酸变化图",
       "type": "diagram",
       "status": "planned"
+    },
+    {
+      "id": "DIAG-RIPENESS-4D",
+      "src": "/images/knowledge/ripeness-four-dimensions.svg",
+      "title_zh": "成熟四维模型：四条曲线不同步",
+      "alt": "糖、酸、酚类与香气四条成熟曲线在生长季上错开，转色期后糖继续上升而酚类与香气仍在追赶。",
+      "caption": "曲线为示意形状，非实测数据。相对位置因品种、年份与水分状况而变化。",
+      "status": "completed"
     }
   ],
   "data_points": [

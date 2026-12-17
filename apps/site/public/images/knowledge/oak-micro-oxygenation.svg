@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- uWine Knowledge · WM-005 橡木桶微氧化 -->
+<svg width="900" height="560" viewBox="0 0 900 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">橡木桶的微氧化与风味传递</title>
+  <desc id="dsc">氧气经桶壁缓慢渗入，同时橡木单宁与烘烤产物溶入酒液；两条路径共同决定熟成方向。</desc>
+
+  <style>
+    .t   { font-family: Inter, "Noto Sans SC", sans-serif; }
+    .ttl { font-size: 24px; font-weight: 700; fill: #263A34; }
+    .sub { font-size: 13px; fill: #263A34; opacity: .7; }
+    .lbl { font-size: 12.5px; font-weight: 600; fill: #3E6350; }
+    .in  { font-size: 12px; font-weight: 600; fill: #FFF8EC; }
+    .note{ font-size: 11.5px; fill: #263A34; opacity: .78; }
+    .flow{ stroke-width: 2.5; fill: none; marker-end: url(#a2); }
+  </style>
+  <defs>
+    <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3E6350"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="560" fill="#FFF8EC"/>
+  <text class="t ttl" x="48" y="46">两条路径同时作用</text>
+  <text class="t sub" x="48" y="70">桶的作用不是「陈化」一个动作，而是氧化与萃取两条独立路径的叠加。</text>
+
+  <!-- barrel cross-section -->
+  <g transform="translate(300,290)">
+    <ellipse rx="150" ry="106" fill="#F7EEDD" stroke="#4F8066" stroke-width="3"/>
+    <ellipse rx="126" ry="84" fill="#FFF8EC" stroke="#6FA287" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text class="t lbl" x="0" y="-6" text-anchor="middle" font-size="13">酒液</text>
+    <text class="t note" x="0" y="14" text-anchor="middle">橡木层厚度约 2.5–3 cm</text>
+
+    <!-- oxygen in -->
+    <g stroke="#D99A26" stroke-width="2" fill="none" marker-end="url(#a2)">
+      <path d="M -196 -60 L -158 -48"/>
+      <path d="M -196 0   L -156 0"/>
+      <path d="M -196 60  L -158 48"/>
+    </g>
+    <text class="t lbl" x="-206" y="-78" text-anchor="start" fill="#D99A26">氧气渗入</text>
+    <text class="t note" x="-206" y="96">速率取决于木材密度、烘烤程度、</text>
+    <text class="t note" x="-206" y="114">桶龄与储存环境温湿度。</text>
+
+    <!-- extraction out -->
+    <g stroke="#3E6350" stroke-width="2" fill="none" marker-end="url(#a2)">
+      <path d="M 158 -48 L 196 -60"/>
+      <path d="M 156 0   L 196 0"/>
+      <path d="M 158 48  L 196 60"/>
+    </g>
+    <text class="t lbl" x="206" y="-78" text-anchor="end">橡木成分溶出</text>
+    <text class="t note" x="206" y="96" text-anchor="end">橡木单宁、内酯、酚醛、</text>
+    <text class="t note" x="206" y="114" text-anchor="end">烘烤产生的呋喃类。</text>
+  </g>
+
+  <!-- two paths -->
+  <g transform="translate(56,132)">
+    <rect width="180" height="76" rx="8" fill="#D99A26"/>
+    <text class="t in" x="90" y="30" text-anchor="middle">氧化路径</text>
+    <text class="t bs" x="90" y="50" text-anchor="middle" font-size="11" fill="#FFF8EC" opacity=".9">单宁聚合、颜色稳定</text>
+    <text class="t bs" x="90" y="66" text-anchor="middle" font-size="11" fill="#FFF8EC" opacity=".9">过量则褐变失香</text>
+  </g>
+
+  <g transform="translate(664,132)">
+    <rect width="180" height="76" rx="8" fill="#4F8066"/>
+    <text class="t in" x="90" y="30" text-anchor="middle">萃取路径</text>
+    <text class="t bs" x="90" y="50" text-anchor="middle" font-size="11" fill="#FFF8EC" opacity=".9">风味物质叠加</text>
+    <text class="t bs" x="90" y="66" text-anchor="middle" font-size="11" fill="#FFF8EC" opacity=".9">过量则压过果香</text>
+  </g>
+
+  <!-- levers -->
+  <g transform="translate(56,432)">
+    <rect width="788" height="76" rx="10" fill="#F7EEDD"/>
+    <text class="t lbl" x="20" y="26" font-size="14">可调的变量</text>
+    <g class="t note">
+      <text x="20" y="50">新桶比例决定橡木风味强度；烘烤程度决定香草/烟熏偏向；桶龄决定透氧速率。</text>
+      <text x="20" y="70">换桶频率与顶空管理（topping）决定氧化路径的实际强度——这一项常被忽视，却影响最大。</text>
+    </g>
+  </g>
+
+  <g transform="translate(56,524)">
+    <text class="t note" x="0" y="16">透氧速率无统一行业标准值，各桶商公布的数据测试条件不同，不可直接横向比较。</text>
+  </g>
+</svg>

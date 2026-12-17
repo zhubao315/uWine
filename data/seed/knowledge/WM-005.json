@@ -42,7 +42,16 @@
     "超过2 cc/L/year透氧率时萜烯类保留率下降约25-40%，香气衰退风险显著",
     "乙醛积累>100mg/L时出现砖红色边缘，是早期衰老的视觉信号"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "DIAG-OAK-MICROOX",
+      "src": "/images/knowledge/oak-micro-oxygenation.svg",
+      "title_zh": "橡木桶的双路径作用",
+      "alt": "桶横截面示意：氧气自左渗入，橡木成分自右溶出，中间为酒液与橡木层。",
+      "caption": "氧化与萃取是两条独立路径；顶空管理决定氧化路径的实际强度。",
+      "status": "completed"
+    }
+  ],
   "data_points": [
     {
       "metric": "法国橡木透氧率范围",

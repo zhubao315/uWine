@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- uWine Knowledge · WM-001 酒精发酵路径 -->
+<svg width="900" height="600" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">酒精发酵的代谢路径</title>
+  <desc id="dsc">酵母将糖转化为乙醇与二氧化碳，同时产生决定风格的副产物；温度与营养状况决定副产物比例。</desc>
+
+  <style>
+    .t   { font-family: Inter, "Noto Sans SC", sans-serif; }
+    .ttl { font-size: 24px; font-weight: 700; fill: #263A34; }
+    .sub { font-size: 13px; fill: #263A34; opacity: .7; }
+    .box { font-size: 13.5px; font-weight: 700; fill: #FFF8EC; }
+    .bs  { font-size: 11px; fill: #FFF8EC; opacity: .85; }
+    .lbl { font-size: 12px; font-weight: 600; fill: #3E6350; }
+    .note{ font-size: 11.5px; fill: #263A34; opacity: .78; }
+    .flow{ stroke: #3E6350; stroke-width: 2; fill: none; marker-end: url(#ar); }
+  </style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3E6350"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="600" fill="#FFF8EC"/>
+  <text class="t ttl" x="48" y="46">糖 → 乙醇，副产物决定风格</text>
+  <text class="t sub" x="48" y="70">主路径只有一条；风味差异几乎全部来自副产物的比例。</text>
+
+  <!-- main path -->
+  <g transform="translate(60,120)">
+    <rect width="150" height="66" rx="8" fill="#4F8066"/>
+    <text class="t box" x="75" y="30" text-anchor="middle">己糖</text>
+    <text class="t bs"  x="75" y="50" text-anchor="middle">葡萄糖 / 果糖</text>
+
+    <path class="flow" d="M 150 33 L 214 33"/>
+    <text class="t lbl" x="182" y="24" text-anchor="middle">糖解</text>
+
+    <rect x="216" width="150" height="66" rx="8" fill="#3E6350"/>
+    <text class="t box" x="291" y="30" text-anchor="middle">丙酮酸</text>
+    <text class="t bs"  x="291" y="50" text-anchor="middle">代谢枢纽</text>
+
+    <path class="flow" d="M 366 33 L 430 33"/>
+    <text class="t lbl" x="398" y="24" text-anchor="middle">脱羧</text>
+
+    <rect x="432" width="170" height="66" rx="8" fill="#D99A26"/>
+    <text class="t box" x="517" y="30" text-anchor="middle">乙醛 → 乙醇</text>
+    <text class="t bs"  x="517" y="50" text-anchor="middle">再生 NAD⁺，发酵得以继续</text>
+
+    <!-- CO2 branch -->
+    <path class="flow" d="M 517 66 L 517 108"/>
+    <text class="t note" x="530" y="94">+ CO₂（起泡酒保留）</text>
+  </g>
+
+  <!-- byproducts -->
+  <g transform="translate(60,270)">
+    <text class="t lbl" x="0" y="-8" font-size="14">副产物：风格的实际来源</text>
+
+    <g>
+      <rect y="8" width="230" height="94" rx="8" fill="#F7EEDD" stroke="#F2B544"/>
+      <text class="t lbl" x="16" y="32">高级醇</text>
+      <text class="t note" x="16" y="52">占副产物多数，贡献饱满口感。</text>
+      <text class="t note" x="16" y="70">过量时产生灼热感与「上头」。</text>
+      <text class="t note" x="16" y="88">受氮供应与温度显著影响。</text>
+    </g>
+
+    <g transform="translate(250,8)">
+      <rect width="230" height="94" rx="8" fill="#F7EEDD" stroke="#F2B544"/>
+      <text class="t lbl" x="16" y="32">挥发酸</text>
+      <text class="t note" x="16" y="52">主要是乙酸，由醋酸菌产生。</text>
+      <text class="t note" x="16" y="70">低浓度增复杂度，过高即缺陷。</text>
+      <text class="t note" x="16" y="88">需氧、缺硫时风险上升。</text>
+    </g>
+
+    <g transform="translate(500,8)">
+      <rect width="230" height="94" rx="8" fill="#F7EEDD" stroke="#F2B544"/>
+      <text class="t lbl" x="16" y="32">中链脂肪酸酯</text>
+      <text class="t note" x="16" y="52">果香与热带水果香气的来源。</text>
+      <text class="t note" x="16" y="70">低温发酵保留更多。</text>
+      <text class="t note" x="16" y="88">高温发酵转向厚重质地。</text>
+    </g>
+  </g>
+
+  <!-- temperature lever -->
+  <g transform="translate(60,400)">
+    <rect width="790" height="82" rx="10" fill="#F7EEDD"/>
+    <text class="t lbl" x="20" y="28" font-size="14">温度是最强的单一杠杆</text>
+    <g class="t note">
+      <text x="20" y="52">低温（约 12–18 °C，白葡萄酒常见）：保留酯类与品种香气，发酵慢、需更长时间。</text>
+      <text x="20" y="72">高温（25 °C 以上，红葡萄酒浸皮萃取期）：加快萃取但香气损失风险上升，超过酵母耐受温度会停滞。</text>
+    </g>
+  </g>
+
+  <g transform="translate(48,516)">
+    <rect width="804" height="60" rx="8" fill="#FFF8EC" stroke="#F2B544"/>
+    <text class="t note" x="18" y="24">图中温度为常见操作区间，非普适标准。各产区法规对发酵温度上限另有规定；</text>
+    <text class="t note" x="18" y="44">具体数值取决于酒款目标风格、酵母菌株与初始糖度。</text>
+  </g>
+</svg>
