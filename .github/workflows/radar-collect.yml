@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write   # required to dispatch pages.yml via workflow_dispatch
 
 concurrency:
   group: radar-daily
@@ -49,7 +50,7 @@ jobs:
           fi
           
           git config user.name "github-actions[bot]"
-          git config user.email "4189828bot@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           
           # Commit directly to main (simpler than PR workflow)
           git add data/intelligence docs/radar

@@ -1,7 +1,7 @@
 # Wine Radar 周报汇总（近 7 天滚动）
 
-> Generated: 2026-12-17T07:02:51Z · 条目为采集线索（S1），引用前请打开原文核验。
-> 本周窗口条目: 38
+> Generated: 2026-12-17T10:15:47Z · 条目为采集线索（S1），引用前请打开原文核验。
+> 本周窗口条目: 40
 
 ## src-decanter（23 条）
 
@@ -33,15 +33,17 @@
 
 - [2026-12-15] 中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 - Vinetur — Vinetur
 
-## src-google-news-ningxia（4 条）
+## src-google-news-ningxia（5 条）
 
 - [2026-12-17] 贺兰山下起"书声" 东麓书屋馆藏共建计划进入线下征集阶段 - 中国日报网 — 中国日报网
 - [2026-12-16] 宁夏首个水上全景餐酒船引游人 - Sohu — Sohu
 - [2026-12-16] 【好评中国】贺兰山网评：“醉”美贺兰山，擦亮塞上紫色产业“名片” - Sohu — Sohu
 - [2026-12-16] 宁夏数字化服务站专家登上FAO讲台 分享中国产区智慧葡萄园实践经验 - 凤凰网 — 凤凰网
+- [2026-12-15] 贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 - 华人头条 — 华人头条
 
-## src-jancis-robinson（10 条）
+## src-jancis-robinson（11 条）
 
+- [2026-12-17] Protecting Prošek – Dalmatia's sweet wine — Jancis Robinson
 - [2026-12-16] 希腊葡萄酒产区分布 — Jancis Robinson
 - [2026-12-16] 专注于希腊大陆葡萄酒 — Jancis Robinson
 - [2026-12-15] Festive gifts 2026 – wine books — Jancis Robinson

@@ -86,42 +86,44 @@ def extract_event_time(text: str, published_date: datetime) -> Tuple[Optional[da
             except (KeyError, ValueError, IndexError):
                 continue
     
-    # Pattern 2: Relative references
-    relative_patterns = {
-        r'last\s+week': ('medium', 7),
-        r'this\s+week': ('medium', 3),
-        r'recently': ('low', 14),
+    # Pattern 2: Relative references — recorded as a *window*, not a timestamp.
+    #
+    # "This week's tasting challenge" tells us the piece is recent relative to
+    # publication; it does not identify a moment. Emitting a precise datetime
+    # (down to the second, inherited from published_at) would present an invented
+    # instant as fact, so we return null and let the caller store the window.
+    RELATIVE_WINDOWS = {
+        r'this\s+week': ('medium', 7),
+        r'last\s+week': ('medium', 14),
         r'this\s+month': ('medium', 30),
-        r'last\s+month': ('medium', 45),
+        r'last\s+month': ('medium', 60),
+        r'recently': ('low', 30),
     }
-    
-    for pattern, (confidence, days_ago) in relative_patterns.items():
-        if re.search(pattern, text, re.IGNORECASE):
-            event_date = published_date - timedelta(days=days_ago)
-            return (event_date, confidence)
-    
-    # Pattern 3: Seasonal indicators (approximate to middle of season)
-    seasonal_keywords = {
-        'harvest|vintage|picking': ((9, 10, 11), 'medium'),  # Sep-Nov
-        'spring|budding|flowering': ((3, 4, 5), 'low'),       # Mar-May
-        'summer|veraison': ((6, 7, 8), 'low'),                # Jun-Aug
-        'winter|dormancy': ((12, 1, 2), 'low'),               # Dec-Feb
-    }
-    
+
     text_lower = text.lower()
-    for keywords, (months, confidence) in seasonal_keywords.items():
-        keyword_list = keywords.split('|')
-        if any(kw in text_lower for kw in keyword_list):
-            # Approximate to middle month of season
-            mid_month = months[len(months) // 2]
-            event_date = datetime(published_date.year, mid_month, 15)
-            
-            # If that's in the future, assume last year
-            if event_date > published_date + timedelta(days=60):
-                event_date = event_date.replace(year=published_date.year - 1)
-            
-            return (event_date, confidence)
+    for pattern, (confidence, days_ago) in RELATIVE_WINDOWS.items():
+        if re.search(pattern, text_lower):
+            return (None, f"window:{days_ago}d:{confidence}")
     
+    # Pattern 3: Seasonal indicators — NOT used to populate event_at.
+    #
+    # A seasonal keyword ("harvest", "vintage") tells us about a recurring
+    # phase of the wine year, not when *this* article's event happened. Emitting
+    # a synthesised mid-season date here would fabricate a timestamp — the exact
+    # failure mode this field exists to prevent. We therefore leave event_at null
+    # and only record that a seasonal signal was present, for editorial triage.
+    SEASONAL_KEYWORDS = {
+        'harvest|vintage|picking|crush': ('autumn',),
+        'spring|budding|flowering|vine flowering': ('spring',),
+        'summer|veraison': ('summer',),
+        'winter|dormancy|pruning': ('winter',),
+    }
+
+    text_lower = text.lower()
+    for keywords, _ in SEASONAL_KEYWORDS.items():
+        if any(kw in text_lower for kw in keywords.split('|')):
+            return (None, "seasonal-only")
+
     # No event time found
     return (None, None)
 

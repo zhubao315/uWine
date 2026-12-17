@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:02:51Z",
+  "generated_at": "2026-12-17T10:15:47Z",
   "window_days": 7,
   "sources": [
     {
@@ -13,10 +13,10 @@
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 41,
+      "fetched": 43,
       "kept": 0,
       "error": null,
-      "filtered": 40
+      "filtered": 42
     },
     {
       "source_id": "src-google-news-ningxia",
@@ -24,13 +24,13 @@
       "fetched": 8,
       "kept": 0,
       "error": null,
-      "filtered": 4
+      "filtered": 3
     },
     {
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 12,
+      "kept": 0,
       "error": null,
       "filtered": 0
     },
@@ -52,6 +52,39 @@
     }
   ],
   "items": [
+    {
+      "item_id": "intel-1236827c57b9618b",
+      "content_hash": "1236827c57b9618b7d051aeabe3bbaf37707933a89d03848206c3fb075828113",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Protecting Prošek – Dalmatia's sweet wine",
+      "summary_excerpt": "A Croatian tradition well worth preserving – and seeking out.",
+      "url": "https://www.jancisrobinson.com/articles/protecting-prosek-dalmatias-sweet-wine",
+      "canonical_url": "https://www.jancisrobinson.com/articles/protecting-prosek-dalmatias-sweet-wine",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-17T08:45:00Z",
+      "captured_at": "2026-12-17T10:13:37Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-dalmatia",
+          "name_zh": "达尔马提亚",
+          "name_en": "Dalmatia",
+          "matched": "Dalmatia"
+        },
+        {
+          "id": "country-croatia",
+          "name_zh": "克罗地亚",
+          "name_en": "Croatia",
+          "matched": "Croatia"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：Protecting Prošek – Dalmatia's sweet wine\nA Croatian tradition well worth preserving – and seeking out.\n（发布时间 2026-12-17 · 涉及 达尔马提亚、克罗地亚）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：达尔马提亚, 克罗地亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
     {
       "item_id": "intel-2248aceb82d0e4d4",
       "content_hash": "2248aceb82d0e4d49c3eb7bad9255f76a4730ee24827cf396542b0f8ed373705",
@@ -368,6 +401,35 @@
       "summary_zh": "【内容摘要】据Vinetur报道：中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 - Vinetur\n中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 Vinetur\n（发布时间 2026-12-15 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：中国葡萄酒行业新闻源。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-31a41a2ff2850a26",
+      "content_hash": "31a41a2ff2850a2648171e11ec837a221ef3ae2a1c5fa0e55ea86738dbfeb014",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "华人头条",
+      "title": "贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 - 华人头条",
+      "summary_excerpt": "贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 华人头条",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlR4Sl9mc1VDUEJ5aEx1RjJzSVlqUFJPckxINDJsbzlrUzRVT1FuTFM5ZHRRblBFenhmUGt2bWZ6MkpwRXoyaWVjaUtzNkh0amFrX2xjdmU0alNoQTNZTl9fRXptWENqSGowUHVFbXNndEV4YlUyX3E4TjVzQy1KU205ZEg3RUhI?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlR4Sl9mc1VDUEJ5aEx1RjJzSVlqUFJPckxINDJsbzlrUzRVT1FuTFM5ZHRRblBFenhmUGt2bWZ6MkpwRXoyaWVjaUtzNkh0amFrX2xjdmU0alNoQTNZTl9fRXptWENqSGowUHVFbXNndEV4YlUyX3E4TjVzQy1KU205ZEg3RUhI?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-15T18:54:31Z",
+      "captured_at": "2026-12-17T10:13:37Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "贺兰山东麓"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 - 华人头条",
+      "excerpt_zh": "贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 华人头条",
+      "summary_zh": "【内容摘要】据华人头条报道：贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 - 华人头条\n贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 华人头条\n（发布时间 2026-12-15 · 涉及 贺兰山东麓（宁夏））\n\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-9b5d294a42df473c",
       "content_hash": "9b5d294a42df473ca5e37371ac50a6e41031ca94002e0e49f592e45ee1fc6c96",
       "source_id": "src-decanter",
@@ -436,7 +498,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Festive gifts 2026 – wine books\nBooks for wine-loving travellers, cyclists, cynics and map geeks; for mystery-lovers, thrill-seekers, philosophers and history buffs – and wines to… …\n（发布时间 2026-12-15）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：Festive gifts 2026 – wine books\nBooks for wine-loving travellers, cyclists, cynics and map geeks; for mystery-lovers, thrill-seekers, philosophers and history buffs – and wines to… …\n（发布时间 2026-12-15）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-0a0aa0a1b00369b8",
@@ -454,7 +516,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：International Pinot Meunier Day: 15 to try\nPinot Meunier Day 15 wines to try\n（发布时间 2026-12-15）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Decanter报道：International Pinot Meunier Day: 15 to try\nPinot Meunier Day 15 wines to try\n（发布时间 2026-12-15）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-bc0591474a6d9754",
@@ -479,7 +541,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Q&A with Sarah Knowles MW: DWWA 2027 Regional Chair for Northern Italy\nThe Wine Society buyer and Master of Wine takes charge of the Northern Italy panels for 2027. She talks precision whites, Friuli’s overlooked reds and the question she still asks of every wine.\n（发布时间 2026-12-15 · 涉及 意大利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Decanter报道：Q&A with Sarah Knowles MW: DWWA 2027 Regional Chair for Northern Italy\nThe Wine Society buyer and Master of Wine takes charge of the Northern Italy panels for 2027. She talks precision whites, Friuli’s overlooked reds and the question she still asks of every wine.\n（发布时间 2026-12-15 · 涉及 意大利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a7bad0a2e2bac2fe",
@@ -547,7 +609,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Smart 2024 bordeaux assessed\nFinding the bright spots in a gloomy vintage.\n（发布时间 2026-12-14 · 涉及 波尔多）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：Smart 2024 bordeaux assessed\nFinding the bright spots in a gloomy vintage.\n（发布时间 2026-12-14 · 涉及 波尔多）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-5775708c9ab2fe4d",
@@ -565,7 +627,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Under 30s Wine Trade Sips: Isobel, 26\nTo help spread the word that wine is for everyone, we ask Zoomers working in the wine industry – bars, restaurants, cellars and retail – to share their experience of a bottle they love.\n（发布时间 2026-12-14）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：Under 30s Wine Trade Sips: Isobel, 26\nTo help spread the word that wine is for everyone, we ask Zoomers working in the wine industry – bars, restaurants, cellars and retail – to share their experience of a bottle they love.\n（发布时间 2026-12-14）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-ab222882b6fc747e",
@@ -658,7 +720,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：The fortunes of fizz and food in Finland\nNick enjoys a delicious long weekend in Helsinki – and returns with a bread recipe.\n（发布时间 2026-12-13）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：The fortunes of fizz and food in Finland\nNick enjoys a delicious long weekend in Helsinki – and returns with a bread recipe.\n（发布时间 2026-12-13）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-df99963f54ac265c",
@@ -762,7 +824,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：A bordeaux bargain\nA Cabernet Sauvignon-led red that lives up to its Exceptionnel status – from just £26.50 (2022 vintage), $19.93 (2019).\n（发布时间 2026-12-11 · 涉及 波尔多）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：A bordeaux bargain\nA Cabernet Sauvignon-led red that lives up to its Exceptionnel status – from just £26.50 (2022 vintage), $19.93 (2019).\n（发布时间 2026-12-11 · 涉及 波尔多）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-e2f815e65edebb00",
@@ -787,7 +849,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Burgundy 2025 – an overview\nMuch good news from our man in Burgundy, to prepare buyers for the vintage’s release in January.\n（发布时间 2026-12-11 · 涉及 勃艮第）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：Burgundy 2025 – an overview\nMuch good news from our man in Burgundy, to prepare buyers for the vintage’s release in January.\n（发布时间 2026-12-11 · 涉及 勃艮第）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-39030d803893f168",
@@ -823,7 +885,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Ever wanted to visit a wine region in a Ferrari? Here's how\nVroooom, vrooom, vrooom...\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：Ever wanted to visit a wine region in a Ferrari? Here's how\nVroooom, vrooom, vrooom...\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-b02c722442ff0b12",
@@ -848,7 +910,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Visiting Napa Valley: The top places to dine, stay, sip and socialise in your 30s\nGet the most of travelling to wine country – even with small children...\n（发布时间 2026-12-10 · 涉及 纳帕谷）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：Visiting Napa Valley: The top places to dine, stay, sip and socialise in your 30s\nGet the most of travelling to wine country – even with small children...\n（发布时间 2026-12-10 · 涉及 纳帕谷）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-fd9d2566f7a0e453",
@@ -873,7 +935,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Château Simone: A rare visit to Provence’s most secretive wine estate\nA peek behind the vine-robed curtain...\n（发布时间 2026-12-10 · 涉及 普罗旺斯）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：普罗旺斯。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Decanter报道：Château Simone: A rare visit to Provence’s most secretive wine estate\nA peek behind the vine-robed curtain...\n（发布时间 2026-12-10 · 涉及 普罗旺斯）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：普罗旺斯。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-f64c177f46b64ed6",
@@ -891,7 +953,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Adventures in wine and cheese – an alternative festive selection\nA little Wham, a dance round the standing stones and back to mine for a goodly pile of festive cheese… …\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：Adventures in wine and cheese – an alternative festive selection\nA little Wham, a dance round the standing stones and back to mine for a goodly pile of festive cheese… …\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-704c16ab8aabbb00",
@@ -909,7 +971,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Napa's 2016 Cabernets at 10 years old\nA fresh look at a heralded vintage – and some of the best wines are still available to purchase.\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：Napa's 2016 Cabernets at 10 years old\nA fresh look at a heralded vintage – and some of the best wines are still available to purchase.\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：7 天内发布，仍具参考价值。"
     }
   ]
 }

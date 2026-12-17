@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Any
 
 from .collectors.rss import canonical_url, fetch_url, parse_feed
+from .event_time import extract_event_time
 from .verification.checker import find_forbidden
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -162,6 +163,15 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
                 continue
             seen_in_run.add(chash)
             entities = tag_entities(text, aliases)
+            # Round 5: separate event occurrence time from publication/capture time.
+            # Stays null when the text carries no temporal signal — never inferred
+            # from captured_at, which is what caused old articles to read as new events.
+            event_dt, event_conf = (None, None)
+            try:
+                pub_dt = datetime.fromisoformat(item["published_at"].replace("Z", "+00:00"))
+                event_dt, event_conf = extract_event_time(text, pub_dt.replace(tzinfo=None))
+            except (ValueError, AttributeError, TypeError):
+                pass
             new_items.append({
                 "item_id": f"intel-{chash[:16]}",
                 "content_hash": chash,
@@ -171,6 +181,8 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
                 "summary_excerpt": item["excerpt"],
                 "url": item["url"],
                 "canonical_url": canonical,
+                "event_at": event_dt.isoformat() + "Z" if event_dt else None,
+                "event_at_confidence": event_conf,
                 "published_at": item["published_at"],
                 "captured_at": captured_at,
                 "language": "zh" if source_id.startswith("src-google-news") else "en",

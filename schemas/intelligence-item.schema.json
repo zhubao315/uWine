@@ -20,6 +20,16 @@
     "canonical_url": {"type": "string"},
     "published_at": {"type": ["string", "null"], "format": "date-time"},
     "captured_at": {"type": "string", "format": "date-time"},
+    "event_at": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "When the reported event actually occurred, when the source text states it explicitly. Null whenever no explicit date is present — never inferred from published_at or captured_at, which is what made old articles read as new events."
+    },
+    "event_at_confidence": {
+      "type": ["string", "null"],
+      "enum": ["high", "window:7d:medium", "window:14d:medium", "window:30d:low", "window:60d:medium", "seasonal-only", null],
+      "description": "Provenance of event_at. 'high' = explicit date in source text (event_at populated). 'window:*' = relative reference such as \"this week's\", giving a recency window but no timestamp, so event_at stays null. 'seasonal-only' = seasonal keyword with no date, also null. Both non-high values are triage hints, never facts."
+    },
     "language": {"type": "string", "enum": ["en", "zh", "other"]},
     "entities": {
       "type": "array",

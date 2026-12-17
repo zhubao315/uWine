@@ -33,40 +33,52 @@ class TestEventTimeExtraction(unittest.TestCase):
         self.assertEqual(event_dt.month, 10)
         self.assertEqual(event_dt.day, 15)
     
-    def test_relative_reference_last_week(self):
-        """Relative references should return medium confidence."""
-        text = "Last week, growers expressed concern about frost"
-        published = datetime(2026, 12, 15)
-        
+    def test_relative_reference_does_not_invent_timestamp(self):
+        """'This week's' indicates recency, not a moment — event_at must stay null.
+
+        Regression guard: the window was previously converted into an exact
+        datetime inherited from published_at, publishing invented precision.
+        """
+        text = "This week's wine tasting challenge sips French Crémant"
+        published = datetime(2021, 1, 18, 16, 10, 57)
+
         event_dt, confidence = extract_event_time(text, published)
-        
-        self.assertEqual(confidence, 'medium')
-        self.assertIsNotNone(event_dt)
-        self.assertLess(event_dt, published)
-        self.assertGreaterEqual((published - event_dt).days, 5)
-        self.assertLessEqual((published - event_dt).days, 9)
-    
-    def test_relative_reference_recently(self):
-        """'Recently' should return low confidence."""
+
+        self.assertIsNone(event_dt, "relative reference must not yield a timestamp")
+        self.assertEqual(confidence, 'window:7d:medium')
+
+    def test_recently_is_low_confidence_window(self):
         text = "Recently, the region has seen increased tourism"
         published = datetime(2026, 12, 15)
-        
+
         event_dt, confidence = extract_event_time(text, published)
-        
-        self.assertEqual(confidence, 'low')
-        self.assertIsNotNone(event_dt)
+
+        self.assertIsNone(event_dt)
+        self.assertEqual(confidence, 'window:30d:low')
     
-    def test_seasonal_indicator_harvest(self):
-        """Seasonal keywords should return medium confidence."""
+    def test_seasonal_keyword_does_not_invent_date(self):
+        """A seasonal keyword alone must NOT produce a timestamp.
+
+        Regression guard: an earlier version mapped 'vintage' to a synthesised
+        mid-season date, which fabricated an event time that appeared nowhere in
+        the source text. Seasonal signals are triage hints only.
+        """
         text = "During harvest season, wineries are busy"
         published = datetime(2026, 12, 15)
-        
+
         event_dt, confidence = extract_event_time(text, published)
-        
-        self.assertEqual(confidence, 'medium')
-        self.assertIsNotNone(event_dt)
-        # Should be in Sep-Nov range
-        self.assertIn(event_dt.month, [9, 10, 11])
+
+        self.assertIsNone(event_dt, "seasonal keyword must not yield a date")
+        self.assertEqual(confidence, 'seasonal-only')
+
+    def test_vintage_word_alone_is_not_an_event(self):
+        """'Vintage' in a preview headline is not a dated event."""
+        text = "Burgundy 2025 preview: What to expect from this hopeful vintage"
+        published = datetime(2026, 12, 17)
+
+        event_dt, confidence = extract_event_time(text, published)
+
+        self.assertIsNone(event_dt)
     
     def test_no_temporal_info_null(self):
         """No temporal references should return None."""
