@@ -42,7 +42,15 @@
     "酒泥厚度超过容器容积15%时还原环境加剧，硫化氢产生概率上升3-5倍",
     "MLF启动需同时满足温度>15°C + pH>3.2两个条件，缺一不可"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "WM-003-D1",
+      "title_zh": "白葡萄酒酿造流程与决策点",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/white-winemaking-process.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "整串轻压首次出汁率",
