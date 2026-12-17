@@ -12,10 +12,12 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "葡萄藤解剖结构图，标注根系、主干、枝条、叶片、花序和果穗",
       "related_articles": ["VT-001"],
-      "created_at": "2026-12-17"
+      "file_path": "/images/knowledge/vt-001-grapevine-anatomy.svg",
+      "created_at": "2026-12-17",
+      "completed_at": "2026-12-17"
     },
     {
       "id": "VT-002",
@@ -60,10 +62,12 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "风土四维模型图，展示气候、土壤、地形和人文的相互作用关系",
       "related_articles": ["VT-001"],
-      "created_at": "2026-12-17"
+      "file_path": "/images/knowledge/vt-004-terroir-four-dimension.svg",
+      "created_at": "2026-12-17",
+      "completed_at": "2026-12-17"
     },
     {
       "id": "VT-005",
@@ -76,10 +80,12 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "气候层级关系图，从全球气候带到地块微气候的三级结构",
       "related_articles": ["VT-004"],
-      "created_at": "2026-12-17"
+      "file_path": "/images/knowledge/vt-005-climate-hierarchy.svg",
+      "created_at": "2026-12-17",
+      "completed_at": "2026-12-17"
     },
     {
       "id": "VT-006",
@@ -196,7 +202,7 @@
   ],
   "statistics": {
     "total_planned": 12,
-    "total_completed": 0,
+    "total_completed": 3,
     "by_category": {
       "viticulture": 12
     },
