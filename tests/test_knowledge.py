@@ -199,6 +199,42 @@ class TestKnowledgeArticles(unittest.TestCase):
             h2 = len([l for l in body.split("\n") if l.startswith("## ")])
             self.assertGreaterEqual(h2, 3, f"{a['id']}: only {h2} top-level sections")
 
+    def test_no_dead_links_in_knowledge_pages(self):
+        """No knowledge page may ship href="#" — that renders as a dead menu item."""
+        kroot = ROOT / "apps" / "site" / "src" / "pages" / "knowledge"
+        offenders = []
+        for page in sorted(kroot.rglob("*.astro")):
+            if 'href="#"' in page.read_text(encoding="utf-8"):
+                offenders.append(page.relative_to(ROOT).as_posix())
+        self.assertFalse(offenders, f'dead href="#" found in: {offenders}')
+
+    def test_both_modules_have_twelve_chapters(self):
+        """02 and 03 each promise 12 chapters; the nav must not imply more."""
+        expect = {"viticulture": 12, "winemaking": 12}
+        for module, want in expect.items():
+            arts = [
+                json.loads(p.read_text(encoding="utf-8"))
+                for p in sorted((self.KDIR).glob("*.json"))
+                if json.loads(p.read_text(encoding="utf-8")).get("category") == module
+            ]
+            self.assertEqual(len(arts), want, f"{module}: {len(arts)} articles, expected {want}")
+            chapters = {a["chapter"] for a in arts}
+            self.assertEqual(len(chapters), want, f"{module}: duplicate or missing chapter numbers")
+
+    def test_referenced_diagram_assets_exist(self):
+        """A diagram marked completed must have its file on disk."""
+        public = ROOT / "apps" / "site" / "public"
+        for path, a in self._articles():
+            for g in a.get("diagrams") or []:
+                if g.get("status") != "completed":
+                    continue
+                src = g.get("src")
+                self.assertTrue(src, f"{a['id']}: completed diagram without src")
+                self.assertTrue(
+                    (public / src.lstrip("/")).exists(),
+                    f"{a['id']}: diagram asset missing -> {src}",
+                )
+
 
 class TestSicilyDeck(unittest.TestCase):
     def test_sicily_native_grapes(self):

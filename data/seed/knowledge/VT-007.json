@@ -1,0 +1,178 @@
+{
+  "id": "VT-007",
+  "category": "viticulture",
+  "subcategory": "human_factors",
+  "chapter": "02.07",
+  "title_zh": "人文与生产者：法规、决策与传统如何塑造葡萄园",
+  "title_en": "Human Factors: How Regulation, Decision-Making and Tradition Shape the Vineyard",
+  "summary": "自然三维决定葡萄「能表达什么」，人文管理决定「如何表达」。本章梳理法定产区体系、种植决策链与传统实践的科学边界——区分可核查的制度事实、有共识的农艺结论与仍存争议的做法。",
+  "body": "## 法规体系：从术语保护到产量上限\n\n### 欧盟三级质量体系的制度差异表\n\n| 层级 | 名称（现行） | 旧称 | 核心约束 | 主管机构 |\n|------|------------|------|---------|---------|\n| **顶层** | PGI / PDO | VQPRD / Appellation | 地理来源 + 品种表 + 产量上限 + 最低酒精度 | 成员国主管机关 + 欧盟委员会 |\n| **中层** | PGI（受保护地理标志） | IGP / Vin de Pays | 地理来源为主，品种与产量限制较宽松 | 成员国主管机关 |\n| **底层** | 无地理标志葡萄酒 | Table Wine / Vin de France | 仅要求真实性与可追溯 | — |\n\n**关键制度事实（可核查）**：\n- PDO 的规格书（product specification）是**法律文件**，包含允许品种、最高产量（通常以 hl/ha 计）、最低自然酒精度、葡萄栽培与酿造实践规则\n- 各成员国规格书细节差异显著；不存在统一的「欧盟葡萄酒法规模板」适用于所有产区\n- 规格书修订需经欧盟程序，周期以年计——这解释了为何部分产区的品种表滞后于市场变化\n\n### 产量上限的作用机制与局限\n\n**为什么限制产量（农艺共识）**：\n```text\n产量与品质的负相关并非魔法，而是资源分配的物理结果：\n\n单株根系吸水能力有限 → 果实负载过高\n├─ 糖分稀释（每 ha 产量↑ → 浆果糖浓度↓）\n├─ 酚类物质合成受阻（尤其带梗发酵时青味风险↑）\n└─ 成熟不同步（延长采收窗口，增加霉变与腐烂概率）\n\n典型 PDO 产量区间（因产区而异，非统一标准）:\n├─ 部分凉爽产区: 约 35-55 hl/ha\n├─ 部分温暖产区: 可达 60-80 hl/ha\n└─ 顶级地块自主限产: 常低于法定上限\n```\n\n**必须澄清的三点（避免误读）**：\n1. **产量上限 ≠ 品质保证**。达到法定上限的低管理水平酒庄仍可产出平庸酒款；上限只排除「靠量取胜」的路径。\n2. **单一酒庄的限产数字不代表行业标准**。某名庄自主限产至 25 hl/ha 是其商业与风土选择，不可推及产区普遍实践。\n3. **产量与品质的关系存在饱和点**。过度限产（如极端低产）可能损失果香集中度，最优区间因品种与气候而异。\n\n## 种植决策链：从建园到年度管理\n\n### 不可逆决策 vs 可调整决策的分类表\n\n| 决策类型 | 具体项目 | 影响周期 | 纠错成本 |\n|---------|---------|---------|---------|\n| **近乎不可逆** | 砧木选择、株行距、架式系统、灌溉设施 | 20-40 年（葡萄园寿命） | 🔴 极高（需重新建园） |\n| **中期可调整** | 品种构成、树形改造、有机转换 | 3-7 年 | 🟡 中等（需过渡期减产） |\n| **年度可调** | 产量目标、冠层管理强度、采收时机、灌溉量 | 1 个生长季 | 🟢 低 |\n\n**砧木选择的决策权重表（农艺共识，非营销话术）**：\n\n| 胁迫类型 | 砧木需具备的特性 | 常用判据 | 风险提示 |\n|---------|---------------|---------|---------|\n| **线虫** | 抗性基因型匹配当地种群 | 必须做土壤线虫种类鉴定 | 不同砧木对不同种属抗性差异大 |\n| **石灰质土壤** | 耐氯离子、维持铁吸收 | 叶片黄化（缺铁失绿）监测 | 部分砧木在黏重土中生长过旺 |\n| **干旱** | 深根系、水分利用效率高 | 土壤深度与地下水位评估 | 深根≠耐旱，还取决于土层实际厚度 |\n| **根瘤蚜历史** | 嫁接兼容性 + 抗性 | 历史种植记录 | 老藤复植需检测土壤残留 |\n\n### 品种选择的约束条件清单\n\n**市场信号 vs 风土适配的张力表**：\n\n| 驱动因素 | 表现 | 潜在风险 |\n|---------|------|---------|\n| **价格激励** | 某品种收购价高 → 周边扩种 | 供过于求后价格崩塌；风味同质化 |\n| **法规约束** | PDO 规格书限定允许品种 | 可能限制更适配本地风土的品种 |\n| **气候适应** | 变暖驱动向晚熟品种迁移 | 新引入品种的长期表现未经验证 |\n| **传统惯性** | 「本产区一直种这个」 | 可能忽视土壤/病害变化的现实需求 |\n\n## 传统实践的科学边界\n\n### 有共识的做法 vs 存争议的做法\n\n| 实践 | 证据状态 | 说明 |\n|------|---------|------|\n| **疏果（绿色采收）** | ✅ 农艺共识 | 控制负载改善成熟度与集中度；过度疏果同样损失果香 |\n| **埋土越冬** | ✅ 技术必要（寒冷产区） | 保护芽点防冻；成本与机械化程度是主要变量 |\n| **生草覆盖** | 🟡 部分共识 | 减少水土流失、改善土壤生物；但加剧水分竞争，干旱区需权衡 |\n| **耕作翻土** | ⚠️ 争议中 | 传统防草手段；长期实施可能加速有机质分解与侵蚀 |\n| **灌溉决策** | ⚠️ 因产区而异 | 干旱区必需；凉爽潮湿区可能推迟到成熟后期 |\n\n### 「风土表达」的话语边界\n\n**需要区分三种不同性质的陈述**：\n\n1. **可测量的事实**：某地块坡向朝南、土壤 pH 7.8、年均降水 450mm——可用仪器与记录验证。\n2. **有共识的因果推断**：南向坡接收更多辐射→成熟提前；黏土保水→水分胁迫较轻——基于农艺研究，但有条件限定。\n3. **无法验证的表述**：「这块地的矿物质赋予酒款独特矿物感」——土壤矿物不以游离离子形式大量转移至果实，此类说法缺乏机制支持。\n\n**平台立场**：本模块只呈现第 1、2 类陈述并标注条件；第 3 类若出现，会明确标记为争议或营销话术而非科学结论。\n\n## 生产者类型与决策逻辑差异\n\n### 不同规模下的约束条件对比表\n\n| 维度 | 小型精品酒庄 | 中型合作社 | 大型企业集团 |\n|------|------------|-----------|-------------|\n| **决策周期** | 单一决策者，快 | 理事会协商，中 | 总部审批，慢 |\n| **风险承受** | 高（可押注单一地块） | 中（需平衡成员利益） | 低（依赖多元组合对冲） |\n| **技术投入能力** | 受限（人力密集替代） | 中等（共享设备） | 充足（精准农业可行性高） |\n| **典型策略** | 地块差异化处理 | 统一标准 + 地块分选 | 品牌分层 + 全球 sourcing |\n\n**必须说明的一点**：上表描述的是**结构性约束差异**，不是品质高低判断。规模与品质无必然关联；小型酒庄可能因技术不足失手，大型企业也可能有卓越单一园产品。\n\n## 常见误区与科学纠正\n\n### 误区1：「法定产区等级越高，酒一定越好」\n\n**制度设计的真实目的被误读**：\n- PDO/PGI 体系的核心是**地理来源保护与真实性**，不是品质评级\n- 产量上限只排除极端量产路径，不保证精细管理\n- 同一 PDO 内部品质差异可能极大（顶级园 vs 边缘地块）\n\n**正确理解**：法规提供的是底线约束与身份标识，品质取决于具体酒庄的执行水平。\n\n### 误区2：「名庄的限产数字就是行业标准」\n\n**个体选择被误认为普遍规范**：\n- 顶级酒庄常自主限产至远低于法定上限，这是其商业定位与风土条件共同决定\n- 多数生产者的实际产量接近法定允许值（受经济压力驱动）\n- 极端低产可能损失果香集中度，并非越低越好\n\n**正确理解**：引用产量数据时必须标注具体酒庄与年份，不可推及产区普遍实践。\n\n### 误区3：「传统做法一定比现代技术更自然/更好」\n\n**传统的多样性被忽视**：\n- 传统做法本身包含成功与失败的经验混合；耕作翻土在某些产区导致严重侵蚀\n- 现代精准农业可减少整体投入（农药、水、燃料），未必不如传统\n- 有机/生物动力是**认证体系**，与传统实践部分重叠但不等同\n\n**正确理解**：应逐项评估具体做法的证据基础，而非以「传统 vs 现代」整体判断。\n\n### 误区4：「土壤矿物质通过根系转移到葡萄酒中形成矿物感」\n\n**缺乏机制支持的流行说法**：\n- 植物根系对矿质元素有选择性吸收，多数土壤矿物不以可感知形态进入果实\n- 「矿物感」在感官分析中更多与还原性含硫化合物、酸度与质地相关\n- 该表述在专业文献中缺乏可重复的实验支持\n\n**正确理解**：描述酒款时可用「矿物感」作为感官描述词，但不应将其归因于土壤矿物的直接转移。\n\n## 关联知识\n\n- **02.04 气候系统**：自然维度如何设定品种可行性边界\n- **02.09 可持续葡萄栽培**：有机/生物动力/再生农业的认证体系与实证差异\n- **02.11 气候变化**：变暖如何迫使生产者调整品种与管理策略\n- **12 Variables 第 04 变量（风土）**：人文是风土四维之一，而非独立于风土之外\n\n## 参考资料\n\n1. Commission of the European Union — Common Market Organisation: wine planting rights, PDO/PGI product specifications (regulatory texts, per-vintage updates).\n2. Robinson, J., & Harding, J. (2006). *The Oxford Companion to Wine* (3rd ed.). Oxford University Press. Entries on appellation systems and vinification.\n3. Smart, R., & Robinson, J. (1977). *Sunlight into Wine: A Handbook of Winegrape Canopy Management*. Winetitles.\n4. OIV (International Organisation of Vine and Wine) — International Code of Oenological Practices; resolutions on vineyard productivity declaration.\n5. AWRI (Australian Wine Research Institute) — Viticulture technical bulletins on vine vigour, yield and berry composition.\n6. UC Davis Department of Viticulture and Enology — Extension materials on rootstock selection and vineyard establishment.\n7. Wine Australia — Grape and Wine Standards; region-level viticultural guidelines.",
+  "key_concepts": [
+    {
+      "term_zh": "法定产区规格书（Product Specification）",
+      "term_en": "PDO Product Specification",
+      "definition": "欧盟 PDO 制度的法律文件，规定允许品种、最高产量（hl/ha）、最低自然酒精度与栽培酿造规则；修订需经欧盟程序"
+    },
+    {
+      "term_zh": "不可逆种植决策",
+      "term_en": "Irreversible Planting Decisions",
+      "definition": "砧木、株行距、架式等一旦确定影响葡萄园全生命周期（20-40年），纠错需重新建园"
+    },
+    {
+      "term_zh": "绿色采收／疏果",
+      "term_en": "Green Harvesting / Yield Thinning",
+      "definition": "在成熟前去除部分未熟果穗以降低负载，改善糖分与酚类成熟度；属农艺共识做法"
+    },
+    {
+      "term_zh": "结构性约束差异",
+      "term_en": "Structural Constraint Differences",
+      "definition": "不同规模生产者在决策周期、风险承受与技术投入上的系统性差异，非品质高低判断"
+    },
+    {
+      "term_zh": "三类陈述的区分",
+      "term_en": "Three-Tier Statement Classification",
+      "definition": "可测量事实／有共识的因果推断／无法验证的表述；本模块只呈现前两类并标注条件"
+    }
+  ],
+  "scientific_principles": [
+    "产量与品质的负相关源于资源分配的物理限制：单株根系吸水能力有限，负载过高导致糖分稀释与酚类合成受阻",
+    "PDO 规格书是法律文件而非品质评级；达到法定上限的低管理酒庄仍可产出平庸酒款",
+    "砧木选择属近乎不可逆决策（影响20-40年），需先做土壤线虫种类鉴定与土层厚度评估",
+    "种植决策按可纠错性分三层：不可逆（砧木/架式）、中期可调（品种构成/有机转换3-7年）、年度可调（产量/冠层）",
+    "植物根系对矿质元素有选择性吸收，土壤矿物不以可感知形态大量进入果实；「矿物感」与还原性含硫化合物、酸度及质地相关",
+    "规模与品质无必然关联：小型酒庄可能因技术不足失手，大型企业也可能有卓越单一园产品"
+  ],
+  "diagrams": [],
+  "cases": [],
+  "data_points": [
+    {
+      "metric": "PDO 规格书修订周期",
+      "value": "以年计",
+      "unit": "years",
+      "conditions": "需经成员国主管机关申报与欧盟委员会程序；各产区不同，无统一时限",
+      "source": "EU Common Market Organisation regulatory framework",
+      "date": "2023",
+      "provenance": "cited"
+    },
+    {
+      "metric": "葡萄园生命周期（不可逆决策影响期）",
+      "value": "20-40",
+      "unit": "years",
+      "conditions": "取决于砧木、品种、土壤与病害压力；此期间砧木/架式错误的纠错成本为重新建园",
+      "source": "UC Davis Department of Viticulture and Enology extension materials",
+      "date": "2022",
+      "provenance": "cited"
+    },
+    {
+      "metric": "有机转换过渡期",
+      "value": "3",
+      "unit": "years (typical minimum)",
+      "conditions": "从常规管理转向有机认证所需的转换期；具体时长依认证体系与所在司法辖区而异，非全球统一",
+      "source": "EU Organic Regulation 2018/848 (conversion period provisions)",
+      "date": "2023",
+      "provenance": "institution"
+    },
+    {
+      "metric": "部分凉爽产区 PDO 法定产量上限区间",
+      "value": "约 35-55",
+      "unit": "hl/ha",
+      "conditions": "示例区间，因产区与年份而异；不可推及所有 PDO 或作为品质标准。温暖产区可达 60-80 hl/ha",
+      "source": "OIV resolutions on vineyard productivity declaration (per-region specifications)",
+      "date": "2023",
+      "provenance": "cited"
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception": "法定产区等级越高，酒一定越好",
+      "correction": "PDO/PGI 体系核心是地理来源保护与真实性，不是品质评级；同一 PDO 内部品质差异可能极大"
+    },
+    {
+      "misconception": "名庄的限产数字就是行业标准",
+      "correction": "顶级酒庄自主限产是其商业定位选择；多数生产者实际产量接近法定允许值。引用须标注具体酒庄与年份"
+    },
+    {
+      "misconception": "传统做法一定比现代技术更自然/更好",
+      "correction": "传统做法混合成功与失败经验（如耕作翻土在某些产区导致严重侵蚀）；应逐项评估证据基础"
+    },
+    {
+      "misconception": "土壤矿物质通过根系转移到葡萄酒中形成矿物感",
+      "correction": "根系对矿质元素有选择性吸收，该说法缺乏机制支持；「矿物感」更多与还原性含硫化合物、酸度及质地相关"
+    }
+  ],
+  "related_entities": [
+    {
+      "type": "article",
+      "id": "VT-004",
+      "relation": "climate_sets_the_boundary_for_varietal_choice"
+    },
+    {
+      "type": "article",
+      "id": "VT-009",
+      "relation": "certification_systems_vs_actual_practice"
+    },
+    {
+      "type": "variable",
+      "id": "v04-terroir",
+      "relation": "human_practice_as_one_of_four_terroir_dimensions"
+    }
+  ],
+  "framework_variables": [
+    "v04-terroir"
+  ],
+  "references": [
+    {
+      "source": "Commission of the European Union",
+      "title": "Common Market Organisation: wine planting rights and PDO/PGI product specifications",
+      "url": "https://food.ec.europa.eu/plants/pesticides/eu-pesticides-database_en",
+      "type": "regulatory",
+      "accessed": "2026-12-17"
+    },
+    {
+      "source": "Robinson, J., & Harding, J.",
+      "title": "The Oxford Companion to Wine (3rd ed.)",
+      "type": "book",
+      "date": "2006"
+    },
+    {
+      "source": "Smart, R., & Robinson, J.",
+      "title": "Sunlight into Wine: A Handbook of Winegrape Canopy Management",
+      "type": "book",
+      "date": "1977"
+    },
+    {
+      "source": "OIV (International Organisation of Vine and Wine)",
+      "title": "International Code of Oenological Practices; resolutions on vineyard productivity declaration",
+      "url": "https://www.oiv.int/",
+      "type": "official_document",
+      "accessed": "2026-12-17"
+    },
+    {
+      "source": "AWRI (Australian Wine Research Institute)",
+      "title": "Viticulture technical bulletins on vine vigour, yield and berry composition",
+      "url": "https://www.awri.com.au/",
+      "type": "institution",
+      "accessed": "2026-12-17"
+    },
+    {
+      "source": "UC Davis Department of Viticulture and Enology",
+      "title": "Extension materials on rootstock selection and vineyard establishment",
+      "url": "https://wineserver.ucdavis.edu/",
+      "type": "institution",
+      "accessed": "2026-12-17"
+    },
+    {
+      "source": "Wine Australia",
+      "title": "Grape and Wine Standards; region-level viticultural guidelines",
+      "url": "https://www.wineaustralia.com/",
+      "type": "institution",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "review_status": "basic",
+  "license": "CC BY-SA 4.0",
+  "created_at": "2026-12-17T00:00:00Z",
+  "updated_at": "2026-12-17T00:00:00Z",
+  "author": "uWine Knowledge Team",
+  "reading_time_minutes": 26
+}

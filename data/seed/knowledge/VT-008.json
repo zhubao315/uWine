@@ -1,0 +1,191 @@
+{
+  "id": "VT-008",
+  "category": "viticulture",
+  "subcategory": "vineyard_health_ipm",
+  "chapter": "02.08",
+  "title_zh": "葡萄园健康与病虫害管理：从病害循环到综合防治决策",
+  "title_en": "Vineyard Health and Pest Management: From Disease Cycles to Integrated Decision-Making",
+  "summary": "葡萄园主要病害各有其侵染循环与触发条件，理解这些机制是精准施药与减量的前提。本章梳理霜霉病、白粉病、灰霉病与根瘤蚜的生物学要点，以及 IPM 的决策框架——同时标明抗性监测与减量目标的真实进展。",
+  "body": "## 病害侵染循环的基本结构\n\n### 三个必要条件的叠加模型\n\n多数葡萄 fungal 病害的爆发需要三要素在时空上重合：\n\n```text\n感病组织 + 病原 inoculum + 适宜天气 → 侵染成功\n\n任一条件缺失即不发病:\n├─ 无感病组织（幼嫩部位未展开／抗性品种）→ 循环中断\n├─ 无有效 inoculum（清除病残体／阻断初侵染源）→ 延迟发病\n└─ 天气不适（叶面干燥／温度超出范围）→ 侵染失败\n```\n\n**管理含义**：IPM 的目标不是「杀死病原」，而是**打破任一必要条件**。这解释了为何冠层通风、雨后施药时机与病残体处理都属于有效手段。\n\n## 主要病害的生物学要点\n\n### 霜霉病（Plasmopara viticola）\n\n| 环节 | 关键参数 | 管理意义 |\n|------|---------|---------|\n| **初侵染** | 越冬卵囊在芽鳞内；春季萌发产生游动孢子 | 萌芽期是保护窗口起点 |\n| **侵染条件** | 需叶面湿润（通常数小时以上）+ 特定温度区间 | 天气预报驱动的施药决策依据 |\n| **再侵染** | 生长季多次循环，潜育期随温度缩短 | 温暖年份需增加防治频次 |\n| **症状识别** | 叶正面油渍状黄斑；叶背面白色霉层 | 背面霉层是确诊特征 |\n\n**历史事实（可核查）**：霜霉病与白粉病均于 19 世纪从北美传入欧洲，因欧洲葡萄（Vitis vinifera）无抗性而引发严重危机，最终依靠嫁接美洲砧木解决。这是砧木抗性的经典案例。\n\n### 白粉病（Erysiphe necator / Uncinula necator）\n\n| 环节 | 关键参数 | 管理意义 |\n|------|---------|---------|\n| **侵染特点** | 分生孢子可直接侵染，不需水膜 | 与霜霉病的关键差异——干燥天也可发病 |\n| **适宜条件** | 温暖干燥至中等湿度；强紫外线降低孢子活力 | 正午强光本身有抑制作用 |\n| **症状** | 灰白色粉状霉层；浆果开裂易感染 | 果串紧密品种风险更高 |\n| **抗性风险** | 部分保护性杀菌剂已出现田间抗性种群 | 需轮换作用机理 |\n\n### 灰霉病（Botrytis cinerea）\n\n**双面性的机制解释表**：\n\n| 条件组合 | 结果 | 机制 |\n|---------|------|------|\n| **晨间高湿 + 日间干燥通风** | 贵腐（noble rot），糖分与风味浓缩 | 菌丝穿透果皮后失水，形成选择性通透 |\n| **持续阴雨 + 果粒破裂** | 腐烂爆发，汁液外流稀释并引入杂菌 | 快速扩散超出可控范围 |\n\n**关键区分点**：同一病原在不同微气候下的表现差异，取决于湿度持续时间与通风条件的组合，而非菌株本身的「善恶」。\n\n### 根瘤蚜（Daktulosphaira vitifoliae）\n\n| 类型 | 危害部位 | 诊断线索 |\n|------|---------|---------|\n| **叶片瘿型** | 叶背形成瘤状突起 | 无需土壤检测即可初步判断存在 |\n| **根型（phylloxera）** | 根系形成虫瘤，继发真菌感染 | 植株衰退、叶片黄化；需挖根检查 |\n\n**管理现状（诚实说明）**：欧洲葡萄对根瘤蚜无抗性，商业化方案是嫁接美洲砧木。目前**没有有效的化学防治手段**保护已建园的感病砧木——这是结构性事实，不是技术不足。\n\n## IPM 决策框架\n\n### 监测优先于施药的原则\n\n| 监测项目 | 频率建议 | 决策触发条件 |\n|---------|---------|-------------|\n| **病害预警模型** | 生长季持续（基于气象站数据） | 模型预测侵染窗口开启 |\n| **叶面湿润时长** | 实时或每日 | 超过品种/病害阈值即启动保护 |\n| **田间症状巡查** | 每周至少一次，重点地块加密 | 发现初期病斑即记录坐标与程度 |\n| **抗性监测** | 每季末取样送检 | 检出抗性种群即更换作用机理 |\n\n### 减量路径的现实约束\n\n**必须避免的夸大表述**：\n\n| 常见说法 | 实际情况 |\n|---------|---------|\n| 「有机种植完全不用农药」 | ❌ 错误。有机认证允许使用特定物质（如波尔多液、硫），只是禁止部分合成杀菌剂 |\n| 「生物动力法无需任何防治」 | ❌ 无证据支持。仍是需管理的作物系统 |\n| 「减量目标已达成的产区可推广至所有产区」 | ⚠️ 需谨慎。病害压力、地形与法规差异显著 |\n\n**减量的真实代价表**：\n\n| 减量手段 | 收益 | 风险 |\n|---------|------|------|\n| **精准施药（天气预报驱动）** | 减少无效喷施次数 | 需要气象数据与技术能力 |\n| **冠层通风改造** | 降低叶面湿润时长 | 增加日烧风险；需平衡 |\n| **抗性品种替换** | 长期减少杀菌剂依赖 | 3-7年过渡期减产；市场接受度不确定 |\n| **病残体清除** | 降低 inoculum 基数 | 劳动成本高；某些做法可能加剧土壤侵蚀 |\n\n## 虫害管理要点\n\n### 主要虫类的防治逻辑差异\n\n| 虫类 | 危害方式 | 有效手段 | 局限 |\n|------|---------|---------|------|\n| **叶蝉（Lygus bug）** | 刺吸幼芽与花序造成损伤 | 监测若虫密度；局部处理 | 迁移性强，地块间反复 |\n| **果蝇** | 产卵于成熟浆果，幼虫蛀食 | 诱捕监测 + 及时采收 | 成熟期集中爆发时效果有限 |\n| **蛾类（如卷叶蛾）** | 幼虫啃食果粒造成伤口→继发灰霉 | 信息素干扰／性迷向 | 需与灰霉管理配合 |\n\n**重要关联**：虫害造成的果实伤口是灰霉病的重要入口。因此「防虫」在某些情境下也是「防病」手段，两者不应割裂决策。\n\n## 常见误区与科学纠正\n\n### 误区1：「有机葡萄酒不使用任何农药」\n\n**认证规则的实际情况被误读**：\n- 有机标准允许使用特定物质（铜基杀菌剂、硫等），只是禁止部分合成化合物\n- 铜制剂长期使用可能导致土壤铜累积——这是有机种植的真实环境议题\n- 「有机」是认证体系标签，不等于「零投入」或「自动更高品质」\n\n**正确理解**：有机指管理方式符合特定认证标准；物质使用与环境影响需具体评估。\n\n### 误区2：「病害越少说明管理越好」\n\n**生态视角的缺失**：\n- 完全无病害可能反映的是低多样性或过度干预，不必然代表系统健康\n- 一定程度的病原存在是葡萄园生态的常态；目标是控制在经济阈值内\n- 过度追求零病害会推高投入与风险（抗性发展、非靶标影响）\n\n**正确理解**：管理目标是经济损失可控，而非病原清零。\n\n### 误区3：「根瘤蚜可以用药剂防治」\n\n**结构性事实被忽视**：\n- 欧洲葡萄无抗性；商业化方案是嫁接美洲砧木\n- 目前没有有效化学手段保护已建园的感病根系\n- 19世纪欧洲危机正是靠砧木嫁接解决，这一路径至今未被替代\n\n**正确理解**：根瘤蚜管理依赖预防性嫁接，治疗手段不可行。\n\n### 误区4：「气候变化让所有产区病害压力同等上升」\n\n**区域异质性被忽略**：\n- 温暖潮湿区病害压力确实增加\n- 部分干旱变暖区因湿度降低反而减轻真菌病害压力\n- 但新的害虫可能随温度北扩——这是不同性质的变化\n\n**正确理解**：需逐产区评估；「变暖=病害加剧」是过度简化的推断。\n\n## 关联知识\n\n- **02.03 栽培管理**：冠层调控如何直接影响病害压力\n- **02.09 可持续葡萄栽培**：有机／生物动力认证的物质使用规则与实证差异\n- **02.11 气候变化**：病害地理分布迁移与新型害虫北扩\n- **03.11 酿造卫生**：采收后微生物管理与田间病害的衔接\n- **12 Variables 第 04 变量（风土）**：病害压力是风土评估的实践维度之一\n\n## 参考资料\n\n1. Pearson, R. C., & Goode, J. A. (eds.). *Compendium of Grape Diseases*. American Phytopathological Society.\n2. OIV (International Organisation of Vine and Wine) — plant health guidelines and disease warning system documentation.\n3. AWRI (Australian Wine Research Institute) — fungicide resistance monitoring reports and viticulture technical bulletins.\n4. UC Davis Department of Viticulture and Enology — extension materials on integrated pest management for grapevines.\n5. EU Organic Regulation 2018/848 — Annex on authorised substances in organic viticulture.\n6. Wine Australia — grape and wine standards; vine health and biosecurity guidance.\n7. Smart, R., & Robinson, J. (1977). *Sunlight into Wine* — canopy management implications for disease pressure.",
+  "key_concepts": [
+    {
+      "term_zh": "侵染循环三要素",
+      "term_en": "Disease Triangle",
+      "definition": "感病组织 + 病原 inoculum + 适宜天气需在时空上重合；IPM 目标是打破任一必要条件而非杀死病原"
+    },
+    {
+      "term_zh": "潜育期",
+      "term_en": "Latent Period",
+      "definition": "从侵染到出现症状的时间；随温度升高而缩短，决定温暖年份需增加防治频次"
+    },
+    {
+      "term_zh": "作用机理轮换",
+      "term_en": "Mode-of-Action Rotation",
+      "definition": "交替使用不同作用机理的杀菌剂以延缓田间抗性种群发展；单一机理长期使用是抗性主因"
+    },
+    {
+      "term_zh": "经济阈值",
+      "term_en": "Economic Threshold",
+      "definition": "造成经济损失前的可接受病害水平；管理目标是控制在此范围内，而非病原清零"
+    },
+    {
+      "term_zh": "虫害—病害耦合",
+      "term_en": "Insect-Disease Coupling",
+      "definition": "虫害造成的果实伤口是灰霉病重要入口；防虫在某些情境下同时是防病手段"
+    }
+  ],
+  "scientific_principles": [
+    "多数真菌病害爆发需感病组织、inoculum 与适宜天气三要素时空重合；打破任一条件即可中断循环",
+    "霜霉病侵染需叶面湿润（数小时以上），白粉病分生孢子可直接侵染不需水膜——两者施药时机决策依据不同",
+    "灰霉病的双面性取决于湿度持续时间与通风组合，而非菌株本身的善恶",
+    "根瘤蚜无有效化学防治手段；欧洲葡萄依赖嫁接美洲砧木，这是19世纪危机的解决路径且至今未被替代",
+    "部分保护性杀菌剂已出现田间抗性种群，需轮换作用机理而非增加剂量",
+    "虫害伤口是灰霉病重要入口，防虫与防病不应割裂决策"
+  ],
+  "diagrams": [],
+  "cases": [
+    {
+      "region": "波尔多",
+      "focus": "霜霉病压力与 Bordeaux mixture 的历史及铜累积议题"
+    },
+    {
+      "region": "欧洲（19世纪）",
+      "focus": "根瘤蚜危机与美洲砧木嫁接的解决路径"
+    }
+  ],
+  "data_points": [
+    {
+      "metric": "霜霉病与白粉病传入欧洲的时间",
+      "value": "19世纪",
+      "unit": "century (historical)",
+      "conditions": "从北美传入；因欧洲葡萄无抗性引发生殖危机，最终靠嫁接美洲砧木解决。属可核查历史事实",
+      "source": "Pearson & Goode, Compendium of Grape Diseases (historical background)",
+      "date": "2013",
+      "provenance": "cited"
+    },
+    {
+      "metric": "霜霉病侵染所需叶面湿润时长",
+      "value": "数小时以上",
+      "unit": "hours",
+      "conditions": "具体时长取决于温度与品种；是天气预报驱动施药决策的核心参数。不同文献给出的阈值区间不同",
+      "source": "OIV plant health guidelines; UC Davis IPM extension materials",
+      "date": "2023",
+      "provenance": "cited"
+    },
+    {
+      "metric": "根瘤蚜的化学防治有效性",
+      "value": "无有效手段",
+      "unit": "qualitative (structural limitation)",
+      "conditions": "针对已建园的感病根系；商业化方案为预防性嫁接美洲砧木，非治疗手段",
+      "source": "UC Davis Department of Viticulture and Enology; Pearson & Goode Compendium",
+      "date": "2022",
+      "provenance": "cited"
+    },
+    {
+      "metric": "抗性品种替换的过渡期",
+      "value": "3-7",
+      "unit": "years",
+      "conditions": "新植园从定植到稳定产出的周期；期间无产量但需持续投入。此为一般农艺区间，非法定标准",
+      "source": "UC Davis vineyard establishment extension materials",
+      "date": "2022",
+      "provenance": "cited"
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception": "有机葡萄酒不使用任何农药",
+      "correction": "有机标准允许使用特定物质（铜基杀菌剂、硫等）；铜长期使用可致土壤累积。「有机」是认证标签，不等于零投入或自动更高品质"
+    },
+    {
+      "misconception": "病害越少说明管理越好",
+      "correction": "完全无病害可能反映低多样性或过度干预；目标是控制在经济阈值内，而非病原清零"
+    },
+    {
+      "misconception": "根瘤蚜可以用药剂防治",
+      "correction": "欧洲葡萄无抗性且无有效化学手段；依赖预防性嫁接美洲砧木，治疗路径不可行"
+    },
+    {
+      "misconception": "气候变化让所有产区病害压力同等上升",
+      "correction": "温暖潮湿区压力增加，部分干旱变暖区真菌压力反而减轻；害虫北扩是不同性质的变化"
+    }
+  ],
+  "related_entities": [
+    {
+      "type": "article",
+      "id": "VT-003",
+      "relation": "canopy_management_directly_affects_disease_pressure"
+    },
+    {
+      "type": "article",
+      "id": "VT-009",
+      "relation": "certification_rules_on_substance_use"
+    },
+    {
+      "type": "article",
+      "id": "VT-011",
+      "relation": "disease_geography_shift_under_warming"
+    },
+    {
+      "type": "article",
+      "id": "WM-011",
+      "relation": "post_harvest_microbial_management_continuity"
+    }
+  ],
+  "framework_variables": [
+    "v04-terroir"
+  ],
+  "references": [
+    {
+      "source": "Pearson, R. C., & Goode, J. A. (eds.)",
+      "title": "Compendium of Grape Diseases",
+      "type": "book",
+      "date": "2013"
+    },
+    {
+      "source": "OIV (International Organisation of Vine and Wine)",
+      "title": "Plant health guidelines and disease warning system documentation",
+      "url": "https://www.oiv.int/",
+      "type": "official_document",
+      "accessed": "2026-12-17"
+    },
+    {
+      "source": "AWRI (Australian Wine Research Institute)",
+      "title": "Fungicide resistance monitoring reports and viticulture technical bulletins",
+      "url": "https://www.awri.com.au/",
+      "type": "institution",
+      "accessed": "2026-12-17"
+    },
+    {
+      "source": "UC Davis Department of Viticulture and Enology",
+      "title": "Extension materials on integrated pest management for grapevines",
+      "url": "https://wineserver.ucdavis.edu/",
+      "type": "institution",
+      "accessed": "2026-12-17"
+    },
+    {
+      "source": "European Union",
+      "title": "Organic Regulation 2018/848 — Annex on authorised substances in organic viticulture",
+      "type": "regulatory",
+      "accessed": "2026-12-17"
+    },
+    {
+      "source": "Wine Australia",
+      "title": "Grape and wine standards; vine health and biosecurity guidance",
+      "url": "https://www.wineaustralia.com/",
+      "type": "institution",
+      "accessed": "2026-12-17"
+    },
+    {
+      "source": "Smart, R., & Robinson, J.",
+      "title": "Sunlight into Wine — canopy management implications for disease pressure",
+      "type": "book",
+      "date": "1977"
+    }
+  ],
+  "review_status": "basic",
+  "license": "CC BY-SA 4.0",
+  "created_at": "2026-12-17T00:00:00Z",
+  "updated_at": "2026-12-17T00:00:00Z",
+  "author": "uWine Knowledge Team",
+  "reading_time_minutes": 27
+}
