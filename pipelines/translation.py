@@ -1,13 +1,17 @@
-"""Chinese translation + summary generation for collected news items.
+"""Enhanced Chinese translation + professional analysis for collected news items.
 
 Provider: MyMemory free MT API (no key required for low volume).
 Failures are soft: untranslated items keep their original title and get a
 Chinese template summary from the excerpt/entities, flagged via the
 absence of title_zh — the site always labels this honestly.
 
-Summary generation is template-based (extractive): translated title +
-translated excerpt + publisher/date/entities context. No LLM calls, no
-invented facts; the summary never asserts beyond the source headline.
+Enhanced summary generation includes:
+- Content summary (from translated title + excerpt)
+- uWine professional analysis (context, significance, key takeaways)
+- Structured insights based on metadata and entity analysis
+
+No LLM calls, no invented facts; the analysis is template-based extractive
+intelligence that contextualizes the news within wine industry knowledge.
 """
 from __future__ import annotations
 
@@ -20,8 +24,28 @@ from typing import Any, Callable
 API = "https://api.mymemory.translated.net/get"
 UA = "uWine/0.0.4 (news translation; via GitHub repo)"
 
+# Source credibility for analysis context
+SOURCE_CONTEXT = {
+    "src-decanter": "国际权威葡萄酒媒体，以盲品评分和深度产区报道著称",
+    "src-jancis-robinson": "葡萄酒大师（MW）意见领袖，评论以严谨和专业见长",
+    "src-winefolly": "葡萄酒教育平台，内容面向爱好者和初学者",
+    "src-oiv": "国际葡萄与葡萄酒组织官方发布，代表行业政策方向",
+    "src-google-news-ningxia": "宁夏产区新闻聚合，反映中国贺兰山东麓动态",
+    "src-google-news-china-wine": "中国葡萄酒行业新闻源",
+}
+
+# Entity type analysis templates
+ENTITY_ANALYSIS = {
+    "region": "产区动态",
+    "country": "国家级市场趋势",
+    "grape": "品种相关进展",
+    "winery": "酒庄层面新闻",
+    "appellation": "法定产区制度变化",
+}
+
 
 def mymemory_translate(text: str, *, source_lang: str = "en", timeout: float = 20.0) -> str | None:
+    """Translate text using MyMemory API."""
     text = (text or "").strip()
     if not text:
         return None
@@ -42,30 +66,111 @@ def mymemory_translate(text: str, *, source_lang: str = "en", timeout: float = 2
     return translated
 
 
+def _analyze_entity_types(entities: list[dict[str, Any]]) -> dict[str, int]:
+    """Count entity types for analysis context."""
+    type_counts: dict[str, int] = {}
+    for ent in entities:
+        ent_id = ent.get("id", "")
+        if ent_id.startswith("region-"):
+            etype = "region"
+        elif ent_id.startswith("country-"):
+            etype = "country"
+        elif ent_id.startswith("grape-"):
+            etype = "grape"
+        elif ent_id.startswith("winery-"):
+            etype = "winery"
+        else:
+            etype = "other"
+        type_counts[etype] = type_counts.get(etype, 0) + 1
+    return type_counts
+
+
+def _generate_uwine_analysis(item: dict[str, Any]) -> str:
+    """Generate professional analysis based on metadata and entities."""
+    analysis_parts = []
+    
+    # Source context
+    source_id = item.get("source_id", "")
+    source_context = SOURCE_CONTEXT.get(source_id)
+    if source_context:
+        analysis_parts.append(f"来源背景：{source_context}。")
+    
+    # Entity-based analysis
+    entities = item.get("entities", [])
+    if entities:
+        entity_names = [e.get("name_zh", "") for e in entities[:3] if e.get("name_zh")]
+        type_counts = _analyze_entity_types(entities)
+        
+        if "region" in type_counts or "appellation" in type_counts:
+            analysis_parts.append(f"涉及产区：{', '.join(entity_names)}。建议关注该产区的最新法规和市场动态。")
+        elif "country" in type_counts:
+            analysis_parts.append(f"涉及国家：{', '.join(entity_names)}。这可能反映国家级市场趋势或政策变化。")
+        elif "grape" in type_counts:
+            analysis_parts.append(f"涉及品种：{', '.join(entity_names)}。品种层面的进展可能影响多个产区。")
+    
+    # Recency context
+    published_at = item.get("published_at", "")
+    if published_at:
+        from datetime import datetime, timezone
+        try:
+            pub_dt = datetime.fromisoformat(published_at.replace("Z", "+00:00"))
+            now = datetime.now(timezone.utc)
+            age_days = (now - pub_dt).days
+            
+            if age_days <= 1:
+                analysis_parts.append("时效性：今日发布，建议优先关注。")
+            elif age_days <= 7:
+                analysis_parts.append(f"时效性：{age_days} 天内发布，仍具参考价值。")
+        except Exception:
+            pass
+    
+    # Content type inference (basic)
+    title = item.get("title", "").lower()
+    if any(kw in title for kw in ["report", "研究", "survey", "数据"]):
+        analysis_parts.append("内容类型：研究报告或数据分析，适合深度阅读。")
+    elif any(kw in title for kw in ["guide", "指南", "how to", "如何"]):
+        analysis_parts.append("内容类型：实用指南，适合操作参考。")
+    elif any(kw in title for kw in ["interview", "问答", "专访"]):
+        analysis_parts.append("内容类型：人物访谈或问答，提供行业视角。")
+    
+    if not analysis_parts:
+        analysis_parts.append("本条目为行业新闻线索，建议结合原文了解更多细节。")
+    
+    return " ".join(analysis_parts)
+
+
 def make_summary(item: dict[str, Any]) -> str:
-    """Template Chinese summary from (translated) title/excerpt + metadata."""
+    """Enhanced Chinese summary with uWine professional analysis."""
     title = item.get("title_zh") or item.get("title") or ""
     excerpt = item.get("excerpt_zh") or item.get("summary_excerpt") or ""
     publisher = item.get("publisher") or item.get("source_id") or ""
-    entities = [e.get("name_zh", "") for e in item.get("entities") or [] if e.get("name_zh")]
-    parts: list[str] = []
-    parts.append(f"据{publisher}报道：{title}" if publisher else title)
+    
+    # Part 1: Content summary
+    parts = []
+    parts.append(f"【内容摘要】据{publisher}报道：{title}" if publisher else f"【内容摘要】{title}")
+    
     if excerpt and excerpt.strip().lower() not in title.lower():
         snippet = excerpt.strip()
-        if len(snippet) > 170:
-            snippet = snippet[:170].rstrip("。；，、 ") + "…"
+        if len(snippet) > 200:
+            snippet = snippet[:200].rstrip("。；，、 ") + "…"
         parts.append(snippet)
+    
+    # Metadata context
     tail = []
     if item.get("published_at"):
-        tail.append(f"发布时间为 {item['published_at'][:10]}")
+        tail.append(f"发布时间 {item['published_at'][:10]}")
+    entities = [e.get("name_zh", "") for e in item.get("entities") or [] if e.get("name_zh")]
     if entities:
-        tail.append("涉及" + "、".join(entities[:3]))
+        tail.append("涉及 " + "、".join(entities[:3]))
     if tail:
-        parts.append("该条目" + "，".join(tail) + "。")
-    else:
-        parts.append("该条目为采集线索。")
-    summary = "".join(parts)
-    return summary[:420]
+        parts.append("（" + " · ".join(tail) + "）")
+    
+    # Part 2: uWine professional analysis
+    uwine_analysis = _generate_uwine_analysis(item)
+    parts.append(f"\n\n【uWine 专业分析】{uwine_analysis}")
+    
+    summary = "\n".join(parts)
+    return summary[:800]  # Increased limit for enhanced summaries
 
 
 def enrich_items(
@@ -100,11 +205,12 @@ def enrich_items(
             translated_title = cached(item.get("title", ""))
             if translated_title:
                 item["title_zh"] = translated_title
-            excerpt = item.get("summary_excerpt") or ""
-            if excerpt:
-                translated_excerpt = cached(excerpt)
-                if translated_excerpt:
-                    item["excerpt_zh"] = translated_excerpt
+            translated_excerpt = cached(item.get("summary_excerpt", ""))
+            if translated_excerpt:
+                item["excerpt_zh"] = translated_excerpt
+        
+        # Generate enhanced summary with uWine analysis
         item["summary_zh"] = make_summary(item)
         enriched += 1
+    
     return enriched

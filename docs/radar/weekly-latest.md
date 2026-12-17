@@ -1,9 +1,9 @@
 # Wine Radar 周报汇总（近 7 天滚动）
 
-> Generated: 2026-12-17T06:55:40Z · 条目为采集线索（S1），引用前请打开原文核验。
-> 本周窗口条目: 27
+> Generated: 2026-12-17T07:02:51Z · 条目为采集线索（S1），引用前请打开原文核验。
+> 本周窗口条目: 38
 
-## src-decanter（12 条）
+## src-decanter（23 条）
 
 - [2026-12-17] 2026 年新西兰黑皮诺报告 — Decanter
 - [2026-12-17] 瑞典西海岸的美食家旅行指南 — Decanter
@@ -17,6 +17,17 @@
 - [2026-12-15] Q&A with Sarah Knowles MW: DWWA 2027 Regional Chair for Northern Italy — Decanter
 - [2026-12-14] Joel Stein: Why I'm taking wine inspiration from A Charlie Brown Christmas — Decanter
 - [2026-12-14] Chablis 2025: Score tables — Decanter
+- [2026-12-14] Under 30s Wine Trade Sips: Isobel, 26 — Decanter
+- [2026-12-14] Inside Chablis 2025: The winemakers shaping the region's future — Decanter
+- [2026-12-14] Finding value in the 2025 Chablis vintage: Top tips and top picks — Decanter
+- [2026-12-14] Chablis 2025 Vintage Report: A sun-kissed harvest of surprising balance — Decanter
+- [2026-12-11] Spirits briefing: Bar Humbug guide to festive cocktails — Decanter
+- [2026-12-11] Dream Destination: Seeleiten Lake Spa Hotel in South Tyrol, Italy — Decanter
+- [2026-12-11] Rhône 2025 vintage: Score tables — Decanter
+- [2026-12-10] Decanter photography competition 2026 winners revealed — Decanter
+- [2026-12-10] Ever wanted to visit a wine region in a Ferrari? Here's how — Decanter
+- [2026-12-10] Visiting Napa Valley: The top places to dine, stay, sip and socialise in your 30s — Decanter
+- [2026-12-10] Château Simone: A rare visit to Provence’s most secretive wine estate — Decanter
 
 ## src-google-news-china-wine（1 条）
 

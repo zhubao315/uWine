@@ -2,109 +2,106 @@
   "date": "2026-12-17",
   "recommended": [
     {
-      "item_id": "intel-31486fcf45afa2d2",
-      "title": "Panel tasting results: 'Rewarding' 2018 and 2019 Vintage Champagnes",
-      "title_zh": "品鉴小组品鉴结果：“令人愉悦”的2018和2019年份香槟",
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 62,
-      "url": "https://www.decanter.com/wine/champagne/panel-tasting-results-rewarding-2018-and-2019-vintage-champagnes/"
-    },
-    {
-      "item_id": "intel-4e68814e4a5e5342",
-      "title": "DWWA success story: The impact of Balfour’s DWWA Best in Show",
-      "title_zh": "DWWA成功案例：Balfour荣获DWWA“全场最佳”的影响",
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 60,
-      "url": "https://www.decanter.com/decanter-awards/dwwa-success-story-the-impact-of-balfours-dwwa-best-in-show/"
-    },
-    {
-      "item_id": "intel-0acc4e68a3898821",
-      "title": "New Zealand Pinot Noir Report 2026",
-      "title_zh": "2026 年新西兰黑皮诺报告",
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 59,
-      "url": "https://www.decanter.com/wine/new-zealand/new-zealand-pinot-noir-report-2026/"
-    },
-    {
-      "item_id": "intel-ae97462be86ad69c",
-      "title": "A gourmet's travel guide to the west coast of Sweden",
-      "title_zh": "瑞典西海岸的美食家旅行指南",
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 59,
-      "url": "https://www.decanter.com/wine/wine-travel/a-gourmets-travel-guide-to-the-west-coast-of-sweden/"
-    },
-    {
-      "item_id": "intel-a32f621e88fd1175",
-      "title": "This small Italian region is using a native grape to make thrillingly original sparkling wines",
-      "title_zh": "这个意大利小产区使用本土葡萄酿造出令人惊艳的原创起泡酒",
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 58,
-      "url": "https://www.decanter.com/wine/veneto/this-small-italian-region-is-using-a-native-grape-to-make-thrillingly-original-sparkling-wines/"
-    },
-    {
-      "item_id": "intel-5b00f3ba1efaeb2a",
-      "title": "My other passion: DJing with Jason Lede of Cliff Lede Vineyards",
-      "title_zh": "我的另一大爱好：与 Cliff Lede Vineyards 的 Jason Lede 一起当 DJ",
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 58,
-      "url": "https://www.decanter.com/wine/napa-valley/my-other-passion-djing-with-jason-lede-of-cliff-lede-vineyards/"
-    },
-    {
-      "item_id": "intel-f8898673fcae6626",
-      "title": "Decanter Flavours Spain & Portugal",
-      "title_zh": "《醇鉴》西班牙与葡萄牙风味",
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 58,
-      "url": "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027/"
-    },
-    {
-      "item_id": "intel-92b72c5773fbc3e7",
-      "title": "Greek wine appellations located",
-      "title_zh": "希腊葡萄酒产区分布",
-      "publisher": "Jancis Robinson",
-      "grade": "C",
-      "score": 57,
-      "url": "https://www.jancisrobinson.com/articles/greek-wine-appellations-located"
-    },
-    {
-      "item_id": "intel-5a67763354ab92dc",
-      "title": "Mainlining on mainland Greek wines",
-      "title_zh": "专注于希腊大陆葡萄酒",
-      "publisher": "Jancis Robinson",
-      "grade": "C",
-      "score": 57,
-      "url": "https://www.jancisrobinson.com/articles/mainlining-mainland-greek-wines"
-    },
-    {
-      "item_id": "intel-bc0591474a6d9754",
-      "title": "Q&A with Sarah Knowles MW: DWWA 2027 Regional Chair for Northern Italy",
+      "item_id": "intel-b02c722442ff0b12",
+      "title": "Visiting Napa Valley: The top places to dine, stay, sip and socialise in your 30s",
       "title_zh": null,
       "publisher": "Decanter",
-      "grade": "C",
-      "score": 57,
-      "url": "https://www.decanter.com/decanter-awards/dwwa-judges/q-and-a-with-sarah-knowles-mw-dwwa-2027-regional-chair-for-northern-italy/"
+      "grade": "D",
+      "score": 50,
+      "url": "https://www.decanter.com/wine/napa-valley/visiting-napa-valley-the-top-places-to-dine-stay-sip-and-socialise-in-your-30s/"
+    },
+    {
+      "item_id": "intel-5775708c9ab2fe4d",
+      "title": "Under 30s Wine Trade Sips: Isobel, 26",
+      "title_zh": null,
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 49,
+      "url": "https://www.decanter.com/wine/sparkling-wine/under-30s-wine-trade-sips-isobel-26/"
+    },
+    {
+      "item_id": "intel-ab222882b6fc747e",
+      "title": "Inside Chablis 2025: The winemakers shaping the region's future",
+      "title_zh": null,
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 48,
+      "url": "https://www.decanter.com/wine/chablis/inside-chablis-2025-the-winemakers-shaping-the-regions-future/"
+    },
+    {
+      "item_id": "intel-aaef4fa90995b38c",
+      "title": "Finding value in the 2025 Chablis vintage: Top tips and top picks",
+      "title_zh": null,
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 48,
+      "url": "https://www.decanter.com/wine/chablis/finding-value-in-the-2025-chablis-vintage-top-tips-and-top-picks/"
+    },
+    {
+      "item_id": "intel-8aaebeaf3324c434",
+      "title": "Chablis 2025 Vintage Report: A sun-kissed harvest of surprising balance",
+      "title_zh": null,
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 48,
+      "url": "https://www.decanter.com/wine/chablis/chablis-2025-a-sun-kissed-vintage-of-surprising-balance/"
+    },
+    {
+      "item_id": "intel-fd9d2566f7a0e453",
+      "title": "Château Simone: A rare visit to Provence’s most secretive wine estate",
+      "title_zh": null,
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 48,
+      "url": "https://www.decanter.com/wine/provence/chateau-simone-a-rare-visit-to-provences-most-secretive-wine-estate/"
+    },
+    {
+      "item_id": "intel-5188bda5087f3cb8",
+      "title": "Dream Destination: Seeleiten Lake Spa Hotel in South Tyrol, Italy",
+      "title_zh": null,
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 47,
+      "url": "https://www.decanter.com/wine/wine-travel/dream-destination-seeleiten-lake-spa-hotel-in-south-tyrol-italy/"
+    },
+    {
+      "item_id": "intel-5a1a226aad8e5b54",
+      "title": "Marina Person – standing up for natural wine and Brazilian wine",
+      "title_zh": null,
+      "publisher": "Jancis Robinson",
+      "grade": "D",
+      "score": 47,
+      "url": "https://www.jancisrobinson.com/articles/marina-person-standing-natural-wine-and-brazilian-wine"
+    },
+    {
+      "item_id": "intel-0e3c0a405ff8d037",
+      "title": "Vega Sicilia 2027 releases – and finally, Deiva",
+      "title_zh": null,
+      "publisher": "Jancis Robinson",
+      "grade": "D",
+      "score": 46,
+      "url": "https://www.jancisrobinson.com/articles/vega-sicilia-2027-releases-and-finally-deiva"
+    },
+    {
+      "item_id": "intel-a647d50c8c8cde8d",
+      "title": "2026 harvest report – California, Oregon and Washington",
+      "title_zh": null,
+      "publisher": "Jancis Robinson",
+      "grade": "D",
+      "score": 46,
+      "url": "https://www.jancisrobinson.com/articles/2026-harvest-report-california-oregon-and-washington"
     }
   ],
   "stats": {
-    "total_items": 51,
+    "total_items": 36,
     "grade_distribution": {
-      "C": 10,
-      "D": 41
+      "D": 36
     },
-    "unique_entities": 20,
+    "unique_entities": 13,
     "top_sources": [
-      "International Organisation of Vine and Wine (OIV)",
-      "凤凰网",
-      "中国日报网",
+      "Jancis Robinson",
       "Wine Folly",
-      "Vinetur"
+      "Decanter"
     ]
   }
 }

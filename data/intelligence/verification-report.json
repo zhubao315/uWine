@@ -1,24 +1,13 @@
 {
   "date": "2026-12-17",
   "stats": {
-    "total_verified": 51,
+    "total_verified": 36,
     "status_distribution": {
-      "verified": 36,
-      "needs_review": 14,
-      "flagged": 1
+      "verified": 34,
+      "needs_review": 2
     },
-    "average_confidence": 80.5,
-    "flagged_count": 1
+    "average_confidence": 83.1,
+    "flagged_count": 0
   },
-  "flagged_items": [
-    {
-      "item_id": "intel-682dcd4a24897ca5",
-      "title": "XXVII Concurso Nacional del Pisco 2026",
-      "confidence": 55,
-      "flags": [
-        "suspicious_pattern:(?!^)[A-Z]{5,}",
-        "possibly_truncated"
-      ]
-    }
-  ]
+  "flagged_items": []
 }
