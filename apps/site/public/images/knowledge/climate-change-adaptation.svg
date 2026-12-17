@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="580" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .stage { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1.5; rx: 6; }
+      .observed { fill: #dbeafe; stroke: #3b82f6; stroke-width: 1; }
+      .consensus { fill: #d1fae5; stroke: #10b981; stroke-width: 1; }
+      .contested { fill: #fef3c7; stroke: #f59e0b; stroke-width: 1; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">气候变化：观测事实、共识适应与仍存争议</text>
+
+  <!-- Three-Category Framework -->
+  <g transform="translate(30, 60)">
+    <rect width="860" height="140" class="stage"/>
+    <text x="430" y="25" text-anchor="middle" class="label">内容分类框架（本章的诚实边界）</text>
+    
+    <!-- Three columns -->
+    <g transform="translate(20, 40)">
+      <!-- Observed facts -->
+      <rect x="0" y="0" width="260" height="85" class="observed" rx="4"/>
+      <text x="130" y="20" text-anchor="middle" class="detail" font-weight="600">可核查的观测趋势</text>
+      <text x="10" y="38" class="caption">• 全球产区平均温度上升（多源数据一致）</text>
+      <text x="10" y="53" class="caption">• 物候期提前（萌芽、采收日期变化）</text>
+      <text x="10" y="68" class="caption">• 极端天气事件频率增加（霜冻、热浪、冰雹）</text>
+      
+      <!-- Consensus adaptation -->
+      <rect x="280" y="0" width="260" height="85" class="consensus" rx="4"/>
+      <text x="410" y="20" text-anchor="middle" class="detail" font-weight="600">有共识的适应农艺</text>
+      <text x="290" y="38" class="caption">• 冠层管理调整（遮阴、叶幕位置）</text>
+      <text x="290" y="53" class="caption">• 水分调度优化（灌溉策略、覆盖作物）</text>
+      <text x="290" y="68" class="caption">• 采收时机提前（保留酸度、平衡成熟度）</text>
+      
+      <!-- Contested strategies -->
+      <rect x="560" y="0" width="280" height="85" class="contested" rx="4"/>
+      <text x="700" y="20" text-anchor="middle" class="detail" font-weight="600">仍存争议的策略选择</text>
+      <text x="570" y="38" class="caption">• 品种迁移：向高海拔/高纬度移动是否总是可行？</text>
+      <text x="570" y="53" class="caption">• 灌溉扩张 vs 耐旱砧木：资源分配之争</text>
+      <text x="570" y="68" class="caption">• 防霜风扇：仅在存在逆温层时有效，能耗成本高</text>
+    </g>
+    
+    <text x="430" y="130" text-anchor="middle" class="detail">
+      本章原则：观测数据与共识措施明确陈述；争议部分保留多方观点，不将推测写成结论
+    </text>
+  </g>
+
+  <!-- Observed Trends Detail -->
+  <g transform="translate(30, 220)">
+    <rect width="420" height="180" class="stage"/>
+    <text x="210" y="25" text-anchor="middle" class="label">观测趋势的证据基础</text>
+    
+    <!-- Temperature trend -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail">温度上升（多产区一致）</text>
+      
+      <!-- Simple trend line -->
+      <line x1="0" y1="45" x2="180" y2="45" stroke="#e5e7eb" stroke-width="1"/>
+      <path d="M 10 42 Q 50 38 90 32 Q 130 26 170 18" stroke="#ef4444" stroke-width="2" fill="none"/>
+      <circle cx="170" cy="18" r="3" fill="#ef4444"/>
+      
+      <text x="190" y="22" class="caption">+1-2°C（多数产区）</text>
+      <text x="0" y="65" class="detail">数据来源：NASA POWER、区域气象局、酒庄自建站点</text>
+    </g>
+    
+    <!-- Phenological shift -->
+    <g transform="translate(220, 40)">
+      <text x="0" y="15" class="detail">物候期提前</text>
+      
+      <!-- Timeline comparison -->
+      <text x="0" y="35" class="caption">历史基准（1960-1990）</text>
+      <rect x="0" y="40" width="120" height="8" fill="#9ca3af" opacity="0.5" rx="4"/>
+      
+      <text x="0" y="60" class="caption">当前（2000-2020）</text>
+      <rect x="0" y="65" width="120" height="8" fill="#3b82f6" opacity="0.6" rx="4"/>
+      <rect x="-20" y="65" width="20" height="8" fill="#ef4444" opacity="0.7" rx="4"/>
+      
+      <text x="130" y="73" class="caption">萌芽提前 10-20 天</text>
+    </g>
+    
+    <!-- Extreme events -->
+    <g transform="translate(20, 125)">
+      <text x="0" y="15" class="detail">极端事件频率</text>
+      <text x="0" y="33" class="caption">• 春霜：传统低风险区出现晚霜危害（勃艮第、香槟）</text>
+      <text x="0" y="48" class="caption">• 热浪：日温 &gt;35°C 天数增加 → 香气合成受阻</text>
+    </g>
+  </g>
+
+  <!-- Adaptation Strategies -->
+  <g transform="translate(480, 220)">
+    <rect width="410" height="180" class="stage"/>
+    <text x="205" y="25" text-anchor="middle" class="label">共识适应措施（当年可试、次年可调）</text>
+    
+    <!-- Strategy list -->
+    <g transform="translate(20, 40)">
+      <rect x="0" y="0" width="370" height="35" fill="#d1fae5" stroke="#10b981" rx="3"/>
+      <text x="10" y="15" class="detail">冠层管理</text>
+      <text x="10" y="28" class="caption">调整叶幕密度与位置 → 减少果实灼伤、平衡成熟</text>
+      
+      <rect x="0" y="45" width="370" height="35" fill="#d1fae5" stroke="#10b981" rx="3"/>
+      <text x="10" y="60" class="detail">水分调度</text>
+      <text x="10" y="73" class="caption">亏缺灌溉时机与程度 → 控制长势、提升集中度</text>
+      
+      <rect x="0" y="90" width="370" height="35" fill="#d1fae5" stroke="#10b981" rx="3"/>
+      <text x="10" y="105" class="detail">采收时机</text>
+      <text x="10" y="118" class="caption">提前采收保留天然酸度 → 避免过度成熟导致酒精度失控</text>
+    </g>
+    
+    <text x="205" y="155" text-anchor="middle" class="detail">共同特点：失败成本限于一个生长季，次年可调整</text>
+    <text x="205" y="170" text-anchor="middle" class="caption">可逆性高 → 优先尝试，保留调整空间</text>
+  </g>
+
+  <!-- Contested Areas -->
+  <g transform="translate(30, 420)">
+    <rect width="860" height="120" fill="#f9fafb" stroke="#e5e7eb" rx="6"/>
+    <text x="20" y="25" class="label">仍存争议的领域（本章保留多方观点）</text>
+    
+    <!-- Controversy 1 -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail" fill="#f59e0b">品种迁移可行性</text>
+      <text x="0" y="33" class="caption">支持方：某些产区已成功向高海拔移动（如阿根廷门多萨）</text>
+      <text x="0" y="48" class="caption">反对方：高海拔不一定补偿温度缺失；土壤与光照条件可能不匹配</text>
+    </g>
+    
+    <!-- Controversy 2 -->
+    <g transform="translate(450, 40)">
+      <text x="0" y="15" class="detail" fill="#f59e0b">水资源分配策略</text>
+      <text x="0" y="33" class="caption">扩张灌溉：短期维持产量，但加剧水资源竞争</text>
+      <text x="0" y="48" class="caption">耐旱砧木：长期可持续，但产量损失与品质权衡待解</text>
+    </g>
+    
+    <!-- Bottom note -->
+    <text x="430" y="95" text-anchor="middle" class="detail">
+      争议未解时投入重资产（品种迁移、灌溉基础设施）承担的是判断错误的风险 — 决策周期以年计，调整成本高
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="565" text-anchor="middle" class="caption">
+    气候变化的适应不是单一技术方案 — 需要区分可核查事实、有共识措施与仍存争议的选择
+  </text>
+</svg>

@@ -42,7 +42,15 @@
     "海拔与品质无单调关系：高海拔伴随强UV、大温差、薄土壤与机械作业困难等多重因素",
     "任何产区气候转型断言都应附带情景假设与不确定性范围；单一路径预测不被学术接受"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "VT-011-D1",
+      "title_zh": "气候变化适应策略分类",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/climate-change-adaptation.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "地表平均温度上升趋势归因",
