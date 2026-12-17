@@ -347,6 +347,33 @@ class TestKnowledgeIntegrity(unittest.TestCase):
                 # A number without conditions or scope is not interpretable.
                 self.assertTrue(dp.get("conditions") or dp.get("scope"), f"{a['id']} {dp.get('metric')}")
 
+    def test_no_english_spliced_into_chinese_prose(self):
+        """`多数葡萄 fungal 病害` and `resistant varieties` shipped in the corpus.
+
+        Latin binomials, unit symbols and cited titles are legitimate; a bare
+        English word sitting inside a Chinese clause is not. Code fences and the
+        reference list are excluded — those are supposed to be in the source's
+        original language.
+        """
+        import re
+
+        pat = re.compile(r"[\u4e00-\u9fff] +[a-z]{4,}|[a-z]{4,} +[\u4e00-\u9fff]")
+        # Variety and place names that legitimately straddle the two scripts.
+        allow = {
+            "auvignon", "iesling", "lanc", "uscat", "uyot", "blanc", "noir",
+            "chardonnay", "sauvignon", "muscat", "guyot", "terroir",
+            # "12 Variables" — the regex catches the tail of the word.
+            "ariables",
+        }
+        for a in self.articles():
+            body = re.sub(r"```.*?```", "", a.get("body") or "", flags=re.S)
+            body = re.sub(r"## 参考资料.*$", "", body, flags=re.S)
+            for m in pat.finditer(body):
+                found = {w for w in re.findall(r"[a-z]{4,}", m.group(0)) if w not in allow}
+                self.assertEqual(
+                    found, set(), f"{a['id']}: {m.group(0)!r}"
+                )
+
     def test_completed_diagrams_exist_on_disk(self):
         for a in self.articles():
             for g in a.get("diagrams") or []:
