@@ -96,8 +96,8 @@ const caseStudies = [
           温度、日照、降雨和昼夜温差决定葡萄的成熟速度、糖分积累和酸度保持。
           大尺度气候带决定适宜品种，微气候影响地块表达。
         </p>
-        <a href={href('knowledge/viticulture/climate/')} class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">
-          深入学习 →
+        <a href="#" aria-disabled="true" class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">
+          深入学习（即将上线）→
         </a>
       </article>
 
@@ -110,8 +110,8 @@ const caseStudies = [
           土壤质地、排水性、深度和养分影响根系分布和水分吸收。
           母质类型（石灰岩、花岗岩、片岩等）间接影响葡萄藤的生理状态。
         </p>
-        <a href={href('knowledge/viticulture/soil/')} class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">
-          深入学习 →
+        <a href="#" aria-disabled="true" class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">
+          深入学习（即将上线）→
         </a>
       </article>
 
@@ -124,8 +124,8 @@ const caseStudies = [
           海拔、坡度、坡向影响日照接收、空气流通和冷空气汇聚。
           山谷、山坡和平原形成不同的微气候条件。
         </p>
-        <a href={href('knowledge/viticulture/topography/')} class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">
-          深入学习 →
+        <a href="#" aria-disabled="true" class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">
+          深入学习（即将上线）→
         </a>
       </article>
 
@@ -138,8 +138,8 @@ const caseStudies = [
           种植传统、品种选择、架式修剪、采收策略和法定产区法规共同塑造葡萄园的管理方式。
           生产者的决策直接影响葡萄质量与风格表达。
         </p>
-        <a href={href('knowledge/viticulture/human-factors/')} class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">
-          深入学习 →
+        <a href="#" aria-disabled="true" class="mt-4 inline-block text-sm text-vine-dark underline hover:text-ink">
+          深入学习（即将上线）→
         </a>
       </article>
     </div>
@@ -152,8 +152,9 @@ const caseStudies = [
 
     <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {chapters.map((ch) => (
-        <a 
-          href={href(`knowledge/viticulture/${ch.no}/`)} 
+        <a
+          href="#"
+          aria-disabled="true"
           class="group rounded-lg border border-sun/70 bg-white/70 p-5 transition hover:border-vine-dark hover:shadow-md"
         >
           <div class="flex items-start justify-between">

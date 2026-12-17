@@ -17,10 +17,10 @@
    "related_ids": [],
    "attributes": {
     "centroid": [
-     -1.48,
-     38.48
+     -1.325,
+     38.47917
     ],
-    "centroid_source": "manual-approx (Jumilla town; DOP extent unverified)",
+    "centroid_source": "wikidata:place-article",
     "size_class": "M",
     "terroir": {
      "climate": "地中海大陆性气候，夏季干热（据产区酒庄字幕共性描述，待 DOP 官方资料复核）",
@@ -45,73 +45,75 @@
      "approx_radius_km": 22.0,
      "polygon": [
       [
-       -1.227,
-       38.48
+       -1.072,
+       38.4792
       ],
       [
-       -1.2609,
-       38.579
+       -1.1059,
+       38.5782
       ],
       [
-       -1.3535,
-       38.6515
+       -1.1985,
+       38.6506
       ],
       [
-       -1.48,
-       38.678
+       -1.325,
+       38.6772
       ],
       [
-       -1.6065,
-       38.6515
+       -1.4515,
+       38.6506
       ],
       [
-       -1.6991,
-       38.579
+       -1.5441,
+       38.5782
       ],
       [
-       -1.733,
-       38.48
+       -1.578,
+       38.4792
       ],
       [
-       -1.6991,
-       38.381
+       -1.5441,
+       38.3802
       ],
       [
-       -1.6065,
-       38.3085
+       -1.4515,
+       38.3077
       ],
       [
-       -1.48,
-       38.282
+       -1.325,
+       38.2812
       ],
       [
-       -1.3535,
-       38.3085
+       -1.1985,
+       38.3077
       ],
       [
-       -1.2609,
-       38.381
+       -1.1059,
+       38.3802
       ],
       [
-       -1.227,
-       38.48
+       -1.072,
+       38.4792
       ]
      ]
     },
     "verification": {
      "coordinates": {
-      "status": "unverified",
-      "source": "manual-approx (Jumilla town)",
-      "evidence": null
+      "status": "verified",
+      "source": "src-wikidata",
+      "evidence": "Wikidata Q24012547 (Jumilla town) via API 2026-12-17; DOP extent unverified"
      },
      "profile": {
       "status": "pending",
       "note": "BetterWine 胡米亚 DOP 品鉴会资料（20家酒庄字幕转录+视频）整理建档，2026-12-16；待 DOP 官方资料复核。"
      }
-    }
+    },
+    "qid": "Q24012547"
    },
    "verification_status": "pending",
    "source_ids": [
+    "src-wikidata",
     "src-user-docs"
    ],
    "license_status": "restricted",

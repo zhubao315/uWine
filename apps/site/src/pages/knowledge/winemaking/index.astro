@@ -2,7 +2,7 @@
 import Layout from '../../../layouts/Layout.astro';
 import { SITE_BASE } from '../../../utils/constants';
 
-const BASE_URL = Astro.site?.pathname || SITE_BASE;
+const BASE_URL = SITE_BASE;
 
 // 12章导航结构（基于现有winemaking.json扩展）
 const chapters = [
@@ -151,7 +151,7 @@ const techniques = [
           <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">← 02 Viticulture & Terroir</h3>
           <p class="text-sm text-gray-600">从葡萄园到酿酒车间的前置知识：气候、土壤、品种与成熟度管理</p>
         </a>
-        <a href={`${BASE_URL}/knowledge/12-variables`} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
+        <a href={`${BASE_URL}/framework/`} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
           <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">→ 12 Variables Framework</h3>
           <p class="text-sm text-gray-600">理解酿造决策如何影响最终风格的12个关键变量</p>
         </a>
