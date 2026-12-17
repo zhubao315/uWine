@@ -1,0 +1,189 @@
+{
+  "analysis_date": "2026-12-17",
+  "period_days": 7,
+  "total_items_analyzed": 129,
+  "entity_trends": {
+    "top_entities": [
+      {
+        "entity": "法国",
+        "count": 7
+      },
+      {
+        "entity": "香槟",
+        "count": 6
+      },
+      {
+        "entity": "新西兰",
+        "count": 5
+      },
+      {
+        "entity": "波尔多",
+        "count": 4
+      },
+      {
+        "entity": "意大利",
+        "count": 4
+      },
+      {
+        "entity": "贺兰山东麓（宁夏）",
+        "count": 3
+      },
+      {
+        "entity": "勃艮第",
+        "count": 3
+      },
+      {
+        "entity": "阿根廷",
+        "count": 3
+      },
+      {
+        "entity": "纳帕谷",
+        "count": 3
+      },
+      {
+        "entity": "南非",
+        "count": 3
+      },
+      {
+        "entity": "奥地利",
+        "count": 3
+      },
+      {
+        "entity": "中国",
+        "count": 2
+      },
+      {
+        "entity": "博若莱",
+        "count": 2
+      },
+      {
+        "entity": "西班牙",
+        "count": 2
+      },
+      {
+        "entity": "巴西",
+        "count": 2
+      }
+    ],
+    "emerging_topics": [
+      {
+        "entity": "贺兰山东麓（宁夏）",
+        "recent_count": 3,
+        "older_count": 0,
+        "trend": "emerging"
+      }
+    ],
+    "total_unique_entities": 27
+  },
+  "source_diversity": {
+    "source_distribution": [
+      {
+        "source_id": "src-winefolly",
+        "count": 72,
+        "percentage": 55.8
+      },
+      {
+        "source_id": "src-decanter",
+        "count": 38,
+        "percentage": 29.5
+      },
+      {
+        "source_id": "src-jancis-robinson",
+        "count": 15,
+        "percentage": 11.6
+      },
+      {
+        "source_id": "src-google-news-ningxia",
+        "count": 4,
+        "percentage": 3.1
+      }
+    ],
+    "publisher_distribution": [
+      {
+        "publisher": "Wine Folly",
+        "count": 72
+      },
+      {
+        "publisher": "Decanter",
+        "count": 38
+      },
+      {
+        "publisher": "Jancis Robinson",
+        "count": 15
+      },
+      {
+        "publisher": "Sohu",
+        "count": 2
+      },
+      {
+        "publisher": "凤凰网",
+        "count": 1
+      },
+      {
+        "publisher": "华人头条",
+        "count": 1
+      }
+    ],
+    "diversity_score": 0.75,
+    "unique_sources": 4,
+    "unique_publishers": 6
+  },
+  "quality_patterns": {
+    "grade_distribution": {},
+    "average_confidence": 0,
+    "average_entities_per_item": 0.5,
+    "items_with_entities": 54,
+    "items_without_entities": 75
+  },
+  "coverage_gaps": {
+    "missing_major_regions": [
+      "罗讷河谷",
+      "卢瓦尔河谷",
+      "托斯卡纳",
+      "皮埃蒙特",
+      "威尼托",
+      "索诺玛",
+      "巴罗萨谷",
+      "玛格丽特河",
+      "中央山谷",
+      "门多萨",
+      "贺兰山东麓"
+    ],
+    "undercovered_regions": [
+      "里奥哈"
+    ],
+    "region_coverage": {
+      "香槟": 6,
+      "波尔多": 4,
+      "贺兰山东麓（宁夏）": 3,
+      "勃艮第": 3,
+      "纳帕谷": 3,
+      "博若莱": 2,
+      "加利福尼亚": 1,
+      "普罗旺斯": 1,
+      "托卡伊": 1,
+      "杜罗河岸": 1,
+      "索甸（苏玳）": 1,
+      "里奥哈": 1
+    },
+    "country_coverage": {
+      "法国": 7,
+      "新西兰": 5,
+      "意大利": 4,
+      "阿根廷": 3,
+      "南非": 3,
+      "奥地利": 3,
+      "中国": 2,
+      "西班牙": 2,
+      "巴西": 2,
+      "澳大利亚": 1,
+      "希腊": 1,
+      "日本": 1,
+      "智利": 1
+    }
+  },
+  "recommendations": [
+    "Consider adding sources covering: 罗讷河谷, 卢瓦尔河谷, 托斯卡纳, 皮埃蒙特, 威尼托",
+    "Emerging topics to monitor: 贺兰山东麓（宁夏）"
+  ]
+}

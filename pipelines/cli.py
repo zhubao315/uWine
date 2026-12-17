@@ -219,6 +219,7 @@ def cmd_collect(args) -> int:
     from pipelines.intelligence import collect
     from pipelines.intelligence_grading import grade_all_items, generate_daily_digest
     from pipelines.intelligence_verification import verify_all_items, generate_verification_report
+    from pipelines.intelligence_trends import load_recent_items, generate_trend_report
 
     reg = _load_registry()
     result = collect(reg["by_id"], dry_run=args.dry_run, today=args.date)
@@ -228,6 +229,7 @@ def cmd_collect(args) -> int:
     verified_count = 0
     digest_path = None
     verification_report_path = None
+    trend_report_path = None
     
     if not args.dry_run and result.get("items"):
         # Verify first
@@ -260,6 +262,15 @@ def cmd_collect(args) -> int:
             json.dumps(verification_report, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8"
         )
+        
+        # Generate trend report (last 7 days)
+        recent_items = load_recent_items(days=7)
+        trend_report = generate_trend_report(recent_items, days=7)
+        trend_report_path = ROOT / "data" / "intelligence" / "trend-report.json"
+        trend_report_path.write_text(
+            json.dumps(trend_report, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8"
+        )
 
     print(json.dumps(
         {
@@ -284,6 +295,7 @@ def cmd_collect(args) -> int:
         print(f"📊 Graded {graded_count} items → {graded_path.relative_to(ROOT)}")
         print(f"📰 Daily digest → {digest_path.relative_to(ROOT)}")
         print(f"🔍 Verification report → {verification_report_path.relative_to(ROOT)}")
+        print(f"📈 Trend report → {trend_report_path.relative_to(ROOT)}")
     return 0
 
 

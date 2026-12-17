@@ -1,6 +1,6 @@
 # Wine Radar 每日情报 — 2026-12-17
 
-> Generated: 2026-12-17T06:22:10Z · 状态：采集线索（待核验）· 本报告不构成购买、采购或投资建议。
+> Generated: 2026-12-17T06:23:15Z · 状态：采集线索（待核验）· 本报告不构成购买、采购或投资建议。
 
 ## 来源状态
 
@@ -13,101 +13,101 @@
 
 ## 新条目（12）
 
-### [src-winefolly] The Wine Adventure Guide: 8 Unforgettable Wine Trips
+### [src-winefolly] 6 Italian White Wines That Are Hugely Underrated
 
-- 发布时间: 2020-12-03T11:02:53Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/tips/8-regions-for-an-outdoor-wine-trip/)
-- 摘要（源提供）: Prefer your wine trips out in the great wide open? Pairing a wine with the outdoors can enliven more than just our taste buds!
+- 发布时间: 2021-07-20T00:39:00Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/tips/6-italian-white-wines-that-are-underrated/)
+- 摘要（源提供）: There’s an amazing abundance of extraordinary Italian white wines out there that can rock your world as well as quench your thirst. Sadly, most are shamefully undervalued or completely overlooked.
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-f72ee04a1452a656`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-a9c14e261b8295f1`
 
-### [src-winefolly] AOC Wine: Decoding French Wine Classifications
+### [src-winefolly] 8 Wine Podcasts Worth Listening To
 
-- 发布时间: 2020-12-03T11:02:37Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/deep-dive/what-is-aoc-wine/)
-- 摘要（源提供）: When it comes to AOC wine and French classifications, it can feel really complicated really fast. But if you know some basics, you’ll find that understanding comes pretty easily.
+- 发布时间: 2020-08-26T05:27:35Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/lifestyle/7-wine-podcasts-worth-listening-to/)
+- 摘要（源提供）: Wine podcasts are a great way to sneak in some knowledge during our day to day activities. Here are 7 of our absolute favorites!
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-f4e333421cf4146f`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-0af75a11d36e5ce1`
 
-### [src-winefolly] 3 Tips On How to Read a Wine Label
+### [src-winefolly] The Best Advice I Ever Got Choosing Wine at the Store
 
-- 发布时间: 2020-11-16T23:51:13Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/episode/3-tips-on-how-to-read-a-wine-label/)
-- 摘要（源提供）: Beyond winery, region, and vintage, what else should you look for on a wine label? These tips are a clue to what’s inside the bottle.
+- 发布时间: 2020-08-19T03:16:07Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/episode/the-best-advice-i-ever-got-choosing-wine-at-the-store/)
+- 摘要（源提供）: Choosing wine is easy, even for a novice if you follow this simple tactic. All it takes is a little planning!
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-9efad2b23ea817ed`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-81dfa92003b7cc8c`
 
-### [src-winefolly] Wine and Hummus: 9 Delicious Wine and Middle Eastern Pairings
+### [src-winefolly] Practice Your Red Wine Vocabulary
 
-- 发布时间: 2020-10-15T03:18:07Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/wine-pairing/wine-and-hummus-9-delicious-wine-and-middle-eastern-pairings/)
-- 摘要（源提供）: Will wine go with couscous, baklava, or hummus? This guide will help you navigate some classic Middle Eastern food and wine that complements them.
+- 发布时间: 2020-08-19T02:56:49Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/episode/practice-your-red-wine-vocabulary/)
+- 摘要（源提供）: Red wine vocabulary starts with an understanding of basic wine traits. This wine palate training exercise is easy to try at home with a bottle of red wine.
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-5037f90c4834926b`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-25cca90c1f95ed67`
 
-### [src-winefolly] Light Strike: Why Wine and Sunlight Don’t Mix
+### [src-winefolly] Only One Rule To Holding a Glass of Wine
 
-- 发布时间: 2020-10-15T00:20:03Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/deep-dive/light-strike-why-wine-and-sunlight-dont-mix/)
-- 摘要（源提供）: Unless you want its fruity and floral aromas to become those of cooked cabbage, wet cardboard and wet dog, make sure your wine and sunlight stay far away from each other. Keep reading for more on this and what else you can do to protect your wine.
+- 发布时间: 2020-08-19T02:45:48Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/episode/only-one-rule-to-holding-a-glass-of-wine/)
+- 摘要（源提供）: There’s really only one rule when it comes to holding a glass of wine: Don’t hold it by the big round part. Here are 3 tips on holding a wine glass like a pro.
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-5f753ac38496ac0a`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-7ff3e5591c421145`
 
-### [src-winefolly] Love Chardonnay? Try Sauvignon Blanc-Sémillon (Video)
+### [src-winefolly] 10 Wine and Grill Food Pairings Made For The Porch
 
-- 发布时间: 2020-10-06T11:29:17Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/episode/love-chardonnay-try-sauvignon-blanc-semillon/)
-- 摘要（源提供）: For those who love a rich Chardonnay, Sauvignon Blanc-Sémillon blends are a rare white wine treat worth investigating.
+- 发布时间: 2020-07-29T03:17:19Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/wine-pairing/10-wine-and-grill-food-pairings-made-for-the-porch/)
+- 摘要（源提供）: Beer might be the traditional drink for a hot day over the coals, but we believe that wine and grill food can make amazing pairings! Here are 10 of our favorites.
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-78b4da63413e2043`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-8a27f76199f3a856`
 
-### [src-winefolly] Getting Started With The Wines of France (Video)
+### [src-winefolly] 5 Wine Flaws That Can Actually Be Very Good
 
-- 发布时间: 2020-09-12T00:11:03Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/episode/getting-started-with-the-wines-of-france-video/)
-- 摘要（源提供）: Get confident with the wines of France in this introductory seminar. You’ll learn about the 11 major regions and the best wines to explore.
-- 关联实体: 法国
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-64c5a50f2cffbcb8`
-
-### [src-winefolly] What Makes a Good Wine Cellar? Some Organizational Tips
-
-- 发布时间: 2020-09-09T19:53:25Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/deep-dive/what-makes-a-good-wine-cellar/)
-- 摘要（源提供）: Ready to organize your wine collection, but not sure where to begin? Here are tips on wine storage and how to organize your wine cellar or cooler.
+- 发布时间: 2020-07-28T02:40:01Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/deep-dive/5-wine-flaws-that-can-actually-be-very-good/)
+- 摘要（源提供）: Not all wine faults are created equal: some are used intentionally to enhance a wine’s unique character! Learn what makes some “flawed” wines so appealing.
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-65b8084fdb74bf89`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-e0179b45da7fd8c1`
 
-### [src-winefolly] 6 Easy Wine Dinners From Basic Kitchen Staples
+### [src-winefolly] How To Make A Mouthwatering Charcuterie Board
 
-- 发布时间: 2020-09-03T20:34:48Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/wine-pairing/6-easy-wine-dinners/)
-- 摘要（源提供）: Looking for something easy with elegance? Here are 6 wine dinners for the times when your wine cooler is full, but your fridge is empty.
+- 发布时间: 2020-07-24T01:07:21Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/wine-pairing/how-to-make-a-mouthwatering-charcuterie-board/)
+- 摘要（源提供）: Wine, cheese, and charcuterie. What more do you need? Here is a framework to create the perfectly paired charcuterie board with this heavenly trio and more.
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-7148d88773f52805`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-c5e2de6dc79c1082`
 
-### [src-winefolly] Wine Antioxidants: A Greater Perspective
+### [src-winefolly] 6 Rosé Wines You Never Knew You Always Wanted
 
-- 发布时间: 2020-08-27T23:26:38Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/deep-dive/wine-antioxidants-a-greater-perspective/)
-- 摘要（源提供）: Wine antioxidants: we keep hearing about how good for us they are. But what are they, and why should we even care about them?
+- 发布时间: 2020-07-17T09:32:06Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/tips/6-rose-wines-2020/)
+- 摘要（源提供）: Rosé’s value and versatility lies in its wide range of varieties and styles. These 6 rosé wines might be just what you’re looking for this season.
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-eccf4c91f9e499d0`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-955a7b1e5800988a`
 
-### [src-winefolly] Celebrate National Red Wine Day With Some of Our Favorites
+### [src-winefolly] What Winemakers Don’t Tell You About Making Wine
 
-- 发布时间: 2020-08-27T23:16:43Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/lifestyle/celebrate-national-red-wine-day-with-our-favorites/)
-- 摘要（源提供）: August 28th is National Red Wine Day! For inspiration, here are some of our favorite red wine varieties you must try.
+- 发布时间: 2020-07-10T21:36:01Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/deep-dive/what-winemakers-dont-tell-you-about-making-wine/)
+- 摘要（源提供）: The role of a winemaker is often a romanticized profession. But the truth is that winemakers manage an infinite number of variables to produce the wine in your glass.
 - 关联实体: —
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-c3b756342081025d`
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-7427928d77297220`
 
-### [src-winefolly] Serious About Champagne? Here’s How To Taste It
+### [src-winefolly] Stemmy Wines? Let’s Talk Whole Cluster Fermentation!
 
-- 发布时间: 2020-08-27T01:10:11Z · 抓取: 2026-12-17T06:22:10Z
-- 来源: Wine Folly · [原文链接](https://winefolly.com/episode/serious-about-champagne-heres-how-to-taste-it/)
-- 摘要（源提供）: Ever wonder how a wine professional assesses Champagne? Madeline walks through a wine tasting with a bottle of vintage Champagne from a notable producer.
-- 关联实体: 香槟
-- 状态: 待核验（S1 信息动态线索） · item_id: `intel-29850d9e7db996c8`
+- 发布时间: 2020-06-29T23:41:06Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/deep-dive/stemmy-wines-lets-talk-whole-cluster-fermentation/)
+- 摘要（源提供）: We hear about whole cluster fermentation more and more each year. Perhaps you’ve also heard how wines sometimes taste “stemmy.” So, what’s the benefit?
+- 关联实体: —
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-50543229cc2485c1`
+
+### [src-winefolly] Started at Moscato, Now We Here… (cue the melody)
+
+- 发布时间: 2020-06-26T21:45:29Z · 抓取: 2026-12-17T06:23:15Z
+- 来源: Wine Folly · [原文链接](https://winefolly.com/lifestyle/started-at-moscato-now-we-here-wine-culture/)
+- 摘要（源提供）: What if a stereotype shamed you when you began exploring wine–and every time after that? Let’s learn how wine culture can be more welcoming.
+- 关联实体: —
+- 状态: 待核验（S1 信息动态线索） · item_id: `intel-b5d047372c349f51`
 
 ---
 
