@@ -48,6 +48,21 @@ Blocking item before public brand launch:
 - [ ] Small pilot with paid research reports / Pass tier
 - [ ] Second-phase backend plan from validated demand
 
+### AI Sommelier v1 · delivered 2026-12-17
+
+Rule-based wine recommendation tool, shipped as a static Astro page (no backend):
+
+- [x] Recommendation engine scoring body / tannin / acidity / sweetness / food pairing
+- [x] Candidate database exported from seed data (36 grapes + 136 appellations)
+- [x] Appellations inherit structure from signature grapes (no fabricated tiers)
+- [x] Client-side React island mirroring the Python scoring rules
+- [x] Preset scenarios, transparent score breakdown, reset, search discoverability
+- [ ] Phase 2: tasting-feedback learning (requires account system — not started)
+- [ ] Phase 3: finer appellation style data
+
+Principles held: explainable over magic, no invented prices/scores, no health claims,
+no purchase links. See `docs/sommelier/AI_SOMMELIER_PLAN.md`.
+
 ## Acceptance targets (targets, not achievements)
 
 | Item | Target |
