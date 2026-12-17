@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="560" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 14px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .panel { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1; rx: 8; }
+      .grape { fill: #7c3aed; opacity: 0.7; }
+      .skin-contact { fill: #f59e0b; opacity: 0.6; }
+      .yeast-veil { fill: #fef3c7; stroke: #f59e0b; stroke-width: 1; }
+      .co2-bubble { fill: #dbeafe; stroke: #3b82f6; stroke-width: 1; opacity: 0.7; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">三种特殊工艺：技术前提与失败成本</text>
+
+  <!-- Orange Wine Path -->
+  <g transform="translate(30, 60)">
+    <rect width="270" height="440" class="panel"/>
+    <text x="135" y="30" text-anchor="middle" class="label">橙酒（带皮发酵白葡萄）</text>
+    
+    <!-- Process diagram -->
+    <g transform="translate(20, 50)">
+      <rect width="230" height="90" fill="#fef3c7" stroke="#f59e0b" rx="4"/>
+      <text x="115" y="20" text-anchor="middle" class="detail">浸皮发酵</text>
+      
+      <!-- White grapes with skins -->
+      <circle cx="50" cy="50" r="12" fill="#fbbf24" opacity="0.6"/>
+      <circle cx="50" cy="50" r="8" fill="#fef3c7"/>
+      <text x="50" y="75" text-anchor="middle" class="caption">白葡萄</text>
+      
+      <path d="M 75 50 L 105 50" class="arrow-flow"/>
+      
+      <!-- Extended skin contact -->
+      <rect x="110" y="38" width="40" height="24" fill="#f59e0b" opacity="0.3" rx="3"/>
+      <text x="130" y="53" text-anchor="middle" class="caption">浸皮</text>
+      <text x="130" y="75" text-anchor="middle" class="caption">数天至数周</text>
+      
+      <path d="M 160 50 L 190 50" class="arrow-flow"/>
+      
+      <!-- Orange-colored wine -->
+      <ellipse cx="215" cy="50" rx="14" ry="18" fill="#f97316" opacity="0.7"/>
+      <text x="215" y="75" text-anchor="middle" class="caption">橙色调</text>
+    </g>
+    
+    <!-- Technical prerequisites -->
+    <g transform="translate(20, 160)">
+      <text x="0" y="15" class="detail">技术前提</text>
+      <text x="0" y="35" class="caption">✓ 适合长时间浸皮的容器</text>
+      <text x="0" y="50" class="caption">✓ 可控的氧化环境</text>
+      <text x="0" y="65" class="caption">△ 厚皮品种难以启动细胞内代谢</text>
+    </g>
+    
+    <!-- Risk profile -->
+    <g transform="translate(20, 240)">
+      <text x="0" y="15" class="detail">失败成本</text>
+      <rect x="0" y="25" width="230" height="35" fill="#fee2e2" stroke="#ef4444" rx="3"/>
+      <text x="10" y="40" class="caption">氧化失控 → 醋化前体积累</text>
+      <text x="10" y="53" class="caption">单宁过萃取 → 粗糙苦涩</text>
+      
+      <text x="0" y="80" class="caption">✗ 失败后无法回退到处理前状态</text>
+    </g>
+    
+    <!-- Style outcome -->
+    <g transform="translate(20, 340)">
+      <text x="0" y="15" class="detail">风格特征</text>
+      <text x="0" y="35" class="caption">• 单宁结构（白葡萄具红葡萄酒质感）</text>
+      <text x="0" y="50" class="caption">• 琥珀/橙色调</text>
+      <text x="0" y="65" class="caption">• 氧化风味（坚果、干果）</text>
+    </g>
+    
+    <text x="20" y="425" class="caption">传统产区：格鲁吉亚（Qvevri）、意大利弗留利</text>
+  </g>
+
+  <!-- Flor Aging Path -->
+  <g transform="translate(325, 60)">
+    <rect width="270" height="440" class="panel"/>
+    <text x="135" y="30" text-anchor="middle" class="label">Flor 生物陈年（雪莉酒）</text>
+    
+    <!-- Process diagram -->
+    <g transform="translate(20, 50)">
+      <rect width="230" height="90" fill="#dbeafe" stroke="#3b82f6" rx="4"/>
+      <text x="115" y="20" text-anchor="middle" class="detail">酵母面纱</text>
+      
+      <!-- Barrel with yeast layer -->
+      <rect x="40" y="35" width="60" height="40" fill="#d1d5db" stroke="#6b7280" rx="3"/>
+      <rect x="40" y="35" width="60" height="8" class="yeast-veil"/>
+      <text x="70" y="60" text-anchor="middle" class="caption">酒液</text>
+      
+      <path d="M 110 55 L 140 55" class="arrow-flow"/>
+      
+      <!-- Yeast metabolism -->
+      <circle cx="165" cy="55" r="18" fill="#fef3c7" stroke="#f59e0b"/>
+      <text x="165" y="60" text-anchor="middle" class="caption">Saccharomyces</text>
+      
+      <path d="M 190 55 L 220 55" class="arrow-flow"/>
+      
+      <!-- Final wine -->
+      <ellipse cx="240" cy="55" rx="12" ry="16" fill="#fde68a" opacity="0.7"/>
+      <text x="240" y="75" text-anchor="middle" class="caption">生物陈年</text>
+    </g>
+    
+    <!-- Technical prerequisites -->
+    <g transform="translate(20, 160)">
+      <text x="0" y="15" class="detail">技术前提</text>
+      <text x="0" y="35" class="caption">✓ 酒精度 ≤ 15% vol（酵母活性上限）</text>
+      <text x="0" y="50" class="caption">✓ 持续酒液与空气界面（顶空）</text>
+      <text x="0" y="65" class="caption">✓ 特定 Saccharomyces 菌株</text>
+    </g>
+    
+    <!-- Risk profile -->
+    <g transform="translate(20, 240)">
+      <text x="0" y="15" class="detail">失败成本</text>
+      <rect x="0" y="25" width="230" height="35" fill="#fee2e2" stroke="#ef4444" rx="3"/>
+      <text x="10" y="40" class="caption">Flor 死亡 → 酒液接触空气</text>
+      <text x="10" y="53" class="caption">氧化变质，无法挽回</text>
+      
+      <text x="0" y="80" class="caption">✗ 失败即变质，无补救路径</text>
+    </g>
+    
+    <!-- Style outcome -->
+    <g transform="translate(20, 340)">
+      <text x="0" y="15" class="detail">风格特征</text>
+      <text x="0" y="35" class="caption">• 酒花风味（杏仁、生面团）</text>
+      <text x="0" y="50" class="caption">• 极高酸度与酒精度平衡</text>
+      <text x="0" y="65" class="caption">• 口感干燥（Flor 消耗甘油）</text>
+    </g>
+    
+    <text x="20" y="425" class="caption">法定产区：赫雷斯（Jerez-Xérès-Sherry）</text>
+  </g>
+
+  <!-- Carbonic Maceration Path -->
+  <g transform="translate(620, 60)">
+    <rect width="270" height="440" class="panel"/>
+    <text x="135" y="30" text-anchor="middle" class="label">二氧化碳浸渍（整串葡萄）</text>
+    
+    <!-- Process diagram -->
+    <g transform="translate(20, 50)">
+      <rect width="230" height="90" fill="#ede9fe" stroke="#8b5cf6" rx="4"/>
+      <text x="115" y="20" text-anchor="middle" class="detail">细胞内发酵</text>
+      
+      <!-- Whole cluster in CO2 -->
+      <circle cx="50" cy="50" r="16" fill="#7c3aed" opacity="0.6"/>
+      <circle cx="45" cy="45" r="3" class="co2-bubble"/>
+      <circle cx="55" cy="48" r="2" class="co2-bubble"/>
+      <circle cx="50" cy="55" r="2.5" class="co2-bubble"/>
+      <text x="50" y="75" text-anchor="middle" class="caption">整串</text>
+      
+      <path d="M 75 50 L 105 50" class="arrow-flow"/>
+      
+      <!-- Intracellular metabolism -->
+      <rect x="110" y="38" width="40" height="24" fill="#8b5cf6" opacity="0.3" rx="3"/>
+      <text x="130" y="53" text-anchor="middle" class="caption">无氧</text>
+      <text x="130" y="75" text-anchor="middle" class="caption">细胞内代谢</text>
+      
+      <path d="M 160 50 L 190 50" class="arrow-flow"/>
+      
+      <!-- Bright color, low tannin -->
+      <circle cx="215" cy="50" r="14" fill="#ef4444" opacity="0.7"/>
+      <text x="215" y="75" text-anchor="middle" class="caption">明亮果香</text>
+    </g>
+    
+    <!-- Technical prerequisites -->
+    <g transform="translate(20, 160)">
+      <text x="0" y="15" class="detail">技术前提</text>
+      <text x="0" y="35" class="caption">✓ 果皮较薄（启动细胞内代谢）</text>
+      <text x="0" y="50" class="caption">✓ 完整葡萄串（无破损）</text>
+      <text x="0" y="65" class="caption">✓ CO₂ 饱和环境</text>
+    </g>
+    
+    <!-- Risk profile -->
+    <g transform="translate(20, 240)">
+      <text x="0" y="15" class="detail">失败成本</text>
+      <rect x="0" y="25" width="230" height="35" fill="#fef3c7" stroke="#f59e0b" rx="3"/>
+      <text x="10" y="40" class="caption">陈年潜力短 → 需早期饮用</text>
+      <text x="10" y="53" class="caption">厚皮品种难以启动工艺</text>
+      
+      <text x="0" y="80" class="caption">△ 失败成本低于前两者，但风格受限</text>
+    </g>
+    
+    <!-- Style outcome -->
+    <g transform="translate(20, 340)">
+      <text x="0" y="15" class="detail">风格特征</text>
+      <text x="0" y="35" class="caption">• 明亮红色水果（香蕉、泡泡糖）</text>
+      <text x="0" y="50" class="caption">• 低单宁、高果香</text>
+      <text x="0" y="65" class="caption">• 酒体轻盈，适合早期饮用</text>
+    </g>
+    
+    <text x="20" y="425" class="caption">传统产区：博若莱（Beaujolais Nouveau）</text>
+  </g>
+
+  <!-- Decision Framework Panel -->
+  <g transform="translate(30, 520)">
+    <rect width="860" height="1" fill="#e5e7eb"/>
+    <text x="0" y="22" class="label">适用判断顺序</text>
+    <text x="0" y="42" class="detail">
+      1. 先确认技术前提（硬约束）→ 2. 再评估失败成本（不可逆性）→ 3. 最后看目标风格是否真的需要它
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="555" text-anchor="middle" class="caption">
+    特殊工艺的价值在于常规工艺做不出的特征，而不是在常规路径上加分 — 三者失败后均无法回退
+  </text>
+</svg>

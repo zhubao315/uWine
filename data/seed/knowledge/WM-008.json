@@ -42,7 +42,15 @@
     "乙酸异戊酯在发酵第3-5天达到浓度峰值，是香蕉香气的直接来源",
     "Qvevri 深埋地下可形成温度波动极小的稳定环境；具体深度依做法与场地而异，不是一个可通用的参数"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "WM-008-D1",
+      "title_zh": "三种特殊工艺对比",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/special-techniques.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "橙酒长期浸皮色素提取增幅",
