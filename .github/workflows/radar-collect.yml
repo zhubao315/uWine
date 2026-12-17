@@ -38,16 +38,18 @@ jobs:
           python -m pipelines.cli validate
           python -m unittest discover -s tests -v
       - name: Commit and push collected intelligence
+        id: commit
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- data/intelligence docs/radar; then
             echo "No changes to commit."
+            echo "changed=false" >> $GITHUB_OUTPUT
             exit 0
           fi
           
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "4189828bot@users.noreply.github.com"
           
           # Commit directly to main (simpler than PR workflow)
           git add data/intelligence docs/radar
@@ -57,6 +59,7 @@ jobs:
           for i in 1 2 3; do
             if git push origin main; then
               echo "✅ Pushed successfully"
+              echo "changed=true" >> $GITHUB_OUTPUT
               exit 0
             fi
             echo "Push attempt $i failed, retrying in 5s..."
@@ -65,3 +68,39 @@ jobs:
           
           echo "❌ Failed to push after 3 attempts"
           exit 1
+      
+      # 🔴 P0 FIX: Trigger Pages deployment explicitly
+      # GITHUB_TOKEN pushes don't trigger normal push workflows (GitHub security limitation)
+      # This ensures users see fresh content immediately after daily collection
+      - name: Trigger Pages deployment
+        if: steps.commit.outputs.changed == 'true'
+        uses: benc-uk/workflow-dispatch@v1
+        with:
+          workflow: pages.yml
+          token: ${{ secrets.GITHUB_TOKEN }}
+          ref: main
+      
+      - name: Wait for Pages build completion
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "⏳ Waiting for Pages deployment to complete..."
+          
+          # Get the most recent run of pages.yml
+          RUN_ID=$(gh run list --workflow=pages.yml --limit=1 --json databaseId --jq '.[0].databaseId')
+          
+          if [ -z "$RUN_ID" ]; then
+            echo "⚠️  No Pages workflow run found (may not have triggered yet)"
+            exit 0
+          fi
+          
+          echo "Monitoring run: $RUN_ID"
+          
+          # Watch until completion or timeout (5 minutes)
+          gh run watch "$RUN_ID" --exit-status --interval 10 || {
+            echo "❌ Pages deployment failed or timed out"
+            exit 1
+          }
+          
+          echo "✅ Pages deployment completed successfully"
