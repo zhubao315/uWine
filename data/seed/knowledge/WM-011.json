@@ -42,7 +42,15 @@
     "过氧乙酸（PAA）推荐浓度50-200ppm，分解产物无害无需冲洗；次氯酸钠需彻底冲洗至Cl⁻<250ppm",
     "生物膜成熟周期：清洗后24-48小时初始附着→72小时EPS分泌→>7天形成高抗性群落"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "WM-011-D1",
+      "title_zh": "微生物风险控制体系与排查流程",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/hygiene-microbial-control.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "醋酸菌酒精耐受极限",

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="580" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .stage { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1.5; rx: 6; }
+      .risk { fill: #fee2e2; stroke: #ef4444; stroke-width: 1; }
+      .control { fill: #d1fae5; stroke: #10b981; stroke-width: 1; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">酿造卫生：微生物风险与防控体系</text>
+
+  <!-- Main Spoilage Organisms -->
+  <g transform="translate(30, 60)">
+    <rect width="420" height="180" class="stage"/>
+    <text x="210" y="25" text-anchor="middle" class="label">主要腐败微生物及其生存条件</text>
+    
+    <!-- Acetic acid bacteria -->
+    <g transform="translate(20, 40)">
+      <rect x="0" y="0" width="180" height="65" class="risk" rx="4"/>
+      <text x="90" y="18" text-anchor="middle" class="detail" font-weight="600">醋酸菌（Acetobacter）</text>
+      <text x="10" y="35" class="caption">条件：严格好氧（顶空 &gt;2% O₂）</text>
+      <text x="10" y="50" class="caption">危害：乙醇 → 乙酸 → 醋化</text>
+      <text x="10" y="62" class="caption">信号：尖锐酸味、指甲油气味</text>
+    </g>
+    
+    <!-- Brettanomyces -->
+    <g transform="translate(200, 40)">
+      <rect x="0" y="0" width="180" height="65" class="risk" rx="4"/>
+      <text x="90" y="18" text-anchor="middle" class="detail" font-weight="600">酒香酵母（Brettanomyces）</text>
+      <text x="10" y="35" class="caption">条件：耐 SO₂、低 pH 环境</text>
+      <text x="10" y="50" class="caption">危害：4-EP/4-GC 酚类异味</text>
+      <text x="10" y="62" class="caption">信号：马厝、创可贴、烟熏味</text>
+    </g>
+    
+    <!-- Other spoilage -->
+    <g transform="translate(20, 115)">
+      <text x="0" y="15" class="detail">其他风险源</text>
+      <text x="0" y="33" class="caption">• 乳酸菌（异型）：黏丝、双乙酰（黄油味过度）</text>
+      <text x="0" y="48" class="caption">• 野生酵母：发酵停滞、H₂S 积累</text>
+    </g>
+    
+    <text x="210" y="175" text-anchor="middle" class="detail">共同特点：肉眼可见污染需 &gt;10⁶ CFU/cm²，早期定殖无法目视检测</text>
+  </g>
+
+  <!-- CIP Cleaning System -->
+  <g transform="translate(480, 60)">
+    <rect width="410" height="180" class="stage"/>
+    <text x="205" y="25" text-anchor="middle" class="label">CIP（原位清洗）四阶段流程</text>
+    
+    <!-- Four stages -->
+    <g transform="translate(20, 40)">
+      <!-- Stage 1: Pre-rinse -->
+      <rect x="0" y="0" width="85" height="70" fill="#dbeafe" stroke="#3b82f6" rx="3"/>
+      <text x="42" y="18" text-anchor="middle" class="detail">① 预冲洗</text>
+      <text x="10" y="35" class="caption">常温水</text>
+      <text x="10" y="48" class="caption">去除残留</text>
+      <text x="10" y="61" class="caption">2-5 分钟</text>
+      
+      <path d="M 90 35 L 105 35" class="arrow-flow"/>
+      
+      <!-- Stage 2: Detergent -->
+      <rect x="110" y="0" width="85" height="70" fill="#fef3c7" stroke="#f59e0b" rx="3"/>
+      <text x="152" y="18" text-anchor="middle" class="detail">② 洗涤剂</text>
+      <text x="120" y="35" class="caption">碱性 60-80°C</text>
+      <text x="120" y="48" class="caption">去除有机物</text>
+      <text x="120" y="61" class="caption">10-20 分钟</text>
+      
+      <path d="M 200 35 L 215 35" class="arrow-flow"/>
+      
+      <!-- Stage 3: Rinse -->
+      <rect x="220" y="0" width="85" height="70" fill="#dbeafe" stroke="#3b82f6" rx="3"/>
+      <text x="262" y="18" text-anchor="middle" class="detail">③ 中间冲洗</text>
+      <text x="230" y="35" class="caption">常温水</text>
+      <text x="230" y="48" class="caption">去除洗涤剂</text>
+      <text x="230" y="61" class="caption">3-5 分钟</text>
+      
+      <path d="M 310 35 L 325 35" class="arrow-flow"/>
+      
+      <!-- Stage 4: Sanitize -->
+      <rect x="330" y="0" width="85" height="70" fill="#d1fae5" stroke="#10b981" rx="3"/>
+      <text x="372" y="18" text-anchor="middle" class="detail">④ 消毒</text>
+      <text x="340" y="35" class="caption">过氧乙酸/</text>
+      <text x="340" y="48" class="caption">二氧化氯</text>
+      <text x="340" y="61" class="caption">5-10 分钟</text>
+    </g>
+    
+    <text x="205" y="135" text-anchor="middle" class="detail">验证标准：ATP 检测 &lt;10 RLU（相对光单位）为清洁合格</text>
+    <text x="205" y="152" text-anchor="middle" class="caption">生物膜一旦形成（&gt;7 天），单纯消毒剂无效 → 需机械去除</text>
+    <text x="205" y="169" text-anchor="middle" class="caption">CIP 后 24-48 小时内可重新定殖 → 时间差本身就是线索</text>
+  </g>
+
+  <!-- Detection Methods -->
+  <g transform="translate(30, 260)">
+    <rect width="420" height="160" class="stage"/>
+    <text x="210" y="25" text-anchor="middle" class="label">检测方法与适用边界</text>
+    
+    <!-- Method comparison -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="12" class="detail" font-weight="600">方法</text>
+      <text x="140" y="12" class="detail" font-weight="600">检测对象</text>
+      <text x="280" y="12" class="detail" font-weight="600">局限</text>
+      
+      <line x1="0" y1="20" x2="380" y2="20" stroke="#e5e7eb" stroke-width="1"/>
+      
+      <text x="0" y="38" class="caption">ATP 生物发光</text>
+      <text x="140" y="38" class="caption">总有机残留（活 + 死）</text>
+      <text x="280" y="38" class="caption">无法区分菌种</text>
+      
+      <text x="0" y="58" class="caption">微生物培养</text>
+      <text x="140" y="58" class="caption">特定菌种计数</text>
+      <text x="280" y="58" class="caption">耗时长（24-72h）</text>
+      
+      <text x="0" y="78" class="caption">感官检查</text>
+      <text x="140" y="78" class="caption">明显污染（&gt;10⁶）</text>
+      <text x="280" y="78" class="caption">早期无法发现</text>
+      
+      <text x="0" y="98" class="caption">镜检直接计数</text>
+      <text x="140" y="98" class="caption">形态识别</text>
+      <text x="280" y="98" class="caption">需经验、定量难</text>
+    </g>
+    
+    <text x="210" y="145" text-anchor="middle" class="detail">原则：ATP 作为快速筛查，培养确认特定风险 — 两者互补而非替代</text>
+  </g>
+
+  <!-- Fault-Finding Sequence -->
+  <g transform="translate(480, 260)">
+    <rect width="410" height="160" class="stage"/>
+    <text x="205" y="25" text-anchor="middle" class="label">出问题时的排查顺序</text>
+    
+    <!-- Decision sequence -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail">第一步：确认是微生物还是化学问题</text>
+      <text x="10" y="33" class="caption">浑浊/沉淀/发酵迹象 → 微生物；氧化色变/香气平坦 → 化学或物理</text>
+      
+      <text x="0" y="55" class="detail">第二步：定位发生时间点</text>
+      <text x="10" y="73" class="caption">装瓶前 → 容器或管道；装瓶后 → 封口或残留微生物</text>
+      
+      <text x="0" y="95" class="detail">第三步：区分清洁失效与生物膜</text>
+      <text x="10" y="113" class="caption">表面清洁不彻底 → 加强 CIP；已形成的生物膜 → 机械去除 + 消毒剂渗透</text>
+    </g>
+    
+    <text x="205" y="145" text-anchor="middle" class="detail">顺序不能颠倒：跳过第一步可能把氧化当腐败处理；跳过第三步直接加大消毒剂在生物膜情况下无效且增加残留风险</text>
+  </g>
+
+  <!-- Prevention Strategy -->
+  <g transform="translate(30, 440)">
+    <rect width="860" height="100" fill="#f9fafb" stroke="#e5e7eb" rx="6"/>
+    <text x="20" y="25" class="label">防御体系的构建原则</text>
+    
+    <!-- Left: barriers -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail" fill="#10b981">多重屏障策略</text>
+      <text x="0" y="33" class="caption">• 物理隔离：密闭容器、正压保护、减少顶空</text>
+      <text x="0" y="48" class="caption">• 化学抑制：SO₂维持游离 20-30ppm、pH&lt;3.5 抑制细菌</text>
+    </g>
+    
+    <!-- Right: monitoring -->
+    <g transform="translate(450, 40)">
+      <text x="0" y="15" class="detail" fill="#3b82f6">持续监测</text>
+      <text x="0" y="33" class="caption">• ATP 定期抽检（每周 - 每批次，视风险等级）</text>
+      <text x="0" y="48" class="caption">• 关键控制点记录：CIP 参数、消毒剂浓度、接触时间</text>
+    </g>
+    
+    <!-- Bottom: key insight -->
+    <text x="430" y="85" text-anchor="middle" class="detail">
+      核心认识：「看起来干净」不能作为处理有效的判据 — ATP 可捕捉低至 10² 的早期定殖，肉眼需 &gt;10⁶
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="565" text-anchor="middle" class="caption">
+    微生物风险控制是体系工程而非单次清洁 — 多重屏障 + 持续监测 + 正确排查顺序共同构成防御
+  </text>
+</svg>
