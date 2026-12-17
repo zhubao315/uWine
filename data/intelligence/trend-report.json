@@ -1,7 +1,7 @@
 {
   "analysis_date": "2026-12-17",
   "period_days": 7,
-  "total_items_analyzed": 129,
+  "total_items_analyzed": 141,
   "entity_trends": {
     "top_entities": [
       {
@@ -9,12 +9,12 @@
         "count": 7
       },
       {
-        "entity": "香槟",
+        "entity": "新西兰",
         "count": 6
       },
       {
-        "entity": "新西兰",
-        "count": 5
+        "entity": "香槟",
+        "count": 6
       },
       {
         "entity": "波尔多",
@@ -79,29 +79,29 @@
     "source_distribution": [
       {
         "source_id": "src-winefolly",
-        "count": 72,
-        "percentage": 55.8
+        "count": 84,
+        "percentage": 59.6
       },
       {
         "source_id": "src-decanter",
         "count": 38,
-        "percentage": 29.5
+        "percentage": 27.0
       },
       {
         "source_id": "src-jancis-robinson",
         "count": 15,
-        "percentage": 11.6
+        "percentage": 10.6
       },
       {
         "source_id": "src-google-news-ningxia",
         "count": 4,
-        "percentage": 3.1
+        "percentage": 2.8
       }
     ],
     "publisher_distribution": [
       {
         "publisher": "Wine Folly",
-        "count": 72
+        "count": 84
       },
       {
         "publisher": "Decanter",
@@ -124,7 +124,7 @@
         "count": 1
       }
     ],
-    "diversity_score": 0.75,
+    "diversity_score": 0.72,
     "unique_sources": 4,
     "unique_publishers": 6
   },
@@ -132,8 +132,8 @@
     "grade_distribution": {},
     "average_confidence": 0,
     "average_entities_per_item": 0.5,
-    "items_with_entities": 54,
-    "items_without_entities": 75
+    "items_with_entities": 55,
+    "items_without_entities": 86
   },
   "coverage_gaps": {
     "missing_major_regions": [
@@ -168,7 +168,7 @@
     },
     "country_coverage": {
       "法国": 7,
-      "新西兰": 5,
+      "新西兰": 6,
       "意大利": 4,
       "阿根廷": 3,
       "南非": 3,

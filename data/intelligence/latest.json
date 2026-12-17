@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:23:15Z",
+  "generated_at": "2026-12-17T06:46:47Z",
   "window_days": 7,
   "sources": [
     {
@@ -13,10 +13,10 @@
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 40,
+      "fetched": 41,
       "kept": 0,
       "error": null,
-      "filtered": 39
+      "filtered": 40
     },
     {
       "source_id": "src-google-news-ningxia",
