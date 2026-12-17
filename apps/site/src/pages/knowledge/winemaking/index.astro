@@ -1,108 +1,171 @@
 ---
-import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { getWinemaking } from '../../../lib/data';
-import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { SITE_BASE } from '../../../utils/constants';
 
-const wm = getWinemaking();
-const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
-const href = (p: string) => `${base}${p}`;
+const BASE_URL = Astro.site?.pathname || SITE_BASE;
+
+// 12章导航结构（基于现有winemaking.json扩展）
+const chapters = [
+  { id: 'WM-001', title_zh: '发酵科学基础：从糖到酒精的生化路径', href: `${BASE_URL}/knowledge/winemaking/WM-001`, status: '即将上线' },
+  { id: 'WM-002', title_zh: '红葡萄酒酿造工艺：浸皮、萃取与单宁管理', href: `${BASE_URL}/knowledge/winemaking/WM-002`, status: '即将上线' },
+  { id: 'WM-003', title_zh: '白葡萄酒酿造工艺：压榨、澄清与保香技术', href: `${BASE_URL}/knowledge/winemaking/WM-003`, status: '即将上线' },
+  { id: 'WM-004', title_zh: '苹果酸 - 乳酸发酵（MLF）决策框架', href: `${BASE_URL}/knowledge/winemaking/WM-004`, status: '即将上线' },
+  { id: 'WM-005', title_zh: '橡木桶熟成：微氧化与风味整合机制', href: `${BASE_URL}/knowledge/winemaking/WM-005`, status: '即将上线' },
+  { id: 'WM-006', title_zh: '起泡酒工艺：传统法 vs 罐式法的科学对比', href: `${BASE_URL}/knowledge/winemaking/WM-006`, status: '即将上线' },
+  { id: 'WM-007', title_zh: '甜型葡萄酒路径：贵腐/冰酒/风干的条件控制', href: `${BASE_URL}/knowledge/winemaking/WM-007`, status: '即将上线' },
+  { id: 'WM-008', title_zh: '特殊工艺解析：橙酒、Flor雪莉与二氧化碳浸渍', href: `${BASE_URL}/knowledge/winemaking/WM-008`, status: '即将上线' },
+  { id: 'WM-009', title_zh: '酒泥管理与酵母自溶产物应用', href: `${BASE_URL}/knowledge/winemaking/WM-009`, status: '即将上线' },
+  { id: 'WM-010', title_zh: '稳定化处理：下胶、冷稳定与膜过滤技术', href: `${BASE_URL}/knowledge/winemaking/WM-010`, status: '即将上线' },
+  { id: 'WM-011', title_zh: '酿造卫生与微生物风险控制体系', href: `${BASE_URL}/knowledge/winemaking/WM-011`, status: '即将上线' },
+  { id: 'WM-012', title_zh: '典型产区酿造案例：从波尔多到勃艮第的工艺选择', href: `${BASE_URL}/knowledge/winemaking/WM-012`, status: '即将上线' }
+];
+
+// 6种风格流程预览（来自winemaking.json）
+const flows = [
+  { id: 'flow-red', name_zh: '红葡萄酒', steps_count: 9, key_steps: ['浸皮/发酵', '压榨分离', 'MLF可选'] },
+  { id: 'flow-white', name_zh: '白葡萄酒', steps_count: 9, key_steps: ['压榨取汁', '控温发酵', '酒泥管理'] },
+  { id: 'flow-rose', name_zh: '桃红葡萄酒', steps_count: 6, key_steps: ['直接压榨/短浸皮', '低温发酵'] },
+  { id: 'flow-sparkling-traditional', name_zh: '起泡酒（传统法）', steps_count: 7, key_steps: ['瓶中二次发酵', '转瓶吐泥', '补液'] },
+  { id: 'flow-sparkling-tank', name_zh: '起泡酒（罐式法）', steps_count: 4, key_steps: ['罐中二发', '等压装瓶'] },
+  { id: 'flow-sweet', name_zh: '甜葡萄酒', steps_count: 5, key_steps: ['原料浓缩', '人为中止发酵'] }
+];
+
+// 15项技术卡分类统计
+const techniques = [
+  { category: '基础工艺', count: 4, items: ['酒精发酵', 'MLF', '压榨澄清', '采收分选'] },
+  { category: '浸皮萃取', count: 3, items: ['浸皮', '酒帽管理', 'CO2浸渍'] },
+  { category: '熟成技术', count: 4, items: ['橡木桶', '酒泥陈年', 'Flor雪莉', '橙酒'] },
+  { category: '特殊路径', count: 3, items: ['贵腐', '冰酒', '风干'] },
+  { category: '稳定处理', count: 1, items: ['澄清过滤'] }
+];
 ---
 
-<BaseLayout title="酿造工艺百科" description="从葡萄到酒瓶：红/白/桃红/起泡/甜型工艺流程与浸皮、发酵、陈酿等关键技术卡（为什么/怎么做/影响/风险）。">
-  <Breadcrumbs items={[{ label: 'Knowledge', href: href('knowledge/') }, { label: '酿造工艺' }]} />
+<Layout title="03 Winemaking | uWine Knowledge">
+  <main class="container mx-auto px-4 py-8 max-w-7xl">
+    <!-- Hero Section -->
+    <section class="mb-12 text-center">
+      <h1 class="text-4xl font-bold mb-4" style="color: #722F37;">03 Winemaking</h1>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        从葡萄破碎到成品装瓶的完整酿造科学体系。理解每一步操作的生化机制、工艺选择逻辑与风险控制要点，是打造高品质葡萄酒的基础。
+      </p>
+      <div class="mt-6 flex gap-4 justify-center flex-wrap">
+        <span class="px-4 py-2 bg-[#C9A86A] text-white rounded-full text-sm font-medium">12章系统课程</span>
+        <span class="px-4 py-2 bg-[#5B6236] text-white rounded-full text-sm font-medium">6种风格流程</span>
+        <span class="px-4 py-2 bg-[#722F37] text-white rounded-full text-sm font-medium">15项核心技术</span>
+      </div>
+    </section>
 
-  <h1 class="mt-4 font-display text-3xl font-bold text-ink">酿造工艺 <span class="text-lg font-sans font-normal text-ink/60">Winemaking · 从葡萄到酒瓶</span></h1>
-  <p class="mt-3 max-w-3xl text-ink/80">
-    每项工艺回答四件事：为什么采用、具体如何操作、会改变哪些酒的特征、有什么风险。
-    必须区分普遍工艺与可选工艺——没有一套流程能解释所有葡萄酒，橡木桶与苹果酸乳酸发酵都不是默认项。
-    具体温度、时间、剂量参数须带适用条件与来源，本站不编造酒厂专属参数当作行业标准。
-  </p>
+    <!-- Learning Path Recommendation -->
+    <section class="mb-12 bg-gradient-to-r from-[#FAF6EF] to-white p-8 rounded-lg border-l-4 border-[#C9A86A]">
+      <h2 class="text-2xl font-bold mb-4" style="color: #722F37;">📚 推荐学习路径</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div>
+          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">初学者路线</h3>
+          <p class="text-sm text-gray-600">WM-001 → WM-002/003 → WM-004 → WM-006</p>
+          <p class="text-xs text-gray-500 mt-1">先掌握发酵基础，再分头深入红白主线</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">进阶者路线</h3>
+          <p class="text-sm text-gray-600">WM-005 → WM-007 → WM-008 → WM-009</p>
+          <p class="text-xs text-gray-500 mt-1">聚焦熟成技术与特殊工艺路径</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">实战导向路线</h3>
+          <p class="text-sm text-gray-600">WM-010 → WM-011 → WM-012</p>
+          <p class="text-xs text-gray-500 mt-1">从稳定化处理到产区案例整合</p>
+        </div>
+      </div>
+    </section>
 
-  <section class="mt-10" aria-labelledby="flows-heading">
-    <h2 id="flows-heading" class="font-display text-xl font-bold">工艺流程（按酒款风格）</h2>
-    <div class="mt-4 grid gap-4">
-      {wm.flows.map((f) => (
-        <article class="rounded-lg border border-sun bg-white/70 p-5">
-          <h3 class="font-display text-lg font-bold text-vine-dark">{f.style_zh} <span class="text-sm font-sans font-normal text-ink/55">{f.style_en}</span></h3>
-          <ol class="mt-3 flex flex-wrap items-center gap-1.5 text-sm">
-            {f.steps.map((s, i) => {
-              const techMap: [string, string][] = [
-                ['浸皮', 'tech-maceration'], ['压帽', 'tech-cap-management'],
-                ['酒精发酵', 'tech-alcoholic-fermentation'], ['苹果酸', 'tech-malolactic'],
-                ['压榨', 'tech-pressing-clarification'], ['澄清', 'tech-pressing-clarification'],
-                ['橡木桶', 'tech-oak-aging'], ['酒泥', 'tech-lees-aging'],
-                ['整串', 'tech-carbonic-maceration'], ['二氧化碳', 'tech-carbonic-maceration'],
-                ['带皮', 'tech-skin-contact-white'], ['贵腐', 'tech-botrytis'],
-                ['冰', 'tech-icewine'], ['风干', 'tech-raising-appassimento'],
-                ['flor', 'tech-flor-aging'], ['过滤', 'tech-stabilization-filtration'],
-                ['稳定', 'tech-stabilization-filtration'], ['分选', 'tech-harvest-sorting'],
-                ['采收', 'tech-harvest-sorting'],
-              ];
-              const hit = techMap.find(([k]) => s.includes(k));
-              return (
-                <>
-                  <li class={hit ? 'rounded bg-parchment px-0 py-1 font-medium text-ink/85' : 'rounded bg-parchment px-2.5 py-1 font-medium text-ink/85'}>
-                    {hit ? (
-                      <a class="rounded px-2.5 py-0.5 text-vine-dark underline-offset-4 hover:underline" href={`#${hit[1]}`} title="查看下方技术卡">{s}</a>
-                    ) : s}
-                  </li>
-                  {i < f.steps.length - 1 && <li aria-hidden="true" class="text-vine-dark">→</li>}
-                </>
-              );
-            })}
-          </ol>
-        </article>
-      ))}
-    </div>
-    <p class="mt-2 text-xs text-ink/55">流程为风格级通则路径；括号内的可选步骤（见下方技术卡）因酒款与产区而异。</p>
-  </section>
+    <!-- 12 Chapters Grid -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold mb-6 text-center" style="color: #722F37;">📖 12章知识体系</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {chapters.map((chapter) => (
+          <a href={chapter.href} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
+            <div class="flex items-start justify-between mb-3">
+              <span class="text-xs font-mono text-[#C9A86A]">{chapter.id}</span>
+              <span class="text-xs px-2 py-1 bg-yellow-100 text-yellow-800 rounded">{chapter.status}</span>
+            </div>
+            <h3 class="font-semibold text-lg mb-2" style="color: #722F37;">{chapter.title_zh}</h3>
+          </a>
+        ))}
+      </div>
+    </section>
 
-  <section class="mt-12" aria-labelledby="tech-heading">
-    <h2 id="tech-heading" class="font-display text-xl font-bold">关键技术卡（{wm.techniques.length} 项）</h2>
-    <div class="mt-4 grid gap-4 lg:grid-cols-2">
-      {wm.techniques.map((t) => (
-        <article class="rounded-lg border border-sun bg-white/70 p-5 text-sm" id={t.id}>
-          <h3 class="font-display text-lg font-bold text-ink">{t.name_zh} <span class="text-xs font-sans font-normal text-ink/55">{t.name_en}</span></h3>
-          <dl class="mt-3 space-y-2">
-            {t.why && <div><dt class="inline font-semibold text-vine-dark">为什么：</dt><dd class="inline text-ink/85">{t.why}</dd></div>}
-            {t.how && <div><dt class="inline font-semibold text-vine-dark">怎么做：</dt><dd class="inline text-ink/85">{t.how}</dd></div>}
-            {t.effect && <div><dt class="inline font-semibold text-vine-dark">风味影响：</dt><dd class="inline text-ink/85">{t.effect}</dd></div>}
-            {t.risk && <div><dt class="inline font-semibold text-vine-dark">风险：</dt><dd class="inline text-ink/85">{t.risk}</dd></div>}
-            {(t.applicable?.length ?? 0) > 0 && <div><dt class="inline font-semibold text-vine-dark">适用：</dt><dd class="inline text-ink/85">{(t.applicable ?? []).join('；')}</dd></div>}
-          </dl>
-        </article>
-      ))}
-    </div>
-  </section>
+    <!-- Style Flows Overview -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold mb-6 text-center" style="color: #722F37;">🔄 6种风格流程</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {flows.map((flow) => (
+          <div class="p-6 bg-white rounded-lg shadow border border-gray-200">
+            <h3 class="font-semibold text-xl mb-4" style="color: #5B6236;">{flow.name_zh}</h3>
+            <div class="space-y-2">
+              <p class="text-sm text-gray-600">
+                <span class="font-medium">步骤数:</span> {flow.steps_count}步
+              </p>
+              <div class="flex flex-wrap gap-2 mt-3">
+                {flow.key_steps.map((step) => (
+                  <span class="text-xs px-2 py-1 bg-[#FAF6EF] text-gray-700 rounded">{step}</span>
+                ))}
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
 
-  <section class="mt-12" aria-labelledby="compare-heading">
-    <h2 id="compare-heading" class="font-display text-xl font-bold">对照速览</h2>
-    <div class="mt-3 overflow-x-auto">
-      <table class="w-full min-w-[680px] border-collapse text-left text-sm">
-        <thead>
-          <tr class="border-b-2 border-vine-dark text-vine-dark"><th class="py-2 pr-4">对象</th><th class="py-2 pr-4">路径 A</th><th class="py-2 pr-4">路径 B</th><th class="py-2">关键差异</th></tr>
-        </thead>
-        <tbody class="divide-y divide-sun/60">
-          <tr><td class="py-2 pr-4 font-bold">起泡酒</td><td class="py-2 pr-4">传统法（瓶中二次发酵）</td><td class="py-2 pr-4">罐式法（窖中二次发酵）</td><td class="py-2">陈年载体与风味来源不同（自溶香 vs 清鲜果香取向）</td></tr>
-          <tr><td class="py-2 pr-4 font-bold">陈酿容器</td><td class="py-2 pr-4">橡木桶（新/旧、新桶比例可选）</td><td class="py-2 pr-4">不锈钢罐 / 混凝土 / 陶罐</td><td class="py-2">氧交换与风味叠加程度不同；均为可选工艺</td></tr>
-          <tr><td class="py-2 pr-4 font-bold">浸皮</td><td class="py-2 pr-4">带皮发酵（红/橙酒路径）</td><td class="py-2 pr-4">直接压榨（白/桃红路径）</td><td class="py-2">单宁与色素来源的有无决定结构基础</td></tr>
-          <tr><td class="py-2 pr-4 font-bold">桃红</td><td class="py-2 pr-4">短浸皮取色</td><td class="py-2 pr-4">放血法（saignée）副产品</td><td class="py-2">颜色与浓度来源不同，均为常见路径</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
+    <!-- Techniques Categories -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold mb-6 text-center" style="color: #722F37;">🛠️ 15项核心技术分类</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-4">
+        {techniques.map((tech) => (
+          <div class="p-4 bg-white rounded-lg shadow border border-gray-200 text-center">
+            <div class="text-3xl font-bold mb-2" style="color: #C9A86A;">{tech.count}</div>
+            <h3 class="font-semibold mb-2" style="color: #5B6236;">{tech.category}</h3>
+            <p class="text-xs text-gray-500">{tech.items.join(' · ')}</p>
+          </div>
+        ))}
+      </div>
+    </section>
 
-  <section class="mt-10 rounded bg-parchment p-6 text-sm text-ink/80" aria-labelledby="refs-heading">
-    <h2 id="refs-heading" class="font-bold text-ink">资料依据与状态</h2>
-    <p class="mt-2">
-      技术方向参考 AWRI（澳大利亚葡萄酒研究所）发酵技术资料、OIV 葡萄栽培与酿造规范、大学推广文献的通用框架；
-      本站文字为原创概括，状态「待逐条复核」——具体数值参数在补齐适用条件与出处前不写入正文。
-      工艺与 12 变量的关联见各技术卡（氧气与时间、储存环境、信息等变量锚点）。
-    </p>
-    <p class="mt-3">
-      <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/grapes/')}>← 葡萄品种库</a>
-      {' · '}
-      <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('framework/')}>12 变量框架 →</a>
-    </p>
-  </section>
-</BaseLayout>
+    <!-- Quality Assurance Note -->
+    <section class="bg-[#FAF6EF] p-8 rounded-lg border-l-4 border-[#722F37]">
+      <h2 class="text-2xl font-bold mb-4" style="color: #722F37;">⚠️ 内容质量说明</h2>
+      <p class="text-gray-700 leading-relaxed">
+        当前Winemaking模块的15项技术卡与6种风格流程均基于通用酿造原理整理，<strong>尚未完成逐条权威来源核验</strong>（verification_status: pending）。我们承诺：
+      </p>
+      <ul class="list-disc list-inside mt-4 space-y-2 text-gray-700">
+        <li>所有关键数据将在Round 8-9中对照AWRI/OIV/UC Davis等权威资料逐条核验</li>
+        <li>未核验前不标注「已验证」，保持透明诚实</li>
+        <li>不使用任何酒庄专属参数作为行业标准（避免以偏概全）</li>
+        <li>争议工艺保留不同观点（如过度过滤是否损失风味）</li>
+      </ul>
+    </section>
+
+    <!-- Cross-Module Links -->
+    <section class="mt-12 pt-8 border-t border-gray-300">
+      <h2 class="text-2xl font-bold mb-4" style="color: #722F37;">🔗 关联知识模块</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <a href={`${BASE_URL}/knowledge/viticulture`} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
+          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">← 02 Viticulture & Terroir</h3>
+          <p class="text-sm text-gray-600">从葡萄园到酿酒车间的前置知识：气候、土壤、品种与成熟度管理</p>
+        </a>
+        <a href={`${BASE_URL}/knowledge/12-variables`} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
+          <h3 class="font-semibold text-lg mb-2" style="color: #5B6236;">→ 12 Variables Framework</h3>
+          <p class="text-sm text-gray-600">理解酿造决策如何影响最终风格的12个关键变量</p>
+        </a>
+      </div>
+    </section>
+  </main>
+</Layout>
+
+<style is:global>
+  /* Brand palette consistency */
+  :root {
+    --burgundy: #722F37;
+    --gold: #C9A86A;
+    --ivory: #FAF6EF;
+    --olive: #5B6236;
+  }
+</style>

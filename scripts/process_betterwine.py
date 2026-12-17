@@ -170,9 +170,9 @@ def classify(rel: str, name: str) -> tuple[str, str, str]:
         return "off-topic", "archive-only", "非葡萄酒主题，仅归档"
     if "胡米亚" in rel and "JUMILLA" in rel.upper():
         return "jumilla-video", "poster+transcript+link", "胡米亚产区酒庄带字幕视频"
-    if "/德国/" in rel:
+    if rel.startswith("德国/"):
         return "germany-tech-sheet", "bibliographic", "德国酒庄酒款技术单页（已集成 winery-thorle）"
-    if "/南法/" in rel:
+    if rel.startswith("南法/"):
         return "south-france", "bibliographic", "南法来源资料"
     if low.endswith((".pptx",)) or name.endswith(".pdf"):
         return "course-or-brochure", "bibliographic", "课程/酒庄册：只登记书目与主题，不发布全文"
@@ -229,7 +229,7 @@ def main():
                     OUT_TRANSCRIPTS.mkdir(parents=True, exist_ok=True)
                     (OUT_TRANSCRIPTS / f"{slug}.txt").write_text(txt, encoding="utf-8")
                     entry["transcript"] = f"data/assets/betterwine/transcripts/{slug}.txt"
-                    hits = {g: sum(t.lower().count(k) for k in kws) for g, kws in GRAPE_KEYWORDS}
+                    hits = {g: sum(txt.lower().count(k) for k in kws) for g, kws in GRAPE_KEYWORDS}
                     transcripts[slug] = {"grapes_mentioned": {g: c for g, c in hits.items() if c},
                                          "chars": len(txt), "head": txt[:1200]}
             elif ext in ("jpg", "jpeg"):
