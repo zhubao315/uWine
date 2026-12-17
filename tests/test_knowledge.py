@@ -357,8 +357,12 @@ class TestKnowledgeIntegrity(unittest.TestCase):
     def test_text_opacity_meets_wcag_aa(self):
         """ink at low opacity silently fails contrast on both brand backgrounds.
 
-        Measured: /55 -> 3.11, /60 -> 3.56, /70 -> 4.48 on parchment. AA needs
-        4.5 for body text. The floor is 72 (4.97 ivory / 4.76 parchment).
+        Measured against the Round-09 cool palette (ivory #F8F9FA, parchment
+        #EEF1F0): /55 -> 3.06, /60 -> 3.47, /70 -> 4.51 parchment / 4.70 ivory.
+        AA needs 4.5 for body text. The floor stays 72 (4.78 parchment / 4.99
+        ivory) to keep a safety margin above the exact threshold — /70 passes
+        but with effectively zero headroom against rounding and sub-pixel
+        rendering differences.
         """
         import re
 
