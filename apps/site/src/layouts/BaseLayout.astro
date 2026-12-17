@@ -24,6 +24,7 @@ const isActive = (p: string) => (p === '' ? pathNow === base : pathNow.startsWit
 const nav = [
   { label: '知识', path: 'knowledge/', children: [
     { label: '葡萄品种', path: 'knowledge/grapes/' },
+    { label: '葡萄栽培与风土', path: 'knowledge/viticulture/' },  // ✅ Added per audit finding
     { label: '酿造工艺', path: 'knowledge/winemaking/' },
     { label: '葡萄酒历史', path: 'knowledge/history/' },
   ]},
@@ -31,7 +32,8 @@ const nav = [
   { label: '情报', path: 'radar/', children: [
     { label: '今日动态', path: 'radar/' },
     { label: '历史归档', path: 'radar/history/' },
-    { label: '资讯详情', path: 'radar/news/' },
+    // ❌ REMOVED: { label: '资讯详情', path: 'radar/news/' } — Dead link, route doesn't exist
+    // TODO: Build proper archive page at /radar/news/index.astro in Phase 1 Task 1.2
   ]},
   { label: '12 变量', path: 'framework/' },
   { label: '品鉴', path: 'discovery/', children: [
