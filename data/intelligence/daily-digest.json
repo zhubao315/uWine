@@ -2,6 +2,18 @@
   "date": "2026-12-17",
   "recommended": [
     {
+<<<<<<< HEAD
+=======
+      "item_id": "intel-2248aceb82d0e4d4",
+      "title": "贺兰山下起\"书声\" 东麓书屋馆藏共建计划进入线下征集阶段 - 中国日报网",
+      "title_zh": "贺兰山下起\"书声\" 东麓书屋馆藏共建计划进入线下征集阶段 - 中国日报网",
+      "publisher": "中国日报网",
+      "grade": "D",
+      "score": 50,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xb3A2WUNUdmI3dGhHc0RpdE16MDk0dEdseEJ2TlpLNDVKdkxybWFMLW5hVTRiMDdjZEp3OXFJTk9wajFjLV9ORkdRSjRIOTIyQkZ3T1A5aW1McklfVzBlSWZNcEdsYV9mMGFsUmJWbWcyQ1FSaHd4RWlvdmE?oc=5"
+    },
+    {
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "item_id": "intel-56639f4f09efef83",
       "title": "Love Pinot Grigio? Discover 4 Great Alternatives (Video)",
       "title_zh": "喜欢灰皮诺？探索 4 款绝佳替代品（视频）",
@@ -13,7 +25,11 @@
     {
       "item_id": "intel-ab2695bfc2487983",
       "title": "Guide to Online Wine Courses (Free & Paid)",
+<<<<<<< HEAD
       "title_zh": "线上葡萄酒课程指南（免费与付费）",
+=======
+      "title_zh": "线上葡萄酒课程指南（免费和付费）",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "publisher": "Wine Folly",
       "grade": "D",
       "score": 42,
@@ -22,7 +38,11 @@
     {
       "item_id": "intel-0ce7e705deea17a6",
       "title": "Put Down The White Claw, Try One Of These Canned Wines",
+<<<<<<< HEAD
       "title_zh": "放下White Claw，尝尝这些罐装葡萄酒吧",
+=======
+      "title_zh": "放下White Claw，尝尝这些罐装葡萄酒",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "publisher": "Wine Folly",
       "grade": "D",
       "score": 42,
@@ -40,7 +60,11 @@
     {
       "item_id": "intel-6da7dfbd4bebdef7",
       "title": "Hot Wines, Hot Wings: Pairing Wine and Wings",
+<<<<<<< HEAD
       "title_zh": "热葡萄酒，热辣鸡翅：葡萄酒与鸡翅的搭配",
+=======
+      "title_zh": "热红酒，热辣鸡翅：葡萄酒与鸡翅的搭配",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "publisher": "Wine Folly",
       "grade": "D",
       "score": 42,
@@ -81,6 +105,7 @@
       "grade": "D",
       "score": 42,
       "url": "https://winefolly.com/deep-dive/concrete-egg-fermenters-classic-or-cracked-fad/"
+<<<<<<< HEAD
     },
     {
       "item_id": "intel-9f31cf8247d98e13",
@@ -90,16 +115,23 @@
       "grade": "D",
       "score": 42,
       "url": "https://winefolly.com/wine-pairing/wine-with-mexican-food-starting-with-the-basics/"
+=======
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     }
   ],
   "stats": {
-    "total_items": 12,
+    "total_items": 13,
     "grade_distribution": {
-      "D": 12
+      "D": 13
     },
+<<<<<<< HEAD
     "unique_entities": 1,
+=======
+    "unique_entities": 2,
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     "top_sources": [
-      "Wine Folly"
+      "Wine Folly",
+      "中国日报网"
     ]
   }
 }

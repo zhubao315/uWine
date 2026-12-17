@@ -1,6 +1,10 @@
 {
   "date": "2026-12-17",
+<<<<<<< HEAD
   "generated_at": "2026-12-17T06:46:47Z",
+=======
+  "generated_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
   "sources": [
     {
       "source_id": "src-decanter",
@@ -21,8 +25,8 @@
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 8,
-      "kept": 0,
+      "fetched": 9,
+      "kept": 1,
       "error": null,
       "filtered": 4
     },
@@ -52,6 +56,33 @@
     }
   ],
   "items": [
+    {
+      "item_id": "intel-2248aceb82d0e4d4",
+      "content_hash": "2248aceb82d0e4d49c3eb7bad9255f76a4730ee24827cf396542b0f8ed373705",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "中国日报网",
+      "title": "贺兰山下起\"书声\" 东麓书屋馆藏共建计划进入线下征集阶段 - 中国日报网",
+      "summary_excerpt": "贺兰山下起\"书声\" 东麓书屋馆藏共建计划进入线下征集阶段 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xb3A2WUNUdmI3dGhHc0RpdE16MDk0dEdseEJ2TlpLNDVKdkxybWFMLW5hVTRiMDdjZEp3OXFJTk9wajFjLV9ORkdRSjRIOTIyQkZ3T1A5aW1McklfVzBlSWZNcEdsYV9mMGFsUmJWbWcyQ1FSaHd4RWlvdmE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xb3A2WUNUdmI3dGhHc0RpdE16MDk0dEdseEJ2TlpLNDVKdkxybWFMLW5hVTRiMDdjZEp3OXFJTk9wajFjLV9ORkdRSjRIOTIyQkZ3T1A5aW1McklfVzBlSWZNcEdsYV9mMGFsUmJWbWcyQ1FSaHd4RWlvdmE?oc=5",
+      "published_at": "2026-12-17T06:04:37Z",
+      "captured_at": "2026-12-17T06:49:49Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "贺兰山下起\"书声\" 东麓书屋馆藏共建计划进入线下征集阶段 - 中国日报网",
+      "excerpt_zh": "贺兰山下起\"书声\" 东麓书屋馆藏共建计划进入线下征集阶段 中国日报网",
+      "summary_zh": "据中国日报网报道：贺兰山下起\"书声\" 东麓书屋馆藏共建计划进入线下征集阶段 - 中国日报网贺兰山下起\"书声\" 东麓书屋馆藏共建计划进入线下征集阶段 中国日报网该条目发布时间为 2026-12-17，涉及中国。"
+    },
     {
       "item_id": "intel-0acc4e68a3898821",
       "content_hash": "0acc4e68a3898821ad7b20332ba776abe56b2158190e4cced555172d29b348ea",
@@ -543,15 +574,25 @@
       "url": "https://winefolly.com/deep-dive/guide-to-online-wine-courses/",
       "canonical_url": "https://winefolly.com/deep-dive/guide-to-online-wine-courses",
       "published_at": "2021-09-15T23:07:12Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
       "tier": "S1",
       "sample": false,
+<<<<<<< HEAD
       "title_zh": "线上葡萄酒课程指南（免费与付费）",
       "excerpt_zh": "无论您是从事葡萄酒行业，还是只想提升葡萄酒知识，在线葡萄酒课程都是打好基础的绝佳途径。此外，您甚至不必出门。",
       "summary_zh": "据Wine Folly报道：线上葡萄酒课程指南（免费与付费）无论您是从事葡萄酒行业，还是只想提升葡萄酒知识，在线葡萄酒课程都是打好基础的绝佳途径。此外，您甚至不必出门。该条目发布时间为 2021-09-15，详情请以原文为准（待核验线索）。"
+=======
+      "title_zh": "线上葡萄酒课程指南（免费和付费）",
+      "excerpt_zh": "无论您是从事葡萄酒行业，还是只想提升自己的知识水平，在线葡萄酒课程都是打好基础的绝佳途径。此外，您甚至不必出门。",
+      "summary_zh": "据Wine Folly报道：线上葡萄酒课程指南（免费和付费）无论您是从事葡萄酒行业，还是只想提升自己的知识水平，在线葡萄酒课程都是打好基础的绝佳途径。此外，您甚至不必出门。该条目发布时间为 2021-09-15。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-a9c14e261b8295f1",
@@ -603,15 +644,25 @@
       "url": "https://winefolly.com/tips/why-canned-wine-is-our-summer-go-to/",
       "canonical_url": "https://winefolly.com/tips/why-canned-wine-is-our-summer-go-to",
       "published_at": "2021-06-23T03:13:50Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
       "tier": "S1",
       "sample": false,
+<<<<<<< HEAD
       "title_zh": "放下White Claw，尝尝这些罐装葡萄酒吧",
       "excerpt_zh": "正在寻找完美的夏日葡萄酒吗？拿一罐吧。我们将探索一些我们最喜爱的罐装葡萄酒，以及它们为何是海滩包和露营包的完美搭档。",
       "summary_zh": "据Wine Folly报道：放下White Claw，尝尝这些罐装葡萄酒吧正在寻找完美的夏日葡萄酒吗？拿一罐吧。我们将探索一些我们最喜爱的罐装葡萄酒，以及它们为何是海滩包和露营包的完美搭档。该条目发布时间为 2021-06-23，详情请以原文为准（待核验线索）。"
+=======
+      "title_zh": "放下White Claw，尝尝这些罐装葡萄酒",
+      "excerpt_zh": "正在寻找完美的夏日葡萄酒？拿一罐吧。我们将探索一些我们最喜爱的罐装葡萄酒，以及它们为何是海滩包和露营包的完美搭档。",
+      "summary_zh": "据Wine Folly报道：放下White Claw，尝尝这些罐装葡萄酒正在寻找完美的夏日葡萄酒？拿一罐吧。我们将探索一些我们最喜爱的罐装葡萄酒，以及它们为何是海滩包和露营包的完美搭档。该条目发布时间为 2021-06-23。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-5a01c6ba06449c87",
@@ -650,7 +701,11 @@
       "url": "https://winefolly.com/episode/expert-tips-on-choosing-dry-white-wines-video/",
       "canonical_url": "https://winefolly.com/episode/expert-tips-on-choosing-dry-white-wines-video",
       "published_at": "2021-04-09T00:52:33Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
@@ -658,7 +713,11 @@
       "sample": false,
       "title_zh": "关于选择干白葡萄酒的专家建议（视频）",
       "excerpt_zh": "了解一些专家建议，学习如何根据品质和口感选择干白葡萄酒。本视频将比较葡萄品种和酿酒工艺对白葡萄酒的影响。",
+<<<<<<< HEAD
       "summary_zh": "据Wine Folly报道：关于选择干白葡萄酒的专家建议（视频）了解一些专家建议，学习如何根据品质和口感选择干白葡萄酒。本视频将比较葡萄品种和酿酒工艺对白葡萄酒的影响。该条目发布时间为 2021-04-09，详情请以原文为准（待核验线索）。"
+=======
+      "summary_zh": "据Wine Folly报道：关于选择干白葡萄酒的专家建议（视频）了解一些专家建议，学习如何根据品质和口感选择干白葡萄酒。本视频将比较葡萄品种和酿酒工艺对白葡萄酒的影响。该条目发布时间为 2021-04-09。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-38a8675efc07b815",
@@ -1485,15 +1544,25 @@
       "url": "https://winefolly.com/wine-pairing/hot-wines-hot-wings-pairing-wine-and-wings/",
       "canonical_url": "https://winefolly.com/wine-pairing/hot-wines-hot-wings-pairing-wine-and-wings",
       "published_at": "2020-08-19T21:30:35Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
       "tier": "S1",
       "sample": false,
+<<<<<<< HEAD
       "title_zh": "热葡萄酒，热辣鸡翅：葡萄酒与鸡翅的搭配",
       "excerpt_zh": "开一瓶漂亮的葡萄酒来搭配辣鸡翅，这并不是一个常见的联想。但信不信由你，葡萄酒和鸡翅的搭配比你想象的要容易，也更美味！",
       "summary_zh": "据Wine Folly报道：热葡萄酒，热辣鸡翅：葡萄酒与鸡翅的搭配开一瓶漂亮的葡萄酒来搭配辣鸡翅，这并不是一个常见的联想。但信不信由你，葡萄酒和鸡翅的搭配比你想象的要容易，也更美味！该条目发布时间为 2020-08-19，详情请以原文为准（待核验线索）。"
+=======
+      "title_zh": "热红酒，热辣鸡翅：葡萄酒与鸡翅的搭配",
+      "excerpt_zh": "开一瓶漂亮的葡萄酒来搭配辣鸡翅，这并不是一个常见的联想。但信不信由你，葡萄酒和鸡翅的搭配比你想象的要容易，味道也更美味！",
+      "summary_zh": "据Wine Folly报道：热红酒，热辣鸡翅：葡萄酒与鸡翅的搭配开一瓶漂亮的葡萄酒来搭配辣鸡翅，这并不是一个常见的联想。但信不信由你，葡萄酒和鸡翅的搭配比你想象的要容易，味道也更美味！该条目发布时间为 2020-08-19。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-81dfa92003b7cc8c",
@@ -1705,15 +1774,25 @@
       "url": "https://winefolly.com/lifestyle/50-of-the-most-eye-rolling-wine-snob-moments/",
       "canonical_url": "https://winefolly.com/lifestyle/50-of-the-most-eye-rolling-wine-snob-moments",
       "published_at": "2020-06-09T10:13:53Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
       "tier": "S1",
       "sample": false,
+<<<<<<< HEAD
       "title_zh": "50个最令人无语的葡萄酒装腔时刻",
       "excerpt_zh": "以下是我们找到的50个最令人恼火、最疯狂、最搞笑的葡萄酒装腔作势时刻。",
       "summary_zh": "据Wine Folly报道：50个最令人无语的葡萄酒装腔时刻以下是我们找到的50个最令人恼火、最疯狂、最搞笑的葡萄酒装腔作势时刻。该条目发布时间为 2020-06-09，详情请以原文为准（待核验线索）。"
+=======
+      "title_zh": "50个最令人翻白眼的葡萄酒装腔作势时刻",
+      "excerpt_zh": "以下是我们找到的 50 个最令人恼火、最荒谬和最搞笑的葡萄酒装腔作势时刻。",
+      "summary_zh": "据Wine Folly报道：50个最令人翻白眼的葡萄酒装腔作势时刻以下是我们找到的 50 个最令人恼火、最荒谬和最搞笑的葡萄酒装腔作势时刻。该条目发布时间为 2020-06-09。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-606ce360eca9c7cf",
@@ -1725,15 +1804,24 @@
       "url": "https://winefolly.com/deep-dive/wine-and-health-a-bio-psycho-social-perspective/",
       "canonical_url": "https://winefolly.com/deep-dive/wine-and-health-a-bio-psycho-social-perspective",
       "published_at": "2020-05-26T05:37:38Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
       "tier": "S1",
       "sample": false,
       "title_zh": "葡萄酒与健康：生物-心理-社会学视角",
+<<<<<<< HEAD
       "excerpt_zh": "葡萄酒与健康背后的真相是什么？从“法国悖论”到地中海饮食，再到最新的衰老科学，让我们深入了解这场争论。",
       "summary_zh": "据Wine Folly报道：葡萄酒与健康：生物-心理-社会学视角葡萄酒与健康背后的真相是什么？从“法国悖论”到地中海饮食，再到最新的衰老科学，让我们深入了解这场争论。该条目发布时间为 2020-05-26，详情请以原文为准（待核验线索）。"
+=======
+      "excerpt_zh": "葡萄酒与健康背后的真相是什么？从“法国悖论”到地中海式饮食，再到最新的衰老科学，让我们深入了解这场争论。",
+      "summary_zh": "据Wine Folly报道：葡萄酒与健康：生物-心理-社会学视角葡萄酒与健康背后的真相是什么？从“法国悖论”到地中海式饮食，再到最新的衰老科学，让我们深入了解这场争论。该条目发布时间为 2020-05-26。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-56639f4f09efef83",
@@ -1745,7 +1833,11 @@
       "url": "https://winefolly.com/episode/love-pinot-grigio-discover-4-great-alternatives-video/",
       "canonical_url": "https://winefolly.com/episode/love-pinot-grigio-discover-4-great-alternatives-video",
       "published_at": "2020-05-22T00:33:30Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [
         {
@@ -1760,7 +1852,11 @@
       "sample": false,
       "title_zh": "喜欢灰皮诺？探索 4 款绝佳替代品（视频）",
       "excerpt_zh": "如果您喜欢新西兰的长相思或意大利的灰皮诺，那么您应该了解这 4 种鲜为人知的白葡萄酒品种。",
+<<<<<<< HEAD
       "summary_zh": "据Wine Folly报道：喜欢灰皮诺？探索 4 款绝佳替代品（视频）如果您喜欢新西兰的长相思或意大利的灰皮诺，那么您应该了解这 4 种鲜为人知的白葡萄酒品种。该条目发布时间为 2020-05-22，涉及新西兰，详情请以原文为准（待核验线索）。"
+=======
+      "summary_zh": "据Wine Folly报道：喜欢灰皮诺？探索 4 款绝佳替代品（视频）如果您喜欢新西兰的长相思或意大利的灰皮诺，那么您应该了解这 4 种鲜为人知的白葡萄酒品种。该条目发布时间为 2020-05-22，涉及新西兰。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-d7c5a0f93f20405c",
@@ -1772,7 +1868,11 @@
       "url": "https://winefolly.com/wine-pairing/wine-and-chinese-food-7-delicious-pairings/",
       "canonical_url": "https://winefolly.com/wine-pairing/wine-and-chinese-food-7-delicious-pairings",
       "published_at": "2020-05-17T00:20:02Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
@@ -1780,7 +1880,11 @@
       "sample": false,
       "title_zh": "葡萄酒与中餐：7种美味搭配",
       "excerpt_zh": "将葡萄酒与中餐搭配可能不是世界上最显而易见的搭配，但正确的选择可以让您的外卖更上一层楼！",
+<<<<<<< HEAD
       "summary_zh": "据Wine Folly报道：葡萄酒与中餐：7种美味搭配将葡萄酒与中餐搭配可能不是世界上最显而易见的搭配，但正确的选择可以让您的外卖更上一层楼！该条目发布时间为 2020-05-17，详情请以原文为准（待核验线索）。"
+=======
+      "summary_zh": "据Wine Folly报道：葡萄酒与中餐：7种美味搭配将葡萄酒与中餐搭配可能不是世界上最显而易见的搭配，但正确的选择可以让您的外卖更上一层楼！该条目发布时间为 2020-05-17。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-405b5327bd7b3e6f",
@@ -1792,7 +1896,11 @@
       "url": "https://winefolly.com/deep-dive/some-science-to-wine-aromas/",
       "canonical_url": "https://winefolly.com/deep-dive/some-science-to-wine-aromas",
       "published_at": "2020-05-15T02:17:10Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
@@ -1800,7 +1908,11 @@
       "sample": false,
       "title_zh": "一些巧妙的科学知识，帮助您辨别葡萄酒的香气",
       "excerpt_zh": "让我们通过葡萄酒香气背后的科学来了解葡萄酒香气。事实证明，那些淡淡的水果、花朵和“矿物”气息有助于我们剖析一款葡萄酒。",
+<<<<<<< HEAD
       "summary_zh": "据Wine Folly报道：一些巧妙的科学知识，帮助您辨别葡萄酒的香气让我们通过葡萄酒香气背后的科学来了解葡萄酒香气。事实证明，那些淡淡的水果、花朵和“矿物”气息有助于我们剖析一款葡萄酒。该条目发布时间为 2020-05-15，详情请以原文为准（待核验线索）。"
+=======
+      "summary_zh": "据Wine Folly报道：一些巧妙的科学知识，帮助您辨别葡萄酒的香气让我们通过葡萄酒香气背后的科学来了解葡萄酒香气。事实证明，那些淡淡的水果、花朵和“矿物”气息有助于我们剖析一款葡萄酒。该条目发布时间为 2020-05-15。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-c5525dab73144b8c",
@@ -1812,15 +1924,24 @@
       "url": "https://winefolly.com/deep-dive/concrete-egg-fermenters-classic-or-cracked-fad/",
       "canonical_url": "https://winefolly.com/deep-dive/concrete-egg-fermenters-classic-or-cracked-fad",
       "published_at": "2020-04-27T21:46:21Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
       "tier": "S1",
       "sample": false,
       "title_zh": "混凝土蛋形发酵罐：经典之作还是昙花一现？",
+<<<<<<< HEAD
       "excerpt_zh": "混凝土蛋形发酵罐：创新酿酒的最新趋势之一？还是注定要像“蘑菇头”发型一样昙花一现的潮流？",
       "summary_zh": "据Wine Folly报道：混凝土蛋形发酵罐：经典之作还是昙花一现？混凝土蛋形发酵罐：创新酿酒的最新趋势之一？还是注定要像“蘑菇头”发型一样昙花一现的潮流？该条目发布时间为 2020-04-27，详情请以原文为准（待核验线索）。"
+=======
+      "excerpt_zh": "混凝土蛋形发酵罐：创新酿酒的最新潮流之一？还是注定要像“蘑菇头”发型一样昙花一现的潮流？",
+      "summary_zh": "据Wine Folly报道：混凝土蛋形发酵罐：经典之作还是昙花一现？混凝土蛋形发酵罐：创新酿酒的最新潮流之一？还是注定要像“蘑菇头”发型一样昙花一现的潮流？该条目发布时间为 2020-04-27。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-578f86f100d5fcd4",
@@ -1832,7 +1953,11 @@
       "url": "https://winefolly.com/tips/savvy-sauvignon-blanc-substitutes/",
       "canonical_url": "https://winefolly.com/tips/savvy-sauvignon-blanc-substitutes",
       "published_at": "2020-04-25T03:57:28Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
@@ -1840,7 +1965,11 @@
       "sample": false,
       "title_zh": "明智的霞多丽替代品",
       "excerpt_zh": "还记得第一次被长相思浓郁的香气扑面而来时的感觉吗？您一直在其他葡萄酒中追寻这种味道吗？那么这份清单就是为您准备的！",
+<<<<<<< HEAD
       "summary_zh": "据Wine Folly报道：明智的霞多丽替代品还记得第一次被长相思浓郁的香气扑面而来时的感觉吗？您一直在其他葡萄酒中追寻这种味道吗？那么这份清单就是为您准备的！该条目发布时间为 2020-04-25，详情请以原文为准（待核验线索）。"
+=======
+      "summary_zh": "据Wine Folly报道：明智的霞多丽替代品还记得第一次被长相思浓郁的香气扑面而来时的感觉吗？您一直在其他葡萄酒中追寻这种味道吗？那么这份清单就是为您准备的！该条目发布时间为 2020-04-25。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     },
     {
       "item_id": "intel-9f31cf8247d98e13",
@@ -1852,15 +1981,24 @@
       "url": "https://winefolly.com/wine-pairing/wine-with-mexican-food-starting-with-the-basics/",
       "canonical_url": "https://winefolly.com/wine-pairing/wine-with-mexican-food-starting-with-the-basics",
       "published_at": "2020-04-23T21:12:23Z",
+<<<<<<< HEAD
       "captured_at": "2026-12-17T06:46:47Z",
+=======
+      "captured_at": "2026-12-17T06:49:49Z",
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
       "language": "en",
       "entities": [],
       "status": "pending",
       "tier": "S1",
       "sample": false,
       "title_zh": "墨西哥美食佐葡萄酒：从基础开始",
+<<<<<<< HEAD
       "excerpt_zh": "想在享用墨西哥玉米饼时尝试玛格丽特鸡尾酒以外的饮品吗？以下指南将帮助您不再凭空猜测，轻松将您最喜爱的葡萄酒与墨西哥美食搭配。",
       "summary_zh": "据Wine Folly报道：墨西哥美食佐葡萄酒：从基础开始想在享用墨西哥玉米饼时尝试玛格丽特鸡尾酒以外的饮品吗？以下指南将帮助您不再凭空猜测，轻松将您最喜爱的葡萄酒与墨西哥美食搭配。该条目发布时间为 2020-04-23，详情请以原文为准（待核验线索）。"
+=======
+      "excerpt_zh": "想在享用墨西哥玉米饼时尝试一下玛格丽特鸡尾酒以外的饮品吗？以下指南将帮助您不再凭空猜测如何将您最喜爱的葡萄酒与墨西哥美食搭配。",
+      "summary_zh": "据Wine Folly报道：墨西哥美食佐葡萄酒：从基础开始想在享用墨西哥玉米饼时尝试一下玛格丽特鸡尾酒以外的饮品吗？以下指南将帮助您不再凭空猜测如何将您最喜爱的葡萄酒与墨西哥美食搭配。该条目发布时间为 2020-04-23。"
+>>>>>>> 941da72 (refactor(radar): remove "待核验线索" labels from intelligence items)
     }
   ]
 }

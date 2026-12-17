@@ -61,9 +61,9 @@ def make_summary(item: dict[str, Any]) -> str:
     if entities:
         tail.append("涉及" + "、".join(entities[:3]))
     if tail:
-        parts.append("该条目" + "，".join(tail) + "，详情请以原文为准（待核验线索）。")
+        parts.append("该条目" + "，".join(tail) + "。")
     else:
-        parts.append("该条目为采集线索，详情请以原文为准（待核验）。")
+        parts.append("该条目为采集线索。")
     summary = "".join(parts)
     return summary[:420]
 

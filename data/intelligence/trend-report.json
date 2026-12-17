@@ -1,7 +1,7 @@
 {
   "analysis_date": "2026-12-17",
   "period_days": 7,
-  "total_items_analyzed": 141,
+  "total_items_analyzed": 142,
   "entity_trends": {
     "top_entities": [
       {
@@ -23,6 +23,10 @@
       {
         "entity": "意大利",
         "count": 4
+      },
+      {
+        "entity": "中国",
+        "count": 3
       },
       {
         "entity": "贺兰山东麓（宁夏）",
@@ -49,10 +53,6 @@
         "count": 3
       },
       {
-        "entity": "中国",
-        "count": 2
-      },
-      {
         "entity": "博若莱",
         "count": 2
       },
@@ -67,6 +67,12 @@
     ],
     "emerging_topics": [
       {
+        "entity": "中国",
+        "recent_count": 3,
+        "older_count": 0,
+        "trend": "emerging"
+      },
+      {
         "entity": "贺兰山东麓（宁夏）",
         "recent_count": 3,
         "older_count": 0,
@@ -80,12 +86,12 @@
       {
         "source_id": "src-winefolly",
         "count": 84,
-        "percentage": 59.6
+        "percentage": 59.2
       },
       {
         "source_id": "src-decanter",
         "count": 38,
-        "percentage": 27.0
+        "percentage": 26.8
       },
       {
         "source_id": "src-jancis-robinson",
@@ -94,8 +100,8 @@
       },
       {
         "source_id": "src-google-news-ningxia",
-        "count": 4,
-        "percentage": 2.8
+        "count": 5,
+        "percentage": 3.5
       }
     ],
     "publisher_distribution": [
@@ -116,6 +122,10 @@
         "count": 2
       },
       {
+        "publisher": "中国日报网",
+        "count": 1
+      },
+      {
         "publisher": "凤凰网",
         "count": 1
       },
@@ -124,15 +134,15 @@
         "count": 1
       }
     ],
-    "diversity_score": 0.72,
+    "diversity_score": 0.73,
     "unique_sources": 4,
-    "unique_publishers": 6
+    "unique_publishers": 7
   },
   "quality_patterns": {
     "grade_distribution": {},
     "average_confidence": 0,
     "average_entities_per_item": 0.5,
-    "items_with_entities": 55,
+    "items_with_entities": 56,
     "items_without_entities": 86
   },
   "coverage_gaps": {
@@ -170,10 +180,10 @@
       "法国": 7,
       "新西兰": 6,
       "意大利": 4,
+      "中国": 3,
       "阿根廷": 3,
       "南非": 3,
       "奥地利": 3,
-      "中国": 2,
       "西班牙": 2,
       "巴西": 2,
       "澳大利亚": 1,
@@ -184,6 +194,6 @@
   },
   "recommendations": [
     "Consider adding sources covering: 罗讷河谷, 卢瓦尔河谷, 托斯卡纳, 皮埃蒙特, 威尼托",
-    "Emerging topics to monitor: 贺兰山东麓（宁夏）"
+    "Emerging topics to monitor: 中国, 贺兰山东麓（宁夏）"
   ]
 }
