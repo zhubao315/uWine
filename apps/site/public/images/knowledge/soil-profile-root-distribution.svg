@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="820" height="620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .layer-label { font: 500 14px system-ui, sans-serif; fill: #ffffff; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #2d3748; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #4a5568; }
+      .root-fine { stroke: #8b6f47; stroke-width: 1.5; fill: none; opacity: 0.9; }
+      .root-coarse { stroke: #6b5430; stroke-width: 2.5; fill: none; opacity: 0.8; }
+      .root-deep { stroke: #5a4525; stroke-width: 2; fill: none; opacity: 0.7; }
+      .water-arrow { stroke: #3b82f6; stroke-width: 1.5; fill: none; opacity: 0.6; marker-end: url(#arrowhead); }
+      .depth-line { stroke: #9ca3af; stroke-width: 1; stroke-dasharray: 4,4; }
+    </style>
+    <marker id="arrowhead" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6" opacity="0.6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="410" y="28" text-anchor="middle" class="title">葡萄园土壤剖面与根系分布</text>
+
+  <!-- Depth scale on left -->
+  <g transform="translate(30, 60)">
+    <text x="0" y="15" class="caption">深度</text>
+    <line x1="20" y1="25" x2="20" y2="540" stroke="#9ca3af" stroke-width="1"/>
+    
+    <text x="25" y="60" class="caption">0 cm</text>
+    <line x1="15" y1="55" x2="25" y2="55" class="depth-line"/>
+    
+    <text x="25" y="135" class="caption">30 cm</text>
+    <line x1="15" y1="130" x2="25" y2="130" class="depth-line"/>
+    
+    <text x="25" y="235" class="caption">60 cm</text>
+    <line x1="15" y1="230" x2="25" y2="230" class="depth-line"/>
+    
+    <text x="25" y="385" class="caption">120 cm</text>
+    <line x1="15" y1="380" x2="25" y2="380" class="depth-line"/>
+    
+    <text x="25" y="505" class="caption">&gt;150 cm</text>
+    <line x1="15" y1="500" x2="25" y2="500" class="depth-line"/>
+  </g>
+
+  <!-- Soil Profile Layers -->
+  <g transform="translate(80, 60)">
+    
+    <!-- O Layer - Organic -->
+    <rect x="0" y="40" width="380" height="50" fill="#4a3728" rx="3"/>
+    <text x="15" y="68" class="layer-label">O 层 — 有机质层</text>
+    <text x="200" y="68" class="detail" fill="#e5e7eb">枯枝落叶、腐殖质</text>
+    
+    <!-- A Layer - Topsoil -->
+    <rect x="0" y="95" width="380" height="130" fill="#6b5430" rx="3"/>
+    <text x="15" y="125" class="layer-label">A 层 — 表土层</text>
+    <text x="15" y="145" class="detail" fill="#e5e7eb">矿物质 + 有机质混合，生物活动最活跃</text>
+    <text x="15" y="165" class="detail" fill="#fbbf24">→ 细根密集区：吸收 80% 水分和养分</text>
+    <text x="15" y="185" class="detail" fill="#e5e7eb">耕作扰动层（plow layer）约 20-30 cm</text>
+    
+    <!-- E Layer - Eluviation -->
+    <rect x="0" y="230" width="380" height="60" fill="#9ca3af" rx="3"/>
+    <text x="15" y="255" class="layer-label">E 层 — 淋溶层</text>
+    <text x="15" y="275" class="detail" fill="#1f2937">矿物质被淋洗至此下层，颜色较浅</text>
+    
+    <!-- B Layer - Subsoil -->
+    <rect x="0" y="295" width="380" height="140" fill="#a0826d" rx="3"/>
+    <text x="15" y="325" class="layer-label">B 层 — 淀积层</text>
+    <text x="15" y="345" class="detail" fill="#1f2937">黏粒、铁铝氧化物积累，质地较紧实</text>
+    <text x="15" y="365" class="detail" fill="#fbbf24">→ 粗根主导：负责水分输送</text>
+    <text x="15" y="385" class="detail" fill="#1f2937">某些产区存在钙积层（Bh）限制根系深扎</text>
+    
+    <!-- C Layer - Parent Material -->
+    <rect x="0" y="440" width="380" height="80" fill="#d1d5db" rx="3"/>
+    <text x="15" y="465" class="layer-label">C 层 — 母质层</text>
+    <text x="15" y="485" class="detail" fill="#1f2937">部分风化的岩石碎片</text>
+    
+    <!-- R Layer - Bedrock -->
+    <rect x="0" y="525" width="380" height="60" fill="#6b7280" rx="3"/>
+    <text x="15" y="555" class="layer-label">R 层 — 基岩</text>
+    <text x="15" y="575" class="detail" fill="#e5e7eb">未风化母岩</text>
+  </g>
+
+  <!-- Root System Visualization -->
+  <g transform="translate(480, 60)">
+    
+    <!-- Fine roots in A layer (0-30cm) -->
+    <g class="root-fine">
+      <path d="M 50 80 Q 45 100 40 120"/>
+      <path d="M 60 80 Q 58 105 55 130"/>
+      <path d="M 70 80 Q 72 100 75 125"/>
+      <path d="M 80 80 Q 85 110 90 135"/>
+      <path d="M 90 80 Q 88 105 85 130"/>
+      <path d="M 100 80 Q 105 115 110 140"/>
+    </g>
+    
+    <!-- Coarse roots in B layer (30-60cm) -->
+    <g class="root-coarse">
+      <path d="M 70 140 Q 68 180 65 220"/>
+      <path d="M 90 140 Q 92 185 95 230"/>
+      <path d="M 110 140 Q 108 175 105 210"/>
+    </g>
+    
+    <!-- Deep roots (60-120cm+) -->
+    <g class="root-deep">
+      <path d="M 85 230 Q 83 290 80 350 Q 78 400 75 450"/>
+      <path d="M 95 230 Q 97 300 100 370 Q 102 420 105 470"/>
+    </g>
+    
+    <!-- Water movement arrows -->
+    <g class="water-arrow">
+      <path d="M 160 90 L 160 180"/>
+      <path d="M 180 200 L 180 320"/>
+      <path d="M 200 340 L 200 480"/>
+    </g>
+    
+    <!-- Annotations -->
+    <text x="220" y="105" class="detail">细根密集区</text>
+    <text x="220" y="120" class="caption">吸收主要水分养分</text>
+    
+    <text x="220" y="195" class="detail">粗根过渡带</text>
+    <text x="220" y="210" class="caption">水分输送通道</text>
+    
+    <text x="220" y="365" class="detail">深层根系</text>
+    <text x="220" y="380" class="caption">干旱年份关键水源</text>
+    
+    <text x="145" y="75" class="caption" fill="#3b82f6">↓ 重力水下渗</text>
+  </g>
+
+  <!-- Key Insights Panel -->
+  <g transform="translate(80, 600)">
+    <rect width="700" height="1" fill="#e5e7eb"/>
+    <text x="0" y="25" class="caption">
+      根系水平扩展距离通常是冠幅的 1.5-2 倍 · 相邻葡萄园行间根系可能交叉 → 密度设计需考虑此因素
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="410" y="610" text-anchor="middle" class="caption">
+    土壤剖面发生层（O/A/E/B/C/R）与葡萄根系垂直分布的对应关系
+  </text>
+</svg>

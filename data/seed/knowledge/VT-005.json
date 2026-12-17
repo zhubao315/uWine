@@ -47,7 +47,8 @@
       "id": "VT-003",
       "title_zh": "葡萄园土壤剖面图",
       "type": "diagram",
-      "status": "planned"
+      "status": "completed",
+      "src": "/images/knowledge/soil-profile-root-distribution.svg"
     },
     {
       "id": "VT-011",

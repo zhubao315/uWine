@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .caption { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .vine { stroke: #6b7c5e; stroke-width: 2.5; fill: none; stroke-linecap: round; }
+      .trunk { stroke: #8b6f47; stroke-width: 4; fill: none; stroke-linecap: round; }
+      .wire { stroke: #9ca3af; stroke-width: 1.5; fill: none; }
+      .post { stroke: #a0826d; stroke-width: 3; fill: none; }
+      .ground { fill: #e8dcc4; opacity: 0.6; }
+      .fruit { fill: #7c3aed; opacity: 0.7; }
+      .panel { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1; rx: 6; }
+    </style>
+  </defs>
+
+  <!-- Title -->
+  <text x="450" y="28" text-anchor="middle" class="title">四种主流架式系统对比</text>
+
+  <!-- VSP System -->
+  <g transform="translate(40, 60)">
+    <rect width="190" height="380" class="panel"/>
+    <text x="95" y="25" text-anchor="middle" class="label">VSP 直立新梢定位</text>
+    
+    <!-- Ground -->
+    <ellipse cx="95" cy="340" rx="70" ry="8" class="ground"/>
+    
+    <!-- Posts -->
+    <line x1="60" y1="80" x2="60" y2="340" class="post"/>
+    <line x1="130" y1="80" x2="130" y2="340" class="post"/>
+    
+    <!-- Wires -->
+    <line x1="50" y1="100" x2="140" y2="100" class="wire"/>
+    <line x1="50" y1="140" x2="140" y2="140" class="wire"/>
+    <line x1="50" y1="180" x2="140" y2="180" class="wire"/>
+    <line x1="50" y1="220" x2="140" y2="220" class="wire"/>
+    
+    <!-- Trunk -->
+    <path d="M 95 340 L 95 260" class="trunk"/>
+    
+    <!-- Vertical shoots -->
+    <line x1="85" y1="260" x2="85" y2="100" class="vine"/>
+    <line x1="95" y1="260" x2="95" y2="100" class="vine"/>
+    <line x1="105" y1="260" x2="105" y2="100" class="vine"/>
+    
+    <!-- Fruit zones -->
+    <ellipse cx="85" cy="160" rx="4" ry="8" class="fruit"/>
+    <ellipse cx="95" cy="170" rx="4" ry="8" class="fruit"/>
+    <ellipse cx="105" cy="165" rx="4" ry="8" class="fruit"/>
+    
+    <!-- Features -->
+    <text x="20" y="365" class="caption">✓ 气流贯通，病害压力低</text>
+    <text x="20" y="378" class="caption">✓ 机械化友好</text>
+  </g>
+
+  <!-- H-Type System -->
+  <g transform="translate(260, 60)">
+    <rect width="190" height="380" class="panel"/>
+    <text x="95" y="25" text-anchor="middle" class="label">H 型双臂架</text>
+    
+    <!-- Ground -->
+    <ellipse cx="95" cy="340" rx="70" ry="8" class="ground"/>
+    
+    <!-- Posts -->
+    <line x1="95" y1="80" x2="95" y2="340" class="post"/>
+    
+    <!-- Horizontal arms -->
+    <line x1="40" y1="160" x2="150" y2="160" class="wire"/>
+    <line x1="40" y1="200" x2="150" y2="200" class="wire"/>
+    
+    <!-- Trunk -->
+    <path d="M 95 340 L 95 200" class="trunk"/>
+    
+    <!-- Bilateral arms -->
+    <path d="M 95 200 Q 70 180 50 160" class="vine"/>
+    <path d="M 95 200 Q 120 180 140 160" class="vine"/>
+    
+    <!-- Downward shoots -->
+    <line x1="50" y1="160" x2="50" y2="220" class="vine"/>
+    <line x1="70" y1="165" x2="70" y2="225" class="vine"/>
+    <line x1="120" y1="165" x2="120" y2="225" class="vine"/>
+    <line x1="140" y1="160" x2="140" y2="220" class="vine"/>
+    
+    <!-- Fruit zones -->
+    <ellipse cx="50" cy="190" rx="4" ry="8" class="fruit"/>
+    <ellipse cx="70" cy="195" rx="4" ry="8" class="fruit"/>
+    <ellipse cx="120" cy="195" rx="4" ry="8" class="fruit"/>
+    <ellipse cx="140" cy="190" rx="4" ry="8" class="fruit"/>
+    
+    <!-- Features -->
+    <text x="20" y="365" class="caption">✓ 叶果比灵活调整</text>
+    <text x="20" y="378" class="caption">△ 通风略差于 VSP</text>
+  </g>
+
+  <!-- Gobelet System -->
+  <g transform="translate(480, 60)">
+    <rect width="190" height="380" class="panel"/>
+    <text x="95" y="25" text-anchor="middle" class="label">Gobelet 杯状无架式</text>
+    
+    <!-- Ground -->
+    <ellipse cx="95" cy="340" rx="70" ry="8" class="ground"/>
+    
+    <!-- Trunk -->
+    <path d="M 95 340 L 95 240 Q 80 220 70 200" class="trunk"/>
+    <path d="M 95 240 Q 110 220 120 200" class="trunk"/>
+    
+    <!-- Radiating arms -->
+    <path d="M 70 200 Q 50 180 40 160" class="vine"/>
+    <path d="M 70 200 Q 60 170 55 140" class="vine"/>
+    <path d="M 70 200 Q 75 165 80 130" class="vine"/>
+    
+    <path d="M 120 200 Q 140 180 150 160" class="vine"/>
+    <path d="M 120 200 Q 130 170 135 140" class="vine"/>
+    <path d="M 120 200 Q 115 165 110 130" class="vine"/>
+    
+    <!-- Fruit clusters near ground -->
+    <ellipse cx="45" cy="175" rx="5" ry="9" class="fruit"/>
+    <ellipse cx="80" cy="145" rx="5" ry="9" class="fruit"/>
+    <ellipse cx="145" cy="175" rx="5" ry="9" class="fruit"/>
+    <ellipse cx="110" cy="145" rx="5" ry="9" class="fruit"/>
+    
+    <!-- Features -->
+    <text x="20" y="365" class="caption">✓ 初始成本极低，抗旱强</text>
+    <text x="20" y="378" class="caption">✗ 果实近地面，病害风险高</text>
+  </g>
+
+  <!-- Pergola System -->
+  <g transform="translate(700, 60)">
+    <rect width="190" height="380" class="panel"/>
+    <text x="95" y="25" text-anchor="middle" class="label">Pergola 棚架式</text>
+    
+    <!-- Ground -->
+    <ellipse cx="95" cy="340" rx="70" ry="8" class="ground"/>
+    
+    <!-- Posts -->
+    <line x1="50" y1="120" x2="50" y2="340" class="post"/>
+    <line x1="140" y1="120" x2="140" y2="340" class="post"/>
+    
+    <!-- Horizontal canopy -->
+    <line x1="40" y1="120" x2="150" y2="120" class="wire"/>
+    <line x1="40" y1="140" x2="150" y2="140" class="wire"/>
+    
+    <!-- Trunks -->
+    <path d="M 70 340 L 70 200 Q 65 160 60 120" class="trunk"/>
+    <path d="M 120 340 L 120 200 Q 125 160 130 120" class="trunk"/>
+    
+    <!-- Canopy spread -->
+    <path d="M 60 120 Q 80 110 95 108 Q 110 110 130 120" class="vine" stroke-width="3"/>
+    
+    <!-- Hanging fruit clusters -->
+    <line x1="75" y1="140" x2="75" y2="180" class="vine"/>
+    <line x1="95" y1="140" x2="95" y2="190" class="vine"/>
+    <line x1="115" y1="140" x2="115" y2="180" class="vine"/>
+    
+    <ellipse cx="75" cy="185" rx="6" ry="10" class="fruit"/>
+    <ellipse cx="95" cy="195" rx="6" ry="10" class="fruit"/>
+    <ellipse cx="115" cy="185" rx="6" ry="10" class="fruit"/>
+    
+    <!-- Features -->
+    <text x="20" y="365" class="caption">✓ 独特遮阴与通风平衡</text>
+    <text x="20" y="378" class="caption">✗ 建造成本极高，采收困难</text>
+  </g>
+
+  <!-- Footer note -->
+  <text x="450" y="490" text-anchor="middle" class="caption">
+    架式选择取决于气候、地形、机械化程度与目标风格 — 无普适最优解
+  </text>
+</svg>

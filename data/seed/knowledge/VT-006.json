@@ -47,7 +47,8 @@
       "id": "VT-007",
       "title_zh": "海拔、坡度和坡向影响图",
       "type": "diagram",
-      "status": "planned"
+      "status": "completed",
+      "src": "/images/knowledge/topography-microclimate.svg"
     }
   ],
   "data_points": [

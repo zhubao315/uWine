@@ -47,7 +47,8 @@
       "id": "VT-006",
       "title_zh": "葡萄藤架式和整枝方式对比图",
       "type": "diagram",
-      "status": "planned"
+      "status": "completed",
+      "src": "/images/knowledge/trellis-systems-comparison.svg"
     }
   ],
   "data_points": [

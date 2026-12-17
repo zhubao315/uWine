@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="860" height="580" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .mountain { fill: #d1d5db; stroke: #9ca3af; stroke-width: 1.5; }
+      .valley { fill: #e8dcc4; opacity: 0.5; }
+      .vine-row { stroke: #6b7c5e; stroke-width: 2; fill: none; }
+      .sun-ray { stroke: #fbbf24; stroke-width: 1.5; fill: none; opacity: 0.7; marker-end: url(#arrow-yellow); }
+      .cold-air { stroke: #3b82f6; stroke-width: 1.5; fill: none; opacity: 0.6; marker-end: url(#arrow-blue); }
+      .wind-arrow { stroke: #8b5cf6; stroke-width: 1.5; fill: none; opacity: 0.5; marker-end: url(#arrow-purple); }
+    </style>
+    <marker id="arrow-yellow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <polygon points="0 0, 5 2.5, 0 5" fill="#fbbf24" opacity="0.7"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <polygon points="0 0, 5 2.5, 0 5" fill="#3b82f6" opacity="0.6"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <polygon points="0 0, 5 2.5, 0 5" fill="#8b5cf6" opacity="0.5"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="430" y="28" text-anchor="middle" class="title">地形三要素对葡萄园微气候的影响</text>
+
+  <!-- Cross-section landscape -->
+  <g transform="translate(60, 70)">
+    
+    <!-- Mountain profile -->
+    <path d="M 0 350 L 80 280 L 160 200 L 240 140 L 320 100 L 400 80 L 480 100 L 560 140 L 640 200 L 720 280 L 740 350 Z" 
+          class="mountain"/>
+    
+    <!-- Valley floor -->
+    <rect x="0" y="350" width="740" height="40" class="valley"/>
+    
+    <!-- Elevation markers on left -->
+    <g transform="translate(-40, 0)">
+      <text x="20" y="90" class="caption">高海拔</text>
+      <text x="20" y="105" class="detail">冷凉、UV 强</text>
+      
+      <text x="20" y="200" class="caption">中海拔</text>
+      <text x="20" y="215" class="detail">温度适中</text>
+      
+      <text x="20" y="340" class="caption">谷底</text>
+      <text x="20" y="355" class="detail">霜患风险高</text>
+    </g>
+    
+    <!-- Temperature gradient lines -->
+    <line x1="100" y1="260" x2="640" y2="260" stroke="#ef4444" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+    <text x="650" y="265" class="caption" fill="#ef4444">等温线</text>
+    
+    <!-- Vine rows at different elevations -->
+    <!-- High elevation -->
+    <g transform="translate(380, 90)">
+      <line x1="0" y1="0" x2="40" y2="0" class="vine-row"/>
+      <text x="50" y="5" class="detail">海拔 600m+</text>
+    </g>
+    
+    <!-- Mid elevation -->
+    <g transform="translate(200, 190)">
+      <line x1="0" y1="0" x2="40" y2="0" class="vine-row"/>
+      <text x="50" y="5" class="detail">海拔 300-500m</text>
+    </g>
+    
+    <!-- Valley floor -->
+    <g transform="translate(80, 340)">
+      <line x1="0" y1="0" x2="40" y2="0" class="vine-row"/>
+      <text x="50" y="5" class="detail">谷底 &lt;200m</text>
+    </g>
+    
+    <!-- Sun rays showing aspect effect -->
+    <g transform="translate(680, 40)">
+      <circle cx="0" cy="0" r="12" fill="#fbbf24" opacity="0.8"/>
+      <text x="-15" y="-20" class="label">太阳</text>
+    </g>
+    
+    <!-- South-facing slope (left side in northern hemisphere) -->
+    <g>
+      <path d="M 680 60 Q 600 120 520 180" class="sun-ray"/>
+      <path d="M 680 70 Q 580 140 480 220" class="sun-ray"/>
+      <text x="560" y="130" class="detail" fill="#f59e0b">南坡（北半球）</text>
+      <text x="560" y="145" class="caption">日照多、蒸发强</text>
+    </g>
+    
+    <!-- North-facing slope (right side) -->
+    <g>
+      <path d="M 680 90 Q 620 160 560 240" class="sun-ray" opacity="0.4"/>
+      <text x="600" y="200" class="detail" fill="#6b7280">北坡</text>
+      <text x="600" y="215" class="caption">日照少、保水好</text>
+    </g>
+    
+    <!-- Cold air drainage (katabatic flow) -->
+    <g>
+      <path d="M 320 120 Q 280 180 240 260 Q 200 320 160 350" class="cold-air"/>
+      <path d="M 400 110 Q 360 170 320 250 Q 280 310 240 345" class="cold-air"/>
+      <text x="180" y="290" class="detail" fill="#3b82f6">冷空气下沉</text>
+      <text x="180" y="305" class="caption">夜间积聚于谷底</text>
+    </g>
+    
+    <!-- Frost pocket indicator -->
+    <ellipse cx="140" cy="355" rx="60" ry="12" fill="#3b82f6" opacity="0.15"/>
+    <text x="90" y="375" class="detail" fill="#3b82f6">霜患区</text>
+    
+    <!-- Inversion layer -->
+    <line x1="40" y1="300" x2="280" y2="300" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="6,3" opacity="0.6"/>
+    <text x="290" y="305" class="detail" fill="#8b5cf6">逆温层</text>
+    <text x="290" y="320" class="caption">防霜风扇有效区</text>
+    
+    <!-- Wind flow -->
+    <g>
+      <path d="M 100 180 Q 200 175 300 170" class="wind-arrow"/>
+      <text x="310" y="175" class="detail" fill="#8b5cf6">坡风</text>
+    </g>
+    
+    <!-- Slope gradient indicators -->
+    <g transform="translate(480, 280)">
+      <line x1="0" y1="0" x2="60" y2="30" stroke="#9ca3af" stroke-width="1"/>
+      <text x="70" y="20" class="detail">陡坡 &gt;30%</text>
+      <text x="70" y="35" class="caption">侵蚀风险高</text>
+    </g>
+    
+    <g transform="translate(160, 320)">
+      <line x1="0" y1="0" x2="40" y2="5" stroke="#9ca3af" stroke-width="1"/>
+      <text x="-80" y="15" class="detail">缓坡 &lt;10%</text>
+    </g>
+  </g>
+
+  <!-- Key Principles Panel -->
+  <g transform="translate(60, 470)">
+    <rect width="740" height="80" fill="#f9fafb" stroke="#e5e7eb" rx="6"/>
+    
+    <text x="20" y="25" class="label">地形评估的判断顺序</text>
+    
+    <text x="20" y="45" class="detail">
+      1. 霜冻风险（排除性）→ 谷底洼地可能完全不可种植
+    </text>
+    <text x="20" y="62" class="detail">
+      2. 坡向与日照 → 决定品种成熟潜力与水分需求
+    </text>
+    <text x="400" y="45" class="detail">
+      3. 坡度与侵蚀 → 影响土壤深度与机械化可行性
+    </text>
+    <text x="400" y="62" class="detail">
+      4. 海拔与温度梯度 → 调节生长季长度与成熟度
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="430" y="570" text-anchor="middle" class="caption">
+    地形通过再分配日照、热量与冷空气创造局部微气候 — 同一纬度内可相差数个气候带
+  </text>
+</svg>
