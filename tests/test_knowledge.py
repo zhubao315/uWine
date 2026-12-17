@@ -271,5 +271,89 @@ class TestSicilyDeck(unittest.TestCase):
             self.assertIn("region-sicily", e["parent_ids"])
 
 
+class TestKnowledgeIntegrity(unittest.TestCase):
+    """Guards for the 24-chapter knowledge corpus.
+
+    These catch the failure modes that actually happened during authoring:
+    references to ids that do not exist, boilerplate duplicated between the
+    markdown body and the structured arrays, and internal pipeline paths
+    leaking into user-facing strings.
+    """
+
+    def articles(self):
+        out = []
+        for p in sorted((ROOT / "data" / "seed" / "knowledge").glob("*.json")):
+            out.append(json.loads(p.read_text(encoding="utf-8")))
+        return out
+
+    def test_two_modules_of_twelve(self):
+        arts = self.articles()
+        self.assertEqual(len(arts), 24)
+        for cat in ("viticulture", "winemaking"):
+            chaps = sorted(a["chapter"] for a in arts if a["category"] == cat)
+            self.assertEqual(len(chaps), 12, cat)
+            self.assertEqual(len(set(chaps)), 12, cat)
+
+    def test_no_dangling_variable_references(self):
+        """`v03-grape-varieties` once pointed at nothing; the anchor never existed."""
+        valid = {v["id"] for v in json.loads((ROOT / "data" / "curated" / "variables.json").read_text(encoding="utf-8"))["variables"]}
+        self.assertEqual(len(valid), 12)
+        for a in self.articles():
+            for rel in a.get("related_entities") or []:
+                if rel["type"] == "variable":
+                    self.assertIn(rel["id"], valid, f"{a['id']} -> {rel['id']}")
+            for v in a.get("framework_variables") or []:
+                self.assertIn(v, valid, f"{a['id']} framework {v}")
+
+    def test_no_dangling_article_references(self):
+        ids = {a["id"] for a in self.articles()}
+        for a in self.articles():
+            for rel in a.get("related_entities") or []:
+                if rel["type"] == "article":
+                    self.assertIn(rel["id"], ids, f"{a['id']} -> {rel['id']}")
+
+    def test_body_does_not_duplicate_structured_sections(self):
+        """The template strips these; if they were absent the strip would be a no-op."""
+        for a in self.articles():
+            body = a.get("body") or ""
+            for section in ("常见误区与科学纠正", "关联知识", "参考资料"):
+                self.assertIn(f"## {section}", body, f"{a['id']} 缺 {section}")
+
+    def test_structured_arrays_are_populated(self):
+        for a in self.articles():
+            self.assertTrue(a.get("key_concepts"), a["id"])
+            self.assertTrue(a.get("common_misconceptions"), a["id"])
+            self.assertTrue(a.get("references"), a["id"])
+            self.assertTrue(a.get("related_entities"), a["id"])
+            self.assertGreaterEqual(len(a.get("data_points") or []), 3, a["id"])
+
+    def test_no_internal_paths_in_user_facing_strings(self):
+        """`data/raw/*.json` and `scripts/*.py` are how we built it, not what readers need."""
+        import re
+
+        pat = re.compile(r"data/raw/|scripts/collect_")
+        for a in self.articles():
+            for field in ("summary", "title_zh"):
+                if a.get(field):
+                    self.assertIsNone(pat.search(a[field]), f"{a['id']}.{field}")
+            for dp in a.get("data_points") or []:
+                self.assertIsNone(pat.search(dp.get("source") or ""), f"{a['id']} data_point source")
+
+    def test_data_points_carry_provenance(self):
+        allowed = {"cited", "institution", "unverified"}
+        for a in self.articles():
+            for dp in a.get("data_points") or []:
+                self.assertIn(dp.get("provenance"), allowed, f"{a['id']} {dp.get('metric')}")
+                # A number without conditions or scope is not interpretable.
+                self.assertTrue(dp.get("conditions") or dp.get("scope"), f"{a['id']} {dp.get('metric')}")
+
+    def test_completed_diagrams_exist_on_disk(self):
+        for a in self.articles():
+            for g in a.get("diagrams") or []:
+                if g.get("status") == "completed":
+                    asset = ROOT / "apps" / "site" / "public" / (g.get("src") or "").lstrip("/")
+                    self.assertTrue(asset.exists(), f"{a['id']} {g['src']}")
+
+
 if __name__ == "__main__":
     unittest.main()

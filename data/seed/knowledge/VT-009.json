@@ -115,6 +115,12 @@
       "type": "article",
       "id": "VT-003",
       "relation": "integrates_with_canopy_management_of"
+    },
+    {
+      "type": "article",
+      "id": "WM-011",
+      "relation": "affects_downstream",
+      "relation_zh": "影响下游工艺"
     }
   ],
   "framework_variables": [

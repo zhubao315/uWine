@@ -122,6 +122,12 @@
       "type": "article",
       "id": "VT-005",
       "relation": "depends_on_soil_of"
+    },
+    {
+      "type": "article",
+      "id": "VT-009",
+      "relation": "constrains",
+      "relation_zh": "限定可行路径"
     }
   ],
   "framework_variables": [

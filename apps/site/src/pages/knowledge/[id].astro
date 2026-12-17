@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { getKnowledgeArticles, type KnowledgeArticleData } from '../../lib/data';
+import { getKnowledgeArticles, getVariables, type KnowledgeArticleData } from '../../lib/data';
 
 export function getStaticPaths() {
   return getKnowledgeArticles().map((article) => ({
@@ -131,7 +131,6 @@ function normalizeGlyphs(html: string): string {
   return out;
 }
 
-const bodyHtml = article.body ? renderBody(article.body) : '';
 
 // Provenance disclosure: not every data point resolves to a listed reference.
 const PROVENANCE_LABEL: Record<string, string> = {
@@ -177,7 +176,19 @@ function withAnchors(html: string): string {
   });
 }
 const seenIds = new Set<string>();
-const bodyWithAnchors = normalizeGlyphs(withAnchors(bodyHtml));
+
+// Every article's markdown ends with three boilerplate sections — 常见误区,
+// 关联知识, 参考资料 — that the template also renders from structured arrays.
+// Rendering both meant the reader saw the same misconceptions twice and two
+// reference lists with different lengths. The structured versions win: they are
+// the ones the outline, the collapsible panels and the link checker read.
+const TAIL_SECTIONS = ['常见误区与科学纠正', '关联知识', '参考资料'];
+function stripTailSections(md: string): string {
+  const idx = TAIL_SECTIONS.map((s) => md.search(new RegExp(`^##\\s+${s}\\s*$`, 'm'))).filter((i) => i > 0);
+  return idx.length ? md.slice(0, Math.min(...idx)).trimEnd() : md;
+}
+
+const bodyWithAnchors = normalizeGlyphs(withAnchors(renderBody(stripTailSections(article.body ?? ''))));
 
 // Sibling navigation within the same module
 const siblings = getKnowledgeArticles()
@@ -187,9 +198,11 @@ const idx = siblings.findIndex((a) => a.id === article.id);
 const prev = idx > 0 ? siblings[idx - 1] : undefined;
 const next = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : undefined;
 
-// Resolve related entities to real titles. "文章 VT-004" tells the reader
-// nothing; the chapter title does.
+// Resolve related entities to real titles. "文章 VT-004" and
+// "12 Variables · v04-terroir" both tell the reader nothing — they are internal
+// keys. The chapter title and the variable's own name do.
 const allArticles = getKnowledgeArticles();
+const allVariables = getVariables();
 function relatedLink(rel: { type: string; id: string }): { href: string; label: string } | null {
   if (rel.type === 'article') {
     const target = allArticles.find((a) => a.id === rel.id);
@@ -199,7 +212,11 @@ function relatedLink(rel: { type: string; id: string }): { href: string; label: 
     };
   }
   if (rel.type === 'variable') {
-    return { href: href(`framework#${rel.id}`), label: `12 Variables · ${rel.id}` };
+    const v = allVariables.find((x) => x.id === rel.id);
+    return {
+      href: href(`framework/#${rel.id}`),
+      label: v ? `第 ${v.chapter} 章 · ${v.chapter_name ?? v.zh}` : rel.id,
+    };
   }
   return null;
 }
@@ -297,7 +314,7 @@ const navOutline = outline.filter((h) => !NAV_SKIP.has(h));
     )}
 
     {/* ---- 分：正文 ---- */}
-    {bodyHtml && (
+    {bodyWithAnchors && (
       <div class="max-w-none" set:html={bodyWithAnchors} />
     )}
 
@@ -435,8 +452,14 @@ const navOutline = outline.filter((h) => !NAV_SKIP.has(h));
               {(article.related_entities ?? []).map((rel) => {
                 const link = relatedLink(rel);
                 return link ? (
-                  <li>
-                    <a href={link.href} class="text-sm text-vine-dark underline-offset-4 hover:underline">{link.label}</a>
+                  <li class="text-sm leading-relaxed">
+                    <a href={link.href} class="text-vine-dark underline-offset-4 hover:underline">{link.label}</a>
+                    {/* A bare list of links gives the reader nothing to decide on.
+                        The relation says whether it is a prerequisite, a contrast
+                        or an example — but only when we actually know. The 67
+                        machine-generated relation keys are internal and unreadable,
+                        so they render as nothing rather than as noise. */}
+                    {rel.relation_zh && <span class="text-ink/55"> · {rel.relation_zh}</span>}
                   </li>
                 ) : null;
               })}

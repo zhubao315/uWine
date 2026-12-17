@@ -157,7 +157,7 @@
   "framework_variables": [
     "v04-terroir",
     "v05-vintage",
-    "v03-grape-varieties"
+    "v03-variety"
   ],
   "references": [
     {

@@ -115,6 +115,18 @@
       "type": "article",
       "id": "WM-009",
       "relation": "lees_separation_resets_microbial_load_trajectory"
+    },
+    {
+      "type": "article",
+      "id": "VT-008",
+      "relation": "mirrors_field_risk_of",
+      "relation_zh": "与田间风险互为镜像"
+    },
+    {
+      "type": "article",
+      "id": "WM-010",
+      "relation": "follows",
+      "relation_zh": "在其之后"
     }
   ],
   "framework_variables": [

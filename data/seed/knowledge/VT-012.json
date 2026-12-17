@@ -167,11 +167,17 @@
       "type": "article",
       "id": "VT-005",
       "relation": "shows_soil_interactions_in"
+    },
+    {
+      "type": "article",
+      "id": "WM-012",
+      "relation": "paired_with",
+      "relation_zh": "配套阅读"
     }
   ],
   "framework_variables": [
     "v04-terroir",
-    "v03-grape-varieties",
+    "v03-variety",
     "v05-vintage"
   ],
   "references": [

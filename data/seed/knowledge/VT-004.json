@@ -124,7 +124,20 @@
     {
       "type": "article",
       "id": "VT-005",
-      "relation": "interacts_with"
+      "relation": "interacts_with",
+      "relation_zh": "相互作用"
+    },
+    {
+      "type": "article",
+      "id": "VT-011",
+      "relation": "amplified_by",
+      "relation_zh": "在气候变化下被放大"
+    },
+    {
+      "type": "article",
+      "id": "WM-007",
+      "relation": "enables",
+      "relation_zh": "是其所指条件的产物"
     }
   ],
   "framework_variables": [

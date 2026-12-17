@@ -115,6 +115,18 @@
       "type": "article",
       "id": "WM-004",
       "relation": "MLF_avoidance_strategy_to_preserve_acidity_balance"
+    },
+    {
+      "type": "article",
+      "id": "VT-004",
+      "relation": "depends_on_conditions_from",
+      "relation_zh": "依赖其所描述的条件"
+    },
+    {
+      "type": "article",
+      "id": "WM-003",
+      "relation": "shares_must_handling_with",
+      "relation_zh": "共享果汁处理环节"
     }
   ],
   "framework_variables": [

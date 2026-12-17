@@ -122,6 +122,24 @@
       "type": "module",
       "id": "winemaking",
       "relation": "provides_input_to"
+    },
+    {
+      "type": "article",
+      "id": "WM-001",
+      "relation": "feeds_into",
+      "relation_zh": "为其提供原料基础"
+    },
+    {
+      "type": "article",
+      "id": "WM-002",
+      "relation": "sets_structure_for",
+      "relation_zh": "决定其萃取目标"
+    },
+    {
+      "type": "article",
+      "id": "VT-011",
+      "relation": "shifts_with",
+      "relation_zh": "随其变化"
     }
   ],
   "framework_variables": [

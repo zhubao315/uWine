@@ -115,6 +115,12 @@
       "type": "article",
       "id": "WM-009",
       "relation": "lees_contact_kinetics_comparison_traditional_vs_tank_method"
+    },
+    {
+      "type": "article",
+      "id": "WM-010",
+      "relation": "gates_bottling_of",
+      "relation_zh": "决定其能否装瓶"
     }
   ],
   "framework_variables": [

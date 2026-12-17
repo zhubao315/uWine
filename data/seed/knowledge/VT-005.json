@@ -128,6 +128,18 @@
       "type": "article",
       "id": "VT-009",
       "relation": "foundation_for_sustainability"
+    },
+    {
+      "type": "article",
+      "id": "VT-002",
+      "relation": "decided_at_planting",
+      "relation_zh": "在定植时一次性决定"
+    },
+    {
+      "type": "article",
+      "id": "VT-012",
+      "relation": "expressed_in",
+      "relation_zh": "在产区表达中可见"
     }
   ],
   "framework_variables": [

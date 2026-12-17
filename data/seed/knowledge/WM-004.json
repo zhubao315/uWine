@@ -115,6 +115,12 @@
       "type": "article",
       "id": "WM-003",
       "relation": "MLF_decision_in_white_winemaking_context"
+    },
+    {
+      "type": "article",
+      "id": "WM-005",
+      "relation": "interacts_with",
+      "relation_zh": "相互作用"
     }
   ],
   "framework_variables": [

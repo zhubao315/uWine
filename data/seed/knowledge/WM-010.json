@@ -115,6 +115,18 @@
       "type": "article",
       "id": "WM-009",
       "relation": "lees_separation_residual_particles_stabilization_pathway"
+    },
+    {
+      "type": "article",
+      "id": "WM-011",
+      "relation": "depends_on",
+      "relation_zh": "以其为前提"
+    },
+    {
+      "type": "article",
+      "id": "WM-006",
+      "relation": "is_optional_for",
+      "relation_zh": "对其为可选"
     }
   ],
   "framework_variables": [

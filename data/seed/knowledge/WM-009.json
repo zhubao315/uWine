@@ -115,6 +115,12 @@
       "type": "article",
       "id": "WM-005",
       "relation": "micro_oxygenation_synergy_with_lees_interaction_in_barrel_aging"
+    },
+    {
+      "type": "article",
+      "id": "WM-010",
+      "relation": "precedes",
+      "relation_zh": "在其之前"
     }
   ],
   "framework_variables": [

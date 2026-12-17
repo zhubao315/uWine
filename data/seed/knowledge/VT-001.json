@@ -117,8 +117,9 @@
   "related_entities": [
     {
       "type": "variable",
-      "id": "v03-grape-varieties",
-      "relation": "foundation_for"
+      "id": "v03-variety",
+      "relation": "foundation_for",
+      "relation_zh": "为该章提供基础"
     },
     {
       "type": "variable",
@@ -128,11 +129,18 @@
     {
       "type": "article",
       "id": "VT-010",
-      "relation": "prerequisite_for"
+      "relation": "prerequisite_for",
+      "relation_zh": "是理解该章的前提"
+    },
+    {
+      "type": "article",
+      "id": "WM-001",
+      "relation": "prerequisite_for",
+      "relation_zh": "是理解该章的前提"
     }
   ],
   "framework_variables": [
-    "v03-grape-varieties",
+    "v03-variety",
     "v04-terroir"
   ],
   "references": [

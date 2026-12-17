@@ -195,8 +195,8 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
       setNotice('请至少填写场景或个人观察。');
       return;
     }
-    setNotice('');
-    if (editingId) {
+    const wasEditing = Boolean(editingId);
+    if (wasEditing) {
       persist(records.map((r) => (r.id === editingId ? {
         ...r, variableId, scenario: scenario.trim(), wineIdentity: wineIdentity.trim(),
         conditions: conditions.trim(), observations: observations.trim(),
@@ -217,6 +217,9 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
       };
       persist([rec, ...records]);
     }
+    // Confirm the write. Clearing the notice here left the user with a form
+    // that silently emptied and no way to tell whether anything was saved.
+    setNotice(wasEditing ? '已更新。' : '已记录。');
     setObservations('');
     setConclusion('');
   }

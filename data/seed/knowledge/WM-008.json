@@ -115,11 +115,17 @@
       "type": "article",
       "id": "WM-005",
       "relation": "oak_aging_context_for_flor_and_oxidative_styles"
+    },
+    {
+      "type": "article",
+      "id": "WM-011",
+      "relation": "raises_risk_in",
+      "relation_zh": "在其场景中放大风险"
     }
   ],
   "framework_variables": [
     "v07-oxygen-time",
-    "v03-grape-varieties"
+    "v03-variety"
   ],
   "references": [
     {

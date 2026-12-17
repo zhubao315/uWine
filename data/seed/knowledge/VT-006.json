@@ -122,6 +122,12 @@
       "type": "article",
       "id": "VT-005",
       "relation": "influences_soil_distribution_of"
+    },
+    {
+      "type": "article",
+      "id": "VT-011",
+      "relation": "matters_more_under",
+      "relation_zh": "在此条件下更关键"
     }
   ],
   "framework_variables": [

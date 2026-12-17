@@ -122,6 +122,12 @@
       "type": "article",
       "id": "VT-010",
       "relation": "optimizes_ripening_for"
+    },
+    {
+      "type": "article",
+      "id": "VT-008",
+      "relation": "shares_scope_with",
+      "relation_zh": "作用范围重叠"
     }
   ],
   "framework_variables": [

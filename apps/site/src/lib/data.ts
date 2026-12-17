@@ -466,7 +466,7 @@ export interface KnowledgeArticleData {
   scientific_principles?: string[];
   data_points?: KnowledgeDataPoint[];
   common_misconceptions?: KnowledgeMisconception[];
-  related_entities?: { type: string; id: string; relation?: string }[];
+  related_entities?: { type: string; id: string; relation?: string; relation_zh?: string }[];
   framework_variables?: string[];
   diagrams?: KnowledgeDiagram[];
   references?: KnowledgeReference[];
