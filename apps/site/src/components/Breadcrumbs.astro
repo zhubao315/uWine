@@ -7,6 +7,23 @@ interface Props {
   items: CrumbItem[];
 }
 const { items } = Astro.props;
+
+// BreadcrumbList structured data (Prompt 11 / GEO). Emitted only when the
+// component actually receives a breadcrumb trail — pages without one get
+// nothing, rather than an empty or fabricated schema.
+const siteUrl = (Astro.site ?? new URL('https://uwine.example')).toString().replace(/\/$/, '');
+const breadcrumbSchema = items.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: items.map((item, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: item.label,
+        ...(item.href ? { item: new URL(item.href, siteUrl).toString() } : {}),
+      })),
+    }
+  : null;
 ---
 
 <nav class="text-sm text-ink/78" aria-label="面包屑">
@@ -23,3 +40,6 @@ const { items } = Astro.props;
     ))}
   </ol>
 </nav>
+{breadcrumbSchema && (
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+)}

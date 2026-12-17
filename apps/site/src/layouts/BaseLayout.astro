@@ -17,6 +17,35 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://uwine.examp
 const pathNow = Astro.url.pathname;
 const isActive = (p: string) => (p === '' ? pathNow === base : pathNow.startsWith(`${base}${p}`));
 
+// Site-wide structured data (Prompt 11 / GEO). Only entities that genuinely
+// exist are declared: no fake products, reviews, ratings, or events.
+// Organization + WebSite apply to every page; page-level schemas (DefinedTerm,
+// BreadcrumbList) are emitted by the individual pages that have the data.
+const siteUrl = (Astro.site ?? new URL('https://uwine.example')).toString().replace(/\/$/, '');
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'uWine',
+  url: `${siteUrl}${base}`,
+  description: '葡萄酒知识与产业情报平台：12 Variables 方法论、世界产区图谱、Wine Radar 行业情报。',
+  foundingLocation: { '@type': 'Place', name: 'China' },
+};
+const webSiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'uWine',
+  url: `${siteUrl}${base}`,
+  inLanguage: ['zh-CN', 'en'],
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: {
+      '@type': 'EntryPoint',
+      urlTemplate: `${siteUrl}${base}knowledge/?q={search_term_string}`,
+    },
+    'query-input': 'required name=search_term_string',
+  },
+};
+
 // Primary navigation (unified 2026-12-16): 知识 / 产区 / 情报 / 12变量 / 品鉴 / 产业合作.
 // Logo links home; Docs/About/Me live in the footer. Sub-routes highlight
 // their parent via prefix match (isActive above).
@@ -70,6 +99,8 @@ const nav = [
       rel="stylesheet"
     />
     <meta name="generator" content={Astro.generator} />
+    <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(webSiteSchema)} />
   </head>
   <body class="pb-16 font-sans antialiased lg:pb-0">
     <a
