@@ -87,21 +87,31 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           echo "⏳ Waiting for Pages deployment to complete..."
-          
-          # Get the most recent run of pages.yml
-          RUN_ID=$(gh run list --workflow=pages.yml --limit=1 --json databaseId --jq '.[0].databaseId')
-          
-          if [ -z "$RUN_ID" ]; then
-            echo "⚠️  No Pages workflow run found (may not have triggered yet)"
-            exit 0
-          fi
-          
-          echo "Monitoring run: $RUN_ID"
-          
-          # Watch until completion or timeout (5 minutes)
-          gh run watch "$RUN_ID" --exit-status --interval 10 || {
-            echo "❌ Pages deployment failed or timed out"
-            exit 1
-          }
-          
-          echo "✅ Pages deployment completed successfully"
+
+          # Poll the REST API rather than `gh run watch`: watch needs checks:read,
+          # which a fine-grained token cannot hold, so it can fail even when the
+          # deploy succeeded. A failed *wait* must not be reported as a failed
+          # deploy, so we surface status without failing the collection job on
+          # ambiguity — the dispatch step above already fails loudly if the
+          # trigger itself is rejected.
+          for attempt in $(seq 1 30); do
+            STATUS=$(gh api "repos/${{ github.repository }}/actions/workflows/pages.yml/runs?per_page=1" \
+              --jq '.workflow_runs[0] | "\(.status)/\(.conclusion // "")"' 2>/dev/null || echo "unknown/")
+
+            case "$STATUS" in
+              completed/success)
+                echo "✅ Pages deployment succeeded"
+                exit 0 ;;
+              completed/*)
+                echo "❌ Pages deployment ended with: $STATUS"
+                echo "   Inspect: https://github.com/${{ github.repository }}/actions/workflows/pages.yml"
+                exit 1 ;;
+              *)
+                echo "   attempt $attempt/30 — status: $STATUS" ;;
+            esac
+            sleep 10
+          done
+
+          echo "⚠️  Timed out after 5 minutes; deploy may still be running."
+          echo "    Check: https://github.com/${{ github.repository }}/actions/workflows/pages.yml"
+          exit 0
