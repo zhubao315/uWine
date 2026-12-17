@@ -200,8 +200,36 @@ export default function SommelierPicker({ candidates }: Props) {
   const set = (key: keyof Prefs) => (e: React.ChangeEvent<HTMLSelectElement>) =>
     setPrefs((p) => ({ ...p, [key]: e.target.value }));
 
+  const presets: { label: string; prefs: Prefs }[] = [
+    { label: '牛排晚餐', prefs: { color: 'red', body: 'full', tannin: 'high', acidity: '', food: 'red_meat' } },
+    { label: '清爽白葡萄酒', prefs: { color: 'white', body: 'light', tannin: '', acidity: 'high', food: 'shellfish' } },
+    { label: '轻松小酌', prefs: { color: '', body: 'light', tannin: 'low', acidity: '', food: '' } },
+    { label: '宴客红葡萄酒', prefs: { color: 'red', body: '', tannin: '', acidity: '', food: 'red_meat' } },
+  ];
+
+  const applyPreset = (preset: Prefs) => {
+    setPrefs(preset);
+    setSubmitted(true);
+  };
+
   return (
     <div className="rounded-lg border border-sun/70 bg-white/70 p-5">
+      <div className="mb-4">
+        <p className="mb-2 text-sm font-semibold text-ink">快速开始</p>
+        <div className="flex flex-wrap gap-2">
+          {presets.map((preset) => (
+            <button
+              key={preset.label}
+              type="button"
+              onClick={() => applyPreset(preset.prefs)}
+              className="rounded-full border border-vine-dark/40 bg-white px-4 py-1.5 text-sm font-medium text-vine-dark transition hover:bg-vine-dark hover:text-white"
+            >
+              {preset.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
         <label className="flex flex-col gap-1 text-sm">
           <span className="font-semibold text-ink">颜色</span>
