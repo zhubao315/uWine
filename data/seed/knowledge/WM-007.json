@@ -42,7 +42,15 @@
     "冰晶分离时糖度从20°Brix浓缩至35-40°Brix，酸度同步浓缩但沉淀风险增加",
     "德国Mosel Riesling BA残糖100-150g/L但TA仍保持8-12g/L，证明高酸是关键平衡要素"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "WM-007-D1",
+      "title_zh": "三种甜型葡萄酒路径对比",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/sweet-wine-paths.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "贵腐果粒最终出汁率",

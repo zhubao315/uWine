@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="540" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 14px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .panel { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1; rx: 8; }
+      .grape { fill: #7c3aed; opacity: 0.7; }
+      .concentrate { fill: #dc2626; opacity: 0.6; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+      .time-bar { fill: #e5e7eb; rx: 3; }
+      .time-fill { fill: #8b5cf6; opacity: 0.7; rx: 3; }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">三种甜型葡萄酒路径：条件控制与浓缩机制</text>
+
+  <!-- Noble Rot Path -->
+  <g transform="translate(30, 60)">
+    <rect width="270" height="420" class="panel"/>
+    <text x="135" y="30" text-anchor="middle" class="label">贵腐菌（Botrytis cinerea）</text>
+    
+    <!-- Condition diagram -->
+    <g transform="translate(20, 50)">
+      <rect width="230" height="80" fill="#fef3c7" stroke="#f59e0b" rx="4"/>
+      <text x="115" y="20" text-anchor="middle" class="detail">微气候窗口</text>
+      <text x="15" y="40" class="caption">晨间：高湿（&gt;90% RH）→ 感染</text>
+      <text x="15" y="55" class="caption">日间：干燥通风 → 控水浓缩</text>
+      <text x="15" y="70" class="caption">交替循环数周 → 贵腐发展</text>
+    </g>
+    
+    <!-- Process flow -->
+    <g transform="translate(20, 150)">
+      <circle cx="40" cy="30" r="18" class="grape"/>
+      <text x="40" y="65" text-anchor="middle" class="caption">健康葡萄</text>
+      
+      <path d="M 70 30 L 100 30" class="arrow-flow"/>
+      
+      <circle cx="130" cy="30" r="18" fill="#9ca3af" opacity="0.5"/>
+      <circle cx="130" cy="30" r="12" class="concentrate"/>
+      <text x="130" y="65" text-anchor="middle" class="caption">感染初期</text>
+      
+      <path d="M 160 30 L 190 30" class="arrow-flow"/>
+      
+      <circle cx="220" cy="30" r="18" class="concentrate"/>
+      <text x="220" y="65" text-anchor="middle" class="caption">脱水浓缩</text>
+    </g>
+    
+    <!-- Key constraints -->
+    <g transform="translate(20, 240)">
+      <text x="0" y="15" class="detail">关键约束</text>
+      <text x="0" y="35" class="caption">✓ 地形与水体决定微气候</text>
+      <text x="0" y="50" class="caption">✓ 无法人工创造条件</text>
+      <text x="0" y="65" class="caption">✗ 分批采收 → 人工成本高</text>
+      <text x="0" y="80" class="caption">△ 气候变化影响窗口稳定性</text>
+    </g>
+    
+    <!-- Time scale -->
+    <g transform="translate(20, 340)">
+      <text x="0" y="15" class="detail">时间跨度</text>
+      <rect x="0" y="25" width="230" height="12" class="time-bar"/>
+      <rect x="0" y="25" width="180" height="12" class="time-fill"/>
+      <text x="0" y="55" class="caption">感染至采收：2-6 周（逐串成熟）</text>
+    </g>
+    
+    <!-- Examples -->
+    <text x="20" y="400" class="caption">代表产区：苏玳、托卡伊、卢瓦尔河谷</text>
+  </g>
+
+  <!-- Ice Wine Path -->
+  <g transform="translate(325, 60)">
+    <rect width="270" height="420" class="panel"/>
+    <text x="135" y="30" text-anchor="middle" class="label">自然冷冻（Ice Wine / Eiswein）</text>
+    
+    <!-- Condition diagram -->
+    <g transform="translate(20, 50)">
+      <rect width="230" height="80" fill="#dbeafe" stroke="#3b82f6" rx="4"/>
+      <text x="115" y="20" text-anchor="middle" class="detail">气候硬约束</text>
+      <text x="15" y="40" class="caption">葡萄在藤上自然冻结</text>
+      <text x="15" y="55" class="caption">温度 ≤ -7°C 持续数小时</text>
+      <text x="15" y="70" class="caption">水分以冰晶形式留存</text>
+    </g>
+    
+    <!-- Process flow -->
+    <g transform="translate(20, 150)">
+      <circle cx="40" cy="30" r="18" class="grape"/>
+      <text x="40" y="65" text-anchor="middle" class="caption">藤上成熟</text>
+      
+      <path d="M 70 30 L 100 30" class="arrow-flow"/>
+      
+      <!-- Frozen grape with ice crystals -->
+      <circle cx="130" cy="30" r="18" fill="#93c5fd" opacity="0.6"/>
+      <line x1="125" y1="25" x2="135" y2="35" stroke="#1e40af" stroke-width="1.5"/>
+      <line x1="135" y1="25" x2="125" y2="35" stroke="#1e40af" stroke-width="1.5"/>
+      <text x="130" y="65" text-anchor="middle" class="caption">自然冻结</text>
+      
+      <path d="M 160 30 L 190 30" class="arrow-flow"/>
+      
+      <!-- Press with ice separate -->
+      <rect x="205" y="18" width="30" height="24" fill="#bfdbfe" stroke="#3b82f6" rx="2"/>
+      <text x="220" y="33" text-anchor="middle" class="caption" fill="#1e40af">冰</text>
+      <text x="220" y="65" text-anchor="middle" class="caption">压榨分离</text>
+    </g>
+    
+    <!-- Key constraints -->
+    <g transform="translate(20, 240)">
+      <text x="0" y="15" class="detail">关键约束</text>
+      <text x="0" y="35" class="caption">✓ 寒冷气候产区专属</text>
+      <text x="0" y="50" class="caption">✗ 无法人工冷冻（非法）</text>
+      <text x="0" y="65" class="caption">✗ 气候变暖 → 窗口减少</text>
+      <text x="0" y="80" class="caption">△ 夜间采摘 →  labour 成本高</text>
+    </g>
+    
+    <!-- Time scale -->
+    <g transform="translate(20, 340)">
+      <text x="0" y="15" class="detail">时间跨度</text>
+      <rect x="0" y="25" width="230" height="12" class="time-bar"/>
+      <rect x="0" y="25" width="60" height="12" class="time-fill"/>
+      <text x="0" y="55" class="caption">冻结至压榨：数小时（必须防冻融）</text>
+    </g>
+    
+    <!-- Examples -->
+    <text x="20" y="400" class="caption">代表产区：德国摩泽尔、加拿安大略</text>
+  </g>
+
+  <!-- Appassimento Path -->
+  <g transform="translate(620, 60)">
+    <rect width="270" height="420" class="panel"/>
+    <text x="135" y="30" text-anchor="middle" class="label">风干（Appassimento / Vin Santo）</text>
+    
+    <!-- Condition diagram -->
+    <g transform="translate(20, 50)">
+      <rect width="230" height="80" fill="#fef2f2" stroke="#ef4444" rx="4"/>
+      <text x="115" y="20" text-anchor="middle" class="detail">收获后控制</text>
+      <text x="15" y="40" class="caption">葡萄采摘后脱水</text>
+      <text x="15" y="55" class="caption">通风架/室内controlled环境</text>
+      <text x="15" y="70" class="caption">时长 60-120+ 天</text>
+    </g>
+    
+    <!-- Process flow -->
+    <g transform="translate(20, 150)">
+      <circle cx="40" cy="30" r="18" class="grape"/>
+      <text x="40" y="65" text-anchor="middle" class="caption">正常采收</text>
+      
+      <path d="M 70 30 L 100 30" class="arrow-flow"/>
+      
+      <!-- Grape on rack -->
+      <rect x="115" y="20" width="30" height="4" fill="#9ca3af"/>
+      <circle cx="122" cy="30" r="6" fill="#a78bfa" opacity="0.6"/>
+      <circle cx="130" cy="30" r="6" fill="#a78bfa" opacity="0.6"/>
+      <circle cx="138" cy="30" r="6" fill="#a78bfa" opacity="0.6"/>
+      <text x="130" y="65" text-anchor="middle" class="caption">风干架</text>
+      
+      <path d="M 160 30 L 190 30" class="arrow-flow"/>
+      
+      <!-- Shriveled grape -->
+      <ellipse cx="220" cy="30" rx="14" ry="18" class="concentrate"/>
+      <text x="220" y="65" text-anchor="middle" class="caption">脱水浓缩</text>
+    </g>
+    
+    <!-- Key constraints -->
+    <g transform="translate(20, 240)">
+      <text x="0" y="15" class="detail">关键约束</text>
+      <text x="0" y="35" class="caption">✓ 气候要求最宽松</text>
+      <text x="0" y="50" class="caption">✓ 可人工控制脱水速率</text>
+      <text x="0" y="65" class="caption">✗ &gt;120 天 → 氧化风险激增</text>
+      <text x="0" y="80" class="caption">△ 仓储与时间占用成本高</text>
+    </g>
+    
+    <!-- Time scale -->
+    <g transform="translate(20, 340)">
+      <text x="0" y="15" class="detail">时间跨度</text>
+      <rect x="0" y="25" width="230" height="12" class="time-bar"/>
+      <rect x="0" y="25" width="200" height="12" class="time-fill"/>
+      <text x="0" y="55" class="caption">风干时长：60-120 天（需监控窗口）</text>
+    </g>
+    
+    <!-- Examples -->
+    <text x="20" y="400" class="caption">代表产区：威内托（阿马罗尼）</text>
+  </g>
+
+  <!-- Decision Framework Panel -->
+  <g transform="translate(30, 500)">
+    <rect width="860" height="1" fill="#e5e7eb"/>
+    <text x="0" y="25" class="label">路径选择判断顺序</text>
+    <text x="0" y="45" class="detail">
+      1. 先看有没有贵腐窗口（微气候硬约束）→ 2. 再看能不能自然冷冻（气候硬约束）→ 3. 最后才是风干（可人工控制但耗时）
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="535" text-anchor="middle" class="caption">
+    三条路径的成本结构完全不同：贵腐依赖分批采收人工，冰酒依赖气候风险，风干依赖仓储与时间占用
+  </text>
+</svg>
