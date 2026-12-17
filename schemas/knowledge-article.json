@@ -1,0 +1,194 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Knowledge Article",
+  "description": "uWine 专业知识文章数据结构",
+  "type": "object",
+  "required": ["id", "category", "title_zh", "title_en", "summary", "body", "references", "review_status", "updated_at"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(VT|WM|GV|HS|RG|TS)-[0-9]{3}$",
+      "description": "唯一标识符（VT=风土, WM=酿造, GV=品种, HS=历史, RG=产区, TS=品鉴）"
+    },
+    "category": {
+      "type": "string",
+      "enum": ["viticulture", "winemaking", "grape_varieties", "history", "regions", "tasting"],
+      "description": "所属知识域"
+    },
+    "subcategory": {
+      "type": "string",
+      "description": "子分类（如 soil, climate, fermentation）"
+    },
+    "chapter": {
+      "type": "string",
+      "pattern": "^0[1-6]\\.[0-9]{2}$",
+      "description": "章节编号（如 02.05）"
+    },
+    "title_zh": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100,
+      "description": "中文标题"
+    },
+    "title_en": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 150,
+      "description": "英文标题"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 50,
+      "maxLength": 300,
+      "description": "内容摘要（1-2句话）"
+    },
+    "body": {
+      "type": "string",
+      "minLength": 500,
+      "description": "正文内容（Markdown 格式）"
+    },
+    "key_concepts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["term_zh", "term_en", "definition"],
+        "properties": {
+          "term_zh": { "type": "string" },
+          "term_en": { "type": "string" },
+          "definition": { "type": "string" }
+        }
+      },
+      "description": "核心术语与定义"
+    },
+    "scientific_principles": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "科学原理要点"
+    },
+    "diagrams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title_zh", "type", "source"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^(VT|WM)-[0-9]{3}$" },
+          "title_zh": { "type": "string" },
+          "title_en": { "type": "string" },
+          "type": { "type": "string", "enum": ["diagram", "photo", "map", "chart"] },
+          "url": { "type": "string" },
+          "source": { "type": "string" },
+          "license": { "type": "string" },
+          "alt_text": { "type": "string" }
+        }
+      },
+      "description": "配图与图表"
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["region", "description"],
+        "properties": {
+          "region": { "type": "string" },
+          "region_id": { "type": "string", "description": "关联 Atlas 实体 ID" },
+          "description": { "type": "string" },
+          "key_points": { "type": "array", "items": { "type": "string" } }
+        }
+      },
+      "description": "典型案例（产区/酒庄）"
+    },
+    "data_points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["metric", "value", "unit", "source"],
+        "properties": {
+          "metric": { "type": "string" },
+          "value": { "type": ["number", "string"] },
+          "unit": { "type": "string" },
+          "conditions": { "type": "string", "description": "测量条件" },
+          "source": { "type": "string" },
+          "date": { "type": "string", "format": "date" }
+        }
+      },
+      "description": "关键数据指标（带来源）"
+    },
+    "common_misconceptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["misconception", "correction"],
+        "properties": {
+          "misconception": { "type": "string" },
+          "correction": { "type": "string" }
+        }
+      },
+      "description": "常见误区与纠正"
+    },
+    "related_entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "id"],
+        "properties": {
+          "type": { "type": "string", "enum": ["grape", "region", "winery", "variable", "article"] },
+          "id": { "type": "string" },
+          "relation": { "type": "string", "description": "关联类型（如 suitable_for, affects）" }
+        }
+      },
+      "description": "关联实体（品种、产区、变量等）"
+    },
+    "framework_variables": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^v[0-9]{2}-[a-z-]+$"
+      },
+      "description": "关联的 12 Variables ID"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "title"],
+        "properties": {
+          "source": { "type": "string", "description": "机构/作者" },
+          "title": { "type": "string" },
+          "url": { "type": "string" },
+          "date": { "type": "string" },
+          "accessed": { "type": "string", "format": "date" },
+          "type": { "type": "string", "enum": ["institution", "research_paper", "book", "official_document", "educational"] }
+        }
+      },
+      "minItems": 1,
+      "description": "参考文献（至少1条）"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": ["basic", "research", "case_study", "pending_verification"],
+      "description": "审核状态：basic=基础知识, research=专业研究, case_study=案例分析, pending_verification=待核验"
+    },
+    "license": {
+      "type": "string",
+      "default": "CC BY-SA 4.0",
+      "description": "内容许可"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "author": {
+      "type": "string",
+      "description": "作者/编辑"
+    },
+    "reading_time_minutes": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "预计阅读时间（分钟）"
+    }
+  }
+}
