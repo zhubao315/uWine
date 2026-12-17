@@ -42,7 +42,15 @@
     "每日bâtonnage相比每周1次的甘露蛋白释放增幅仅+30-40%，但硫化氢风险显著上升",
     "倒罐后24小时内溶解氧应控制在<0.5 mg/L以维持还原稳定性"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "WM-009-D1",
+      "title_zh": "酒泥管理与酵母自溶动力学",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/lees-management.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "理想酒泥厚度上限（浓郁型）",

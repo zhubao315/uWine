@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="560" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .stage { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1.5; rx: 6; }
+      .risk-zone { fill: #fee2e2; stroke: #ef4444; stroke-width: 1; opacity: 0.7; }
+      .benefit-zone { fill: #d1fae5; stroke: #10b981; stroke-width: 1; opacity: 0.7; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+      .yeast-cell { fill: #d1d5db; stroke: #6b7280; stroke-width: 1; }
+      .autolysis { fill: #fde047; opacity: 0.6; }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">酒泥管理：酵母自溶动力学与风险 - 收益平衡</text>
+
+  <!-- Autolysis Timeline -->
+  <g transform="translate(30, 60)">
+    <rect width="860" height="140" class="stage"/>
+    <text x="430" y="25" text-anchor="middle" class="label">酵母自溶时间轴（桶陈/罐陈期间）</text>
+    
+    <!-- Timeline bar -->
+    <rect x="40" y="45" width="780" height="12" fill="#e5e7eb" rx="6"/>
+    
+    <!-- Phase markers -->
+    <g transform="translate(40, 45)">
+      <!-- Live yeast phase -->
+      <rect x="0" y="0" width="180" height="12" fill="#86efac" opacity="0.6"/>
+      <text x="90" y="-8" text-anchor="middle" class="caption">活酵母期（0-3 个月）</text>
+      <text x="90" y="28" text-anchor="middle" class="detail">酒泥完整，还原环境形成</text>
+      
+      <!-- Early autolysis -->
+      <rect x="180" y="0" width="240" height="12" fill="#fde047" opacity="0.6"/>
+      <text x="300" y="-8" text-anchor="middle" class="caption">早期自溶（3-9 个月）</text>
+      <text x="300" y="28" text-anchor="middle" class="detail">细胞壁通透性增加，甘露蛋白释放</text>
+      
+      <!-- Active autolysis -->
+      <rect x="420" y="0" width="240" height="12" fill="#fb923c" opacity="0.6"/>
+      <text x="540" y="-8" text-anchor="middle" class="caption">活跃自溶（9-18 个月）</text>
+      <text x="540" y="28" text-anchor="middle" class="detail">细胞破裂，内容物大量释放</text>
+      
+      <!-- Late/complete autolysis -->
+      <rect x="660" y="0" width="120" height="12" fill="#f87171" opacity="0.6"/>
+      <text x="720" y="-8" text-anchor="middle" class="caption">完全自溶（&gt;18 个月）</text>
+      <text x="720" y="28" text-anchor="middle" class="detail">自溶产物平衡，苦味风险上升</text>
+    </g>
+    
+    <!-- Risk/benefit zones below timeline -->
+    <g transform="translate(40, 95)">
+      <rect x="0" y="0" width="360" height="30" class="risk-zone" rx="3"/>
+      <text x="180" y="20" text-anchor="middle" class="caption">还原臭风险窗口（H₂S 积累）</text>
+      
+      <rect x="420" y="0" width="360" height="30" class="benefit-zone" rx="3"/>
+      <text x="600" y="20" text-anchor="middle" class="caption">复杂度收益窗口（甘露蛋白 + 酒体丰富）</text>
+    </g>
+  </g>
+
+  <!-- Yeast Autolysis Mechanism -->
+  <g transform="translate(30, 220)">
+    <rect width="420" height="180" class="stage"/>
+    <text x="210" y="25" text-anchor="middle" class="label">自溶的微观机制</text>
+    
+    <!-- Cell stages -->
+    <g transform="translate(30, 45)">
+      <!-- Healthy cell -->
+      <ellipse cx="40" cy="30" rx="22" ry="28" class="yeast-cell"/>
+      <circle cx="40" cy="30" r="12" fill="#9ca3af"/>
+      <text x="40" y="75" text-anchor="middle" class="caption">健康细胞</text>
+      <text x="40" y="90" text-anchor="middle" class="detail">完整细胞壁</text>
+      
+      <path d="M 75 30 L 105 30" class="arrow-flow"/>
+      
+      <!-- Stressed cell -->
+      <ellipse cx="140" cy="30" rx="22" ry="28" fill="#fde047" stroke="#f59e0b"/>
+      <circle cx="140" cy="30" r="12" fill="#fb923c" opacity="0.7"/>
+      <line x1="130" y1="20" x2="150" y2="40" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="2,2"/>
+      <text x="140" y="75" text-anchor="middle" class="caption">应激细胞</text>
+      <text x="140" y="90" text-anchor="middle" class="detail">通透性增加</text>
+      
+      <path d="M 175 30 L 205 30" class="arrow-flow"/>
+      
+      <!-- Autolyzing cell -->
+      <ellipse cx="240" cy="30" rx="22" ry="28" fill="#fb923c" opacity="0.5" stroke="#ef4444" stroke-dasharray="3,3"/>
+      <circle cx="240" cy="30" r="12" fill="#f87171" opacity="0.6"/>
+      <path d="M 230 20 Q 240 30 250 20" stroke="#ef4444" stroke-width="1.5" fill="none"/>
+      <path d="M 230 40 Q 240 30 250 40" stroke="#ef4444" stroke-width="1.5" fill="none"/>
+      <text x="240" y="75" text-anchor="middle" class="caption">破裂细胞</text>
+      <text x="240" y="90" text-anchor="middle" class="detail">内容物释放</text>
+    </g>
+    
+    <!-- Released compounds -->
+    <g transform="translate(300, 50)">
+      <text x="0" y="10" class="detail">释放产物</text>
+      <text x="0" y="28" class="caption">• 甘露蛋白（酒体丰富）</text>
+      <text x="0" y="43" class="caption">• 氨基酸（酵母风味）</text>
+      <text x="0" y="58" class="caption">• 谷胱甘肽（抗氧化）</text>
+      <text x="0" y="73" class="caption">• 硫化物（H₂S 前体）⚠️</text>
+    </g>
+    
+    <text x="210" y="165" text-anchor="middle" class="detail">自溶速率受温度、酒精度、酒泥浓度与 pH 影响 — 温暖条件加速但风险同步上升</text>
+  </g>
+
+  <!-- Management Strategies -->
+  <g transform="translate(480, 220)">
+    <rect width="410" height="180" class="stage"/>
+    <text x="205" y="25" text-anchor="middle" class="label">管理策略：搅拌（Bâtonnage）决策</text>
+    
+    <!-- Decision tree -->
+    <g transform="translate(20, 45)">
+      <text x="0" y="15" class="detail">目标风格？</text>
+      
+      <!-- Branch 1: Fresh style -->
+      <path d="M 60 25 L 90 25 L 90 45" stroke="#10b981" stroke-width="1.5" fill="none"/>
+      <rect x="70" y="50" width="100" height="40" fill="#d1fae5" stroke="#10b981" rx="3"/>
+      <text x="120" y="65" text-anchor="middle" class="caption">清新果香型</text>
+      <text x="120" y="78" text-anchor="middle" class="detail">不搅拌或极少</text>
+      <text x="120" y="93" text-anchor="middle" class="caption">最小化酒泥接触</text>
+      
+      <!-- Branch 2: Textural complexity -->
+      <path d="M 60 25 L 220 25 L 220 45" stroke="#8b5cf6" stroke-width="1.5" fill="none"/>
+      <rect x="200" y="50" width="110" height="40" fill="#ede9fe" stroke="#8b5cf6" rx="3"/>
+      <text x="255" y="65" text-anchor="middle" class="caption">质地复杂型</text>
+      <text x="255" y="78" text-anchor="middle" class="detail">定期搅拌</text>
+      <text x="255" y="93" text-anchor="middle" class="caption">每周 - 每两周一次</text>
+    </g>
+    
+    <!-- Monitoring indicators -->
+    <g transform="translate(20, 145)">
+      <text x="0" y="12" class="detail">监控指标</text>
+      <text x="100" y="12" class="caption">• H₂S 气味（臭鸡蛋 = 预警）</text>
+      <text x="260" y="12" class="caption">• 酒泥颜色（棕色 = 正常，灰色 = 还原风险）</text>
+    </g>
+  </g>
+
+  <!-- Risk-Benefit Trade-off -->
+  <g transform="translate(30, 420)">
+    <rect width="860" height="100" fill="#f9fafb" stroke="#e5e7eb" rx="6"/>
+    <text x="20" y="25" class="label">酒泥管理的核心权衡</text>
+    
+    <!-- Left column: risks -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail" fill="#ef4444">不管理的风险</text>
+      <text x="0" y="33" class="caption">• 还原臭积累（H₂S → 硫醇 → 大蒜/洋葱味）</text>
+      <text x="0" y="48" class="caption">• 酒泥自溶不均 → 批次差异大</text>
+    </g>
+    
+    <!-- Right column: benefits -->
+    <g transform="translate(450, 40)">
+      <text x="0" y="15" class="detail" fill="#10b981">管理的收益</text>
+      <text x="0" y="33" class="caption">• 甘露蛋白增加酒体与质地圆润度</text>
+      <text x="0" y="48" class="caption">• 酵母自溶产物 → 面包、坚果复杂香气</text>
+    </g>
+    
+    <!-- Middle: the balance -->
+    <text x="430" y="75" text-anchor="middle" class="detail">
+      平衡点取决于酒款定位：长相思需要最小化酒泥接触保住清爽果香；霞多丽或陈酿红葡萄酒则从适度酒泥搅拌中获益
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="545" text-anchor="middle" class="caption">
+    酒泥既是风味增强剂也是微生物隐患 — 精准控制的目标是在风险窗口关闭前捕捉收益窗口
+  </text>
+</svg>
