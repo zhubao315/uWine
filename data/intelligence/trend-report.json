@@ -1,35 +1,27 @@
 {
   "analysis_date": "2026-12-17",
   "period_days": 7,
-  "total_items_analyzed": 142,
+  "total_items_analyzed": 112,
   "entity_trends": {
     "top_entities": [
       {
-        "entity": "法国",
-        "count": 7
+        "entity": "中国",
+        "count": 5
       },
       {
         "entity": "新西兰",
-        "count": 6
-      },
-      {
-        "entity": "香槟",
-        "count": 6
+        "count": 4
       },
       {
         "entity": "波尔多",
         "count": 4
       },
       {
-        "entity": "意大利",
-        "count": 4
-      },
-      {
-        "entity": "中国",
+        "entity": "西班牙",
         "count": 3
       },
       {
-        "entity": "贺兰山东麓（宁夏）",
+        "entity": "意大利",
         "count": 3
       },
       {
@@ -37,11 +29,15 @@
         "count": 3
       },
       {
-        "entity": "阿根廷",
+        "entity": "智利",
         "count": 3
       },
       {
         "entity": "纳帕谷",
+        "count": 3
+      },
+      {
+        "entity": "阿根廷",
         "count": 3
       },
       {
@@ -53,69 +49,81 @@
         "count": 3
       },
       {
-        "entity": "博若莱",
+        "entity": "香槟",
         "count": 2
       },
       {
-        "entity": "西班牙",
+        "entity": "贺兰山东麓（宁夏）",
         "count": 2
       },
       {
-        "entity": "巴西",
+        "entity": "希腊",
+        "count": 2
+      },
+      {
+        "entity": "里奥哈",
         "count": 2
       }
     ],
     "emerging_topics": [
       {
         "entity": "中国",
-        "recent_count": 3,
-        "older_count": 0,
-        "trend": "emerging"
-      },
-      {
-        "entity": "贺兰山东麓（宁夏）",
-        "recent_count": 3,
+        "recent_count": 4,
         "older_count": 0,
         "trend": "emerging"
       }
     ],
-    "total_unique_entities": 27
+    "total_unique_entities": 31
   },
   "source_diversity": {
     "source_distribution": [
       {
-        "source_id": "src-winefolly",
-        "count": 84,
-        "percentage": 59.2
+        "source_id": "src-decanter",
+        "count": 36,
+        "percentage": 32.1
       },
       {
-        "source_id": "src-decanter",
-        "count": 38,
-        "percentage": 26.8
+        "source_id": "src-winefolly",
+        "count": 36,
+        "percentage": 32.1
       },
       {
         "source_id": "src-jancis-robinson",
-        "count": 15,
-        "percentage": 10.6
+        "count": 25,
+        "percentage": 22.3
+      },
+      {
+        "source_id": "src-oiv",
+        "count": 10,
+        "percentage": 8.9
       },
       {
         "source_id": "src-google-news-ningxia",
-        "count": 5,
-        "percentage": 3.5
+        "count": 4,
+        "percentage": 3.6
+      },
+      {
+        "source_id": "src-google-news-china-wine",
+        "count": 1,
+        "percentage": 0.9
       }
     ],
     "publisher_distribution": [
       {
-        "publisher": "Wine Folly",
-        "count": 84
+        "publisher": "Decanter",
+        "count": 36
       },
       {
-        "publisher": "Decanter",
-        "count": 38
+        "publisher": "Wine Folly",
+        "count": 36
       },
       {
         "publisher": "Jancis Robinson",
-        "count": 15
+        "count": 25
+      },
+      {
+        "publisher": "International Organisation of Vine and Wine (OIV)",
+        "count": 10
       },
       {
         "publisher": "Sohu",
@@ -130,20 +138,20 @@
         "count": 1
       },
       {
-        "publisher": "华人头条",
+        "publisher": "Vinetur",
         "count": 1
       }
     ],
-    "diversity_score": 0.73,
-    "unique_sources": 4,
-    "unique_publishers": 7
+    "diversity_score": 0.8,
+    "unique_sources": 6,
+    "unique_publishers": 8
   },
   "quality_patterns": {
     "grade_distribution": {},
     "average_confidence": 0,
-    "average_entities_per_item": 0.5,
-    "items_with_entities": 56,
-    "items_without_entities": 86
+    "average_entities_per_item": 0.6,
+    "items_with_entities": 57,
+    "items_without_entities": 55
   },
   "coverage_gaps": {
     "missing_major_regions": [
@@ -160,40 +168,45 @@
       "贺兰山东麓"
     ],
     "undercovered_regions": [
+      "香槟",
       "里奥哈"
     ],
     "region_coverage": {
-      "香槟": 6,
       "波尔多": 4,
-      "贺兰山东麓（宁夏）": 3,
       "勃艮第": 3,
       "纳帕谷": 3,
-      "博若莱": 2,
+      "香槟": 2,
+      "贺兰山东麓（宁夏）": 2,
+      "里奥哈": 2,
+      "普罗旺斯": 2,
+      "夏布利": 1,
+      "马尔堡": 1,
       "加利福尼亚": 1,
-      "普罗旺斯": 1,
+      "圣托里尼": 1,
       "托卡伊": 1,
       "杜罗河岸": 1,
-      "索甸（苏玳）": 1,
-      "里奥哈": 1
+      "博若莱": 1,
+      "索甸（苏玳）": 1
     },
     "country_coverage": {
-      "法国": 7,
-      "新西兰": 6,
-      "意大利": 4,
-      "中国": 3,
+      "中国": 5,
+      "新西兰": 4,
+      "西班牙": 3,
+      "意大利": 3,
+      "智利": 3,
       "阿根廷": 3,
       "南非": 3,
       "奥地利": 3,
-      "西班牙": 2,
+      "希腊": 2,
+      "法国": 2,
       "巴西": 2,
-      "澳大利亚": 1,
-      "希腊": 1,
-      "日本": 1,
-      "智利": 1
+      "葡萄牙": 1,
+      "乌拉圭": 1,
+      "日本": 1
     }
   },
   "recommendations": [
     "Consider adding sources covering: 罗讷河谷, 卢瓦尔河谷, 托斯卡纳, 皮埃蒙特, 威尼托",
-    "Emerging topics to monitor: 中国, 贺兰山东麓（宁夏）"
+    "Emerging topics to monitor: 中国"
   ]
 }
