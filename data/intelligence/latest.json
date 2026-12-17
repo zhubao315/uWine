@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T06:20:51Z",
+  "generated_at": "2026-12-17T06:22:10Z",
   "window_days": 7,
   "sources": [
     {
       "source_id": "src-decanter",
       "ok": true,
       "fetched": 50,
-      "kept": 2,
+      "kept": 0,
       "error": null,
       "filtered": 0
     },
@@ -21,10 +21,10 @@
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 9,
+      "fetched": 8,
       "kept": 0,
       "error": null,
-      "filtered": 5
+      "filtered": 4
     },
     {
       "source_id": "src-jancis-robinson",

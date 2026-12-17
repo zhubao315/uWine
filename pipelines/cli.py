@@ -218,15 +218,23 @@ def cmd_run(args) -> int:
 def cmd_collect(args) -> int:
     from pipelines.intelligence import collect
     from pipelines.intelligence_grading import grade_all_items, generate_daily_digest
+    from pipelines.intelligence_verification import verify_all_items, generate_verification_report
 
     reg = _load_registry()
     result = collect(reg["by_id"], dry_run=args.dry_run, today=args.date)
     
-    # Grade items if not dry-run and we have items
+    # Grade and verify items if not dry-run and we have items
     graded_count = 0
+    verified_count = 0
     digest_path = None
+    verification_report_path = None
+    
     if not args.dry_run and result.get("items"):
-        graded_items = grade_all_items(result["items"])
+        # Verify first
+        verified_items = verify_all_items(result["items"])
+        
+        # Then grade
+        graded_items = grade_all_items(verified_items)
         
         # Write graded version
         graded_path = ROOT / "data" / "intelligence" / "graded-latest.json"
@@ -235,6 +243,7 @@ def cmd_collect(args) -> int:
             encoding="utf-8"
         )
         graded_count = len(graded_items)
+        verified_count = len(verified_items)
         
         # Generate daily digest
         digest = generate_daily_digest(graded_items, top_n=10)
@@ -243,12 +252,21 @@ def cmd_collect(args) -> int:
             json.dumps(digest, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8"
         )
+        
+        # Generate verification report
+        verification_report = generate_verification_report(verified_items)
+        verification_report_path = ROOT / "data" / "intelligence" / "verification-report.json"
+        verification_report_path.write_text(
+            json.dumps(verification_report, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8"
+        )
 
     print(json.dumps(
         {
             "date": result["date"],
             "new_items": result["new_items"],
             "graded_items": graded_count,
+            "verified_items": verified_count,
             "dry_run": result["dry_run"],
             "sources": [
                 {"source_id": s["source_id"], "ok": s["ok"], "fetched": s["fetched"], "kept": s["kept"], "error": s["error"]}
@@ -262,8 +280,10 @@ def cmd_collect(args) -> int:
         for item in result["items"][:10]:
             print(f"- [{item['source_id']}] {item['title']} ({item['published_at']})")
     elif graded_count > 0:
-        print(f"\n✅ Graded {graded_count} items → {graded_path.relative_to(ROOT)}")
-        print(f"📊 Daily digest → {digest_path.relative_to(ROOT)}")
+        print(f"\n✅ Verified {verified_count} items → {graded_path.relative_to(ROOT)}")
+        print(f"📊 Graded {graded_count} items → {graded_path.relative_to(ROOT)}")
+        print(f"📰 Daily digest → {digest_path.relative_to(ROOT)}")
+        print(f"🔍 Verification report → {verification_report_path.relative_to(ROOT)}")
     return 0
 
 
