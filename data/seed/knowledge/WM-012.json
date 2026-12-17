@@ -42,7 +42,15 @@
     "门多萨3,000米处UV-B增强35-40%→花青素合成提升25-30%，需配合冠层遮阴防过度",
     "宁夏埋土越冬人工成本¥2,600-3,900/ha/year，机械化替代潜力达80%以上"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "WM-012-D1",
+      "title_zh": "产区工艺决策对比框架",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/regional-case-comparison.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "勃艮第特级园新桶比例范围",

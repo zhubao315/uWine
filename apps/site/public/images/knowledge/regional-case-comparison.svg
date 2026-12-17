@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="580" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .stage { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1.5; rx: 6; }
+      .region-card { fill: #ffffff; stroke: #d1d5db; stroke-width: 1; rx: 4; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">产区工艺对比：决策背后的生化机制</text>
+
+  <!-- Comparison Framework -->
+  <g transform="translate(30, 60)">
+    <rect width="860" height="120" class="stage"/>
+    <text x="430" y="25" text-anchor="middle" class="label">影响酿造决策的三重因素</text>
+    
+    <!-- Three factors -->
+    <g transform="translate(20, 40)">
+      <!-- Climate -->
+      <rect x="0" y="0" width="260" height="65" fill="#dbeafe" stroke="#3b82f6" rx="4"/>
+      <text x="130" y="20" text-anchor="middle" class="detail" font-weight="600">气候条件</text>
+      <text x="10" y="38" class="caption">• 温度 → 成熟度与酒精度潜力</text>
+      <text x="10" y="53" class="caption">• 降水 → 病害压力与稀释风险</text>
+      
+      <!-- Grape variety -->
+      <rect x="280" y="0" width="260" height="65" fill="#d1fae5" stroke="#10b981" rx="4"/>
+      <text x="410" y="20" text-anchor="middle" class="detail" font-weight="600">品种特性</text>
+      <text x="290" y="38" class="caption">• 果皮厚度 → 单宁与色素潜力</text>
+      <text x="290" y="53" class="caption">• 香气类型 → 发酵温度选择</text>
+      
+      <!-- Tradition & market -->
+      <rect x="560" y="0" width="280" height="65" fill="#fef3c7" stroke="#f59e0b" rx="4"/>
+      <text x="700" y="20" text-anchor="middle" class="detail" font-weight="600">传统与市场</text>
+      <text x="570" y="38" class="caption">• 法规约束 → AOC/DOCG 对工艺的限定</text>
+      <text x="570" y="53" class="caption">• 消费者偏好 → 酒体风格与陈年定位</text>
+    </g>
+    
+    <text x="430" y="110" text-anchor="middle" class="detail">
+      本章原则：每个产区案例都追溯至这三重因素，而非将工艺视为孤立的传统
+    </text>
+  </g>
+
+  <!-- Region Comparison Matrix -->
+  <g transform="translate(30, 200)">
+    <rect width="860" height="200" class="stage"/>
+    <text x="430" y="25" text-anchor="middle" class="label">关键工艺决策的产区差异（示例）</text>
+    
+    <!-- Table header -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="12" class="detail" font-weight="600">决策点</text>
+      <text x="180" y="12" class="detail" font-weight="600">波尔多（左岸）</text>
+      <text x="400" y="12" class="detail" font-weight="600">勃艮第（夜丘）</text>
+      <text x="620" y="12" class="detail" font-weight="600">纳帕谷</text>
+      
+      <line x1="0" y1="20" x2="820" y2="20" stroke="#e5e7eb" stroke-width="1"/>
+      
+      <!-- Row 1: Fermentation temperature -->
+      <text x="0" y="38" class="caption">发酵温度</text>
+      <text x="180" y="38" class="caption">26-30°C（萃取最大化）</text>
+      <text x="400" y="38" class="caption">28-32°C（颜色与单宁平衡）</text>
+      <text x="620" y="38" class="caption">24-28°C（保留果香）</text>
+      
+      <!-- Row 2: MLF policy -->
+      <text x="0" y="58" class="caption">MLF 策略</text>
+      <text x="180" y="58" class="caption">几乎 100%（软化高单宁）</text>
+      <text x="400" y="58" class="caption">选择性（部分酒庄避免）</text>
+      <text x="620" y="58" class="caption">常见（但控制程度）</text>
+      
+      <!-- Row 3: Oak usage -->
+      <text x="0" y="78" class="caption">新桶比例</text>
+      <text x="180" y="78" class="caption">60-100%（赤霞珠主导）</text>
+      <text x="400" y="78" class="caption">30-50%（黑皮诺精细）</text>
+      <text x="620" y="78" class="caption">50-80%（风格浓郁）</text>
+      
+      <!-- Row 4: Harvest timing -->
+      <text x="0" y="98" class="caption">采收时机</text>
+      <text x="180" y="98" class="caption">晚收（酚类完全成熟）</text>
+      <text x="400" y="98" class="caption">精准平衡（酸度 - 单宁同步）</text>
+      <text x="620" y="98" class="caption">较早（保留天然酸度）</text>
+      
+      <!-- Row 5: Filtration -->
+      <text x="0" y="118" class="caption">过滤强度</text>
+      <text x="180" y="118" class="caption">中等（陈年潜力优先）</text>
+      <text x="400" y="118" class="caption">轻度（风土表达优先）</text>
+      <text x="620" y="118" class="caption">较重（市场即饮定位）</text>
+    </g>
+    
+    <text x="430" y="185" text-anchor="middle" class="detail">
+      差异根源：波尔多温暖→高酒精度→需 MLF 软化；勃艮第凉爽→精细平衡→避免过度干预；纳帕温暖但追求果香→温度控制更保守
+    </text>
+  </g>
+
+  <!-- Case Study Deep Dive -->
+  <g transform="translate(30, 420)">
+    <rect width="420" height="120" class="stage"/>
+    <text x="210" y="25" text-anchor="middle" class="label">案例：勃艮第黑皮诺的低温萃取逻辑</text>
+    
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail">气候前提：凉爽大陆性气候 → 自然成熟度较低</text>
+      <text x="0" y="33" class="caption">• 单宁潜力细腻但不厚重 → 无需强力萃取</text>
+      <text x="0" y="48" class="caption">• 酸度保留好 → MLF 非必需，部分酒庄避免以保清爽</text>
+      
+      <text x="0" y="70" class="detail">工艺响应：低温发酵（28-32°C）+ 短浸皮 + 轻度过滤</text>
+      <text x="0" y="88" class="caption">→ 目标：风土表达优先，单宁结构支撑而非主导</text>
+    </g>
+    
+    <text x="210" y="115" text-anchor="middle" class="detail">生化机制：低温保留酯类香气；短浸皮避免过度萃取种子单宁</text>
+  </g>
+
+  <!-- Contrast Case -->
+  <g transform="translate(480, 420)">
+    <rect width="410" height="120" class="stage"/>
+    <text x="205" y="25" text-anchor="middle" class="label">对比：波尔多赤霞珠的高温萃取逻辑</text>
+    
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail">气候前提：温暖海洋性气候 → 成熟度高但单宁粗糙</text>
+      <text x="0" y="33" class="caption">• 厚皮品种 → 单宁与色素潜力巨大</text>
+      <text x="0" y="48" class="caption">• 高酒精度（13.5-15%）→ 需 MLF 柔化口感</text>
+      
+      <text x="0" y="70" class="detail">工艺响应：高温发酵（26-30°C）+ 长浸皮 + 高比例新桶</text>
+      <text x="0" y="88" class="caption">→ 目标：结构饱满、陈年潜力优先，果香让位于复杂度</text>
+    </g>
+    
+    <text x="205" y="115" text-anchor="middle" class="detail">生化机制：高温促进色素与单宁萃取；MLF 将苹果酸乳酸转化降低酸度</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="565" text-anchor="middle" class="caption">
+    产区工艺不是传统惯性而是多重约束下的优化解 — 理解「为什么」比记住「是什么」更重要
+  </text>
+</svg>
