@@ -1,7 +1,7 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { getVariables } from '../../lib/data';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import { getVariables } from '../../../lib/data';
 
 const variables = getVariables();
 const terroirVar = variables.find(v => v.id === 'v04-terroir');

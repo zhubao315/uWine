@@ -288,6 +288,7 @@ const REGION_SEED_FILES = [
   'data/seed/appellations-w5.json',
   'data/seed/appellations-w6.json',
   'data/seed/appellations-w7.json',
+  'data/seed/regions-jumilla.json',
 ];
 
 export function getRegions(): RegionEntity[] {
@@ -433,8 +434,9 @@ export function getWineries(): RegionEntity[] {
   const base = readJson<{ entities: RegionEntity[] }>('data/seed/wineries.json', { entities: [] }).entities;
   const more = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-betterwine.json', { entities: [] }).entities;
   const tenga = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-germany-tengan.json', { entities: [] }).entities;
+  const jumilla = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-jumilla.json', { entities: [] }).entities;
   const merged = new Map<string, RegionEntity>();
-  for (const w of [...base, ...more, ...tenga]) merged.set(w.id, w);
+  for (const w of [...base, ...more, ...tenga, ...jumilla]) merged.set(w.id, w);
   return [...merged.values()];
 }
 

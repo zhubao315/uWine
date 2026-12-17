@@ -1,0 +1,122 @@
+{
+ "description": "Jumilla DOP region from BetterWine archive (pending verification).",
+ "entities": [
+  {
+   "entity_type": "region",
+   "id": "region-jumilla",
+   "name": {
+    "zh": "胡米亚",
+    "en": "Jumilla",
+    "aliases": [
+     "Jumilla DOP"
+    ]
+   },
+   "parent_ids": [
+    "country-spain"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town; DOP extent unverified)",
+    "size_class": "M",
+    "terroir": {
+     "climate": "地中海大陆性气候，夏季干热（据产区酒庄字幕共性描述，待 DOP 官方资料复核）",
+     "soil": "石灰质土壤为主（据产区酒庄字幕共性描述）",
+     "terrain": "内陆丘陵与高原葡萄园，海拔数百米（塞隆酒庄 La Servil 档口述 920–960 m，全区口径待复核）",
+     "human": "DOP Jumilla 法定产区体系；以穆纳斯特雷尔为核心的传统种植与酿造（待官方复核）"
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     }
+    ],
+    "classification": {
+     "summary": "DOP Jumilla（欧盟原产地保护）",
+     "qualifier": "法定边界与分级细节待产区官方来源复核后更新"
+    },
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+     "size_class": "M",
+     "approx_radius_km": 22.0,
+     "polygon": [
+      [
+       -1.227,
+       38.48
+      ],
+      [
+       -1.2609,
+       38.579
+      ],
+      [
+       -1.3535,
+       38.6515
+      ],
+      [
+       -1.48,
+       38.678
+      ],
+      [
+       -1.6065,
+       38.6515
+      ],
+      [
+       -1.6991,
+       38.579
+      ],
+      [
+       -1.733,
+       38.48
+      ],
+      [
+       -1.6991,
+       38.381
+      ],
+      [
+       -1.6065,
+       38.3085
+      ],
+      [
+       -1.48,
+       38.282
+      ],
+      [
+       -1.3535,
+       38.3085
+      ],
+      [
+       -1.2609,
+       38.381
+      ],
+      [
+       -1.227,
+       38.48
+      ]
+     ]
+    },
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "BetterWine 胡米亚 DOP 品鉴会资料（20家酒庄字幕转录+视频）整理建档，2026-12-16；待 DOP 官方资料复核。"
+     }
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "产区商品牌由归档资料目录命名给定；边界/面积数字未核验，不对外引用。"
+  }
+ ]
+}

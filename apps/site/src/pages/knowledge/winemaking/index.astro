@@ -82,7 +82,7 @@ const techniques = [
       <h2 class="text-3xl font-bold mb-6 text-center" style="color: #722F37;">📖 12章知识体系</h2>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {chapters.map((chapter) => (
-          <a href={chapter.href} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
+          <a href={chapter.status === '即将上线' ? '#' : chapter.href} aria-disabled={chapter.status === '即将上线' ? 'true' : undefined} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
             <div class="flex items-start justify-between mb-3">
               <span class="text-xs font-mono text-[#C9A86A]">{chapter.id}</span>
               <span class="text-xs px-2 py-1 bg-yellow-100 text-yellow-800 rounded">{chapter.status}</span>

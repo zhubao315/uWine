@@ -1,0 +1,17 @@
+---
+// Compatibility wrapper: newer knowledge pages import `Layout` while the
+// site shell is BaseLayout. Delegates with the same title/description props;
+// pages that pass only a title get a generated description.
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title = 'uWine', description } = Astro.props;
+---
+
+<BaseLayout title={title} description={description ?? `${title} — uWine 葡萄酒知识与产业情报平台`}>
+  <slot />
+</BaseLayout>

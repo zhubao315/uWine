@@ -1,0 +1,1757 @@
+{
+ "description": "Jumilla DOP winery sample layer from BetterWine archive subtitles/videos (pending verification).",
+ "entities": [
+  {
+   "entity_type": "winery",
+   "id": "winery-bleda",
+   "name": {
+    "zh": "布莱达酒庄",
+    "en": "Bodegas Bleda",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/bleda.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     },
+     {
+      "zh": "西拉",
+      "en": "Syrah"
+     }
+    ],
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/bleda/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 1；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-silvano-garcia",
+   "name": {
+    "zh": "西尔瓦诺·加西亚酒庄",
+    "en": "Bodegas Silvano García",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/silvano-garcia.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     }
+    ],
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/silvano-garcia/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 2；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-salzillo",
+   "name": {
+    "zh": "萨尔西罗酒庄",
+    "en": "Bodegas Salzillo",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/salzillo.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     }
+    ],
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/salzillo/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 3；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-pio-del-ramo",
+   "name": {
+    "zh": "比奥拉莫酒庄",
+    "en": "Bodegas Pío del Ramo",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/pio-del-ramo.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     },
+     {
+      "zh": "西拉",
+      "en": "Syrah"
+     },
+     {
+      "zh": "赤霞珠",
+      "en": "Cabernet Sauvignon"
+     },
+     {
+      "zh": "小维多",
+      "en": "Petit Verdot"
+     }
+    ],
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/pio-del-ramo/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 4；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-delampa",
+   "name": {
+    "zh": "德兰帕酒庄",
+    "en": "Bodegas Delampa",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/delampa.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/delampa/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 5；字幕未提及品种名，不臆测。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-parajes-del-valle",
+   "name": {
+    "zh": "山谷之地酒庄",
+    "en": "Parajes del Valle",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "仅有归档目录名与未下完的视频文件（.part），待资料补全后建档。"
+     }
+    },
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 10；字幕未提及品种名，不臆测。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-cerron",
+   "name": {
+    "zh": "塞隆酒庄",
+    "en": "Bodegas Cerrón",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/cerron.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/cerron/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 11；字幕未提及品种名，不臆测。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-alceno",
+   "name": {
+    "zh": "阿尔塞尼奥酒庄",
+    "en": "Bodegas Alceño",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/alceno.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 12；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-garcia-carrion",
+   "name": {
+    "zh": "加西亚·卡里翁酒庄",
+    "en": "J. García Carrión",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/garcia-carrion.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     },
+     {
+      "zh": "赤霞珠",
+      "en": "Cabernet Sauvignon"
+     },
+     {
+      "zh": "小维多",
+      "en": "Petit Verdot"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 13；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-vina-elena",
+   "name": {
+    "zh": "维娜·埃琳娜酒庄",
+    "en": "Bodegas Viña Elena",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/vina-elena.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 14；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-torrecastillo",
+   "name": {
+    "zh": "托雷卡斯蒂略酒庄",
+    "en": "Bodegas Torrecastillo",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/torrecastillo.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     }
+    ],
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/torrecastillo/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 15；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-esencia",
+   "name": {
+    "zh": "埃森西亚精华酒庄",
+    "en": "Esencia Wines",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/esencia.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     }
+    ],
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/esencia/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 16；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-carchelo",
+   "name": {
+    "zh": "卡尔切洛酒庄",
+    "en": "Bodegas Carchelo",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/carchelo.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/carchelo/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 17；字幕未提及品种名，不臆测。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-sierra-norte",
+   "name": {
+    "zh": "北塞拉酒庄",
+    "en": "Bodegas Sierra Norte",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/sierra-norte.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     },
+     {
+      "zh": "西拉",
+      "en": "Syrah"
+     }
+    ],
+    "gallery": [
+     {
+      "src": "/assets/betterwine-jumilla/sierra-norte/poster.jpg",
+      "caption": "酒庄宣传片剧照（带中文字幕视频，归档资料）"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 18；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-asensio-carcelen",
+   "name": {
+    "zh": "阿森西奥·卡塞伦酒庄",
+    "en": "Viñedos y Bodegas Asensio Carcelén",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/asensio-carcelen.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     },
+     {
+      "zh": "西拉",
+      "en": "Syrah"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 19；葡萄品种为字幕文本提及计数，非官方品种表。"
+  },
+  {
+   "entity_type": "winery",
+   "id": "winery-luzon",
+   "name": {
+    "zh": "鲁颂酒庄",
+    "en": "Bodegas Luzón",
+    "aliases": []
+   },
+   "parent_ids": [
+    "region-jumilla"
+   ],
+   "related_ids": [],
+   "attributes": {
+    "centroid": [
+     -1.48,
+     38.48
+    ],
+    "centroid_source": "manual-approx (Jumilla town area; winery exact location unverified)",
+    "size_class": "S",
+    "verification": {
+     "coordinates": {
+      "status": "unverified",
+      "source": "manual-approx (Jumilla town area)",
+      "evidence": null
+     },
+     "profile": {
+      "status": "pending",
+      "note": "胡米亚品鉴会字幕转录建档（data/assets/betterwine/transcripts/luzon.txt），2026-12-16；自述信息待官方资料复核。"
+     }
+    },
+    "grapes": [
+     {
+      "zh": "穆纳斯特雷尔",
+      "en": "Monastrell"
+     },
+     {
+      "zh": "赤霞珠",
+      "en": "Cabernet Sauvignon"
+     }
+    ],
+    "schematic_extent": {
+     "kind": "schematic_not_official_boundary",
+     "note": "示意点位（酒庄精确位置未核验，不代表庄园边界）",
+     "size_class": "S",
+     "approx_radius_km": 6.0,
+     "polygon": [
+      [
+       -1.411,
+       38.48
+      ],
+      [
+       -1.4202,
+       38.507
+      ],
+      [
+       -1.4455,
+       38.5268
+      ],
+      [
+       -1.48,
+       38.534
+      ],
+      [
+       -1.5145,
+       38.5268
+      ],
+      [
+       -1.5398,
+       38.507
+      ],
+      [
+       -1.549,
+       38.48
+      ],
+      [
+       -1.5398,
+       38.453
+      ],
+      [
+       -1.5145,
+       38.4332
+      ],
+      [
+       -1.48,
+       38.426
+      ],
+      [
+       -1.4455,
+       38.4332
+      ],
+      [
+       -1.4202,
+       38.453
+      ],
+      [
+       -1.411,
+       38.48
+      ]
+     ]
+    }
+   },
+   "verification_status": "pending",
+   "source_ids": [
+    "src-user-docs"
+   ],
+   "license_status": "restricted",
+   "updated_at": "2026-12-16T00:00:00Z",
+   "notes": "BetterWine 归档编号 20；葡萄品种为字幕文本提及计数，非官方品种表。"
+  }
+ ]
+}
