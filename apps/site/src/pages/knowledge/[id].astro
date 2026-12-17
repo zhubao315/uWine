@@ -1,0 +1,313 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getKnowledgeArticles, type KnowledgeArticleData } from '../../lib/data';
+
+export function getStaticPaths() {
+  return getKnowledgeArticles().map((article) => ({
+    params: { id: article.id.toLowerCase() },
+    props: { article },
+  }));
+}
+
+interface Props {
+  article: KnowledgeArticleData;
+}
+
+const { article } = Astro.props;
+
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+
+const moduleLabel = article.category === 'viticulture' ? '葡萄栽培与风土' : '酿造工艺';
+const moduleHref = article.category === 'viticulture' ? 'knowledge/viticulture/' : 'knowledge/winemaking/';
+
+const statusConfig: Record<string, { label: string; cls: string }> = {
+  basic: { label: '基础知识', cls: 'bg-green-100 text-green-800' },
+  research: { label: '专业研究', cls: 'bg-blue-100 text-blue-800' },
+  case_study: { label: '案例分析', cls: 'bg-yellow-100 text-yellow-800' },
+  pending_verification: { label: '待核验', cls: 'bg-red-100 text-red-800' },
+};
+const status = statusConfig[article.review_status] ?? statusConfig.pending_verification;
+
+// Render markdown-ish body (## / ### headings, tables, lists, code blocks) to HTML.
+function renderBody(md: string): string {
+  const esc = (s: string) =>
+    s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+  const lines = md.split('\n');
+  const out: string[] = [];
+  let inCode = false;
+  let inTable = false;
+  let inList = false;
+
+  const closeList = () => { if (inList) { out.push('</ul>'); inList = false; } };
+  const closeTable = () => { if (inTable) { out.push('</tbody></table>'); inTable = false; } };
+
+  const inline = (s: string) =>
+    esc(s)
+      .replace(/`([^`]+)`/g, '<code class="rounded bg-parchment px-1.5 py-0.5 text-[0.9em]">$1</code>')
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+
+  for (let i = 0; i < lines.length; i++) {
+    const raw = lines[i];
+    const line = raw.trimEnd();
+
+    if (line.trim().startsWith('```')) {
+      closeList(); closeTable();
+      out.push(inCode ? '</code></pre>' : '<pre class="my-4 overflow-x-auto rounded-lg bg-parchment p-4 text-xs leading-relaxed"><code>');
+      inCode = !inCode;
+      continue;
+    }
+    if (inCode) { out.push(esc(raw)); continue; }
+
+    if (/^\s*\|/.test(line)) {
+      const cells = line.split('|').slice(1, -1).map((c) => c.trim());
+      const isSep = cells.every((c) => /^:?-{2,}:?$/.test(c));
+      if (isSep) continue;
+      if (!inTable) {
+        closeList();
+        out.push('<div class="my-5 overflow-x-auto"><table class="w-full border-collapse text-sm"><thead><tr>');
+        for (const c of cells) out.push(`<th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">${inline(c)}</th>`);
+        out.push('</tr></thead><tbody>');
+        inTable = true;
+      } else {
+        out.push('<tr>');
+        for (const c of cells) out.push(`<td class="border border-sun px-3 py-2 align-top text-ink/80">${inline(c)}</td>`);
+        out.push('</tr>');
+      }
+      continue;
+    }
+    closeTable();
+
+    if (/^####\s+/.test(line)) { closeList(); out.push(`<h4 class="mt-5 font-display text-base font-bold text-ink">${inline(line.replace(/^####\s+/, ''))}</h4>`); continue; }
+    if (/^###\s+/.test(line)) { closeList(); out.push(`<h3 class="mt-6 font-display text-lg font-bold text-ink">${inline(line.replace(/^###\s+/, ''))}</h3>`); continue; }
+    if (/^##\s+/.test(line))  { closeList(); out.push(`<h2 class="mt-8 border-b border-sun pb-2 font-display text-xl font-bold text-vine-dark">${inline(line.replace(/^##\s+/, ''))}</h2>`); continue; }
+    if (/^#\s+/.test(line))   { closeList(); out.push(`<h2 class="mt-8 font-display text-2xl font-bold text-ink">${inline(line.replace(/^#\s+/, ''))}</h2>`); continue; }
+
+    if (/^\s*[-*]\s+/.test(line)) {
+      if (!inList) { out.push('<ul class="my-3 list-disc space-y-1.5 pl-6 text-ink/80">'); inList = true; }
+      out.push(`<li>${inline(line.replace(/^\s*[-*]\s+/, ''))}</li>`);
+      continue;
+    }
+    if (/^\s*\d+\.\s+/.test(line)) {
+      closeList();
+      out.push(`<p class="my-2 pl-6 text-ink/80 -indent-6">${inline(line)}</p>`);
+      continue;
+    }
+
+    closeList();
+
+    if (line.trim() === '') continue;
+    out.push(`<p class="my-3 leading-relaxed text-ink/85">${inline(line)}</p>`);
+  }
+
+  closeList(); closeTable();
+  if (inCode) out.push('</code></pre>');
+  return out.join('\n');
+}
+
+const bodyHtml = article.body ? renderBody(article.body) : '';
+
+// Sibling navigation within the same module
+const siblings = getKnowledgeArticles()
+  .filter((a) => a.category === article.category)
+  .sort((a, b) => a.chapter.localeCompare(b.chapter));
+const idx = siblings.findIndex((a) => a.id === article.id);
+const prev = idx > 0 ? siblings[idx - 1] : undefined;
+const next = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : undefined;
+
+// Resolve related entities to internal links where possible
+function relatedHref(rel: { type: string; id: string }): string | null {
+  if (rel.type === 'article') return href(`knowledge/${rel.id.toLowerCase()}`);
+  if (rel.type === 'variable') return href(`framework#${rel.id}`);
+  return null;
+}
+
+const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}` : ''} · uWine Knowledge`;
+---
+
+<BaseLayout title={title} description={article.summary ?? ''}>
+  <Breadcrumbs items={[
+    { label: '首页', href: href('') },
+    { label: '知识体系', href: href('knowledge/') },
+    { label: moduleLabel, href: href(moduleHref) },
+    { label: article.chapter },
+  ]} />
+
+  <article class="mx-auto mt-6 max-w-4xl">
+    <!-- Header -->
+    <header class="mb-8">
+      <div class="flex flex-wrap items-center gap-3 text-sm text-ink/60">
+        <span class="font-mono">{article.chapter}</span>
+        <span aria-hidden="true">·</span>
+        <span class={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${status.cls}`}>{status.label}</span>
+        {article.reading_time_minutes && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span>阅读约 {article.reading_time_minutes} 分钟</span>
+          </>
+        )}
+      </div>
+
+      <h1 class="mt-3 font-display text-3xl font-bold leading-tight text-ink">{article.title_zh}</h1>
+      {article.title_en && <p class="mt-1 text-lg text-ink/60">{article.title_en}</p>}
+      {article.summary && <p class="mt-4 max-w-3xl text-ink/80">{article.summary}</p>}
+
+      <div class="mt-4 flex flex-wrap items-center gap-4 text-xs text-ink/50">
+        {article.updated_at && <span>更新于 {article.updated_at.slice(0, 10)}</span>}
+        <span>ID: {article.id}</span>
+      </div>
+
+      {article.review_status === 'pending_verification' && (
+        <p class="mt-4 rounded-lg border-l-4 border-red-400 bg-red-50 p-4 text-sm text-red-900">
+          本章节内容<strong>尚待官方资料核验</strong>。数据点标注了来源与测量条件，但未经独立复核前请勿作为决策依据。
+        </p>
+      )}
+    </header>
+
+    <!-- Key concepts -->
+    {(article.key_concepts ?? []).length > 0 && (
+      <section class="mb-10" aria-labelledby="concepts">
+        <h2 id="concepts" class="font-display text-xl font-bold text-ink">核心概念</h2>
+        <dl class="mt-4 grid gap-4 sm:grid-cols-2">
+          {(article.key_concepts ?? []).map((c) => (
+            <div class="rounded-lg border border-sun bg-white/70 p-4">
+              <dt class="font-semibold text-vine-dark">{c.term_zh}</dt>
+              {c.term_en && <dd class="mt-0.5 text-xs text-ink/50">{c.term_en}</dd>}
+              <dd class="mt-2 text-sm leading-relaxed text-ink/80">{c.definition}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )}
+
+    <!-- Body -->
+    {bodyHtml && (
+      <div class="max-w-none" set:html={bodyHtml} />
+    )}
+
+    <!-- Scientific principles -->
+    {(article.scientific_principles ?? []).length > 0 && (
+      <section class="mt-10 rounded-lg border-l-4 border-vine-dark bg-parchment p-5" aria-labelledby="principles">
+        <h2 id="principles" class="font-display text-lg font-bold text-vine-dark">科学原理要点</h2>
+        <ol class="mt-3 list-decimal space-y-2 pl-6 text-sm leading-relaxed text-ink/80">
+          {(article.scientific_principles ?? []).map((p) => <li>{p}</li>)}
+        </ol>
+      </section>
+    )}
+
+    <!-- Data points -->
+    {(article.data_points ?? []).length > 0 && (
+      <section class="mt-10" aria-labelledby="datapoints">
+        <h2 id="datapoints" class="font-display text-xl font-bold text-ink">关键数据点</h2>
+        <p class="mt-1 text-sm text-ink/60">每项数据均标注数值、单位、测量条件与来源。</p>
+        <div class="mt-4 overflow-x-auto">
+          <table class="w-full border-collapse text-sm">
+            <thead>
+              <tr>
+                <th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">指标</th>
+                <th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">数值</th>
+                <th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">测量条件</th>
+                <th class="border border-sun bg-parchment px-3 py-2 text-left font-semibold text-vine-dark">来源 / 日期</th>
+              </tr>
+            </thead>
+            <tbody>
+              {(article.data_points ?? []).map((d) => (
+                <tr>
+                  <td class="border border-sun px-3 py-2 align-top text-ink/80">{d.metric}</td>
+                  <td class="border border-sun px-3 py-2 align-top font-mono whitespace-nowrap text-vine-dark">
+                    {d.value}{d.unit ? ` ${d.unit}` : ''}
+                  </td>
+                  <td class="border border-sun px-3 py-2 align-top text-ink/70">{d.conditions ?? '—'}</td>
+                  <td class="border border-sun px-3 py-2 align-top text-ink/60">
+                    {d.source ?? '未标注'}{d.date ? ` · ${d.date}` : ''}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    <!-- Misconceptions -->
+    {(article.common_misconceptions ?? []).length > 0 && (
+      <section class="mt-10" aria-labelledby="misconceptions">
+        <h2 id="misconceptions" class="font-display text-xl font-bold text-ink">常见误区与纠正</h2>
+        <div class="mt-4 space-y-3">
+          {(article.common_misconceptions ?? []).map((m) => (
+            <div class="rounded-lg border border-sun bg-white/70 p-4">
+              <p class="text-sm font-semibold text-red-800">✗ {m.misconception}</p>
+              <p class="mt-2 text-sm leading-relaxed text-ink/80">→ {m.correction}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Related knowledge -->
+    {(article.related_entities ?? []).length > 0 && (
+      <section class="mt-12 border-t border-sun pt-8" aria-labelledby="related">
+        <h2 id="related" class="font-display text-xl font-bold text-ink">相关知识</h2>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          {(article.related_entities ?? []).map((rel) => {
+            const h = relatedHref(rel);
+            const label = rel.type === 'article' ? `文章 ${rel.id}` : rel.type === 'variable' ? `12 Variables · ${rel.id}` : rel.id;
+            return h ? (
+              <a href={h} class="rounded-lg border border-sun bg-white/70 p-4 text-sm transition hover:border-vine-dark">
+                <span class="font-semibold text-vine-dark">{label}</span>
+                {rel.relation && <span class="mt-1 block text-xs text-ink/60">{rel.relation}</span>}
+              </a>
+            ) : (
+              <div class="rounded-lg border border-sun bg-white/40 p-4 text-sm text-ink/60">
+                <span>{label}</span>
+                {rel.relation && <span class="mt-1 block text-xs">{rel.relation}</span>}
+              </div>
+            );
+          })}
+        </div>
+      </section>
+    )}
+
+    <!-- References -->
+    {(article.references ?? []).length > 0 && (
+      <section class="mt-8 border-t border-sun pt-6" aria-labelledby="refs">
+        <h2 id="refs" class="font-display text-lg font-bold text-ink">参考资料</h2>
+        <ol class="mt-3 list-decimal space-y-2 pl-5 text-sm text-ink/70">
+          {(article.references ?? []).map((r) => (
+            <li>
+              {r.url
+                ? <a href={r.url} rel="noopener noreferrer" class="text-vine-dark underline hover:text-ink">{r.source}</a>
+                : <span>{r.source}</span>}
+              {r.title && <span> — </span>}
+              {r.title && <em>{r.title}</em>}
+              {r.date && <span> ({r.date})</span>}
+              {r.accessed && <span class="text-ink/50"> · 访问于 {r.accessed}</span>}
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    <!-- Prev / next -->
+    <nav class="mt-12 flex items-center justify-between gap-4 border-t border-sun pt-6 text-sm">
+      <div class="min-w-0 flex-1">
+        {prev && (
+          <a href={href(`knowledge/${prev.id.toLowerCase()}`)} class="block truncate text-vine-dark underline hover:text-ink">
+            ← {prev.chapter} {prev.title_zh}
+          </a>
+        )}
+      </div>
+      <a href={href(moduleHref)} class="shrink-0 text-vine-dark underline hover:text-ink">返回模块 →</a>
+      <div class="min-w-0 flex-1 text-right">
+        {next && (
+          <a href={href(`knowledge/${next.id.toLowerCase()}`)} class="block truncate text-vine-dark underline hover:text-ink">
+            {next.chapter} {next.title_zh} →
+          </a>
+        )}
+      </div>
+    </nav>
+  </article>
+</BaseLayout>

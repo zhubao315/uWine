@@ -411,6 +411,87 @@ export function getWinemaking(): WinemakingData {
   return readJson<WinemakingData>('data/seed/winemaking.json', { flows: [], techniques: [] });
 }
 
+// ---- Knowledge articles (02 Viticulture / 03 Winemaking) ----
+
+export interface KnowledgeKeyConcept {
+  term_zh: string;
+  term_en?: string;
+  definition: string;
+}
+
+export interface KnowledgeDataPoint {
+  metric: string;
+  value: string;
+  unit?: string;
+  conditions?: string;
+  source?: string;
+  date?: string;
+}
+
+export interface KnowledgeMisconception {
+  misconception: string;
+  correction: string;
+}
+
+export interface KnowledgeReference {
+  source: string;
+  title?: string;
+  url?: string;
+  type?: string;
+  date?: string;
+  accessed?: string;
+}
+
+export interface KnowledgeArticleData {
+  id: string;
+  category: 'viticulture' | 'winemaking';
+  subcategory?: string;
+  chapter: string;
+  title_zh: string;
+  title_en?: string;
+  summary?: string;
+  body?: string;
+  key_concepts?: KnowledgeKeyConcept[];
+  scientific_principles?: string[];
+  data_points?: KnowledgeDataPoint[];
+  common_misconceptions?: KnowledgeMisconception[];
+  related_entities?: { type: string; id: string; relation?: string }[];
+  framework_variables?: string[];
+  references?: KnowledgeReference[];
+  review_status: 'basic' | 'research' | 'case_study' | 'pending_verification';
+  reading_time_minutes?: number;
+  updated_at?: string;
+}
+
+const KNOWLEDGE_DIR = 'data/seed/knowledge';
+
+function knowledgeFiles(): string[] {
+  const abs = resolve(REPO_ROOT, KNOWLEDGE_DIR);
+  if (!existsSync(abs)) return [];
+  return readdirSync(abs)
+    .filter((f) => f.endsWith('.json'))
+    .sort();
+}
+
+export function getKnowledgeArticles(): KnowledgeArticleData[] {
+  return knowledgeFiles().map((f) =>
+    readJson<KnowledgeArticleData>(`${KNOWLEDGE_DIR}/${f}`, null as unknown as KnowledgeArticleData),
+  ).filter(Boolean);
+}
+
+export function getKnowledgeArticle(id: string): KnowledgeArticleData | undefined {
+  const target = id.toUpperCase();
+  return knowledgeFiles()
+    .map((f) => readJson<KnowledgeArticleData>(`${KNOWLEDGE_DIR}/${f}`, null as unknown as KnowledgeArticleData))
+    .find((a) => a && a.id === target);
+}
+
+export function getKnowledgeModule(module: string): KnowledgeArticleData[] {
+  return getKnowledgeArticles().filter(
+    (a) => a.category === module || a.id.toLowerCase().startsWith(module.slice(0, 2).toLowerCase()),
+  );
+}
+
 export interface HistoryEvent {
   id: string;
   year_label: string;

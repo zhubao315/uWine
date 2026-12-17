@@ -1,24 +1,50 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
 import { SITE_BASE } from '../../../utils/constants';
+import { getKnowledgeModule } from '../../../lib/data';
 
 const BASE_URL = SITE_BASE;
 
-// 12章导航结构（基于现有winemaking.json扩展）
-const chapters = [
-  { id: 'WM-001', title_zh: '发酵科学基础：从糖到酒精的生化路径', href: `${BASE_URL}/knowledge/winemaking/WM-001`, status: '即将上线' },
-  { id: 'WM-002', title_zh: '红葡萄酒酿造工艺：浸皮、萃取与单宁管理', href: `${BASE_URL}/knowledge/winemaking/WM-002`, status: '即将上线' },
-  { id: 'WM-003', title_zh: '白葡萄酒酿造工艺：压榨、澄清与保香技术', href: `${BASE_URL}/knowledge/winemaking/WM-003`, status: '即将上线' },
-  { id: 'WM-004', title_zh: '苹果酸 - 乳酸发酵（MLF）决策框架', href: `${BASE_URL}/knowledge/winemaking/WM-004`, status: '即将上线' },
-  { id: 'WM-005', title_zh: '橡木桶熟成：微氧化与风味整合机制', href: `${BASE_URL}/knowledge/winemaking/WM-005`, status: '即将上线' },
-  { id: 'WM-006', title_zh: '起泡酒工艺：传统法 vs 罐式法的科学对比', href: `${BASE_URL}/knowledge/winemaking/WM-006`, status: '即将上线' },
-  { id: 'WM-007', title_zh: '甜型葡萄酒路径：贵腐/冰酒/风干的条件控制', href: `${BASE_URL}/knowledge/winemaking/WM-007`, status: '即将上线' },
-  { id: 'WM-008', title_zh: '特殊工艺解析：橙酒、Flor雪莉与二氧化碳浸渍', href: `${BASE_URL}/knowledge/winemaking/WM-008`, status: '即将上线' },
-  { id: 'WM-009', title_zh: '酒泥管理与酵母自溶产物应用', href: `${BASE_URL}/knowledge/winemaking/WM-009`, status: '即将上线' },
-  { id: 'WM-010', title_zh: '稳定化处理：下胶、冷稳定与膜过滤技术', href: `${BASE_URL}/knowledge/winemaking/WM-010`, status: '即将上线' },
-  { id: 'WM-011', title_zh: '酿造卫生与微生物风险控制体系', href: `${BASE_URL}/knowledge/winemaking/WM-011`, status: '即将上线' },
-  { id: 'WM-012', title_zh: '典型产区酿造案例：从波尔多到勃艮第的工艺选择', href: `${BASE_URL}/knowledge/winemaking/WM-012`, status: '即将上线' }
+// 12章导航结构 — href/status are resolved from the article data, not hard-coded.
+const chapterMeta = [
+  { id: 'WM-001', title_zh: '发酵科学基础：从糖到酒精的生化路径' },
+  { id: 'WM-002', title_zh: '红葡萄酒酿造工艺：浸皮、萃取与单宁管理' },
+  { id: 'WM-003', title_zh: '白葡萄酒酿造工艺：压榨、澄清与保香技术' },
+  { id: 'WM-004', title_zh: '苹果酸 - 乳酸发酵（MLF）决策框架' },
+  { id: 'WM-005', title_zh: '橡木桶熟成：微氧化与风味整合机制' },
+  { id: 'WM-006', title_zh: '起泡酒工艺：传统法 vs 罐式法的科学对比' },
+  { id: 'WM-007', title_zh: '甜型葡萄酒路径：贵腐/冰酒/风干的条件控制' },
+  { id: 'WM-008', title_zh: '特殊工艺解析：橙酒、Flor雪莉与二氧化碳浸渍' },
+  { id: 'WM-009', title_zh: '酒泥管理与酵母自溶产物应用' },
+  { id: 'WM-010', title_zh: '稳定化处理：下胶、冷稳定与膜过滤技术' },
+  { id: 'WM-011', title_zh: '酿造卫生与微生物风险控制体系' },
+  { id: 'WM-012', title_zh: '典型产区酿造案例：从波尔多到勃艮第的工艺选择' }
 ];
+
+const STATUS_LABEL: Record<string, string> = {
+  basic: '基础知识',
+  research: '专业研究',
+  case_study: '案例分析',
+  pending_verification: '待核验',
+};
+const STATUS_CLS: Record<string, string> = {
+  basic: 'bg-green-100 text-green-800',
+  research: 'bg-blue-100 text-blue-800',
+  case_study: 'bg-yellow-100 text-yellow-800',
+  pending_verification: 'bg-red-100 text-red-800',
+};
+
+const articleById = new Map(getKnowledgeModule('winemaking').map((a) => [a.id, a]));
+
+const chapters = chapterMeta.map((c) => {
+  const art = articleById.get(c.id);
+  return {
+    ...c,
+    href: art ? `${BASE_URL}/knowledge/${art.id.toLowerCase()}` : null,
+    status: art ? (STATUS_LABEL[art.review_status] ?? '待核验') : '撰写中',
+    statusCls: art ? (STATUS_CLS[art.review_status] ?? STATUS_CLS.pending_verification) : '',
+  };
+});
 
 // 6种风格流程预览（来自winemaking.json）
 const flows = [
@@ -82,13 +108,23 @@ const techniques = [
       <h2 class="text-3xl font-bold mb-6 text-center" style="color: #722F37;">📖 12章知识体系</h2>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {chapters.map((chapter) => (
-          <a href={chapter.status === '即将上线' ? '#' : chapter.href} aria-disabled={chapter.status === '即将上线' ? 'true' : undefined} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
-            <div class="flex items-start justify-between mb-3">
-              <span class="text-xs font-mono text-[#C9A86A]">{chapter.id}</span>
-              <span class="text-xs px-2 py-1 bg-yellow-100 text-yellow-800 rounded">{chapter.status}</span>
+          chapter.href ? (
+            <a href={chapter.href} class="block p-6 bg-white rounded-lg shadow hover:shadow-lg transition-shadow border border-gray-200">
+              <div class="flex items-start justify-between mb-3">
+                <span class="text-xs font-mono text-[#C9A86A]">{chapter.id}</span>
+                <span class={`text-xs px-2 py-1 rounded ${chapter.statusCls}`}>{chapter.status}</span>
+              </div>
+              <h3 class="font-semibold text-lg mb-2" style="color: #722F37;">{chapter.title_zh}</h3>
+            </a>
+          ) : (
+            <div class="block p-6 bg-white/50 rounded-lg border border-dashed border-gray-300" aria-disabled="true">
+              <div class="flex items-start justify-between mb-3">
+                <span class="text-xs font-mono text-gray-400">{chapter.id}</span>
+                <span class="text-xs px-2 py-1 bg-gray-100 text-gray-500 rounded">{chapter.status}</span>
+              </div>
+              <h3 class="font-semibold text-lg mb-2 text-gray-500">{chapter.title_zh}</h3>
             </div>
-            <h3 class="font-semibold text-lg mb-2" style="color: #722F37;">{chapter.title_zh}</h3>
-          </a>
+          )
         ))}
       </div>
     </section>

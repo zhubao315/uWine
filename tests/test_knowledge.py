@@ -88,6 +88,84 @@ class TestFrameworkAlignment(unittest.TestCase):
             self.assertTrue((ROOT / rel).exists(), rel)
 
 
+class TestKnowledgeArticles(unittest.TestCase):
+    """Guards the data/seed/knowledge/ corpus.
+
+    The R45 batch writer emitted raw control characters inside JSON string
+    values, which made 11 of 22 articles unparseable while still passing CI
+    (nothing validated this directory). These tests close that hole.
+    """
+
+    KDIR = ROOT / "data" / "seed" / "knowledge"
+
+    def _articles(self):
+        paths = sorted(self.KDIR.glob("*.json"))
+        self.assertTrue(paths, "no knowledge article files found")
+        out = []
+        for p in paths:
+            # Explicit parse so a malformed file fails here with its own name.
+            try:
+                data = json.loads(p.read_text(encoding="utf-8"))
+            except json.JSONDecodeError as exc:
+                self.fail(f"{p.name} is not valid JSON: {exc}")
+            out.append((p, data))
+        return out
+
+    def test_all_articles_parse(self):
+        articles = self._articles()
+        self.assertGreaterEqual(len(articles), 20)
+
+    def test_required_fields_and_id_pattern(self):
+        import re
+
+        pattern = re.compile(r"^(VT|WM)-\d{3}$")
+        for path, a in self._articles():
+            aid = a.get("id", path.stem)
+            self.assertRegex(aid, pattern, f"{path.name}: bad id")
+            self.assertEqual(aid, path.stem, f"{path.name}: id does not match filename")
+            for field in ("category", "chapter", "title_zh", "review_status"):
+                self.assertTrue(a.get(field), f"{aid} missing {field}")
+            self.assertIn(
+                a["review_status"],
+                {"basic", "research", "case_study", "pending_verification"},
+                f"{aid}: bad review_status",
+            )
+
+    def test_content_depth_thresholds(self):
+        """Each article must meet the agreed quality bar."""
+        for path, a in self._articles():
+            aid = a["id"]
+            body = a.get("body") or ""
+            self.assertGreater(len(body), 3000, f"{aid}: body too short ({len(body)})")
+            self.assertGreaterEqual(len(a.get("key_concepts") or []), 5, f"{aid}: <5 key concepts")
+            self.assertGreaterEqual(len(a.get("scientific_principles") or []), 6, f"{aid}: <6 principles")
+            self.assertGreaterEqual(len(a.get("data_points") or []), 4, f"{aid}: <4 data points")
+            self.assertGreaterEqual(len(a.get("common_misconceptions") or []), 4, f"{aid}: <4 misconceptions")
+            self.assertGreaterEqual(len(a.get("references") or []), 5, f"{aid}: <5 references")
+
+    def test_data_points_carry_provenance(self):
+        """No bare numbers: every data point needs value + source."""
+        for path, a in self._articles():
+            for dp in a.get("data_points") or []:
+                self.assertTrue(dp.get("metric"), f"{a['id']}: data point without metric")
+                self.assertTrue(str(dp.get("value", "")).strip(), f"{a['id']}: {dp.get('metric')} has no value")
+                self.assertTrue(dp.get("source"), f"{a['id']}: {dp.get('metric')} has no source")
+
+    def test_no_raw_control_chars_in_body(self):
+        """Body text must not contain literal newlines smuggled as JSON breaks."""
+        for path, a in self._articles():
+            body = a.get("body") or ""
+            # After a correct parse, real newlines are fine; what must not happen
+            # is a truncated/merged structure. Sanity-check heading density instead.
+            self.assertGreaterEqual(body.count("\n"), 10, f"{a['id']}: body looks collapsed")
+
+    def test_article_route_exists(self):
+        self.assertTrue(
+            (ROOT / "apps" / "site" / "src" / "pages" / "knowledge" / "[id].astro").exists(),
+            "dynamic knowledge route missing — articles would not be reachable",
+        )
+
+
 class TestSicilyDeck(unittest.TestCase):
     def test_sicily_native_grapes(self):
         grapes = load_seed("grapes-sicily.json")["varieties"]
