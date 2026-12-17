@@ -58,6 +58,82 @@ def load_alias_index() -> list[dict[str, Any]]:
                     aliases.append({"id": ent["id"], "name_zh": ent["name"].get("zh", ""), "name_en": ent["name"].get("en", ""), "alias": name.strip()})
     # extra high-value alias not in seed names
     aliases.append({"id": "region-ningxia-helan", "name_zh": "贺兰山东麓（宁夏）", "name_en": "Helan Mountain East Foothills (Ningxia)", "alias": "宁夏"})
+    # English demonym/adjective forms for countries. Headlines routinely say
+    # "Greek wine" rather than "Greece wine"; without these the noun-only alias
+    # missed them, which was a major contributor to the 48% no-entity rate.
+    # Only unambiguous demonyms are listed; ambiguous or identical forms
+    # (e.g. "New Zealand") are skipped.
+    _COUNTRY_ADJECTIVES = {
+        "country-greece": ["Greek"],
+        "country-italy": ["Italian"],
+        "country-france": ["French"],
+        "country-spain": ["Spanish"],
+        "country-portugal": ["Portuguese"],
+        "country-germany": ["German"],
+        "country-austria": ["Austrian"],
+        "country-hungary": ["Hungarian"],
+        "country-croatia": ["Croatian"],
+        "country-romania": ["Romanian"],
+        "country-bulgaria": ["Bulgarian"],
+        "country-canada": ["Canadian"],
+        "country-chile": ["Chilean"],
+        "country-argentina": ["Argentine", "Argentinian"],
+        "country-southafrica": ["South African"],
+        "country-australia": ["Australian"],
+        "country-japan": ["Japanese"],
+        "country-georgia": ["Georgian"],
+        "country-china": ["Chinese"],
+        "country-us": ["American"],
+        "country-uk": ["British"],
+        "country-brazil": ["Brazilian"],
+        "country-uruguay": ["Uruguayan"],
+        "country-lebanon": ["Lebanese"],
+        "country-slovenia": ["Slovenian"],
+    }
+    country_by_id = {a["id"]: a for a in aliases if a["id"].startswith("country-")}
+    for cid, adjectives in _COUNTRY_ADJECTIVES.items():
+        base = country_by_id.get(cid)
+        if not base:
+            continue
+        for adj in adjectives:
+            aliases.append({
+                "id": cid,
+                "name_zh": base["name_zh"],
+                "name_en": base["name_en"],
+                "alias": adj,
+            })
+    # Curated short forms for regions whose full name is too long to appear
+    # verbatim in headlines ("Rhône 2025 vintage" vs alias "Rhône Valley").
+    # Only added where the short form is unambiguous in a wine context —
+    # generic words like "Valley" or "Mosel" alone would over-match.
+    _REGION_SHORT_FORMS = {
+        "region-rhone": ["Rhône", "Rhone"],
+        "region-napa-valley": ["Napa"],
+    }
+    region_by_id = {a["id"]: a for a in aliases}
+    for rid, forms in _REGION_SHORT_FORMS.items():
+        base = region_by_id.get(rid)
+        if not base:
+            continue
+        for form in forms:
+            aliases.append({
+                "id": rid,
+                "name_zh": base["name_zh"],
+                "name_en": base["name_en"],
+                "alias": form,
+            })
+    # Dedupe (id, alias) pairs: seed data sometimes lists a winery's English
+    # name both as name.en and inside aliases, producing redundant entries.
+    # Harmless for correctness (tag_entities keys by id) but wastes scan time.
+    seen_pairs: set[tuple[str, str]] = set()
+    deduped: list[dict[str, Any]] = []
+    for entry in aliases:
+        key = (entry["id"], entry["alias"].lower())
+        if key in seen_pairs:
+            continue
+        seen_pairs.add(key)
+        deduped.append(entry)
+    aliases = deduped
     # longest aliases first so specific names win over substrings
     aliases.sort(key=lambda a: -len(a["alias"]))
     return aliases
