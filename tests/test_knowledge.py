@@ -347,6 +347,41 @@ class TestKnowledgeIntegrity(unittest.TestCase):
                 # A number without conditions or scope is not interpretable.
                 self.assertTrue(dp.get("conditions") or dp.get("scope"), f"{a['id']} {dp.get('metric')}")
 
+    def test_completed_diagrams_exist_on_disk(self):
+        for a in self.articles():
+            for g in a.get("diagrams") or []:
+                if g.get("status") == "completed":
+                    asset = ROOT / "apps" / "site" / "public" / (g.get("src") or "").lstrip("/")
+                    self.assertTrue(asset.exists(), f"{a['id']} {g['src']}")
+
+    def test_no_internal_ids_in_built_pages(self):
+        """Guards the rendered output, not the source.
+
+        `src-wikidata`, `sig-…` and `ev-…` are pipeline keys. They leaked into
+        visible text on 529 pages before this check existed. docs/ is excluded —
+        that page is for maintainers and legitimately shows commands.
+        """
+        import re
+
+        dist = ROOT / "apps" / "site" / "dist"
+        if not dist.exists():
+            self.skipTest("run npm run build first")
+
+        pat = re.compile(r"\bsrc-[a-z0-9-]{4,}|\bsig-[a-z0-9-]{6,}|\bev-[a-z0-9-]{4,}")
+        leaks = []
+        for p in dist.rglob("*.html"):
+            if "docs" in p.parts:
+                continue
+            html = p.read_text(encoding="utf-8")
+            m = re.search(r"<main[^>]*>(.*?)</main>", html, re.S)
+            if not m:
+                continue
+            body = re.sub(r"<script\b.*?</script>", "", m.group(1), flags=re.S)
+            text = " ".join(re.sub(r"<[^>]+>", " ", body).split())
+            for hit in pat.finditer(text):
+                leaks.append(f"{p.relative_to(dist)}: {hit.group(0)}")
+        self.assertEqual(leaks[:10], [], f"{len(leaks)} leaks, e.g. {leaks[:5]}")
+
     def test_no_english_spliced_into_chinese_prose(self):
         """`多数葡萄 fungal 病害` and `resistant varieties` shipped in the corpus.
 

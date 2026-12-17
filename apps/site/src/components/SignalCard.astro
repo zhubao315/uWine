@@ -12,6 +12,19 @@ const roles = [
   { key: 'merchant', label: '商家视角' },
   { key: 'winery', label: '酒庄视角' },
 ] as const;
+
+// Internal fields — signal_id, signal_type, importance, source ids, evidence ids
+// and the raw confidence level are how the pipeline keys a record. A reader
+// cannot act on any of them, so they do not render. What a reader needs is what
+// happened, when, who reported it, how sure we are, and why.
+const CONFIDENCE_ZH: Record<string, string> = {
+  high: '证据较充分',
+  medium: '证据中等',
+  low: '证据不足',
+};
+
+const eventDate = (signal.event_time ?? '').slice(0, 10);
+const pubDate = (signal.published_at ?? '').slice(0, 10);
 ---
 
 <article class="rounded-lg border border-sun/60 bg-white/70 p-6 shadow-sm">
@@ -20,18 +33,18 @@ const roles = [
     <StatusPill status={signal.status} tier={signal.tier} />
   </div>
 
-  <dl class="mt-3 grid gap-x-6 gap-y-1 text-sm text-ink/75 sm:grid-cols-2">
-    <div><dt class="inline font-semibold text-ink">信号 ID：</dt><dd class="inline font-mono text-xs">{signal.signal_id}</dd></div>
-    <div><dt class="inline font-semibold text-ink">类型：</dt><dd class="inline">{signal.signal_type} · 重要性 {signal.importance}</dd></div>
-    <div><dt class="inline font-semibold text-ink">事件时间：</dt><dd class="inline">{signal.event_time}</dd></div>
-    <div><dt class="inline font-semibold text-ink">发布时间：</dt><dd class="inline">{signal.published_at}</dd></div>
-    <div><dt class="inline font-semibold text-ink">来源：</dt><dd class="inline font-mono text-xs">{signal.sources.join(', ') || '—'}</dd></div>
-    <div><dt class="inline font-semibold text-ink">证据：</dt><dd class="inline font-mono text-xs">{signal.evidence.join(', ') || '—'}</dd></div>
-    <div class="sm:col-span-2">
-      <dt class="inline font-semibold text-ink">置信度（{signal.confidence.level}）：</dt>
-      <dd class="inline">{signal.confidence.reason}</dd>
-    </div>
-  </dl>
+  <p class="mt-2 text-sm text-ink/60">
+    {eventDate && <span>事件 {eventDate}</span>}
+    {eventDate && pubDate && eventDate !== pubDate && <span> · 报道 {pubDate}</span>}
+  </p>
+
+  {/* The reason carries the actual caveat; the level alone is a bare adjective. */}
+  {signal.confidence?.reason && (
+    <p class="mt-3 text-sm text-ink/75">
+      <span class="font-semibold text-ink">{CONFIDENCE_ZH[signal.confidence.level] ?? '证据状态'}：</span>
+      {signal.confidence.reason}
+    </p>
+  )}
 
   <div class="mt-4 grid gap-3 md:grid-cols-3">
     {roles.map((r) => (

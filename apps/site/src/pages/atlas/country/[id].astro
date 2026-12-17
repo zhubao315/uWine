@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import StatusPill from '../../../components/StatusPill.astro';
-import { getRegions, getImages, type RegionEntity } from '../../../lib/data';
+import { getSourceNames, getRegions, getImages, type RegionEntity } from '../../../lib/data';
 
 export function getStaticPaths() {
   const all = getRegions();
@@ -36,6 +36,7 @@ const href = (p: string) => `${base}${p}`;
 // Group regions by type
 const mainRegions = regions.filter((r) => r.entity_type === 'region');
 const appellations = regions.filter((r) => r.entity_type === 'appellation');
+const sourceNames = getSourceNames();
 ---
 
 <BaseLayout
@@ -55,8 +56,7 @@ const appellations = regions.filter((r) => r.entity_type === 'appellation');
 
   <p class="mt-3 max-w-3xl text-ink/80">
     {country.attributes?.terroir?.climate || '气候数据待补充'}。
-    本站收录该国 <strong>{mainRegions.length} 个大产区</strong>与 <strong>{appellations.length} 个法定产区</strong>，
-    所有坐标与档案按字段级核验，状态均为待核验，逐条保留来源。
+    本站收录该国 <strong>{mainRegions.length} 个大产区</strong>与 <strong>{appellations.length} 个法定产区</strong>，逐条保留来源。
   </p>
 
   {country.attributes?.terroir && (
@@ -154,7 +154,9 @@ const appellations = regions.filter((r) => r.entity_type === 'appellation');
               )}
 
               {r.notes && <p class="mt-2 text-xs text-ink/60">{r.notes}</p>}
-              <p class="mt-2 font-mono text-[11px] text-ink/45">来源：{r.source_ids.join(', ')}</p>
+              {(r.source_ids ?? []).length > 0 && (
+                <p class="mt-2 text-[11px] text-ink/45">来源：{(r.source_ids ?? []).map((id) => sourceNames[id] ?? id).join('、')}</p>
+              )}
             </article>
           );
         })}

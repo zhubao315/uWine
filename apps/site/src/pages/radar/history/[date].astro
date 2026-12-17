@@ -32,7 +32,7 @@ const href = (p: string) => `${base}${p}`;
         {it.title_zh && it.title_zh !== it.title && <p class="mt-0.5 text-xs text-ink/50">原文：{it.title}</p>}
         {it.summary_zh && <p class="mt-2 text-sm text-ink/80">{it.summary_zh}</p>}
         <p class="mt-2 text-xs text-ink/55">
-          {it.publisher} · {it.source_id} · {(it.published_at ?? '时间未提供').slice(0, 19).replace('T', ' ')}
+          {it.publisher} · {(it.published_at ?? '').slice(0, 10) || '时间未提供'}
           {(it.entities?.length ?? 0) > 0 && <> · {(it.entities ?? []).map((e) => e.name_zh).join('、')}</>}
         </p>
       </article>

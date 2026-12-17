@@ -7,6 +7,31 @@ import { resolve } from 'node:path';
  */
 const REPO_ROOT = resolve(process.cwd(), '../..');
 
+/**
+ * Source registry lookup. Atlas pages used to render raw source ids
+ * (`src-wikidata`) as 数据来源, which tells a reader nothing. The registry
+ * already carries the readable name; parse it once at build time.
+ */
+export function getSourceNames(): Record<string, string> {
+  const rel = 'data/sources/registry.yaml';
+  const abs = resolve(REPO_ROOT, rel);
+  if (!existsSync(abs)) return {};
+  const out: Record<string, string> = {};
+  // Minimal parse: the registry is a flat list of `source_id` / `name` pairs.
+  // A YAML dependency is not worth it for two fields.
+  let currentId: string | null = null;
+  for (const line of readFileSync(abs, 'utf-8').split('\n')) {
+    const idMatch = line.match(/^\s*-\s*source_id:\s*(\S+)/);
+    if (idMatch) { currentId = idMatch[1]; continue; }
+    const nameMatch = line.match(/^\s{4}name:\s*(.+)$/);
+    if (nameMatch && currentId) {
+      out[currentId] = nameMatch[1].trim().replace(/^["']|["']$/g, '');
+      currentId = null;
+    }
+  }
+  return out;
+}
+
 export interface Variable {
   id: string;
   chapter: number;
