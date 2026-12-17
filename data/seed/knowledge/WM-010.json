@@ -42,7 +42,15 @@
     "0.45μm膜孔径是除菌过滤的标准规格，可截留绝大多数酵母与细菌",
     "超滤（<0.1μm）可能导致香气物质保留率降至60-70%，存在过度简化风险"
   ],
-  "diagrams": [],
+  "diagrams": [
+    {
+      "id": "WM-010-D1",
+      "title_zh": "稳定化处理技术选择与决策流程",
+      "type": "diagram",
+      "status": "completed",
+      "src": "/images/knowledge/stabilization-techniques.svg"
+    }
+  ],
   "data_points": [
     {
       "metric": "酒石酸氢钾0°C溶解度",

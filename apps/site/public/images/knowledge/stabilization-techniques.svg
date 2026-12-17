@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="920" height="580" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 600 16px system-ui, sans-serif; fill: #1a2332; }
+      .label { font: 500 13px system-ui, sans-serif; fill: #2d3748; }
+      .detail { font: 400 11px system-ui, sans-serif; fill: #4a5568; }
+      .caption { font: 400 10px system-ui, sans-serif; fill: #6b7280; }
+      .stage { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1.5; rx: 6; }
+      .challenge { fill: #fee2e2; stroke: #ef4444; stroke-width: 1; }
+      .solution { fill: #d1fae5; stroke: #10b981; stroke-width: 1; }
+      .arrow-flow { stroke: #3b82f6; stroke-width: 2; fill: none; marker-end: url(#arrow-blue); }
+    </style>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="460" y="28" text-anchor="middle" class="title">稳定化处理：三类风险与技术选择</text>
+
+  <!-- Three Stability Challenges -->
+  <g transform="translate(30, 60)">
+    <rect width="860" height="160" class="stage"/>
+    <text x="430" y="25" text-anchor="middle" class="label">装瓶前必须解决的三类稳定性问题</text>
+    
+    <!-- Three columns -->
+    <g transform="translate(20, 40)">
+      <!-- Tartrate instability -->
+      <rect x="0" y="0" width="260" height="105" class="challenge" rx="4"/>
+      <text x="130" y="20" text-anchor="middle" class="detail" font-weight="600">酒石酸盐结晶</text>
+      
+      <text x="10" y="38" class="caption">机制：酒石酸 + 钾离子 → 过饱和析出</text>
+      <text x="10" y="53" class="caption">触发：温度波动（尤其冷藏后回温）</text>
+      <text x="10" y="68" class="caption">表现：瓶底无色晶体（常被误认为玻璃碎屑）</text>
+      <text x="10" y="83" class="caption">影响：外观瑕疵 + 消费者疑虑</text>
+      
+      <!-- Protein haze -->
+      <rect x="280" y="0" width="260" height="105" class="challenge" rx="4"/>
+      <text x="410" y="20" text-anchor="middle" class="detail" font-weight="600">蛋白质浑浊</text>
+      
+      <text x="290" y="38" class="caption">机制：残留路径蛋白在加热/氧化时变性</text>
+      <text x="290" y="53" class="caption">触发：高温环境（&gt;30°C）或长期氧化</text>
+      <text x="290" y="68" class="caption">表现：白葡萄酒出现白色沉淀</text>
+      <text x="290" y="83" class="caption">影响：清澈度丧失 + 口感粗糙化</text>
+      
+      <!-- Microbial instability -->
+      <rect x="560" y="0" width="280" height="105" class="challenge" rx="4"/>
+      <text x="700" y="20" text-anchor="middle" class="detail" font-weight="600">微生物不稳定</text>
+      
+      <text x="570" y="38" class="caption">机制：残留酵母/细菌在瓶内继续代谢</text>
+      <text x="570" y="53" class="caption">触发：残糖 &gt;2g/L 且 SO₂不足</text>
+      <text x="570" y="68" class="caption">表现：二次发酵（浑浊、气泡、压力）</text>
+      <text x="570" y="83" class="caption">影响：爆塞风险 + 风味缺陷</text>
+    </g>
+    
+    <text x="430" y="150" text-anchor="middle" class="detail">
+      三类问题的检测时机不同：酒石酸盐需冷稳定测试；蛋白质需热稳定测试；微生物需培养检测
+    </text>
+  </g>
+
+  <!-- Treatment Options Matrix -->
+  <g transform="translate(30, 240)">
+    <rect width="420" height="180" class="stage"/>
+    <text x="210" y="25" text-anchor="middle" class="label">技术选择矩阵（按风险类型）</text>
+    
+    <!-- Table -->
+    <g transform="translate(20, 40)">
+      <!-- Headers -->
+      <text x="0" y="12" class="detail" font-weight="600">技术</text>
+      <text x="140" y="12" class="detail" font-weight="600">针对风险</text>
+      <text x="260" y="12" class="detail" font-weight="600">风味代价</text>
+      
+      <line x1="0" y1="20" x2="380" y2="20" stroke="#e5e7eb" stroke-width="1"/>
+      
+      <!-- Cold stabilization -->
+      <text x="0" y="38" class="caption">冷稳定（-4°C × 数周）</text>
+      <text x="140" y="38" class="caption">酒石酸盐</text>
+      <text x="260" y="38" class="caption">低（可能损失部分香气）</text>
+      
+      <!-- Bentonite fining -->
+      <text x="0" y="58" class="caption">膨润土下胶</text>
+      <text x="140" y="58" class="caption">蛋白质</text>
+      <text x="260" y="58" class="caption">中（吸附部分酚类）</text>
+      
+      <!-- Protein fining -->
+      <text x="0" y="78" class="caption">鱼胶/酪蛋白下胶</text>
+      <text x="140" y="78" class="caption">蛋白质 + 单宁</text>
+      <text x="260" y="78" class="caption">高（软化过度风险）</text>
+      
+      <!-- Cross-flow filtration -->
+      <text x="0" y="98" class="caption">交叉流膜过滤（0.45μm）</text>
+      <text x="140" y="98" class="caption">微生物 + 部分颗粒</text>
+      <text x="260" y="98" class="caption">极低（选择性截留）</text>
+      
+      <!-- Sterile filtration -->
+      <text x="0" y="118" class="caption">无菌膜过滤（0.22μm）</text>
+      <text x="140" y="118" class="caption">微生物（完全）</text>
+      <text x="260" y="118" class="caption">中（可能吸附香气分子）</text>
+    </g>
+    
+    <text x="210" y="175" text-anchor="middle" class="detail">决策原则：最小化干预达到目标稳定性 — 过度处理导致酒体单薄化</text>
+  </g>
+
+  <!-- Decision Flow -->
+  <g transform="translate(480, 240)">
+    <rect width="410" height="180" class="stage"/>
+    <text x="205" y="25" text-anchor="middle" class="label">稳定化处理决策流程</text>
+    
+    <!-- Decision tree -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail">① 检测确认风险存在？</text>
+      
+      <!-- Branch: No risk -->
+      <path d="M 60 25 L 90 25 L 90 40" stroke="#10b981" stroke-width="1.5" fill="none"/>
+      <rect x="70" y="45" width="80" height="25" fill="#d1fae5" stroke="#10b981" rx="3"/>
+      <text x="110" y="62" text-anchor="middle" class="caption">无需处理</text>
+      
+      <!-- Branch: Risk confirmed -->
+      <path d="M 60 25 L 200 25 L 200 40" stroke="#ef4444" stroke-width="1.5" fill="none"/>
+      <text x="200" y="62" text-anchor="middle" class="detail">② 哪类风险？</text>
+      
+      <!-- Sub-branches -->
+      <g transform="translate(120, 75)">
+        <text x="0" y="12" class="caption">酒石酸盐 → 冷稳定</text>
+        <text x="0" y="27" class="caption">蛋白质 → 下胶测试后选择</text>
+        <text x="0" y="42" class="caption">微生物 → 膜过滤 + SO₂调整</text>
+      </g>
+    </g>
+    
+    <text x="205" y="155" text-anchor="middle" class="detail">关键：先检测再处理 — 未确认风险就干预是浪费且损害风味</text>
+    <text x="205" y="170" text-anchor="middle" class="caption">下胶前必须做小试（jar test）确定剂量与类型</text>
+  </g>
+
+  <!-- Trade-off Analysis -->
+  <g transform="translate(30, 440)">
+    <rect width="860" height="100" fill="#f9fafb" stroke="#e5e7eb" rx="6"/>
+    <text x="20" y="25" class="label">清澈度与风味保留的平衡</text>
+    
+    <!-- Left: over-processing risks -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" class="detail" fill="#ef4444">过度处理的代价</text>
+      <text x="0" y="33" class="caption">• 深层过滤 → 香气分子吸附损失（尤其芳香品种）</text>
+      <text x="0" y="48" class="caption">• 强效下胶 → 单宁与色素同时去除 → 酒体单薄</text>
+    </g>
+    
+    <!-- Right: under-processing risks -->
+    <g transform="translate(450, 40)">
+      <text x="0" y="15" class="detail" fill="#f59e0b">处理不足的代价</text>
+      <text x="0" y="33" class="caption">• 酒石酸盐析出 → 消费者误认为质量问题</text>
+      <text x="0" y="48" class="caption">• 微生物不稳定 → 瓶内二次发酵甚至爆塞</text>
+    </g>
+    
+    <!-- Bottom: the balance -->
+    <text x="430" y="85" text-anchor="middle" class="detail">
+      平衡点取决于酒款定位：高端陈酿型可接受轻微冷稳定损失以保复杂度；大众清爽型优先清澈度与稳定性
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <text x="460" y="565" text-anchor="middle" class="caption">
+    稳定化是品质保障的最后防线，不是默认步骤 — 检测确认风险后再选择最小干预路径
+  </text>
+</svg>
