@@ -44,10 +44,13 @@
   ],
   "diagrams": [
     {
-      "id": "VT-010",
-      "title_zh": "典型产区风土比较地图",
-      "type": "map",
-      "status": "planned"
+      "id": "DIAG-VT-004",
+      "title_zh": "风土四维模型图",
+      "title_en": "Terroir Four-Dimension Model",
+      "src": "/images/knowledge/vt-004-terroir-four-dimension.svg",
+      "alt": "四个圆形节点分别代表气候、土壤、地形与人文管理，围绕中心的风土节点以虚线相连并标注交互关系",
+      "caption": "风土不是单一因素决定论；四维度通过微气候调节、霜冻保护、根系适配与管理可行性相互作用。",
+      "status": "completed"
     }
   ],
   "cases": [
@@ -95,7 +98,8 @@
       "unit": "days",
       "conditions": "1980年代 vs 2010年代对比（INRAE数据）",
       "source": "INRAE Climate Report",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "波尔多砾石层吸热效率",
@@ -103,7 +107,8 @@
       "unit": "%",
       "conditions": "第四纪砾石层白天太阳辐射吸收比例",
       "source": "Bordeaux Sciences Agros Study",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "unverified"
     },
     {
       "metric": "门多萨UV-B随海拔增强率",
@@ -111,7 +116,8 @@
       "unit": "%",
       "conditions": "相比海平面，3,000米处测量值",
       "source": "Mendoza National University UV Monitoring",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "unverified"
     },
     {
       "metric": "宁夏埋土人工成本",
@@ -119,7 +125,8 @@
       "unit": "¥/ha/year",
       "conditions": "含出土下架+埋土覆盖全流程",
       "source": "Ningxia Wine Industry Association Survey",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [

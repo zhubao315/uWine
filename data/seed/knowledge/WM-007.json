@@ -51,7 +51,8 @@
       "unit": "% of normal vintage",
       "conditions": "苏玳/托卡伊等产区典型年份的产量损失幅度",
       "source": "OIV Sweet Wine Production Statistics",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "冰酒法定最低采收温度",
@@ -59,7 +60,8 @@
       "unit": "°C",
       "conditions": "不同国家的法规门槛差异，测量标准位置各异",
       "source": "German Wine Law / VQA Canada Regulations",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     },
     {
       "metric": "Appassimento糖分浓缩倍数",
@@ -67,7 +69,8 @@
       "unit": "relative to initial Brix",
       "conditions": "120天风干后从20°Brix至40-45°Brix的增幅",
       "source": "UC Davis Appassimento Trials",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "贵腐分段采收人工成本占比",
@@ -75,7 +78,8 @@
       "unit": "% of total labor hours",
       "conditions": "精挑贵腐粒环节在总工时中的比例，是主要成本驱动因素",
       "source": "Sauternes Producers Survey",
-      "date": "2021"
+      "date": "2021",
+      "provenance": "unverified"
     }
   ],
   "common_misconceptions": [

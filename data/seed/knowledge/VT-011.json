@@ -51,7 +51,8 @@
       "unit": "hours",
       "conditions": "温度10-25°C条件下孢子萌发的必要条件",
       "source": "OIV Disease Warning Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "灰霉病抗药性种群比例",
@@ -59,7 +60,8 @@
       "unit": "%",
       "conditions": "1980年代苯并咪唑类药剂广泛使用后的田间监测数据",
       "source": "AWRI Resistance Monitoring Report",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     },
     {
       "metric": "数字化施药减量幅度",
@@ -67,7 +69,8 @@
       "unit": "%",
       "conditions": "基于BLEEM等病害预测模型的精准施药系统效果",
       "source": "UC Davis Precision Viticulture Trials",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "根瘤蚜年度代数",
@@ -75,7 +78,8 @@
       "unit": "generations/year",
       "conditions": "依气候而异，温暖地区可达上限",
       "source": "Pearson & Goode, Compendium of Grape Diseases",
-      "date": "2018"
+      "date": "2018",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [
@@ -113,7 +117,9 @@
       "relation": "supports_canopy_management_of"
     }
   ],
-  "framework_variables": ["v04-terroir"],
+  "framework_variables": [
+    "v04-terroir"
+  ],
   "references": [
     {
       "source": "Pearson, R. C., & Goode, J.",

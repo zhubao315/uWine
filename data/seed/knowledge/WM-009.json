@@ -51,7 +51,8 @@
       "unit": "% of tank volume",
       "conditions": "需配合每日bâtonnage防止厌氧死角的最大安全阈值",
       "source": "UC Davis Sur Lie Aging Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "H₂S紧急干预阈值",
@@ -59,7 +60,8 @@
       "unit": "mg/L",
       "conditions": "超过此浓度需采用铜盐沉淀 + 活性炭吸附的组合措施",
       "source": "AWRI Reduction Odor Management Manual",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "甘露蛋白理想浓度范围",
@@ -67,7 +69,8 @@
       "unit": "mg/L",
       "conditions": "平衡口感饱满度与过滤可行性的最优区间",
       "source": "Enology Department, UC Davis",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "低温下自溶速率相对值",
@@ -75,7 +78,8 @@
       "unit": "relative to 16-18°C baseline",
       "conditions": "10-12°C储存条件下的长期陈年路径选择依据",
       "source": "OIV Lees Temperature Studies",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     }
   ],
   "common_misconceptions": [

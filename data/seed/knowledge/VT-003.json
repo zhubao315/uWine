@@ -58,7 +58,8 @@
       "unit": "m²/m²",
       "conditions": "平衡光合能力与通风条件的LAI范围",
       "source": "Smart & Robinson, Sunlight into Wine",
-      "date": "2020"
+      "date": "2020",
+      "provenance": "cited"
     },
     {
       "metric": "土壤水势灌溉阈值",
@@ -66,7 +67,8 @@
       "unit": "kPa",
       "conditions": "张力计测量根区深度30cm处读数",
       "source": "UC Davis Irrigation Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "氮理想叶片浓度",
@@ -74,7 +76,8 @@
       "unit": "% dry weight",
       "conditions": "花期至坐果期采样，当年生新梢中部叶片",
       "source": "Wine Australia Nutrient Guide",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "疏果最佳时期疏除比例",
@@ -82,7 +85,8 @@
       "unit": "%",
       "conditions": "坐果后至豌豆大小阶段，改善均匀度和通风",
       "source": "OIV Canopy Management Module",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [
@@ -120,7 +124,9 @@
       "relation": "optimizes_ripening_for"
     }
   ],
-  "framework_variables": ["v04-terroir"],
+  "framework_variables": [
+    "v04-terroir"
+  ],
   "references": [
     {
       "source": "Smart, R. E., & Robinson, J. B.",

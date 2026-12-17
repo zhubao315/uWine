@@ -51,7 +51,8 @@
       "unit": "% reduction in TA",
       "conditions": "典型白葡萄酒从6-8g/L降至4-6g/L的范围",
       "source": "OIV MLF Monitoring Reports",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "双乙酰感官阈值",
@@ -59,7 +60,8 @@
       "unit": "mg/L",
       "conditions": "敏锐嗅觉可察觉的最低浓度范围，因个体差异而异",
       "source": "AWRI Aroma Threshold Studies",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "institution"
     },
     {
       "metric": "低温下双乙酰合成抑制率",
@@ -67,7 +69,8 @@
       "unit": "% reduction",
       "conditions": "温度从20°C降至18°C时的合成速率降幅",
       "source": "UC Davis MLF Temperature Trials",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "MLF典型时长范围",
@@ -75,7 +78,8 @@
       "unit": "weeks",
       "conditions": "18-22°C条件下从接种到苹果酸<0.2g/L的时间跨度",
       "source": "Enology Department, UC Davis",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [

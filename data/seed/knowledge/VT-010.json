@@ -58,7 +58,8 @@
       "unit": "°Brix/day",
       "conditions": "健康叶片、充足光照、适度水分条件",
       "source": "OIV Compendium / Smart & Robinson",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "凉爽产区TA范围",
@@ -66,7 +67,8 @@
       "unit": "g/L",
       "conditions": "香槟、摩泽尔等冷凉气候典型值",
       "source": "Wine Australia Ripening Guidelines",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "pH对SO₂效率影响",
@@ -74,7 +76,8 @@
       "unit": "increase needed",
       "conditions": "维持相同杀菌效果所需增量",
       "source": "Ribéreau-Gayon, Handbook of Enology Vol.2",
-      "date": "2019"
+      "date": "2019",
+      "provenance": "cited"
     },
     {
       "metric": "光照对花青素含量影响",
@@ -82,7 +85,8 @@
       "unit": "%",
       "conditions": "直接照射vs遮荫果实对比",
       "source": "UC Davis Field Studies",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [
@@ -120,7 +124,10 @@
       "relation": "provides_input_to"
     }
   ],
-  "framework_variables": ["v05-vintage", "v04-terroir"],
+  "framework_variables": [
+    "v05-vintage",
+    "v04-terroir"
+  ],
   "references": [
     {
       "source": "Smart, R. E., & Robinson, J. B.",

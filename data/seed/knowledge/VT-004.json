@@ -44,10 +44,13 @@
   ],
   "diagrams": [
     {
-      "id": "VT-005",
-      "title_zh": "宏观、中观、微观气候关系图",
-      "type": "diagram",
-      "status": "planned"
+      "id": "DIAG-VT-005",
+      "title_zh": "气候层级关系图",
+      "title_en": "Climate Hierarchy",
+      "src": "/images/knowledge/vt-005-climate-hierarchy.svg",
+      "alt": "三层嵌套结构图，自上而下为宏观气候、中观气候与微观气候，各层列出关键参数与尺度对比",
+      "caption": "宏观气候决定品种可行性边界；中观气候经坡向、海拔、水体调制；微观气候是栽培可直接干预的层级。",
+      "status": "completed"
     }
   ],
   "cases": [],
@@ -58,7 +61,8 @@
       "unit": "°C·days",
       "conditions": "多数欧洲葡萄品种完全成熟所需",
       "source": "Wine Australia Climate Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "防霜风扇提温幅度",
@@ -66,7 +70,8 @@
       "unit": "°C",
       "conditions": "辐射霜冻条件下，近地面2米高度",
       "source": "German Research Institute for Viticulture (2021)",
-      "date": "2021"
+      "date": "2021",
+      "provenance": "cited"
     },
     {
       "metric": "全球葡萄酒产区升温幅度",
@@ -74,7 +79,8 @@
       "unit": "°C",
       "conditions": "过去50年平均温度变化",
       "source": "IPCC AR6, 2021",
-      "date": "2021"
+      "date": "2021",
+      "provenance": "institution"
     },
     {
       "metric": "霜霉病孢子萌发所需湿润时长",
@@ -82,7 +88,8 @@
       "unit": "hours",
       "conditions": "温度12-20°C条件下",
       "source": "OIV Plant Health Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     }
   ],
   "common_misconceptions": [
@@ -120,7 +127,9 @@
       "relation": "interacts_with"
     }
   ],
-  "framework_variables": ["v04-terroir"],
+  "framework_variables": [
+    "v04-terroir"
+  ],
   "references": [
     {
       "source": "IPCC",

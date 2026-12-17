@@ -51,7 +51,8 @@
       "unit": "% vol",
       "conditions": "超过此浓度活性受抑制；<10%时繁殖加速风险最高",
       "source": "OIV Acetic Acid Spoilage Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     },
     {
       "metric": "Brettanomyces 4-EP主流控制阈值",
@@ -59,7 +60,8 @@
       "unit": "mg/L",
       "conditions": "波尔多/纳帕等精品产区保果香纯净的行业共识标准",
       "source": "AWRI Brett Management Survey",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "CIP碱洗推荐温度范围",
@@ -67,7 +69,8 @@
       "unit": "°C",
       "conditions": "NaOH 1-3%浓度下的有效去有机物温度窗口",
       "source": "UC Davis CIP Validation Protocols",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "生物膜成熟后抗性倍数",
@@ -75,7 +78,8 @@
       "unit": "relative to planktonic cells",
       "conditions": ">7天成熟生物膜的抗生素耐受性提升幅度",
       "source": "Enology Department, UC Davis",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [

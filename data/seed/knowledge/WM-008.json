@@ -51,7 +51,8 @@
       "unit": "%",
       "conditions": "60-180天浸皮相比3-7天的增量，伴随氧化风险上升",
       "source": "Georgian Traditional Winemaking Studies",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "Flor生物膜形成时间",
@@ -59,7 +60,8 @@
       "unit": "days",
       "conditions": "从初始定殖到完整覆盖液面（>90%覆盖率）的时间跨度",
       "source": "AWRI Sherry Microbiology Research",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "二氧化碳浸渍理想温度范围",
@@ -67,7 +69,8 @@
       "unit": "°C",
       "conditions": "果内发酵快速启动（2-4天）且不过热失控的最佳区间",
       "source": "UC Davis Carbonic Maceration Trials",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "Qvevri陶罐透氧率",
@@ -75,7 +78,8 @@
       "unit": "cc/L/year",
       "conditions": "低于橡木桶的微氧化速率，适合缓慢陈年路径",
       "source": "Georgian Academy of Sciences Archaeology Reports",
-      "date": "2021"
+      "date": "2021",
+      "provenance": "unverified"
     }
   ],
   "common_misconceptions": [

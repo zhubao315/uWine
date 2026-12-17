@@ -51,7 +51,8 @@
       "unit": "%",
       "conditions": "气囊式压榨机在1.2 bar压力下的典型出汁比例，相比破碎压榨低10-15个百分点",
       "source": "OIV Pressing Efficiency Studies",
-      "date": "2021"
+      "date": "2021",
+      "provenance": "cited"
     },
     {
       "metric": "理想沉降停留时间",
@@ -59,7 +60,8 @@
       "unit": "hours",
       "conditions": "10-15°C条件下NTU值下降60-70%所需的最短时间窗口",
       "source": "UC Davis Clarification Trials",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "低温发酵果香保留率",
@@ -67,7 +69,8 @@
       "unit": "%",
       "conditions": "12-15°C条件下萜烯类香气物质相比常温发酵的保留比例",
       "source": "AWRI Aroma Preservation Research",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "酒泥理想厚度上限",
@@ -75,7 +78,8 @@
       "unit": "% of tank volume",
       "conditions": "超过此值还原环境加剧，硫化氢产生概率显著上升",
       "source": "Enology Department, UC Davis",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [

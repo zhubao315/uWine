@@ -110,6 +110,52 @@ function renderBody(md: string): string {
 
 const bodyHtml = article.body ? renderBody(article.body) : '';
 
+// Provenance disclosure: not every data point resolves to a listed reference.
+const PROVENANCE_LABEL: Record<string, string> = {
+  institution: '机构级来源',
+  unverified: '未定位文献',
+};
+const PROVENANCE_NOTE: Record<string, string> = {
+  cited: '可在本篇参考资料中找到对应条目',
+  institution: '来源机构真实存在，但未定位到具体文献编号或链接',
+  unverified: '暂未找到可核查的对应文献，请勿据此决策',
+};
+
+// ---- 总分结构 support: derive a stable anchor slug + top-level outline ----
+
+function slugify(text: string): string {
+  return text
+    .trim()
+    .toLowerCase()
+    // keep CJK, drop punctuation that breaks anchors
+    .replace(/[（）()「」【】·、，,。.:：/\\|`*"']/g, '')
+    .replace(/\s+/g, '-')
+    .slice(0, 60);
+}
+
+// Top-level (##) headings form the outline; ### stay as sub-detail.
+const outline: string[] = article.body
+  ? article.body.split('\n').filter((l) => /^##\s+/.test(l)).map((l) => l.replace(/^##\s+/, '').trim())
+  : [];
+
+// Inject id attributes into rendered h2/h3 so the outline links resolve.
+function withAnchors(html: string): string {
+  let seen = 0;
+  return html.replace(/<(h[23]) class="([^"]*)">([^<]+)<\/\1>/g, (_m, tag, cls, text) => {
+    const base = slugify(text);
+    // Guarantee uniqueness within the page.
+    let id = base;
+    let n = 2;
+    while (id && seenIds.has(id)) { id = `${base}-${n++}`; }
+    if (!id) return `<${tag} class="${cls}">${text}</${tag}>`;
+    seenIds.add(id);
+    seen++;
+    return `<${tag} id="${id}" class="${cls}">${text}</${tag}>`;
+  });
+}
+const seenIds = new Set<string>();
+const bodyWithAnchors = withAnchors(bodyHtml);
+
 // Sibling navigation within the same module
 const siblings = getKnowledgeArticles()
   .filter((a) => a.category === article.category)
@@ -167,7 +213,78 @@ const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}`
       )}
     </header>
 
-    <!-- Key concepts -->
+    {/* ---- 总：本篇导读（先给结论与结构，再进入分述） ---- */}
+    <nav class="mb-10 rounded-xl border border-sun bg-parchment/60 p-5 sm:p-6" aria-labelledby="overview-heading">
+      <h2 id="overview-heading" class="font-display text-lg font-bold text-vine-dark">本篇导读</h2>
+
+      {(article.scientific_principles ?? []).length > 0 && (
+        <>
+          <p class="mt-3 text-sm font-semibold text-ink/70">先记住这几点</p>
+          <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-ink/85">
+            {(article.scientific_principles ?? []).slice(0, 3).map((p) => (
+              <li class="flex gap-2">
+                <span aria-hidden="true" class="mt-1 shrink-0 text-vine-dark">▸</span>
+                <span>{p}</span>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+
+      {outline.length > 0 && (
+        <>
+          <p class="mt-5 text-sm font-semibold text-ink/70">本章结构</p>
+          <ol class="mt-2 grid gap-1.5 sm:grid-cols-2">
+            {outline.map((h, i) => (
+              <li class="text-sm">
+                <a href={`#${slugify(h)}`} class="text-ink/80 underline-offset-4 hover:text-vine-dark hover:underline">
+                  <span class="mr-1.5 font-mono text-xs text-vine-dark">{String(i + 1).padStart(2, '0')}</span>
+                  {h}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+
+      <div class="mt-5 flex flex-wrap gap-x-6 gap-y-1 border-t border-sun/70 pt-4 text-xs text-ink/60">
+        {(article.key_concepts ?? []).length > 0 && <span>{(article.key_concepts ?? []).length} 个核心概念</span>}
+        {(article.data_points ?? []).length > 0 && <span>{(article.data_points ?? []).length} 个关键数据点</span>}
+        {(article.common_misconceptions ?? []).length > 0 && <span>{(article.common_misconceptions ?? []).length} 条误区纠正</span>}
+        {(article.references ?? []).length > 0 && <span>{(article.references ?? []).length} 条参考资料</span>}
+      </div>
+    </nav>
+
+    {/* ---- 分：图示 ---- */}
+    {(article.diagrams ?? []).length > 0 && (
+      <section class="mb-10" aria-labelledby="diagrams-heading">
+        <h2 id="diagrams-heading" class="font-display text-xl font-bold text-ink">图示</h2>
+        <div class="mt-4 space-y-6">
+          {(article.diagrams ?? []).filter((g) => g.src && g.status === 'completed').map((g) => (
+            <figure class="overflow-hidden rounded-lg border border-sun bg-white/70">
+              <a href={href((g.src as string).replace(/^\//, ''))} class="block bg-parchment/50 p-4" title="点击查看原图">
+                <img
+                  src={href((g.src as string).replace(/^\//, ''))}
+                  alt={g.alt}
+                  loading="lazy"
+                  class="mx-auto h-auto w-full max-w-3xl"
+                />
+              </a>
+              <figcaption class="border-t border-sun px-4 py-3 text-sm">
+                <p class="font-semibold text-ink">{g.title_zh}</p>
+                {g.caption && <p class="mt-1 text-ink/75">{g.caption}</p>}
+                <p class="mt-2 text-xs text-ink/50">
+                  原创示意图 · uWine Knowledge Team · CC BY-SA 4.0
+                  {g.status === 'completed' ? '' : ' · 制作中'}
+                </p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {/* ---- 分：核心概念 ---- */}
     {(article.key_concepts ?? []).length > 0 && (
       <section class="mb-10" aria-labelledby="concepts">
         <h2 id="concepts" class="font-display text-xl font-bold text-ink">核心概念</h2>
@@ -185,7 +302,7 @@ const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}`
 
     <!-- Body -->
     {bodyHtml && (
-      <div class="max-w-none" set:html={bodyHtml} />
+      <div class="max-w-none" set:html={bodyWithAnchors} />
     )}
 
     <!-- Scientific principles -->
@@ -223,6 +340,16 @@ const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}`
                   <td class="border border-sun px-3 py-2 align-top text-ink/70">{d.conditions ?? '—'}</td>
                   <td class="border border-sun px-3 py-2 align-top text-ink/60">
                     {d.source ?? '未标注'}{d.date ? ` · ${d.date}` : ''}
+                    {d.provenance && d.provenance !== 'cited' && (
+                      <span
+                        class={`ml-1.5 inline-block rounded px-1.5 py-0.5 text-[10px] font-semibold align-middle ${
+                          d.provenance === 'institution' ? 'bg-amber-100 text-amber-800' : 'bg-gray-200 text-gray-700'
+                        }`}
+                        title={PROVENANCE_NOTE[d.provenance]}
+                      >
+                        {PROVENANCE_LABEL[d.provenance]}
+                      </span>
+                    )}
                   </td>
                 </tr>
               ))}

@@ -51,7 +51,8 @@
       "unit": "years",
       "conditions": "EU Organic/USDA标准，从最后一份禁用物质施用算起",
       "source": "EU Organic Regulation 2018/848 / USDA NOP",
-      "date": "2018/2023"
+      "date": "2018/2023",
+      "provenance": "cited"
     },
     {
       "metric": "典型葡萄园碳足迹范围",
@@ -59,7 +60,8 @@
       "unit": "kg CO₂e/ha/year",
       "conditions": "依管理水平而异，包括土壤管理/肥料/灌溉/植保全环节",
       "source": "Wine Australia Carbon Footprint Study",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "滴灌水分利用效率",
@@ -67,7 +69,8 @@
       "unit": "%",
       "conditions": "相比漫灌40-50%，精准灌溉技术的节水幅度",
       "source": "UC Davis Irrigation Efficiency Trials",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "覆盖作物系统蜘蛛数量增幅",
@@ -75,7 +78,8 @@
       "unit": "%",
       "conditions": "相比清耕系统，欧洲长期试验结果",
       "source": "European Long-term Viticulture Trials",
-      "date": "2020"
+      "date": "2020",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [
@@ -113,7 +117,9 @@
       "relation": "integrates_with_canopy_management_of"
     }
   ],
-  "framework_variables": ["v04-terroir"],
+  "framework_variables": [
+    "v04-terroir"
+  ],
   "references": [
     {
       "source": "Reganold, J. P., & Wachter, J. M.",

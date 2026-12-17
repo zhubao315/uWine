@@ -51,7 +51,8 @@
       "unit": "%",
       "conditions": "破碎操作中应控制的种子完整性标准，超过此值苦味单宁风险激增",
       "source": "UC Davis Enology Equipment Guidelines",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "冷浸渍色素提取增幅",
@@ -59,7 +60,8 @@
       "unit": "%",
       "conditions": "10-15°C条件下4-7天预处理相比直接发酵的色素增量",
       "source": "AWRI Cold Maceration Trials",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     },
     {
       "metric": "新橡木桶单宁释放倍数",
@@ -67,7 +69,8 @@
       "unit": "relative to old barrels",
       "conditions": "第一年使用的法国橡木桶 compared to neutral second-year barrels",
       "source": "Enology Department, UC Davis",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "自流酒占总出汁比例",
@@ -75,7 +78,8 @@
       "unit": "%",
       "conditions": "前30%体积阶段流出的清澈汁液占最终总出汁量的典型比例",
       "source": "OIV Pressing Efficiency Studies",
-      "date": "2021"
+      "date": "2021",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [
@@ -113,7 +117,10 @@
       "relation": "temperature_control_synergy_with_fermentation"
     }
   ],
-  "framework_variables": ["v07-oxygen-time", "v03-grape-varieties"],
+  "framework_variables": [
+    "v07-oxygen-time",
+    "v03-grape-varieties"
+  ],
   "references": [
     {
       "source": "Ribéreau-Gayon, P., et al.",

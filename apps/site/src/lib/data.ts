@@ -426,6 +426,7 @@ export interface KnowledgeDataPoint {
   conditions?: string;
   source?: string;
   date?: string;
+  provenance?: 'cited' | 'institution' | 'unverified';
 }
 
 export interface KnowledgeMisconception {
@@ -440,6 +441,16 @@ export interface KnowledgeReference {
   type?: string;
   date?: string;
   accessed?: string;
+}
+
+export interface KnowledgeDiagram {
+  id: string;
+  title_zh: string;
+  title_en?: string;
+  src?: string;
+  alt?: string;
+  caption?: string;
+  status?: 'planned' | 'completed';
 }
 
 export interface KnowledgeArticleData {
@@ -457,6 +468,7 @@ export interface KnowledgeArticleData {
   common_misconceptions?: KnowledgeMisconception[];
   related_entities?: { type: string; id: string; relation?: string }[];
   framework_variables?: string[];
+  diagrams?: KnowledgeDiagram[];
   references?: KnowledgeReference[];
   review_status: 'basic' | 'research' | 'case_study' | 'pending_verification';
   reading_time_minutes?: number;

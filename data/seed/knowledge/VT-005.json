@@ -64,7 +64,8 @@
       "unit": "pH units",
       "conditions": "多数葡萄品种适宜区间",
       "source": "OIV Soil Guidelines",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "institution"
     },
     {
       "metric": "有机质提升保水效率",
@@ -72,7 +73,8 @@
       "unit": "L/m³ per 1%",
       "conditions": "壤质土壤，均匀增加有机质",
       "source": "UC Davis Soil Lab Studies",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "根系主要吸水层深度",
@@ -80,7 +82,8 @@
       "unit": "cm",
       "conditions": "成年葡萄藤，正常水分条件",
       "source": "Rabinowitch & Segal, Grapevine Root System Study",
-      "date": "2019"
+      "date": "2019",
+      "provenance": "cited"
     },
     {
       "metric": "盐碱化临界EC值",
@@ -88,7 +91,8 @@
       "unit": "dS/m",
       "conditions": "饱和泥浆提取液电导率，多数品种受害阈值",
       "source": "Wine Australia Salinity Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [
@@ -126,7 +130,9 @@
       "relation": "foundation_for_sustainability"
     }
   ],
-  "framework_variables": ["v04-terroir"],
+  "framework_variables": [
+    "v04-terroir"
+  ],
   "references": [
     {
       "source": "Bragg, L. J., et al.",

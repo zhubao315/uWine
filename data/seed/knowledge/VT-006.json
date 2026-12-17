@@ -58,7 +58,8 @@
       "unit": "% per 1,000m",
       "conditions": "中纬度地区，清洁大气条件",
       "source": "UC Davis Field Studies",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "谷底vs山坡温差",
@@ -66,7 +67,8 @@
       "unit": "°C",
       "conditions": "辐射霜冻夜晚，日落后2小时至日出前",
       "source": "French INRAE Frost Study",
-      "date": "2021"
+      "date": "2021",
+      "provenance": "institution"
     },
     {
       "metric": "防霜风扇提温幅度",
@@ -74,7 +76,8 @@
       "unit": "°C",
       "conditions": "辐射霜冻条件下，近地面2米高度",
       "source": "German Research Institute for Viticulture",
-      "date": "2021"
+      "date": "2021",
+      "provenance": "cited"
     },
     {
       "metric": "水体调节有效距离",
@@ -82,7 +85,8 @@
       "unit": "km",
       "conditions": "大型河流或湖泊周边区域",
       "source": "Wine Australia Climate Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [
@@ -120,7 +124,9 @@
       "relation": "influences_soil_distribution_of"
     }
   ],
-  "framework_variables": ["v04-terroir"],
+  "framework_variables": [
+    "v04-terroir"
+  ],
   "references": [
     {
       "source": "Jackson, D. I.",

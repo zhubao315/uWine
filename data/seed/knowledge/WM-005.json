@@ -51,7 +51,8 @@
       "unit": "cc/L/year",
       "conditions": "标准尺寸225L barrique在20°C条件下的测量值",
       "source": "UC Davis Oak Porosivity Studies",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "美国桶Whisky lactone相对含量",
@@ -59,7 +60,8 @@
       "unit": "relative to French oak",
       "conditions": "同等烘烤程度下的内酯类化合物浓度对比",
       "source": "AWRI Oak Flavor Analysis",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "新桶单宁释放倍数",
@@ -67,7 +69,8 @@
       "unit": "relative to old barrels",
       "conditions": "第一年使用的法国橡木桶 compared to neutral second-year barrels",
       "source": "Enology Department, UC Davis",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "理想微氧化速率上限",
@@ -75,7 +78,8 @@
       "unit": "mg O₂/L/month",
       "conditions": "超过此值香气衰退风险显著增加，需添加SO₂保护",
       "source": "OIV Micro-oxygenation Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [

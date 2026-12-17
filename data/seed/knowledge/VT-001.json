@@ -44,16 +44,13 @@
   ],
   "diagrams": [
     {
-      "id": "VT-001",
+      "id": "DIAG-VT-001",
       "title_zh": "葡萄藤解剖结构图",
-      "type": "diagram",
-      "status": "planned"
-    },
-    {
-      "id": "VT-002",
-      "title_zh": "葡萄藤年度生长周期",
-      "type": "diagram",
-      "status": "planned"
+      "title_en": "Grapevine Anatomy",
+      "src": "/images/knowledge/vt-001-grapevine-anatomy.svg",
+      "alt": "葡萄藤结构示意图，标注主干、结果母枝、叶片、果穗与根系，底部附八阶段物候周期条",
+      "caption": "营养器官与生殖器官的位置关系；物候顺序为休眠→萌芽→展叶→开花→坐果→转色→成熟→采收。",
+      "status": "completed"
     }
   ],
   "cases": [],
@@ -64,7 +61,8 @@
       "unit": "cm",
       "conditions": "成年葡萄藤，深土条件",
       "source": "UC Davis Viticulture",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "最适光合温度",
@@ -72,7 +70,8 @@
       "unit": "°C",
       "conditions": "叶片光合作用最适范围",
       "source": "Jackson & Schreiber, Physiology of the Grapevine",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "转色期后糖分积累速率",
@@ -80,7 +79,8 @@
       "unit": "°Brix/day",
       "conditions": "健康叶片、充足光照条件下",
       "source": "OIV Compendium",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "理想坐果率",
@@ -88,7 +88,8 @@
       "unit": "%",
       "conditions": "多数欧洲葡萄品种",
       "source": "Wine Australia Viticulture Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [
@@ -130,7 +131,10 @@
       "relation": "prerequisite_for"
     }
   ],
-  "framework_variables": ["v03-grape-varieties", "v04-terroir"],
+  "framework_variables": [
+    "v03-grape-varieties",
+    "v04-terroir"
+  ],
   "references": [
     {
       "source": "OIV (International Organisation of Vine and Wine)",

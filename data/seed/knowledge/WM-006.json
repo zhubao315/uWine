@@ -51,7 +51,8 @@
       "unit": "months",
       "conditions": "香槟区法定最低要求，高端年份可达5年+",
       "source": "Comité Champagne Regulations",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     },
     {
       "metric": "Gyropalette沉淀收集均匀性",
@@ -59,7 +60,8 @@
       "unit": "%",
       "conditions": "相比手工转瓶的70-85%，机械方法的显著优势",
       "source": "AWRI Riddling Efficiency Studies",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "institution"
     },
     {
       "metric": "冷冻吐泥温度范围",
@@ -67,7 +69,8 @@
       "unit": "°C",
       "conditions": "使瓶颈处酒液结冰形成冰塞的必要低温条件",
       "source": "UC Davis Disgorgement Technical Manual",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "罐式法压力范围",
@@ -75,7 +78,8 @@
       "unit": "atm",
       "conditions": "autoclave内二次发酵的典型工作压力，略低于传统法的6 atm",
       "source": "OIV Sparkling Wine Pressure Standards",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [

@@ -58,7 +58,8 @@
       "unit": "°C·days",
       "conditions": "霞多丽/长相思典型范围，4-10月统计",
       "source": "Wine Australia Variety Guidelines",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "超高密度种植株数",
@@ -66,7 +67,8 @@
       "unit": "vines/ha",
       "conditions": "勃艮第特级园常用范围（株距0.75-0.9m × 行距1.2-1.5m）",
       "source": "Burgundy Wine Board Technical Data",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "根瘤蚜抗性最强砧木",
@@ -74,7 +76,8 @@
       "unit": "—",
       "conditions": "对多数生物型提供最高级别保护",
       "source": "UC Davis Rootstock Trial Results",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "有机转换期时长",
@@ -82,7 +85,8 @@
       "unit": "years",
       "conditions": "欧盟/美国USDA标准，从最后一份禁用物质施用算起",
       "source": "EU Organic Regulation 2018/848",
-      "date": "2018"
+      "date": "2018",
+      "provenance": "institution"
     }
   ],
   "common_misconceptions": [
@@ -120,7 +124,9 @@
       "relation": "depends_on_soil_of"
     }
   ],
-  "framework_variables": ["v04-terroir"],
+  "framework_variables": [
+    "v04-terroir"
+  ],
   "references": [
     {
       "source": "Smart, R. E., & Robinson, J. B.",

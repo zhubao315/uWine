@@ -51,7 +51,8 @@
       "unit": "mg/L",
       "conditions": "大多数酿酒酵母菌株的最适氮源水平，低于150有停滞风险",
       "source": "AWRI Nitrogen Nutrition Manual",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "高温下酯类水解加速幅度",
@@ -59,7 +60,8 @@
       "unit": "% per °C",
       "conditions": "温度每升高1°C，乙酸乙酯等酯类化合物的水解速率增幅",
       "source": "UC Davis Fermentation Studies",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "野生发酵停滞率",
@@ -67,7 +69,8 @@
       "unit": "%",
       "conditions": "未接种商业酵母的自发发酵批次中出现停滞的比例",
       "source": "OIV Fermentation Monitoring Report",
-      "date": "2021"
+      "date": "2021",
+      "provenance": "cited"
     },
     {
       "metric": "新橡木桶单宁释放倍数",
@@ -75,7 +78,8 @@
       "unit": "relative to old barrels",
       "conditions": "第一年使用的法国橡木桶 compared to neutral second-year barrels",
       "source": "Enology Department, UC Davis",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [
@@ -113,7 +117,10 @@
       "relation": "MLF_synchronization_with_alcoholic_fermentation"
     }
   ],
-  "framework_variables": ["v07-oxygen-time", "v10-acidity"],
+  "framework_variables": [
+    "v07-oxygen-time",
+    "v10-acidity"
+  ],
   "references": [
     {
       "source": "Fleet, G. H.",

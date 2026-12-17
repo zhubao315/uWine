@@ -88,7 +88,8 @@
       "unit": "%",
       "conditions": "支撑长期陈年潜力的主流配置，大区级通常20-40%",
       "source": "Burgundy Wine Board Technical Survey",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     },
     {
       "metric": "香槟Cuvée段出汁占比上限",
@@ -96,7 +97,8 @@
       "unit": "% of total press fraction",
       "conditions": "整串轻压在<1.5 bar压力下的首榨清澈汁液比例",
       "source": "Comité Champagne Pressing Standards",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     },
     {
       "metric": "摩泽尔BA残糖与酸度比值",
@@ -104,7 +106,8 @@
       "unit": "RS(g/L)/TA(g/L)",
       "conditions": "RS=100g/L, TA=9g/L时的清爽平衡感知数学表达",
       "source": "German Wine Research Institute Sensory Studies",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "unverified"
     },
     {
       "metric": "门多萨3,000米UV-B增强率",
@@ -112,7 +115,8 @@
       "unit": "% relative to sea level",
       "conditions": "高海拔实验性种植区的极端条件测量值",
       "source": "Mendoza National University UV Monitoring Station",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "unverified"
     }
   ],
   "common_misconceptions": [

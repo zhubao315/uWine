@@ -51,7 +51,8 @@
       "unit": "g/L",
       "conditions": "冷稳定工艺的目标温度条件下的饱和浓度基准",
       "source": "OIV Tartrate Stability Guidelines",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "institution"
     },
     {
       "metric": "豌豆蛋白推荐剂量范围",
@@ -59,7 +60,8 @@
       "unit": "g/hL",
       "conditions": "素食友好且对香气影响最小的新兴主流选项",
       "source": "AWRI Fining Agents Comparative Study",
-      "date": "2022"
+      "date": "2022",
+      "provenance": "cited"
     },
     {
       "metric": "精滤后NTU值范围",
@@ -67,7 +69,8 @@
       "unit": "NTU (Nephelometric Turbidity Units)",
       "conditions": "0.45μm膜过滤后的典型清澈度水平，消费者接受度最高",
       "source": "UC Davis Filtration Efficiency Trials",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     },
     {
       "metric": "超滤香气保留率下限",
@@ -75,7 +78,8 @@
       "unit": "% retention",
       "conditions": "<0.1μm孔径下关键酯类/萜烯物质的非特异性吸附损失估计值",
       "source": "Enology Department, UC Davis",
-      "date": "2023"
+      "date": "2023",
+      "provenance": "cited"
     }
   ],
   "common_misconceptions": [

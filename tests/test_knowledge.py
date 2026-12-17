@@ -165,6 +165,40 @@ class TestKnowledgeArticles(unittest.TestCase):
             "dynamic knowledge route missing — articles would not be reachable",
         )
 
+    def test_module_homes_are_linked_from_knowledge_index(self):
+        """02 and 03 must link to their own module pages, not the framework tab.
+
+        The viticulture module page existed but /knowledge/ pointed 02 at
+        framework/#v-v04-terroir, leaving it an orphan reachable only by
+        back-links from article pages.
+        """
+        index = (ROOT / "apps" / "site" / "src" / "pages" / "knowledge" / "index.astro").read_text(encoding="utf-8")
+        for rel in ("knowledge/viticulture/", "knowledge/winemaking/"):
+            self.assertIn(rel, index, f"/knowledge/ does not link to {rel}")
+
+        # Both module pages must exist on disk.
+        for page in ("viticulture", "winemaking"):
+            self.assertTrue(
+                (ROOT / "apps" / "site" / "src" / "pages" / "knowledge" / page / "index.astro").exists(),
+                f"module page missing: {page}",
+            )
+
+    def test_data_point_provenance_is_declared(self):
+        """Every data point must state whether it resolves to a listed reference."""
+        allowed = {"cited", "institution", "unverified"}
+        for path, a in self._articles():
+            for dp in a.get("data_points") or []:
+                prov = dp.get("provenance")
+                self.assertIsNotNone(prov, f"{a['id']}: {dp.get('metric')} has no provenance")
+                self.assertIn(prov, allowed, f"{a['id']}: bad provenance {prov}")
+
+    def test_articles_expose_an_outline_for_overview(self):
+        """总分结构: each article body needs at least one ## heading to anchor the 导读."""
+        for path, a in self._articles():
+            body = a.get("body") or ""
+            h2 = len([l for l in body.split("\n") if l.startswith("## ")])
+            self.assertGreaterEqual(h2, 3, f"{a['id']}: only {h2} top-level sections")
+
 
 class TestSicilyDeck(unittest.TestCase):
     def test_sicily_native_grapes(self):
