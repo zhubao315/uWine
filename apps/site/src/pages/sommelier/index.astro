@@ -1,40 +1,85 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import SommelierPicker from '../../components/SommelierPicker.tsx';
-import { getSommelierCandidates } from '../../lib/data';
+import SommelierApp from '../../components/SommelierApp.tsx';
+import { getSommelierCandidates, getSommelierAdvice } from '../../lib/data';
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
 
 const candidates = getSommelierCandidates();
+const advice = getSommelierAdvice();
 const grapeCount = candidates.filter((c) => c.type === 'grape').length;
 const appellationCount = candidates.length - grapeCount;
 ---
 
 <BaseLayout
-  title="AI 侍酒师（第一版）"
-  description="基于结构与食物搭配规则的葡萄酒推荐工具：按颜色、酒体、单宁、酸度和餐食筛选候选，给出可解释的匹配理由。规则透明，不编造价格或评分。"
+  title="AI 诗酒师（AI Sommelier）"
+  description="uWine AI 诗酒师：专业是底座，推荐是核心，诗意是差异化体验。按结构特征与食物机制推荐葡萄酒，提供侍酒、品鉴、酒标核对、诗酒表达与本机酒窖；规则透明，不编造价格、评分或品鉴结论。"
 >
-  <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: 'AI 侍酒师' }]} />
+  <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: 'AI 诗酒师' }]} />
 
-  <h1 class="mt-4 font-display text-3xl font-bold text-ink">AI 侍酒师</h1>
-  <p class="mt-3 max-w-3xl text-ink/80">
-    按你偏好的结构特征——颜色、酒体、单宁、酸度，加上要搭配的食物——从 uWine 的候选库里筛出匹配的酒款。
-    每条推荐都说明理由（为什么匹配），规则完全透明：我们只在数据真实存在的维度上打分，不编造价格、评分或品鉴结论。
-  </p>
-
-  <section class="mt-8" aria-label="侍酒师推荐工具">
-    <SommelierPicker candidates={candidates} client:load />
+  <section class="mt-4" aria-labelledby="sommelier-heading">
+    <p class="text-xs font-semibold uppercase tracking-widest text-vine-dark">AI Sommelier · 懂酒，更懂生活</p>
+    <h1 id="sommelier-heading" class="mt-1 font-display text-3xl font-bold text-ink sm:text-4xl">
+      AI 诗酒师
+    </h1>
+    <p class="mt-2 font-display text-lg font-semibold text-vine-dark">
+      懂酒，更懂生活 <span class="font-sans text-sm font-normal text-ink/78">/ Know Wine. Understand Life.</span>
+    </p>
+    <p class="mt-3 max-w-3xl text-ink/80">
+      专业是底座，推荐是核心，诗意是差异化体验。按颜色、酒体、单宁、酸度与餐食结构筛出匹配的葡萄品种或产区，
+      解释为什么匹配；再给出风格级侍酒建议、有机制依据的餐酒搭配、系统品鉴笔记，以及只从真实数据取词的诗意表达。
+      规则完全透明：只在数据真实存在的维度上说话，不编造价格、评分、酒庄故事或品鉴结论。
+    </p>
   </section>
 
-  <section class="mt-10 max-w-3xl text-sm text-ink/78" aria-labelledby="how-heading">
+  <section class="mt-6 grid gap-3 md:grid-cols-3" aria-label="产品三支柱">
+    <div class="rounded-lg border border-sun/70 bg-white/70 p-4">
+      <h2 class="font-display text-base font-bold text-vine-dark">专业底座</h2>
+      <p class="mt-1 text-sm text-ink/80">
+        品种、产区、酿造、品鉴、侍酒、储存与缺陷诊断的知识框架；与独立可复用的 AI 诗酒师 Skill 共用同一套规则。
+      </p>
+    </div>
+    <div class="rounded-lg border border-sun/70 bg-white/70 p-4">
+      <h2 class="font-display text-base font-bold text-vine-dark">推荐核心</h2>
+      <p class="mt-1 text-sm text-ink/80">
+        可解释的结构匹配：酒体 30% · 单宁 20% · 酸度 15% · 甜度 10% · 食物搭配 25%；未选维度中性处理，
+        还会按不同结构展开候选，让你看到范围而非雷同款。
+      </p>
+    </div>
+    <div class="rounded-lg border border-sun/70 bg-white/70 p-4">
+      <h2 class="font-display text-base font-bold text-vine-dark">诗意体验</h2>
+      <p class="mt-1 text-sm text-ink/80">
+        每一句都从候选的真实属性取词，明确标注「风格化表达，不是对该瓶酒的品鉴结论」；
+        拒绝「灵魂、时光、岁月、诗和远方」式空泛套话。
+      </p>
+    </div>
+  </section>
+
+  <div class="mt-5 rounded-lg border border-sun bg-sun/20 p-4 text-sm text-ink" role="note">
+    <p class="font-semibold">当前能力边界（诚实说明）</p>
+    <ul class="mt-1 list-disc space-y-1 pl-5 text-xs text-ink/80">
+      <li>推荐、餐酒搭配、侍酒、品鉴框架、诗酒表达均为本地确定性规则，无需后端，可离线在浏览器运行。</li>
+      <li>「问问 AI 诗酒师」是本地关键词解析（未接入大语言模型），只负责跳转与预填偏好。</li>
+      <li>酒标照片自动识别（OCR / 视觉模型）当前未配置模型服务，页面不假装识别成功，只提供人工核对清单与三档可信度记录。</li>
+      <li>酒窖与品鉴笔记仅保存在本机浏览器（localStorage），不上传、不云同步。</li>
+    </ul>
+  </div>
+
+  <section class="mt-8" aria-label="AI 诗酒师工具箱">
+    <SommelierApp candidates={candidates} advice={advice} base={base} client:load />
+  </section>
+
+  <section class="mt-10 max-w-3xl text-sm text-ink/80" aria-labelledby="how-heading">
     <h2 id="how-heading" class="font-display text-lg font-bold text-ink">它怎么工作</h2>
     <ul class="mt-2 list-disc space-y-1 pl-5">
-      <li>候选库共 {candidates.length} 项：{grapeCount} 个葡萄品种 + {appellationCount} 个产区。产区的结构特征继承自其代表品种。</li>
+      <li>候选库共 {candidates.length} 项：{grapeCount} 个葡萄品种 + {appellationCount} 个产区。产区的结构特征继承自其代表品种，不单独臆造价格档位。</li>
       <li>打分维度：酒体匹配 30%、单宁 20%、酸度 15%、甜度 10%、食物搭配 25%。未选的维度按中性处理，不臆测。</li>
-      <li>食物搭配基于化学原理：单宁结合蛋白质与脂肪，酸度解腻提鲜——不是随便列菜名。</li>
-      <li>当多个候选得分相同时，结果会在不同酸度结构间展开，让你看到范围而非雷同款。</li>
+      <li>食物搭配基于机制：酸度 ↔ 脂肪、单宁 ↔ 蛋白质、甜度 ↔ 辣度/甜点、咸鲜 ↔ 单宁与酸度；烹饪方式与酱汁优先于食材分类。</li>
+      <li>侍酒建议是风格级（「此类酒款通常…」），醒酒时间绝不按年份机械推算，必须依据开瓶后的香气与单宁状态。</li>
+      <li>酒标识别遵循三档字段：已确认 / 高概率 / 待确认；后两档不会被写成事实。</li>
+      <li>当前建议数据版本 v{advice.version}，由 <code class="rounded bg-parchment px-1.5 py-0.5 text-xs">pipelines/sommelier/advisor.py</code> 单一来源导出，与 Skill 保持一致。</li>
     </ul>
     <p class="mt-3">
       想深入了解某个品种或产区？见
@@ -45,8 +90,8 @@ const appellationCount = candidates.length - grapeCount;
     </p>
   </section>
 
-  <p class="mt-8 max-w-3xl rounded border border-sun/70 bg-white/60 p-4 text-sm text-ink/78">
-    这是第一版：规则驱动、可解释、无需账户。它不替代真人侍酒师对具体酒款、年份与储存状态的判断，也不提供购买链接或价格。
-    后续版本会加入品鉴反馈学习与更细的产区风格数据——以产品阶段为准，不在本页假装已具备。
+  <p class="mt-8 max-w-3xl rounded border border-sun/70 bg-white/60 p-4 text-sm text-ink/80">
+    下一步规划：模型服务层（大模型对话 / 酒标识别，需服务端配置与密钥保护）、数据侧补全具体酒款与年份信息、云端同步与更细的产区风格数据。
+    这些能力尚未配置时，本页会明确显示为未配置或本地规则，不会假装已具备。AI 诗酒师不替代真人侍酒师对具体酒款、年份与储存状态的判断，也不提供购买链接或价格。
   </p>
 </BaseLayout>

@@ -1,0 +1,36 @@
+# Wine Profile — structured wine identity and structure.
+# Fill only fields that are known or provided; use "unknown" rather than guessing.
+id: ""                      # e.g. "cabernet-sauvignon" or "chablis"
+name:
+  zh: ""
+  en: ""
+type: ""                    # grape | appellation | style | specific_bottle
+color: ""                   # red | white | rose | sparkling | fortified | unknown
+sweetness: ""               # dry | off-dry | sweet | luscious | unknown
+structure:
+  body: ""                  # light | medium | full | unknown
+  tannin: ""                # low | medium | high | unknown
+  acidity: ""               # low | medium | high | unknown
+  alcohol: ""               # low | medium | high | unknown
+  finish: ""                # short | medium | long | unknown
+aroma:
+  primary: []               # variety aromas, e.g. ["blackcurrant", "cedar"]
+  secondary: []             # fermentation/oak, e.g. ["vanilla", "cream"]
+  tertiary: []              # age, e.g. ["leather", "dried fruit"]
+origin:
+  country: ""
+  region: ""
+  appellation: ""
+  climate: ""               # cool | moderate | warm | hot | unknown
+  soil: ""                  # optional; only if stated
+style: ""                   # free text tendency, e.g. "silky, high-acid red"
+serving:                    # style-level only; never per-bottle claims
+  temperature_c: [null, null]
+  glass: ""
+  decant: ""                # "none" | "optional" | "recommended" + reason
+pairing:
+  best_with: []             # structural families, not specific dishes only
+  avoid: []
+  why: ""
+scope_note: "风格级概览，基于品种/产区数据结构，不是对某一瓶酒的品鉴结论。"
+evidence: []                # list of sources used, e.g. ["VIVC", "user-provided label"]

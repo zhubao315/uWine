@@ -79,11 +79,14 @@ export const GET: APIRoute = () => {
   }
   // Interactive tools worth surfacing in search.
   entries.push({
-    title: 'AI 侍酒师',
-    sub: '按结构特征与食物搭配推荐酒款',
+    title: 'AI 诗酒师',
+    sub: '推荐 · 餐酒搭配 · 侍酒 · 品鉴 · 诗酒 · 酒窖',
     type: '工具',
     url: `${base}sommelier/`,
-    hay: ['ai 侍酒师', 'sommelier', '推荐', '配餐', '选酒', '酒体', '单宁', '酸度'].join(' ').toLowerCase(),
+    hay: [
+      'ai 诗酒师', 'ai 侍酒师', 'sommelier', '推荐', '配餐', '餐酒搭配', '选酒',
+      '酒体', '单宁', '酸度', '侍酒', '醒酒', '品鉴', '诗酒', '酒窖', '酒标', '懂酒，更懂生活',
+    ].join(' ').toLowerCase(),
   });
   // NOTE: synthetic demo signals are deliberately excluded from search
   // (sample/production isolation; see docs/governance/content-quality.md).

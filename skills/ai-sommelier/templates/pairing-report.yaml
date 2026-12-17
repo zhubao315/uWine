@@ -1,0 +1,42 @@
+# Pairing Report — dish analysis, structural demand, recommendation, conflict.
+dish:
+  name: ""
+  cuisine: ""
+  main_ingredient: ""
+  cooking_method: ""        # raw | steamed | grilled | fried | braised | roasted
+  sauce: ""
+  fat: ""                   # low | medium | high
+  protein: ""               # lean | medium | rich | none
+  salt: ""                  # low | medium | high
+  acidity: ""               # low | medium | high (from lemon/vinegar/tomato)
+  sweetness: ""             # low | medium | high
+  umami: ""                 # low | medium | high (mushroom/soy/aged cheese)
+  bitterness: ""            # low | medium | high
+  heat: ""                  # none | mild | medium | hot
+  intensity: ""             # light | medium | robust
+structural_demand:
+  body: ""
+  acidity: ""
+  tannin: ""
+  sweetness: ""
+  notes: ""                 # e.g. "sauce-first: cream raises acid demand"
+recommendations:
+  - direction: ""           # variety / style / region tendency (not a specific bottle)
+    why: ""                 # mechanism: acid↔fat, tannin↔protein, etc.
+    structure: {body: "", acidity: "", tannin: "", sweetness: ""}
+    service: ""             # style-level temperature/glass/decant
+    conflict: ""            # mandatory: what could go wrong
+  - direction: ""
+    why: ""
+    structure: {}
+    service: ""
+    conflict: ""
+if_wine_already_chosen:
+  wine: ""
+  fit: ""                   # best | good | avoid
+  reasons: []
+  conflicts: []
+  adjustment: ""            # change cooking/sauce or offer alternative
+non_alcoholic_alternative: ""
+requested_non_alcoholic_option: ""   # e.g. sparkling tea, verjus, alcohol-free wine
+uncertainty: []             # missing data or assumptions

@@ -601,3 +601,93 @@ export function getSommelierCandidates(): SommelierCandidate[] {
   );
   return [...data.grapes, ...data.appellations];
 }
+
+// ---------------------------------------------------------------------------
+// AI Sommelier advisory payload (exported at build time by
+// pipelines/sommelier/advisor.py via pipelines/sommelier/export.py).
+// Style-level serving, food-pairing principles, tasting framework, label
+// checklist and grounded poetic lines — one source of truth shared with the
+// AI Sommelier Skill.
+// ---------------------------------------------------------------------------
+
+export interface SommelierServingCode {
+  /** Temperature range in °C. */
+  t: [number, number];
+  /** temp_note key */
+  tc: string;
+  /** glass key */
+  g: string;
+  /** decant key */
+  d: string;
+  /** after-opening key */
+  s: string;
+}
+
+export interface SommelierPoetry {
+  one_line: string;
+  paragraph: string[];
+  basis: string[];
+}
+
+export interface SommelierPairingPrinciple {
+  label: string;
+  wants: { body: string; tannin: string; acidity: string };
+  why: string[];
+  avoid: string;
+  examples: string[];
+}
+
+export interface SommelierTastingField {
+  key: string;
+  label: string;
+  options: string[];
+}
+
+export interface SommelierTastingSection {
+  label: string;
+  fields: SommelierTastingField[];
+  note: string;
+}
+
+export interface SommelierLabelField {
+  field: string;
+  what: string;
+  caution: string;
+}
+
+export interface SommelierAdvice {
+  version: number;
+  generated_from: string;
+  scope: string;
+  serving_text: {
+    glass: Record<string, string>;
+    decant: Record<string, string>;
+    after: Record<string, string>;
+    temp_note: Record<string, string>;
+  };
+  serving: Record<string, SommelierServingCode>;
+  poetry: Record<string, SommelierPoetry>;
+  poetry_scope_note: string;
+  serving_scope_note: string;
+  pairing_principles: Record<string, SommelierPairingPrinciple>;
+  tasting_framework: Record<string, SommelierTastingSection>;
+  label_checklist: SommelierLabelField[];
+}
+
+const EMPTY_SOMMELIER_ADVICE: SommelierAdvice = {
+  version: 0,
+  generated_from: '',
+  scope: '',
+  serving_text: { glass: {}, decant: {}, after: {}, temp_note: {} },
+  serving: {},
+  poetry: {},
+  poetry_scope_note: '',
+  serving_scope_note: '',
+  pairing_principles: {},
+  tasting_framework: {},
+  label_checklist: [],
+};
+
+export function getSommelierAdvice(): SommelierAdvice {
+  return readJson<SommelierAdvice>('data/seed/sommelier-advice.json', EMPTY_SOMMELIER_ADVICE);
+}

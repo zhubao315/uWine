@@ -1,0 +1,49 @@
+# Tasting Note — observation vs inference, WSET-style four phases.
+# Never fill this in as if you tasted a wine the user did not describe or you cannot access.
+wine:
+  identity: ""              # known label, or "blind"
+  vintage: ""               # or "NV" | "unknown"
+  served_temperature: ""    # optional context; affects perception
+  glass: ""                 # optional context
+appearance:
+  clarity: ""               # clear | slight haze | cloudy
+  intensity: ""             # pale | medium | deep
+  color: ""                 # lemon-green … ruby … tawny
+  viscosity: ""             # light | medium | heavy
+  observation: ""           # what was actually seen
+nose:
+  condition: ""             # clean | doubtful | faulty
+  intensity: ""             # low | medium | high
+  aroma_families: []        # e.g. ["citrus", "stone fruit", "oak"]
+  development: ""           # primary | secondary | tertiary | developing
+  observation: ""           # what was actually smelled
+palate:
+  sweetness: ""             # dry | off-dry | medium | sweet
+  acidity: ""               # low | medium | high
+  tannin: ""                # low | medium | high | none (white)
+  alcohol: ""               # low | medium | high
+  body: ""                  # light | medium | full
+  flavour_intensity: ""     # low | medium | high
+  flavour_characteristics: []
+  finish: ""                # short | medium | long
+conclusion:
+  balance: ""               # poor | acceptable | good
+  complexity: ""            # simple | moderate | complex
+  typicity: ""              # low | medium | high
+  quality: ""               # poor | acceptable | good | very good | outstanding
+  readiness: ""             # too young | drink now | too old
+  potential: ""             # short | medium | long
+  confidence: ""            # low | medium | high
+inference:                  # explicitly labelled hypotheses, separate from observation
+  variety: ""
+  climate: ""
+  region: ""
+  age_estimate: ""
+  winemaking_notes: []
+  alternative_hypothesis: ""  # must name at least one counter-check
+missing_information: []     # fields not recorded
+faults:
+  suspected: ""             # none | TCA | oxidation | reduction | VA | Brett | other
+  probability: ""           # low | medium | high
+  next_check: ""
+scope_note: "观察来自用户描述；推断已单独标注，不构成确定结论。"

@@ -51,17 +51,35 @@ Blocking item before public brand launch:
 ### AI Sommelier v1 · delivered 2026-12-17
 
 Rule-based wine recommendation tool, shipped as a static Astro page (no backend):
+scoring body / tannin / acidity / sweetness / food pairing, 36 grapes + 136
+appellations, client-side React island mirroring the Python rules, presets and
+transparent score breakdown.
 
-- [x] Recommendation engine scoring body / tannin / acidity / sweetness / food pairing
-- [x] Candidate database exported from seed data (36 grapes + 136 appellations)
-- [x] Appellations inherit structure from signature grapes (no fabricated tiers)
-- [x] Client-side React island mirroring the Python scoring rules
-- [x] Preset scenarios, transparent score breakdown, reset, search discoverability
-- [ ] Phase 2: tasting-feedback learning (requires account system — not started)
-- [ ] Phase 3: finer appellation style data
+### AI 诗酒师 (AI Sommelier) v2 · delivered 2026-12-17
 
-Principles held: explainable over magic, no invented prices/scores, no health claims,
-no purchase links. See `docs/sommelier/AI_SOMMELIER_PLAN.md`.
+Upgraded v1 into uWine's core product — **professional foundation, recommendation
+at the core, poetry as the difference** — plus a standalone reusable skill package:
+
+- [x] Skill-first package `skills/ai-sommelier/`: SKILL.md, 14 references, 8 workflows,
+      4 YAML templates, 4 worked examples, 62 eval cases, validator (PASS)
+- [x] Advisory layer `pipelines/sommelier/advisor.py` (single source of truth) and
+      static export `data/seed/sommelier-advice.json` (172 serving codes + 172 poems,
+      12 pairing principles, 4-part tasting framework, 7-field label checklist)
+- [x] `/sommelier/` rebuilt with 8 modes: recommend, pairing lab, service guide,
+      tasting note, poetry, local cellar, label worksheet, academy
+- [x] "Ask the Sommelier" box — local keyword routing, explicitly disclosed as not an LLM
+- [x] Honest boundaries: label OCR shows "model service not configured" (manual
+      checklist + confirmed/likely/pending tiers); tasting notes & cellar are
+      localStorage only; no cloud sync
+- [x] Nav, search index, and discovery copy renamed to AI 诗酒师 (path kept)
+- [x] Tests: sommelier advisor/skill/export/web contract suites; 23,340 internal links intact
+- [ ] P1 model service layer (provider-agnostic, keys server-side only, label OCR, chat)
+- [ ] P2 cellar & taste-profile features (cloud sync requires backend)
+
+Principles held: explainable over magic, no invented prices/scores/winery histories,
+no health claims, no purchase links, poetry only from real attributes with scope note.
+See `docs/sommelier/AI_SOMMELIER_PLAN.md`, `AI_SOMMELIER_V2_DELIVERY.md` and
+`AI_SOMMELIER_SKILL_EVAL_REPORT.md`.
 
 ## Acceptance targets (targets, not achievements)
 
@@ -78,7 +96,7 @@ no purchase links. See `docs/sommelier/AI_SOMMELIER_PLAN.md`.
 
 ## Explicitly out of scope for v0.0.1
 
-Accounts, cellar sync, real-time AI chat, inventory SaaS, alcohol transactions,
+Accounts, cloud cellar sync, real-time LLM chat, inventory SaaS, alcohol transactions,
 membership billing, social graph/DMs, large-scale crawling.
 
 ## Beyond 90 days

@@ -1,0 +1,31 @@
+# Service Guide — style-level serving instructions.
+wine:
+  name: ""
+  type: ""                  # sparkling | white | sweet | red | fortified | unknown
+  structure: {body: "", tannin: "", acidity: "", sweetness: ""}
+  confidence: ""            # high (style known) | medium | low (generic fallback)
+temperature:
+  range_c: [null, null]
+  rationale: ""
+  practical_test: ""        # e.g. "bottle feels cool to the touch"
+glassware:
+  recommended: ""
+  why: ""
+  fallback: "通用品酒杯"     # valid for any wine
+decanting:
+  recommended: ""           # yes | no | optional | sediment-only
+  method: ""                # aeration | sediment | none
+  minutes_range: [null, null]   # range only; never a vintage formula
+  rationale: ""             # includes "按瓶中状态调整，不能仅按年份"
+  caution: ""               # e.g. "don't decant old delicate reds long; never sparkling"
+opening:
+  technique: ""
+  safety_note: ""           # sparkling: chilled, angled, rotate bottle, away from face
+pouring:
+  fill_level: ""            # still one-third; sparkling two-thirds
+  order_note: ""            # light→full, dry→sweet, young→old
+after_opening:
+  storage: ""
+  shelf_life: ""
+uncertainty: []             # what is unknown about the specific bottle
+scope_note: "以上为风格级侍酒建议，不是对某一瓶酒的适饮判断。"
