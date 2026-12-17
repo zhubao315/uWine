@@ -529,6 +529,65 @@ class TestKnowledgeIntegrity(unittest.TestCase):
         orphans = sorted(ids - linked)
         self.assertEqual(orphans, [], f"chapters nothing links to: {orphans}")
 
+    def test_every_practice_chapter_has_a_decision_layer(self):
+        """A chapter that lists parameters never helps anyone choose.
+
+        VT-008, VT-005 and VT-006 were table-heavy and technically complete:
+        monitoring frequencies, water characteristic curves, terrain factor
+        matrices. None told a reader what to do first or how the options relate.
+        Facts are not decisions.
+
+        Three earlier versions of this guard were wrong. The first demanded one
+        exact phrase and failed 17 chapters that had decision content under other
+        names — it measured whether I guessed its vocabulary. The second widened
+        the phrase list and still missed headings like 怎么用这张评分卡, because
+        heading text is an open set and no list covers it.
+
+        This version checks for the thing instead: does the chapter contain
+        ordering language (先…再…最后) or a comparison that resolves to a choice?
+        That is what a decision layer actually is. Scoped to practice chapters —
+        VT-001 (plant biology) and the two case-study chapters explain how things
+        work or document what elsewhere does, and forcing a decision sequence onto
+        them would produce filler.
+        """
+        import re
+
+        # Chapters whose job is to explain a mechanism or document a place.
+        EXPLANATORY = {"biology", "terroir_case_studies", "regional_case_studies"}
+
+        # Ordering language: the signature of sequencing choices rather than
+        # listing facts. Matched per-paragraph, because a sequence usually runs as
+        # one bolded step per paragraph — an earlier version required 先…再 inside
+        # a single sentence and missed chapters that were clearly sequenced.
+        ordering = re.compile(
+            r"(第一步|第二步|按[^。\n]{0,8}顺序|顺序不能颠倒"
+            r"|先[^。\n]{2,40}[。：，、]?\s*\n?\s*\n?\s*\**再"
+            r"|^\s*\*\*(先|然后|接着|最后)[^*\n]{2,40}\*\*)",
+            re.M,
+        )
+        # Or a heading that is explicitly about choosing.
+        choosing = re.compile(r"(怎么选|如何选|怎么判断|怎样判断|怎么用|如何使用|决策|选择逻辑|路径选择)")
+
+        missing = []
+        for a in self.articles():
+            if (a.get("subcategory") or "") in EXPLANATORY:
+                continue
+            body = a.get("body") or ""
+            # Only the visible part counts; tail sections render from arrays.
+            cut = min(
+                (body.find(h) for h in ("## 常见误区与科学纠正", "## 关联知识", "## 参考资料")
+                 if body.find(h) >= 0),
+                default=len(body),
+            )
+            vis = body[:cut]
+            heads = re.findall(r"^#{2,3} (.+)$", vis, re.M)
+            if not ordering.search(vis) and not any(choosing.search(h) for h in heads):
+                missing.append(a["id"])
+        self.assertEqual(
+            missing, [],
+            f"practice chapters with no decision layer: {missing}",
+        )
+
     def test_no_chapter_asserts_a_refuted_universal_optimum(self):
         """VT-004 gave diurnal range an "ideal range" of 10-15°C while VT-011
         stated plainly that there is no monotonic relation between diurnal range
