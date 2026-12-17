@@ -125,8 +125,23 @@ const STATUS_GLYPH: Array<[RegExp, string]> = [
   [/🌱\s*/g, ''],
 ];
 
+// The labels above are terse on purpose — they stand in for a column of symbols.
+// But when the source already spells out the verdict, inserting the label in front
+// produces 「否错误」 and 「注意需谨慎」: the glyph was carrying the judgement, and
+// the text after it says the same thing again. Detect that and drop the label,
+// keeping only its colour so the visual signal survives.
+//
+// No ^ anchor: these appear mid-cell in a markdown table row, not at line start.
+const LABELLED_VERDICT: Array<[RegExp, string]> = [
+  [/❌\s*(错误|不正确|不可行|有害|无证据)/g, '<span class="font-semibold text-danger">$1</span>'],
+  [/✅\s*(正确|可行|有益)/g, '<span class="font-semibold text-success">$1</span>'],
+  [/⚠️?\s*(需谨慎|需要注意|谨慎)/g, '<span class="font-semibold text-sun-dark">$1</span>'],
+];
+
 function normalizeGlyphs(html: string): string {
   let out = html;
+  // Verdict-duplicating cases first, while the glyphs are still present.
+  for (const [re, replacement] of LABELLED_VERDICT) out = out.replace(re, replacement);
   for (const [re, replacement] of STATUS_GLYPH) out = out.replace(re, replacement);
   return out;
 }

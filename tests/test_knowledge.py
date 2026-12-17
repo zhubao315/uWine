@@ -398,6 +398,40 @@ class TestKnowledgeIntegrity(unittest.TestCase):
                 leaks.append(f"{p.relative_to(dist)}: {hit.group(0)}")
         self.assertEqual(leaks[:10], [], f"{len(leaks)} leaks, e.g. {leaks[:5]}")
 
+    def test_status_glyph_does_not_duplicate_the_verdict(self):
+        """The template swaps ✅/❌/⚠️ for 是/否/注意 so the meaning survives fonts
+        that drop emoji. When the source already spells out the verdict, the label
+        lands in front of it: 「❌ 错误。」 rendered as 「否错误。」 and 「⚠️ 需谨慎。」
+        as 「注意需谨慎。」
+
+        Only visible in built output — the source looks fine either way, which is
+        why this checks dist/ rather than the JSON.
+        """
+        import re
+
+        dist = ROOT / "apps" / "site" / "dist"
+        if not dist.exists():
+            self.skipTest("run npm run build first")
+
+        # The tag-stripping step leaves whitespace where the span used to be, so
+        # the duplication shows up as 「否 错误」 not 「否错误」. Matching without
+        # allowing for that gap made this guard pass with the bug re-injected —
+        # it was testing for a string the renderer never produces.
+        pat = re.compile(r"(否|是|注意)\s*(错误|正确|需谨慎|无证据|不可行|有害)")
+        bad = []
+        for p in dist.rglob("*.html"):
+            if "docs" in p.parts:
+                continue
+            html = p.read_text(encoding="utf-8")
+            m = re.search(r"<main[^>]*>(.*?)</main>", html, re.S)
+            if not m:
+                continue
+            body = re.sub(r"<script\b.*?</script>", "", m.group(1), flags=re.S)
+            text = " ".join(re.sub(r"<[^>]+>", " ", body).split())
+            for hit in pat.finditer(text):
+                bad.append(f"{p.relative_to(dist)}: {hit.group(0)}")
+        self.assertEqual(bad[:6], [], f"duplicated verdicts: {bad}")
+
     def test_no_english_spliced_into_chinese_prose(self):
         """`多数葡萄 fungal 病害` and `resistant varieties` shipped in the corpus.
 
