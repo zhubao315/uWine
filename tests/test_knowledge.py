@@ -412,16 +412,20 @@ class TestKnowledgeIntegrity(unittest.TestCase):
         """
         import re
 
-        pat = re.compile(r"[\u4e00-\u9fff] +[a-z]{4,}|[a-z]{4,} +[\u4e00-\u9fff]")
+        # The lookarounds matter: without them the pattern starts mid-word and
+        # reports `yropalette` for `Gyropalette`, which forces every legitimate
+        # name onto an allowlist as a word fragment. Anchor to real boundaries
+        # and the fragment list disappears.
+        pat = re.compile(
+            r"(?<![A-Za-z])[a-z]{4,} +[\u4e00-\u9fff]|[\u4e00-\u9fff] +[a-z]{4,}(?![A-Za-z])"
+        )
         # Variety and place names that legitimately straddle the two scripts.
-        # The genus names appear because the pattern grabs a word tail; they are
-        # binomials and stay in the original language by design.
         allow = {
             "auvignon", "iesling", "lanc", "uscat", "uyot", "blanc", "noir",
             "chardonnay", "sauvignon", "muscat", "guyot", "terroir",
-            # "12 Variables" — the regex catches the tail of the word.
-            "ariables",
             "rettanomyces", "otrytis", "enococcus", "accharomyces",
+            # Real machine and product names, kept in the original language.
+            "gyropalette", "qvevri", "appassimento", "bâtonnage",
         }
 
         def walk(o):
@@ -524,6 +528,45 @@ class TestKnowledgeIntegrity(unittest.TestCase):
                     linked.add(r["id"])
         orphans = sorted(ids - linked)
         self.assertEqual(orphans, [], f"chapters nothing links to: {orphans}")
+
+    def test_no_chapter_asserts_a_refuted_universal_optimum(self):
+        """VT-004 gave diurnal range an "ideal range" of 10-15°C while VT-011
+        stated plainly that there is no monotonic relation between diurnal range
+        and quality. Both chapters shipped; a reader who read them in order got
+        two different answers.
+
+        The mechanism (night respiration) is real. A universal optimum number is
+        not, and the corpus says so elsewhere. This guard pins that position.
+        """
+        import re
+
+        # A numeric "ideal/optimal" claim about diurnal range.
+        pat = re.compile(r"(理想|最佳|最优)(范围|温差|区间)?[^。\n]{0,8}\d{1,2}\s*[-–~]\s*\d{1,2}\s*°?C")
+        # The rebuttal that must accompany it if it appears at all.
+        rebuttal = re.compile(r"不存在普适|无单调关系|并非越大越好|部分优质产区温差不显著")
+
+        offenders = []
+        for a in self.articles():
+            def walk(o):
+                if isinstance(o, dict):
+                    for v in o.values():
+                        yield from walk(v)
+                elif isinstance(o, list):
+                    for v in o:
+                        yield from walk(v)
+                elif isinstance(o, str):
+                    yield o
+
+            for s in walk(a):
+                if "温差" not in s and "Diurnal" not in s:
+                    continue
+                if pat.search(s) and not rebuttal.search(s):
+                    offenders.append(f"{a['id']}: {pat.search(s).group(0)!r}")
+
+        self.assertEqual(
+            offenders, [],
+            f"a chapter asserts a universal diurnal optimum the corpus refutes: {offenders}",
+        )
 
     def test_no_content_in_stripped_tail_sections(self):
         """The template strips 常见误区 / 关联知识 / 参考资料 from `body` and
