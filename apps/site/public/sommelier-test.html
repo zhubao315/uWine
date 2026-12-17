@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 侍酒师 - 测试界面</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .form-group select,
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        
+        .form-group select:focus,
+        .form-group input:focus {
+            outline: none;
+            border-color: #8B4513;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            transition: transform 0.2s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .btn:active {
+            transform: translateY(0);
+        }
+        
+        .results {
+            margin-top: 30px;
+        }
+        
+        .wine-card {
+            background: #f9f9f9;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #8B4513;
+        }
+        
+        .wine-card h3 {
+            color: #8B4513;
+            margin-bottom: 10px;
+        }
+        
+        .wine-meta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .wine-meta span {
+            background: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .score {
+            display: inline-block;
+            background: #4CAF50;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+        
+        .reasons {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .reasons li {
+            margin-left: 20px;
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+        
+        .error {
+            background: #ffebee;
+            color: #c62828;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🍷 AI 侍酒师</h1>
+            <p>智能葡萄酒推荐系统</p>
+        </div>
+        
+        <div class="content">
+            <form id="sommelierForm">
+                <div class="form-group">
+                    <label for="body">酒体偏好</label>
+                    <select id="body" name="body">
+                        <option value="">不限</option>
+                        <option value="light">轻盈型</option>
+                        <option value="medium" selected>中等酒体</option>
+                        <option value="full">饱满型</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="sweetness">甜度偏好</label>
+                    <select id="sweetness" name="sweetness">
+                        <option value="dry" selected>干型</option>
+                        <option value="off-dry">半干型</option>
+                        <option value="sweet">甜型</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="food">食物搭配</label>
+                    <select id="food" name="food">
+                        <option value="">不限</option>
+                        <option value="red_meat" selected>红肉（牛排、羊肉）</option>
+                        <option value="white_fish">白肉/海鲜</option>
+                        <option value="poultry">禽类（鸡肉、鸭肉）</option>
+                        <option value="vegetarian">素食</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="price_min">价格范围（元）</label>
+                    <input type="number" id="price_min" name="price_min" value="100" min="0" step="50">
+                </div>
+                
+                <div class="form-group">
+                    <label for="price_max">至</label>
+                    <input type="number" id="price_max" name="price_max" value="500" min="0" step="50">
+                </div>
+                
+                <button type="submit" class="btn">🔍 获取推荐</button>
+            </form>
+            
+            <div id="results" class="results"></div>
+        </div>
+    </div>
+    
+    <script>
+        const form = document.getElementById('sommelierForm');
+        const resultsDiv = document.getElementById('results');
+        
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(form);
+            const params = new URLSearchParams();
+            
+            for (let [key, value] of formData.entries()) {
+                if (value) params.append(key, value);
+            }
+            
+            resultsDiv.innerHTML = '<div class="loading">⏳ 正在分析您的偏好...</div>';
+            
+            try {
+                const response = await fetch(`/api/sommelier/recommend?${params.toString()}`);
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                
+                const data = await response.json();
+                displayResults(data);
+                
+            } catch (error) {
+                resultsDiv.innerHTML = `<div class="error">❌ 错误: ${error.message}</div>`;
+            }
+        });
+        
+        function displayResults(data) {
+            if (!data.recommendations || data.recommendations.length === 0) {
+                resultsDiv.innerHTML = '<div class="loading">没有找到匹配的葡萄酒</div>';
+                return;
+            }
+            
+            let html = `<h2 style="margin-bottom: 20px; color: #333;">推荐结果（${data.recommendations.length} 款）</h2>`;
+            
+            data.recommendations.forEach((rec, index) => {
+                const wine = rec.wine;
+                const score = (rec.score * 100).toFixed(0);
+                
+                html += `
+                    <div class="wine-card">
+                        <h3>
+                            ${index + 1}. ${wine.name_zh || wine.name_en || wine.id}
+                            <span class="score">匹配度 ${score}%</span>
+                        </h3>
+                        
+                        <div class="wine-meta">
+                            ${wine.type === 'grape' ? '<span>🍇 葡萄品种</span>' : '<span>🗺️ 产区</span>'}
+                            ${wine.body ? `<span>酒体: ${wine.body}</span>` : ''}
+                            ${wine.tannin ? `<span>单宁: ${wine.tannin}</span>` : ''}
+                            ${wine.acidity ? `<span>酸度: ${wine.acidity}</span>` : ''}
+                        </div>
+                        
+                        <div class="reasons">
+                            <strong>推荐理由:</strong>
+                            <ul>
+                                ${rec.reasons.map(r => `<li>${r}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            resultsDiv.innerHTML = html;
+        }
+    </script>
+</body>
+</html>

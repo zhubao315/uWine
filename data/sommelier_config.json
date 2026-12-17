@@ -1,0 +1,1 @@
+{"version": "1.0", "default_weights": {"body_match": 0.25, "sweetness_match": 0.20, "price_fit": 0.20, "food_pairing": 0.25, "occasion_suitability": 0.10}}
