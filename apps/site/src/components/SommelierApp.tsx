@@ -602,6 +602,10 @@ export default function SommelierApp({ base }: Props) {
   const [prefs, setPrefs] = useState<Prefs>(EMPTY_PREFS);
   const [submitted, setSubmitted] = useState(false);
   const [recNotice, setRecNotice] = useState('');
+  // R13: prefs snapshot at last explicit submit — if the user tweaks a select
+  // afterwards, results still re-rank live (useMemo), but we surface an honest
+  // "已按新偏好重排" status line so the change is never silent.
+  const [submittedPrefs, setSubmittedPrefs] = useState<Prefs | null>(null);
 
   // Data is fetched at runtime from /data/*.json instead of being embedded as
   // island props (was 217 KB of HTML-escaped JSON in the page — the single
@@ -796,6 +800,7 @@ export default function SommelierApp({ base }: Props) {
       };
       setPrefs(next);
       setSubmitted(true);
+      setSubmittedPrefs(next);
       setRecNotice('');
     } else if (res.mode === 'pairing') {
       if (res.prefs.food && advice?.pairing_principles[res.prefs.food]) {
@@ -830,6 +835,7 @@ export default function SommelierApp({ base }: Props) {
   const applyPreset = (preset: Prefs) => {
     setPrefs(preset);
     setSubmitted(true);
+    setSubmittedPrefs(preset);
     setRecNotice('');
   };
 
@@ -1149,7 +1155,7 @@ export default function SommelierApp({ base }: Props) {
               <div className="mt-4 flex flex-wrap gap-2">
                 <button
                   type="button"
-                  onClick={() => { setSubmitted(true); setRecNotice(''); }}
+                  onClick={() => { setSubmitted(true); setSubmittedPrefs(prefs); setRecNotice(''); }}
                   className="rounded bg-vine-dark px-5 py-2 font-semibold text-white transition hover:opacity-90"
                 >
                   获取推荐
@@ -1160,6 +1166,7 @@ export default function SommelierApp({ base }: Props) {
                     onClick={() => {
                       setPrefs(EMPTY_PREFS);
                       setSubmitted(false);
+                      setSubmittedPrefs(null);
                       setRecNotice('');
                     }}
                     className="rounded border border-vine-dark/40 bg-white px-5 py-2 font-semibold text-vine-dark transition hover:bg-vine-dark hover:text-white"
@@ -1189,6 +1196,11 @@ export default function SommelierApp({ base }: Props) {
 
             {submitted && (
               <div className="mt-5">
+                {submittedPrefs && JSON.stringify(submittedPrefs) !== JSON.stringify(prefs) && (
+                  <p className="mb-3 rounded-lg border border-vine-dark/30 bg-white/70 px-3 py-2 text-sm text-ink/85" role="status">
+                    偏好已更改——下方列表已按新偏好实时重排，无需再次点击「获取推荐」。
+                  </p>
+                )}
                 {recommendations.length === 0 ? (
                   <p className="text-ink/80">没有匹配的候选，请放宽条件（例如取消颜色或酒体限制）。</p>
                 ) : (
