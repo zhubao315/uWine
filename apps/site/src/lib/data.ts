@@ -467,9 +467,10 @@ export function getGrapes(): GrapeVariety[] {
   const bw = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-betterwine.json', { varieties: [] }).varieties ?? [];
   const greece = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-greece.json', { varieties: [] }).varieties ?? [];
   const classics = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-classics.json', { varieties: [] }).varieties ?? [];
+  const world = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-world.json', { varieties: [] }).varieties ?? [];
   const deep = readJson<{ deep: Record<string, Partial<GrapeVariety>> }>('data/seed/grapes-deep.json', { deep: {} }).deep ?? {};
   const merged = new Map<string, GrapeVariety>();
-  for (const g of [...base, ...extra, ...sicily, ...bw, ...greece, ...classics]) {
+  for (const g of [...base, ...extra, ...sicily, ...bw, ...greece, ...classics, ...world]) {
     merged.set(g.id, { ...g, ...(deep[g.id] ?? {}) });
   }
   return [...merged.values()];

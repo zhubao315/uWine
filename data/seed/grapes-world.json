@@ -1,0 +1,306 @@
+{
+  "description": "Batch 2 (2026-12-18): the remaining >=2x referenced gap varieties — Pinot Blanc, Kadarka, Plavac Mali, Vidal Blanc, Koshu, Ribolla Gialla, Terrano, País. Selection criterion identical to batch 1 (referenced >=2x across region/appellation seeds, unresolved by the real matcher); verification contract identical: Wikipedia full-text anchor + VIVC passport cross-check, structure levels only where articles state them, dual-source discrepancies disclosed and never adjudicated. Bare 'muscat' remains skipped (family name, no honest single variety).",
+  "varieties": [
+    {
+      "id": "pinot-blanc",
+      "zh": "白皮诺",
+      "en": "Pinot Blanc",
+      "color": "white",
+      "synonyms": [
+        "Weißburgunder（德语/奥地利语境）",
+        "Weissburgunder（ASCII 拼写）",
+        "Weißer Burgunder（德语旧称）",
+        "Pinot Bianco（意大利语境）",
+        "Blanc Vrai（香槟语境）",
+        "Klevner（奥地利语境）"
+      ],
+      "origin": "法国；Pinot Noir 的点位基因突变（Wikipedia）；德国 2018 年 5,540 公顷、法国 1,232 公顷（以阿尔萨斯为主）（Wikipedia）；香槟称 Blanc Vrai，奥地利可标 Weissburgunder/Klevner（Wikipedia）",
+      "parents": "Pinot Noir 的点位基因突变——全黑果藤上长出一根产白果的枝（Wikipedia）；VIVC 无 marker 杂交记录",
+      "flavor": {
+        "aroma": [
+          "苹果/柑橘/花香（桶边描述）"
+        ],
+        "acidity": "高"
+      },
+      "typical_regions": [
+        "region-rheinhessen",
+        "region-saale-unstrut"
+      ],
+      "winemaking": "阿尔萨斯 AOC 的「Pinot blanc」标注不必然是单一品种（可混 Auxerrois blanc/Pinot gris/白化 Pinot noir，最常见为 Pinot blanc × Auxerrois 混酿）；最饱满的阿尔萨斯酒带香料与烟熏感、中等酸度，多由 Auxerrois 主导（Wikipedia）；加拿大 Okanagan 以之为签名品种并用于冰酒（Wikipedia）；1930–1935 年 trials 中与 Riesling 杂交育成 Manzoni bianco（Wikipedia）；美国曾长期把 Melon de Bourgogne 误标为 Pinot blanc，1980 年代中期经法国酿酒师核查根须纠正（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Pinot blanc",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 9272,
+        "prime_name": "PINOT BLANC",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9272",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Pinot blanc》(Q950514) 全文锚点核验（存在+Pinot Noir 突变+德国/阿尔萨斯种植+高酸描述）2026-12-18；VIVC #9272 护照交叉核验；acidity「高」引条目原文 most wines under the label 'Pinot blanc' are rather high in acidity"
+    },
+    {
+      "id": "kadarka",
+      "zh": "卡达尔卡",
+      "en": "Kadarka",
+      "color": "red",
+      "synonyms": [
+        "Gamza（罗马尼亚/保加利亚语境）",
+        "Cadarca",
+        "Blaue Kadarka",
+        "Budai Fekete"
+      ],
+      "origin": "匈牙利（VIVC 起源国 HUNGARY）；有时被认为原产匈牙利，另一假设将其与 Skadarsko 关联——后者据称原产阿尔巴尼亚-黑山边界的斯库台湖一带（Wikipedia）；在罗马尼亚与保加利亚以 Gamza 之名流行（Wikipedia）",
+      "parents": "无 marker 确认亲本记录（VIVC）",
+      "flavor": {
+        "body": "饱满"
+      },
+      "typical_regions": [
+        "appellation-szekszard",
+        "region-eger"
+      ],
+      "winemaking": "曾是匈牙利公牛血（Eger/Szekszárd Bull's Blood）红 cuvée 的重要成分，后在匈牙利种植中长期衰退，被 Kékfrankos 与 Portugieser 取代（Wikipedia）；保加利亚 Danubian Plain 西北/中北部曾以 Gamza 为主导品种（Wikipedia）；条目用语：酒体饱满、香气深邃、色深或中深（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Kadarka",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 5898,
+        "prime_name": "KADARKA KEK",
+        "origin_country": "HUNGARY",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=5898",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另列白Variants KADARKA FEHER #5899（BLANC）及 KADARKA PIROS #40784（ROSE，起源国不明）等记录；本条目锚定深色酿酒类型（KADARKA KEK，NOIR），与 Wikipedia「dark-skinned variety used for red wine」一致"
+      },
+      "verification_evidence": "Wikipedia《Kadarka》(Q576867) 全文锚点核验（存在+公牛血 Eger/Szekszárd 成分+Gamza 别名+起源假设）2026-12-18；VIVC #5898（KADARKA KEK，NOIR/HUNGARY）护照交叉核验；body「饱满」引条目原文 full, easily recognizable taste"
+    },
+    {
+      "id": "plavac-mali",
+      "zh": "普拉瓦茨·马利",
+      "en": "Plavac Mali",
+      "color": "red",
+      "origin": "克罗地亚；达尔马提亚海岸沿线的主要红葡萄品种（Wikipedia）；名称指其结出的小蓝果——克罗地亚语 plavo 意为蓝、mali 意为小（Wikipedia）",
+      "parents": "Crljenak Kaštelanski（Zinfandel）× Dobričić 杂交——1998 年 UC Davis Dr. Carole Meredith 团队 DNA 指纹研究证实 Zinfandel 为 Plavac Mali 亲本之一，另一亲本为 Šolta 岛古老品种 Dobričić（Wikipedia）；VIVC 护照未载此 marker 记录",
+      "traits": {
+        "climate": "充分成熟时单宁与糖分上升、酸度下降（Wikipedia）"
+      },
+      "flavor": {
+        "tannin": "高"
+      },
+      "typical_regions": [
+        "appellation-dingac-postup",
+        "region-dalmatia"
+      ],
+      "winemaking": "以高酒精度（典型 13%、可达 17%）与高单宁的浓郁风味酒著称（Wikipedia）；代表性酒款来自 Pelješac 半岛 Dingač 与 Postup 葡萄园，以及 Hvar/Brač/Vis 岛、Komarna、Konavle；另有桃红酿法 Opol（Wikipedia）；1980 年代曾被误认为 Zinfandel 的祖先，DNA 研究后纠正为亲本关系（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Plavac Mali",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 9549,
+        "prime_name": "PLAVAC MALI CRNI",
+        "origin_country": "CROATIA",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9549",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另列 PLAVAC MALI SIVI #21274（GRIS 果皮）生物型记录——并存不裁决；本条目锚定 NOIR 记录，与红葡萄酒语境一致"
+      },
+      "verification_evidence": "Wikipedia《Plavac Mali》(Q1887336) 全文锚点核验（存在+Dalmatian coast+Dingač/Postup+Crljenak×Dobričić DNA）2026-12-18；VIVC #9549（PLAVAC MALI CRNI，NOIR/CROATIA）护照交叉核验；tannin「高」引条目原文 high in both alcohol and grape tannins"
+    },
+    {
+      "id": "vidal",
+      "zh": "维达尔",
+      "en": "Vidal Blanc",
+      "color": "white",
+      "synonyms": [
+        "Vidal（简称）",
+        "Vidal 256（VIVC 承认的唯一同义词）"
+      ],
+      "origin": "杂交育成：Ugni blanc（Trebbiano Toscano）× Rayon d'Or（Seibel 4986）（Wikipedia）；VIVC 起源国 FRANCE；现最广植于加拿大（Ontario/BC/Quebec/Nova Scotia），美国（Finger Lakes、Old Mission Peninsula）与瑞典亦有种植（Wikipedia）",
+      "parents": "Ugni blanc × Rayon d'Or（Seibel 4986，本身为 Aramon du Gard × Seibel 405 的种间杂交）（Wikipedia；VIVC marker 记录 UGNI BLANC X RAYON D'OR——一致）",
+      "traits": {
+        "climate": "极耐寒；寒冷气候下仍能积累高糖分，酸度中等至高（Wikipedia）；果皮坚韧，适应冰酒采收（Wikipedia）"
+      },
+      "flavor": {
+        "acidity": "高"
+      },
+      "typical_regions": [
+        "appellation-niagara-on-the-lake",
+        "region-niagara"
+      ],
+      "winemaking": "加拿大冰酒支柱品种——Inniskillin（全球最大冰酒生产商）使用 Ontario 与 Okanagan 的 Vidal（Wikipedia）；1940 年代末由法国酿酒师 Adhemar de Chaunac 引入加拿大，冰酒风格至 1980 年代才商业流行（Wikipedia）；Jancis Robinson：果实「明亮纯净」、酸度可平衡冰酒甜度；Oz Clarke：窖藏潜力有限但浓度丰富（Wikipedia）；无杂交品种典型的「foxy」狐味（Wikipedia）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Vidal blanc",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 13047,
+        "prime_name": "VIDAL BLANC",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "UGNI BLANC X RAYON D'OR",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=13047",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Vidal blanc》(Q304235) 全文锚点核验（存在+亲本+Niagara Peninsula 种植+冰酒用途）2026-12-18；VIVC #13047 护照交叉核验（marker 亲本与 Wikipedia 一致）；acidity「高」引条目原文 due to its high acidity and sugar potential"
+    },
+    {
+      "id": "koshu",
+      "zh": "甲州",
+      "en": "Koshu",
+      "color": "pink",
+      "origin": "日本；主植于山梨县甲州 Valley（Wikipedia）；「Koshu」既是山梨的旧名、也是谷中主镇之名；曾长期被认为纯欧洲起源，现为 Vitis vinifera 与一种或多种东亚葡萄的（可能天然）杂交（Wikipedia）",
+      "parents": "欧洲 Vitis vinifera × 一种或多种东亚葡萄（可能天然杂交）（Wikipedia）；VIVC 无 marker 确认的具体杂交记录",
+      "flavor": {
+        "aroma": [
+          "柑橘",
+          "桃子",
+          "茉莉"
+        ]
+      },
+      "typical_regions": [
+        "appellation-katsunuma",
+        "region-yamanashi-koshu"
+      ],
+      "winemaking": "特征为浅稻草色、柔和果香与芳香 bouquet 带柑橘/桃子/茉莉调；口感干净、精细、清新，被认为与日本料理相配（Wikipedia）；19 世纪末山梨建成首批正经酒庄；现县内 80+ 酒庄产出日本国产酒约 40%，山梨占日本甲州种植面积 95%（Wikipedia）",
+      "notes": "VIVC 果皮色记录 ROSE——按 Moschofilero/Roditis 先例 color 字段对齐 VIVC；实际以白葡萄酒风格酿制（浅稻草色，Wikipedia），侍酒配对引擎将 pink 视同 white 处理鱼类配餐",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Koshu (grape)",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 6427,
+        "prime_name": "KOSHU",
+        "origin_country": "JAPAN",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=6427",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另列 KOSHU (4N) #6428、KOSHU BUDO #6429、KOSHU SANJAKU #6430 等突变/选育记录；本条目锚定标准 KOSHU #6427"
+      },
+      "verification_evidence": "Wikipedia《Koshu (grape)》(Q975110) 全文锚点核验（存在+山梨甲州 Valley+vinifera×东亚杂交+柑橘/桃/茉莉）2026-12-18；VIVC #6427（KOSHU，JAPAN）护照交叉核验"
+    },
+    {
+      "id": "ribolla-gialla",
+      "zh": "里博拉·贾拉",
+      "en": "Ribolla Gialla",
+      "color": "white",
+      "synonyms": [
+        "Rebula（斯洛文尼亚名——种子引用即此名）",
+        "Rumena rebula（斯洛文尼亚全称）",
+        "Ribolla（简称）",
+        "Jarbola（克罗地亚语境）"
+      ],
+      "origin": "意大利弗留利-威尼斯朱利亚最负盛名，但大部分种植于斯洛文尼亚——当地称 Rebula（Wikipedia）；在斯洛文尼亚以 Brda 与 Vipava Valley 产区突出（Wikipedia）",
+      "parents": "? × HEUNISCH WEISS（VIVC marker 确认，full pedigree）",
+      "flavor": {
+        "aroma": [
+          "花香"
+        ],
+        "acidity": "高",
+        "body": "轻"
+      },
+      "typical_regions": [
+        "appellation-goriska-brda",
+        "region-primorska"
+      ],
+      "winemaking": "典型酒款轻酒体、高酸、带花香（Wikipedia）；Collio Goriziano、Gorizia Hills 与 Vipava Valley 部分生产者带皮发酵，酿成如今通称的 orange wine（更厚重风格）（Wikipedia）；与亦名 Ribolla Nera 的 Friuli 红葡萄 Schioppettino 无亲缘（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Ribolla Gialla",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 10054,
+        "prime_name": "RIBOLLA GIALLA",
+        "origin_country": "ITALY",
+        "pedigree_markers": "? X HEUNISCH WEISS",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10054",
+        "accessed": "2026-12-18",
+        "note": "VIVC 以 REBULA 拼写检索未命中，经意大利名 RIBOLLA GIALLA 匹配——斯洛文尼亚名 Rebula 由 Wikipedia 条目锚定（in Slovenia it is known as Rebula）"
+      },
+      "verification_evidence": "Wikipedia《Ribolla Gialla》全文锚点核验（存在+Rebula 斯洛文尼亚名+Brda/Vipava Valley+轻酒体高酸花香）2026-12-18；VIVC #10054 护照交叉核验（marker 亲本 full pedigree）"
+    },
+    {
+      "id": "terrano",
+      "zh": "特拉诺",
+      "en": "Terrano",
+      "color": "red",
+      "synonyms": [
+        "Teran（斯洛文尼亚名；2006 年起欧盟 PDO 名称）",
+        "Kraški teran（Karst Terrano，斯洛文尼亚喀斯特语境）"
+      ],
+      "origin": "斯洛文尼亚与意大利的酿酒品种（Wikipedia 条目题 Terrano，Slovene: Teran）；Refosco 家族成员（该家族亦含 Refosco dal Peduncolo Rosso）（Wikipedia）；主植于斯洛文尼亚滨海产区（Slovene Littoral）内的喀斯特高原（称 Kraški teran）与意大利 Carso DOC；克罗地亚西部 Istria 亦有发现（Wikipedia）。注意：与克罗地亚 Istria 部分另一种同叫 Teran 的完全不同品种无关（Wikipedia 明示，勿混淆）",
+      "parents": "? × REFOSCO NOSTRANO（VIVC marker 确认，full pedigree）",
+      "typical_regions": [
+        "region-istria",
+        "region-primorska"
+      ],
+      "winemaking": "2006 年起为欧盟 PDO「Teran」保护产区（Wikipedia）；传统 Kraški teran 不宜陈年——化学分析确认发酵两年后二价铁含量急剧下降，应在第一年内饮用（Wikipedia）；传统搭配 pršut（意式风干火腿）及猪肉料理/香肠/辣根（喀斯特与 Istria 传统食物）（Wikipedia）；侍酒温度 15–16°C（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Terrano (grape)",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 12374,
+        "prime_name": "TERRANO",
+        "origin_country": "ITALY",
+        "pedigree_markers": "? X REFOSCO NOSTRANO",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12374",
+        "accessed": "2026-12-18",
+        "note": "VIVC 以 TERAN 拼写检索未命中，经 TERRANO 匹配；VIVC 起源国字段 ITALY，Wikipedia 描述为斯洛文尼亚-意大利品种（PDO 名 Teran）——并存记录不裁决"
+      },
+      "verification_evidence": "Wikipedia《Terrano (grape)》(Q140157343，Teran redirect) 全文锚点核验（存在+Slovene Teran+Refosco 家族+PDO 2006+喀斯特/Istria）2026-12-18；VIVC #12374（TERRANO）护照交叉核验（marker 亲本 full pedigree）；结构级别条目未载——留中性"
+    },
+    {
+      "id": "pais",
+      "zh": "派斯",
+      "en": "País",
+      "color": "red",
+      "synonyms": [
+        "Pais（ASCII 拼写）",
+        "Mission（北美历史名——传教士葡萄园）",
+        "Criolla（南美语境）",
+        "Listán Prieto（西班牙祖本名，DNA 认定）"
+      ],
+      "origin": "由天主教传教士自西班牙引入南北美洲西岸，用于圣餐酒、日常酒与加强酒（Wikipedia）；南美尤以智利与秘鲁种植，称 Criolla 与 Pais（Wikipedia）；2006 年 12 月西班牙 Centro Nacional de Biotecnología（马德里）研究认定 Mission grape 与西班牙鲜为人知的 Listán Prieto DNA 吻合（Wikipedia）",
+      "parents": "无 marker 确认亲本记录（VIVC）；DNA 研究将其与西班牙 Listán Prieto 认定为同一品种（Wikipedia 2006）",
+      "typical_regions": [
+        "appellation-biobio",
+        "appellation-itata"
+      ],
+      "winemaking": "约 1865 年前 Mission grape 构成加州葡萄酒栽培的全部；1888 年纳帕谷仍有 4,000 英亩（Wikipedia）；19 世纪酿类似 port/sherry 的强酒，传教士酒款曾以甜点酒声誉传入欧洲（Wikipedia）；与阿根廷粉葡萄 Criolla 及智利红葡萄 País 有亲缘关系（Wikipedia）；现代日常酒偏中性、用途已缩减（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Mission (grape)",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 6860,
+        "prime_name": "LISTAN PRIETO",
+        "origin_country": "SPAIN",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=6860",
+        "accessed": "2026-12-18",
+        "note": "VIVC 无 PAIS/MISSION 独立条目；以 DNA 认定的西班牙祖本 LISTAN PRIETO #6860 锚定（Wikipedia 2006 研究）"
+      },
+      "verification_evidence": "Wikipedia《Mission (grape)》(Q6878490) 全文锚点核验（存在+智利/秘鲁 Pais/Criolla 名+Listán Prieto DNA 认定）2026-12-18；VIVC #6860（LISTAN PRIETO，SPAIN）护照交叉核验"
+    }
+  ]
+}

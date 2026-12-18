@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_from": "pipelines/sommelier/recommendation.py",
-  "count": 199,
+  "count": 207,
   "grapes": [
     {
       "id": "cabernet-sauvignon",
@@ -1456,6 +1456,179 @@
         "酒香",
         "红果"
       ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "pinot-blanc",
+      "name_zh": "白皮诺",
+      "name_en": "Pinot Blanc",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "苹果/柑橘/花香（桶边描述）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "kadarka",
+      "name_zh": "卡达尔卡",
+      "name_en": "Kadarka",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "plavac-mali",
+      "name_zh": "普拉瓦茨·马利",
+      "name_en": "Plavac Mali",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "vidal",
+      "name_zh": "维达尔",
+      "name_en": "Vidal Blanc",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "koshu",
+      "name_zh": "甲州",
+      "name_en": "Koshu",
+      "type": "grape",
+      "color": "pink",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "柑橘",
+        "桃子",
+        "茉莉"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "ribolla-gialla",
+      "name_zh": "里博拉·贾拉",
+      "name_en": "Ribolla Gialla",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "花香"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "terrano",
+      "name_zh": "特拉诺",
+      "name_en": "Terrano",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "pais",
+      "name_zh": "派斯",
+      "name_en": "País",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
       "signature_grapes": [],
       "styles": []
     }
@@ -3981,19 +4154,15 @@
       "name_zh": "比奥比奥",
       "name_en": "Biobío",
       "type": "appellation",
-      "color": "white",
-      "body": "light",
+      "color": "red",
+      "body": "medium",
       "tannin": "medium",
-      "acidity": "high",
+      "acidity": "medium",
       "sweetness": "dry",
       "food_pairings": [
-        "creamy_sauce",
-        "fried_food",
         "mushroom",
         "poultry",
-        "red_meat",
-        "shellfish",
-        "white_fish"
+        "red_meat"
       ],
       "aroma": [],
       "signature_grapes": [
@@ -4211,13 +4380,13 @@
       "name_en": "Szekszárd",
       "type": "appellation",
       "color": "red",
-      "body": "medium",
-      "tannin": "high",
+      "body": "full",
+      "tannin": "medium",
       "acidity": "medium",
       "sweetness": "dry",
       "food_pairings": [
-        "aged_cheese",
-        "game",
+        "mushroom",
+        "poultry",
         "red_meat"
       ],
       "aroma": [],
@@ -4234,12 +4403,16 @@
       "name_zh": "丁加奇-波斯图普（达尔马提亚）",
       "name_en": "Dingač-Postup",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
       "aroma": [],
       "signature_grapes": [
         "普拉瓦茨-马里"
@@ -4400,12 +4573,17 @@
       "name_zh": "胜沼（山梨）",
       "name_en": "Katsunuma (Yamanashi)",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "pink",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "甲州"
@@ -4443,15 +4621,19 @@
       "name_zh": "戈里什卡布尔达",
       "name_en": "Goriška brda (Brda)",
       "type": "appellation",
-      "color": "red",
-      "body": "full",
+      "color": "white",
+      "body": "light",
       "tannin": "medium",
-      "acidity": "medium",
+      "acidity": "high",
       "sweetness": "dry",
       "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
         "mushroom",
         "poultry",
-        "red_meat"
+        "red_meat",
+        "shellfish",
+        "white_fish"
       ],
       "aroma": [],
       "signature_grapes": [
