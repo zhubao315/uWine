@@ -73,6 +73,7 @@ const image = getImages()[entity.id];
   description={`${entity.name.zh}产区/酒庄档案：地图、风土四维、主要品种、风格与分级口径。坐标来源 ${a.centroid_source ?? '—'}，档案待官方复核。`}
 >
   <Breadcrumbs items={[
+    { label: '首页', href: href('') },
     { label: 'Wine Atlas', href: href('atlas/') },
     ...parentChain.map((p) => ({ label: p.name.zh, href: p.entity_type === 'country' ? href(`atlas/#country-${p.id}`) : href(`atlas/${p.id}/`) })),
     { label: entity.name.zh },

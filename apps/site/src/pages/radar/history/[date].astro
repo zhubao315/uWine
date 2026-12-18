@@ -15,6 +15,7 @@ const href = (p: string) => `${base}${p}`;
 
 <BaseLayout title={`${date} 每日情报归档`} description={`${date} 的 Wine Radar 采集条目：中文标题、简述与原文链接，全部为采集线索。`}>
   <Breadcrumbs items={[
+    { label: '首页', href: href('') },
     { label: 'Wine Radar', href: href('radar/') },
     { label: '历史归档', href: href('radar/history/') },
     { label: date },

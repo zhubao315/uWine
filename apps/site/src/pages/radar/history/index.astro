@@ -9,7 +9,7 @@ const href = (p: string) => `${base}${p}`;
 ---
 
 <BaseLayout title="Wine Radar 历史归档" description="每日情报采集的历史归档：按日期浏览全部采集条目，每条可进入详情页查看中文简述与原文链接。">
-  <Breadcrumbs items={[{ label: 'Wine Radar', href: href('radar/') }, { label: '历史归档' }]} />
+  <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: 'Wine Radar', href: href('radar/') }, { label: '历史归档' }]} />
 
   <h1 class="mt-4 font-display text-3xl font-bold text-ink">历史归档 <span class="text-lg font-sans font-normal text-ink/78">每日采集 · {days.length} 天</span></h1>
   <p class="mt-3 max-w-3xl text-ink/80">

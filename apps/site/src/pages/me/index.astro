@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
@@ -12,6 +13,7 @@ const planned = [
 ---
 
 <BaseLayout title="我的（预览）" description="uWine 个人功能尚未开放：账户、酒窖与收藏均在规划中。本页如实说明当前可用替代路径。">
+  <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: '我的' }]} />
   <h1 class="font-display text-3xl font-bold text-ink">
     我的 <span class="text-lg font-sans font-normal text-ink/78">预览 · 尚未开放</span>
   </h1>

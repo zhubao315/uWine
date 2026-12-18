@@ -27,6 +27,7 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
   description={item.summary_zh ? item.summary_zh.slice(0, 150) : `${item.publisher} 发布的葡萄酒行业动态（采集线索）。`}
 >
   <Breadcrumbs items={[
+    { label: '首页', href: href('') },
     { label: 'Wine Radar', href: href('radar/') },
     ...(day ? [{ label: `${day} 归档`, href: href(`radar/history/${day}/`) }] : []),
     { label: displayTitle.slice(0, 40) },
