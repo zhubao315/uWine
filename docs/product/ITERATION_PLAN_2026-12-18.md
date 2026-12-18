@@ -24,7 +24,7 @@
 | R14 | U | 移动端体验收尾（mobile-experience in-progress → completed 或如实降级） | 视口模拟实测；导航/地图可用 | ☑ `9cce739` |
 | R15 | C | 文库车道扩充：源库存中剩余可发布素材（版权规则内）盘点 + 新条目 | schema 校验；权利状态明确 | ☑ `c719a11` |
 | R16 | U·SEO | JSON-LD（仅真实实体）、meta/OG 完善、sitemap 核查 | 结构化数据抽查；无虚构实体类型 | ☑ 审计通过·无需修改 |
-| R17 | C | 品鉴术语表扩展（tasting-terminology 模块现状 + 有出处扩充） | 术语有出处；测试 | ☐ |
+| R17 | C | 品鉴术语表扩展（tasting-terminology 模块现状 + 有出处扩充） | 术语有出处；测试 | ☑ `9c113bf` |
 | R18 | U | 404/空状态 + 面包屑一致性审计 | 抽查清单；修复 | ☐ |
 | R19 | C | Radar 实体链接收尾（entity-linking in-progress）：雷达条目→图谱实体的有出处链接 | 链接可解析；测试 | ☐ |
 | R20 | 终局 | 全量 QA：feature-status 成熟度更新、最终验收报告、全站冒烟 | 全链路绿；报告入档 | ☐ |
@@ -49,3 +49,4 @@
 - 2026-12-18：R14 完成（`9cce739`）——移动端视口模拟实测全通过；feature-status mobile-experience → completed。
 - 2026-12-18：R15 完成（`c719a11`）——文库扩充至 15 项（卢埃达/杜埃罗河岸 + 加州 AVA 索引）；版权合规评估完成。
 - 2026-12-18：R16 完成——SEO/JSON-LD 审计全站通过（零禁止类型、100% canonical/description、752 URL sitemap）。
+- 2026-12-18：R17 完成（`9c113bf`）——品鉴术语表 20 → 36 条，框架字段全覆盖，新增 5 项测试。
