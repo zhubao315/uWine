@@ -247,6 +247,12 @@ def _normalize_grape_name(name: str) -> str:
     # Strip parenthetical content: (xxx), （xxx）, [xxx], 【xxx】
     cleaned = re.sub(r'\s*[（(【\[][^\u4e00-\u9fff）)】\]]*[）)】\]]\s*$', '', name.strip())
     cleaned = re.sub(r'\s*[（(【\[][^\u4e00-\u9fff）)】\]]*[）)】\]]', '', cleaned)
+    # The two regexes above deliberately skip CJK content; strip CJK-annotated
+    # parentheticals too so 'Alvarinho（葡萄牙语境）' normalizes to 'alvarinho'
+    # (the docstring's documented intent). Before this, CJK annotations survived
+    # normalization and synonym matches like alvarinho/aragonez/pinot grigio
+    # silently failed against their canonical seed entries.
+    cleaned = re.sub(r'[（(【\[][^\u4e00-\u9fff）)】\]]*[\u4e00-\u9fff][^）)】\]]*[）)】\]]', '', cleaned)
     cleaned = re.sub(r'\s+', ' ', cleaned).strip().lower()
     # Established aliases (documented in seed synonyms or universally equivalent)
     ALIASES = {
