@@ -11,7 +11,7 @@
 | R1 | U·修复 | Radar 两个 broken 项核实与修复（news-archive-page / pages-deployment-trigger），feature-status.yaml 与现实对齐 | 无未解释的 broken；yaml 更新；线上抽查通过 | ☑ `018dcfb` |
 | R2 | C | 葡萄批次 3：旧世界单点品种（aglianico、dolcetto、primitivo、negroamaro、vermentino、monastrell、silvaner、savagnin、poulsard 等） | Wikipedia 锚点 + VIVC 交叉；未解析数下降；测试通过 | ☑ primitivo/monastrell 转同义词（Zinfandel/Mourvèdre 实体）；savagnin/poulsard 移批次 4；52→34 |
 | R3 | C | 葡萄批次 4：新世界/其他（zinfandel、pinotage、tannat、bonarda、vidiano、furmint、hárslevelű、rkatsiteli、saperavi、airén、alfrocheiro、castelão、baga、maria gomes、muscat ottonel） | 同 R2；歧义名（裸 trebbiano/malmsey）跳过并披露 | ☑ |
-| R4 | U | GrapeExplorer 能力审计 + 增强（颜色/产区筛选或搜索，视现状定） | 交互可用；测试；线上验证 | ☐ |
+| R4 | U | GrapeExplorer 能力审计 + 增强（颜色/产区筛选或搜索，视现状定） | 交互可用；测试；线上验证 | ☑ `4c95e53` |
 | R5 | U | 站内搜索覆盖审计 + 改进（品种/产区/法定产区/文库/雷达是否全索引） | 覆盖率实测报告；缺口修复 | ☐ |
 | R6 | C | 食物配餐深度：引擎化学配对已存在——审计种子配对数据覆盖，仅在来源支持处扩展 | 配对数据有出处；导出一致；测试 | ☐ |
 | R7 | U | 品种页交叉链接质量：同族/同色相关品种、typical_regions 渲染、产区页→品种回链 | 渲染抽查；缺口修复 | ☐ |
@@ -35,3 +35,4 @@
 - 2026-12-18：R1 完成（`018dcfb`）——两个 radar broken 状态核实关账（均早已修复，yaml 陈旧），pin 测试改为「resolved + 证据」断言。
 - 2026-12-18：R2 完成——批次 3 共 14 品种入档（`grapes-batch3.json`）；primitivo→Zinfandel、monastrell→Mourvèdre 经 DNA/条目首句确认为同物异名，转同义词解析而非新增实体；未解析 52→34；333 测试通过、723 页、28,878 链接 0 断链。验收详见 `docs/audit/ITERATION_LOG_2026-12.md`。
 - 2026-12-18：R3 完成（`6592186`+`c059787`）——批次 4 共 26 品种入档（`grapes-batch4.json`），未解析 34→8（剩余全部为有文档的歧义/总称名：muscat、trebbiano、bonarda、lambrusco、melnik、muscadelle、torrontés、malmsey）；baga 不主张 TN 同一性、boal/melon-bourgogne vivc null 披露、kerner/pinotage/muscat-ottonel 双源一致；347 测试通过、749 页、29,970 链接 0 断链；CI/Link check/Pages deploy 全绿，线上抽查 200。验收详见 `docs/audit/ITERATION_LOG_2026-12.md`。
+- 2026-12-18：R4 完成（`4c95e53`）——GrapeExplorer 审计发现 pink 缺失/徽章误标/无产区筛选/搜索覆盖不足四项缺口并全部修复；线上实测 pink 3/108、汝拉 2/108、乌拉圭 origin 搜索 1/108 通过。

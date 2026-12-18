@@ -59,3 +59,25 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **链路**：export 247 candidates（双副本同步）→ build 749 页 / 29,970 链接 0 断 → tests +14（347 total）→ astro check OK → commit `6592186` 已推送。
 
 **里程碑**：葡萄网络在诚实边界内完成——全部剩余未解析项均为有文档的歧义名，无虚构缺口。
+
+## R4 — GrapeExplorer 能力审计与增强（2026-12-18）✅ `4c95e53`
+
+**审计发现（108 品种现状）**：
+- 颜色筛选缺 pink 选项，但库内已有 3 个粉葡萄品种（moschofilero/roditis/koshu）；卡片徽章三元表达式把 pink 误标为「白」。
+- 无产区筛选——尽管 108/108 品种都有 typical_regions 且产区实体有中文名。
+- 搜索干草仅覆盖 zh/en/synonyms/aroma——不含 origin 与产区名。
+- `grapeLite` 在岛屿序列化前剥离了 typical_regions/origin，客户端筛选无数据可用。
+
+**增强实现**：
+- 颜色筛选新增「粉葡萄 Rosé」；COLOR_META 映射修复索引卡片/品种详情页/Atlas 关联品种三处 pink 徽章（bg-rose-200）。
+- 新增产区筛选 select：从实际品种→产区引用派生选项（149 项），按中文名排序；regionsLite 现携带 name 字段。
+- 搜索覆盖扩展至 origin 文本 + 产区中文名。
+- GrapeVariety.color 类型扩为 `'red' | 'white' | 'pink'`；grapeLite 保留 typical_regions + origin。
+
+**验证（真实浏览器，本地 dist HTTP 服务 + 线上部署后复测）**：
+- pink 筛选 → 3/108（莫斯霍菲莱罗/罗提提斯/甲州），徽章全「粉」✅
+- 产区筛选「汝拉」→ 2/108（普莉萨德/萨瓦涅）✅
+- origin 搜索「乌拉圭」→ 1/108（丹娜）✅；品种名搜索「Tannat」→ 1/108 ✅
+- 0 JS 错误；749 页 / 29,970 链接 0 断链；347 测试 OK；CI/Link check/Pages deploy 全绿。
+
+**过程披露**：headless 验证中站点级搜索框（BaseLayout 全局搜索，placeholder「搜索产区、酒庄…」）与 GrapeExplorer 搜索框同选择器——首轮误测全局框导致假阴性；定位到 island 内正确输入框后全部通过。
