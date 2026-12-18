@@ -53,9 +53,32 @@ class TestWebSourceContracts(unittest.TestCase):
         self.assertNotIn("AI 识别结果", self.app)
 
     def test_no_fake_ocr_or_network_calls(self):
-        for forbidden in ("fetch(", "XMLHttpRequest", "FormData(", "input type=\"file\"",
+        # Same-origin fetch of the static /data/*.json payload is the intended
+        # data path (perf: keeps 217 KB of escaped JSON out of the HTML). What
+        # must never appear: external endpoints, upload channels, or key material.
+        for forbidden in ("XMLHttpRequest", "FormData(", "input type=\"file\"",
                           "openai", "apiKey", "API_KEY"):
             self.assertNotIn(forbidden, self.app, f"unexpected {forbidden} in SommelierApp")
+        # Every fetch() must target the same-origin data mirror only.
+        for m in re.finditer(r"fetch\(([^)]*)\)", self.app):
+            target = m.group(1)
+            self.assertIn("data/sommelier-", target,
+                          f"fetch target must be the static sommelier payload: {target}")
+
+    def test_payload_fetched_at_runtime_with_honest_states(self):
+        # Perf contract: data arrives via runtime fetch, not island props.
+        self.assertIn("data/sommelier-candidates.json", self.app)
+        self.assertIn("data/sommelier-advice.json", self.app)
+        self.assertIn("payloadError", self.app)  # error state exists
+        self.assertNotIn("advice={advice}", self.page)  # old props wiring removed
+
+    def test_public_data_mirror_matches_seeds(self):
+        # export.py mirrors the seeds into apps/site/public/data/; the island
+        # fetches those copies, so they must stay byte-identical.
+        for name in ("sommelier-candidates.json", "sommelier-advice.json"):
+            seed = (ROOT / "data" / "seed" / name).read_bytes()
+            mirror = (ROOT / "apps" / "site" / "public" / "data" / name).read_bytes()
+            self.assertEqual(seed, mirror, f"{name} mirror drifted from seed")
 
     def test_no_hardcoded_keys_or_secrets(self):
         for pattern in (r"sk-[A-Za-z0-9]{10,}", r"ghp_[A-Za-z0-9]{10,}",
@@ -81,10 +104,11 @@ class TestWebSourceContracts(unittest.TestCase):
         self.assertIn("不是对该瓶酒的品鉴结论", self.advice["poetry_scope_note"])
 
     def test_page_wires_candidates_advice_and_base(self):
+        # Page keeps server-side reads for the static "how it works" counts and
+        # advice version; the island itself fetches the same data at runtime.
         self.assertIn("getSommelierCandidates", self.page)
         self.assertIn("getSommelierAdvice", self.page)
         self.assertIn("base={base}", self.page)
-        self.assertIn("advice={advice}", self.page)
         self.assertIn("懂酒，更懂生活", self.page)
         self.assertIn("专业是底座，推荐是核心，诗意是差异化体验", self.page)
 

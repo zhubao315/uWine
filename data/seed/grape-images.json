@@ -5,14 +5,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Red_Mountain_Cabernet_Sauvignon_grapes_from_Hedge_Vineyards.jpg",
       "license": "CC BY-SA 3.0",
       "credit": "Agne27 at English Wikipedia",
-      "file_title": "File:Red_Mountain_Cabernet_Sauvignon_grapes_from_Hedge_Vineyards.jpg"
+      "file_title": "File:Red_Mountain_Cabernet_Sauvignon_grapes_from_Hedge_Vineyards.jpg",
+      "local_url": "/images/grapes/cabernet-sauvignon-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Cab_sauvignon_leaf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "page_url": "https://commons.wikimedia.org/wiki/File:Cab_sauvignon_leaf.JPG",
       "license": "Public domain",
       "credit": "Agne27 at English Wikipedia",
-      "file_title": "File:Cab sauvignon leaf.JPG"
+      "file_title": "File:Cab sauvignon leaf.JPG",
+      "local_url": "/images/grapes/cabernet-sauvignon-leaf.jpg"
     }
   },
   "merlot": {
@@ -21,14 +23,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Merlot.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Felloni claire",
-      "file_title": "File:Merlot.jpg"
+      "file_title": "File:Merlot.jpg",
+      "local_url": "/images/grapes/merlot-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/The_colors_of_the_disease.jpg/960px-The_colors_of_the_disease.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:The_colors_of_the_disease.jpg",
       "license": "CC BY 4.0",
       "credit": "Alberto Loschi",
-      "file_title": "File:The colors of the disease.jpg"
+      "file_title": "File:The colors of the disease.jpg",
+      "local_url": "/images/grapes/merlot-leaf.jpg"
     }
   },
   "pinot-noir": {
@@ -37,14 +41,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Grape_near_Sancerre.jpg",
       "license": "Public domain",
       "credit": "Cjp24",
-      "file_title": "File:Grape_near_Sancerre.jpg"
+      "file_title": "File:Grape_near_Sancerre.jpg",
+      "local_url": "/images/grapes/pinot-noir-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Vine_leaf_-_Pinot_noir.jpg/960px-Vine_leaf_-_Pinot_noir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Vine_leaf_-_Pinot_noir.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Olivier Lemoine ( https://Photo-Terroir.fr )",
-      "file_title": "File:Vine leaf - Pinot noir.jpg"
+      "file_title": "File:Vine leaf - Pinot noir.jpg",
+      "local_url": "/images/grapes/pinot-noir-leaf.jpg"
     }
   },
   "syrah": {
@@ -53,14 +59,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Syrah.jpg",
       "license": "Public domain",
       "credit": "JPS68 via photoshop",
-      "file_title": "File:Syrah.jpg"
+      "file_title": "File:Syrah.jpg",
+      "local_url": "/images/grapes/syrah-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Syrah_vine_and_leaf.jpg/960px-Syrah_vine_and_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Syrah_vine_and_leaf.jpg",
       "license": "CC BY-SA 3.0",
       "credit": "Agne27",
-      "file_title": "File:Syrah vine and leaf.jpg"
+      "file_title": "File:Syrah vine and leaf.jpg",
+      "local_url": "/images/grapes/syrah-leaf.jpg"
     }
   },
   "grenache": {
@@ -69,14 +77,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Grenache_N.jpg",
       "license": "Public domain",
       "credit": "Jules Troncy",
-      "file_title": "File:Grenache_N.jpg"
+      "file_title": "File:Grenache_N.jpg",
+      "local_url": "/images/grapes/grenache-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Henry_G._Gilbert_Nursery_and_Seed_Trade_Catalog_Collection_%28IA_CAT31300257%29.pdf/page1-500px-Henry_G._Gilbert_Nursery_and_Seed_Trade_Catalog_Collection_%28IA_CAT31300257%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Henry_G._Gilbert_Nursery_and_Seed_Trade_Catalog_Collection_(IA_CAT31300257).pdf",
       "license": "Public domain",
       "credit": "San Fernando Nursery Co Henry G. Gilbert Nursery and Seed Trade Catalog Collection",
-      "file_title": "File:Henry G. Gilbert Nursery and Seed Trade Catalog Collection (IA CAT31300257).pdf"
+      "file_title": "File:Henry G. Gilbert Nursery and Seed Trade Catalog Collection (IA CAT31300257).pdf",
+      "local_url": "/images/grapes/grenache-leaf.jpg"
     }
   },
   "tempranillo": {
@@ -85,14 +95,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Tempranillo_Viala_et_Vermorel.jpg",
       "license": "Public domain",
       "credit": "Viala et Vermorel",
-      "file_title": "File:Tempranillo_Viala_et_Vermorel.jpg"
+      "file_title": "File:Tempranillo_Viala_et_Vermorel.jpg",
+      "local_url": "/images/grapes/tempranillo-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/OJ_C_248_of_2021_-_SV_Swedish.pdf/page1-960px-OJ_C_248_of_2021_-_SV_Swedish.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_248_of_2021_-_SV_Swedish.pdf",
       "license": "Public domain",
       "credit": "Publications Office of the European Union",
-      "file_title": "File:OJ C 248 of 2021 - SV Swedish.pdf"
+      "file_title": "File:OJ C 248 of 2021 - SV Swedish.pdf",
+      "local_url": "/images/grapes/tempranillo-leaf.jpg"
     }
   },
   "sangiovese": {
@@ -101,14 +113,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:VIVC10680_SANGIOVESE_Cluster_in_the_field_20354.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Please note: This photo can be reproduced. Please quote the source as indicated below: Ursula Brühl, Julius Kühn-Institut (JKI) Bundesforschungsinstitut für Kulturpflanzen Institut für Rebenzüchtung Geilweilerhof - 76833 Siebeldingen - GERMANY",
-      "file_title": "File:VIVC10680_SANGIOVESE_Cluster_in_the_field_20354.jpg"
+      "file_title": "File:VIVC10680_SANGIOVESE_Cluster_in_the_field_20354.jpg",
+      "local_url": "/images/grapes/sangiovese-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/OJ_C_394_of_2019_-_EN_English.pdf/page1-960px-OJ_C_394_of_2019_-_EN_English.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_394_of_2019_-_EN_English.pdf",
       "license": "Public domain",
       "credit": "Publications Office of the European Union",
-      "file_title": "File:OJ C 394 of 2019 - EN English.pdf"
+      "file_title": "File:OJ C 394 of 2019 - EN English.pdf",
+      "local_url": "/images/grapes/sangiovese-leaf.jpg"
     }
   },
   "nebbiolo": {
@@ -117,14 +131,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Close_up_of_Nebbiolo_cluster_in_Italy.jpg",
       "license": "CC BY 2.0",
       "credit": "Hanna",
-      "file_title": "File:Close_up_of_Nebbiolo_cluster_in_Italy.jpg"
+      "file_title": "File:Close_up_of_Nebbiolo_cluster_in_Italy.jpg",
+      "local_url": "/images/grapes/nebbiolo-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Nebbiolo_-_leaf.jpg/960px-Nebbiolo_-_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Nebbiolo_-_leaf.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Marianne Casamance",
-      "file_title": "File:Nebbiolo - leaf.jpg"
+      "file_title": "File:Nebbiolo - leaf.jpg",
+      "local_url": "/images/grapes/nebbiolo-leaf.jpg"
     }
   },
   "malbec": {
@@ -133,14 +149,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Malbec_grapes.jpg",
       "license": "CC BY 2.0",
       "credit": "Ian L",
-      "file_title": "File:Malbec_grapes.jpg"
+      "file_title": "File:Malbec_grapes.jpg",
+      "local_url": "/images/grapes/malbec-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Three_seasons_in_European_vineyards_-_treating_of_vineculture%3B_vine_disease_and_its_cure%3B_wine-making_and_wines%2C_red_and_white%3B_wine-drinking%2C_as_affecting_health_and_morals_%28IA_threeseasonsineu00flag%29.pdf/page1-500px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Three_seasons_in_European_vineyards_-_treating_of_vineculture;_vine_disease_and_its_cure;_wine-making_and_wines,_red_and_white;_wine-drinking,_as_affecting_health_and_morals_(IA_threeseasonsineu00flag).pdf",
       "license": "Public domain",
       "credit": "Flagg, W. J. (William Joseph), 1818-1898",
-      "file_title": "File:Three seasons in European vineyards - treating of vineculture; vine disease and its cure; wine-making and wines, red and white; wine-drinking, as affecting health and morals (IA threeseasonsineu00flag).pdf"
+      "file_title": "File:Three seasons in European vineyards - treating of vineculture; vine disease and its cure; wine-making and wines, red and white; wine-drinking, as affecting health and morals (IA threeseasonsineu00flag).pdf",
+      "local_url": "/images/grapes/malbec-leaf.jpg"
     }
   },
   "cabernet-franc": {
@@ -149,14 +167,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Cabernet-franc.jpg",
       "license": "Public domain",
       "credit": "Viala et Vermorel",
-      "file_title": "File:Cabernet-franc.jpg"
+      "file_title": "File:Cabernet-franc.jpg",
+      "local_url": "/images/grapes/cabernet-franc-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/The_truth_about_California_wines_%28IA_101735547.nlm.nih.gov%29.pdf/page1-500px-The_truth_about_California_wines_%28IA_101735547.nlm.nih.gov%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:The_truth_about_California_wines_(IA_101735547.nlm.nih.gov).pdf",
       "license": "Public domain",
       "credit": "Doyle, John T. (John Thomas), 1819-1906, author",
-      "file_title": "File:The truth about California wines (IA 101735547.nlm.nih.gov).pdf"
+      "file_title": "File:The truth about California wines (IA 101735547.nlm.nih.gov).pdf",
+      "local_url": "/images/grapes/cabernet-franc-leaf.jpg"
     }
   },
   "chardonnay": {
@@ -165,14 +185,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Chardonnay.jpg",
       "license": "Public domain",
       "credit": "Jenavive at English Wikipedia",
-      "file_title": "File:Chardonnay.jpg"
+      "file_title": "File:Chardonnay.jpg",
+      "local_url": "/images/grapes/chardonnay-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Chardonnay_leaf_with_naked_vein_highlighted.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "page_url": "https://commons.wikimedia.org/wiki/File:Chardonnay_leaf_with_naked_vein_highlighted.JPG",
       "license": "CC BY-SA 3.0",
       "credit": "Agne27 at English Wikipedia",
-      "file_title": "File:Chardonnay leaf with naked vein highlighted.JPG"
+      "file_title": "File:Chardonnay leaf with naked vein highlighted.JPG",
+      "local_url": "/images/grapes/chardonnay-leaf.jpg"
     }
   },
   "sauvignon-blanc": {
@@ -181,14 +203,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Sauvignon_blanc_grapes.jpg",
       "license": "CC BY-SA 2.0",
       "credit": "Nathan",
-      "file_title": "File:Sauvignon_blanc_grapes.jpg"
+      "file_title": "File:Sauvignon_blanc_grapes.jpg",
+      "local_url": "/images/grapes/sauvignon-blanc-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Budwood%2C_scions_and_cuttings_-_%28embracing_over_1000_varieties%29_from_record_performance_fruit_trees_-_supplied_by_the_California_Nursery_Co._%3B_George_C._Roeding%2C_president._%28IA_CAT31312034%29.pdf/page1-500px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Budwood,_scions_and_cuttings_-_(embracing_over_1000_varieties)_from_record_performance_fruit_trees_-_supplied_by_the_California_Nursery_Co._;_George_C._Roeding,_president._(IA_CAT31312034).pdf",
       "license": "Public domain",
       "credit": "California Nursery Co Roeding, George Christian, 1868-1928 Henry G. Gilbert Nursery and Seed Trade Catalog Collection",
-      "file_title": "File:Budwood, scions and cuttings - (embracing over 1000 varieties) from record performance fruit trees - supplied by the California Nursery Co. ; George C. Roeding, president. (IA CAT31312034).pdf"
+      "file_title": "File:Budwood, scions and cuttings - (embracing over 1000 varieties) from record performance fruit trees - supplied by the California Nursery Co. ; George C. Roeding, president. (IA CAT31312034).pdf",
+      "local_url": "/images/grapes/sauvignon-blanc-leaf.jpg"
     }
   },
   "riesling": {
@@ -197,14 +221,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Riesling_grapes_leaves.jpg",
       "license": "CC BY-SA 3.0",
       "credit": "No machine-readable author provided. T.o.m.~commonswiki assumed (based on copyright claims).",
-      "file_title": "File:Riesling_grapes_leaves.jpg"
+      "file_title": "File:Riesling_grapes_leaves.jpg",
+      "local_url": "/images/grapes/riesling-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Riesling_-_leaf.jpg/960px-Riesling_-_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Riesling_-_leaf.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Marianne Casamance",
-      "file_title": "File:Riesling - leaf.jpg"
+      "file_title": "File:Riesling - leaf.jpg",
+      "local_url": "/images/grapes/riesling-leaf.jpg"
     }
   },
   "chenin-blanc": {
@@ -213,7 +239,8 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Rochecorbon_-_Vignoble_-_02.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Benjamin Smith",
-      "file_title": "File:Rochecorbon_-_Vignoble_-_02.jpg"
+      "file_title": "File:Rochecorbon_-_Vignoble_-_02.jpg",
+      "local_url": "/images/grapes/chenin-blanc-cluster.jpg"
     }
   },
   "pinot-gris": {
@@ -222,14 +249,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Pinot_Grigio-20201027-RM-114053.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Ermell",
-      "file_title": "File:Pinot_Grigio-20201027-RM-114053.jpg"
+      "file_title": "File:Pinot_Grigio-20201027-RM-114053.jpg",
+      "local_url": "/images/grapes/pinot-gris-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/DEU_Fessenbach_COA.svg/960px-DEU_Fessenbach_COA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:DEU_Fessenbach_COA.svg",
       "license": "CC0",
       "credit": "Michael Schmid",
-      "file_title": "File:DEU Fessenbach COA.svg"
+      "file_title": "File:DEU Fessenbach COA.svg",
+      "local_url": "/images/grapes/pinot-gris-leaf.jpg"
     }
   },
   "gewurztraminer": {
@@ -238,14 +267,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Gew%C3%BCrztramine_Viala_et_Vermorelr.jpg",
       "license": "Public domain",
       "credit": "Viala et Vermorel",
-      "file_title": "File:Gewürztramine_Viala_et_Vermorelr.jpg"
+      "file_title": "File:Gewürztramine_Viala_et_Vermorelr.jpg",
+      "local_url": "/images/grapes/gewurztraminer-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/A_survey_of_pears%2C_nuts%2C_and_other_fruit_clones_in_the_United_States_%28IA_surveyofpearsnut3437fish%29.pdf/page1-960px-A_survey_of_pears%2C_nuts%2C_and_other_fruit_clones_in_the_United_States_%28IA_surveyofpearsnut3437fish%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:A_survey_of_pears,_nuts,_and_other_fruit_clones_in_the_United_States_(IA_surveyofpearsnut3437fish).pdf",
       "license": "Public domain",
       "credit": "Fisher, Herbert Harry, 1914- United States. Agricultural Research Service",
-      "file_title": "File:A survey of pears, nuts, and other fruit clones in the United States (IA surveyofpearsnut3437fish).pdf"
+      "file_title": "File:A survey of pears, nuts, and other fruit clones in the United States (IA surveyofpearsnut3437fish).pdf",
+      "local_url": "/images/grapes/gewurztraminer-leaf.jpg"
     }
   },
   "viognier": {
@@ -254,14 +285,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Viognier_Viala_et_Vermorel.jpg",
       "license": "Public domain",
       "credit": "Viala et Vermorel",
-      "file_title": "File:Viognier_Viala_et_Vermorel.jpg"
+      "file_title": "File:Viognier_Viala_et_Vermorel.jpg",
+      "local_url": "/images/grapes/viognier-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/OJ_C_394_of_2019_-_EN_English.pdf/page1-960px-OJ_C_394_of_2019_-_EN_English.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_394_of_2019_-_EN_English.pdf",
       "license": "Public domain",
       "credit": "Publications Office of the European Union",
-      "file_title": "File:OJ C 394 of 2019 - EN English.pdf"
+      "file_title": "File:OJ C 394 of 2019 - EN English.pdf",
+      "local_url": "/images/grapes/viognier-leaf.jpg"
     }
   },
   "semillon": {
@@ -270,14 +303,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Gros_Semillon.jpg",
       "license": "Public domain",
       "credit": "Viala et Vermorel",
-      "file_title": "File:Gros_Semillon.jpg"
+      "file_title": "File:Gros_Semillon.jpg",
+      "local_url": "/images/grapes/semillon-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/S%C3%A9millon_-_leaf.jpg/960px-S%C3%A9millon_-_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:S%C3%A9millon_-_leaf.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Marianne Casamance",
-      "file_title": "File:Sémillon - leaf.jpg"
+      "file_title": "File:Sémillon - leaf.jpg",
+      "local_url": "/images/grapes/semillon-leaf.jpg"
     }
   },
   "albarino": {
@@ -286,7 +321,8 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Cacho.JPG",
       "license": "Public domain",
       "credit": "Miguel Queimado",
-      "file_title": "File:Cacho.JPG"
+      "file_title": "File:Cacho.JPG",
+      "local_url": "/images/grapes/albarino-cluster.jpg"
     }
   },
   "gruner-veltliner": {
@@ -295,14 +331,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Gruener_Veltliner_Weinsberg_20060909.jpg",
       "license": "CC BY-SA 3.0",
       "credit": "Rosenzweig",
-      "file_title": "File:Gruener_Veltliner_Weinsberg_20060909.jpg"
+      "file_title": "File:Gruener_Veltliner_Weinsberg_20060909.jpg",
+      "local_url": "/images/grapes/gruner-veltliner-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/OJ_C_272_of_2022_-_EN_English.pdf/page1-960px-OJ_C_272_of_2022_-_EN_English.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_272_of_2022_-_EN_English.pdf",
       "license": "Public domain",
       "credit": "Publications Office of the European Union",
-      "file_title": "File:OJ C 272 of 2022 - EN English.pdf"
+      "file_title": "File:OJ C 272 of 2022 - EN English.pdf",
+      "local_url": "/images/grapes/gruner-veltliner-leaf.jpg"
     }
   },
   "nerello-mascalese": {
@@ -311,14 +349,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_416_of_2019_-_EN_English.pdf",
       "license": "Public domain",
       "credit": "Publications Office of the European Union",
-      "file_title": "File:OJ C 416 of 2019 - EN English.pdf"
+      "file_title": "File:OJ C 416 of 2019 - EN English.pdf",
+      "local_url": "/images/grapes/nerello-mascalese-leaf.jpg"
     },
     "cluster": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nerello_mascalese_wine.jpg/960px-Nerello_mascalese_wine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Nerello_mascalese_wine.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Yozh",
-      "file_title": "File:Nerello mascalese wine.jpg"
+      "file_title": "File:Nerello mascalese wine.jpg",
+      "local_url": "/images/grapes/nerello-mascalese-cluster.jpg"
     }
   },
   "carmenere": {
@@ -327,14 +367,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:CarmenereW.jpg",
       "license": "CC BY-SA 3.0",
       "credit": "Lebowskyclone",
-      "file_title": "File:CarmenereW.jpg"
+      "file_title": "File:CarmenereW.jpg",
+      "local_url": "/images/grapes/carmenere-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/A_treatise_on_wines_-_their_origin_nature_and_varieties_with_practical_directions_for_viticulture_and_vinification_%28IA_treatiseonwinest00thudiala%29.pdf/page1-330px-A_treatise_on_wines_-_their_origin_nature_and_varieties_with_practical_directions_for_viticulture_and_vinification_%28IA_treatiseonwinest00thudiala%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:A_treatise_on_wines_-_their_origin_nature_and_varieties_with_practical_directions_for_viticulture_and_vinification_(IA_treatiseonwinest00thudiala).pdf",
       "license": "Public domain",
       "credit": "Thudichum, J. L. W. (John Louis William), 1829-1901",
-      "file_title": "File:A treatise on wines - their origin nature and varieties with practical directions for viticulture and vinification (IA treatiseonwinest00thudiala).pdf"
+      "file_title": "File:A treatise on wines - their origin nature and varieties with practical directions for viticulture and vinification (IA treatiseonwinest00thudiala).pdf",
+      "local_url": "/images/grapes/carmenere-leaf.jpg"
     }
   },
   "nero-davola": {
@@ -343,14 +385,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Grappolo_di_Nero_d%27Avola.jpg",
       "license": "CC BY 2.0",
       "credit": "Fabio Ingrosso from Italy",
-      "file_title": "File:Grappolo_di_Nero_d'Avola.jpg"
+      "file_title": "File:Grappolo_di_Nero_d'Avola.jpg",
+      "local_url": "/images/grapes/nero-davola-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/OJ_C_416_of_2019_-_EN_English.pdf/page1-960px-OJ_C_416_of_2019_-_EN_English.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_416_of_2019_-_EN_English.pdf",
       "license": "Public domain",
       "credit": "Publications Office of the European Union",
-      "file_title": "File:OJ C 416 of 2019 - EN English.pdf"
+      "file_title": "File:OJ C 416 of 2019 - EN English.pdf",
+      "local_url": "/images/grapes/nero-davola-leaf.jpg"
     }
   },
   "grillo": {
@@ -359,14 +403,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Grillo.jpg",
       "license": "CC BY-SA 3.0",
       "credit": "Pax:Vobiscum",
-      "file_title": "File:Grillo.jpg"
+      "file_title": "File:Grillo.jpg",
+      "local_url": "/images/grapes/grillo-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_vine-dresser%27s_theoretical_and_practical_manual_%28IA_vinedresserstheo00thie%29.pdf/page1-500px-The_vine-dresser%27s_theoretical_and_practical_manual_%28IA_vinedresserstheo00thie%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:The_vine-dresser%27s_theoretical_and_practical_manual_(IA_vinedresserstheo00thie).pdf",
       "license": "Public domain",
       "credit": "Thiébaut de Berneaud, Arsenne, 1777-1850",
-      "file_title": "File:The vine-dresser's theoretical and practical manual (IA vinedresserstheo00thie).pdf"
+      "file_title": "File:The vine-dresser's theoretical and practical manual (IA vinedresserstheo00thie).pdf",
+      "local_url": "/images/grapes/grillo-leaf.jpg"
     }
   },
   "catarratto": {
@@ -375,7 +421,8 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Catarratto.jpg",
       "license": "Public domain",
       "credit": "Alexis Kreyder",
-      "file_title": "File:Catarratto.jpg"
+      "file_title": "File:Catarratto.jpg",
+      "local_url": "/images/grapes/catarratto-cluster.jpg"
     }
   },
   "frappato": {
@@ -384,14 +431,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Frappato_tareni.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Yozh",
-      "file_title": "File:Frappato_tareni.jpg"
+      "file_title": "File:Frappato_tareni.jpg",
+      "local_url": "/images/grapes/frappato-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/OJ_C_416_of_2019_-_EN_English.pdf/page1-960px-OJ_C_416_of_2019_-_EN_English.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_416_of_2019_-_EN_English.pdf",
       "license": "Public domain",
       "credit": "Publications Office of the European Union",
-      "file_title": "File:OJ C 416 of 2019 - EN English.pdf"
+      "file_title": "File:OJ C 416 of 2019 - EN English.pdf",
+      "local_url": "/images/grapes/frappato-leaf.jpg"
     }
   },
   "perricone": {
@@ -400,7 +449,8 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_416_of_2019_-_EN_English.pdf",
       "license": "Public domain",
       "credit": "Publications Office of the European Union",
-      "file_title": "File:OJ C 416 of 2019 - EN English.pdf"
+      "file_title": "File:OJ C 416 of 2019 - EN English.pdf",
+      "local_url": "/images/grapes/perricone-leaf.jpg"
     }
   },
   "verdejo": {
@@ -409,7 +459,8 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Rueda_Verdejo.JPG",
       "license": "CC BY-SA 3.0",
       "credit": "Agne27",
-      "file_title": "File:Rueda_Verdejo.JPG"
+      "file_title": "File:Rueda_Verdejo.JPG",
+      "local_url": "/images/grapes/verdejo-cluster.jpg"
     }
   },
   "scheurebe": {
@@ -418,14 +469,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:HBLA_Klosterneuburg_Scheurebe_1.jpg",
       "license": "CC BY-SA 4.0",
       "credit": "Geolina163 + 1971markus",
-      "file_title": "File:HBLA_Klosterneuburg_Scheurebe_1.jpg"
+      "file_title": "File:HBLA_Klosterneuburg_Scheurebe_1.jpg",
+      "local_url": "/images/grapes/scheurebe-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/OJ_C_272_of_2022_-_EN_English.pdf/page1-960px-OJ_C_272_of_2022_-_EN_English.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:OJ_C_272_of_2022_-_EN_English.pdf",
       "license": "Public domain",
       "credit": "Publications Office of the European Union",
-      "file_title": "File:OJ C 272 of 2022 - EN English.pdf"
+      "file_title": "File:OJ C 272 of 2022 - EN English.pdf",
+      "local_url": "/images/grapes/scheurebe-leaf.jpg"
     }
   },
   "muscat-of-alexandria": {
@@ -434,7 +487,8 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Muscat_d%27Alexandrie_Viala_et_Vermorel.jpg",
       "license": "Public domain",
       "credit": "Viala et Vermorel",
-      "file_title": "File:Muscat_d'Alexandrie_Viala_et_Vermorel.jpg"
+      "file_title": "File:Muscat_d'Alexandrie_Viala_et_Vermorel.jpg",
+      "local_url": "/images/grapes/muscat-of-alexandria-cluster.jpg"
     }
   },
   "graciano": {
@@ -443,14 +497,16 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Graciano_Viala_et_Vermorel.jpg",
       "license": "Public domain",
       "credit": "Jules Troncy",
-      "file_title": "File:Graciano_Viala_et_Vermorel.jpg"
+      "file_title": "File:Graciano_Viala_et_Vermorel.jpg",
+      "local_url": "/images/grapes/graciano-cluster.jpg"
     },
     "leaf": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Vanilla_culture_in_Puerto_Rico_%28IA_CAT31289489%29.pdf/page1-500px-Vanilla_culture_in_Puerto_Rico_%28IA_CAT31289489%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Vanilla_culture_in_Puerto_Rico_(IA_CAT31289489).pdf",
       "license": "Public domain",
       "credit": "Childers, Norman Franklin, 1910-",
-      "file_title": "File:Vanilla culture in Puerto Rico (IA CAT31289489).pdf"
+      "file_title": "File:Vanilla culture in Puerto Rico (IA CAT31289489).pdf",
+      "local_url": "/images/grapes/graciano-leaf.jpg"
     }
   },
   "assyrtiko": {
@@ -459,7 +515,8 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Asirtiko_Athiri_from_Santorini.JPG",
       "license": "CC BY-SA 3.0",
       "credit": "Agne27",
-      "file_title": "File:Asirtiko Athiri from Santorini.JPG"
+      "file_title": "File:Asirtiko Athiri from Santorini.JPG",
+      "local_url": "/images/grapes/assyrtiko-cluster.jpg"
     }
   },
   "mencia": {
@@ -468,7 +525,8 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Uva_Mencia.JPG",
       "license": "CC BY-SA 3.0",
       "credit": "SanchoPanzaXXI",
-      "file_title": "File:Uva Mencia.JPG"
+      "file_title": "File:Uva Mencia.JPG",
+      "local_url": "/images/grapes/mencia-cluster.jpg"
     }
   },
   "carricante": {},

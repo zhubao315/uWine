@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import GrapeExplorer from '../../../components/GrapeExplorer';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
-import { getGrapes, getGrapeImages, getRegions, type GrapeVariety, type RegionEntity } from '../../../lib/data';
+import { getGrapes, getGrapeImages, getRegions, type GrapeVariety, type RegionEntity, type GrapeImages } from '../../../lib/data';
 
 const grapes = getGrapes();
 const images = getGrapeImages();
@@ -23,6 +23,19 @@ const grapesLite = grapes.map(grapeLite);
 
 // GrapeExplorer only uses region.id for includes() matching — strip everything else
 const regionsLite = regions.map((r) => ({ id: r.id }) as RegionEntity);
+
+// Card images: only the cluster thumbnail matters here (local_url preferred,
+// thumb_url as fallback). License/credit/page_url live on the detail pages.
+const imagesLite: GrapeImages = Object.fromEntries(
+  Object.entries(images).map(([id, parts]) => [
+    id,
+    {
+      cluster: parts.cluster
+        ? { thumb_url: parts.cluster.thumb_url, local_url: parts.cluster.local_url, license: parts.cluster.license, credit: parts.cluster.credit }
+        : undefined,
+    },
+  ]),
+);
 
 const tiers = [
   { n: 1, title: 'Tier 1 · 国际贵族品种', desc: '全球广泛种植且风格定义权明确：赤霞珠、黑皮诺、梅洛、西拉、霞多丽、长相思、雷司令等。' },
@@ -52,7 +65,7 @@ const tiers = [
   </section>
 
   <section class="mt-8" aria-label="品种浏览器">
-    <GrapeExplorer grapes={grapesLite} regions={regionsLite} images={images} base={base} client:load />
+    <GrapeExplorer grapes={grapesLite} regions={regionsLite} images={imagesLite} base={base} client:load />
   </section>
 
   <section class="mt-12" aria-labelledby="parentage-heading">

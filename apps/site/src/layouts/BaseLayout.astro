@@ -90,14 +90,12 @@ const nav = [
     <meta property="og:image:alt" content="圣埃美隆产区航拍（Wikimedia Commons，CC BY-SA 4.0）" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
-    <!-- Latin brand fonts (Fraunces + Inter) via Google Fonts. CJK served from
-         self-hosted subsets in /fonts (see @font-face in global.css + design-tokens.md). -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <!-- All fonts self-hosted: CJK unicode-range shards + Latin brand fonts
+         (Fraunces/Inter) in /fonts, @font-face declared in global.css. No
+         third-party font requests — one less render-blocking origin and full
+         GDPR cleanliness. No font preload: with sharded CJK faces the needed
+         shards depend on the page's characters, so a static preload would
+         guess wrong; font-display:swap + small shards keep text visible fast. -->
     <meta name="generator" content={Astro.generator} />
     <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(webSiteSchema)} />

@@ -73,7 +73,7 @@ const appellationCount = candidates.length - grapeCount;
   </section>
 
   <section class="mt-8" aria-label="AI 诗酒师工具箱">
-    <SommelierApp candidates={candidates} advice={advice} base={base} client:load />
+    <SommelierApp base={base} client:idle />
   </section>
 
   <section class="mt-10 max-w-3xl text-sm text-ink/80" aria-labelledby="how-heading">

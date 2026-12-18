@@ -80,7 +80,7 @@ const jsonLd = {
     <div class="mt-4 grid gap-4 md:grid-cols-3">
       {grapeImages?.cluster && (
         <figure>
-          <img src={grapeImages.cluster.thumb_url} alt={`${g.zh}果串`} loading="lazy" class="h-48 w-full rounded-lg border border-sun object-cover" />
+          <img src={grapeImages.cluster.local_url ? href(grapeImages.cluster.local_url.replace(/^\//, '')) : href(grapeImages.cluster.thumb_url)} alt={`${g.zh}果串`} loading="lazy" width="700" height="467" class="h-48 w-full rounded-lg border border-sun object-cover" />
           <figcaption class="mt-1 text-xs text-ink/78">
             果串/果实线索图 · <a class="underline hover:text-vine-dark" href={grapeImages.cluster.page_url} target="_blank" rel="noopener noreferrer">{grapeImages.cluster.license}</a> · {grapeImages.cluster.credit}
           </figcaption>
@@ -88,7 +88,7 @@ const jsonLd = {
       )}
       {grapeImages?.leaf && (
         <figure>
-          <img src={grapeImages.leaf.thumb_url} alt={`${g.zh}叶片`} loading="lazy" class="h-48 w-full rounded-lg border border-sun object-cover" />
+          <img src={grapeImages.leaf.local_url ? href(grapeImages.leaf.local_url.replace(/^\//, '')) : href(grapeImages.leaf.thumb_url)} alt={`${g.zh}叶片`} loading="lazy" width="700" height="467" class="h-48 w-full rounded-lg border border-sun object-cover" />
           <figcaption class="mt-1 text-xs text-ink/78">
             叶片线索图 · <a class="underline hover:text-vine-dark" href={grapeImages.leaf.page_url} target="_blank" rel="noopener noreferrer">{grapeImages.leaf.license}</a> · {grapeImages.leaf.credit}
           </figcaption>

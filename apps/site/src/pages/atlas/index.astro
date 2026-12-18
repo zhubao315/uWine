@@ -11,19 +11,35 @@ const countries = all.filter((e) => e.entity_type === 'country');
 const regions = all.filter((e) => e.entity_type === 'region' || e.entity_type === 'appellation');
 const entityName = new Map(all.map((e) => [e.id, e.name.zh]));
 
-// Map only needs centroid + name for country-level view (lazy-load details on click)
-function mapLite(e: RegionEntity): RegionEntity {
+// Map island payload discipline: AtlasMap only reads id / name / entity_type /
+// verification_status / attributes.{centroid, centroid_source, size_class,
+// schematic_extent.polygon}. Everything else (aliases, notes, source_ids,
+// license_status, updated_at — ~277 occurrences each) is dead weight in the
+// escaped props attribute. Whitelist instead of spread.
+//
+// `withExtent` controls whether schematic polygons ship: the index page map
+// never renders fills (no extent = empty filter, same as before), so it passes
+// false and saves ~170 KB of escaped props; detail pages pass true because the
+// focused region's outline is the whole point there.
+function mapLite(e: RegionEntity, withExtent = false): RegionEntity {
   const a = e.attributes ?? {};
   return {
-    ...e,
+    entity_type: e.entity_type,
+    id: e.id,
+    name: { zh: e.name.zh, en: e.name.en },
+    parent_ids: e.parent_ids,
+    verification_status: e.verification_status,
     attributes: {
       centroid: a.centroid,
+      centroid_source: a.centroid_source,
+      size_class: a.size_class,
+      ...(withExtent && a.schematic_extent ? { schematic_extent: a.schematic_extent } : {}),
     },
   };
 }
-const regionsLite = regions.map(mapLite);
-const wineriesLite = wineries.map(mapLite);
-const countriesLite = countries.map(mapLite);
+const regionsLite = regions.map((r) => mapLite(r));
+const wineriesLite = wineries.map((w) => mapLite(w));
+const countriesLite = countries.map((c) => mapLite(c));
 
 function parentLabel(r: RegionEntity): string {
   return r.parent_ids.map((p) => entityName.get(p) ?? p).join(' › ') || '—';

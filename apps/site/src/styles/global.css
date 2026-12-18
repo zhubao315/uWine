@@ -2,9 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Self-hosted CJK subsets (OFL, Noto Serif/Sans SC variable sources subsetted
-   to this site's charset; regenerate with fontTools when content charset grows).
-   Latin brand fonts (Fraunces/Inter) still load via Google Fonts in BaseLayout. */
+/* Self-hosted CJK subsets (OFL): Noto Sans SC variable 400–700 + Noto Serif SC
+   700, subsetted to the site's exact charset (all 2,294 rendered chars covered
+   at correct weights — the previous Google-sourced files had wrong weight
+   labels and missed 42% of characters). Sharding by unicode-range was
+   measured and rejected: see docs/qa/PERFORMANCE_REPORT.md. */
 @font-face {
   font-family: 'Noto Serif SC';
   src: url('/fonts/NotoSerifSC-700.woff2') format('woff2');
@@ -14,25 +16,33 @@
 }
 @font-face {
   font-family: 'Noto Sans SC';
-  src: url('/fonts/NotoSansSC-400.woff2') format('woff2');
-  font-weight: 400;
+  src: url('/fonts/NotoSansSC-var.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+
+/* Self-hosted Latin brand fonts (Fraunces/Inter, OFL) — variable subsets of
+   the site charset: ONE file each covers all weights (400–700 used). Replaces
+   12 static faces / 252 KB with 2 files / 168 KB and removes the
+   render-blocking Google Fonts stylesheet entirely. */
+@font-face {
+  font-family: 'Fraunces';
+  src: url('/fonts/latin/Fraunces-var.woff2') format('woff2');
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Noto Sans SC';
-  src: url('/fonts/NotoSansSC-600.woff2') format('woff2');
-  font-weight: 600;
+  font-family: 'Inter';
+  src: url('/fonts/latin/Inter-var.woff2') format('woff2');
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
 }
-@font-face {
-  font-family: 'Noto Sans SC';
-  src: url('/fonts/NotoSansSC-700.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
+
 
 html {
   scroll-behavior: smooth;

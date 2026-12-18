@@ -14,6 +14,7 @@ output (sorted keys, stable ordering), which the export-contract tests assert.
 from __future__ import annotations
 
 import json
+import shutil
 from pathlib import Path
 
 from pipelines.sommelier.recommendation import (
@@ -67,6 +68,14 @@ def export() -> int:
         json.dumps(advice, ensure_ascii=False, indent=2, sort_keys=False) + "\n",
         encoding="utf-8",
     )
+
+    # Mirror to the site's public/ so the SommelierApp island can fetch them
+    # at runtime instead of embedding 217 KB of escaped props in the HTML.
+    # Keep in sync: the page still reads the seed files for SSR counts.
+    pub = ROOT / "apps" / "site" / "public" / "data"
+    pub.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(OUT, pub / OUT.name)
+    shutil.copyfile(ADVICE_OUT, pub / ADVICE_OUT.name)
     return payload["count"]
 
 

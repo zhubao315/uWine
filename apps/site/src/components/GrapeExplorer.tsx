@@ -143,7 +143,7 @@ export default function GrapeExplorer({
           return (
             <article key={g.id} className="overflow-hidden rounded-lg border border-sun bg-white/70">
               {img && (
-                <img src={img.thumb_url} alt={`${g.zh}葡萄`} loading="lazy" className="h-36 w-full object-cover" />
+                <img src={img.local_url ? `${base}${img.local_url.replace(/^\//, '')}` : img.thumb_url} alt={`${g.zh}葡萄`} loading="lazy" className="h-36 w-full object-cover" />
               )}
               <div className="p-4">
                 <div className="flex items-center justify-between gap-2">

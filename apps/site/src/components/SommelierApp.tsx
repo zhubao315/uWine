@@ -22,10 +22,14 @@ import type {
  */
 
 interface Props {
-  candidates: SommelierCandidate[];
-  advice: SommelierAdvice;
   /** Astro BASE_URL, always ending in "/". */
   base: string;
+}
+
+/** Runtime payload shape served from /data/*.json (public/). */
+interface SommelierPayload {
+  candidates: SommelierCandidate[];
+  advice: SommelierAdvice;
 }
 
 type Mode =
@@ -585,7 +589,7 @@ const inputCls =
 
 const cardCls = 'rounded-lg border border-sun/70 bg-white/70 p-5';
 
-export default function SommelierApp({ candidates, advice, base }: Props) {
+export default function SommelierApp({ base }: Props) {
   const href = (p: string) => `${base}${p}`;
   const [mode, setMode] = useState<Mode>('recommend');
 
@@ -599,8 +603,36 @@ export default function SommelierApp({ candidates, advice, base }: Props) {
   const [submitted, setSubmitted] = useState(false);
   const [recNotice, setRecNotice] = useState('');
 
+  // Data is fetched at runtime from /data/*.json instead of being embedded as
+  // island props (was 217 KB of HTML-escaped JSON in the page — the single
+  // biggest byte sink on this route). The fetch is same-origin, cacheable and
+  // gzips to ~35 KB; until it lands we render an honest loading state.
+  const [payload, setPayload] = useState<SommelierPayload | null>(null);
+  const [payloadError, setPayloadError] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      try {
+        const [cRes, aRes] = await Promise.all([
+          fetch(`${base}data/sommelier-candidates.json`),
+          fetch(`${base}data/sommelier-advice.json`),
+        ]);
+        if (!cRes.ok || !aRes.ok) throw new Error(`HTTP ${cRes.status}/${aRes.status}`);
+        const cRaw = (await cRes.json()) as { grapes: SommelierCandidate[]; appellations: SommelierCandidate[] };
+        const advice = (await aRes.json()) as SommelierAdvice;
+        if (!cancelled) setPayload({ candidates: [...cRaw.grapes, ...cRaw.appellations], advice });
+      } catch {
+        if (!cancelled) setPayloadError(true);
+      }
+    })();
+    return () => { cancelled = true; };
+  }, [base]);
+
+  const candidates = payload?.candidates ?? [];
+  const advice = payload?.advice;
+
   // ---- Pairing lab -------------------------------------------------------
-  const foodKeys = useMemo(() => Object.keys(advice.pairing_principles), [advice]);
+  const foodKeys = useMemo(() => Object.keys(advice?.pairing_principles ?? {}), [advice]);
   const [foodKey, setFoodKey] = useState('red_meat');
 
   // ---- Service -----------------------------------------------------------
@@ -648,7 +680,7 @@ export default function SommelierApp({ candidates, advice, base }: Props) {
 
   const labelMap = useMemo(() => {
     const out: Record<string, string> = {};
-    for (const [key, p] of Object.entries(advice.pairing_principles)) out[key] = p.label;
+    for (const [key, p] of Object.entries(advice?.pairing_principles ?? {})) out[key] = p.label;
     return out;
   }, [advice]);
 
@@ -658,6 +690,7 @@ export default function SommelierApp({ candidates, advice, base }: Props) {
   );
 
   const tastingSections = useMemo(() => {
+    if (!advice) return [];
     const sections = TASTING_ORDER.flatMap((key) => {
       const s = advice.tasting_framework[key];
       return s ? [{ key, ...s }] : [];
@@ -695,7 +728,7 @@ export default function SommelierApp({ candidates, advice, base }: Props) {
   }, [candidates, prefs, submitted]);
 
   // ---- Pairing computation ---------------------------------------------
-  const activePrinciple = advice.pairing_principles[foodKey];
+  const activePrinciple = advice?.pairing_principles[foodKey];
   const paired = useMemo(() => {
     if (!activePrinciple) return [];
     const fitRank: Record<Fit, number> = { best: 3, good: 2, unknown: 1, avoid: 0 };
@@ -726,11 +759,11 @@ export default function SommelierApp({ candidates, advice, base }: Props) {
     );
   }, [candidates, serviceFilter]);
   const serviceCandidate = candidateMap.get(serviceId) ?? null;
-  const service = serviceCandidate ? servingView(advice, serviceCandidate.id) : null;
+  const service = serviceCandidate && advice ? servingView(advice, serviceCandidate.id) : null;
 
   // ---- Poetry computation ----------------------------------------------
   const poetryCandidate = candidateMap.get(poetryId) ?? null;
-  const poem = poetryCandidate ? advice.poetry[poetryCandidate.id] ?? null : null;
+  const poem = poetryCandidate && advice ? advice.poetry[poetryCandidate.id] ?? null : null;
 
   // ---- Ask handling ------------------------------------------------------
   function findCandidateInText(text: string): SommelierCandidate | null {
@@ -765,7 +798,7 @@ export default function SommelierApp({ candidates, advice, base }: Props) {
       setSubmitted(true);
       setRecNotice('');
     } else if (res.mode === 'pairing') {
-      if (res.prefs.food && advice.pairing_principles[res.prefs.food]) {
+      if (res.prefs.food && advice?.pairing_principles[res.prefs.food]) {
         setFoodKey(res.prefs.food);
       }
     } else if (res.mode === 'service') {
@@ -910,6 +943,24 @@ export default function SommelierApp({ candidates, advice, base }: Props) {
   // -----------------------------------------------------------------------
 
   const activeMode = MODES.find((m) => m.id === mode) ?? MODES[0];
+
+  if (payloadError) {
+    return (
+      <div className="rounded-lg border border-danger/40 bg-danger/5 p-5 text-sm text-ink" role="alert">
+        <p className="font-semibold">候选库加载失败</p>
+        <p className="mt-1 text-ink/80">
+          数据文件无法访问（{base}data/sommelier-*.json）。请刷新重试；若持续失败，说明部署产物缺少数据文件。
+        </p>
+      </div>
+    );
+  }
+  if (!payload || !advice) {
+    return (
+      <div className="rounded-lg border border-sun/70 bg-white/70 p-5 text-sm text-ink/80" role="status" aria-live="polite">
+        正在加载候选库与建议数据…
+      </div>
+    );
+  }
 
   return (
     <div>
@@ -1144,8 +1195,8 @@ export default function SommelierApp({ candidates, advice, base }: Props) {
                   <ul className="grid gap-3">
                     {recommendations.map((rec, i) => {
                       const w = rec.wine;
-                      const sv = servingView(advice, w.id);
-                      const poemForWine = advice.poetry[w.id];
+                      const sv = advice ? servingView(advice, w.id) : null;
+                      const poemForWine = advice?.poetry[w.id];
                       return (
                         <li key={w.id} className="rounded-lg border border-sun/70 bg-white/85 p-4">
                           <div className="flex items-baseline justify-between gap-2">

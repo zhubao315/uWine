@@ -434,6 +434,10 @@ export interface GrapeVariety {
 
 export interface GrapeImageEntry {
   thumb_url: string;
+  /** Self-hosted optimized copy (site-relative, resolved with BASE_URL).
+   * Preferred over thumb_url for rendering; thumb_url stays as the source
+   * of record for license/credit attribution. */
+  local_url?: string;
   page_url?: string;
   license: string;
   credit: string;
