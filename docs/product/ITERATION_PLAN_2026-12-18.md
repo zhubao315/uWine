@@ -1,0 +1,34 @@
+# uWine 20 轮内容与用户体验迭代计划（2026-12-18 启动）
+
+> 契约继承：每轮 = 实现 + 测试 + 构建 + 链接检查 + 文档 + 验收报告 + 提交/推送/部署 + 真实验证。
+> 纪律不变：不虚构事实；证据分级；性能结论须真实浏览器实测；公开内容仅公共知识。
+> 进度以本文档「进度日志」为准——跨会话续作时从第一个未勾选项继续。
+
+## 轮次计划（C=内容 U=体验）
+
+| # | 类型 | 范围 | 验收标准 | 状态 |
+|---|------|------|----------|------|
+| R1 | U·修复 | Radar 两个 broken 项核实与修复（news-archive-page / pages-deployment-trigger），feature-status.yaml 与现实对齐 | 无未解释的 broken；yaml 更新；线上抽查通过 | ☐ |
+| R2 | C | 葡萄批次 3：旧世界单点品种（aglianico、dolcetto、primitivo、negroamaro、vermentino、monastrell、silvaner、savagnin、poulsard 等） | Wikipedia 锚点 + VIVC 交叉；未解析数下降；测试通过 | ☐ |
+| R3 | C | 葡萄批次 4：新世界/其他（zinfandel、pinotage、tannat、bonarda、vidiano、furmint、hárslevelű、rkatsiteli、saperavi、airén、alfrocheiro、castelão、baga、maria gomes、muscat ottonel） | 同 R2；歧义名（裸 trebbiano/malmsey）跳过并披露 | ☐ |
+| R4 | U | GrapeExplorer 能力审计 + 增强（颜色/产区筛选或搜索，视现状定） | 交互可用；测试；线上验证 | ☐ |
+| R5 | U | 站内搜索覆盖审计 + 改进（品种/产区/法定产区/文库/雷达是否全索引） | 覆盖率实测报告；缺口修复 | ☐ |
+| R6 | C | 食物配餐深度：引擎化学配对已存在——审计种子配对数据覆盖，仅在来源支持处扩展 | 配对数据有出处；导出一致；测试 | ☐ |
+| R7 | U | 品种页交叉链接质量：同族/同色相关品种、typical_regions 渲染、产区页→品种回链 | 渲染抽查；缺口修复 | ☐ |
+| R8 | C | 产区/法定产区深度字段：「待核」土壤/气候在 Wikipedia 锚点处回填（限被引用最多的头部产区） | 每字段有出处；测试 | ☐ |
+| R9 | U | 无障碍专项：对比度（WCAG AA）、键盘导航、交互组件 aria（GrapeExplorer/SommelierApp/AtlasMap） | 审计清单 + 修复；复测 | ☐ |
+| R10 | U·性能 | 真实浏览器 CDP 实测关键页（首页/品种索引/Atlas/侍酒师），PERFORMANCE_REPORT.md 更新 | 实测数据入档；回归则优化 | ☐ |
+| R11 | C | 侍酒/储存指引：仅收录已核验文本中的侍酒陈述（如 Terrano 15–16°C），系统化提取 | 无虚构；每条有出处 | ☐ |
+| R12 | U | 侍酒师推荐可解释性 UX（推荐理由展示、偏好编辑流、空状态） | 流程实测；测试 | ☐ |
+| R13 | C | 知识文章深度审计：history/viticulture/winemaking 页现状 + 授权素材扩充 | 内容盘点入档；扩充有出处 | ☐ |
+| R14 | U | 移动端体验收尾（mobile-experience in-progress → completed 或如实降级） | 视口模拟实测；导航/地图可用 | ☐ |
+| R15 | C | 文库车道扩充：源库存中剩余可发布素材（版权规则内）盘点 + 新条目 | schema 校验；权利状态明确 | ☐ |
+| R16 | U·SEO | JSON-LD（仅真实实体）、meta/OG 完善、sitemap 核查 | 结构化数据抽查；无虚构实体类型 | ☐ |
+| R17 | C | 品鉴术语表扩展（tasting-terminology 模块现状 + 有出处扩充） | 术语有出处；测试 | ☐ |
+| R18 | U | 404/空状态 + 面包屑一致性审计 | 抽查清单；修复 | ☐ |
+| R19 | C | Radar 实体链接收尾（entity-linking in-progress）：雷达条目→图谱实体的有出处链接 | 链接可解析；测试 | ☐ |
+| R20 | 终局 | 全量 QA：feature-status 成熟度更新、最终验收报告、全站冒烟 | 全链路绿；报告入档 | ☐ |
+
+## 进度日志
+
+- 2026-12-18：计划建立。前置完成：签名葡萄批次 1（`90948da`+`5d724d9`）、批次 2（`b31bcf6`）——≥2x 缺口已清零，剩余 52 个未解析名称全部为 1x 单点或歧义项。

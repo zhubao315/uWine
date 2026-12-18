@@ -82,20 +82,24 @@ class TestFeatureStatusMatrix(unittest.TestCase):
                 self.assertLessEqual(maturity, 10, f"{module_id} maturity > 10")
     
     def test_critical_features_marked_correctly(self):
-        """Verify critical P0 issues are marked as broken."""
+        """Radar P0 items resolved 2026-12-18 with step-level evidence.
+
+        Was: both pinned 'broken' while the issues were open. The fixes
+        (dead-link removal + archive at /radar/history/; explicit
+        workflow_dispatch in radar-collect.yml, commits c9db10d/aa5a26f)
+        are verified — status changes must carry a resolution_note.
+        """
         radar = self.matrix['modules']['radar']
-        
-        # Check pages-deployment-trigger is marked broken
-        deployment_feature = next((f for f in radar['features'] if f['id'] == 'pages-deployment-trigger'), None)
-        self.assertIsNotNone(deployment_feature, "Missing pages-deployment-trigger feature")
-        self.assertEqual(deployment_feature['status'], 'broken', 
-                        "pages-deployment-trigger should be marked as broken")
-        
-        # Check news-archive-page is marked broken
-        archive_feature = next((f for f in radar['features'] if f['id'] == 'news-archive-page'), None)
-        self.assertIsNotNone(archive_feature, "Missing news-archive-page feature")
-        self.assertEqual(archive_feature['status'], 'broken',
-                        "news-archive-page should be marked as broken")
+
+        for fid in ('pages-deployment-trigger', 'news-archive-page'):
+            feature = next((f for f in radar['features'] if f['id'] == fid), None)
+            self.assertIsNotNone(feature, f"Missing {fid} feature")
+            self.assertEqual(feature['status'], 'completed',
+                             f"{fid} should be completed (fixed and verified 2026-12-18)")
+            self.assertTrue(feature.get('verified'),
+                            f"{fid} should be marked verified")
+            self.assertIn('resolution_note', feature,
+                          f"{fid} status change must carry evidence (resolution_note)")
     
     def test_ai_sommelier_honest_boundaries(self):
         """AI Sommelier features should clearly indicate local-rules-only status."""

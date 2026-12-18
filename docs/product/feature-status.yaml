@@ -1,5 +1,5 @@
 version: '1.0'
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 modules:
   knowledge:
     name: 知识体系
@@ -194,27 +194,30 @@ modules:
       - 允许用户自定义时间窗口
     - id: news-archive-page
       name: 资讯归档页
-      status: broken
-      verified: false
+      status: completed
+      verified: true
       limitations:
-      - /radar/news/ 路由不存在
-      - 导航菜单指向死链，影响用户体验和 SEO
+      - 归档以日期为轴（/radar/history/），非按类别/来源筛选；分页与搜索暂缺
       next_steps:
-      - '**P0 FIX**: 构建真正的归档页面或移除菜单项'
-      - 实现按日期/类别/来源筛选功能
-      - 添加分页和搜索支持
+      - 如条目量增长，考虑按来源/主题聚合视图
+      resolution_note: >-
+        2026-12-18 核实关账：死链菜单项已从 BaseLayout 移除（代码注释在案）；
+        归档页 /radar/history/ 真实存在且可用（构建产物 84 个日期页）；
+        dist 全量 grep 确认无裸 /radar/news/ 链接残留。
+        原「broken」状态为陈旧记录——修复先于本次核实完成。
     - id: pages-deployment-trigger
       name: Pages 自动部署触发
-      status: broken
-      verified: false
+      status: completed
+      verified: true
       limitations:
-      - GITHUB_TOKEN push 不会触发普通 push workflow
-      - 用户看到过期内容 despite daily collection
-      - 长期积累导致'仓库有数据 ≠ 网站有数据'认知偏差
+      - dispatch 使用 GITHUB_TOKEN，受仓库策略约束（当前实测可用）
       next_steps:
-      - '**P0 FIX**: 在 radar-collect.yml 后显式调用 pages.yml 的 workflow_dispatch'
-      - 等待构建完成并报告失败原因
-      - 更新工作流注释避免文档声称走 PR 而实际直接推送 main
+      - 若 GitHub token 策略变化，迁移到 PAT 或 GitHub App
+      resolution_note: >-
+        2026-12-18 核实关账：P0 修复已合入（c9db10d 触发 + aa5a26f 等待逻辑加固）；
+        radar-collect.yml 含显式 workflow_dispatch pages.yml 步骤与完成等待；
+        2026-12-18 实际运行（fc3e818）步骤级证据：Trigger Pages deployment -> success、
+        Wait for Pages build completion -> success。原「broken」状态为陈旧记录。
   twelve_variables:
     name: 12 变量框架
     name_en: 12 Variables Framework

@@ -61,8 +61,8 @@ const nav = [
   { label: '情报', path: 'radar/', children: [
     { label: '今日动态', path: 'radar/' },
     { label: '历史归档', path: 'radar/history/' },
-    // ❌ REMOVED: { label: '资讯详情', path: 'radar/news/' } — Dead link, route doesn't exist
-    // TODO: Build proper archive page at /radar/news/index.astro in Phase 1 Task 1.2
+    // 2026-12-18: dead link removed — archive lives at /radar/history/ (date-axis);
+    // no bare /radar/news/ route exists by design (detail pages are /radar/news/<id>/).
   ]},
   { label: '12 变量', path: 'framework/' },
   { label: '品鉴', path: 'discovery/', children: [
