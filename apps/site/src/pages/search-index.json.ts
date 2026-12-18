@@ -15,12 +15,24 @@ export const GET: APIRoute = () => {
       e.entity_type === 'country' ? '国家' : e.entity_type === 'appellation' ? '法定产区' : '产区';
     const url =
       e.entity_type === 'country' ? `${base}atlas/#country-${e.id}` : `${base}atlas/${e.id}/`;
+    // Hay includes styles + terroir keywords so style/soil queries (e.g. 石灰岩, 氧化)
+    // surface the region — all from existing curated seed data, nothing synthesized.
+    const attrs = e.attributes ?? {};
+    const terroir = attrs.terroir ?? {};
     entries.push({
       title: e.name.zh,
       sub: e.name.en ?? e.id,
       type,
       url,
-      hay: [e.name.zh, e.name.en ?? '', ...(e.name.aliases ?? []), e.id].join(' ').toLowerCase(),
+      hay: [
+        e.name.zh,
+        e.name.en ?? '',
+        ...(e.name.aliases ?? []),
+        ...(attrs.styles ?? []),
+        terroir.climate ?? '',
+        terroir.soil ?? '',
+        e.id,
+      ].join(' ').toLowerCase(),
     });
   }
   for (const w of getWineries()) {
@@ -51,12 +63,25 @@ export const GET: APIRoute = () => {
     });
   }
   for (const g of getGrapes()) {
+    // Hay includes origin + aroma + region names so style/origin queries (e.g. 乌拉圭,
+    // 黑醋栗, 汝拉) surface the variety — all from existing curated seed data.
+    const regionNames = (g.typical_regions ?? [])
+      .map((rid) => getRegions().find((r) => r.id === rid)?.name?.zh ?? '')
+      .join(' ');
     entries.push({
       title: g.zh,
       sub: g.en,
       type: '葡萄品种',
       url: `${base}knowledge/grapes/${g.id}/`,
-      hay: [g.zh, g.en, ...(g.synonyms ?? []), g.id].join(' ').toLowerCase(),
+      hay: [
+        g.zh,
+        g.en,
+        ...(g.synonyms ?? []),
+        g.origin ?? '',
+        ...(g.flavor?.aroma ?? []),
+        regionNames,
+        g.id,
+      ].join(' ').toLowerCase(),
     });
   }
   // Knowledge chapters. Body text is deliberately NOT indexed — it would make
