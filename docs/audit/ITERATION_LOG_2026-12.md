@@ -302,3 +302,21 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **测试**：新增 `test_breadcrumbs.py`（7 项）——trail 起点一致性、禁英文标签、知识标签统一、组件 schema 守卫、404 检查。
 
 **验证**：404 测试 OK；31,050 链接 0 断链；构建 752 页；CI 全绿；线上实测 4 类页面面包屑 + 404 行为正确。
+
+## R19 — Radar 实体链接收尾（2026-12-18）✅ `25732f6`
+
+**现状**：雷达条目已携带实体标签（region/country/appellation），region/appellation 链接早已可用；country 实体渲染为纯文本 span（无链接），是唯一的断点。
+
+**修复**：
+- Radar 首页、新闻详情、历史归档日期页：country 实体改为链接至 `/atlas/country/<id>/`（页面已存在）。
+- 统一所有实体类型的链接样式（vine 色芯片/行内链接）。
+- 历史归档页实体名以「、」分隔的行内链接渲染。
+
+**验证**：
+- 36 个实体 ID 全部解析到种子数据（0 缺失）。
+- 线上实测：country 链接可点击并正确导航（中国/新西兰/克罗地亚）；region 链接 14 个正常；纯 span 归零。
+- CI 两次修复：① TypeScript non-null assertion；② 测试改为校验种子数据而非 dist/（CI 在构建前跑测试）。
+
+**测试**：新增 `test_radar_entities.py`（6 项）——实体 ID 种子解析、无空 ID、country 链接模式存在、无纯 span、tagger 种子来源完整性、葡萄名排除设计决策。
+
+**验证链**：410 测试 OK（无 dist 环境亦通过）；31,214 链接 0 断链；构建 752 页；CI 全绿；线上实测通过。
