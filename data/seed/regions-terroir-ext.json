@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "purpose": "R9 头部法定产区风土回填：仅收录 Wikipedia 全文有明确表述的字段",
+    "date": "2026-12-18",
+    "rule": "每字段锚定 Wikipedia 原句；来源未列明处标待核，不虚构"
+  },
+  "appellation-barolo": {
+    "terroir": {
+      "climate": "内比奥罗晚熟（10 月下旬），采收时气温持续下降——大陆性 Piedmont 口径（Wikipedia《Barolo》）",
+      "soil": "待核（Wikipedia《Barolo》条目未列明土壤地质；生产法规仅规定坡地种植）",
+      "terrain": "生产法规强制坡地：2010 年修订版明确排除谷底、潮湿平坦区、光照不足区及正北朝向（Wikipedia《Barolo》）",
+      "human": "产区涵盖 Barolo、Castiglione Falletto、Serralunga d'Alba 等 communes（Cuneo 省，Alba 西南）；1960 年代起个体酒庄开始装瓶单一园（Wikipedia《Barolo》）"
+    }
+  },
+  "appellation-chianti-classico": {
+    "terroir": {
+      "climate": "待核（Wikipedia《Chianti》条目未列明气候数据）",
+      "soil": "待核（Wikipedia《Chianti》条目未列明土壤类型）",
+      "terrain": "托斯卡纳中部；Chianti Classico 为最大子区，含原始 Chianti 腹地，黑公鸡标志仅授予该子区联盟成员（Wikipedia《Chianti》）",
+      "human": "1716 年 Cosimo III 美第奇法令划定 Castellina/Gaiole/Radda 三村边界——世界最早法定产区边界之一（Wikipedia《Chianti》）；1995 年起允许 100% 桑娇维塞（同条目）"
+    }
+  },
+  "appellation-rioja-alavesa": {
+    "terroir": {
+      "climate": "与 Rioja Alta 气候极相似，但酒体更饱满、酸度更高；Sierra de Toloño 山坡上海拔较高处气候更凉爽（Wikipedia《Rioja Alavesa》）",
+      "soil": "土壤条件相对贫瘠——葡萄藤需要更大株距以减少养分竞争（Wikipedia《Rioja Alavesa》）",
+      "terrain": "山地景观（Roman 时代即因此定居）；Sierra de Toloño 山坡葡萄园（Wikipedia《Rioja Alavesa》）",
+      "human": "罗马人因气候与山地景观在此定居；产区葡萄园面积 11,500 公顷；低株密度、大行距栽培（Wikipedia《Rioja Alavesa》）"
+    }
+  },
+  "appellation-medoc": {
+    "terroir": {
+      "climate": "紧邻大西洋——气候相对温和、降雨偏高，霉病是持续问题（Wikipedia《Médoc》Geography 节）",
+      "soil": "土壤以砾石为主：平坦地形但排水极佳，砾石蓄热促成熟并引导深根系（Wikipedia《Médoc》Geography 节）",
+      "terrain": "地形平坦；含松林与长沙滩（Wikipedia《Médoc》Geography 节）",
+      "human": "约 1,500 家酒庄；1855 分级中除 Haut-Brion（Graves）外全部红葡萄酒来自梅多克（Wikipedia《Médoc》）"
+    }
+  }
+}

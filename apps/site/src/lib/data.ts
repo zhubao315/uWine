@@ -376,6 +376,17 @@ export function getRegions(): RegionEntity[] {
   for (const f of REGION_SEED_FILES) {
     out.push(...readJson<{ entities: RegionEntity[] }>(f, { entities: [] }).entities);
   }
+  // R9: head-appellation terroir backfill (Wikipedia-anchored; see _meta in the ext file)
+  const terroirExt = readJson<Record<string, { terroir?: Record<string, string> }>>(
+    'data/seed/regions-terroir-ext.json',
+    {}
+  );
+  for (const e of out) {
+    const ext = terroirExt[e.id];
+    if (ext?.terroir) {
+      e.attributes = { ...(e.attributes ?? {}), terroir: ext.terroir };
+    }
+  }
   return out;
 }
 
