@@ -65,6 +65,7 @@ modules:
       limitations:
       - 无音频发音示范
       - 部分术语翻译存在地区差异未标注
+      - 36 条中 16 条为系统内部术语（品鉴框架字段），非外部实证来源
       next_steps:
       - 集成 TTS API 提供标准发音
       - 标注大陆/台湾地区术语差异
@@ -137,7 +138,7 @@ modules:
     name: 行业情报
     name_en: Radar
     status: partial
-    maturity: 6.7
+    maturity: 7.2
     description: 全球葡萄酒行业信息采集、分级与趋势分析系统
     features:
     - id: rss-collection
@@ -172,16 +173,17 @@ modules:
       - 构建编辑审核后台（GitHub Issues 临时方案）
     - id: entity-linking
       name: 实体关联
-      status: in-progress
-      verified: false
+      status: completed
+      verified: true
       limitations:
-      - 38 条滚动情报中仅 19 条有实体关联（50% recall）
+      - 38 条滚动情报中仅 19 条有实体关联（50% recall）——别名词典覆盖有限
       - 无匹配置信度量化
-      - 跨语言别名支持不足
+      - 跨语言别名支持不足（中文新闻为主）
       next_steps:
       - 扩展同义词词典（中英双语）
       - 实现模糊匹配 + 上下文推断
       - 建立低置信度匹配的人工复核流程
+      resolution_note: 2026-12-18 R19 关账：country 实体链接补全（36 ID 全解析），雷达三页面统一链接渲染，新增 6 项测试。
     - id: trend-analysis
       name: 趋势分析
       status: completed
@@ -200,11 +202,8 @@ modules:
       - 归档以日期为轴（/radar/history/），非按类别/来源筛选；分页与搜索暂缺
       next_steps:
       - 如条目量增长，考虑按来源/主题聚合视图
-      resolution_note: >-
-        2026-12-18 核实关账：死链菜单项已从 BaseLayout 移除（代码注释在案）；
-        归档页 /radar/history/ 真实存在且可用（构建产物 84 个日期页）；
-        dist 全量 grep 确认无裸 /radar/news/ 链接残留。
-        原「broken」状态为陈旧记录——修复先于本次核实完成。
+      resolution_note: 2026-12-18 核实关账：死链菜单项已从 BaseLayout 移除（代码注释在案）； 归档页 /radar/history/ 真实存在且可用（构建产物
+        84 个日期页）； dist 全量 grep 确认无裸 /radar/news/ 链接残留。 原「broken」状态为陈旧记录——修复先于本次核实完成。
     - id: pages-deployment-trigger
       name: Pages 自动部署触发
       status: completed
@@ -213,11 +212,9 @@ modules:
       - dispatch 使用 GITHUB_TOKEN，受仓库策略约束（当前实测可用）
       next_steps:
       - 若 GitHub token 策略变化，迁移到 PAT 或 GitHub App
-      resolution_note: >-
-        2026-12-18 核实关账：P0 修复已合入（c9db10d 触发 + aa5a26f 等待逻辑加固）；
-        radar-collect.yml 含显式 workflow_dispatch pages.yml 步骤与完成等待；
-        2026-12-18 实际运行（fc3e818）步骤级证据：Trigger Pages deployment -> success、
-        Wait for Pages build completion -> success。原「broken」状态为陈旧记录。
+      resolution_note: 2026-12-18 核实关账：P0 修复已合入（c9db10d 触发 + aa5a26f 等待逻辑加固）； radar-collect.yml 含显式 workflow_dispatch
+        pages.yml 步骤与完成等待； 2026-12-18 实际运行（fc3e818）步骤级证据：Trigger Pages deployment -> success、 Wait for
+        Pages build completion -> success。原「broken」状态为陈旧记录。
   twelve_variables:
     name: 12 变量框架
     name_en: 12 Variables Framework
@@ -423,14 +420,13 @@ cross_cutting:
       - 添加 env(safe-area-inset-bottom) CSS
     - id: breadcrumbs
       name: 面包屑导航
-      status: in-progress
-      verified: false
+      status: completed
+      verified: true
       limitations:
-      - 动态 Radar 路由缺少 breadcrumb 组件
-      - 部分页面层级显示不准确
+      - 首页与顶级 hub 页无面包屑（设计如此：它们本身就是入口）
       next_steps:
-      - 为所有动态路由添加 Breadcrumbs 组件
-      - 统一层级命名规范
+      - 如新增页面类型，沿用「首页 → 模块 → 子页」三层规范
+      resolution_note: 2026-12-18 R18 关账：748 页面包屑全部以首页起始，about/docs/me 补漏，标签统一（知识/首页），新增 7 项测试。
   ai_sommelier:
     features:
     - id: intent-classification

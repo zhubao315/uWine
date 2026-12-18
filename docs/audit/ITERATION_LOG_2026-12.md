@@ -320,3 +320,21 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **测试**：新增 `test_radar_entities.py`（6 项）——实体 ID 种子解析、无空 ID、country 链接模式存在、无纯 span、tagger 种子来源完整性、葡萄名排除设计决策。
 
 **验证链**：410 测试 OK（无 dist 环境亦通过）；31,214 链接 0 断链；构建 752 页；CI 全绿；线上实测通过。
+
+## R20 — 终局 QA（2026-12-18）✅
+
+**feature-status 更新**：
+- entity-linking：in-progress → **completed**（R19 关账，resolution_note 在案）
+- breadcrumbs：in-progress → **completed**（R18 关账，748 页一致性）
+- tasting-terminology：limitations 更新（36 条，16 条系统内部术语诚实标注）
+- radar maturity：6.7 → 7.2
+
+**全站冒烟**：18/18 页面 HTTP 200 + 内容渲染正常；移动端 375px 零溢出。
+
+**最终验收报告**：`docs/audit/FINAL_ACCEPTANCE_2026-12-18_R20.md`——交付清单、质量门禁、诚实边界、技术债务全量入档。
+
+**全链路终态**：410 测试 OK · 31,214 链接 0 断链 · 752 页构建 · 0 TypeScript 错误 · CI 全绿 · 线上冒烟通过。
+
+---
+
+## 🏁 20 轮迭代计划全部完成
