@@ -259,3 +259,20 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **文库车道**：13 → **15 项**。Schema 校验通过；两页面渲染确认（表格+来源署名）。
 
 **验证**：392 测试 OK；30,375 链接 0 断链；构建 752 页。
+
+## R16 — SEO/JSON-LD 审计（2026-12-18）✅ 无需修改
+
+**审计结果——全站 SEO 基础设施已完备**：
+
+| 检查项 | 状态 | 详情 |
+|--------|------|------|
+| JSON-LD @types | ✓ | 仅 Organization / WebSite / BreadcrumbList / DefinedTerm——**零禁止类型**（Product/Offer/Review/Event） |
+| DefinedTerm 覆盖 | ✓ | 108 个品种页全部携带，含 inDefinedTermSet 关联 |
+| BreadcrumbList | ✓ | 层级正确（Knowledge → 葡萄品种 → 品种名） |
+| WebSite SearchAction | ✓ | 含 query-input 模板 |
+| Canonical | ✓ | 100% 覆盖，线上使用真实域名 `zhubao315.github.io` |
+| Meta description | ✓ | 100% 覆盖 |
+| OG tags | ✓ | type/title/description/url/image/image:alt 完整 |
+| Sitemap | ✓ | 752 URLs，sitemap-index → sitemap-0.xml，全部使用生产域名 |
+
+**结论**：无需修改。结构化数据仅含真实实体（符合治理规则），无虚构评分/价格/活动。CI 构建时 SITE_URL 正确注入。

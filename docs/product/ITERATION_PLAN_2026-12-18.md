@@ -23,7 +23,7 @@
 | R13 | C | 知识文章深度审计：history/viticulture/winemaking 页现状 + 授权素材扩充 | 内容盘点入档；扩充有出处 | ☑ `4bb3327` |
 | R14 | U | 移动端体验收尾（mobile-experience in-progress → completed 或如实降级） | 视口模拟实测；导航/地图可用 | ☑ `9cce739` |
 | R15 | C | 文库车道扩充：源库存中剩余可发布素材（版权规则内）盘点 + 新条目 | schema 校验；权利状态明确 | ☑ `c719a11` |
-| R16 | U·SEO | JSON-LD（仅真实实体）、meta/OG 完善、sitemap 核查 | 结构化数据抽查；无虚构实体类型 | ☐ |
+| R16 | U·SEO | JSON-LD（仅真实实体）、meta/OG 完善、sitemap 核查 | 结构化数据抽查；无虚构实体类型 | ☑ 审计通过·无需修改 |
 | R17 | C | 品鉴术语表扩展（tasting-terminology 模块现状 + 有出处扩充） | 术语有出处；测试 | ☐ |
 | R18 | U | 404/空状态 + 面包屑一致性审计 | 抽查清单；修复 | ☐ |
 | R19 | C | Radar 实体链接收尾（entity-linking in-progress）：雷达条目→图谱实体的有出处链接 | 链接可解析；测试 | ☐ |
@@ -48,3 +48,4 @@
 - 2026-12-18：R13 完成（`4bb3327`）——知识深度审计（VT/WM 24 篇零薄文、历史 17 条分级事件）；文库新增里奥哈教育计划结构摘要（版权合规）；线上 5/5 验证。
 - 2026-12-18：R14 完成（`9cce739`）——移动端视口模拟实测全通过；feature-status mobile-experience → completed。
 - 2026-12-18：R15 完成（`c719a11`）——文库扩充至 15 项（卢埃达/杜埃罗河岸 + 加州 AVA 索引）；版权合规评估完成。
+- 2026-12-18：R16 完成——SEO/JSON-LD 审计全站通过（零禁止类型、100% canonical/description、752 URL sitemap）。
