@@ -213,7 +213,7 @@ const jsonLd = {
     </div>
     <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {typicalRegions.map((r) => (
-        <a href={href(`atlas/${r.id}/`)} class="rounded-lg border border-sun bg-white/70 p-4 hover:border-vine-dark">
+        <a href={href(r.entity_type === 'country' ? `atlas/country/${r.id}/` : `atlas/${r.id}/`)} class="rounded-lg border border-sun bg-white/70 p-4 hover:border-vine-dark">
           <p class="font-display font-bold text-ink">{r.name.zh} <span class="text-sm font-normal text-ink/75">{r.name.en}</span></p>
           <p class="mt-1 text-sm text-ink/75">{r.attributes?.terroir?.climate ?? r.notes ?? ''}</p>
         </a>

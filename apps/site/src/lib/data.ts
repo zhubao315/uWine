@@ -457,9 +457,10 @@ export function getGrapes(): GrapeVariety[] {
   const extra = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-new.json', { varieties: [] }).varieties ?? [];
   const sicily = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-sicily.json', { varieties: [] }).varieties ?? [];
   const bw = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-betterwine.json', { varieties: [] }).varieties ?? [];
+  const greece = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-greece.json', { varieties: [] }).varieties ?? [];
   const deep = readJson<{ deep: Record<string, Partial<GrapeVariety>> }>('data/seed/grapes-deep.json', { deep: {} }).deep ?? {};
   const merged = new Map<string, GrapeVariety>();
-  for (const g of [...base, ...extra, ...sicily, ...bw]) {
+  for (const g of [...base, ...extra, ...sicily, ...bw, ...greece]) {
     merged.set(g.id, { ...g, ...(deep[g.id] ?? {}) });
   }
   return [...merged.values()];
@@ -687,7 +688,7 @@ export interface SommelierCandidate {
   name_zh: string | null;
   name_en: string | null;
   type: 'grape' | 'appellation';
-  color: 'red' | 'white' | null;
+  color: 'red' | 'white' | 'pink' | null;
   body: 'light' | 'medium' | 'full' | null;
   tannin: 'low' | 'medium' | 'high' | null;
   acidity: 'low' | 'medium' | 'high' | null;

@@ -170,5 +170,43 @@ class TestZhuBaoDisposition(unittest.TestCase):
         self.assertGreaterEqual(by.get("excluded-price-or-pii", 0), 20)
 
 
+class TestGreekGrapes(unittest.TestCase):
+    def test_nine_greek_varieties(self):
+        grapes = json.loads((ROOT / "data" / "seed" / "grapes-greece.json").read_text(encoding="utf-8"))["varieties"]
+        ids = {g["id"] for g in grapes}
+        self.assertEqual(ids, {
+            "agiorgitiko", "xinomavro", "moschofilero", "savatiano", "vilana",
+            "roditis", "mandilaria", "mavrodaphne", "malagousia",
+        })
+        region_ids = all_entity_ids()
+        for g in grapes:
+            for field in ("zh", "en", "color", "flavor", "typical_regions", "winemaking"):
+                self.assertTrue(g.get(field), f"{g['id']} missing {field}")
+            for rid in g["typical_regions"]:
+                self.assertIn(rid, region_ids, f"{g['id']} -> {rid}")
+
+    def test_vivc_cross_check_where_available(self):
+        grapes = json.loads((ROOT / "data" / "seed" / "grapes-greece.json").read_text(encoding="utf-8"))["varieties"]
+        with_vivc = [g for g in grapes if g.get("vivc")]
+        self.assertGreaterEqual(len(with_vivc), 6)
+        for g in with_vivc:
+            v = g["vivc"]
+            self.assertEqual(v["origin_country"], "GREECE", g["id"])
+            self.assertTrue(v["url"].startswith("https://www.vivc.de/"), g["id"])
+            self.assertIn("VIVC", g.get("verification_evidence", ""), g["id"])
+
+    def test_all_verified_with_disclosure(self):
+        grapes = json.loads((ROOT / "data" / "seed" / "grapes-greece.json").read_text(encoding="utf-8"))["varieties"]
+        for g in grapes:
+            self.assertEqual(g["verification_status"], "verified", g["id"])
+            # VIVC-miss varieties must disclose the single-source limitation.
+            if not g.get("vivc"):
+                self.assertIn("VIVC 搜索未命中", g.get("verification_evidence", ""), g["id"])
+
+    def test_loader_includes_greece_file(self):
+        src = (ROOT / "apps" / "site" / "src" / "lib" / "data.ts").read_text(encoding="utf-8")
+        self.assertIn("grapes-greece.json", src)
+
+
 if __name__ == "__main__":
     unittest.main()

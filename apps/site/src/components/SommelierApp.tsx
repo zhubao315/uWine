@@ -46,7 +46,7 @@ type Level = 'light' | 'medium' | 'full';
 type Scale = 'low' | 'medium' | 'high';
 
 interface Prefs {
-  color: '' | 'red' | 'white';
+  color: '' | 'red' | 'white' | 'pink';
   body: '' | Level;
   tannin: '' | Scale;
   acidity: '' | Scale;
@@ -70,7 +70,7 @@ const MODES: { id: Mode; label: string; hint: string }[] = [
 
 const BODY_ZH: Record<string, string> = { light: '轻盈', medium: '中等', full: '饱满' };
 const SCALE_ZH: Record<string, string> = { low: '低', medium: '中', high: '高' };
-const COLOR_ZH: Record<string, string> = { red: '红葡萄酒', white: '白葡萄酒' };
+const COLOR_ZH: Record<string, string> = { red: '红葡萄酒', white: '白葡萄酒', pink: '桃红葡萄酒' };
 
 // ---------------------------------------------------------------------------
 // Recommendation engine (port of pipelines/sommelier/recommendation.py — the
@@ -540,7 +540,7 @@ function StructureChips({ c }: { c: SommelierCandidate }) {
   return (
     <div className="flex flex-wrap gap-2 text-xs text-ink/80">
       {c.color && (
-        <span className="rounded bg-white px-2 py-0.5">{c.color === 'red' ? '红' : '白'}</span>
+        <span className="rounded bg-white px-2 py-0.5">{c.color === 'red' ? '红' : c.color === 'pink' ? '桃红' : '白'}</span>
       )}
       {c.body && <span className="rounded bg-white px-2 py-0.5">酒体·{BODY_ZH[c.body] ?? c.body}</span>}
       {c.tannin && <span className="rounded bg-white px-2 py-0.5">单宁·{SCALE_ZH[c.tannin] ?? c.tannin}</span>}

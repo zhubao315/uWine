@@ -1,0 +1,60 @@
+{
+  "generated": "2026-12-18",
+  "scope": "grapes-greece.json",
+  "report": [
+    {
+      "id": "agiorgitiko",
+      "title_used": "Agiorgitiko",
+      "article_title": "Agiorgitiko",
+      "result": "verified"
+    },
+    {
+      "id": "xinomavro",
+      "title_used": "Xinomavro",
+      "article_title": "Xinomavro",
+      "result": "verified"
+    },
+    {
+      "id": "moschofilero",
+      "title_used": "Moschofilero",
+      "article_title": "Moschofilero",
+      "result": "verified"
+    },
+    {
+      "id": "savatiano",
+      "title_used": "Savatiano",
+      "article_title": "Savatiano",
+      "result": "verified"
+    },
+    {
+      "id": "vilana",
+      "title_used": "Vilana",
+      "article_title": "Vilana",
+      "result": "verified"
+    },
+    {
+      "id": "roditis",
+      "title_used": "Roditis",
+      "article_title": "Rhoditis",
+      "result": "verified"
+    },
+    {
+      "id": "mandilaria",
+      "title_used": "Mandilaria",
+      "article_title": "Mandilaria",
+      "result": "verified"
+    },
+    {
+      "id": "mavrodaphne",
+      "title_used": "Mavrodaphne",
+      "article_title": "Mavrodafni",
+      "result": "verified"
+    },
+    {
+      "id": "malagousia",
+      "title_used": "Malagousia",
+      "article_title": "Malagousia",
+      "result": "verified"
+    }
+  ]
+}

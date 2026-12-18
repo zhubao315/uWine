@@ -48,7 +48,7 @@ class TestExportContract(unittest.TestCase):
     def test_levels_are_valid_enums(self):
         bodies = {"light", "medium", "full", None}
         levels = {"low", "medium", "high", None}
-        colors = {"red", "white", None}
+        colors = {"red", "white", "pink", None}
         for c in self.data["grapes"] + self.data["appellations"]:
             self.assertIn(c["body"], bodies, f"{c['id']} bad body {c['body']}")
             self.assertIn(c["tannin"], levels, f"{c['id']} bad tannin {c['tannin']}")

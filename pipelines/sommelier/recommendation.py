@@ -312,7 +312,8 @@ def _derive_pairings(tannin: str | None, acidity: str | None, color: str) -> lis
     if acidity == "high":
         pairings.update({"shellfish", "fried_food", "creamy_sauce"})
 
-    if color == "white" or (not color and acidity == "high"):
+    if color in ("white", "pink") or (not color and acidity == "high"):
+        # Rosé shares white-wine pairing territory (light proteins, spicy food).
         pairings.add("white_fish")
 
     return sorted(pairings)

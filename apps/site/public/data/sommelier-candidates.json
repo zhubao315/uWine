@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_from": "pipelines/sommelier/recommendation.py",
-  "count": 172,
+  "count": 181,
   "grapes": [
     {
       "id": "cabernet-sauvignon",
@@ -654,6 +654,238 @@
         "白花",
         "麝香葡萄",
         "桃杏"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "agiorgitiko",
+      "name_zh": "阿吉吉提科",
+      "name_en": "Agiorgitiko",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "红水果",
+        "樱桃",
+        "覆盆子",
+        "甜香料"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "xinomavro",
+      "name_zh": "希诺玛罗",
+      "name_en": "Xinomavro",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "creamy_sauce",
+        "fried_food",
+        "game",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "草莓",
+        "李子",
+        "醋栗",
+        "黑橄榄"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "moschofilero",
+      "name_zh": "莫斯霍菲莱罗",
+      "name_en": "Moschofilero",
+      "type": "grape",
+      "color": "pink",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "玫瑰花瓣",
+        "柑橘",
+        "桃子",
+        "香料"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "savatiano",
+      "name_zh": "萨瓦蒂亚诺",
+      "name_en": "Savatiano",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "青苹果",
+        "柑橘",
+        "草本",
+        "杏仁"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "vilana",
+      "name_zh": "维拉纳",
+      "name_en": "Vilana",
+      "type": "grape",
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "柑橘",
+        "白花",
+        "矿物"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "roditis",
+      "name_zh": "罗提提斯",
+      "name_en": "Roditis",
+      "type": "grape",
+      "color": "pink",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [
+        "红水果",
+        "柑橘",
+        "白花"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "mandilaria",
+      "name_zh": "曼迪拉利亚",
+      "name_en": "Mandilaria",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "黑水果",
+        "李子",
+        "香料",
+        "紫罗兰"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "mavrodaphne",
+      "name_zh": "马夫罗达芙妮",
+      "name_en": "Mavrodaphne",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "葡萄干",
+        "无花果",
+        "香料",
+        "巧克力"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "malagousia",
+      "name_zh": "马拉古西亚",
+      "name_en": "Malagousia",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "柑橘",
+        "桃子",
+        "蜂蜜",
+        "草药"
       ],
       "signature_grapes": [],
       "styles": []
@@ -3470,12 +3702,19 @@
       "name_zh": "尼米亚（Nemea）",
       "name_en": "Nemea",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "阿吉奥吉提科"
@@ -3489,12 +3728,16 @@
       "name_zh": "克里特（伊拉克利翁）",
       "name_en": "Crete (Heraklion)",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
       "aroma": [],
       "signature_grapes": [
         "威迪里亚诺",

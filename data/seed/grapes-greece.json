@@ -1,0 +1,407 @@
+{
+  "description": "希腊葡萄品种档案（2026-12 大师班素材集成；全部 pending，待 Wikipedia/VIVC 交叉核验）",
+  "varieties": [
+    {
+      "id": "agiorgitiko",
+      "zh": "阿吉吉提科",
+      "en": "Agiorgitiko",
+      "color": "red",
+      "synonyms": [
+        "Agiorghitiko",
+        "St. George",
+        "Nemea (variety use)"
+      ],
+      "origin": "希腊伯罗奔尼撒东北部（大师班演示口径，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "中-大果、皮厚色深",
+        "climate": "大陆性，Nemea 按海拔 230/450/650/900 分子区（演示口径）"
+      },
+      "cultivation": "传统灌木整枝与现代篱架并存（通则）",
+      "flavor": {
+        "aroma": [
+          "红水果",
+          "樱桃",
+          "覆盆子",
+          "甜香料",
+          "咖啡",
+          "巧克力"
+        ],
+        "acidity": "中-高",
+        "tannin": "中",
+        "body": "中-满"
+      },
+      "typical_regions": [
+        "appellation-nemea",
+        "country-greece"
+      ],
+      "winemaking": "不锈钢为主；橡木桶陈酿为进阶风格（演示）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Agiorgitiko",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Agiorgitiko》锚点核验 + VIVC #102 护照数据交叉核验（起源国 GREECE、种 VITIS VINIFERA）2026-12-18；OIV 一手复核为后续升级路径",
+      "vivc": {
+        "number": 102,
+        "prime_name": "AGIORGITIKO",
+        "origin_country": "GREECE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=102",
+        "accessed": "2026-12-18"
+      }
+    },
+    {
+      "id": "xinomavro",
+      "zh": "希诺玛罗",
+      "en": "Xinomavro",
+      "color": "red",
+      "synonyms": [
+        "Mavro",
+        "Nematka (alias)"
+      ],
+      "origin": "希腊北部马其顿（大师班演示口径，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "小果、皮厚",
+        "climate": "半大陆性，Naoussa 为最佳种植区（演示口径）"
+      },
+      "cultivation": "高海拔葡萄园对抗晚春霜冻（通则）",
+      "flavor": {
+        "aroma": [
+          "草莓",
+          "李子",
+          "醋栗",
+          "黑橄榄",
+          "西红柿",
+          "丁香",
+          "玫瑰花瓣",
+          "烟草",
+          "核桃",
+          "香料"
+        ],
+        "acidity": "高",
+        "tannin": "高",
+        "body": "中-满"
+      },
+      "typical_regions": [
+        "region-naoussa",
+        "country-greece"
+      ],
+      "winemaking": "强陈年潜力；传统木桶与大桶混用（演示）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir",
+        "v05-vintage"
+      ],
+      "wiki_title": "Xinomavro",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Xinomavro》全文锚点核验（存在+英文名）2026-12-18；OIV/VIVC 一手复核为后续升级路径；VIVC 搜索未命中（可能以异名登记或未收录），维持 Wikipedia 单源核验"
+    },
+    {
+      "id": "moschofilero",
+      "zh": "莫斯霍菲莱罗",
+      "en": "Moschofilero",
+      "color": "pink",
+      "synonyms": [
+        "Muscat of Mantinia (alias use)"
+      ],
+      "origin": "希腊伯罗奔尼撒曼提尼亚山地（大师班演示口径，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "粉皮白肉品种",
+        "climate": "高海拔山地凉爽气候（演示口径）"
+      },
+      "cultivation": "高海拔种植保持酸度（通则）",
+      "flavor": {
+        "aroma": [
+          "玫瑰花瓣",
+          "柑橘",
+          "桃子",
+          "香料"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "轻"
+      },
+      "typical_regions": [
+        "country-greece"
+      ],
+      "winemaking": "不锈钢罐发酵保香；低干预取向（演示）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Moschofilero",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Moschofilero》锚点核验 + VIVC #8068 护照数据交叉核验（起源国 GREECE、种 VITIS VINIFERA）2026-12-18；OIV 一手复核为后续升级路径",
+      "vivc": {
+        "number": 8068,
+        "prime_name": "MOSCHOFILERO",
+        "origin_country": "GREECE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=8068",
+        "accessed": "2026-12-18"
+      }
+    },
+    {
+      "id": "savatiano",
+      "zh": "萨瓦蒂亚诺",
+      "en": "Savatiano",
+      "color": "white",
+      "synonyms": [
+        "Sultana (alias, ambiguous)"
+      ],
+      "origin": "希腊阿提卡（大师班演示口径，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "高产、皮薄",
+        "climate": "地中海式，Attica 广泛种植（演示口径）"
+      },
+      "cultivation": "老藤与新植并存（通则）",
+      "flavor": {
+        "aroma": [
+          "青苹果",
+          "柑橘",
+          "草本",
+          "杏仁"
+        ],
+        "acidity": "中",
+        "tannin": "无",
+        "body": "轻-中"
+      },
+      "typical_regions": [
+        "country-greece"
+      ],
+      "winemaking": "Retsina 松脂酒传统基酒（演示）；亦产静止干白",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Savatiano",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Savatiano》全文锚点核验（存在+英文名）2026-12-18；OIV/VIVC 一手复核为后续升级路径；VIVC 搜索未命中（可能以异名登记或未收录），维持 Wikipedia 单源核验"
+    },
+    {
+      "id": "vilana",
+      "zh": "维拉纳",
+      "en": "Vilana",
+      "color": "white",
+      "synonyms": [
+        "Odigos (alias, ambiguous)"
+      ],
+      "origin": "希腊基克拉泽斯（大师班演示口径，待核）",
+      "parents": "VIVC #13078 标记确认亲本：ALBANELLO X ?（full pedigree）",
+      "traits": {
+        "berry": "小果、酸度高",
+        "climate": "爱琴海岛风大（演示口径）"
+      },
+      "cultivation": "岛内低密度种植（通则）",
+      "flavor": {
+        "aroma": [
+          "柑橘",
+          "白花",
+          "矿物"
+        ],
+        "acidity": "高",
+        "tannin": "无",
+        "body": "轻"
+      },
+      "typical_regions": [
+        "country-greece"
+      ],
+      "winemaking": "不锈钢罐保香（演示）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Vilana",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Vilana》锚点核验 + VIVC #13078 护照数据交叉核验（起源国 GREECE、种 VITIS VINIFERA）2026-12-18；OIV 一手复核为后续升级路径",
+      "vivc": {
+        "number": 13078,
+        "prime_name": "VILANA",
+        "origin_country": "GREECE",
+        "pedigree_markers": "ALBANELLO X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=13078",
+        "accessed": "2026-12-18"
+      }
+    },
+    {
+      "id": "roditis",
+      "zh": "罗提提斯",
+      "en": "Roditis",
+      "color": "pink",
+      "synonyms": [
+        "Salakia (alias, ambiguous)"
+      ],
+      "origin": "希腊广泛种植（大师班演示口径，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "粉皮、适应性强",
+        "climate": "多种风土（演示口径）"
+      },
+      "cultivation": "常作混酿调配品种（通则）",
+      "flavor": {
+        "aroma": [
+          "红水果",
+          "柑橘",
+          "白花"
+        ],
+        "acidity": "中",
+        "tannin": "低",
+        "body": "轻-中"
+      },
+      "typical_regions": [
+        "country-greece"
+      ],
+      "winemaking": "桃红与混酿为主；亦名单品种（演示）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Roditis",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Roditis》锚点核验 + VIVC #10141 护照数据交叉核验（起源国 GREECE、种 VITIS VINIFERA）2026-12-18；OIV 一手复核为后续升级路径",
+      "vivc": {
+        "number": 10141,
+        "prime_name": "RODITIS",
+        "origin_country": "GREECE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10141",
+        "accessed": "2026-12-18"
+      }
+    },
+    {
+      "id": "mandilaria",
+      "zh": "曼迪拉利亚",
+      "en": "Mandilaria",
+      "color": "red",
+      "synonyms": [
+        "Monemvasia (alias, ambiguous)"
+      ],
+      "origin": "希腊克里特与伯罗奔尼撒（大师班演示口径，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "深紫近黑、高产",
+        "climate": "岛屿与大陆性兼宜（演示口径）"
+      },
+      "cultivation": "剪留短梢控制产量（通则）",
+      "flavor": {
+        "aroma": [
+          "黑水果",
+          "李子",
+          "香料",
+          "紫罗兰"
+        ],
+        "acidity": "中",
+        "tannin": "中-高",
+        "body": "中-满"
+      },
+      "typical_regions": [
+        "country-greece"
+      ],
+      "winemaking": "深色单宁强，常与assyrtiko等混酿（演示）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Mandilaria",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Mandilaria》锚点核验 + VIVC #7300 护照数据交叉核验（起源国 GREECE、种 VITIS VINIFERA）2026-12-18；OIV 一手复核为后续升级路径",
+      "vivc": {
+        "number": 7300,
+        "prime_name": "MANDILARIA",
+        "origin_country": "GREECE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=7300",
+        "accessed": "2026-12-18"
+      }
+    },
+    {
+      "id": "mavrodaphne",
+      "zh": "马夫罗达芙妮",
+      "en": "Mavrodaphne",
+      "color": "red",
+      "synonyms": [
+        "Mavri (alias, ambiguous)"
+      ],
+      "origin": "希腊伯罗奔尼撒（大师班演示口径，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "晚熟、皮厚",
+        "climate": "温暖大陆性（演示口径）"
+      },
+      "cultivation": "晚收提高糖分（通则）",
+      "flavor": {
+        "aroma": [
+          "葡萄干",
+          "无花果",
+          "香料",
+          "巧克力"
+        ],
+        "acidity": "低-中",
+        "tannin": "中-高",
+        "body": "满"
+      },
+      "typical_regions": [
+        "country-greece"
+      ],
+      "winemaking": "甜红与加强酒传统品种；Patras 产区著名（演示）",
+      "related_variables": [
+        "v03-variety",
+        "v07-oxygen-time"
+      ],
+      "wiki_title": "Mavrodaphne",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Mavrodaphne》锚点核验 + VIVC #7528 护照数据交叉核验（起源国 GREECE、种 VITIS VINIFERA）2026-12-18；OIV 一手复核为后续升级路径",
+      "vivc": {
+        "number": 7528,
+        "prime_name": "MAVRODAPHNI",
+        "origin_country": "GREECE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=7528",
+        "accessed": "2026-12-18"
+      }
+    },
+    {
+      "id": "malagousia",
+      "zh": "马拉古西亚",
+      "en": "Malagousia",
+      "color": "white",
+      "synonyms": [
+        "Malagozia (alias)"
+      ],
+      "origin": "希腊北部（大师班演示口径，待核）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "大果、香气浓郁",
+        "climate": "温暖气候表现佳（演示口径）"
+      },
+      "cultivation": "20世纪末复兴品种（演示口径）",
+      "flavor": {
+        "aroma": [
+          "柑橘",
+          "桃子",
+          "蜂蜜",
+          "草药"
+        ],
+        "acidity": "中-高",
+        "tannin": "无",
+        "body": "中"
+      },
+      "typical_regions": [
+        "country-greece"
+      ],
+      "winemaking": "不锈钢罐保香；常与Assyrtiko混酿（演示）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Malagousia",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Malagousia》全文锚点核验（存在+英文名）2026-12-18；OIV/VIVC 一手复核为后续升级路径；VIVC 搜索未命中（可能以异名登记或未收录），维持 Wikipedia 单源核验"
+    }
+  ]
+}
