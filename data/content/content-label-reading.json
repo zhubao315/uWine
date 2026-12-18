@@ -1,0 +1,29 @@
+{
+  "id": "content-label-reading",
+  "slug": "label-reading-guide",
+  "content_type": "guide",
+  "title": "阅读酒标：世界各国葡萄酒等级与酒标解读",
+  "language": "zh-CN",
+  "category": "skills",
+  "summary": "以法国、西班牙、葡萄牙、意大利、德国为主轴，逐国梳理法定等级制度、酒标常用语与实例标注；附新旧世界产区分布与新世界酒标范例。整理自 2012 年葡萄酒培训课程讲义（肖建平主讲），等级名称保留讲义时点口径。",
+  "published_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
+  "author": "uWine 整理（讲义：肖建平，2012）",
+  "source_type": "expert_contribution",
+  "quality_grade": "C",
+  "verification_notes": "等级制度为讲义时点口径（如法国 VDQS 已并入 AOC/IPA 体系、德国分级 2021 年改革），引用前请以现行法规复核；酒标实例为教学示例。",
+  "license_status": "restricted",
+  "related_topics": [
+    "酒标",
+    "分级制度",
+    "法国",
+    "西班牙",
+    "葡萄牙",
+    "意大利",
+    "德国"
+  ],
+  "related_variables": [
+    "v03-variety",
+    "v09-information"
+  ]
+}

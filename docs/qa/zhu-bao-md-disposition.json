@@ -1,0 +1,586 @@
+{
+  "generated": "2026-12-18",
+  "source_root": "/home/hermes/BaiduNetdisk/Zhu_Bao_md (BetterWine/ + Life/03_DrinkBetterWine/)",
+  "total_markdown_files": 117,
+  "note": "Per-file disposition of the _md conversion tree. Rules carried over from docs/qa/betterwine-disposition.json: price lists and PII stay internal; brand-self-reported figures are labeled pending; off-topic spirits/cheese excluded; corrupted conversions excluded. This tree is largely a Markdown conversion product of the same BetterWine archive already processed — 'already-built' means the content landed in data/seed in an earlier round.",
+  "by_disposition": {
+    "already-built": 51,
+    "excluded-price-or-pii": 22,
+    "hold-unverifiable": 3,
+    "excluded-corrupted-or-empty": 11,
+    "publish-new": 18,
+    "duplicate-of-already-dispositioned": 3,
+    "metadata-only": 2,
+    "excluded-offtopic": 7
+  },
+  "rules": [
+    "价格/经销价/清仓表只登记不上站（含 PII 电话邮箱一律排除）",
+    "品牌自述数字一律标 verification=pending + 口径标注",
+    "书籍扫描（苏富比/Jackson）只做书目条目+结构摘要，不全文转载（版权边界见 docs/data-governance/copyright.md）",
+    "WSET 试题总结只发布索引/归纳结构，不逐字复制考题（WSET 版权）；手写笔记图经用户授权可发布并署名",
+    "如意顶汇画册纯图片无文字层、内容无法核验 → hold，不发布",
+    "文件名与内容不符者以内容为准（智利 ZANCHETTA RAFFY 实为阿根廷门多萨 Uco Valley）"
+  ],
+  "files": [
+    {
+      "path": "BetterWine/2021 阿根廷葡萄酒峰会手册(1).md",
+      "disposition": "already-built",
+      "target": "region-mendoza masterclass + 10 winery entities (catena-zapata, luigi-bosca, caro, salentein, el-esteco, las-moras, falasco, ramanegra, rutini, trapiche)",
+      "note": "手册含电话/邮箱 PII，仅 GI 海拔表与酒庄段已用"
+    },
+    {
+      "path": "BetterWine/AAVAsPoste.md",
+      "disposition": "already-built",
+      "target": "region-california masterclass（AVA 海报组群）"
+    },
+    {
+      "path": "BetterWine/2019葡萄酒报价（经销商）李晶.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "BetterWine/NOVAVINO诺瓦维诺经销价v7.12.md",
+      "disposition": "excluded-price-or-pii",
+      "note": "空文本+139图，纯价格表扫描件"
+    },
+    {
+      "path": "BetterWine/价格.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "BetterWine/价格表到20211231.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "BetterWine/美国精度酒庄产品报价表.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "BetterWine/贺兰山东麓产区品鉴之旅.md",
+      "disposition": "already-built",
+      "target": "region-ningxia-helan masterclass",
+      "note": "含 PII 电话，仅产区段已用"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/2017-5月路演 SULU价格表.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/10箱起.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/15、统一商贸进口葡萄酒价格表（空白报价表）20150305V.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/2016天鹅庄品牌价格体系表20151210（非签约价）.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/2019葡萄酒报价（经销商）.md",
+      "disposition": "excluded-price-or-pii",
+      "note": "与 BetterWine/2019葡萄酒报价（经销商）李晶.md 同内容"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/Bottles & Closing caps.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/PRICE LIST 2015 - CTP Wines.md",
+      "disposition": "excluded-price-or-pii",
+      "note": "价格表；CTP 酒庄介绍另见 publish-new"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/加拿大酒.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/意大利酒.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/报价单(1).md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/报价单.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/清仓-停止代理产品150414.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/澳太酒业 独家进口澳洲酒 经销价（23款）201501 最新版.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/蓝海红程价格表(1).md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/蓝海红程价格表.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/西班牙酒.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/诺亚产品新供价_2013_July.29.md",
+      "disposition": "excluded-price-or-pii"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/红酒进口流程+关税.md",
+      "disposition": "hold-unverifiable",
+      "note": "进口流程/关税为时效性商业信息且非本站知识域；不发布"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/葡萄酒品鉴大全 (2).md",
+      "disposition": "excluded-corrupted-or-empty",
+      "note": "UTF-16 乱码，不可用"
+    },
+    {
+      "path": "BetterWine/【丰德酒业】柯诺苏2019.03.md",
+      "disposition": "excluded-corrupted-or-empty",
+      "note": "空文件；柯诺苏酒庄实体已由其他来源建立"
+    },
+    {
+      "path": "BetterWine/【丰德酒业】翠帝2019.03.md",
+      "disposition": "excluded-corrupted-or-empty"
+    },
+    {
+      "path": "BetterWine/加拿大威兰德酒庄.md",
+      "disposition": "excluded-corrupted-or-empty",
+      "note": "空文件；vineland 实体已由 PDF 原件建立"
+    },
+    {
+      "path": "BetterWine/北京马尔贝克日讲义.md",
+      "disposition": "excluded-corrupted-or-empty"
+    },
+    {
+      "path": "BetterWine/格拉斯哥（Glasgow）酒厂及核心酒款介绍.md",
+      "disposition": "excluded-corrupted-or-empty"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/Wine/WSET 3 葡萄酒与烈酒认知风格与质量.md",
+      "disposition": "excluded-corrupted-or-empty"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/Wine/欧洲史.md",
+      "disposition": "excluded-corrupted-or-empty"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/[环球奢侈品系列·葡萄酒].宿宁编著.插图版.md",
+      "disposition": "excluded-corrupted-or-empty"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/葡萄酒全书_台湾林裕森.doc.md",
+      "disposition": "excluded-corrupted-or-empty"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/葡萄酒生产350问.md",
+      "disposition": "excluded-corrupted-or-empty"
+    },
+    {
+      "path": "BetterWine/Rioja 线上课.md",
+      "disposition": "already-built",
+      "target": "region-rioja masterclass（与里奥哈教材合并）"
+    },
+    {
+      "path": "BetterWine/西班牙精品葡萄酒入门讲座 杜埃罗河岸和卢埃达(1).md",
+      "disposition": "already-built",
+      "target": "region-ribera-del-duero + region-rueda masterclass"
+    },
+    {
+      "path": "BetterWine/西西里大师班ppt 北京.md",
+      "disposition": "already-built",
+      "target": "region-sicily masterclass"
+    },
+    {
+      "path": "BetterWine/里奥哈中文教材资料-whole version.md",
+      "disposition": "already-built",
+      "target": "region-rioja masterclass"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/Porto & Douro Wines EN.md",
+      "disposition": "publish-new",
+      "target": "region-douro masterclass + country-portugal masterclass"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/Wines of Portugal/Porto & Douro Wines EN.md",
+      "disposition": "duplicate-of-already-dispositioned",
+      "note": "与上行字节相同"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/Wines of Portugal/WOP_Brochure_English.md",
+      "disposition": "publish-new",
+      "target": "country-portugal masterclass（产区体系/250+本土品种/1989 Tavira 起泡酒首个产区）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/Wines of Portugal/WOP_Brochure_Simp Chinese.md",
+      "disposition": "publish-new",
+      "target": "country-portugal masterclass 中文口径；注意其称 1754 年而 EN 教程称 1756，两说并存标注"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/希腊大师班-北京.md",
+      "disposition": "publish-new",
+      "target": "country-greece masterclass + 希腊品种段（ Assyrtiko/Agiorgitiko/Xinomavro/Samos/Tsipouro）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/PPT-The Art of Italian Wine 2015.md",
+      "disposition": "publish-new",
+      "target": "knowledge library：意大利葡萄酒入门（历史/产区/品种/风格/配餐，中英对照）",
+      "note": "目录归类为报价单但正文无价格，仅'价格合理'描述性用语"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/西西里大师班ppt 北京.md",
+      "disposition": "duplicate-of-already-dispositioned",
+      "note": "与 BetterWine/西西里大师班ppt 北京.md 字节相同"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/关于世界葡萄酒的介绍完整版.md",
+      "disposition": "hold-unverifiable",
+      "note": "302K 字符综合汇编，含大量未经核验的品牌/健康表述；不作为事实来源，仅可作线索库"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/Wine/苏富比百科全书The+New+Sotheby's+Wine+Encyclopedia.md",
+      "disposition": "publish-new",
+      "target": "knowledge library 书目条目（Tom Stevenson, DK 4th ed. 2005, ISBN 0-7566-1324-8）+ 目录结构摘要；OCR 全文不转载",
+      "note": "用户授权发布扫描本，但版权边界下只做书目+结构"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/[葡萄酒的品尝].(Wine.Tasting).Ronald.S.Jackson.1st.edition.md",
+      "disposition": "publish-new",
+      "target": "knowledge library 书目条目（Ronald S. Jackson, Wine Tasting, 1st ed.）+ 结构摘要；OCR 全文不转载"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/阅读酒标.md",
+      "disposition": "publish-new",
+      "target": "knowledge library：阅读酒标（各国等级与酒标解读，幻灯片体）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/葡萄酒培训3-解读酒标.md",
+      "disposition": "publish-new",
+      "target": "与'阅读酒标'同源（肖建平 2012 主讲），合并为一篇并署名"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/酒标注释.md",
+      "disposition": "publish-new",
+      "target": "knowledge library：酒瓶状况代码表（Bottle Condition Prefix / 酒液面等级）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/唐竹四级复习资料分享/[邢威 WSET Diploma] Unit 3 历年试题总结（最新版）.md",
+      "disposition": "publish-new",
+      "target": "knowledge library：WSET Diploma Unit 3 历年试题索引（仅归纳结构，OCR 质量披露）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/唐竹四级复习资料分享/加强酒需练习的词条及历年试题总结.md",
+      "disposition": "publish-new",
+      "target": "同上系列：加强酒词条索引（数字替换乱码披露）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/唐竹四级复习资料分享/相关网站链接及参考书目.md",
+      "disposition": "publish-new",
+      "target": "同上系列：复习方法与参考书目（手写笔记示意图 4 张，用户授权发布）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/DrinkBetterWine/世界葡萄酒地图.md",
+      "disposition": "metadata-only",
+      "note": "仅书名元数据，无内容"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/Wine/《酒瓶里的风景：布根地葡萄酒》林裕森.md",
+      "disposition": "metadata-only"
+    },
+    {
+      "path": "BetterWine/贝斯隆奶酪报价单最新2023年4月19日.md",
+      "disposition": "excluded-offtopic",
+      "note": "奶酪+价格+PII"
+    },
+    {
+      "path": "BetterWine/2021 - MASTERCLASS_compressed.md",
+      "disposition": "excluded-offtopic",
+      "note": "朗姆酒大师班"
+    },
+    {
+      "path": "BetterWine/SHEET_AWARDS.md",
+      "disposition": "excluded-offtopic",
+      "note": "烈酒奖项表+价格"
+    },
+    {
+      "path": "BetterWine/玛鲁西亚精品威士忌课程.md",
+      "disposition": "excluded-offtopic"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/The Lakes报价单（代理零售）.md",
+      "disposition": "excluded-offtopic",
+      "note": "威士忌价格表"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/The Lakes报价单（经销零售）.md",
+      "disposition": "excluded-offtopic"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/The Lakes报价单（零售）.md",
+      "disposition": "excluded-offtopic"
+    },
+    {
+      "path": "BetterWine/2021SeminarsTech-BJ.md",
+      "disposition": "already-built",
+      "target": "region-california masterclass（可持续段落已并入）",
+      "note": "OCR 严重乱码，仅标题层可用"
+    },
+    {
+      "path": "BetterWine/2_1_橙色庄园FEUDO ARANCIO 2022 01 wine dinner.md",
+      "disposition": "already-built",
+      "target": "winery-feudo-arancio（ estates/可持续/酒款已建）"
+    },
+    {
+      "path": "BetterWine/Donnafugata-资料中文.md",
+      "disposition": "already-built",
+      "target": "winery-donnafugata"
+    },
+    {
+      "path": "BetterWine/GUSZHU讲义_SH&GZ.md",
+      "disposition": "already-built",
+      "target": "region-california masterclass",
+      "note": "OCR 乱码，仅标题层可用"
+    },
+    {
+      "path": "BetterWine/TopReasonsCAWinesEco2020-WI1.md",
+      "disposition": "already-built",
+      "target": "region-california masterclass（Certified Sustainable 段）"
+    },
+    {
+      "path": "BetterWine/swpbrochure2013_weblow59.md",
+      "disposition": "already-built",
+      "target": "region-california masterclass（CSWG 定义段）"
+    },
+    {
+      "path": "BetterWine/南法/VP酒庄.md",
+      "disposition": "already-built",
+      "target": "winery-val-des-pins"
+    },
+    {
+      "path": "BetterWine/南法/VP酒庄介绍.md",
+      "disposition": "already-built",
+      "note": "与 VP酒庄.md 同内容"
+    },
+    {
+      "path": "BetterWine/如意顶汇画册.md",
+      "disposition": "hold-unverifiable",
+      "note": "78 图纯扫描无文字层，无法核验内容归属；不发布"
+    },
+    {
+      "path": "BetterWine/德国/地狱园干型雷司令.md",
+      "disposition": "already-built",
+      "target": "winery-thorle wines[0]（15 张酒款单页已全部建成）"
+    },
+    {
+      "path": "BetterWine/德国/地狱园雷司令贵腐逐串精选.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/地狱园雷司令逐串精选.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/地狱园黑皮诺.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/城堡山园施埃博逐串精选.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/村级干型雷司令.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/村级黑皮诺.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/珍藏干型霞多丽.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/酒庄级半干雷司令.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/酒庄级干型雷司令.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/酒庄级干型霞多丽.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/酒庄级黑皮诺.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/雷司令晚收.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/预言园干型雷司令.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/德国/预言园黑皮诺.md",
+      "disposition": "already-built",
+      "target": "winery-thorle"
+    },
+    {
+      "path": "BetterWine/法国宝豆酒庄.md",
+      "disposition": "already-built",
+      "target": "winery-boudau（6 图与原件重复）"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/1.- Bodegas Bleda(布莱达酒庄)/1.- Bodegas Bleda(布莱达酒庄)视频字幕.md",
+      "disposition": "already-built",
+      "target": "winery-bleda + wineries-jumilla.json 16 酒庄"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/2-西尔瓦诺·加西亚酒庄（SILVANO GARCÍA）/西尔瓦诺·加西亚酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-silvano-garcia"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/3-萨尔西罗酒庄(SALZILLO)/萨尔西罗酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-salzillo"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/4-比奥拉莫酒庄(PIO DEL RAMO)/比奥拉莫酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-pio-del-ramo"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/5-德兰帕酒庄(DELAMPA)/德兰帕酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-delampa"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/11- 塞隆酒庄（BODEGA CERRON_PRES LA SERVIL）/塞隆酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-cerron"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/12 - 阿尔塞尼奥酒庄（Bodegas Alceño）/阿尔塞尼奥酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-alceno"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/13-加西亚·卡里翁酒庄-(1890)JGarcía Carrión/加西亚·卡里翁酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-garcia-carrion"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/14-维娜·埃琳娜酒庄（BODEGAS VINA ELENA）/维娜·埃琳娜酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-vina-elena"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/15-托雷卡斯蒂略酒庄（Bodegas Torrecastillo）/托雷卡斯蒂略酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-torrecastillo"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/16-埃森西亚精华酒庄（ESENCIA）/埃森西亚精华酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-esencia"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/17-卡尔切洛酒庄（CARCHELO）/卡尔切洛酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-carchelo"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/18-北塞拉酒庄（SIERRA NORTE）/北塞拉酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-sierra-norte"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/19 - 阿森西奥·卡塞伦酒庄（Viñedos y Bodegas Asensio Carcelén）/阿森西奥·卡塞伦酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-asensio-carcelen"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/20-鲁颂酒庄(LUZÓN)/鲁颂酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-luzon"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/6-10/10- 山谷之地酒庄（Parajes del Valle）/山谷之地酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "winery-parajes-del-valle"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/6-10/6-马德里罗梅罗酒庄(Bodega Madrid Romero)/马德里罗梅罗酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "wineries-jumilla（Madrid Romero）"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/6-10/8-圣伊西德罗酒庄(BSI)/圣伊西德罗酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "wineries-jumilla（BSI）"
+    },
+    {
+      "path": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/6-10/9 -奥利瓦雷斯酒庄（Bodegas Olivares）/奥利瓦雷斯酒庄视频介绍字幕.md",
+      "disposition": "already-built",
+      "target": "wineries-jumilla（Olivares）"
+    },
+    {
+      "path": "BetterWine/雄鹿堡.md",
+      "disposition": "already-built",
+      "target": "winery-el-coto"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/Donnafugata-资料中文.md",
+      "disposition": "duplicate-of-already-dispositioned",
+      "note": "与 BetterWine/Donnafugata-资料中文.md 同内容"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/CTP Wines Presentation.md",
+      "disposition": "publish-new",
+      "target": "winery-ctp-wines（新实体，verification=pending；价格表另列排除）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/Ominaromana 2014-2015 酒款介绍.md",
+      "disposition": "publish-new",
+      "target": "winery-omina-romana（新实体；酒款段无价格）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/Terrapura Brochure.md",
+      "disposition": "publish-new",
+      "target": "winery-terrapura（新实体；地址电话不发布）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/报价单/stonefish澳大利亚石鱼.pdfx.md",
+      "disposition": "publish-new",
+      "target": "winery-stonefish（新实体；Halliday 星级为自述待核）"
+    },
+    {
+      "path": "Life/03_DrinkBetterWine/智利 葡萄酒 ZANCHETTA RAFFY.md",
+      "disposition": "publish-new",
+      "target": "winery-zanatta-raffy（新实体；文件名'智利'误标，内容为阿根廷门多萨 Uco Valley/图蓬加托）"
+    }
+  ]
+}

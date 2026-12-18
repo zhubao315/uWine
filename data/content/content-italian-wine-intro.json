@@ -1,0 +1,27 @@
+{
+  "id": "content-italian-wine-intro",
+  "slug": "italian-wine-intro",
+  "content_type": "guide",
+  "title": "意大利葡萄酒入门：历史、分级、品种、风格与配餐",
+  "language": "bilingual",
+  "category": "regions",
+  "summary": "中英对照的意大利葡萄酒概览：古代—中世纪—现代脉络、DOCG/DOC/IGT 分级、主要白/红品种、必知风格清单、储藏侍酒温度与中国菜配餐示例。整理自 2015 年 The Art of Italian Wine 演示材料。",
+  "published_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
+  "author": "uWine 整理（演示材料：The Art of Italian Wine, 2015）",
+  "source_type": "professional_media",
+  "quality_grade": "C",
+  "verification_notes": "分级与品种表述为 2015 年演示口径；「全球第一或第二大生产国」等排名随年份变动，引用请以 OIV 最新数据复核。",
+  "license_status": "restricted",
+  "related_topics": [
+    "意大利",
+    "DOCG",
+    "桑娇维塞",
+    "巴罗洛",
+    "配餐"
+  ],
+  "related_variables": [
+    "v03-variety",
+    "v04-terroir"
+  ]
+}

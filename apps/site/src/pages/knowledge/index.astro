@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { KNOWLEDGE_MODULES, getVariables, getRegions, getWineries, getGrapes, getKnowledgeModule } from '../../lib/data';
+import { KNOWLEDGE_MODULES, getVariables, getRegions, getWineries, getGrapes, getKnowledgeModule, getLibraryItems } from '../../lib/data';
 
 const modules = KNOWLEDGE_MODULES;
 const variables = getVariables();
@@ -17,12 +17,12 @@ const href = (p: string) => `${base}${p}`;
 <BaseLayout title="Wine Knowledge 知识体系" description="以 12 变量框架为骨架的葡萄酒知识体系：12 本实操手册模块、品种与产区关系、来源与审核状态。">
   <h1 class="font-display text-3xl font-bold text-ink">Wine Knowledge <span class="text-lg font-sans font-normal text-ink/78">专业知识体系</span></h1>
   <p class="mt-3 max-w-3xl text-ink/80">
-    知识不是文章堆砌：六大知识域彼此关联，每条知识保留来源、审核状态与更新时间；商业宣传文案不当作客观专业结论。
+    知识不是文章堆砌：七大知识域彼此关联，每条知识保留来源、审核状态与更新时间；商业宣传文案不当作客观专业结论。
     12 变量是贯穿全部知识域的统一语言（品种属第 03 变量、风土属第 04 变量、品鉴属第 02/10 变量等），不是另起炉灶的百科栏目。
   </p>
 
   <section class="mt-8" aria-labelledby="domains-heading">
-    <h2 id="domains-heading" class="font-display text-xl font-bold">六大知识域</h2>
+    <h2 id="domains-heading" class="font-display text-xl font-bold">七大知识域</h2>
     <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {[
         { no: '01', zh: '葡萄品种', en: 'Grape Varieties', desc: `起源、栽培、风味与典型产区；${getGrapes().length} 个品种档案。`, url: 'knowledge/grapes/', meta: `${getGrapes().length} 篇` },
@@ -31,6 +31,7 @@ const href = (p: string) => `${base}${p}`;
         { no: '04', zh: '葡萄酒历史', en: 'Wine History', desc: '世界与中国两条时间线；考古/文献/推断/争议逐条分级。', url: 'knowledge/history/', meta: '' },
         { no: '05', zh: '世界产区', en: 'Regions (Atlas)', desc: `国家—大区—子产区—酒庄的地理探索（${atlasLine}），均可地图下钻。`, url: 'atlas/', meta: '' },
         { no: '06', zh: '品鉴与术语', en: 'Tasting & Vocabulary', desc: '术语锁、对照实验与个人品鉴实验室（本地记录）。', url: 'discovery/', meta: '' },
+        { no: '07', zh: '资料库', en: 'Library', desc: `酒标解读、产区教程、学习资源与参考书目：授权资料整理，逐条标注来源与质量等级。`, url: 'knowledge/library/', meta: `${getLibraryItems().length} 条` },
       ].map((d) => (
         <a href={href(d.url)} class="group rounded-lg border border-sun bg-white/70 p-5 hover:border-vine-dark">
           <div class="flex items-start justify-between gap-2">

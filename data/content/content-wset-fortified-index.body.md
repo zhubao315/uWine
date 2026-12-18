@@ -1,0 +1,59 @@
+## 加强酒词条与学年索引
+
+> 仅列词条名与所属范畴（General/Madeira/Port/Sherry/Rutherglen），供练习规划；不复制试题原文。原始资料存在数字替换型 OCR 乱码（如 Oxida4on=Oxidation、varie4es=varieties），已尽量还原，仍可能有误。
+
+- **词条 / Rancio**（题目范畴 / General；学年 试题年份<br>11-12）
+- **Oxida4on / Commandaria**（General / General；学年 07-08<br>08-09）
+- **Greece / **（General；学年 06-07）
+- **Techniques for achieving / sweetness**（General；学年 12-13）
+- **Estufa and Canteiro / Matura4on of Madeira**（Madeira / Madeira；学年 13-14<br>11-12）
+- **Estufagem**（Madeira；学年 08-09）
+- **Etf**（Mdi；学年 0607）
+- **suagem / Madeira wine styles**（aera / Madeira；学年 -<br>13-14）
+- **10year old Malmsey**（Madeira；学年 10-11）
+- **The Madeira Wine Company / Tinta Negra Mole**（Madeira / Madeira；学年 10-11<br>12-13）
+- **Madeirarae varie4es**（Madeira；学年 09-10）
+- **gp  / Tinta Negra Mole / **（Madeira / ；学年 06-07）
+- **Vi4culture in Madeira / Matura4on and finishing of Ruby / style Ports**（Madeira / Port；学年 13-14<br>13-14）
+- **TawnyPort styles / LBV**（Port / Port；学年 14-15<br>11-12）
+- **Produc4on of Colheita Port / il i i**（Port / ；学年 10-11<br>）
+- **Snge Qunta Vntage Port / Vintage Port**（Port / Port；学年 10-11<br>09-10）
+- **LBV / Beneficio**（Port / Port；学年 06-07<br>13-14）
+- **i / Quinta do Noval / **（Port / ；学年 12-13<br>）
+- **The Fladgate Partnership / Douro vineyard classifica4on**（Port / Port；学年 12-13<br>08-09）
+- **Symington’s / Beneficio**（Port / Port；学年 08-09<br>07-08）
+- **i / Port Grape Varie4es / **（Port / ；学年 12-13<br>）
+- **Port Grape Varie4es / **（Port / ；学年 07-08）
+- **Douro Valleydistricts**（Port；学年 13-14）
+- **Douroplan4ngsystems**（Port；学年 11-12）
+- **Colour extrac4on in Port / produc4on**（Port；学年 11-12）
+- **Influence of climate on Port / produc4on**（Port；学年 10-11）
+- **Modernisa4on in the Douro / fi**（Port / ；学年 09-10<br>）
+- **Autoviniica4on / Terracingin the Douro**（Port / Port；学年 09-10<br>07-08）
+- **Douro Valleydistricts / Rutherglen**（Port / Rutherglen；学年 06-07<br>11-12）
+- **Rutherglen Liqueur Muscat / h hl**（Rutherglen / h；学年 09-10<br>）
+- **Te SerrySoera system / Flor**（Serry / Sherry；学年 12-13<br>12-13）
+- **Flor**（Sherry；学年 08-09）
+- **Palo Cortado / A4lld**（Sherry / Sh；学年 13-14<br>）
+- **monao / **（erry / ；学年 12-13<br>）
+- **VOS and VORS Sherry / **（Sherry / ；学年 11-12）
+- **Oloroso / Manzanilla**（Sherry / Sherry；学年 11-12<br>10-11）
+- **Palo Cortado**（Sherry；学年 08-09）
+- **Amon4llado / l  h**（Sherry / h；学年 07-08<br>）
+- **Pae Cream Serry / VORS**（Serry / Sherry；学年 07-08<br>06-07）
+- **Mon4lla Moriles / Sanlucar de Barrameda**（Sherry / Sherry；学年 07-08<br>06-07）
+- **Harvey's**（Sherry；学年 13-14）
+- **Gonzalez Byass / **（Sherry / ；学年 12-13<br>）
+- **Emilio Lustau / Gonzalez Byass**（Sherry / Sherry；学年 09-10<br>08-09）
+- **Sherry grape varie4es**（Sherry；学年 09-10）
+- **Soils in Jerez / Vi4culture in Jerez / **（Sherry / Sherry / ；学年 14-15<br>13-14<br>）
+- **Use of PX in Jerez / Jerez soil types**（Sherry / Sherry；学年 10-11<br>09-10）
+- **Banyuls/Maury/Beaumes-de-**（VDN；学年 1415）
+- **Venise / Beaumes-de-Venise**（VDN；学年 -<br>13-14）
+- **Languedoc**（VDN；学年 11-12）
+- **aey / Banyuls**（VDN；学年 10-11<br>09-10）
+- **VDN / VDN**（VDN / VDN；学年 08-09<br>06-07）
+- **Grenache / Muscat**（VDN / VDN；学年 13-14<br>13-14）
+- **The Muscatgrape / **（VDN / ；学年 10-11<br>）
+- **Muscat / Muscat**（VDN / VDN；学年 08-09<br>07-08）
+- **Grenache**（VDN；学年 07-08）

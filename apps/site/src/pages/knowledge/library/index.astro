@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import { getLibraryItems } from '../../../lib/data';
+
+const items = getLibraryItems().sort((a, b) => (b.published_at ?? '').localeCompare(a.published_at ?? ''));
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const href = (p: string) => `${base}${p}`;
+
+const CATEGORY_LABEL: Record<string, string> = {
+  skills: '技能',
+  regions: '产区',
+  study: '学习资源',
+  reference: '参考书目',
+};
+
+const GRADE_NOTE: Record<string, string> = {
+  A: '多源核验',
+  B: '官方/权威来源',
+  C: '讲义/教程整理，时点口径',
+  D: '社区分享，含 OCR 噪声',
+  E: '草稿',
+};
+
+const groups = ['skills', 'regions', 'study', 'reference']
+  .map((cat) => ({ cat, items: items.filter((i) => i.category === cat) }))
+  .filter((g) => g.items.length > 0);
+---
+
+<BaseLayout title="资料库 · uWine Knowledge" description="技能指南、产区教程、学习资源与参考书目：整理自授权用户资料与官方推广册，逐条标注来源、质量等级与使用边界。">
+  <Breadcrumbs items={[
+    { label: '首页', href: href('') },
+    { label: '知识体系', href: href('knowledge/') },
+    { label: '资料库' },
+  ]} />
+
+  <header class="mt-6 max-w-3xl">
+    <h1 class="font-display text-3xl font-bold text-ink">资料库</h1>
+    <p class="mt-3 leading-relaxed text-ink/80">
+      知识体系之外的授权资料整理：酒标解读、产区教程、WSET 学习资源与参考书目。
+      每条内容标注来源类型、质量等级与使用边界；商业宣传与未核验材料不作为事实呈现。
+    </p>
+    <p class="mt-3 text-sm text-ink/75">共 {items.length} 条 · 质量等级：{Object.entries(GRADE_NOTE).map(([g, n]) => `${g} ${n}`).join(' / ')}</p>
+  </header>
+
+  {groups.map((g) => (
+    <section class="mt-10" aria-labelledby={`lib-${g.cat}`}>
+      <h2 id={`lib-${g.cat}`} class="font-display text-xl font-bold">
+        {CATEGORY_LABEL[g.cat] ?? g.cat}
+        <span class="ml-2 text-sm font-sans font-normal text-ink/75">{g.items.length} 条</span>
+      </h2>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        {g.items.map((item) => (
+          <a href={href(`knowledge/library/${item.id}/`)} class="group rounded-lg border border-sun bg-white/70 p-5 transition hover:border-vine-dark hover:shadow-md">
+            <div class="flex items-start justify-between gap-2">
+              <span class="rounded-full bg-parchment px-2 py-0.5 text-[11px] font-semibold text-ink/78">{item.language === 'bilingual' ? '中英对照' : item.language === 'en' ? 'English' : '中文'}</span>
+              {item.quality_grade && (
+                <span class="shrink-0 rounded-full bg-vine/10 px-2 py-0.5 text-[11px] font-semibold text-vine-dark" title={GRADE_NOTE[item.quality_grade]}>
+                  等级 {item.quality_grade}
+                </span>
+              )}
+            </div>
+            <h3 class="mt-2 font-display text-base font-bold leading-snug text-ink group-hover:text-vine-dark">{item.title}</h3>
+            <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-ink/75">{item.summary}</p>
+            {item.author && <p class="mt-2 text-xs text-ink/75">{item.author}</p>}
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <section class="mt-12 rounded-lg border border-sun/70 bg-parchment/60 p-5 text-sm leading-relaxed text-ink/80">
+    <h2 class="font-display text-base font-bold text-ink">使用边界</h2>
+    <ul class="mt-2 list-disc space-y-1.5 pl-5">
+      <li>讲义与教程类内容为<strong>时点口径</strong>：分级制度、产区数据随法规更新，引用前请以现行官方名录复核。</li>
+      <li>WSET 相关页面仅发布<strong>归纳结构与索引</strong>，不复制试题原文；考试内容版权归 WSET。</li>
+      <li>参考书条目仅为<strong>书目著录与结构摘要</strong>，不转载版权内容。</li>
+      <li>OCR 转换资料存在识别噪声，已在各页披露；无法核验的内容标注「待核」而非删除。</li>
+    </ul>
+  </section>
+</BaseLayout>

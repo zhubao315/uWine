@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -137,7 +138,43 @@ def cmd_validate(_args) -> int:
             for ent in json.loads(seed_path.read_text(encoding="utf-8")).get("entities", []):
                 _validate_instance(validator_cls, ROOT / "schemas" / "entities" / "wine-graph.schema.json", ent, f"seed {ent.get('id')}", errors)
 
-    # 6) Daily intelligence output (when present)
+    # 6) Curated library lane (data/content/*.json + .body.md sidecars)
+    content_dir = ROOT / "data" / "content"
+    if content_dir.exists():
+        content_validator = _schema("content.schema.json")
+        for cpath in sorted(content_dir.glob("*.json")):
+            item = json.loads(cpath.read_text(encoding="utf-8"))
+            cid = item.get("id", cpath.stem)
+            _validate_instance(content_validator, ROOT / "schemas" / "content.schema.json", item, f"content {cid}", errors)
+            # Grade discipline: A demands explicit multi-source verification; B requires an
+            # official/professional source_type; C/D/E are the honest band for lecture notes,
+            # community shares and OCR material.
+            grade = item.get("quality_grade")
+            stype = item.get("source_type")
+            vnote = item.get("verification_notes") or ""
+            if grade == "A" and "多源" not in vnote and "交叉核验" not in vnote:
+                errors.append(f"content {cid}: grade A requires explicit multi-source verification note")
+            if grade == "B" and stype not in ("official", "professional_media"):
+                errors.append(f"content {cid}: grade B requires official/professional source_type, got {stype!r}")
+            body_path = content_dir / f"{cid}.body.md"
+            if not body_path.exists():
+                errors.append(f"content {cid}: missing body sidecar {cid}.body.md")
+            else:
+                body = body_path.read_text(encoding="utf-8")
+                # No prices, no contact info in public library bodies.
+                for pat, label in (
+                    (r"1[3-9]\d{9}", "CN mobile number"),
+                    (r"[\w.+-]+@[\w-]+\.[\w.]+", "email address"),
+                    (r"[¥￥]\s*\d", "price symbol"),
+                ):
+                    m = re.search(pat, body)
+                    if m:
+                        errors.append(f"content {cid}: forbidden pattern ({label}) in body: {m.group(0)!r}")
+            # Sidecar bodies must not be empty.
+            if body_path.exists() and len(body_path.read_text(encoding="utf-8").strip()) < 50:
+                errors.append(f"content {cid}: body sidecar too short (<50 chars)")
+
+    # 7) Daily intelligence output (when present)
     latest_path = ROOT / "data" / "intelligence" / "latest.json"
     if latest_path.exists():
         latest = json.loads(latest_path.read_text(encoding="utf-8"))

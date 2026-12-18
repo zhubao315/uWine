@@ -1,0 +1,22 @@
+{
+  "id": "content-sothebys-encyclopedia",
+  "slug": "sothebys-wine-encyclopedia",
+  "content_type": "guide",
+  "title": "书目：The New Sotheby's Wine Encyclopedia（Tom Stevenson，第四版 2005）",
+  "language": "zh-CN",
+  "category": "reference",
+  "summary": "苏富比葡萄酒百科全书（第四版，2005，Tom Stevenson 著，DK 出版）的书目著录与全书结构摘要：导论（品鉴/风土/栽培/酿造/品种）+ 世界产区逐国单元。仅作寻书参考，不转载版权内容。",
+  "published_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
+  "author": "uWine 整理（书目信息据原书版权页）",
+  "source_type": "other",
+  "quality_grade": "C",
+  "verification_notes": "书名/作者/版本/ISBN 均核对自扫描本版权页与目录页；结构摘要仅至章节层级。 单一扫描本来源，等级 C；书目字段核对自版权页与目录页。",
+  "license_status": "restricted",
+  "related_topics": [
+    "参考书",
+    "百科全书",
+    "Tom Stevenson"
+  ],
+  "related_variables": []
+}

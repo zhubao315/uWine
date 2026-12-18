@@ -1,0 +1,27 @@
+{
+  "id": "content-greece-masterclass",
+  "slug": "greece-masterclass-beijing",
+  "content_type": "guide",
+  "title": "希腊葡萄酒大师班：品种、产区与分级（北京讲义整理）",
+  "language": "zh-CN",
+  "category": "regions",
+  "summary": "希腊葡萄酒官方认证讲师北京大师班讲义整理：OPE/OPAP/TO/OKP 分级体系、Assyrtiko/Agiorgitiko/Xinomavro 三大品种、圣托里尼火山风土与篮状整枝、Samos 甜酒法规（1934）、Tsipouro 果渣烈酒。",
+  "published_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
+  "author": "uWine 整理（讲义：希腊葡萄酒官方认证讲师吴敏，北京大师班）",
+  "source_type": "expert_contribution",
+  "quality_grade": "C",
+  "verification_notes": "演示时点口径；品种与产区数据以希腊 OPE 现行名录复核为准。",
+  "license_status": "restricted",
+  "related_topics": [
+    "希腊",
+    "Assyrtiko",
+    "Agiorgitiko",
+    "Xinomavro",
+    "圣托里尼"
+  ],
+  "related_variables": [
+    "v03-variety",
+    "v04-terroir"
+  ]
+}

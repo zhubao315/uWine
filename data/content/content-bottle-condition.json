@@ -1,0 +1,23 @@
+{
+  "id": "content-bottle-condition",
+  "slug": "bottle-condition-codes",
+  "content_type": "guide",
+  "title": "酒瓶状况代码与液面（Ullage）判读",
+  "language": "zh-CN",
+  "category": "skills",
+  "summary": "老酒交易与收藏场景的酒瓶状况缩写对照：标签状况（BSL/GSL/FL 等）、盖囊与木塞状况（CC/DC/SOS 等）、液面等级（BN/TS/VHS/HS/MS/LS）与瓶型容量表；含勃艮第瓶水位判读特例。整理自拍卖行酒樽情况说明（Acker Merrall & Condit 口径）。",
+  "published_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
+  "author": "uWine 整理（原始口径：Acker Merrall & Condit 酒樽说明）",
+  "source_type": "professional_media",
+  "quality_grade": "C",
+  "verification_notes": "液面判读为经验性参考，非绝对标准；不同年份/瓶型需结合清澈度、颜色与木塞状态综合判断。",
+  "license_status": "restricted",
+  "related_topics": [
+    "老酒",
+    "收藏",
+    "液面",
+    "酒瓶状况"
+  ],
+  "related_variables": []
+}

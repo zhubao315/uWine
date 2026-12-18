@@ -29,6 +29,8 @@ interface Props {
 
 const { country, regions } = Astro.props;
 const images = getImages();
+const a = country.attributes ?? {};
+const mc = a.masterclass;
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
@@ -88,6 +90,43 @@ const sourceNames = getSourceNames();
           </div>
         )}
       </dl>
+    </section>
+  )}
+
+  {mc && (
+    <section class="mt-6 rounded-lg border border-sun/70 bg-white/70 p-5" aria-labelledby="country-masterclass-heading">
+      <h2 id="country-masterclass-heading" class="font-display text-xl font-bold">大师班素材：{country.name.zh}总览</h2>
+      <p class="mt-1 text-sm text-ink/80">来源：{mc.source}（数字为演示时点口径）</p>
+      {(mc.stats?.length ?? 0) > 0 && (
+        <dl class="mt-4 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-3">
+          {(mc.stats ?? []).map((s) => (
+            <div class="rounded bg-parchment p-3">
+              <dt class="font-semibold text-vine-dark">{s.label}</dt>
+              <dd class="mt-1 text-lg font-bold text-ink">{s.value}</dd>
+              {s.qualifier && <dd class="mt-0.5 text-xs text-ink/78">{s.qualifier}</dd>}
+            </div>
+          ))}
+        </dl>
+      )}
+      {(mc.history_points?.length ?? 0) > 0 && (
+        <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm text-ink/85">
+          {(mc.history_points ?? []).map((p) => <li>{p}</li>)}
+        </ul>
+      )}
+      {(mc.soils?.length ?? 0) > 0 && (
+        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-ink/85">
+          {(mc.soils ?? []).map((s) => <li><strong>{s.zone}：</strong>{s.text}</li>)}
+        </ul>
+      )}
+      {mc.quality_control && (
+        <p class="mt-4 rounded bg-parchment p-4 text-sm text-ink/80"><strong>质量控制：</strong>{mc.quality_control}</p>
+      )}
+      {mc.grapes_note && (
+        <p class="mt-3 text-sm text-ink/85"><strong>品种要点：</strong>{mc.grapes_note}</p>
+      )}
+      {mc.styles_note && (
+        <p class="mt-2 text-sm text-ink/85"><strong>风格要点：</strong>{mc.styles_note}</p>
+      )}
     </section>
   )}
 

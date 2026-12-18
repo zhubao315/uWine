@@ -1,0 +1,25 @@
+{
+  "id": "content-portugal-wop-brochure-zh",
+  "slug": "portugal-wines-overview-zh",
+  "content_type": "guide",
+  "title": "葡萄牙葡萄酒总览（中文版）：本土品种与产区体系",
+  "language": "zh-CN",
+  "category": "regions",
+  "summary": "葡萄牙葡萄酒官方推广册中文版整理：250+ 本土品种、DOC/IGP 分级、法定产区地图、葡萄酒革命与 Távora-Varosa 起泡酒。中文版特别标注首个划定产区年份为 1754（英文版教程称 1756，两说并存）。",
+  "published_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
+  "author": "uWine 整理（Wines of Portugal 官方推广册中文版）",
+  "source_type": "official",
+  "quality_grade": "B",
+  "verification_notes": "官方推广册中文版口径；1754/1756 年份两说并存，本页标注不裁定。",
+  "license_status": "restricted",
+  "related_topics": [
+    "葡萄牙",
+    "Vinho Verde",
+    "波特酒",
+    "DOC"
+  ],
+  "related_variables": [
+    "v04-terroir"
+  ]
+}

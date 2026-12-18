@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { getRegions, getWineries, getVariables, getIntelItemsAll, getGrapes, getKnowledgeArticles } from '../lib/data';
+import { getRegions, getWineries, getVariables, getIntelItemsAll, getGrapes, getKnowledgeArticles, getLibraryItems } from '../lib/data';
 
 // Static search index: built once at build time from the same data getters the
 // pages use — no backend, no fake live results. Countries link to their atlas
@@ -74,6 +74,23 @@ export const GET: APIRoute = () => {
         ...(a.key_concepts ?? []).flatMap((c) => [c.term_zh, c.term_en ?? '']),
         a.id,
         a.chapter,
+      ].join(' ').toLowerCase(),
+    });
+  }
+  // Curated library lane (2026-12 intake). Title/summary/topics only — body text
+  // stays out of the index for the same noise reasons as knowledge chapters.
+  for (const c of getLibraryItems()) {
+    entries.push({
+      title: c.title,
+      sub: `${c.category === 'skills' ? '技能' : c.category === 'regions' ? '产区' : c.category === 'study' ? '学习资源' : '参考书目'}${c.quality_grade ? ` · 等级 ${c.quality_grade}` : ''}`,
+      type: '资料库',
+      url: `${base}knowledge/library/${c.id}/`,
+      hay: [
+        c.title,
+        c.summary ?? '',
+        ...(c.related_topics ?? []),
+        c.id,
+        c.slug,
       ].join(' ').toLowerCase(),
     });
   }

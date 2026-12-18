@@ -1,0 +1,26 @@
+{
+  "id": "content-porto-douro-tutorial",
+  "slug": "porto-douro-tutorial",
+  "content_type": "guide",
+  "title": "波特酒与杜罗河谷：产区、分级与风格（教程整理）",
+  "language": "en",
+  "category": "regions",
+  "summary": "杜罗河谷葡萄酒教程整理：1678–2014 年表、三大子产区（Baixo Corgo/Cima Corgo/Douro Superior）面积与气候梯度、片岩土壤、Moreira da Fonseca 地块分级制度（A–F 六级）、法定本土品种、波特酒风格（Ruby/Tawny/Vintage/White/Rosé）与 IVDP 监管规则。",
+  "published_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
+  "author": "uWine 整理（教程：Porto Tutorials《Porto & Douro Wines EN》）",
+  "source_type": "professional_media",
+  "quality_grade": "C",
+  "verification_notes": "数字为教程时点口径；首个划定产区年份两说并存（本教程称 1756，WOP 中文册称 1754），均标注不裁定。",
+  "license_status": "restricted",
+  "related_topics": [
+    "杜罗河谷",
+    "波特酒",
+    "Porto",
+    "Douro",
+    "IVDP"
+  ],
+  "related_variables": [
+    "v04-terroir"
+  ]
+}

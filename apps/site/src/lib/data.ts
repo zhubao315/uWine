@@ -110,6 +110,8 @@ export interface RegionEntity {
       soils?: { zone: string; text: string }[];
       history_points?: string[];
       quality_control?: string;
+      grapes_note?: string;
+      styles_note?: string;
     };
     wines?: {
       name_zh: string;
@@ -602,9 +604,62 @@ export function getWineries(): RegionEntity[] {
   const more = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-betterwine.json', { entities: [] }).entities;
   const tenga = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-germany-tengan.json', { entities: [] }).entities;
   const jumilla = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-jumilla.json', { entities: [] }).entities;
+  const zhubao = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-zhubao.json', { entities: [] }).entities;
   const merged = new Map<string, RegionEntity>();
-  for (const w of [...base, ...more, ...tenga, ...jumilla]) merged.set(w.id, w);
+  for (const w of [...base, ...more, ...tenga, ...jumilla, ...zhubao]) merged.set(w.id, w);
   return [...merged.values()];
+}
+
+/**
+ * Curated library lane (2026-12 BetterWine/Life intake).
+ * Metadata lives in data/content/*.json (validated against schemas/content.schema.json);
+ * article bodies live in the matching <id>.body.md sidecar so the JSON stays schema-clean.
+ */
+export interface LibraryItem {
+  id: string;
+  slug: string;
+  content_type: string;
+  title: string;
+  language: string;
+  category: string;
+  summary: string;
+  published_at?: string;
+  updated_at?: string;
+  author?: string;
+  source_type?: string;
+  quality_grade?: string;
+  verification_notes?: string;
+  license_status?: string;
+  related_topics?: string[];
+  related_variables?: string[];
+}
+
+const CONTENT_DIR = 'data/content';
+
+function contentFiles(): string[] {
+  const abs = resolve(REPO_ROOT, CONTENT_DIR);
+  if (!existsSync(abs)) return [];
+  return readdirSync(abs)
+    .filter((f) => f.endsWith('.json'))
+    .sort();
+}
+
+export function getLibraryItems(): LibraryItem[] {
+  return contentFiles()
+    .map((f) => readJson<LibraryItem>(`${CONTENT_DIR}/${f}`, null as unknown as LibraryItem))
+    .filter(Boolean);
+}
+
+export function getLibraryItem(id: string): LibraryItem | undefined {
+  return contentFiles()
+    .map((f) => readJson<LibraryItem>(`${CONTENT_DIR}/${f}`, null as unknown as LibraryItem))
+    .find((c) => c && c.id === id);
+}
+
+export function getLibraryBody(id: string): string {
+  const path = resolve(REPO_ROOT, `${CONTENT_DIR}/${id}.body.md`);
+  if (!existsSync(path)) return '';
+  return readFileSync(path, 'utf-8');
 }
 
 /** The 12 practical manuals shipped with 《一杯酒的变量》, verified against the vault file listing (2026-12-15). */

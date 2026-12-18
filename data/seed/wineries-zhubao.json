@@ -1,0 +1,1009 @@
+{
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-zanatta-raffy",
+      "name": {
+        "zh": "瑞菲酒庄",
+        "en": "Zanatta Raffy",
+        "aliases": [
+          "Bodega Zanatta Raffy",
+          "ZANCHETTA RAFFY"
+        ]
+      },
+      "parent_ids": [
+        "region-uco-valley"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -69.3,
+          -33.5
+        ],
+        "centroid_source": "manual-approx (Tupungato, Uco Valley; 资料未给坐标)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "马尔贝克",
+            "en": "Malbec"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Tupungato)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "用户提供画册《智利 葡萄酒 ZANCHETTA RAFFY》（文件名误标智利，内容为阿根廷门多萨 Uco Valley/图蓬加托）拆解，2026-12-18；数字为资料方自述，待官方复核。"
+          }
+        },
+        "estates": {
+          "founded_by": "Philippe Zanchetta 与 Jacqueline Zanchetta（法阿夫妇，家族经营）",
+          "location": "阿根廷门多萨 Uco Valley 图蓬加托（Tupungato），安第斯山脉脚下",
+          "altitude_m": "约 1300（自述平均值）",
+          "volcano": "图蓬加托火山（资料称 6600 m，自述口径）",
+          "climate": "年降雨约 200 mm，昼夜温差可达 30°C，日照 250+ 天（自述）",
+          "irrigation": "安第斯积雪融水滴灌",
+          "soils": "第四纪安第斯冲积沙石土，排水佳（自述）",
+          "yield": "4,000–7,000 L/ha（自述低产量口径）"
+        },
+        "winemaking": {
+          "harvest": "手工采摘，发酵前 A 级精选",
+          "vinification": "控温不锈钢罐；低温前置发酵 5°C 下 5–8 天，主发酵 8–9 天；部分或全部法国橡木桶中人工压帽（pigeage）",
+          "oak": "陈酿 9–24 个月，100% 法国阿列埃河（Allier）橡木桶（自述）",
+          "sustainability": "严冬干旱气候天然防虫；行间种植豆科植物与玫瑰花丛（自述无化学农药口径）"
+        },
+        "wines": [
+          {
+            "name_zh": "胡塔拉利马尔贝克（风格描述）",
+            "name_en": "Uco Valley Malbec (style description)",
+            "appellation": "Uco Valley, Mendoza",
+            "type": "红葡萄酒",
+            "grapes": "马尔贝克",
+            "note": "画册以风土与工艺叙述为主，未给出完整酒款清单；此条为文中风格描述，非独立酒款档案"
+          }
+        ],
+        "source_note": "所有数字与表述均为品牌资料自述（verification=pending），不构成专业结论。",
+        "gallery": [
+          {
+            "src": "/assets/zanatta-raffy/page000100.jpg",
+            "caption": "安第斯山脉脚下的葡萄园（画册封面）"
+          },
+          {
+            "src": "/assets/zanatta-raffy/page000300.jpg",
+            "caption": "葡萄园与火山地貌"
+          },
+          {
+            "src": "/assets/zanatta-raffy/page000701.jpg",
+            "caption": "酒庄建筑与葡萄园"
+          },
+          {
+            "src": "/assets/zanatta-raffy/page001100.jpg",
+            "caption": "酒款与风土"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 25.0,
+          "polygon": [
+            [
+              -69.0299,
+              -33.5
+            ],
+            [
+              -69.0661,
+              -33.3874
+            ],
+            [
+              -69.165,
+              -33.3049
+            ],
+            [
+              -69.3,
+              -33.2748
+            ],
+            [
+              -69.435,
+              -33.3049
+            ],
+            [
+              -69.5339,
+              -33.3874
+            ],
+            [
+              -69.5701,
+              -33.5
+            ],
+            [
+              -69.5339,
+              -33.6126
+            ],
+            [
+              -69.435,
+              -33.6951
+            ],
+            [
+              -69.3,
+              -33.7252
+            ],
+            [
+              -69.165,
+              -33.6951
+            ],
+            [
+              -69.0661,
+              -33.6126
+            ],
+            [
+              -69.0299,
+              -33.5
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-user-docs"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-ctp-wines",
+      "name": {
+        "zh": "CTP 酒庄",
+        "en": "CTP Wines",
+        "aliases": [
+          "CTP"
+        ]
+      },
+      "parent_ids": [
+        "country-chile"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -71.2,
+          -34.5
+        ],
+        "centroid_source": "manual-approx (Los Lingues, Colchagua; 酒厂位置自述)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "黑皮诺",
+            "en": "Pinot Noir"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "佳美娜",
+            "en": "Carménère"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Los Lingues, Colchagua)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "用户提供《CTP Wines Presentation》拆解，2026-12-18；数字为资料方自述。同目录价格表（PRICE LIST 2015）按规则排除。"
+          }
+        },
+        "estates": {
+          "founded": 2005,
+          "founders": "Alfonso Undurraga 与 José Miguel Ovalle",
+          "winery_location": "Los Lingues, Colchagua Valley（2014 年落成，设备自欧洲进口，自述）",
+          "capacity": "年产能 400 万升（自述）",
+          "valleys": [
+            "Aconcagua",
+            "Casablanca",
+            "Maipo",
+            "San Antonio",
+            "Colchagua",
+            "Curicó"
+          ]
+        },
+        "wines": [
+          {
+            "name_zh": "经典系列长相思",
+            "name_en": "Classic Sauvignon Blanc",
+            "appellation": "Central Valley",
+            "type": "白葡萄酒",
+            "grapes": "长相思"
+          },
+          {
+            "name_zh": "经典系列梅洛",
+            "name_en": "Classic Merlot",
+            "appellation": "Central Valley",
+            "type": "红葡萄酒",
+            "grapes": "梅洛"
+          },
+          {
+            "name_zh": "经典系列赤霞珠",
+            "name_en": "Classic Cabernet Sauvignon",
+            "appellation": "Central Valley",
+            "type": "红葡萄酒",
+            "grapes": "赤霞珠"
+          },
+          {
+            "name_zh": "单一园系列长相思",
+            "name_en": "Varietal Sauvignon Blanc",
+            "appellation": "Curicó Valley",
+            "type": "白葡萄酒",
+            "grapes": "长相思"
+          },
+          {
+            "name_zh": "单一园系列霞多丽",
+            "name_en": "Varietal Chardonnay",
+            "appellation": "Curicó Valley",
+            "type": "白葡萄酒",
+            "grapes": "霞多丽"
+          },
+          {
+            "name_zh": "单一园系列黑皮诺",
+            "name_en": "Varietal Pinot Noir",
+            "appellation": "Aconcagua Valley",
+            "type": "红葡萄酒",
+            "grapes": "黑皮诺"
+          },
+          {
+            "name_zh": "单一园系列梅洛",
+            "name_en": "Varietal Merlot",
+            "appellation": "Curicó Valley",
+            "type": "红葡萄酒",
+            "grapes": "梅洛"
+          },
+          {
+            "name_zh": "单一园系列佳美娜",
+            "name_en": "Varietal Carménère",
+            "appellation": "Colchagua Valley",
+            "type": "红葡萄酒",
+            "grapes": "佳美娜"
+          },
+          {
+            "name_zh": "单一园系列赤霞珠",
+            "name_en": "Varietal Cabernet Sauvignon",
+            "appellation": "Colchagua Valley",
+            "type": "红葡萄酒",
+            "grapes": "赤霞珠"
+          }
+        ],
+        "source_note": "酒款与产能均为品牌资料自述（verification=pending）。",
+        "gallery": [
+          {
+            "src": "/assets/ctp-wines/page000700.jpg",
+            "caption": "Colchagua 谷酒庄"
+          },
+          {
+            "src": "/assets/ctp-wines/page000800.jpg",
+            "caption": "葡萄园与酿造"
+          },
+          {
+            "src": "/assets/ctp-wines/page000900.jpg",
+            "caption": "酒款系列"
+          },
+          {
+            "src": "/assets/ctp-wines/page001200.jpg",
+            "caption": "山谷风土"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 25.0,
+          "polygon": [
+            [
+              -70.9267,
+              -34.5
+            ],
+            [
+              -70.9633,
+              -34.3874
+            ],
+            [
+              -71.0634,
+              -34.3049
+            ],
+            [
+              -71.2,
+              -34.2748
+            ],
+            [
+              -71.3366,
+              -34.3049
+            ],
+            [
+              -71.4367,
+              -34.3874
+            ],
+            [
+              -71.4733,
+              -34.5
+            ],
+            [
+              -71.4367,
+              -34.6126
+            ],
+            [
+              -71.3366,
+              -34.6951
+            ],
+            [
+              -71.2,
+              -34.7252
+            ],
+            [
+              -71.0634,
+              -34.6951
+            ],
+            [
+              -70.9633,
+              -34.6126
+            ],
+            [
+              -70.9267,
+              -34.5
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-user-docs"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-omina-romana",
+      "name": {
+        "zh": "奥米纳罗马纳酒庄",
+        "en": "ÔMINA ROMANA",
+        "aliases": [
+          "Omina Romana"
+        ]
+      },
+      "parent_ids": [
+        "country-italy"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          12.8,
+          41.7
+        ],
+        "centroid_source": "manual-approx (Alban Hills near Velletri, Lazio; 资料未给坐标)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "贝罗内",
+            "en": "Bellone"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "维欧尼",
+            "en": "Viognier"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "品丽珠",
+            "en": "Cabernet Franc"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Alban Hills)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "用户提供《Ominaromana 2014-2015 酒款介绍》拆解，2026-12-18；数字为资料方自述。"
+          }
+        },
+        "estates": {
+          "founded": 2004,
+          "location": "意大利拉齐奥阿尔巴诺丘陵（Alban Hills），近韦莱特里，距罗马约 40 km（自述）",
+          "ownership": "德国 Börner 家族 + 酿酒师 Claudio Gori + 农业科学家 Paula Pacheco 合作（自述）",
+          "vineyard_ha": "逾 80 公顷（自述）；另有 10 公顷橄榄园（自述）",
+          "varieties_count": "11 红 + 7 白（自述）",
+          "soils": "火山土（自述）"
+        },
+        "wines": [
+          {
+            "name_zh": "拉齐奥白葡萄汽酒",
+            "name_en": "IGP Lazio Bianco Spumante",
+            "appellation": "IGP Lazio",
+            "type": "起泡葡萄酒（绝干）",
+            "grapes": "85% Bellone + 15% Incrocio Manzoni",
+            "note": "瓶中陈酿约 3 个月；产量 6,800 瓶（自述）"
+          },
+          {
+            "name_zh": "拉齐奥白葡萄酒（霞多丽）",
+            "name_en": "Chardonnay IGP Lazio Bianco",
+            "appellation": "IGP Lazio",
+            "type": "白葡萄酒",
+            "grapes": "100% 霞多丽",
+            "note": "50% 不锈钢 + 50% 法国橡木桶 5–6 个月（自述）"
+          },
+          {
+            "name_zh": "拉齐奥白葡萄酒（维欧尼）",
+            "name_en": "Viognier IGP Lazio Bianco",
+            "appellation": "IGP Lazio",
+            "type": "白葡萄酒",
+            "grapes": "100% 维欧尼",
+            "note": "法国橡木桶 8–10 个月（自述）"
+          },
+          {
+            "name_zh": "拉齐奥桃红葡萄酒（梅洛）",
+            "name_en": "Rosé Merlot IGP Lazio Rosato",
+            "appellation": "IGP Lazio",
+            "type": "桃红葡萄酒",
+            "grapes": "100% 梅洛"
+          },
+          {
+            "name_zh": "拉齐奥红葡萄酒（梅洛）",
+            "name_en": "Merlot IGP Lazio Rosso",
+            "appellation": "IGP Lazio",
+            "type": "红葡萄酒",
+            "grapes": "100% 梅洛",
+            "note": "法国橡木桶 10–12 个月（自述）"
+          },
+          {
+            "name_zh": "拉齐奥红葡萄酒（赤霞珠）",
+            "name_en": "Cabernet Sauvignon IGP Lazio Rosso",
+            "appellation": "IGP Lazio",
+            "type": "红葡萄酒",
+            "grapes": "100% 赤霞珠",
+            "note": "法国橡木桶 10–12 个月；产量 4,800 瓶（自述）"
+          },
+          {
+            "name_zh": "拉齐奥红葡萄酒（Diana Nemorensis I）",
+            "name_en": "Diana Nemorensis I IGP Lazio Rosso",
+            "appellation": "IGP Lazio",
+            "type": "红葡萄酒",
+            "grapes": "50% 梅洛 + 30% 赤霞珠 + 20% 品丽珠",
+            "note": "法国橡木桶 12–18 个月（自述）"
+          }
+        ],
+        "source_note": "酒款、产量与工艺均为品牌资料自述（verification=pending），感官描述为资料方品鉴词，不作专业结论。",
+        "gallery": [
+          {
+            "src": "/assets/omina-romana/page000300.jpg",
+            "caption": "酒庄与丘陵葡萄园（源图分辨率有限）"
+          },
+          {
+            "src": "/assets/omina-romana/page000901.jpg",
+            "caption": "酒款细节（源图分辨率有限）"
+          },
+          {
+            "src": "/assets/omina-romana/page002300.jpg",
+            "caption": "获奖酒款（源图分辨率有限）"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 25.0,
+          "polygon": [
+            [
+              13.1017,
+              41.7
+            ],
+            [
+              13.0612,
+              41.8126
+            ],
+            [
+              12.9508,
+              41.8951
+            ],
+            [
+              12.8,
+              41.9252
+            ],
+            [
+              12.6492,
+              41.8951
+            ],
+            [
+              12.5388,
+              41.8126
+            ],
+            [
+              12.4983,
+              41.7
+            ],
+            [
+              12.5388,
+              41.5874
+            ],
+            [
+              12.6492,
+              41.5049
+            ],
+            [
+              12.8,
+              41.4748
+            ],
+            [
+              12.9508,
+              41.5049
+            ],
+            [
+              13.0612,
+              41.5874
+            ],
+            [
+              13.1017,
+              41.7
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-user-docs"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-terrapura",
+      "name": {
+        "zh": "Terrapura",
+        "en": "Terrapura",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-chile"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          -70.6,
+          -33.4
+        ],
+        "centroid_source": "manual-approx (Santiago; 资料仅给办公地址，酒厂位置未注明)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "长相思",
+            "en": "Sauvignon Blanc"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          },
+          {
+            "zh": "佳美娜",
+            "en": "Carménère"
+          },
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (Santiago)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "用户提供《Terrapura Brochure》拆解，2026-12-18；办公地址与电话按隐私规则不发布。"
+          }
+        },
+        "estates": {
+          "concept": "以马普切（Mapuche）原住民文化与土地观为品牌叙事核心（自述）",
+          "sourcing": "按品种选择最佳风土：单一园系列强调老藤与地理来源（自述）"
+        },
+        "wines": [
+          {
+            "name_zh": "单一园系列长相思",
+            "name_en": "Single Vineyard Sauvignon Blanc",
+            "appellation": "San Antonio Valley",
+            "type": "白葡萄酒",
+            "grapes": "长相思"
+          },
+          {
+            "name_zh": "单一园系列霞多丽",
+            "name_en": "Single Vineyard Chardonnay",
+            "appellation": "Casablanca Valley",
+            "type": "白葡萄酒",
+            "grapes": "霞多丽"
+          },
+          {
+            "name_zh": "单一园系列佳美娜",
+            "name_en": "Single Vineyard Carménère",
+            "appellation": "Colchagua Valley",
+            "type": "红葡萄酒",
+            "grapes": "佳美娜"
+          },
+          {
+            "name_zh": "单一园系列赤霞珠",
+            "name_en": "Single Vineyard Cabernet Sauvignon",
+            "appellation": "Colchagua Valley",
+            "type": "红葡萄酒",
+            "grapes": "赤霞珠"
+          },
+          {
+            "name_zh": "品种系列长相思",
+            "name_en": "Varietal Sauvignon Blanc",
+            "appellation": "Curicó Valley",
+            "type": "白葡萄酒",
+            "grapes": "长相思"
+          },
+          {
+            "name_zh": "品种系列霞多丽",
+            "name_en": "Varietal Chardonnay",
+            "appellation": "Curicó Valley",
+            "type": "白葡萄酒",
+            "grapes": "霞多丽"
+          },
+          {
+            "name_zh": "品种系列梅洛",
+            "name_en": "Varietal Merlot",
+            "appellation": "Curicó Valley",
+            "type": "红葡萄酒",
+            "grapes": "梅洛"
+          },
+          {
+            "name_zh": "品种系列佳美娜",
+            "name_en": "Varietal Carménère",
+            "appellation": "Colchagua Valley",
+            "type": "红葡萄酒",
+            "grapes": "佳美娜"
+          },
+          {
+            "name_zh": "品种系列赤霞珠",
+            "name_en": "Varietal Cabernet Sauvignon",
+            "appellation": "Colchagua Valley",
+            "type": "红葡萄酒",
+            "grapes": "赤霞珠"
+          }
+        ],
+        "source_note": "品牌叙事与酒款清单为资料自述（verification=pending）；联系方式不发布。",
+        "gallery": [
+          {
+            "src": "/assets/terrapura/page000100.jpg",
+            "caption": "马普切文化品牌叙事"
+          },
+          {
+            "src": "/assets/terrapura/page000110.jpg",
+            "caption": "酒款与风土"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 25.0,
+          "polygon": [
+            [
+              -70.3302,
+              -33.4
+            ],
+            [
+              -70.3664,
+              -33.2874
+            ],
+            [
+              -70.4651,
+              -33.2049
+            ],
+            [
+              -70.6,
+              -33.1748
+            ],
+            [
+              -70.7349,
+              -33.2049
+            ],
+            [
+              -70.8336,
+              -33.2874
+            ],
+            [
+              -70.8698,
+              -33.4
+            ],
+            [
+              -70.8336,
+              -33.5126
+            ],
+            [
+              -70.7349,
+              -33.5951
+            ],
+            [
+              -70.6,
+              -33.6252
+            ],
+            [
+              -70.4651,
+              -33.5951
+            ],
+            [
+              -70.3664,
+              -33.5126
+            ],
+            [
+              -70.3302,
+              -33.4
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-user-docs"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-stonefish",
+      "name": {
+        "zh": "石鱼国际酒庄",
+        "en": "Stonefish",
+        "aliases": [
+          "stonefish",
+          "澳大利亚石鱼"
+        ]
+      },
+      "parent_ids": [
+        "country-australia"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          138.0,
+          -32.0
+        ],
+        "centroid_source": "manual-approx (South Australia 酒款产区带; 资料未给酒庄坐标)",
+        "size_class": "S",
+        "grapes": [
+          {
+            "zh": "赤霞珠",
+            "en": "Cabernet Sauvignon"
+          },
+          {
+            "zh": "西拉",
+            "en": "Shiraz"
+          },
+          {
+            "zh": "霞多丽",
+            "en": "Chardonnay"
+          },
+          {
+            "zh": "梅洛",
+            "en": "Merlot"
+          }
+        ],
+        "verification": {
+          "coordinates": {
+            "status": "unverified",
+            "source": "manual-approx (South Australia)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "用户提供《stonefish澳大利亚石鱼》画册拆解，2026-12-18；创始人姓名资料内前后不一致（彼得.巴伯 / Peter Papanikitas），James Halliday 星级为自述待核。"
+          }
+        },
+        "estates": {
+          "founded": 2000,
+          "founder_note": "资料称由「彼得.巴伯」开创，另页署名 Peter Papanikitas（Managing Director）——两处姓名不一致，待核",
+          "vineyards": "澳大利亚 5 处小产区葡萄园，自种自采（自述）",
+          "export": "出口国家与总量逐年递增，重视亚洲市场（自述）"
+        },
+        "wines": [
+          {
+            "name_zh": "珍藏系列赤霞珠",
+            "name_en": "Reserve Cabernet Sauvignon",
+            "appellation": "Coonawarra, South Australia",
+            "type": "红葡萄酒",
+            "grapes": "100% 赤霞珠",
+            "note": "资料示例年份 2012，16 个月全新法国橡木桶（自述）"
+          },
+          {
+            "name_zh": "珍藏系列西拉",
+            "name_en": "Reserve Shiraz",
+            "appellation": "Barossa Valley, South Australia",
+            "type": "红葡萄酒",
+            "grapes": "100% 西拉",
+            "note": "资料示例年份 2012，16 个月全新法国橡木桶（自述）"
+          },
+          {
+            "name_zh": "庄园系列霞多丽",
+            "name_en": "Chardonnay",
+            "appellation": "Margaret River, Western Australia",
+            "type": "白葡萄酒",
+            "grapes": "100% 霞多丽",
+            "note": "资料示例年份 2013，3 个月全新法国橡木桶（自述）"
+          },
+          {
+            "name_zh": "庄园系列西拉",
+            "name_en": "Shiraz",
+            "appellation": "Manjimup, Western Australia",
+            "type": "红葡萄酒",
+            "grapes": "100% 西拉",
+            "note": "资料示例年份 2012，9 个月全新法国橡木桶（自述）"
+          },
+          {
+            "name_zh": "庄园系列梅洛",
+            "name_en": "Merlot",
+            "appellation": "Frankland River, Western Australia",
+            "type": "红葡萄酒",
+            "grapes": "100% 梅洛",
+            "note": "资料示例年份 2011（自述）"
+          },
+          {
+            "name_zh": "庄园系列赤霞珠",
+            "name_en": "Cabernet Sauvignon",
+            "appellation": "Frankland River, Western Australia",
+            "type": "红葡萄酒",
+            "grapes": "100% 赤霞珠",
+            "note": "资料示例年份 2010（自述）"
+          },
+          {
+            "name_zh": "明星8系列霞多丽",
+            "name_en": "Series 8 Chardonnay",
+            "appellation": "Margaret River, Western Australia",
+            "type": "白葡萄酒",
+            "grapes": "100% 霞多丽",
+            "note": "资料示例年份 2014，1 个月法国橡木桶（自述）"
+          },
+          {
+            "name_zh": "明星8系列西拉",
+            "name_en": "Series 8 Shiraz",
+            "appellation": "Margaret River, Western Australia",
+            "type": "红葡萄酒",
+            "grapes": "100% 西拉",
+            "note": "资料示例年份 2014（自述）"
+          },
+          {
+            "name_zh": "明星8系列赤霞珠",
+            "name_en": "Series 8 Cabernet Sauvignon",
+            "appellation": "Margaret River, Western Australia",
+            "type": "红葡萄酒",
+            "grapes": "100% 赤霞珠",
+            "note": "资料示例年份 2014（自述）"
+          }
+        ],
+        "awards_claim": "资料自称入选 James Halliday 澳大利亚最佳葡萄酒手册并获 4 星（待核，不作为事实呈现）",
+        "source_note": "酒款、年份、橡木桶与奖项均为品牌资料自述（verification=pending）；品鉴描述为资料方用词。",
+        "gallery": [
+          {
+            "src": "/assets/stonefish/page000300.jpg",
+            "caption": "澳洲葡萄酒出口品牌"
+          },
+          {
+            "src": "/assets/stonefish/page000500.jpg",
+            "caption": "酒庄团队与管理"
+          },
+          {
+            "src": "/assets/stonefish/page000701.jpg",
+            "caption": "葡萄园与酿造"
+          },
+          {
+            "src": "/assets/stonefish/page001003.jpg",
+            "caption": "酒款系列"
+          }
+        ],
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 25.0,
+          "polygon": [
+            [
+              138.2656,
+              -32.0
+            ],
+            [
+              138.23,
+              -31.8874
+            ],
+            [
+              138.1328,
+              -31.8049
+            ],
+            [
+              138.0,
+              -31.7748
+            ],
+            [
+              137.8672,
+              -31.8049
+            ],
+            [
+              137.77,
+              -31.8874
+            ],
+            [
+              137.7344,
+              -32.0
+            ],
+            [
+              137.77,
+              -32.1126
+            ],
+            [
+              137.8672,
+              -32.1951
+            ],
+            [
+              138.0,
+              -32.2252
+            ],
+            [
+              138.1328,
+              -32.1951
+            ],
+            [
+              138.23,
+              -32.1126
+            ],
+            [
+              138.2656,
+              -32.0
+            ]
+          ]
+        }
+      },
+      "verification_status": "pending",
+      "source_ids": [
+        "src-user-docs"
+      ],
+      "license_status": "restricted",
+      "updated_at": "2026-12-18T00:00:00Z"
+    }
+  ]
+}

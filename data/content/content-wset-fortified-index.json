@@ -1,0 +1,24 @@
+{
+  "id": "content-wset-fortified-index",
+  "slug": "wset-fortified-terms-index",
+  "content_type": "guide",
+  "title": "WSET 加强酒词条与历年试题索引（整理版）",
+  "language": "zh-CN",
+  "category": "study",
+  "summary": "加强酒（Madeira/Port/Sherry/Rutherglen 等）练习词条与学年索引：仅列词条名与范畴，供练习规划。原始资料存在数字替换型 OCR 乱码，已尽量还原并披露；不复制试题原文。",
+  "published_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
+  "author": "uWine 整理（原始归纳经唐竹分享）",
+  "source_type": "community",
+  "quality_grade": "D",
+  "verification_notes": "OCR 数字替换乱码（Oxida4on/Matura4on 等）已尽量还原；WSET 考试内容版权归 WSET，本页仅发布归纳结构。",
+  "license_status": "restricted",
+  "related_topics": [
+    "WSET",
+    "加强酒",
+    "Madeira",
+    "Port",
+    "Sherry"
+  ],
+  "related_variables": []
+}

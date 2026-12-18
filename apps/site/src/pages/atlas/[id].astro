@@ -266,6 +266,12 @@ const image = getImages()[entity.id];
       {a.masterclass.quality_control && (
         <p class="mt-4 rounded bg-parchment p-4 text-sm text-ink/80"><strong>质量控制：</strong>{a.masterclass.quality_control}</p>
       )}
+      {a.masterclass.grapes_note && (
+        <p class="mt-3 text-sm text-ink/85"><strong>品种要点：</strong>{a.masterclass.grapes_note}</p>
+      )}
+      {a.masterclass.styles_note && (
+        <p class="mt-2 text-sm text-ink/85"><strong>风格要点：</strong>{a.masterclass.styles_note}</p>
+      )}
     </section>
   )}
 

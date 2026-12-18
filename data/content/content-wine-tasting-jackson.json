@@ -1,0 +1,24 @@
+{
+  "id": "content-wine-tasting-jackson",
+  "slug": "wine-tasting-jackson",
+  "content_type": "guide",
+  "title": "书目：Wine Tasting: A Professional Handbook（Ronald S. Jackson，第一版 2002）",
+  "language": "zh-CN",
+  "category": "reference",
+  "summary": "《葡萄酒的品尝：专业手册》（Ronald S. Jackson，第一版 2002，Elsevier）的书目著录与九章结构摘要：从视觉/嗅觉/味觉感知到定量与定性品鉴、葡萄酒类型与质量来源。仅作寻书参考，不转载版权内容。",
+  "published_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T00:00:00Z",
+  "author": "uWine 整理（书目信息据原书版权页）",
+  "source_type": "other",
+  "quality_grade": "C",
+  "verification_notes": "书名/作者/版本/ISBN/章节均核对自扫描本版权页与目录页；结构摘要仅至章节层级。 单一扫描本来源，等级 C；书目字段核对自版权页与目录页。",
+  "license_status": "restricted",
+  "related_topics": [
+    "参考书",
+    "品鉴方法",
+    "Ronald S. Jackson"
+  ],
+  "related_variables": [
+    "v02-sensory-resolution"
+  ]
+}
