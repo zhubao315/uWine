@@ -195,3 +195,17 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 \* 基线窗口内 MapLibre 全量加载 + 近 viewport 图片；本轮懒加载未全部触发——口径差异已入档，非回退。
 
 **结论**：无回归。关键页 wire ≤ 2 MB（含字体 1.1 MB），线上 FCP < 500ms。PERFORMANCE_REPORT.md §4 已更新（含方法论说明）。
+
+## R12 — 侍酒温度系统化提取（2026-12-18）✅ `9e3c4e6`
+
+**穷尽审计**：对全部已保存 Wikipedia 摘录（5 文件、44 品种条目）做正则扫描——仅 2 条明确侍酒温度陈述：
+- **posip**：「The best Smokvica wines are served at the temperature of 14 °C」
+- **terrano**：「Kraski teran should be served at 15–16 °C (59–61 °F)」
+
+其余 cellar 命中均为假阳性（酒窖语境，非侍酒）。
+
+**实现**：`grapes-serving-ext.json` + getGrapes() 合并；每条带 Wikipedia 原句引用。**身份守卫**：terrano = Terrano（Slovene: Teran），Wikipedia 条目明确警告与克罗地亚 Istrian Teran 的同名冲突——测试断言斯洛文尼亚身份。
+
+**覆盖率**：serving_temp 36/108 → **38/108**；其余品种维持框架第 06 章区间兜底（诚实，不虚构）。
+
+**验证**：+6 测试；379 测试 OK；30,250 链接 0 断链；两详情页渲染确认。
