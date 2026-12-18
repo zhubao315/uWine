@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_from": "pipelines/sommelier/recommendation.py",
-  "count": 185,
+  "count": 199,
   "grapes": [
     {
       "id": "cabernet-sauvignon",
@@ -654,6 +654,307 @@
         "白花",
         "麝香葡萄",
         "桃杏"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "touriga-nacional",
+      "name_zh": "图尔加·纳西奥纳尔",
+      "name_en": "Touriga Nacional",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "黑水果（浓缩）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "cinsault",
+      "name_zh": "神索",
+      "name_en": "Cinsault",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "blaufraenkisch",
+      "name_zh": "蓝佛朗克",
+      "name_en": "Blaufränkisch",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "香料（明显辛香 character）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "carignan",
+      "name_zh": "佳丽酿",
+      "name_en": "Carignan",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "creamy_sauce",
+        "fried_food",
+        "game",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "pinot-meunier",
+      "name_zh": "皮诺穆尼耶",
+      "name_en": "Pinot Meunier",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "pedro-ximenez",
+      "name_zh": "佩德罗·希梅内斯",
+      "name_en": "Pedro Ximénez",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "gamay",
+      "name_zh": "佳美",
+      "name_en": "Gamay",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "草莓/覆盆子（明亮碎果，碳酸浸渍）",
+        "丁香/紫罗兰（深层花香）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "corvina",
+      "name_zh": "科维纳",
+      "name_en": "Corvina",
+      "type": "grape",
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [
+        "苦杏仁（微苦杏仁调）",
+        "温和果味（区域酒语境）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "glera",
+      "name_zh": "格莱拉",
+      "name_en": "Glera",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "montepulciano",
+      "name_zh": "蒙特普尔恰诺",
+      "name_en": "Montepulciano",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [
+        "李子（Oz Clarke 用语 plummy）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "garganega",
+      "name_zh": "加格内加",
+      "name_en": "Garganega",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "柠檬",
+        "杏仁",
+        "香料"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "barbera",
+      "name_zh": "巴贝拉",
+      "name_en": "Barbera",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
+      "aroma": [
+        "新鲜红樱桃/黑莓（年轻酒款）",
+        "黑樱桃/黑莓（更成熟果实酿制）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "palomino-fino",
+      "name_zh": "帕洛米诺·菲诺",
+      "name_en": "Palomino Fino",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "low",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "touriga-franca",
+      "name_zh": "图尔加·弗兰卡",
+      "name_en": "Touriga Franca",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [
+        "芳香（条目用语：较 Touriga Nacional 更轻盈芳香，为混酿增添精致度）"
       ],
       "signature_grapes": [],
       "styles": []
@@ -1967,12 +2268,19 @@
       "name_zh": "莫尔贡（博若莱特级村）",
       "name_en": "Morgon",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "佳美"
@@ -2039,19 +2347,15 @@
       "name_zh": "马恩河谷",
       "name_en": "Vallée de la Marne",
       "type": "appellation",
-      "color": "white",
-      "body": "light",
+      "color": "red",
+      "body": "medium",
       "tannin": "medium",
-      "acidity": "high",
+      "acidity": "medium",
       "sweetness": "dry",
       "food_pairings": [
-        "creamy_sauce",
-        "fried_food",
         "mushroom",
         "poultry",
-        "red_meat",
-        "shellfish",
-        "white_fish"
+        "red_meat"
       ],
       "aroma": [],
       "signature_grapes": [
@@ -2257,12 +2561,18 @@
       "name_zh": "瓦波利切拉阿玛罗尼",
       "name_en": "Amarone della Valpolicella",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "light",
+      "tannin": "low",
+      "acidity": "high",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "科维娜",
@@ -2277,12 +2587,17 @@
       "name_zh": "普罗塞克优越产区（瓦尔多比亚德内）",
       "name_en": "Prosecco Superiore (Conegliano-Valdobbiadene)",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "格拉雷"
@@ -2324,12 +2639,16 @@
       "name_zh": "阿布鲁佐蒙特普齐亚诺",
       "name_en": "Montepulciano d'Abruzzo",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
       "aroma": [],
       "signature_grapes": [
         "蒙特普齐亚诺"
@@ -2343,12 +2662,17 @@
       "name_zh": "索阿韦",
       "name_en": "Soave",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "加尔加内加"
@@ -2400,12 +2724,18 @@
       "name_zh": "阿斯蒂巴贝拉",
       "name_en": "Barbera d'Asti",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "full",
+      "tannin": "low",
+      "acidity": "high",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "shellfish",
+        "vegetarian",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "巴贝拉"
@@ -2493,12 +2823,17 @@
       "name_zh": "蒙蒂利亚-莫里莱斯",
       "name_en": "Montilla-Moriles",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "sweet",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "佩德罗-希梅内斯"
@@ -2532,12 +2867,17 @@
       "name_zh": "赫雷斯-克塞雷斯-雪莉",
       "name_en": "Jerez-Xérès-Sherry",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "low",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "帕洛米诺",
@@ -2675,12 +3015,16 @@
       "name_zh": "波特酒产区（杜罗河口）",
       "name_en": "Porto (Port Wine)",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
       "sweetness": "sweet",
-      "food_pairings": [],
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
       "aroma": [],
       "signature_grapes": [
         "国产多瑞加",
@@ -2719,12 +3063,20 @@
       "name_zh": "蒙桑-梅尔加索",
       "name_en": "Monção e Melgaço",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "阿尔韦利诺"
@@ -3605,12 +3957,16 @@
       "name_zh": "伊塔塔（比奥比奥）",
       "name_en": "Itata",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
       "aroma": [],
       "signature_grapes": [
         "派斯",
@@ -3854,12 +4210,16 @@
       "name_zh": "塞克萨德",
       "name_en": "Szekszárd",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
       "aroma": [],
       "signature_grapes": [
         "卡达卡",
@@ -4154,12 +4514,16 @@
       "name_zh": "上杜罗（杜罗河谷东段）",
       "name_en": "Douro Superior",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
       "aroma": [],
       "signature_grapes": [
         "国产多瑞加"

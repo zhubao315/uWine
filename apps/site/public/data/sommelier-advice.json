@@ -302,6 +302,146 @@
       "d": "white",
       "s": "white"
     },
+    "touriga-nacional": {
+      "t": [
+        16,
+        18
+      ],
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
+    },
+    "cinsault": {
+      "t": [
+        15,
+        17
+      ],
+      "tc": "red_medium",
+      "g": "red_full",
+      "d": "red_medium",
+      "s": "red"
+    },
+    "blaufraenkisch": {
+      "t": [
+        16,
+        18
+      ],
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
+    },
+    "carignan": {
+      "t": [
+        16,
+        18
+      ],
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
+    },
+    "pinot-meunier": {
+      "t": [
+        15,
+        17
+      ],
+      "tc": "red_medium",
+      "g": "red_full",
+      "d": "red_medium",
+      "s": "red"
+    },
+    "pedro-ximenez": {
+      "t": [
+        8,
+        10
+      ],
+      "tc": "white_light",
+      "g": "white_light",
+      "d": "white",
+      "s": "white"
+    },
+    "gamay": {
+      "t": [
+        15,
+        17
+      ],
+      "tc": "red_medium",
+      "g": "red_full",
+      "d": "red_medium",
+      "s": "red"
+    },
+    "corvina": {
+      "t": [
+        13,
+        15
+      ],
+      "tc": "red_light",
+      "g": "red_light",
+      "d": "red_light",
+      "s": "red"
+    },
+    "glera": {
+      "t": [
+        8,
+        10
+      ],
+      "tc": "white_light",
+      "g": "white_light",
+      "d": "white",
+      "s": "white"
+    },
+    "montepulciano": {
+      "t": [
+        15,
+        17
+      ],
+      "tc": "red_medium",
+      "g": "red_full",
+      "d": "red_medium",
+      "s": "red"
+    },
+    "garganega": {
+      "t": [
+        8,
+        10
+      ],
+      "tc": "white_light",
+      "g": "white_light",
+      "d": "white",
+      "s": "white"
+    },
+    "barbera": {
+      "t": [
+        16,
+        18
+      ],
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
+    },
+    "palomino-fino": {
+      "t": [
+        8,
+        10
+      ],
+      "tc": "white_light",
+      "g": "white_light",
+      "d": "white",
+      "s": "white"
+    },
+    "touriga-franca": {
+      "t": [
+        15,
+        17
+      ],
+      "tc": "red_medium",
+      "g": "red_full",
+      "d": "red_medium",
+      "s": "red"
+    },
     "agiorgitiko": {
       "t": [
         15,
@@ -824,13 +964,13 @@
     },
     "appellation-morgon": {
       "t": [
-        12,
-        16
+        15,
+        17
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_medium",
+      "g": "red_full",
+      "d": "red_medium",
+      "s": "red"
     },
     "appellation-montagne-de-reims": {
       "t": [
@@ -854,13 +994,13 @@
     },
     "appellation-vallee-de-la-marne": {
       "t": [
-        8,
-        10
+        15,
+        17
       ],
-      "tc": "white_light",
-      "g": "white_light",
-      "d": "white",
-      "s": "white"
+      "tc": "red_medium",
+      "g": "red_full",
+      "d": "red_medium",
+      "s": "red"
     },
     "appellation-picpoul-de-pinet": {
       "t": [
@@ -944,13 +1084,13 @@
     },
     "appellation-amarone-valpolicella": {
       "t": [
-        12,
-        16
+        13,
+        15
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_light",
+      "g": "red_light",
+      "d": "red_light",
+      "s": "red"
     },
     "appellation-prosecco-superiore": {
       "t": [
@@ -974,23 +1114,23 @@
     },
     "appellation-montepulciano-abruzzo": {
       "t": [
-        12,
-        16
+        15,
+        17
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_medium",
+      "g": "red_full",
+      "d": "red_medium",
+      "s": "red"
     },
     "appellation-soave": {
       "t": [
-        12,
-        16
+        8,
+        10
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "white_light",
+      "g": "white_light",
+      "d": "white",
+      "s": "white"
     },
     "appellation-gavi": {
       "t": [
@@ -1014,13 +1154,13 @@
     },
     "appellation-barbera-asti": {
       "t": [
-        12,
-        16
+        16,
+        18
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
     },
     "appellation-rioja-alta": {
       "t": [
@@ -1154,13 +1294,13 @@
     },
     "appellation-moncao-melgaco": {
       "t": [
-        12,
-        16
+        8,
+        10
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "white_light",
+      "g": "white_light",
+      "d": "white",
+      "s": "white"
     },
     "region-ahr": {
       "t": [
@@ -1504,13 +1644,13 @@
     },
     "appellation-itata": {
       "t": [
-        12,
-        16
+        15,
+        17
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_medium",
+      "g": "red_full",
+      "d": "red_medium",
+      "s": "red"
     },
     "appellation-biobio": {
       "t": [
@@ -1604,13 +1744,13 @@
     },
     "appellation-szekszard": {
       "t": [
-        12,
-        16
+        16,
+        18
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
     },
     "appellation-dingac-postup": {
       "t": [
@@ -1734,13 +1874,13 @@
     },
     "appellation-douro-superior": {
       "t": [
-        12,
-        16
+        16,
+        18
       ],
-      "tc": "generic",
-      "g": "generic",
-      "d": "unknown",
-      "s": "generic"
+      "tc": "red_full",
+      "g": "red_full",
+      "d": "red_high",
+      "s": "red"
     },
     "appellation-carneros": {
       "t": [
@@ -2230,6 +2370,182 @@
         "颜色：白葡萄酒",
         "酒体：轻盈",
         "香气：白花、麝香葡萄、桃杏"
+      ]
+    },
+    "touriga-nacional": {
+      "one_line": "黑水果（浓缩），中等酒体，酸度适中。",
+      "paragraph": [
+        "明亮的宝石红的酒液，中等酒体，黑水果（浓缩）的香气在杯口展开。",
+        "酸度适中，单宁紧实——结构不急着讨好你，却把余味留得很长。",
+        "这是图尔加·纳西奥纳尔作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等",
+        "香气：黑水果（浓缩）"
+      ]
+    },
+    "cinsault": {
+      "one_line": "中等酒体，酸度适中。",
+      "paragraph": [
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度适中，单宁细致——结构不急着讨好你，却把余味留得很长。",
+        "这是神索作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
+    },
+    "blaufraenkisch": {
+      "one_line": "香料（明显辛香 character），中等酒体，酸度适中。",
+      "paragraph": [
+        "明亮的宝石红的酒液，中等酒体，香料（明显辛香 character）的香气在杯口展开。",
+        "酸度适中，单宁紧实——结构不急着讨好你，却把余味留得很长。",
+        "这是蓝佛朗克作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等",
+        "香气：香料（明显辛香 character）"
+      ]
+    },
+    "carignan": {
+      "one_line": "中等酒体，酸度清爽。",
+      "paragraph": [
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度清爽，单宁紧实——结构不急着讨好你，却把余味留得很长。",
+        "这是佳丽酿作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
+    },
+    "pinot-meunier": {
+      "one_line": "中等酒体，酸度适中。",
+      "paragraph": [
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度适中，单宁细致——结构不急着讨好你，却把余味留得很长。",
+        "这是皮诺穆尼耶作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
+    },
+    "pedro-ximenez": {
+      "one_line": "中等酒体，酸度适中。",
+      "paragraph": [
+        "浅金的酒液，中等酒体。",
+        "酸度适中——结构不急着讨好你，却把余味留得很长。",
+        "这是佩德罗·希梅内斯作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等"
+      ]
+    },
+    "gamay": {
+      "one_line": "草莓/覆盆子（明亮碎果，碳酸浸渍）、丁香/紫罗兰（深层花香），中等酒体，酸度清爽。",
+      "paragraph": [
+        "明亮的宝石红的酒液，中等酒体，草莓/覆盆子（明亮碎果，碳酸浸渍）、丁香/紫罗兰（深层花香）的香气在杯口展开。",
+        "酸度清爽，单宁细致——结构不急着讨好你，却把余味留得很长。",
+        "这是佳美作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等",
+        "香气：草莓/覆盆子（明亮碎果，碳酸浸渍）、丁香/紫罗兰（深层花香）"
+      ]
+    },
+    "corvina": {
+      "one_line": "苦杏仁（微苦杏仁调）、温和果味（区域酒语境），轻盈酒体，酸度清爽。",
+      "paragraph": [
+        "明亮的宝石红的酒液，轻盈酒体，苦杏仁（微苦杏仁调）、温和果味（区域酒语境）的香气在杯口展开。",
+        "酸度清爽，单宁柔和——结构不急着讨好你，却把余味留得很长。",
+        "这是科维纳作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：轻盈",
+        "香气：苦杏仁（微苦杏仁调）、温和果味（区域酒语境）"
+      ]
+    },
+    "glera": {
+      "one_line": "中等酒体，酸度适中。",
+      "paragraph": [
+        "浅金的酒液，中等酒体。",
+        "酸度适中——结构不急着讨好你，却把余味留得很长。",
+        "这是格莱拉作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等"
+      ]
+    },
+    "montepulciano": {
+      "one_line": "李子（Oz Clarke 用语 plummy），中等酒体，酸度适中。",
+      "paragraph": [
+        "明亮的宝石红的酒液，中等酒体，李子（Oz Clarke 用语 plummy）的香气在杯口展开。",
+        "酸度适中，单宁细致——结构不急着讨好你，却把余味留得很长。",
+        "这是蒙特普尔恰诺作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等",
+        "香气：李子（Oz Clarke 用语 plummy）"
+      ]
+    },
+    "garganega": {
+      "one_line": "柠檬、杏仁、香料，中等酒体，酸度适中。",
+      "paragraph": [
+        "浅金的酒液，中等酒体，柠檬、杏仁、香料的香气在杯口展开。",
+        "酸度适中——结构不急着讨好你，却把余味留得很长。",
+        "这是加格内加作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等",
+        "香气：柠檬、杏仁、香料"
+      ]
+    },
+    "barbera": {
+      "one_line": "新鲜红樱桃/黑莓（年轻酒款）、黑樱桃/黑莓（更成熟果实酿制），饱满酒体，酸度清爽。",
+      "paragraph": [
+        "深宝石红的酒液，饱满酒体，新鲜红樱桃/黑莓（年轻酒款）、黑樱桃/黑莓（更成熟果实酿制）的香气在杯口展开。",
+        "酸度清爽，单宁柔和——结构不急着讨好你，却把余味留得很长。",
+        "这是巴贝拉作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：饱满",
+        "香气：新鲜红樱桃/黑莓（年轻酒款）、黑樱桃/黑莓（更成熟果实酿制）"
+      ]
+    },
+    "palomino-fino": {
+      "one_line": "中等酒体，酸度圆润。",
+      "paragraph": [
+        "浅金的酒液，中等酒体。",
+        "酸度圆润——结构不急着讨好你，却把余味留得很长。",
+        "这是帕洛米诺·菲诺作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等"
+      ]
+    },
+    "touriga-franca": {
+      "one_line": "芳香（条目用语：较 Touriga Nacional 更轻盈芳香，为混酿增添精致度），中等酒体，酸度适中。",
+      "paragraph": [
+        "明亮的宝石红的酒液，中等酒体，芳香（条目用语：较 Touriga Nacional 更轻盈芳香，为混酿增添精致度）的香气在杯口展开。",
+        "酸度适中，单宁细致——结构不急着讨好你，却把余味留得很长。",
+        "这是图尔加·弗兰卡作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等",
+        "香气：芳香（条目用语：较 Touriga Nacional 更轻盈芳香，为混酿增添精致度）"
       ]
     },
     "agiorgitiko": {
@@ -2873,12 +3189,16 @@
       ]
     },
     "appellation-morgon": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度清爽。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度清爽，单宁细致——结构不急着讨好你，却把余味留得很长。",
         "这是莫尔贡（博若莱特级村）作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-montagne-de-reims": {
       "one_line": "轻盈酒体，酸度清爽。",
@@ -2905,15 +3225,15 @@
       ]
     },
     "appellation-vallee-de-la-marne": {
-      "one_line": "轻盈酒体，酸度清爽。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "浅金的酒液，轻盈酒体。",
-        "酸度清爽——结构不急着讨好你，却把余味留得很长。",
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度适中，单宁细致——结构不急着讨好你，却把余味留得很长。",
         "这是马恩河谷作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
       "basis": [
-        "颜色：白葡萄酒",
-        "酒体：轻盈"
+        "颜色：红葡萄酒",
+        "酒体：中等"
       ]
     },
     "appellation-picpoul-de-pinet": {
@@ -3009,20 +3329,28 @@
       ]
     },
     "appellation-amarone-valpolicella": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "轻盈酒体，酸度清爽。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "明亮的宝石红的酒液，轻盈酒体。",
+        "酸度清爽，单宁柔和——结构不急着讨好你，却把余味留得很长。",
         "这是瓦波利切拉阿玛罗尼作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：轻盈"
+      ]
     },
     "appellation-prosecco-superiore": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "浅金的酒液，中等酒体。",
+        "酸度适中——结构不急着讨好你，却把余味留得很长。",
         "这是普罗塞克优越产区（瓦尔多比亚德内）作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-etna": {
       "one_line": "中等酒体，酸度清爽。",
@@ -3037,20 +3365,28 @@
       ]
     },
     "appellation-montepulciano-abruzzo": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度适中，单宁细致——结构不急着讨好你，却把余味留得很长。",
         "这是阿布鲁佐蒙特普齐亚诺作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-soave": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "浅金的酒液，中等酒体。",
+        "酸度适中——结构不急着讨好你，却把余味留得很长。",
         "这是索阿韦作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-gavi": {
       "one_line": "中等酒体，结构平衡。",
@@ -3069,12 +3405,16 @@
       "basis": []
     },
     "appellation-barbera-asti": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "饱满酒体，酸度清爽。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "深宝石红的酒液，饱满酒体。",
+        "酸度清爽，单宁柔和——结构不急着讨好你，却把余味留得很长。",
         "这是阿斯蒂巴贝拉作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：饱满"
+      ]
     },
     "appellation-rioja-alta": {
       "one_line": "饱满酒体，酸度适中。",
@@ -3113,12 +3453,16 @@
       ]
     },
     "appellation-montilla-moriles": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "浅金的酒液，中等酒体。",
+        "酸度适中——结构不急着讨好你，却把余味留得很长。",
         "这是蒙蒂利亚-莫里莱斯作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-cava": {
       "one_line": "中等酒体，结构平衡。",
@@ -3129,12 +3473,16 @@
       "basis": []
     },
     "appellation-jerez-xeres-sherry": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度圆润。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "浅金的酒液，中等酒体。",
+        "酸度圆润——结构不急着讨好你，却把余味留得很长。",
         "这是赫雷斯-克塞雷斯-雪莉作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-navarra": {
       "one_line": "饱满酒体，酸度适中。",
@@ -3197,12 +3545,16 @@
       ]
     },
     "appellation-porto": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度适中，单宁紧实——结构不急着讨好你，却把余味留得很长。",
         "这是波特酒产区（杜罗河口）作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-setubal": {
       "one_line": "中等酒体，酸度适中。",
@@ -3217,12 +3569,16 @@
       ]
     },
     "appellation-moncao-melgaco": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "轻盈酒体，酸度清爽。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "浅金的酒液，轻盈酒体。",
+        "酸度清爽——结构不急着讨好你，却把余味留得很长。",
         "这是蒙桑-梅尔加索作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：轻盈"
+      ]
     },
     "region-ahr": {
       "one_line": "轻盈酒体，酸度清爽。",
@@ -3629,12 +3985,16 @@
       ]
     },
     "appellation-itata": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度适中，单宁细致——结构不急着讨好你，却把余味留得很长。",
         "这是伊塔塔（比奥比奥）作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-biobio": {
       "one_line": "轻盈酒体，酸度清爽。",
@@ -3745,12 +4105,16 @@
       ]
     },
     "appellation-szekszard": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度适中，单宁紧实——结构不急着讨好你，却把余味留得很长。",
         "这是塞克萨德作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-dingac-postup": {
       "one_line": "中等酒体，结构平衡。",
@@ -3889,12 +4253,16 @@
       ]
     },
     "appellation-douro-superior": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度适中，单宁紧实——结构不急着讨好你，却把余味留得很长。",
         "这是上杜罗（杜罗河谷东段）作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-carneros": {
       "one_line": "轻盈酒体，酸度清爽。",

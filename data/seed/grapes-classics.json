@@ -1,0 +1,571 @@
+{
+  "description": "European classic signature varieties anchoring the appellation network (batch 1, 2026-12-18): 14 varieties referenced ≥2x across region/appellation seeds but absent from the grape seed. Each verified via Wikipedia full-text anchor + VIVC passport cross-check (vivc.de); structure levels only where the article states them — otherwise left neutral for the engine. Same field contract as grapes.json; merged by getGrapes().",
+  "varieties": [
+    {
+      "id": "touriga-nacional",
+      "zh": "图尔加·纳西奥纳尔",
+      "en": "Touriga Nacional",
+      "color": "red",
+      "origin": "葡萄牙；被许多人视为葡萄牙最红的品种，波特酒混酿的核心，日益用于杜罗与道姆恰亚（Dão）餐酒（Wikipedia）",
+      "parents": "无marker确认亲本记录（VIVC 护照未列）",
+      "traits": {
+        "berry": "果实小、产量低——商业品种中最低之列（Wikipedia）",
+        "climate": "杜罗河谷陡峭片岩（schist）葡萄园，酷热；「多于石而少于土」（Wikipedia）"
+      },
+      "cultivation": "科学家正进行克隆选育以改善授粉，目标产量 +15%、糖分 +10%（Wikipedia）",
+      "flavor": {
+        "aroma": [
+          "黑水果（浓缩）"
+        ],
+        "tannin": "高"
+      },
+      "typical_regions": [
+        "appellation-porto",
+        "region-douro",
+        "region-dao",
+        "region-alentejo",
+        "appellation-douro-superior",
+        "region-lisboa"
+      ],
+      "winemaking": "在顶级波特酒混酿中扮演主要角色；小果低产使风味浓缩（Wikipedia）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Touriga Nacional",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 12594,
+        "prime_name": "TOURIGA NACIONAL",
+        "origin_country": "PORTUGAL",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12594",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Touriga Nacional》(Q1503069) 全文锚点核验（存在+波特混酿+高单宁/黑水果浓缩+杜罗片岩）2026-12-18；VIVC #12594 护照交叉核验"
+    },
+    {
+      "id": "cinsault",
+      "zh": "神索",
+      "en": "Cinsault",
+      "color": "red",
+      "synonyms": [
+        "Cinsaut",
+        "Ottavianello（意大利语境）",
+        "Hermitage（南非旧称，Pinotage 命名来源）"
+      ],
+      "origin": "古老品种；可能起源埃罗（Hérault），或由东地中海贸易商传入（Wikipedia）；现重要种植于朗格多-鲁西永及前法兰西殖民地阿尔及利亚、黎巴嫩、摩洛哥",
+      "parents": "最著名的杂交后代为 Pinotage（在南非以 Hermitage 之名）（Wikipedia）；自身无 marker 确认亲本记录（VIVC）",
+      "traits": {
+        "climate": "耐热耐旱——阿尔及利亚因其抗旱性广泛使用（Wikipedia）"
+      },
+      "cultivation": "高产；法国第四大种植品种（Wikipedia）",
+      "flavor": {},
+      "typical_regions": [
+        "appellation-cotes-de-provence",
+        "appellation-tavel",
+        "region-provence",
+        "region-bekaa",
+        "appellation-itata"
+      ],
+      "winemaking": "常与 Grenache、Carignan 混酿以增添柔和度与芳香（Wikipedia）；在最南部炎热产区产出轻酒体果味主导风格（Wikipedia）；意大利称 Ottavianello，仅 Ostuni Ottavianello 一个小 DOC（年产量不足千箱）（Wikipedia）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Cinsaut",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 2672,
+        "prime_name": "CINSAUT",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=2672",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Cinsaut》(Q1092578，Cinsault  redirects) 全文锚点核验（存在+产地分布+混酿角色+Pinotage 渊源）2026-12-18；VIVC #2672 护照交叉核验"
+    },
+    {
+      "id": "blaufraenkisch",
+      "zh": "蓝佛朗克",
+      "en": "Blaufränkisch",
+      "color": "red",
+      "synonyms": [
+        "Frankovka（捷克语境）",
+        "Frankovka modrá（斯洛伐克语境）",
+        "Lemberger（美洲语境）",
+        "Blauer Limberger（美洲语境）"
+      ],
+      "origin": "作物学家认为可能起源达尔马提亚经奥地利至匈牙利一带（Wikipedia）；VIVC 起源国记录 SLOVENIA；现广植于中欧——奥地利、捷克（南摩拉维亚）、德国、斯洛伐克、克罗地亚、塞尔维亚及匈牙利 Sopron/Villány/Szekszárd/Eger 等产区（Wikipedia）",
+      "parents": "Gouais blanc（Weißer Heunisch，父本）× Blaue Zimmettraube（母本）（Wikipedia DNA 研究；与 VIVC marker 记录 ZIMMETTRAUBE BLAU X HEUNISCH WEISS 一致）",
+      "traits": {
+        "climate": "晚熟（Wikipedia）"
+      },
+      "flavor": {
+        "aroma": [
+          "香料（明显辛香 character）"
+        ],
+        "tannin": "高"
+      },
+      "typical_regions": [
+        "region-burgenland",
+        "region-eger",
+        "appellation-szekszard",
+        "region-neusiedlersee",
+        "region-villany",
+        "region-wurttemberg"
+      ],
+      "winemaking": "匈牙利名酒 Egri Bikavér（公牛血）混酿的重要成分（Wikipedia）；美国亦称 Lemberger，种于宾州、华盛顿州等（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Blaufränkisch",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 1459,
+        "prime_name": "BLAUFRAENKISCH",
+        "origin_country": "SLOVENIA",
+        "pedigree_markers": "ZIMMETTRAUBE BLAU X HEUNISCH WEISS",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=1459",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Blaufränkisch》(Q882859) 全文锚点核验（存在+晚熟高单宁辛香+DNA 亲本+产区分布）2026-12-18；VIVC #1459 护照交叉核验（marker 确认亲本，与 Wikipedia DNA 记录一致）"
+    },
+    {
+      "id": "carignan",
+      "zh": "佳丽酿",
+      "en": "Carignan",
+      "color": "red",
+      "synonyms": [
+        "Mazuelo（西班牙语境）",
+        "Cariñena（阿拉贡语境）",
+        "Bovale Grande（撒丁语境）",
+        "Samsó（加泰罗尼亚语境——条目指出此名有争议：法国另有 Samsó 指 Cinsault）",
+        "Carignane",
+        "Carignano（意大利语境）"
+      ],
+      "origin": "原产西班牙阿拉贡 Cariñena 一带，后移植至撒丁、意大利各地、法国、阿尔及利亚及大部分新大陆（Wikipedia）；VIVC 起源国字段记录 FRANCE——两口径并存记录",
+      "parents": "CASTELLANA BLANCA × ?（VIVC marker 确认，full pedigree）",
+      "traits": {
+        "climate": "晚芽晚熟，需温暖气候才能完全生理成熟（Wikipedia）"
+      },
+      "cultivation": "产量极高（约 200 hl/ha）；1988 年曾为法国最广制品种（167,000 公顷），2000 年降至 95,700 公顷被 Merlot 超越（Wikipedia）",
+      "flavor": {
+        "acidity": "高",
+        "tannin": "高"
+      },
+      "typical_regions": [
+        "appellation-corbieres",
+        "appellation-cotes-du-roussillon-villages",
+        "appellation-pic-saint-loup",
+        "region-priorat",
+        "region-maule"
+      ],
+      "winemaking": "天然高酸、高单宁与涩感，酿出精细优雅风格需要功力（Wikipedia）；在里奥哈，Mazuelo 多为次要混酿品种，为 Tempranillo 基酒增添酸度（Wikipedia）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Carignan",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 2098,
+        "prime_name": "CARIGNAN NOIR",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "CASTELLANA BLANCA X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=2098",
+        "accessed": "2026-12-18",
+        "note": "Wikipedia 记西班牙（阿拉贡 Cariñena）起源；VIVC 起源国字段为 FRANCE——并存记录，不作裁决"
+      },
+      "verification_evidence": "Wikipedia《Carignan》(Q251054) 全文锚点核验（存在+西班牙起源+高酸高单宁+产量史）2026-12-18；VIVC #2098（CARIGNAN NOIR）护照交叉核验"
+    },
+    {
+      "id": "pinot-meunier",
+      "zh": "皮诺穆尼耶",
+      "en": "Pinot Meunier",
+      "color": "red",
+      "synonyms": [
+        "Meunier",
+        "Schwarzriesling（德语语境）"
+      ],
+      "origin": "法国；香槟区三大法定品种之一（另两个为 Pinot Noir 与 Chardonnay）（Wikipedia）",
+      "parents": "Pinot 的嵌合突变体：内部细胞层为接近 Pinot Noir/Pinot Gris 的基因型，外层表皮为突变基因型（Wikipedia）；VIVC 记录 PINOT NOIR MUTATION——一致",
+      "cultivation": "部分克隆完全无毛（嵌合突变），促使作物学家加强 Meunier 与 Pinot Noir 的关联研究（Wikipedia）；澳洲研究发现 VvGAI1 突变使其对赤霉素无响应（Wikipedia）",
+      "flavor": {},
+      "typical_regions": [
+        "region-champagne",
+        "appellation-vallee-de-la-marne",
+        "region-sussex"
+      ],
+      "winemaking": "曾长期被香槟生产者忽视（偏好强调两个「贵族品种」），如今因其为香槟贡献的酒体与浓郁度正获得认可（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Pinot Meunier",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 9278,
+        "prime_name": "PINOT MEUNIER",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "PINOT NOIR MUTATION",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9278",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Pinot Meunier》(Q947208) 全文锚点核验（存在+香槟三品种+嵌合突变）2026-12-18；VIVC #9278 护照交叉核验（突变记录一致）"
+    },
+    {
+      "id": "pedro-ximenez",
+      "zh": "佩德罗·希梅内斯",
+      "en": "Pedro Ximénez",
+      "color": "white",
+      "synonyms": [
+        "PX"
+      ],
+      "origin": "西班牙；作物学家认为可能起源安达卢西亚南部，至少 17 世纪初已在当地种植（Wikipedia）；历史上有加那利/马德拉起源说及德国引入说等传说，均非定论（Wikipedia History）",
+      "parents": "HEBEN × ?（VIVC marker 确认，full pedigree）",
+      "traits": {
+        "climate": "在西澳 Swan Valley 因炎热气候生长条件而 thrive（Wikipedia）"
+      },
+      "cultivation": "需要肥沃土壤与短修剪（Wikipedia）",
+      "flavor": {},
+      "typical_regions": [
+        "appellation-montilla-moriles",
+        "appellation-jerez-xeres-sherry",
+        "region-jerez"
+      ],
+      "winemaking": "Montilla-Moriles DO：葡萄经烈日风干浓缩糖分（类似稻草酒工艺），酿 intensely sweet 深色甜点雪莉——浓黑液体带葡萄干与糖蜜味（Wikipedia）；亦用于混酿、贵腐甜点酒与加强酒（Wikipedia）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Pedro Ximénez",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 9080,
+        "prime_name": "PEDRO XIMENEZ",
+        "origin_country": "SPAIN",
+        "pedigree_markers": "HEBEN X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9080",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Pedro Ximénez》(Q1930535) 全文锚点核验（存在+安达卢西亚起源+风干甜酒工艺）2026-12-18；VIVC #9080 护照交叉核验"
+    },
+    {
+      "id": "gamay",
+      "zh": "佳美",
+      "en": "Gamay",
+      "color": "red",
+      "synonyms": [
+        "Gamay Noir à Jus Blanc（全名）",
+        "Gamay Noir"
+      ],
+      "origin": "法国；以勃艮第的 Beaujolais 与卢瓦尔河谷图尔一带最为著名（Wikipedia）",
+      "parents": "HEUNISCH WEISS × PINOT（VIVC marker 确认，full pedigree；Wikipedia 摘录未载此杂交——VIVC 单源）",
+      "traits": {
+        "berry": "紫色果皮；比 Pinot Noir 约早两周成熟、更易栽培（Wikipedia 历史对比）",
+        "climate": "树势极强；碱性土中扎根不深，生长季水分胁迫明显（Wikipedia）"
+      },
+      "flavor": {
+        "aroma": [
+          "草莓/覆盆子（明亮碎果，碳酸浸渍）",
+          "丁香/紫罗兰（深层花香）"
+        ],
+        "acidity": "高"
+      },
+      "typical_regions": [
+        "region-beaujolais",
+        "appellation-morgon"
+      ],
+      "winemaking": "碳酸浸渍柔化天然高酸并产出明亮红果与花香（Wikipedia）；酸性土壤有助于柔化其天然高酸（Wikipedia）",
+      "notes": "历史轶事：勃艮第公爵 Philippe the Good 曾两次发布针对 Gamay 的禁令（Wikipedia）",
+      "related_variables": [
+        "v03-variety",
+        "v04-terroir"
+      ],
+      "wiki_title": "Gamay",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 4377,
+        "prime_name": "GAMAY NOIR",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "HEUNISCH WEISS X PINOT",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=4377",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Gamay》(Q12982) 全文锚点核验（存在+Beaujolais/卢瓦尔+高酸+碳酸浸渍）2026-12-18；VIVC #4377（GAMAY NOIR）护照交叉核验"
+    },
+    {
+      "id": "corvina",
+      "zh": "科维纳",
+      "en": "Corvina",
+      "color": "red",
+      "synonyms": [
+        "Corvina Veronese",
+        "Cruina"
+      ],
+      "origin": "意大利；2010 年全球种植面积 7,495 公顷，除阿根廷 19 公顷外全部位于威内托（Wikipedia）",
+      "parents": "无 marker 确认亲本记录（VIVC）；历史上在威内托常与 Corvinone 混淆，DNA 分析证实为两个独立品种（Wikipedia）",
+      "traits": {
+        "berry": "果实小、单宁与色素萃取低，但果皮厚——利于风干与防腐（Wikipedia）",
+        "climate": "晚熟；易高产，可能损害酒质（Wikipedia）"
+      },
+      "flavor": {
+        "aroma": [
+          "苦杏仁（微苦杏仁调）",
+          "温和果味（区域酒语境）"
+        ],
+        "acidity": "高",
+        "tannin": "低",
+        "body": "轻至中"
+      },
+      "typical_regions": [
+        "appellation-amarone-valpolicella",
+        "region-veneto"
+      ],
+      "winemaking": "与其他葡萄共酿 Bardolino 与 Valpolicella 轻红区域酒（温和果味带杏仁 hint）；酒色浅绯、天然高酸可致微酸涩（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Corvina",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 2863,
+        "prime_name": "CORVINA VERONESE",
+        "origin_country": "ITALY",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=2863",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Corvina》(Q26145) 全文锚点核验（存在+威内托+高酸低单宁厚皮风干特性）2026-12-18；VIVC #2863（CORVINA VERONESE）护照交叉核验"
+    },
+    {
+      "id": "glera",
+      "zh": "格莱拉",
+      "en": "Glera",
+      "color": "white",
+      "synonyms": [
+        "Prosecco（旧品种名；2009 年欧盟更名为 Glera，以保护 Prosecco 地理标识）"
+      ],
+      "origin": "斯洛文尼亚/意大利起源；可能的里雅斯特附近 Prosecco 村（意希边境传统斯洛文尼亚人村落）（Wikipedia）",
+      "parents": "VULPEA × ?（VIVC marker 确认，full pedigree）；作为亲本与 Cabernet Sauvignon 杂交产生 Incrocio Manzoni 2.15（Wikipedia）",
+      "flavor": {},
+      "typical_regions": [
+        "appellation-prosecco-superiore",
+        "region-veneto",
+        "appellation-king-valley"
+      ],
+      "winemaking": "相当中性的品种，主要栽培用于 Prosecco DOCG/DOC 产区的起泡风格（frizzante/spumante），亦存在静态酒（Wikipedia）；2009 年欧盟将品种名由 Prosecco 改为 Glera（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Glera",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 9741,
+        "prime_name": "GLERA",
+        "origin_country": "ITALY",
+        "pedigree_markers": "VULPEA X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9741",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Glera》(Q1530756) 全文锚点核验（存在+2009 更名+起泡用途）2026-12-18；VIVC #9741 护照交叉核验"
+    },
+    {
+      "id": "montepulciano",
+      "zh": "蒙特普尔恰诺",
+      "en": "Montepulciano",
+      "color": "red",
+      "origin": "意大利；仅次于 Sangiovese 的第二广布本土品种（Wikipedia）；因晚熟、早采易带青生味，北部罕见（Wikipedia）",
+      "parents": "无 marker 确认亲本记录（VIVC）",
+      "traits": {
+        "climate": "晚熟；充分成熟时色深、萃取物与酒精度明显（Wikipedia）"
+      },
+      "cultivation": "高产、色深、结构坚实、广植（Wikipedia）",
+      "flavor": {
+        "aroma": [
+          "李子（Oz Clarke 用语 plummy）"
+        ],
+        "acidity": "中等",
+        "tannin": "中"
+      },
+      "typical_regions": [
+        "appellation-montepulciano-abruzzo",
+        "region-abruzzo"
+      ],
+      "winemaking": "Colline Teramane Montepulciano d'Abruzzo DOCG、Conero、Offida Rosso 及 Montepulciano d'Abruzzo 等 DOC 的首要品种（Wikipedia）；果皮富含色素单宁，可酿深红宝石色或桃红（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Montepulciano (grape)",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 7949,
+        "prime_name": "MONTEPULCIANO",
+        "origin_country": "ITALY",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=7949",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Montepulciano (grape)》(Q1937737) 全文锚点核验（存在+第二广布+中等酸度/色素单宁）2026-12-18；tannin「中」为综合判断（条目：fair amount of pigmented tannins；Oz Clarke：ripe tannins），非条目原文级别；VIVC #7949 护照交叉核验"
+    },
+    {
+      "id": "garganega",
+      "zh": "加格内加",
+      "en": "Garganega",
+      "color": "white",
+      "synonyms": [
+        "Grecanico Dorato（西西里语境）"
+      ],
+      "origin": "意大利；名称意为「来自 Gargano」；广植于威内托，尤其 Verona 与 Vicenza 省；意大利第六大白葡萄品种（Wikipedia）",
+      "parents": "无 marker 确认亲本记录（VIVC）",
+      "traits": {
+        "climate": "倾向晚熟、树势强旺（Wikipedia）；西西里（Grecanico Dorato 名下）晚熟，可产带刺激酸度的酒（Wikipedia）"
+      },
+      "flavor": {
+        "aroma": [
+          "柠檬",
+          "杏仁",
+          "香料"
+        ]
+      },
+      "typical_regions": [
+        "appellation-soave",
+        "region-veneto"
+      ],
+      "winemaking": "Soave 的基础品种，亦为 Gambellara 混酿的重要部分；Soave Classico 区控制产量时可产带柠檬、杏仁与香料调的精细酒（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Garganega",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 4419,
+        "prime_name": "GARGANEGA",
+        "origin_country": "ITALY",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=4419",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Garganega》(Q1422786) 全文锚点核验（存在+Soave 基础+柠檬/杏仁/香料）2026-12-18；VIVC #4419 护照交叉核验"
+    },
+    {
+      "id": "barbera",
+      "zh": "巴贝拉",
+      "en": "Barbera",
+      "color": "red",
+      "origin": "意大利；截至 2000 年为意大利第三大红葡萄品种（次于 Sangiovese 与 Montepulciano）（Wikipedia）",
+      "parents": "? × COCCALONA NERA（VIVC marker 确认，full pedigree；第一亲本未定）",
+      "flavor": {
+        "aroma": [
+          "新鲜红樱桃/黑莓（年轻酒款）",
+          "黑樱桃/黑莓（更成熟果实酿制）"
+        ],
+        "acidity": "高",
+        "tannin": "低",
+        "body": "饱满"
+      },
+      "typical_regions": [
+        "appellation-barbera-asti",
+        "region-piedmont"
+      ],
+      "winemaking": "产量好、色深；最轻盈版本带新鲜与干果香、不宜窖藏；酸果平衡更佳、常经橡木且酒精度较高者（多来自减产栽培）更具窖藏潜力（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Barbera",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 974,
+        "prime_name": "BARBERA NERA",
+        "origin_country": "ITALY",
+        "pedigree_markers": "? X COCCALONA NERA",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=974",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Barbera》(Q807812) 全文锚点核验（存在+第三大红的+高酸低单宁饱满酒体）2026-12-18；VIVC #974（BARBERA NERA）护照交叉核验"
+    },
+    {
+      "id": "palomino-fino",
+      "zh": "帕洛米诺·菲诺",
+      "en": "Palomino Fino",
+      "color": "white",
+      "synonyms": [
+        "Palomino"
+      ],
+      "origin": "西班牙与南非广植；葡萄牙杜罗河谷亦有种植（Wikipedia）",
+      "parents": "无 marker 确认亲本记录（VIVC）",
+      "flavor": {
+        "acidity": "低"
+      },
+      "typical_regions": [
+        "appellation-jerez-xeres-sherry",
+        "region-jerez"
+      ],
+      "winemaking": "以雪莉酒制造最著名，为雪莉的首要用葡萄（子品种 Palomino Fino/Basto/de Jerez 中 Fino 最重要）；发酵基酒低酸低糖——适合雪莉，但静态酒品质 consistently 偏低除非酸化；杜罗河谷用于餐酒与加强酒（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Palomino Fino",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 8888,
+        "prime_name": "PALOMINO FINO",
+        "origin_country": "SPAIN",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=8888",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Palomino Fino》(Q657693，redirect 自 Palomino (grape)) 全文锚点核验（存在+雪莉首要品种+低酸基酒）2026-12-18；VIVC #8888 护照交叉核验"
+    },
+    {
+      "id": "touriga-franca",
+      "zh": "图尔加·弗兰卡",
+      "en": "Touriga Franca",
+      "color": "red",
+      "synonyms": [
+        "Touriga Francesa"
+      ],
+      "origin": "葡萄牙；波特酒主要品种之一（Wikipedia）",
+      "parents": "Mourisco tinto × Touriga Nacional 杂交（Wikipedia）；VIVC marker 记录 MARUFO X TOURIGA NACIONAL——两记录第一亲本名称不同（Mourisco tinto vs Marufo），并存记录不作等同",
+      "cultivation": "产量中等（约 1.5 公斤/株），不如 Touriga Nacional 低（Wikipedia）",
+      "flavor": {
+        "aroma": [
+          "芳香（条目用语：较 Touriga Nacional 更轻盈芳香，为混酿增添精致度）"
+        ]
+      },
+      "typical_regions": [
+        "appellation-porto",
+        "region-douro"
+      ],
+      "winemaking": "波特酒主要混酿品种；较 Touriga Nacional 轻盈芳香，为酒款增添 finesse（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Touriga Francesa",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 12593,
+        "prime_name": "TOURIGA FRANCA",
+        "origin_country": "PORTUGAL",
+        "pedigree_markers": "MARUFO X TOURIGA NACIONAL",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12593",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Touriga Francesa》(Q431045) 全文锚点核验（存在+波特品种+杂交记录）2026-12-18；VIVC #12593 护照交叉核验"
+    }
+  ]
+}
