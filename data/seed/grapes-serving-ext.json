@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "purpose": "R12 侍酒温度回填：仅收录 Wikipedia 全文中有明确侍酒温度陈述的品种",
+    "date": "2026-12-18",
+    "rule": "每条锚定 Wikipedia 原句；无来源支撑的温度不写入（其余品种维持框架第06章区间兜底）"
+  },
+  "posip": {
+    "serving_temp": "14℃（最佳 Smokvica 酒款侍酒温度，Wikipedia《Pošip》原句 served at the temperature of 14 °C）"
+  },
+  "terrano": {
+    "serving_temp": "15–16℃（Kraški teran 传统侍酒温度，Wikipedia《Terrano》原句 should be served at 15–16 °C (59–61 °F)）"
+  }
+}
