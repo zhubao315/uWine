@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_from": "pipelines/sommelier/recommendation.py",
-  "count": 221,
+  "count": 247,
   "grapes": [
     {
       "id": "cabernet-sauvignon",
@@ -804,6 +804,538 @@
       ],
       "aroma": [
         "凉爽产区以覆盆子等红果主导；温暖产区多黑莓、茴香与胡椒气息（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "airén",
+      "name_zh": "阿伊伦",
+      "name_en": "Airén",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "alfrocheiro",
+      "name_zh": "阿尔弗罗切罗",
+      "name_en": "Alfrocheiro",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "arinto",
+      "name_zh": "阿林托",
+      "name_en": "Arinto",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "柠檬Notes的高酸酒款（Wikipedia 原文：high acid wines with lemon notes）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "baga",
+      "name_zh": "巴加",
+      "name_en": "Baga",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "boal",
+      "name_zh": "博阿尔",
+      "name_en": "Boal",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "castelão",
+      "name_zh": "卡斯泰朗",
+      "name_en": "Castelão",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "feteasca-neagra",
+      "name_zh": "黑少女",
+      "name_en": "Fetească Neagră",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [
+        "黑醋栗风味，深宝石红色带 ruby 调（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "friulano",
+      "name_zh": "弗留拉诺",
+      "name_en": "Friulano",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "furmint",
+      "name_zh": "富尔民特",
+      "name_en": "Furmint",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "harslevelu",
+      "name_zh": "哈尔斯莱维乌",
+      "name_en": "Hárslevelű",
+      "type": "grape",
+      "color": "white",
+      "body": "full",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "浓郁的香料、花粉与接骨木花香调（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "kerner",
+      "name_zh": "克内尔",
+      "name_en": "Kerner",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "芳香型白品种；风味似 Riesling 般明亮果味，但酸度更低、口感更饱满（比较级表述，Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "malvazija-istarska",
+      "name_zh": "伊斯特拉马尔瓦西娅",
+      "name_en": "Malvazija Istarska",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "fernao-pires",
+      "name_zh": "费尔朗·皮雷斯",
+      "name_en": "Fernão Pires",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "marsanne",
+      "name_zh": "马桑",
+      "name_en": "Marsanne",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "melon-bourgogne",
+      "name_zh": "穆隆·德·勃艮第",
+      "name_en": "Melon de Bourgogne",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "moristel",
+      "name_zh": "莫里斯特尔",
+      "name_en": "Moristel",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "muscat-ottonel",
+      "name_zh": "奥托内尔麝香",
+      "name_en": "Muscat Ottonel",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "pinotage",
+      "name_zh": "皮诺塔吉",
+      "name_en": "Pinotage",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [
+        "典型深红色酒款带烟熏、灌丛与泥土风味，有时带香蕉与热带果Notes（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "piquepoul-blanc",
+      "name_zh": "白皮卡普",
+      "name_en": "Piquepoul Blanc",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "poulsard",
+      "name_zh": "普莉萨德",
+      "name_en": "Poulsard",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "posip",
+      "name_zh": "波希普",
+      "name_en": "Pošip",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "rkatsiteli",
+      "name_zh": "晚红蜜",
+      "name_en": "Rkatsiteli",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "saperavi",
+      "name_zh": "萨佩拉维",
+      "name_en": "Saperavi",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "savagnin",
+      "name_zh": "萨瓦涅",
+      "name_en": "Savagnin",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "tannat",
+      "name_zh": "丹娜",
+      "name_en": "Tannat",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "vidiano",
+      "name_zh": "维迪亚诺",
+      "name_en": "Vidiano",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "复杂香气：桃、杏、甜瓜、蜂蜜与草本（Wikipedia）"
       ],
       "signature_grapes": [],
       "styles": []
@@ -2673,12 +3205,17 @@
       "name_zh": "米斯卡岱",
       "name_en": "Muscadet",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "梅隆"
@@ -2851,12 +3388,17 @@
       "name_zh": "皮诺葡萄酒（皮克普勒）",
       "name_en": "Picpoul de Pinet",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "皮克普勒白"
@@ -3454,19 +3996,15 @@
       "name_zh": "索蒙塔诺",
       "name_en": "Somontano",
       "type": "appellation",
-      "color": "white",
-      "body": "light",
+      "color": "red",
+      "body": "medium",
       "tannin": "medium",
-      "acidity": "high",
+      "acidity": "medium",
       "sweetness": "dry",
       "food_pairings": [
-        "creamy_sauce",
-        "fried_food",
         "mushroom",
         "poultry",
-        "red_meat",
-        "shellfish",
-        "white_fish"
+        "red_meat"
       ],
       "aroma": [],
       "signature_grapes": [
@@ -4676,15 +5214,16 @@
       "name_zh": "克里特（伊拉克利翁）",
       "name_en": "Crete (Heraklion)",
       "type": "appellation",
-      "color": "red",
+      "color": "white",
       "body": "medium",
-      "tannin": "high",
+      "tannin": "medium",
       "acidity": "medium",
       "sweetness": "dry",
       "food_pairings": [
-        "aged_cheese",
-        "game",
-        "red_meat"
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
       ],
       "aroma": [],
       "signature_grapes": [

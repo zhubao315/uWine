@@ -1,0 +1,877 @@
+{
+  "description": "签名葡萄缺口批次 4（2026-12-18）：剩余单点引用缺口中的可核验品种（葡萄牙/西班牙/罗马尼亚/意大利/匈牙利/德国/法国/克罗地亚/格鲁吉亚/希腊/南非/乌拉圭等）。歧义通用名（muscat/trebbiano/bonarda/lambrusco/melnik 等）跳过并披露。全部 Wikipedia 全文锚点 + VIVC 护照交叉核验。",
+  "varieties": [
+    {
+      "id": "airén",
+      "zh": "阿伊伦",
+      "en": "Airén",
+      "color": "white",
+      "synonyms": [],
+      "origin": "西班牙；2017 年估计为全球第四大种植面积的酿酒葡萄，252,000 公顷（较 218,000 公顷增长）（Wikipedia）；极耐旱与耐病，解释了 phylloxera 危机后的大面积扩种（Wikipedia）",
+      "parents": "VIVC marker 记录：HEBEN X ?（full pedigree）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-la-mancha"
+      ],
+      "winemaking": "历史上几乎全部酒液送往其他地区混酿或用于蒸馏（Wikipedia）；条目未载结构级别 → 中性默认",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Airén",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 157,
+        "prime_name": "AIREN",
+        "origin_country": "SPAIN",
+        "pedigree_markers": "HEBEN X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=157",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Airén》(Q409459) 全文锚点（2017 年 252,000 ha 全球第四 + 耐旱耐病 + 蒸馏/混酿历史）；VIVC #157 AIREN BLANC SPAIN（HEBEN X ?）交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "alfrocheiro",
+      "zh": "阿尔弗罗切罗",
+      "en": "Alfrocheiro",
+      "color": "red",
+      "synonyms": [
+        "Alfrocheiro Preto（VIVC/全名）",
+        "Albarín Negro",
+        "Tinta Francisca de Viseu"
+      ],
+      "origin": "葡萄牙；主植于 Dão DOC 与 Alentejano VR（Wikipedia）",
+      "parents": "VIVC marker 记录：? X SAVAGNIN =TRAMINER（full pedigree；第一亲本未明）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-dao"
+      ],
+      "winemaking": "以能为混酿添加深颜色著称（Wikipedia）；条目未载结构级别 → 中性默认",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Alfrocheiro Preto",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 277,
+        "prime_name": "ALFROCHEIRO",
+        "origin_country": "PORTUGAL",
+        "pedigree_markers": "? X SAVAGNIN =TRAMINER",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=277",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Alfrocheiro Preto》(Q588556) 全文锚点（Dão/Alentejano + 深颜色功能 + 同义词表）；VIVC #277 ALFROCHEIRO NOIR PORTUGAL 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "arinto",
+      "zh": "阿林托",
+      "en": "Arinto",
+      "color": "white",
+      "synonyms": [
+        "Arinto de Bucelas",
+        "Arintho",
+        "Arinto Cercial"
+      ],
+      "origin": "葡萄牙；主植于 Bucelas、Tejo 与 Vinho Verde 产区（Wikipedia）",
+      "parents": "VIVC 无 marker 杂交记录",
+      "flavor": {
+        "aroma": [
+          "柠檬Notes的高酸酒款（Wikipedia 原文：high acid wines with lemon notes）"
+        ],
+        "acidity": "高"
+      },
+      "typical_regions": [
+        "region-vinho-verde"
+      ],
+      "winemaking": "条目原文「It can produce high acid wines with lemon notes」→ acidity 高（能力表述，原文入档）；同义词繁多且部分与其他品种共享名称（条目明示），本条目锚定 Vinho Verde/Tejo 白品种标准记录",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Arinto",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 602,
+        "prime_name": "ARINTO",
+        "origin_country": "PORTUGAL",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=602",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另有 ARINTO DE COLARES #40715、ARINTO DO INTERIOR #17362 等产区记录，本条目锚定标准 leitname。"
+      },
+      "verification_evidence": "Wikipedia《Arinto》(Q358657) 全文锚点（Bucelas/Tejo/Vinho Verde + high acid lemon 原文）；VIVC #602 ARINTO BLANC PORTUGAL 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "baga",
+      "zh": "巴加",
+      "en": "Baga",
+      "color": "red",
+      "synonyms": [],
+      "origin": "葡萄牙（VIVC origin country）；种子接线 region-bairrada（Bairrada 为既有策展数据）",
+      "parents": "VIVC marker 记录：ARINTO DO DAO X ?（full pedigree；第二亲本未明）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-bairrada"
+      ],
+      "winemaking": "条目未载结构级别与风格细节 → 中性默认，档案保持精简不虚构",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": null,
+      "verification_status": "verified",
+      "vivc": {
+        "number": 885,
+        "prime_name": "BAGA",
+        "origin_country": "PORTUGAL",
+        "pedigree_markers": "ARINTO DO DAO X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=885",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "单一来源核验（VIVC）：#885 BAGA NOIR PORTUGAL（ARINTO DO DAO X ?）。披露：Wikipedia「Baga」条目为消歧义页（无葡萄品种条目）；本次查阅的 Wikipedia《Touriga Nacional》同义词表未列 Baga，VIVC 亦以独立记录处理——故不主张 Baga 与 Touriga Nacional 的同一性（无来源支持）。核验日期 2026-12-18"
+    },
+    {
+      "id": "boal",
+      "zh": "博阿尔",
+      "en": "Boal",
+      "color": "white",
+      "synonyms": [
+        "Bual（马德拉酒标英文化拼法）"
+      ],
+      "origin": "葡萄牙；条目原文「a name given to several varieties of grape cultivated in Portugal, notably in the production of medium-rich fortified wines from Madeira Island」——多名共享，马德拉语境为主（Wikipedia）",
+      "parents": "无来源记载——不虚构",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-madeira"
+      ],
+      "winemaking": "马德拉酒标上品种名英文化为 Bual（Wikipedia）；在马德拉品种中甜度介于 Malmsey 与 Sercial/Verdelho 之间（less sweet than Malmsey, more sweet than Sercial or Verdelho）（Wikipedia）——该甜度定位属风格语境，不转换为引擎 sweetness 字段",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Boal (grape)",
+      "verification_status": "verified",
+      "vivc": null,
+      "verification_evidence": "单一来源核验：Wikipedia《Boal (grape)》(Q501200)。披露：条目自述「several varieties」共享此名；VIVC 检索返回 BOAL BARREIRO #1476、BOAL BRANCO #1478 等多条记录，无法从名称确认哪条对应马德拉语境品种——均不予引用。color=white 为推断（条目将其置于马德拉白nPoble品种甜度序列比较中 + VIVC 存在 BRANCO 记录），非直接陈述。核验日期 2026-12-18"
+    },
+    {
+      "id": "castelão",
+      "zh": "卡斯泰朗",
+      "en": "Castelão",
+      "color": "red",
+      "synonyms": [
+        "Periquita（葡萄牙旧称）",
+        "João de Santarém"
+      ],
+      "origin": "葡萄牙；主植于南部沿海地区，但全葡各地均有种植（Wikipedia）",
+      "parents": "VIVC marker 记录：CAYETANA BLANCA X ALFROCHEIRO PRETO（full pedigree）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-lisboa"
+      ],
+      "winemaking": "有时用于 Port 风格酒的酿造（Wikipedia）；条目未载结构级别 → 中性默认",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Castelão (grape)",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 2324,
+        "prime_name": "CASTELAO",
+        "origin_country": "PORTUGAL",
+        "pedigree_markers": "CAYETANA BLANCA X ALFROCHEIRO PRETO",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=2324",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Castelão (grape)》(Q1180756) 全文锚点（Periquita/João de Santarém 别名 + 南部沿海 + Port 用途）；VIVC #2324 CASTELAO NOIR PORTUGAL（CAYETANA BLANCA X ALFROCHEIRO PRETO）交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "feteasca-neagra",
+      "zh": "黑少女",
+      "en": "Fetească Neagră",
+      "color": "red",
+      "synonyms": [
+        "Feteasca Neagra（无变音拼法）"
+      ],
+      "origin": "罗马尼亚古老 pre-phylloxeric 品种，主植于摩尔达维亚、 Muntenia、Oltenia、Banat、北多布罗加及摩尔多瓦共和国；苏联时代在摩尔多瓦故里几近消失，罗马尼亚东部延续种植（Wikipedia）；英文名 Black Maiden（Wikipedia）",
+      "parents": "VIVC 无 marker 杂交记录",
+      "flavor": {
+        "aroma": [
+          "黑醋栗风味，深宝石红色带 ruby 调（Wikipedia）"
+        ]
+      },
+      "typical_regions": [
+        "region-dealu-mare"
+      ],
+      "winemaking": "现多作为单一品种酒生产；过去常与 Cabernet Sauvignon/Merlot 混酿以增加酒体（Wikipedia）；干型/半干/甜型均有，酒精度 12-14%（Wikipedia）；条目未载酸碱级别 → 中性默认",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Fetească neagră",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 4120,
+        "prime_name": "FETEASCA NEAGRA",
+        "origin_country": "ROMANIA",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=4120",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Fetească neagră》(Q1409106) 全文锚点（pre-phylloxeric + 产区分布 + 黑醋栗/12-14% 原文）；VIVC #4120 FETEASCA NEAGRA NOIR ROMANIA 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "friulano",
+      "zh": "弗留拉诺",
+      "en": "Friulano",
+      "color": "white",
+      "synonyms": [
+        "Tocai Friulano（2007 年前旧名）",
+        "Sauvignonasse（旧植物学名）",
+        "Sauvignon Vert"
+      ],
+      "origin": "意大利弗留利（Friuli-Venezia Giulia）为主（Wikipedia《Sauvignonasse》条目）",
+      "parents": "VIVC 无 marker 杂交记录",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-friuli"
+      ],
+      "winemaking": "命名史：2007-03-31 欧洲法院（卢森堡）禁止在酒标使用「Tocai」名，此后弗留利改标 Friulano；但意大利国家葡萄目录中仍官方名 Tocai Friulano（Wikipedia）——双名并行披露",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Sauvignonasse",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 12543,
+        "prime_name": "FRIULANO",
+        "origin_country": "ITALY",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12543",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "单一来源核验（Wikipedia，条目名披露）：《Sauvignonasse》(Q…) 首句「also known as Friulano, Tocai Friulano or Sauvignon Vert」+ 2007 ECJ 命名史；VIVC #12543 FRIULANO BLANC ITALY 交叉（VIVC 用新名）。核验日期 2026-12-18"
+    },
+    {
+      "id": "furmint",
+      "zh": "富尔民特",
+      "en": "Furmint",
+      "color": "white",
+      "synonyms": [
+        "Mainak（别名）"
+      ],
+      "origin": "匈牙利；Tokaj-Hegyalja 产区广泛种植（Wikipedia）；至少自 16 世纪晚期在 Tokaji 地区种植——1571-05-15 文献记载（Wikipedia）",
+      "parents": "VIVC marker 记录：ALBA IMPUTOTATO X HEUNISCH WEISS（full pedigree）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-tokaj"
+      ],
+      "winemaking": "名称或取自 forment（小麦金色），指其酒色（Wikipedia）；用于单一品种干白，亦是 Tokaji 甜酒Principal 品种——甜酒采收可自 10 月下旬开始，常受 Botrytis 影响（Wikipedia）；百年培育出多个克隆，含粉果颜色突变（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Furmint",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 4292,
+        "prime_name": "FURMINT",
+        "origin_country": "HUNGARY",
+        "pedigree_markers": "ALBA IMPUTOTATO X HEUNISCH WEISS",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=4292",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Furmint》(Q940015) 全文锚点（Mainak 别名 + 1571 文献 + forment 名源 + Botrytis 甜酒）；VIVC #4292 FURMINT BLANC HUNGARY（ALBA IMPUTOTATO X HEUNISCH WEISS）交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "harslevelu",
+      "zh": "哈尔斯莱维乌",
+      "en": "Hárslevelű",
+      "color": "white",
+      "synonyms": [
+        "Lipovina（斯洛伐克语）",
+        "Frunza de tei（罗马尼亚语）",
+        "Lindenblättriger（德语）",
+        "Feuille de Tilleul（法语）"
+      ],
+      "origin": "匈牙利；属 Vitis vinifera 的 Pontian Balcanica 分支（Wikipedia）",
+      "parents": "VIVC marker 记录：FURMINT X TZIMLIANSKY BELYI（full pedigree）",
+      "flavor": {
+        "aroma": [
+          "浓郁的香料、花粉与接骨木花香调（Wikipedia）"
+        ],
+        "body": "饱满"
+      },
+      "typical_regions": [
+        "region-tokaj"
+      ],
+      "winemaking": "条目原文：纯品种干酿可产出「dense, full-bodied, green-gold wine with an intense aroma of spice, pollen and elderflowers」→ body 饱满（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Hárslevelű",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 5314,
+        "prime_name": "HARSLEVELUE",
+        "origin_country": "HUNGARY",
+        "pedigree_markers": "FURMINT X TZIMLIANSKY BELYI",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=5314",
+        "accessed": "2026-12-18",
+        "note": "VIVC leitname 拼写为 HARSLEVELUE（无 ő）；与 Furmint 的杂交记录（FURMINT X TZIMLIANSKY BELYI）为 DNA marker 确认。"
+      },
+      "verification_evidence": "Wikipedia《Hárslevelű》(Q979351) 全文锚点（多语名 + Pontian Balcanica + full-bodied 原文）；VIVC #5314 HARSLEVELUE BLANC HUNGARY 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "kerner",
+      "zh": "克内尔",
+      "en": "Kerner",
+      "color": "white",
+      "synonyms": [],
+      "origin": "德国；1929 年由 August Herold 以 Trollinger（红品种，亦名 Schiava grossa/Vernatsch）× Riesling 杂交育成（Wikipedia）",
+      "parents": "Trollinger × Riesling——Wikipedia 与 VIVC marker 记录（SCHIAVA GROSSA X RIESLING RENANO）双源一致",
+      "flavor": {
+        "aroma": [
+          "芳香型白品种；风味似 Riesling 般明亮果味，但酸度更低、口感更饱满（比较级表述，Wikipedia）"
+        ]
+      },
+      "typical_regions": [
+        "region-sachsen"
+      ],
+      "winemaking": "条目对酸度/酒体的表述均为与 Riesling 的比较级（lower acidity / more full taste），非绝对级别 → 引擎保持中性默认，原文入档",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Kerner (grape)",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 6123,
+        "prime_name": "KERNER",
+        "origin_country": "GERMANY",
+        "pedigree_markers": "SCHIAVA GROSSA X RIESLING RENANO",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=6123",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另有 KERNER (4N) #6124（四倍体记录）；检索结果同时返回亲本记录 SCHIAVA GROSSA #10823 / RIESLING WEISS #10077，与条目杂交叙事一致。"
+      },
+      "verification_evidence": "Wikipedia《Kerner (grape)》(Q1400383) 全文锚点（1929 Herold 育种 + Trollinger×Riesling）；VIVC #6123 KERNER BLANC GERMANY 双源一致。核验日期 2026-12-18"
+    },
+    {
+      "id": "malvazija-istarska",
+      "zh": "伊斯特拉马尔瓦西娅",
+      "en": "Malvazija Istarska",
+      "color": "white",
+      "synonyms": [
+        "Malvasia Istriana（意大利语语境）",
+        "Istrian Malvasia（英语语境）"
+      ],
+      "origin": "克罗地亚；名称来自克罗地亚/斯洛文尼亚/意大利分享的 Istria 半岛（Wikipedia《Malvasia》家族条目 Croatian varieties 节）；藤条由威尼斯商人自希腊引入；是克罗地亚 Istria 与北达尔马提亚海岸的主产白品种（Wikipedia）",
+      "parents": "VIVC 无 marker 杂交记录",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-istria"
+      ],
+      "winemaking": "在意大利的 Collio DOC 与 Isonzo DOC（Friuli-Venezia Giulia）亦有种植；Emilia 的 Colli Piacentini 区域用其酿起泡酒（当地称 champagnino）（Wikipedia《Malvasia》条目）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Malvasia",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 7269,
+        "prime_name": "MALVASIA ISTRIANA",
+        "origin_country": "CROATIA",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=7269",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "单一来源核验（Wikipedia，锚点位置披露）：无独立条目，锚定《Malvasia》(Q1165349) 家族条目「Croatian varieties」节 Malvazija Istarska 段落（Istria 命名 + 威尼斯商人引种 + 主产白品种）；VIVC #7269 MALVASIA ISTRIANA BLANC CROATIA 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "fernao-pires",
+      "zh": "费尔朗·皮雷斯",
+      "en": "Fernão Pires",
+      "color": "white",
+      "synonyms": [
+        "Maria Gomes（Bairrada 语境）",
+        "Camarate",
+        "Gaeiro"
+      ],
+      "origin": "葡萄牙；全葡种植，尤以 Tejo 与 Bairrada 著称——在 Bairrada 即称「Maria Gomes」（Wikipedia）",
+      "parents": "VIVC marker 记录：ARINTO DO DAO X ?（full pedigree；第二亲本未明）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-bairrada"
+      ],
+      "winemaking": "条目未载结构级别 → 中性默认；同义词表庞大（Camarate/Fernam Pires/Gaeiro/Maria Gomes 等，Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Fernão Pires",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 4100,
+        "prime_name": "FERNAO PIRES",
+        "origin_country": "PORTUGAL",
+        "pedigree_markers": "ARINTO DO DAO X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=4100",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另有 FERNAO PIRES DE COLARES #40725 产区记录。种子引用「maria gomes (fernão pires)」经同义词 Maria Gomes 解析至本条目。"
+      },
+      "verification_evidence": "Wikipedia《Fernão Pires》(Q489573) 全文锚点（Tejo/Bairrada + 「also known as Maria Gomes」+ 同义词表）；VIVC #4100 FERNAO PIRES BLANC PORTUGAL（ARINTO DO DAO X ?）交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "marsanne",
+      "zh": "马桑",
+      "en": "Marsanne",
+      "color": "white",
+      "synonyms": [
+        "Grosse Roussette（萨瓦语境）"
+      ],
+      "origin": "法国；最常见于北罗讷（Northern Rhône）产区（Wikipedia）；在萨瓦称 grosse roussette（Wikipedia）",
+      "parents": "VIVC 无 marker 杂交记录",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "appellation-hermitage"
+      ],
+      "winemaking": "常与 Roussanne 混酿（Wikipedia）；在过于凉爽处不能充分成熟，产出平淡中性风味酒款；为维持高酸度，酿酒师尝试在完全成熟前采收（Wikipedia）——酸度无绝对级别陈述 → 引擎中性默认",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Marsanne",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 7434,
+        "prime_name": "MARSANNE",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=7434",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Marsanne》(Q1600638) 全文锚点（北罗讷 + Roussanne 混酿 + grosse roussette + 采收时机原文）；VIVC #7434 MARSANNE BLANC FRANCE 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "melon-bourgogne",
+      "zh": "穆隆·德·勃艮第",
+      "en": "Melon de Bourgogne",
+      "color": "white",
+      "synonyms": [
+        "Melon（简称）"
+      ],
+      "origin": "法国；主植于卢瓦尔河谷（Loire Valley），亦见于北美（Wikipedia）",
+      "parents": "无确认来源——不虚构（见 vivc 披露）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "appellation-muscadet"
+      ],
+      "winemaking": "以 Muscadet 白葡萄酒闻名——该酒完全由 Melon 葡萄酿造（Wikipedia）；美国联邦法律禁止美产酒使用「Muscadet」名，只能用葡萄全名或简称「Melon」（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Melon de Bourgogne",
+      "verification_status": "verified",
+      "vivc": null,
+      "verification_evidence": "单一来源核验（延续 Xinomavro 先例）：Wikipedia《Melon de Bourgogne》(Q1417652) 全文锚点。VIVC 披露：leitname 检索 MELON DE BOURGOGNE/MELON BLANC/MUSCADET 均无命中；裸 MELON #7615（BLANC/FRANCE，HEUNISCH WEISS X PINOT）存在但无法仅凭名称确认即本品种——不予引用。核验日期 2026-12-18"
+    },
+    {
+      "id": "moristel",
+      "zh": "莫里斯特尔",
+      "en": "Moristel",
+      "color": "red",
+      "synonyms": [
+        "Concejón",
+        "Juán Ibáñez",
+        "Miguel de Arcos"
+      ],
+      "origin": "西班牙 minor 红品种；主要见于 Aragon 自治区（Wikipedia）",
+      "parents": "VIVC marker 记录：MORATE X ?（full pedigree；第二亲本未明）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "appellation-somontano"
+      ],
+      "winemaking": "Somontano DO 的授权品种之一（Wikipedia）；传统上用于混酿为酒款增添酒体与颜色（Wikipedia）；果穗中等紧密、圆柱形中等果粒带蓝色调（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Moristel",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 12353,
+        "prime_name": "MORISTEL",
+        "origin_country": "SPAIN",
+        "pedigree_markers": "MORATE X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12353",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Moristel》(Q3324130) 全文锚点（Aragon/Somontano 授权 + 混酿功能 + 同义词表）；VIVC #12353 MORISTEL NOIR SPAIN（MORATE X ?）交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "muscat-ottonel",
+      "zh": "奥托内尔麝香",
+      "en": "Muscat Ottonel",
+      "color": "white",
+      "synonyms": [
+        "Muskat-Ottonel（德语）",
+        "Chasselas Saint Fiacre",
+        "Mirisavka"
+      ],
+      "origin": "1852 年由卢瓦尔 grower Moreau-Robert 首植于阿尔萨斯（Alsace）（Wikipedia）； believed to be Chasselas × Muscat de Saumur（旧称 Muscat d'Eisenstadt）的杂交（Wikipedia）——与 VIVC marker 记录（MUSCAT D'EISENSTADT X CHASSELAS）双源一致",
+      "parents": "Chasselas × Muscat de Saumur（Muscat d'Eisenstadt）——Wikipedia 与 VIVC 双源一致",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-rust"
+      ],
+      "winemaking": "麝香家族成员；以奥地利/保加利亚/罗马尼亚/摩尔多瓦/克罗地亚的甜酒用途最负盛名（Wikipedia）；阿尔萨斯允许 Muscat d'Alsace 标注用于 Muscat Ottonel/Muscat blanc à petits grains/Muscat rose à petits grains 任意组合（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Muscat Ottonel",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 8243,
+        "prime_name": "MUSCAT OTTONEL",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "MUSCAT D'EISENSTADT X CHASSELAS",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=8243",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Muscat Ottonel》(Q269102) 全文锚点（1852 Alsace Moreau-Robert + Chasselas×Muscat de Saumur + 甜酒产区列举）；VIVC #8243 MUSCAT OTTONEL BLANC FRANCE 双源一致。注意：本条目为具名独立品种，与被跳过歧义项「裸 muscat（家族名）」不同。核验日期 2026-12-18"
+    },
+    {
+      "id": "pinotage",
+      "zh": "皮诺塔吉",
+      "en": "Pinotage",
+      "color": "red",
+      "synonyms": [],
+      "origin": "南非；1925 年以 Pinot noir × Cinsaut 杂交育成——Cinsaut 当时在南非称「Hermitage」，品种名由此而来（Wikipedia）；南非的签名品种（South Africa's signature variety）（Wikipedia）",
+      "parents": "Pinot noir × Cinsaut——Wikipedia 与 VIVC marker 记录（CINSAUT X PINOT）双源一致",
+      "flavor": {
+        "aroma": [
+          "典型深红色酒款带烟熏、灌丛与泥土风味，有时带香蕉与热带果Notes（Wikipedia）"
+        ]
+      },
+      "typical_regions": [
+        "region-stellenbosch"
+      ],
+      "winemaking": "条目未载结构级别 → 中性默认；Oz Clarke 对南非酿酒师对 Pinotage 态度的分析（条目引用）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Pinotage",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 9286,
+        "prime_name": "PINOTAGE",
+        "origin_country": "SOUTH AFRICA",
+        "pedigree_markers": "CINSAUT X PINOT",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9286",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Pinotage》(Q1504214) 全文锚点（1925 + Hermitage 名源 + signature variety + 风味原文）；VIVC #9286 PINOTAGE NOIR SOUTH AFRICA（CINSAUT X PINOT）双源一致。核验日期 2026-12-18"
+    },
+    {
+      "id": "piquepoul-blanc",
+      "zh": "白皮卡普",
+      "en": "Piquepoul Blanc",
+      "color": "white",
+      "synonyms": [
+        "Picpoul Blanc（拼写变体）",
+        "Picapoll"
+      ],
+      "origin": "法国；主植于罗讷河谷与朗格多克，亦见于西班牙加泰罗尼亚（Wikipedia《Piquepoul》家族条目）",
+      "parents": "VIVC 记录：PIQUEPOUL NOIR MUTATION（非 full pedigree）——白果为黑果 Piquepoul Noir 的突变",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "appellation-picpoul-de-pinet"
+      ],
+      "winemaking": "Piquepoul 家族含黑皮（Noir）与白皮（Blanc/Gris）多个果色记录（Wikipedia）；本条目锚定白果变体，Picpoul-de-Pinet 法定产区即以其命名（种子接线）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Piquepoul",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 9295,
+        "prime_name": "PIQUEPOUL BLANC",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "PIQUEPOUL NOIR MUTATION",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9295",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "单一来源核验（Wikipedia，锚点位置披露）：无独立条目，锚定《Piquepoul》(Q443679) 家族条目（多果色变体 + 产区）；VIVC #9295 PIQUEPOUL BLANC BLANC FRANCE（PIQUEPOUL NOIR MUTATION）交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "poulsard",
+      "zh": "普莉萨德",
+      "en": "Poulsard",
+      "color": "red",
+      "synonyms": [
+        "Ploussard（Pupillin 周边及全 Jura 酒标授权别名）"
+      ],
+      "origin": "法国；Jura 产区红葡萄品种（Wikipedia）",
+      "parents": "VIVC 无 marker 杂交记录",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-jura"
+      ],
+      "winemaking": "虽为黑皮品种，果皮极薄、颜色酚类含量低——即使延长浸皮也酿出颜色非常浅的红葡萄酒（Wikipedia）；条目未载结构级别 → 中性默认",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Poulsard",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 9643,
+        "prime_name": "POULSARD NOIR",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9643",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另有 POULSARD BLANC #9642、POULSARD NOIR MUSQUE #9644 变体记录；本条目锚定条目所述红品种（NOIR）。"
+      },
+      "verification_evidence": "Wikipedia《Poulsard》(Q…) 全文锚点（Ploussard 别名 + 薄皮浅色原文）；VIVC #9643 POULSARD NOIR FRANCE 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "posip",
+      "zh": "波希普",
+      "en": "Pošip",
+      "color": "white",
+      "synonyms": [
+        "Posip（无变音拼法）"
+      ],
+      "origin": "克罗地亚原生（autochthonous）白品种；主植于达尔马提亚的 Korčula 岛，Pelješac 半岛有少量种植（Wikipedia）",
+      "parents": "VIVC marker 记录：ZLATARICA BLATSKA BIJELI X BRATKOVINA BIJE…（full pedigree；记录截断处如实保留）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-dalmatia"
+      ],
+      "winemaking": "条目未载结构级别 → 中性默认",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Pošip",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 16018,
+        "prime_name": "POSIP BIJELI",
+        "origin_country": "CROATIA",
+        "pedigree_markers": "ZLATARICA BLATSKA BIJELI X BRATKOVINA BIJE…",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=16018",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另有 POSIP CRNI #21273（黑果记录）；本条目锚定条目所述白品种（BIJELI）。"
+      },
+      "verification_evidence": "Wikipedia《Pošip》(Q832738) 全文锚点（autochthonous + Korčula/Pelješac）；VIVC #16018 POSIP BIJELI BLANC CROATIA 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "rkatsiteli",
+      "zh": "晚红蜜",
+      "en": "Rkatsiteli",
+      "color": "white",
+      "synonyms": [
+        "Baiyu（中国语境名）"
+      ],
+      "origin": "格鲁吉亚；名称字面意「红茎」或「红角」（Georgian: რქაწითელი）（Wikipedia）；用于酿造白葡萄酒（Wikipedia）",
+      "parents": "VIVC marker 记录：RECONSTRUCTED GENOTPYE 51 (GEORGIA) X ?（full pedigree；VIVC 原文拼写如此，第二亲本未明）",
+      "flavor": {
+        "aroma": [],
+        "acidity": "高"
+      },
+      "typical_regions": [
+        "region-kakheti"
+      ],
+      "winemaking": "条目原文：「The high acidity of the grape is prone to make the wines excessively tart」→ acidity 高；酿酒师尝试尽量晚采以最大化（成熟度）（Wikipedia）；加州 Grand Valley/West Elks AVA 与中国有实验性种植（中国称 Baiyu）（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Rkatsiteli",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 10116,
+        "prime_name": "RKATSITELI",
+        "origin_country": "GEORGIA",
+        "pedigree_markers": "RECONSTRUCTED GENOTPYE 51 (GEORGIA) X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10116",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另有 RKATSITELI (4N) #10117（四倍体记录）。"
+      },
+      "verification_evidence": "Wikipedia《Rkatsiteli》(Q576472) 全文锚点（red stem 名源 + high acidity 原文 + Baiyu）；VIVC #10116 RKATSITELI BLANC GEORGIA 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "saperavi",
+      "zh": "萨佩拉维",
+      "en": "Saperavi",
+      "color": "red",
+      "synonyms": [],
+      "origin": "格鲁吉亚原生；名称字面意「颜料/染色/上色」（Georgian: საფერავი）（Wikipedia）；从格鲁吉亚向外传播（Wikipedia）",
+      "parents": "VIVC 无 marker 杂交记录",
+      "flavor": {
+        "aroma": [],
+        "acidity": "高"
+      },
+      "typical_regions": [
+        "region-kakheti"
+      ],
+      "winemaking": "teinturier 型（果肉亦着色）品种——条目原文「acidic, teinturier-type grape variety」；酒精度 10.5–12.5%、滴定酸度 5–7%（Wikipedia）→ acidity 高（双重原文支撑）；用于酿造格鲁吉亚最负盛名的许多酒款（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Saperavi",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 10708,
+        "prime_name": "SAPERAVI",
+        "origin_country": "GEORGIA",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10708",
+        "accessed": "2026-12-18",
+        "note": "VIVC 另有 SAPERAVI ATENIS #10709 记录。"
+      },
+      "verification_evidence": "Wikipedia《Saperavi》(Q1446649) 全文锚点（teinturier + acidic + 5-7% 滴定酸原文）；VIVC #10708 SAPERAVI NOIR GEORGIA 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "savagnin",
+      "zh": "萨瓦涅",
+      "en": "Savagnin",
+      "color": "white",
+      "synonyms": [
+        "Savagnin Blanc（全名）"
+      ],
+      "origin": "法国 Jura 为主产区（Wikipedia）；VIVC origin country 字段为「?」——披露，不虚构",
+      "parents": "VIVC 无 marker 杂交记录；条目述其基因组不稳定、历史复杂（Wikipedia）",
+      "flavor": {
+        "aroma": []
+      },
+      "typical_regions": [
+        "region-jura"
+      ],
+      "winemaking": "绿皮果粒；Jura 用于酿 Savagnin 酒及著名的 vin jaune（氧化风格）与 vin de paille（稻草酒）（Wikipedia）；命名史：Pierre Galet 曾认为 Traminer 即 Jura 绿皮 Savagnin blanc；Savagnin/Traminer 某支突变为粉果的 Red Traminer/Savagnin rose，进而被认为育成 Gewürztraminer（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Savagnin",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 17636,
+        "prime_name": "SAVAGNIN BLANC",
+        "origin_country": "?",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=17636",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Savagnin》(Q1760900) 全文锚点（Jura + vin jaune/vin de paille + Galet/Traminer 命名史）；VIVC #17636 SAVAGNIN BLANC（origin「?」披露）。核验日期 2026-12-18"
+    },
+    {
+      "id": "tannat",
+      "zh": "丹娜",
+      "en": "Tannat",
+      "color": "red",
+      "synonyms": [],
+      "origin": "历史产于法国西南部 Madiran AOC；现为乌拉圭最突出品种之一，被视为「national grape」（Wikipedia）",
+      "parents": "VIVC 无 marker 杂交记录",
+      "flavor": {
+        "aroma": [],
+        "tannin": "高"
+      },
+      "typical_regions": [
+        "region-canelones"
+      ],
+      "winemaking": "条目原文：「The wine is notable for its very high tannin levels」→ tannin 高；常与 Cabernet Sauvignon/Cabernet franc/Fer 混酿以柔化涩感（Wikipedia）；法国曾为应对其 harsh tannic nature 而发展出 micro-oxygenation（微氧化）技术（Wikipedia）；乌拉圭风格通常比 Madiran 更轻酒体、更低单宁（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Tannat",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 12257,
+        "prime_name": "TANNAT",
+        "origin_country": "FRANCE",
+        "pedigree_markers": "未记录",
+        "full_pedigree": false,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12257",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Tannat》(Q928151) 全文锚点（Madiran/Uruguay national grape + very high tannin 原文 + micro-oxygenation）；VIVC #12257 TANNAT NOIR FRANCE 交叉。核验日期 2026-12-18"
+    },
+    {
+      "id": "vidiano",
+      "zh": "维迪亚诺",
+      "en": "Vidiano",
+      "color": "white",
+      "synonyms": [],
+      "origin": "希腊克里特（Crete）原生白品种，被称为该岛葡萄酒的新星（emerging star）（Wikipedia）；希腊语 Βιδιανό（Wikipedia）",
+      "parents": "VIVC marker 记录：ALBANELLO X ?（full pedigree；第二亲本未明）",
+      "flavor": {
+        "aroma": [
+          "复杂香气：桃、杏、甜瓜、蜂蜜与草本（Wikipedia）"
+        ],
+        "acidity": "中"
+      },
+      "typical_regions": [
+        "appellation-crete-heraklion"
+      ],
+      "winemaking": "条目原文：「high-quality wine with moderate acidity」→ acidity 中（Wikipedia）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Vidiano",
+      "verification_status": "verified",
+      "vivc": {
+        "number": 13063,
+        "prime_name": "VIDIANO",
+        "origin_country": "GREECE",
+        "pedigree_markers": "ALBANELLO X ?",
+        "full_pedigree": true,
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=13063",
+        "accessed": "2026-12-18"
+      },
+      "verification_evidence": "Wikipedia《Vidiano》(Q60754481) 全文锚点（Crete 原生 + moderate acidity + 香气原文）；VIVC #13063 VIDIANO BLANC GREECE（ALBANELLO X ?）交叉。核验日期 2026-12-18"
+    }
+  ]
+}
