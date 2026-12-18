@@ -1,21 +1,19 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
-import StatusPill from '../../components/StatusPill.astro';
-import { getRegions, getWineries, getImages, type RegionEntity } from '../../lib/data';
+import { getRegions, type RegionEntity } from '../../lib/data';
 
 const all = getRegions();
-const wineries = getWineries();
-const images = getImages();
 const countries = all.filter((e) => e.entity_type === 'country');
 const regions = all.filter((e) => e.entity_type === 'region' || e.entity_type === 'appellation');
-const entityName = new Map(all.map((e) => [e.id, e.name.zh]));
 
 // Map island payload discipline: AtlasMap only reads id / name / entity_type /
-// verification_status / attributes.{centroid, centroid_source, size_class,
-// schematic_extent.polygon}. Everything else (aliases, notes, source_ids,
-// license_status, updated_at — ~277 occurrences each) is dead weight in the
-// escaped props attribute. Whitelist instead of spread.
+// parent_ids / verification_status / attributes.{centroid, centroid_source,
+// size_class, schematic_extent.polygon}. Everything else (aliases, notes,
+// license_status, updated_at) is dead weight in the escaped props attribute.
+// Whitelist instead of spread. `source_ids` stays only because RegionEntity
+// requires it and it measures ~1-2 KB across all entities — cheaper than
+// lying to the type system.
 //
 // `withExtent` controls whether schematic polygons ship: the index page map
 // never renders fills (no extent = empty filter, same as before), so it passes
@@ -29,6 +27,7 @@ function mapLite(e: RegionEntity, withExtent = false): RegionEntity {
     name: { zh: e.name.zh, en: e.name.en },
     parent_ids: e.parent_ids,
     verification_status: e.verification_status,
+    source_ids: e.source_ids,
     attributes: {
       centroid: a.centroid,
       centroid_source: a.centroid_source,
@@ -38,12 +37,7 @@ function mapLite(e: RegionEntity, withExtent = false): RegionEntity {
   };
 }
 const regionsLite = regions.map((r) => mapLite(r));
-const wineriesLite = wineries.map((w) => mapLite(w));
 const countriesLite = countries.map((c) => mapLite(c));
-
-function parentLabel(r: RegionEntity): string {
-  return r.parent_ids.map((p) => entityName.get(p) ?? p).join(' › ') || '—';
-}
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
