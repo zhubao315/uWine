@@ -471,9 +471,12 @@ export function getGrapes(): GrapeVariety[] {
   const batch3 = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-batch3.json', { varieties: [] }).varieties ?? [];
   const batch4 = readJson<{ varieties: GrapeVariety[] }>('data/seed/grapes-batch4.json', { varieties: [] }).varieties ?? [];
   const deep = readJson<{ deep: Record<string, Partial<GrapeVariety>> }>('data/seed/grapes-deep.json', { deep: {} }).deep ?? {};
+  // R6: source-backed pairing extensions (Wikipedia-anchored; see grapes-pairing-ext.json _meta)
+  const pairingExt = readJson<Record<string, Partial<GrapeVariety>>>('data/seed/grapes-pairing-ext.json', {});
   const merged = new Map<string, GrapeVariety>();
   for (const g of [...base, ...extra, ...sicily, ...bw, ...greece, ...classics, ...world, ...batch3, ...batch4]) {
-    merged.set(g.id, { ...g, ...(deep[g.id] ?? {}) });
+    const ext = pairingExt[g.id] ?? {};
+    merged.set(g.id, { ...g, ...(deep[g.id] ?? {}), ...ext });
   }
   return [...merged.values()];
 }

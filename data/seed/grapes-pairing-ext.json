@@ -1,0 +1,94 @@
+{
+  "_meta": {
+    "purpose": "R6 餐酒搭配深度扩展：仅收录 Wikipedia 全文中有明确搭配表述的品种",
+    "date": "2026-12-18",
+    "rule": "logic/western 锚定 Wikipedia 原句；chinese 为基于同一结构原理的中菜转译（标注为转译）；无来源支撑的搭配不写入"
+  },
+  "aglianico": {
+    "pairing": {
+      "logic": "酒体饱满、单宁与酸度双高，风味浓郁——Wikipedia：rich flavors 使其适合搭配羊肉等浓郁肉类（rich meats such as lamb）",
+      "chinese": [
+        "烤羊排/孜然羊肉（结构对应 lamb 锚点）",
+        "红烧牛肉（高单宁配蛋白质脂肪）"
+      ],
+      "western": [
+        "烤羊肉（Wikipedia 原句锚点）",
+        "浓郁酱汁肉类"
+      ],
+      "pitfalls": [
+        "年轻紧涩单宁遇清淡菜式会显压味（结构推断，非来源原句）"
+      ]
+    }
+  },
+  "dolcetto": {
+    "pairing": {
+      "logic": "Wikipedia 设有专门 Food pairing 节：轻盈易饮的红葡萄酒，与意面及披萨类菜肴搭配良好（pairs well with pastas and pizza dishes）",
+      "chinese": [
+        "番茄肉酱面（对应 pastas 锚点）",
+        "披萨配餐（原句锚点）"
+      ],
+      "western": [
+        "意面（Wikipedia 原句）",
+        "披萨（Wikipedia 原句）"
+      ]
+    }
+  },
+  "verdicchio": {
+    "pairing": {
+      "logic": "Wikipedia 引 Clarke：Verdicchio 风味的细腻使其能与多种食物良好搭配（pair very well with a variety of foods）——兼容性广而非单点爆发",
+      "chinese": [
+        "清蒸鱼/白灼虾（高酸白葡萄酒通用方向，转译）"
+      ],
+      "western": [
+        "多种菜式兼容（Clarke 锚点，经 Wikipedia 转述）"
+      ]
+    }
+  },
+  "cortese": {
+    "pairing": {
+      "logic": "Wikipedia：中等酸度与轻盈风味使其成为热那亚餐厅偏爱——配利古里亚海岸捕获的本地海鲜；酒款「moderate acidity and light, crisp flavors pair well with the delicate flavors of some fish」",
+      "chinese": [
+        "清蒸海鱼（高酸配细嫩鱼肉，结构转译）"
+      ],
+      "western": [
+        "利古里亚海鲜（Wikipedia 原句锚点）",
+        "细嫩鱼类菜肴（原句锚点）"
+      ]
+    }
+  },
+  "silvaner": {
+    "pairing": {
+      "logic": "Wikipedia：强劲酒款被认为 food-friendly，常带「泥土」（earthy） palate 描述——餐酒兼容型，非特定菜式锚定",
+      "chinese": [
+        "菌菇类菜肴（earthy 风味呼应，转译）"
+      ],
+      "western": [
+        "食物友好型餐酒（Wikipedia 原句锚点，未指定具体菜式）"
+      ]
+    }
+  },
+  "piquepoul-blanc": {
+    "pairing": {
+      "logic": "Wikipedia：低酒精度、高酸度，新鲜柑橘香气被描述为干型、带酸劲且「lip-stinging」（刺唇）——因此适合搭配海鲜（suited for accompanying seafood）",
+      "chinese": [
+        "白灼虾/清蒸贝类（高酸配海鲜，结构转译）"
+      ],
+      "western": [
+        "海鲜（Wikipedia 原句锚点）"
+      ]
+    }
+  },
+  "posip": {
+    "pairing": {
+      "logic": "Wikipedia：鱼类菜肴的天然伴侣（natural companion for fish dishes），亦配 Pršut（达尔马提亚风干火腿）与 Paški sir（帕什奇奶酪等清淡克罗地亚奶酪）",
+      "chinese": [
+        "清蒸鱼（fish dishes 锚点转译）"
+      ],
+      "western": [
+        "鱼类菜肴（Wikipedia 原句）",
+        "Pršut 风干火腿（原句）",
+        "Paški sir 奶酪（原句）"
+      ]
+    }
+  }
+}
