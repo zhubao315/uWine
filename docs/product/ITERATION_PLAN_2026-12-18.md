@@ -19,8 +19,8 @@
 | R9 | U | 无障碍专项：对比度（WCAG AA）、键盘导航、交互组件 aria（GrapeExplorer/SommelierApp/AtlasMap） | 审计清单 + 修复；复测 | ☑ `bb2132e` |
 | R10 | U·性能 | 真实浏览器 CDP 实测关键页（首页/品种索引/Atlas/侍酒师），PERFORMANCE_REPORT.md 更新 | 实测数据入档；回归则优化 | ☑ `b0b961b` |
 | R11 | C | 侍酒/储存指引：仅收录已核验文本中的侍酒陈述（如 Terrano 15–16°C），系统化提取 | 无虚构；每条有出处 | ☑ `4ae46ee` |
-| R12 | U | 侍酒师推荐可解释性 UX（推荐理由展示、偏好编辑流、空状态） | 流程实测；测试 | ☑ `9e3c4e6` |
-| R13 | C | 知识文章深度审计：history/viticulture/winemaking 页现状 + 授权素材扩充 | 内容盘点入档；扩充有出处 | ☑ `7081c30` |
+| R12 | U | 侍酒师推荐可解释性 UX（推荐理由展示、偏好编辑流、空状态） | 流程实测；测试 | ☑ `7081c30` |
+| R13 | C | 知识文章深度审计：history/viticulture/winemaking 页现状 + 授权素材扩充 | 内容盘点入档；扩充有出处 | ☐ |
 | R14 | U | 移动端体验收尾（mobile-experience in-progress → completed 或如实降级） | 视口模拟实测；导航/地图可用 | ☐ |
 | R15 | C | 文库车道扩充：源库存中剩余可发布素材（版权规则内）盘点 + 新条目 | schema 校验；权利状态明确 | ☐ |
 | R16 | U·SEO | JSON-LD（仅真实实体）、meta/OG 完善、sitemap 核查 | 结构化数据抽查；无虚构实体类型 | ☐ |
