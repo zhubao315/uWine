@@ -75,6 +75,30 @@ radar 页 660 个唯一字中 317 个在 core 之外）。每页仍需 core+多�
 4. **235 张产区详情图仍外链 wikimedia**：已 `loading="lazy"`；自托管需分批下载
    （wikimedia 限流 429），列入 backlog 而非本轮。
 
+## 4. R11 复测（2026-12-18 · 迭代轮 · 线上实测）
+
+> 方法同 §2，但目标为 **GitHub Pages 线上站点**（真实网络栈），Chrome headless shell + CDP。
+> 测量窗口：`load` + 1.2s 静置；wire 为 content-length 求和（缓存禁用）。
+
+| 页面 | load | wire | FCP | DCL |
+|------|------|------|-----|-----|
+| `/`（首页） | 106–153ms | **1,419 KB** | 184–208ms | 84–89ms |
+| `/knowledge/grapes/`（品种索引） | 251ms | **1,927–2,009 KB** | 116–120ms | 210–212ms |
+| `/atlas/` | 123–1,238ms* | **1,727 KB** | 112ms | 116–121ms |
+| `/sommelier/` | 133–796ms | **1,406 KB** | 128–312ms | 125–307ms |
+| `/knowledge/grapes/tannat/`（品种详情） | 408ms | **1,517 KB** | 424ms | 336ms |
+| `/knowledge/vt-005/`（知识章节） | 428ms | **1,295 KB** | 432ms | 377ms |
+
+\* Atlas load 时间波动大（123ms vs 1,238ms）——MapLibre `client:idle` 懒加载在测量窗口内是否触发取决于网络时序；wire 字节稳定（1,727 KB），说明地图引擎未计入首屏。
+
+**与 §2 基线对比**：
+- 首页 1,419 KB = 基线持平 ✓
+- Atlas 1,727 KB < 基线 2,020 KB（-293 KB）✓ —— props 白名单 + 懒加载生效
+- 品种索引 1,927–2,009 KB < 基线 3,904 KB* ✓ —— 基线测量窗口内 MapLibre 全量加载（452 KB）+ 近 viewport 葡萄图 ~1.1M；本轮窗口内懒加载未全部触发，属测量口径差异而非回退
+- 侍酒师 1,406 KB ≈ 基线 1,395 KB ✓
+
+**结论**：无回归。所有关键页 wire ≤ 2 MB（含字体 1.1 MB），FCP < 500ms（线上）。
+
 ## 5. 复现方法
 
 ```bash
