@@ -115,3 +115,18 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - 线上实测 7/7 页面：搭配节渲染 + Wikipedia 锚点存在 + 0 JS 错误。
 
 **覆盖率变化**：品种级配对数据 36/108 → **43/108**。剩余未覆盖品种的 Wikipedia 摘录中无明确搭配表述（如 airén/saperavi 仅植物学描述），按「来源支持处扩展」原则不写入。
+
+## R7 — 交叉链接密度审计与孤岛酒庄修复（2026-12-18）✅ `7d4f780`
+
+**审计（749 页全量链接图）**：
+- 链接密度健康：品种页平均出链 18.2、法定产区 21.6、产区 22.8、酒庄 21.0、雷达历史 18.0——零出链页面为 0。
+- **发现 6 个孤岛酒庄页**（无任何入链）：cono-sur、las-moras、ctp-wines、omina-romana、stonefish、terrapura——全部 parent_ids 仅挂国家（betterwine/zhubao 增量）。产区详情页列子级酒庄，但国家页无酒庄节，这些酒庄无处被链接。
+
+**修复**：
+- `atlas/country/[id].astro` 新增「酒庄」节：列出 parent_ids 含该国、且不归属其任何子产区的酒庄（过滤避免与产区页重复）。
+- 6 个孤岛全部获得入链（country-chile×3 / argentina / italy / australia）。
+
+**验证**：
+- 全图重扫 → **孤岛 0**；56/56 酒庄页均有 ≥1 入链。
+- 29,976 链接（+6）0 断链；356 测试 OK；CI 全绿。
+- 线上实测 6/6 国家页酒庄节渲染 + 链接存在。
