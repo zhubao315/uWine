@@ -161,3 +161,19 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **纪律**：每个非待核字段锚定 Wikipedia 篇目；待核字段说明来源缺口。+8 测试（含 Barolo 地质不虚构守卫）。
 
 **验证**：364 测试 OK；30,250 链接 0 断链；线上实测 4/4 页面风土节 + 锚点文本渲染。CI 全绿。
+
+## R10 — 无障碍专项审计（2026-12-18）✅ `b0b961b`
+
+**审计范围**：组件（GrapeExplorer/SommelierApp/AtlasMap/SiteSearch）+ 构建产物 + 设计令牌。
+
+**对比度（WCAG AA 实算）**：
+- ink /72–/85 全部透明度阶梯在 white/ivory/parchment 三种背景上通过 AA（4.78–7.54）。
+- vine-dark 链接 6.42–6.76；白字 on vine-dark 按钮 6.76；ink on sun 徽章 6.60——零违规。
+
+**键盘导航**：全局 `:focus-visible` sun ring 存在；SiteSearch 完整键盘流（/ 打开、方向键、Enter、Esc）；AtlasMap 标签为 Tab 可遍历按钮 + aria-live 状态播报。
+
+**表单与 aria**：SommelierApp 20 个控件全部 `<label>` 包裹（隐式关联）；GrapeExplorer 筛选器 role=group + aria-label；对比勾选框有标签。
+
+**修复**：14 个知识图示缺 alt（种子数据缺口）——全部以 title_zh 补齐；重建后全站 0 张无 alt 图片。
+
+**验证**：+9 测试（test_accessibility.py：alt 覆盖、全令牌对比度数学、focus 规则、组件 aria）。373 测试 OK；30,250 链接 0 断链；CI 全绿。线上实测：vt-005 图片 alt 渲染 + Tab 焦点环（solid 3px）确认。
