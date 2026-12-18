@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_from": "pipelines/sommelier/recommendation.py",
-  "count": 181,
+  "count": 185,
   "grapes": [
     {
       "id": "cabernet-sauvignon",
@@ -993,6 +993,29 @@
       "styles": []
     },
     {
+      "id": "muscat-blanc",
+      "name_zh": "小粒白麝香",
+      "name_en": "Muscat Blanc à Petits Grains",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "麝香家族典型香气（品种成员资格）",
+        "高香型（条目用语 highly aromatic）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
       "id": "nero-davola",
       "name_zh": "黑珍珠",
       "name_en": "Nero d'Avola",
@@ -1137,6 +1160,85 @@
     }
   ],
   "appellations": [
+    {
+      "id": "appellation-samos",
+      "name_zh": "萨摩斯（Samos）",
+      "name_en": "Samos",
+      "type": "appellation",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "sweet",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "小粒白麝香"
+      ],
+      "styles": [
+        "Vin Doux Naturel 甜白",
+        "芳香型干白",
+        "Liastos 稻草酒（passito 风格）"
+      ]
+    },
+    {
+      "id": "appellation-patras",
+      "name_zh": "帕特雷（Patras）",
+      "name_en": "Patras",
+      "type": "appellation",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "low",
+      "sweetness": "sweet",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "马夫罗达芙妮",
+        "小粒白麝香"
+      ],
+      "styles": [
+        "甜红（Mavrodaphne）",
+        "VDN（Muscat Blanc）"
+      ]
+    },
+    {
+      "id": "appellation-mantinea",
+      "name_zh": "曼提尼亚（Mantineia）",
+      "name_en": "Mantineia",
+      "type": "appellation",
+      "color": "pink",
+      "body": "light",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [
+        "莫斯霍菲莱罗"
+      ],
+      "styles": [
+        "Blanc de gris（灰压葡萄酒）",
+        "芳香型白葡萄酒"
+      ]
+    },
     {
       "id": "appellation-pauillac",
       "name_zh": "波亚克",
@@ -2395,7 +2497,7 @@
       "body": null,
       "tannin": null,
       "acidity": null,
-      "sweetness": "dry",
+      "sweetness": "sweet",
       "food_pairings": [],
       "aroma": [],
       "signature_grapes": [
@@ -2577,7 +2679,7 @@
       "body": null,
       "tannin": null,
       "acidity": null,
-      "sweetness": "dry",
+      "sweetness": "sweet",
       "food_pairings": [],
       "aroma": [],
       "signature_grapes": [
@@ -2597,7 +2699,7 @@
       "body": "medium",
       "tannin": "medium",
       "acidity": "medium",
-      "sweetness": "dry",
+      "sweetness": "sweet",
       "food_pairings": [
         "mushroom",
         "poultry",
@@ -2833,7 +2935,7 @@
       "body": "light",
       "tannin": "medium",
       "acidity": "high",
-      "sweetness": "dry",
+      "sweetness": "sweet",
       "food_pairings": [
         "creamy_sauce",
         "fried_food",
@@ -3311,7 +3413,7 @@
       "body": null,
       "tannin": null,
       "acidity": null,
-      "sweetness": "dry",
+      "sweetness": "sweet",
       "food_pairings": [],
       "aroma": [],
       "signature_grapes": [
@@ -3795,7 +3897,7 @@
       "body": "light",
       "tannin": "low",
       "acidity": "high",
-      "sweetness": "dry",
+      "sweetness": "sweet",
       "food_pairings": [
         "creamy_sauce",
         "fried_food",
@@ -4005,12 +4107,17 @@
       "name_zh": "阿斯蒂莫斯卡托",
       "name_en": "Moscato d'Asti",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
-      "sweetness": "dry",
-      "food_pairings": [],
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "sweet",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "白麝香"

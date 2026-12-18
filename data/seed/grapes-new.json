@@ -1,5 +1,5 @@
 {
-  "description": "Four additions to reach the first 24-grape release (Tier-3 indigenous/emerging gems + Carmenere). Same field contract as grapes.json; merged by getGrapes().",
+  "description": "Additions beyond the core 20: Tier-3 indigenous/emerging gems + Carmenere (first 24-grape release), plus Muscat Blanc à Petits Grains (2026-12-18, anchors the Samos/Patras PDO network). Same field contract as grapes.json; merged by getGrapes().",
   "varieties": [
     {
       "id": "assyrtiko",
@@ -159,6 +159,46 @@
       "verification_status": "verified",
       "notes": "误区辨析：佳美娜曾长期被误认梅洛后于 19 世纪末在智利‘被重新发现’（常见叙事，DNA 证实细节待核）；与蛇龙珠（Cabernet Gernischt）基因渊源另有争议，见详情页误区模块。",
       "verification_evidence": "Wikipedia《Carménère》全文锚点核验（存在+英文名）2026-12-16；OIV/VIVC 一手复核为后续升级路径"
+    },
+    {
+      "id": "muscat-blanc",
+      "zh": "小粒白麝香",
+      "en": "Muscat Blanc à Petits Grains",
+      "color": "white",
+      "synonyms": [
+        "Moscato bianco",
+        "Muscat blanc",
+        "Muscat Canelli",
+        "Muscat d'Alsace",
+        "Moscatel de Grano Menudo",
+        "Sárgamuskotály",
+        "Aspro Moschato（希腊名）"
+      ],
+      "origin": "希腊起源；经马赛由希腊人引入法国、罗马人推广；被认定为古希腊 Anathelicon moschaton 与罗马 Apiane 葡萄（Wikipedia）",
+      "parents": "亲本未定（待核）",
+      "traits": {
+        "berry": "果实小、果穗紧密——品种名来源；存在粉/红皮株系（Muscat Rouge/Rose à Petit Grains 按独立品种处理）（Wikipedia）",
+        "climate": "需较长生长季；早芽晚熟（Wikipedia Viticulture）"
+      },
+      "cultivation": "产量低；易感灰霉病、白粉病、虫害与卷叶；澳大利亚以早采酿低酒精度 Moscato 风格（Wikipedia）",
+      "flavor": {
+        "aroma": [
+          "麝香家族典型香气（品种成员资格）",
+          "高香型（条目用语 highly aromatic）"
+        ]
+      },
+      "typical_regions": [
+        "appellation-samos",
+        "appellation-patras",
+        "country-greece"
+      ],
+      "winemaking": "萨摩斯：Vin Doux Naturel、芳香干白与 Liastos 稻草酒，高品质来自海拔 500–1000 米葡萄园；帕特雷：VDN；意大利（Moscato Bianco）：Asti/Moscato d'Asti 与味美思；法国：Frontignan/Beaumes-de-Venise VDN、Clairette de Die、阿尔萨斯干白（Wikipedia Uses）",
+      "related_variables": [
+        "v03-variety"
+      ],
+      "wiki_title": "Muscat Blanc à Petits Grains",
+      "verification_status": "verified",
+      "verification_evidence": "Wikipedia《Muscat Blanc à Petits Grains》(Q1499340) 全文锚点核验（存在+希腊起源+Samos/Patras 用途+Viticulture）2026-12-18；VIVC 搜索未命中（MUSCAT BLANC A PETITS GRAINS 等多种拼写变体），维持单源核验，OIV/VIVC 一手复核为后续升级路径"
     }
   ]
 }

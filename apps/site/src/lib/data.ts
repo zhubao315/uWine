@@ -367,6 +367,7 @@ const REGION_SEED_FILES = [
   'data/seed/appellations-w5.json',
   'data/seed/appellations-w6.json',
   'data/seed/appellations-w7.json',
+  'data/seed/appellations-greece.json',
   'data/seed/regions-jumilla.json',
 ];
 

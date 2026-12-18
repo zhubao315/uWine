@@ -1,0 +1,361 @@
+{
+  "description": "希腊 PDO/PGI 产区档案（2026-12-18；Wikipedia 锚点核验 + 大师班素材；示意边界非官方）",
+  "entities": [
+    {
+      "entity_type": "appellation",
+      "id": "appellation-samos",
+      "name": {
+        "zh": "萨摩斯（Samos）",
+        "en": "Samos",
+        "aliases": [
+          "Samian"
+        ]
+      },
+      "parent_ids": [
+        "country-greece"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          26.8333,
+          37.75
+        ],
+        "centroid_source": "en.wikipedia coordinates claim (Q156882), verbatim",
+        "wiki_title": "Samos",
+        "size_class": "S",
+        "terroir": {
+          "climate": "爱琴海岛地中海气候；高品质葡萄园位于海拔 500–1000 米（Wikipedia《Muscat Blanc à Petits Grains》Uses 节）",
+          "soil": "待核（岛方条目未列明土壤类型）",
+          "terrain": "岛屿地形，含肥沃平原；葡萄园覆盖岛内很大部分（Wikipedia《Samos》）",
+          "human": "萨摩斯酒古代即负盛名、至今酿造（岛方条目）；PDO Samos 法规成立于 1934 年，19 世纪中期麝香葡萄酒走俏欧洲（大师班口径）；新兴独立生产者正转向干型与起泡风格（Wikipedia）"
+        },
+        "grapes": [
+          {
+            "zh": "小粒白麝香",
+            "en": "Muscat Blanc à Petits Grains"
+          }
+        ],
+        "styles": [
+          "Vin Doux Naturel 甜白",
+          "芳香型干白",
+          "Liastos 稻草酒（passito 风格）"
+        ],
+        "qid": "Q156882",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              26.5843,
+              38.3282
+            ],
+            [
+              26.5752,
+              37.9962
+            ],
+            [
+              26.3863,
+              37.8704
+            ],
+            [
+              26.482,
+              37.5734
+            ],
+            [
+              26.7164,
+              37.4181
+            ],
+            [
+              26.9465,
+              37.1808
+            ],
+            [
+              27.135,
+              37.3138
+            ],
+            [
+              27.362,
+              37.4369
+            ],
+            [
+              27.0663,
+              37.7667
+            ],
+            [
+              27.0813,
+              38.0454
+            ],
+            [
+              26.8483,
+              38.0825
+            ],
+            [
+              26.5843,
+              38.3282
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-greece.json title=Samos (Q156882)"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or grape article; existence + wine/grape anchor); coordinates separately tracked",
+            "evidence": "Samos | Q156882 | anchors: 'Muscat wine is made' / 'Samian wine ... still produced'（岛方条目）+ MBPG 条目 Uses 节（Samos VDN/干白/Liastos、海拔 500–1000m）+ 大师班 PDO Samos 1934 法规",
+            "checked_at": "2026-12-18"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata",
+        "src-user-docs"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-patras",
+      "name": {
+        "zh": "帕特雷（Patras）",
+        "en": "Patras",
+        "aliases": []
+      },
+      "parent_ids": [
+        "country-greece"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          21.7333,
+          38.25
+        ],
+        "centroid_source": "en.wikipedia coordinates claim (Q133123), verbatim",
+        "wiki_title": "Patras",
+        "size_class": "S",
+        "terroir": {
+          "climate": "地中海气候（待产区来源逐条复核）",
+          "soil": "待核",
+          "terrain": "沿海城市及腹地；Achaia Clauss 酒庄位于城郊 Petroto 村（Wikipedia《Patras》）",
+          "human": "Achaia Clauss 酒庄 1861 年由巴伐利亚人 Gustav Clauss 创立，以 Mavrodaphne 最著名，藏有希腊最老酒（old mavrodaphne）（城市条目）；当地以 Muscat Blanc à Petits Grains 酿 Vin Doux Naturel（Wikipedia《Muscat Blanc à Petits Grains》）"
+        },
+        "grapes": [
+          {
+            "zh": "马夫罗达芙妮",
+            "en": "Mavrodaphne"
+          },
+          {
+            "zh": "小粒白麝香",
+            "en": "Muscat Blanc à Petits Grains"
+          }
+        ],
+        "styles": [
+          "甜红（Mavrodaphne）",
+          "VDN（Muscat Blanc）"
+        ],
+        "qid": "Q133123",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              22.2186,
+              38.3394
+            ],
+            [
+              22.3293,
+              38.5663
+            ],
+            [
+              21.9267,
+              38.5846
+            ],
+            [
+              21.5802,
+              38.4876
+            ],
+            [
+              21.1419,
+              38.4298
+            ],
+            [
+              21.2776,
+              38.2292
+            ],
+            [
+              21.0176,
+              38.0106
+            ],
+            [
+              21.3109,
+              37.8871
+            ],
+            [
+              21.7309,
+              38.004
+            ],
+            [
+              22.1349,
+              37.993
+            ],
+            [
+              22.1325,
+              38.2079
+            ],
+            [
+              22.2186,
+              38.3394
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-greece.json title=Patras (Q133123)"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or grape article; existence + wine/grape anchor); coordinates separately tracked",
+            "evidence": "Patras | Q133123 | anchors: 'Achaia Clauss wine industry' / 'most famous for its Mavrodaphne'（城市条目）+ MBPG 条目 'Near Patras it is used to produce a Vin Doux Naturel'",
+            "checked_at": "2026-12-18"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata",
+        "src-user-docs"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "entity_type": "appellation",
+      "id": "appellation-mantinea",
+      "name": {
+        "zh": "曼提尼亚（Mantineia）",
+        "en": "Mantineia",
+        "aliases": [
+          "Mantinia"
+        ]
+      },
+      "parent_ids": [
+        "country-greece"
+      ],
+      "related_ids": [],
+      "attributes": {
+        "centroid": [
+          22.3929,
+          37.6176
+        ],
+        "centroid_source": "en.wikipedia coordinates claim (Q1160195, 古城遗址点), verbatim — 非官方 PDO 边界中心",
+        "wiki_title": "Mantinea",
+        "size_class": "S",
+        "terroir": {
+          "climate": "凉爽高地气候倾向——Moschofilero 晚熟且怕热害，适宜凉爽地块（Wikipedia《Moschofilero》：ripens late, problems with hot weather）",
+          "soil": "待核",
+          "terrain": "伯罗奔尼撒 Arcadia 山地（Wikipedia《Moschofilero》：primarily in Peloponnese）；坐标为古城遗址条目声明点",
+          "human": "「Mantineia」PDO 规定 Moschofilero 为其 blanc de gris 葡萄酒的法定品种（Wikipedia《Moschofilero》）"
+        },
+        "grapes": [
+          {
+            "zh": "莫斯霍菲莱罗",
+            "en": "Moschofilero"
+          }
+        ],
+        "styles": [
+          "Blanc de gris（灰压葡萄酒）",
+          "芳香型白葡萄酒"
+        ],
+        "qid": "Q1160195",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "示意范围（由中心点生成的近似轮廓，非官方/法定边界）",
+          "size_class": "S",
+          "approx_radius_km": 45.0,
+          "polygon": [
+            [
+              22.7325,
+              38.2175
+            ],
+            [
+              22.4211,
+              38.0046
+            ],
+            [
+              22.1804,
+              37.9312
+            ],
+            [
+              22.0329,
+              37.6705
+            ],
+            [
+              21.8729,
+              37.3654
+            ],
+            [
+              22.1253,
+              37.3036
+            ],
+            [
+              22.3002,
+              37.3291
+            ],
+            [
+              22.4646,
+              37.3025
+            ],
+            [
+              22.67,
+              37.4474
+            ],
+            [
+              22.7626,
+              37.6877
+            ],
+            [
+              22.68,
+              37.845
+            ],
+            [
+              22.7325,
+              38.2175
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "src-wikidata",
+            "evidence": "data/raw/wikidata-greece.json title=Mantinea (Q1160195)"
+          },
+          "profile": {
+            "status": "verified",
+            "note": "档案摘要待各产区官方来源逐条复核后升级；坐标核验不等于档案核验。",
+            "method": "secondary cross-check vs Wikipedia article (own or grape article; existence + wine/grape anchor); coordinates separately tracked",
+            "evidence": "Mantinea | Q1160195（古城遗址条目，地理锚点）+ Moschofilero 条目锚点：'the grape required to make the \"Mantineia\" PDO blanc de gris wines'",
+            "checked_at": "2026-12-18"
+          }
+        }
+      },
+      "verification_status": "verified",
+      "source_ids": [
+        "src-wikidata"
+      ],
+      "license_status": "open",
+      "updated_at": "2026-12-18T00:00:00Z"
+    }
+  ]
+}

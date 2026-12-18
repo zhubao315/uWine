@@ -432,6 +432,16 @@
       "d": "red_high",
       "s": "red"
     },
+    "muscat-blanc": {
+      "t": [
+        8,
+        10
+      ],
+      "tc": "white_light",
+      "g": "white_light",
+      "d": "white",
+      "s": "white"
+    },
     "nero-davola": {
       "t": [
         16,
@@ -491,6 +501,36 @@
       "g": "red_full",
       "d": "red_high",
       "s": "red"
+    },
+    "appellation-samos": {
+      "t": [
+        6,
+        8
+      ],
+      "tc": "sweet",
+      "g": "sweet",
+      "d": "unknown",
+      "s": "sweet"
+    },
+    "appellation-patras": {
+      "t": [
+        6,
+        8
+      ],
+      "tc": "sweet",
+      "g": "sweet",
+      "d": "unknown",
+      "s": "sweet"
+    },
+    "appellation-mantinea": {
+      "t": [
+        12,
+        16
+      ],
+      "tc": "generic",
+      "g": "generic",
+      "d": "unknown",
+      "s": "generic"
     },
     "appellation-pauillac": {
       "t": [
@@ -2361,6 +2401,19 @@
         "香气：黑樱桃、青椒（未全熟）、香料"
       ]
     },
+    "muscat-blanc": {
+      "one_line": "麝香家族典型香气（品种成员资格）、高香型（条目用语 highly aromatic），中等酒体，酸度适中。",
+      "paragraph": [
+        "浅金的酒液，中等酒体，麝香家族典型香气（品种成员资格）、高香型（条目用语 highly aromatic）的香气在杯口展开。",
+        "酸度适中——结构不急着讨好你，却把余味留得很长。",
+        "这是小粒白麝香作为品种的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等",
+        "香气：麝香家族典型香气（品种成员资格）、高香型（条目用语 highly aromatic）"
+      ]
+    },
     "nero-davola": {
       "one_line": "红色水果、樱桃、草莓，饱满酒体，酸度适中。",
       "paragraph": [
@@ -2437,6 +2490,42 @@
         "颜色：红葡萄酒",
         "酒体：中等",
         "香气：酒香、红果"
+      ]
+    },
+    "appellation-samos": {
+      "one_line": "中等酒体，酸度适中。",
+      "paragraph": [
+        "浅金的酒液，中等酒体。",
+        "酸度适中——结构不急着讨好你，却把余味留得很长。",
+        "这是萨摩斯（Samos）作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等"
+      ]
+    },
+    "appellation-patras": {
+      "one_line": "中等酒体，酸度圆润。",
+      "paragraph": [
+        "明亮的宝石红的酒液，中等酒体。",
+        "酸度圆润，单宁紧实——结构不急着讨好你，却把余味留得很长。",
+        "这是帕特雷（Patras）作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：红葡萄酒",
+        "酒体：中等"
+      ]
+    },
+    "appellation-mantinea": {
+      "one_line": "轻盈酒体，酸度清爽。",
+      "paragraph": [
+        "杯中的酒液，轻盈酒体。",
+        "酸度清爽——结构不急着讨好你，却把余味留得很长。",
+        "这是曼提尼亚（Mantineia）作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
+      ],
+      "basis": [
+        "颜色：未知",
+        "酒体：轻盈"
       ]
     },
     "appellation-pauillac": {
@@ -3776,12 +3865,16 @@
       ]
     },
     "appellation-moscato-dasti": {
-      "one_line": "中等酒体，结构平衡。",
+      "one_line": "中等酒体，酸度适中。",
       "paragraph": [
-        "杯中的酒液，中等酒体。",
+        "浅金的酒液，中等酒体。",
+        "酸度适中——结构不急着讨好你，却把余味留得很长。",
         "这是阿斯蒂莫斯卡托作为产区的典型表达；具体这一瓶，还要等你开瓶后亲自确认。"
       ],
-      "basis": []
+      "basis": [
+        "颜色：白葡萄酒",
+        "酒体：中等"
+      ]
     },
     "appellation-cotes-de-provence": {
       "one_line": "饱满酒体，酸度圆润。",

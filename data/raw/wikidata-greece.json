@@ -1,0 +1,30 @@
+{
+  "source": "en.wikipedia.org MediaWiki API prop=coordinates|pageprops",
+  "license": "Wikipedia text CC BY-SA (coordinates/QIDs/titles only, no article text copied); Wikidata CC0",
+  "accessed": "2026-12-18",
+  "count": 3,
+  "with_coordinates": 3,
+  "records": [
+    {
+      "title": "Mantinea",
+      "qid": "Q1160195",
+      "lat": 37.61764167,
+      "lon": 22.39286944,
+      "source": "en.wikipedia coordinates claim (verbatim)"
+    },
+    {
+      "title": "Patras",
+      "qid": "Q133123",
+      "lat": 38.25,
+      "lon": 21.73333333,
+      "source": "en.wikipedia coordinates claim (verbatim)"
+    },
+    {
+      "title": "Samos",
+      "qid": "Q156882",
+      "lat": 37.75,
+      "lon": 26.83333333,
+      "source": "en.wikipedia coordinates claim (verbatim)"
+    }
+  ]
+}

@@ -187,6 +187,16 @@ def build_appellation_profiles() -> list[dict[str, Any]]:
                 color = match.get("color", "")
                 break
 
+        # Sweetness defaults to dry; curated style tags that explicitly denote
+        # sweet/fortified wines mark the appellation as sweet, so dessert-
+        # pairing logic doesn't mislabel e.g. Samos VDN or Porto as dry.
+        styles_text = " ".join(str(s) for s in styles).lower()
+        sweetness = (
+            "sweet"
+            if any(k in styles_text for k in ("甜", "doux", "vdn", "liastos", "straw"))
+            else "dry"
+        )
+
         profiles.append(
             {
                 "id": aid,
@@ -197,7 +207,7 @@ def build_appellation_profiles() -> list[dict[str, Any]]:
                 "body": body,
                 "tannin": tannin,
                 "acidity": acidity,
-                "sweetness": "dry",
+                "sweetness": sweetness,
                 "signature_grapes": [
                     (sg.get("zh") or sg.get("en")) if isinstance(sg, dict) else str(sg)
                     for sg in sig_grapes[:5]

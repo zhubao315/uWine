@@ -87,5 +87,35 @@ class TestRankingDeterminism(unittest.TestCase):
         self.assertGreaterEqual(len(acidities), 1)
 
 
+class TestSweetnessDerivation(unittest.TestCase):
+    """Appellation sweetness derives from curated style tags (2026-12-18).
+
+    Before this, every appellation was hardcoded "dry", mislabeling sweet
+    regions (Porto, Rutherglen, Samos VDN, ice wine...) in dessert pairing.
+    Grape-level sweetness stays "dry" by design (variety != style).
+    """
+
+    def setUp(self):
+        self.data = json.loads(
+            (ROOT / "data" / "seed" / "sommelier-candidates.json").read_text(encoding="utf-8")
+        )
+
+    def test_sweet_style_appellations_marked_sweet(self):
+        by_id = {c["id"]: c for c in self.data["appellations"]}
+        for aid in ("appellation-samos", "appellation-patras", "appellation-porto",
+                    "appellation-rutherglen", "appellation-niagara-on-the-lake",
+                    "appellation-moscato-dasti", "appellation-montilla-moriles"):
+            self.assertEqual(by_id[aid]["sweetness"], "sweet", aid)
+
+    def test_dry_style_appellations_stay_dry(self):
+        by_id = {c["id"]: c for c in self.data["appellations"]}
+        for aid in ("appellation-mantinea", "appellation-nemea"):
+            self.assertEqual(by_id[aid]["sweetness"], "dry", aid)
+
+    def test_grape_level_sweetness_stays_dry_by_design(self):
+        mb = next(g for g in self.data["grapes"] if g["id"] == "muscat-blanc")
+        self.assertEqual(mb["sweetness"], "dry")
+
+
 if __name__ == "__main__":
     unittest.main()
