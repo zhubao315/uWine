@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "recommended": [
     {
-      "item_id": "intel-6e357702d488a386",
-      "title": "Decanter magazine December 2026 issue: See what's inside",
-      "title_zh": "《Decanter》杂志 2026 年 12 月刊：查看内容",
-      "publisher": "Decanter",
+      "item_id": "intel-626c5333448cb7ab",
+      "title": "宁夏首个水上全景餐酒船引游人 - Sohu",
+      "title_zh": "宁夏首个水上全景餐酒船引游人 - Sohu",
+      "publisher": "Sohu",
       "grade": "D",
-      "score": 54,
-      "url": "https://www.decanter.com/wine/decanter-magazine-december-2026-issue-see-whats-inside/"
+      "score": 46,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LVTE5bDZNVVVXSU90U3RCb1Eyc2NYLXZMWnNoWXo2TUp4SGdaZVNURU9PNTRxRnZCaTN5aEVBeTJsdHAtMVJQMmg5SzVDODhuNVZoZENpdXljQW03WC1CUjctLXZVM1U?oc=5"
     },
     {
-      "item_id": "intel-2f510a38334c3bc6",
-      "title": "Tasting Challenge: The Most Famous Gamay – Beaujolais",
-      "title_zh": "品鉴挑战：最著名的佳美葡萄酒——博若莱",
-      "publisher": "Wine Folly",
-      "grade": "D",
-      "score": 49,
-      "url": "https://winefolly.com/tips/tasting-challenge-beaujolais/"
-    },
-    {
-      "item_id": "intel-23aafc44fc898000",
-      "title": "Tasting Challenge: A Wallet-Friendly Spanish Cava",
-      "title_zh": "品鉴挑战：一款经济实惠的西班牙卡瓦酒",
-      "publisher": "Wine Folly",
-      "grade": "D",
-      "score": 49,
-      "url": "https://winefolly.com/tips/tasting-challenge-a-wallet-friendly-spanish-cava/"
-    },
-    {
-      "item_id": "intel-d0a252ab8d301604",
-      "title": "Napa Valley – Quench The Wildfires With Wine",
-      "title_zh": "纳帕谷——用葡萄酒扑灭野火",
+      "item_id": "intel-29850d9e7db996c8",
+      "title": "Serious About Champagne? Here’s How To Taste It",
+      "title_zh": "对香槟情有独钟？不妨了解一下品鉴香槟的正确方式",
       "publisher": "Wine Folly",
       "grade": "D",
       "score": 46,
-      "url": "https://winefolly.com/tips/napa-valley-wildfires-2020/"
+      "url": "https://winefolly.com/episode/serious-about-champagne-heres-how-to-taste-it/"
     },
     {
-      "item_id": "intel-5a01c6ba06449c87",
-      "title": "Wine Advent Calendar of France (in 12 Bottles)",
-      "title_zh": "法国葡萄酒倒数日历（12 瓶）",
+      "item_id": "intel-f4e333421cf4146f",
+      "title": "AOC Wine: Decoding French Wine Classifications",
+      "title_zh": "AOC 葡萄酒：解读法国葡萄酒分级制度",
       "publisher": "Wine Folly",
       "grade": "D",
       "score": 45,
-      "url": "https://winefolly.com/wine-club/french-wine-advent-calendar/"
+      "url": "https://winefolly.com/deep-dive/what-is-aoc-wine/"
     },
     {
-      "item_id": "intel-c42755bef8e66aef",
-      "title": "Tasting Challenge: Chianti – A Glass of Italy",
-      "title_zh": "品鉴挑战：基安蒂——一杯意大利葡萄酒",
+      "item_id": "intel-64c5a50f2cffbcb8",
+      "title": "Getting Started With The Wines of France (Video)",
+      "title_zh": "法国葡萄酒入门（视频）",
       "publisher": "Wine Folly",
       "grade": "D",
       "score": 45,
-      "url": "https://winefolly.com/tips/tasting-challenge-chianti/"
+      "url": "https://winefolly.com/episode/getting-started-with-the-wines-of-france-video/"
     },
     {
-      "item_id": "intel-6cb43ceb3f9edebe",
-      "title": "Tasting Challenge: The King of German Wine, Riesling",
-      "title_zh": "品鉴挑战：德国葡萄酒之王——雷司令",
+      "item_id": "intel-088d431dfdb753d1",
+      "title": "中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 - MNewsTV",
+      "title_zh": "中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 - MNewsTV",
+      "publisher": "MNewsTV",
+      "grade": "D",
+      "score": 44,
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wTkp3TktXaTRjQ1BWXzVaYTlTZzNpOHdveGJMZjg2UHRoS01RczFPYVRmQmVxUVFsSkVzNmNJWXZrUVAxWEZPYnJqVQ?oc=5"
+    },
+    {
+      "item_id": "intel-5037f90c4834926b",
+      "title": "Wine and Hummus: 9 Delicious Wine and Middle Eastern Pairings",
+      "title_zh": "葡萄酒与鹰嘴豆泥：9种美味的葡萄酒与中东美食搭配",
       "publisher": "Wine Folly",
       "grade": "D",
-      "score": 45,
-      "url": "https://winefolly.com/tips/tasting-challenge-german-riesling/"
+      "score": 43,
+      "url": "https://winefolly.com/wine-pairing/wine-and-hummus-9-delicious-wine-and-middle-eastern-pairings/"
     },
     {
-      "item_id": "intel-9913e0d82ffc8c05",
-      "title": "8 Dark Horse Red Wines from Southern Italy",
-      "title_zh": "来自意大利南部的 8 款黑马红葡萄酒",
+      "item_id": "intel-5f753ac38496ac0a",
+      "title": "Light Strike: Why Wine and Sunlight Don’t Mix",
+      "title_zh": "光照影响：为什么葡萄酒和阳光不相容",
       "publisher": "Wine Folly",
       "grade": "D",
-      "score": 45,
-      "url": "https://winefolly.com/deep-dive/8-dark-horse-red-wines-from-southern-italy/"
+      "score": 43,
+      "url": "https://winefolly.com/deep-dive/light-strike-why-wine-and-sunlight-dont-mix/"
     },
     {
-      "item_id": "intel-ab26b688f75d7b17",
-      "title": "A very Aussie Christmas: Five winemakers share their Christmas Day wine pairings",
-      "title_zh": "浓浓澳式风情的圣诞节：五位酿酒师分享他们的圣诞节葡萄酒搭配",
-      "publisher": "Decanter",
+      "item_id": "intel-f72ee04a1452a656",
+      "title": "The Wine Adventure Guide: 8 Unforgettable Wine Trips",
+      "title_zh": "葡萄酒探险指南：8次难忘的葡萄酒之旅",
+      "publisher": "Wine Folly",
       "grade": "D",
       "score": 42,
-      "url": "https://www.decanter.com/wine/australia/a-very-aussie-christmas-five-winemakers-share-their-wine-and-christmas-day-pairings/"
+      "url": "https://winefolly.com/tips/8-regions-for-an-outdoor-wine-trip/"
     },
     {
-      "item_id": "intel-fbea81392a585a63",
-      "title": "Expand Your Palate With The Wine Tasting Challenge",
-      "title_zh": "通过葡萄酒品鉴挑战拓宽您的味蕾",
+      "item_id": "intel-78b4da63413e2043",
+      "title": "Love Chardonnay? Try Sauvignon Blanc-Sémillon (Video)",
+      "title_zh": "喜欢霞多丽？不妨试试长相思-赛美蓉（视频）",
       "publisher": "Wine Folly",
       "grade": "D",
       "score": 42,
-      "url": "https://winefolly.com/tips/expand-your-palate-with-the-wine-tasting-challenge/"
+      "url": "https://winefolly.com/episode/love-chardonnay-try-sauvignon-blanc-semillon/"
+    },
+    {
+      "item_id": "intel-65b8084fdb74bf89",
+      "title": "What Makes a Good Wine Cellar? Some Organizational Tips",
+      "title_zh": "如何打造一个好的酒窖？一些整理窍门",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 42,
+      "url": "https://winefolly.com/deep-dive/what-makes-a-good-wine-cellar/"
     }
   ],
   "stats": {
@@ -97,10 +97,11 @@
     "grade_distribution": {
       "D": 14
     },
-    "unique_entities": 9,
+    "unique_entities": 4,
     "top_sources": [
       "Wine Folly",
-      "Decanter"
+      "MNewsTV",
+      "Sohu"
     ]
   }
 }

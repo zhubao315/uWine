@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-17T10:45:13Z",
+  "generated_at": "2026-12-18T06:02:00Z",
   "window_days": 7,
   "sources": [
     {
       "source_id": "src-decanter",
       "ok": true,
       "fetched": 50,
-      "kept": 2,
+      "kept": 0,
       "error": null,
       "filtered": 0
     },
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 43,
-      "kept": 0,
+      "fetched": 42,
+      "kept": 1,
       "error": null,
-      "filtered": 42
+      "filtered": 41
     },
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 7,
-      "kept": 0,
+      "fetched": 5,
+      "kept": 1,
       "error": null,
-      "filtered": 3
+      "filtered": 2
     },
     {
       "source_id": "src-jancis-robinson",
@@ -254,6 +254,64 @@
       "title_zh": "宁夏首个水上全景餐酒船引游人 - Sohu",
       "excerpt_zh": "宁夏首个水上全景餐酒船引游人 Sohu",
       "summary_zh": "【内容摘要】据Sohu报道：宁夏首个水上全景餐酒船引游人 - Sohu\n宁夏首个水上全景餐酒船引游人 Sohu\n（发布时间 2026-12-16 · 涉及 贺兰山东麓（宁夏））\n\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-626c5333448cb7ab",
+      "content_hash": "626c5333448cb7ab962dad092278d797a6bd80fdd63d54f6a818f2a33e89c1cd",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "Sohu",
+      "title": "宁夏首个水上全景餐酒船引游人 - Sohu",
+      "summary_excerpt": "宁夏首个水上全景餐酒船引游人 Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LVTE5bDZNVVVXSU90U3RCb1Eyc2NYLXZMWnNoWXo2TUp4SGdaZVNURU9PNTRxRnZCaTN5aEVBeTJsdHAtMVJQMmg5SzVDODhuNVZoZENpdXljQW03WC1CUjctLXZVM1U?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LVTE5bDZNVVVXSU90U3RCb1Eyc2NYLXZMWnNoWXo2TUp4SGdaZVNURU9PNTRxRnZCaTN5aEVBeTJsdHAtMVJQMmg5SzVDODhuNVZoZENpdXljQW03WC1CUjctLXZVM1U?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-16T12:57:08Z",
+      "captured_at": "2026-12-18T06:02:00Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "宁夏"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "宁夏首个水上全景餐酒船引游人 - Sohu",
+      "excerpt_zh": "宁夏首个水上全景餐酒船引游人 Sohu",
+      "summary_zh": "【内容摘要】据Sohu报道：宁夏首个水上全景餐酒船引游人 - Sohu\n宁夏首个水上全景餐酒船引游人 Sohu\n（发布时间 2026-12-16 · 涉及 贺兰山东麓（宁夏））\n\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-088d431dfdb753d1",
+      "content_hash": "088d431dfdb753d17f7423c8c660e41b23ef1db92ec90b3496417d26316a3170",
+      "source_id": "src-google-news-china-wine",
+      "publisher": "MNewsTV",
+      "title": "中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 - MNewsTV",
+      "summary_excerpt": "中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 MNewsTV",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wTkp3TktXaTRjQ1BWXzVaYTlTZzNpOHdveGJMZjg2UHRoS01RczFPYVRmQmVxUVFsSkVzNmNJWXZrUVAxWEZPYnJqVQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wTkp3TktXaTRjQ1BWXzVaYTlTZzNpOHdveGJMZjg2UHRoS01RczFPYVRmQmVxUVFsSkVzNmNJWXZrUVAxWEZPYnJqVQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-16T12:01:34Z",
+      "captured_at": "2026-12-18T06:02:00Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 - MNewsTV",
+      "excerpt_zh": "中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 MNewsTV",
+      "summary_zh": "【内容摘要】据MNewsTV报道：中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 - MNewsTV\n中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 MNewsTV\n（发布时间 2026-12-16 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：中国葡萄酒行业新闻源。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-92b72c5773fbc3e7",
@@ -886,140 +944,6 @@
       "summary_zh": "【内容摘要】据Jancis Robinson报道：勃艮第 2025 – 概览\n来自勃艮第的专员带来了许多好消息，以便让买家为 1 月份的年份酒上市做好准备。\n（发布时间 2026-12-11 · 涉及 勃艮第）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
       "title_zh": "勃艮第 2025 – 概览",
       "excerpt_zh": "来自勃艮第的专员带来了许多好消息，以便让买家为 1 月份的年份酒上市做好准备。"
-    },
-    {
-      "item_id": "intel-39030d803893f168",
-      "content_hash": "39030d803893f1681ae98fdf4b88d5f7f85cd3436c76e1a6e57293f503194420",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Decanter photography competition 2026 winners revealed",
-      "summary_excerpt": "See the winners and runners up...",
-      "url": "https://www.decanter.com/wine/decanter-photography-competition-2026-winners-revealed/",
-      "canonical_url": "https://www.decanter.com/wine/decanter-photography-competition-2026-winners-revealed",
-      "published_at": "2026-12-10T15:01:33Z",
-      "captured_at": "2026-12-17T07:02:51Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：2026 年 Decanter 摄影大赛获奖者揭晓\n查看获奖者和亚军……\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：6 天内发布，仍具参考价值。",
-      "title_zh": "2026 年 Decanter 摄影大赛获奖者揭晓",
-      "excerpt_zh": "查看获奖者和亚军……"
-    },
-    {
-      "item_id": "intel-35823706c4e2f664",
-      "content_hash": "35823706c4e2f664f009ad29bb37796b8946aa6bd9522880ff1ee56bb447e4f2",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Ever wanted to visit a wine region in a Ferrari? Here's how",
-      "summary_excerpt": "Vroooom, vrooom, vrooom...",
-      "url": "https://www.decanter.com/wine/ever-wondered-how-to-visit-a-wine-region-in-a-ferrari-heres-the-answer/",
-      "canonical_url": "https://www.decanter.com/wine/ever-wondered-how-to-visit-a-wine-region-in-a-ferrari-heres-the-answer",
-      "published_at": "2026-12-10T09:24:01Z",
-      "captured_at": "2026-12-17T07:02:51Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：有没有想过驾驶法拉利游览葡萄酒产区？方法如下\n轰隆隆，轰隆隆，轰隆隆……\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：7 天内发布，仍具参考价值。",
-      "title_zh": "有没有想过驾驶法拉利游览葡萄酒产区？方法如下",
-      "excerpt_zh": "轰隆隆，轰隆隆，轰隆隆……"
-    },
-    {
-      "item_id": "intel-b02c722442ff0b12",
-      "content_hash": "b02c722442ff0b1209a71bd9b674648f8e88a93b9b5af348141127fcb6309b86",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Visiting Napa Valley: The top places to dine, stay, sip and socialise in your 30s",
-      "summary_excerpt": "Get the most of travelling to wine country – even with small children...",
-      "url": "https://www.decanter.com/wine/napa-valley/visiting-napa-valley-the-top-places-to-dine-stay-sip-and-socialise-in-your-30s/",
-      "canonical_url": "https://www.decanter.com/wine/napa-valley/visiting-napa-valley-the-top-places-to-dine-stay-sip-and-socialise-in-your-30s",
-      "published_at": "2026-12-10T09:10:56Z",
-      "captured_at": "2026-12-17T07:02:51Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-napa-valley",
-          "name_zh": "纳帕谷",
-          "name_en": "Napa Valley",
-          "matched": "Napa Valley"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：游览纳帕谷：30多岁人士的最佳用餐、住宿、品酒和社交场所\n即使带着幼儿，也能尽情享受葡萄酒产区的旅行……\n（发布时间 2026-12-10 · 涉及 纳帕谷）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
-      "title_zh": "游览纳帕谷：30多岁人士的最佳用餐、住宿、品酒和社交场所",
-      "excerpt_zh": "即使带着幼儿，也能尽情享受葡萄酒产区的旅行……"
-    },
-    {
-      "item_id": "intel-fd9d2566f7a0e453",
-      "content_hash": "fd9d2566f7a0e453162e910bd948a34caa3d1f9a2c6f1412159c15388ded9ec6",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Château Simone: A rare visit to Provence’s most secretive wine estate",
-      "summary_excerpt": "A peek behind the vine-robed curtain...",
-      "url": "https://www.decanter.com/wine/provence/chateau-simone-a-rare-visit-to-provences-most-secretive-wine-estate/",
-      "canonical_url": "https://www.decanter.com/wine/provence/chateau-simone-a-rare-visit-to-provences-most-secretive-wine-estate",
-      "published_at": "2026-12-10T09:01:38Z",
-      "captured_at": "2026-12-17T07:02:51Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-provence",
-          "name_zh": "普罗旺斯",
-          "name_en": "Provence",
-          "matched": "Provence"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：西蒙酒庄：难得一见的普罗旺斯最神秘酒庄之旅\n透过藤蔓帷幕一探究竟……\n（发布时间 2026-12-10 · 涉及 普罗旺斯）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：普罗旺斯。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
-      "title_zh": "西蒙酒庄：难得一见的普罗旺斯最神秘酒庄之旅",
-      "excerpt_zh": "透过藤蔓帷幕一探究竟……"
-    },
-    {
-      "item_id": "intel-f64c177f46b64ed6",
-      "content_hash": "f64c177f46b64ed6108e7fcfb2b3ebac11a5954e05b1f786b1d97812d17e4705",
-      "source_id": "src-jancis-robinson",
-      "publisher": "Jancis Robinson",
-      "title": "Adventures in wine and cheese – an alternative festive selection",
-      "summary_excerpt": "A little Wham, a dance round the standing stones and back to mine for a goodly pile of festive cheese… …",
-      "url": "https://www.jancisrobinson.com/articles/adventures-wine-and-cheese-alternative-festive-selection",
-      "canonical_url": "https://www.jancisrobinson.com/articles/adventures-wine-and-cheese-alternative-festive-selection",
-      "published_at": "2026-12-10T08:45:00Z",
-      "captured_at": "2026-12-17T06:55:40Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：葡萄酒与奶酪的奇妙之旅——别具一格的节日精选\n一点点Wham，在立石周围跳一圈舞，然后回到我的地方，享用一大堆节日奶酪……\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：7 天内发布，仍具参考价值。",
-      "title_zh": "葡萄酒与奶酪的奇妙之旅——别具一格的节日精选",
-      "excerpt_zh": "一点点Wham，在立石周围跳一圈舞，然后回到我的地方，享用一大堆节日奶酪……"
-    },
-    {
-      "item_id": "intel-704c16ab8aabbb00",
-      "content_hash": "704c16ab8aabbb00279fee0ec03ee54343db24d666d6d61d3e3bb3aad8c710ad",
-      "source_id": "src-jancis-robinson",
-      "publisher": "Jancis Robinson",
-      "title": "Napa's 2016 Cabernets at 10 years old",
-      "summary_excerpt": "A fresh look at a heralded vintage – and some of the best wines are still available to purchase.",
-      "url": "https://www.jancisrobinson.com/articles/napas-2016-cabernets-10-years-old",
-      "canonical_url": "https://www.jancisrobinson.com/articles/napas-2016-cabernets-10-years-old",
-      "published_at": "2026-12-10T08:40:00Z",
-      "captured_at": "2026-12-17T06:55:40Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：纳帕 2016 年份赤霞珠 10 年陈酿\n以全新视角看待备受瞩目的年份——一些顶级葡萄酒仍可供选购。\n（发布时间 2026-12-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：7 天内发布，仍具参考价值。",
-      "title_zh": "纳帕 2016 年份赤霞珠 10 年陈酿",
-      "excerpt_zh": "以全新视角看待备受瞩目的年份——一些顶级葡萄酒仍可供选购。"
     }
   ]
 }
