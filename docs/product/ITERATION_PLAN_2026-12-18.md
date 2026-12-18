@@ -8,8 +8,8 @@
 
 | # | 类型 | 范围 | 验收标准 | 状态 |
 |---|------|------|----------|------|
-| R1 | U·修复 | Radar 两个 broken 项核实与修复（news-archive-page / pages-deployment-trigger），feature-status.yaml 与现实对齐 | 无未解释的 broken；yaml 更新；线上抽查通过 | ☐ |
-| R2 | C | 葡萄批次 3：旧世界单点品种（aglianico、dolcetto、primitivo、negroamaro、vermentino、monastrell、silvaner、savagnin、poulsard 等） | Wikipedia 锚点 + VIVC 交叉；未解析数下降；测试通过 | ☐ |
+| R1 | U·修复 | Radar 两个 broken 项核实与修复（news-archive-page / pages-deployment-trigger），feature-status.yaml 与现实对齐 | 无未解释的 broken；yaml 更新；线上抽查通过 | ☑ `018dcfb` |
+| R2 | C | 葡萄批次 3：旧世界单点品种（aglianico、dolcetto、primitivo、negroamaro、vermentino、monastrell、silvaner、savagnin、poulsard 等） | Wikipedia 锚点 + VIVC 交叉；未解析数下降；测试通过 | ☑ primitivo/monastrell 转同义词（Zinfandel/Mourvèdre 实体）；savagnin/poulsard 移批次 4；52→34 |
 | R3 | C | 葡萄批次 4：新世界/其他（zinfandel、pinotage、tannat、bonarda、vidiano、furmint、hárslevelű、rkatsiteli、saperavi、airén、alfrocheiro、castelão、baga、maria gomes、muscat ottonel） | 同 R2；歧义名（裸 trebbiano/malmsey）跳过并披露 | ☐ |
 | R4 | U | GrapeExplorer 能力审计 + 增强（颜色/产区筛选或搜索，视现状定） | 交互可用；测试；线上验证 | ☐ |
 | R5 | U | 站内搜索覆盖审计 + 改进（品种/产区/法定产区/文库/雷达是否全索引） | 覆盖率实测报告；缺口修复 | ☐ |
@@ -32,3 +32,5 @@
 ## 进度日志
 
 - 2026-12-18：计划建立。前置完成：签名葡萄批次 1（`90948da`+`5d724d9`）、批次 2（`b31bcf6`）——≥2x 缺口已清零，剩余 52 个未解析名称全部为 1x 单点或歧义项。
+- 2026-12-18：R1 完成（`018dcfb`）——两个 radar broken 状态核实关账（均早已修复，yaml 陈旧），pin 测试改为「resolved + 证据」断言。
+- 2026-12-18：R2 完成——批次 3 共 14 品种入档（`grapes-batch3.json`）；primitivo→Zinfandel、monastrell→Mourvèdre 经 DNA/条目首句确认为同物异名，转同义词解析而非新增实体；未解析 52→34；333 测试通过、723 页、28,878 链接 0 断链。验收详见 `docs/audit/ITERATION_LOG_2026-12.md`。

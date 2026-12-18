@@ -1,0 +1,44 @@
+# uWine 迭代验收日志（2026-12-18 起）
+
+> 20 轮内容与用户体验迭代计划的滚动验收记录。每轮一节：范围/交付/验证/边界/提交。
+> 计划与进度 → `docs/product/ITERATION_PLAN_2026-12-18.md`。
+
+## R1 · Radar broken 状态关账（U·修复）— ✅ 完成
+
+**范围**：feature-status.yaml 中两个 radar broken 项核实与对齐。
+
+**交付**：
+- `news-archive-page`：死链菜单项早已从 BaseLayout 移除（代码注释在案）；归档实际位于 `/radar/history/`（构建产物 84 个日期页）；dist 全量 grep 确认无裸 `/radar/news/` 链接。状态 broken → completed/verified，附 resolution_note。
+- `pages-deployment-trigger`：P0 修复已合入（`c9db10d` 触发 + `aa5a26f` 等待加固）；2026-12-18 实际运行 fc3e818 步骤级证据：Trigger Pages deployment → success、Wait for Pages build completion → success。状态 broken → completed/verified。
+- BaseLayout 过时 TODO 注释替换为准确说明；pin 测试改为断言「resolved + 必须携带 resolution_note」（状态变更须带证据）。
+
+**验证**：320 测试通过；构建 709 页；28,275 链接 0 断链；GitHub Actions API 步骤级核实。
+**边界**：12-18 无历史归档页属数据驱动行为（采集日 ≠ 发布日），非缺陷。
+**提交**：`018dcfb`
+
+## R2 · 签名葡萄批次 3（C·内容）— ✅ 完成
+
+**范围**：单点引用缺口中的意大利/法国/德国核心品种 + 命名三角品种。计划原列 savagnin/poulsard，执行中移至批次 4；primitivo/monastrell 经核验为同物异名，转为同义词解析（零新增实体）。
+
+**交付**：`data/seed/grapes-batch3.json` — 14 个新品种：
+Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、Nerello Cappuccio、Vermentino（+Rolle 同义）、Mourvèdre（+Monastrell/Mataro 同义）、Macabeo（+Viura/Macabeu 同义）、Xarel·lo、Silvaner、Zinfandel（+Primitivo/Tribidrag/Crljenak/Kratošija 同义）。
+
+**命名三角（DNA/条目首句依据，非推测）**：
+- Zinfandel = Primitivo（1993 Meredith DNA 克隆确认；2008 Kratošija 一致）——VIVC leitname 为 PRIMITIVO #9703（origin BALKAN，与黑山海岸起源叙事一致）；ZINFANDEL 检索无命中已披露。
+- Mourvèdre = Monastrell（条目首句「also known as Mataro or Monastrell」）——VIVC leitname MONASTRELL #7915；MOURVEDRE 仅变体记录，两名并行披露。
+- Macabeo = Viura（条目首句三名并列）——VIVC leitname VIURA #13127（HEBEN X BRUSTIANO FAUX）。
+
+**诚实性纪律**：
+- Nerello Cappuccio 无独立 Wikipedia 条目、VIVC NERELLO CAPPUCCIO 无命中 → vivc: null + 单一来源披露（Xinomavro 先例）；CAPPUCCIO #42229 身份无法确认，明确不予引用。
+- 结构级别仅填条目明示处：Aglianico 饱满/高单宁/高酸（原文「full-bodied with firm tannins and high acidity」）、Verdicchio/Silvaner 高酸、Mourvèdre 中酒体+高单宁（「medium body structure」/「very tannic」原文入档）。Dolcetto 酸度原文为析取区间（moderate or decidedly low）→ 保持中性，不强行定级。
+- Silvaner origin country VIVC=AUSTRIA vs 条目德/阿重心 → 并呈披露；SILVANER BLAU #11804 = GRUEN 突变（VIVC pedigree 字段）披露。
+- DNA 双源一致：Silvaner = Traminer × Österreichisch-Weiß（Wikipedia 与 VIVC marker 记录相同）。
+
+**网络效果**：未解析引用 52 → **34**（-18 个名称：14 实体 + Rolle/Monastrell/Viura/Primitivo 同义解析）；导出 221 候选（+14）；葡萄索引 82。继承抽查：verdicchio-jesi→acidity high、gavi→medium、cava/dry-creek/etna→中性（与条目一致）。
+
+**测试**：+13（333 总通过）——存在性/verified/evidence 日期、VIVC 块形状或 null 披露、接线目标、结构归一化抽查、未定级保持中性断言、披露约束断言（NERELLO CAPPUCCIO miss/CAPPUCCIO #42229/MONASTRELL leitname/ZINFANDEL miss/SILVANER BLAU）、命名三角同义词、18 个种子引用字符串经真实匹配器解析（含颜色指纹定位）、导出集成、加载器注册。
+
+**全链路**：333 测试 ✅ · npm test ✅ · astro check ✅ · 构建 **723 页**（+14）✅ · **28,878 链接 0 断链** ✅ · pipelines validate ✅
+
+**边界**：剩余 34 个未解析名称 = 歧义跳过项（裸 muscat/trebbiano/malmsey/muscadelle/torrontés，维持披露）+ 批次 4 候选（savagnin、poulsard、kerner、moristel、vidiano、alfrocheiro、castelão、maria gomes、baga→TN 同义待核、tannat、bonarda、airén、pinotage、rkatsiteli、saperavi、furmint、hárslevelű、muscat ottonel）。
+**提交**：本次提交（feat(grapes): batch 3）

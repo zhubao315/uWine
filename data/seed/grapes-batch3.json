@@ -1,0 +1,502 @@
+{
+ "description": "签名葡萄缺口批次 3（2026-12-18）：单点引用缺口中的意大利/法国/德国核心品种 + 命名三角品种（Zinfandel=Primitivo、Mourvèdre=Monastrell、Macabeo=Viura）。全部 Wikipedia 全文锚点 + VIVC 护照交叉核验；VIVC 未命中处逐条披露。",
+ "varieties": [
+  {
+   "id": "aglianico",
+   "zh": "阿利亚尼科",
+   "en": "Aglianico",
+   "color": "red",
+   "synonyms": [],
+   "origin": "意大利南部，主产巴西利卡塔与坎帕尼亚（Wikipedia）；传统认为原产希腊，由福基斯人自不明祖先藤培育后带入库迈（Cumae）（Wikipedia）；酿酒师 Denis Dubourdieu 称其「可能是消费历史最长的葡萄」，与 Falernian 酒相关（Wikipedia）；老普林尼对坎帕尼亚红葡萄（与白葡萄 Greco 并列）评价正面（Wikipedia）；卡塞塔省为 Falerno del Massico 的主品种产区（Wikipedia）",
+   "parents": "VIVC 无 marker 杂交记录；条目明示 Aglianicone 并非 Aglianico 的点位突变，但 DNA 分析提示存在关联（Wikipedia）",
+   "flavor": {
+    "aroma": [
+     "陈年后果味更突出、单宁更平衡（Wikipedia）"
+    ],
+    "body": "饱满",
+    "tannin": "高",
+    "acidity": "高"
+   },
+   "typical_regions": [
+    "region-campania"
+   ],
+   "winemaking": "酒体饱满、单宁紧实、酸度高，赋予良好陈年潜力；标志性色泽为深石榴红（deep garnet）（Wikipedia）",
+   "related_variables": [
+    "v03-variety",
+    "v04-terroir"
+   ],
+   "wiki_title": "Aglianico",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 121,
+    "prime_name": "AGLIANICO",
+    "origin_country": "ITALY",
+    "pedigree_markers": "未记录",
+    "full_pedigree": false,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=121",
+    "accessed": "2026-12-18"
+   },
+   "verification_evidence": "Wikipedia《Aglianico》(Q394234) 全文锚点：结构句「full-bodied with firm tannins and high acidity, endowing them with good aging potential」→ body 饱满/tannin 高/acidity 高；VIVC #121 AGLIANICO NOIR ITALY 交叉一致；核验日期 2026-12-18"
+  },
+  {
+   "id": "dolcetto",
+   "zh": "多切托",
+   "en": "Dolcetto",
+   "color": "red",
+   "synonyms": [
+    "Douce Noire（萨瓦语境）",
+    "Charbono（加州旧称）"
+   ],
+   "origin": "意大利西北部皮埃蒙特广泛种植；名称意为「小甜者」，但名源不确定（Wikipedia）；起源两说：11 世纪自法国带入 Monferrato，或原产皮埃蒙特村落 Dogliani（Wikipedia）；意大利之外称 Douce Noire（萨瓦）/Charbono（加州）（Wikipedia）",
+   "parents": "VIVC marker 记录：DOLCETTO BIANCO X MOISSAN（full pedigree）",
+   "flavor": {
+    "aroma": [
+     "黑樱桃/甘草/李子果味，特征性苦杏仁余味（Wikipedia）"
+    ]
+   },
+   "typical_regions": [
+    "region-piedmont"
+   ],
+   "winemaking": "条目原文：「can be tannic and fruity with moderate, or decidedly low, levels of acidity」——酸度处于中/明显偏低区间（两种表述并存，引擎保持中性默认，不强行定级）；通常应在上市后数年内饮用（Wikipedia）",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Dolcetto",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 3626,
+    "prime_name": "DOLCETTO",
+    "origin_country": "ITALY",
+    "pedigree_markers": "DOLCETTO BIANCO X MOISSAN",
+    "full_pedigree": true,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=3626",
+    "accessed": "2026-12-18"
+   },
+   "verification_evidence": "Wikipedia《Dolcetto》(Q1235396) 全文锚点；VIVC #3626 DOLCETTO NOIR ITALY（pedigree DOLCETTO BIANCO X MOISSAN）交叉。酸度原文为析取区间（moderate or decidedly low），按纪律不定级、原文入 notes；核验日期 2026-12-18"
+  },
+  {
+   "id": "negroamaro",
+   "zh": "内格罗阿马罗",
+   "en": "Negroamaro",
+   "color": "red",
+   "synonyms": [
+    "Negro amaro（VIVC 分写拼法）"
+   ],
+   "origin": "意大利南部原生品种；名称意为「黑色且苦」（black [and] bitter）（Wikipedia）",
+   "parents": "VIVC marker 记录：? X MAIOLICA（第一亲本未明，full pedigree 字段为 YES）",
+   "flavor": {
+    "aroma": [
+     "名称即风味暗示：黑而苦（Wikipedia）"
+    ]
+   },
+   "typical_regions": [
+    "region-puglia"
+   ],
+   "winemaking": "可酿颜色极深的葡萄酒（very deep in color）；果穗 300–350 g，椭圆形中大果粒、厚皮、紫黑色（Wikipedia）；条目未载结构级别 → 引擎中性默认",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Negroamaro",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 8456,
+    "prime_name": "NEGRO AMARO",
+    "origin_country": "ITALY",
+    "pedigree_markers": "? X MAIOLICA",
+    "full_pedigree": true,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=8456",
+    "accessed": "2026-12-18",
+    "note": "VIVC leitname 为分写「NEGRO AMARO」；另有 NEGRO AMARO PRECOCE #22314 变体记录，本条目锚定标准记录。"
+   },
+   "verification_evidence": "Wikipedia《Negroamaro》(Q936512) 全文锚点；VIVC #8456 NEGRO AMARO NOIR ITALY（? X MAIOLICA）交叉。条目未载酸/单宁级别，保持中性；核验日期 2026-12-18"
+  },
+  {
+   "id": "verdicchio",
+   "zh": "维蒂奇奥",
+   "en": "Verdicchio",
+   "color": "white",
+   "synonyms": [
+    "Verdicchio Bianco（VIVC 全名）"
+   ],
+   "origin": "意大利；两个 DOC 的主品种——马切拉塔省与安科纳省的 Verdicchio di Matelica 和 Castelli di Jesi（Wikipedia）",
+   "parents": "VIVC 无 marker 杂交记录",
+   "flavor": {
+    "aroma": [
+     "柑橘香调，近乎无色酒体（Wikipedia）"
+    ],
+    "acidity": "高"
+   },
+   "typical_regions": [
+    "appellation-verdicchio-jesi"
+   ],
+   "winemaking": "除静态酒外亦用于起泡酒与稻草酒（straw wine/passito）；DOC 起泡 spumante 中可与 Pecorino、Chardonnay、Trebbiano 混酿（Wikipedia）；可酿近乎无色、酸度显著偏高、柑橘主导的酒款（Wikipedia）",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Verdicchio",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 12963,
+    "prime_name": "VERDICCHIO BIANCO",
+    "origin_country": "ITALY",
+    "pedigree_markers": "未记录",
+    "full_pedigree": false,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12963",
+    "accessed": "2026-12-18"
+   },
+   "verification_evidence": "Wikipedia《Verdicchio》(Q1937755) 全文锚点：「noticeably high acidity」→ acidity 高；VIVC #12963 VERDICCHIO BIANCO BLANC ITALY 交叉。Matelica DOC 无独立实体，接线仅指 Jesi；核验日期 2026-12-18"
+  },
+  {
+   "id": "cortese",
+   "zh": "科尔特塞",
+   "en": "Cortese",
+   "color": "white",
+   "synonyms": [],
+   "origin": "意大利；今天最负盛名的关联是Alessandria Gavi 地区的 DOCG 酒 Cortese di Gavi（Wikipedia）；温和酸度与清淡风味使其成为附近热那亚餐厅配当地利古里亚海鲜的常客（Wikipedia）",
+   "parents": "VIVC 无 marker 杂交记录",
+   "flavor": {
+    "aroma": [
+     "清淡精细风味，宜配细腻鱼鲜（Wikipedia）"
+    ],
+    "acidity": "中"
+   },
+   "typical_regions": [
+    "appellation-gavi"
+   ],
+   "winemaking": "条目原文「moderate acidity and light flavors」→ acidity 中；酒体级别未载 → 中性默认（Wikipedia）",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Cortese",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 2856,
+    "prime_name": "CORTESE",
+    "origin_country": "ITALY",
+    "pedigree_markers": "未记录",
+    "full_pedigree": false,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=2856",
+    "accessed": "2026-12-18",
+    "note": "VIVC 另有 CORTESE NERO #10568（红果记录），本条目锚定白果标准记录 CORTESE #2856。"
+   },
+   "verification_evidence": "Wikipedia《Cortese》(Q1135583) 全文锚点：「moderate acidity」→ acidity 中；VIVC #2856 CORTESE BLANC ITALY 交叉；核验日期 2026-12-18"
+  },
+  {
+   "id": "fiano",
+   "zh": "菲亚诺",
+   "en": "Fiano",
+   "color": "white",
+   "synonyms": [],
+   "origin": "意大利坎帕尼亚；在 Avellino 一带尤为突出，DOCG 酒 Fiano di Avellino 同名产区（Wikipedia）；Avellino 周边榛子园中有著名种植，品鉴者 Jancis Robinson 对其所酿酒款有正面记录（Wikipedia）",
+   "parents": "VIVC 无 marker 杂交记录",
+   "flavor": {
+    "aroma": [
+     "年轻时浓郁芳香带蜂蜜香调；陈年发展出香料与坚果调（Wikipedia）"
+    ]
+   },
+   "typical_regions": [
+    "region-campania"
+   ],
+   "winemaking": "风味强劲、香气集中的白品种；栽培上以产量相对低著称；DOCG 限产最高 10 吨/公顷、最低酒精度 11.5%（Wikipedia）；条目未载结构级别 → 中性默认",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Fiano (grape)",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 4124,
+    "prime_name": "FIANO",
+    "origin_country": "ITALY",
+    "pedigree_markers": "未记录",
+    "full_pedigree": false,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=4124",
+    "accessed": "2026-12-18",
+    "note": "VIVC 另有 FIANO ROSA #40862（粉果记录），本条目锚定标准白果记录。"
+   },
+   "verification_evidence": "Wikipedia《Fiano (grape)》(Q1410399) 全文锚点；VIVC #4124 FIANO BLANC ITALY 交叉。Fiano di Avellino DOCG 无独立实体，接线指 region-campania；核验日期 2026-12-18"
+  },
+  {
+   "id": "rondinella",
+   "zh": "隆迪内拉",
+   "en": "Rondinella",
+   "color": "red",
+   "synonyms": [],
+   "origin": "意大利；全球种植面积约 2,481 公顷，几乎全部位于北部威尼托（Wikipedia）",
+   "parents": "VIVC 无 marker 杂交记录；条目明示 DNA 证据显示 Corvina 为其亲本品种（Rondinella 为子代）（Wikipedia）",
+   "flavor": {},
+   "typical_regions": [
+    "appellation-amarone-valpolicella"
+   ],
+   "winemaking": "Valpolicella 与 Bardolino 酒的组成品种；总是与 Corvina 混酿，作为次要成分，与 Corvinone 和 Molinara 并列（Wikipedia）；条目未载结构级别 → 中性默认",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Rondinella",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 10189,
+    "prime_name": "RONDINELLA",
+    "origin_country": "ITALY",
+    "pedigree_markers": "未记录",
+    "full_pedigree": false,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10189",
+    "accessed": "2026-12-18",
+    "note": "VIVC 另有 RONDINELLA ROSA #26693（粉果记录），本条目锚定标准记录。Valpolicella/Bardolino DOC 无独立实体，接线指 Amarone/Valpolicella。"
+   },
+   "verification_evidence": "Wikipedia《Rondinella》(Q860892) 全文锚点（Corvina 亲本关系为条目明示 DNA 结论）；VIVC #10189 RONDINELLA NOIR ITALY 交叉；核验日期 2026-12-18"
+  },
+  {
+   "id": "nerello-cappuccio",
+   "zh": "内雷洛·卡普乔",
+   "en": "Nerello Cappuccio",
+   "color": "red",
+   "synonyms": [],
+   "origin": "西西里/埃特纳火山产区；与 Nerello Mascalese 同用于 Etna DOC——作为为酒款增添颜色与酒精的混酿品种（Nerello mascalese 条目明示）；Mascalese 条目另称其品质「被认为优于」Nerello Cappuccio（Wikipedia《Nerello mascalese》）",
+   "parents": "无来源记载——不虚构",
+   "flavor": {},
+   "typical_regions": [
+    "appellation-etna"
+   ],
+   "winemaking": "在 Etna DOC 中作为混酿品种使用，为酒款贡献颜色与酒精（Wikipedia《Nerello mascalese》条目）；独立条目缺失 → 档案保持精简，不虚构结构级别",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Nerello mascalese",
+   "verification_status": "verified",
+   "vivc": null,
+   "verification_evidence": "单一来源核验（延续 Xinomavro/Savatiano/Malagousia 先例）：Wikipedia《Nerello mascalese》(Q1977939) 条目内明示「The Nerello Cappuccio is used together with mascalese in the Etna DOC as a blending grape that adds color and alcohol to the wine」。VIVC 披露：leitname 检索 NERELLO CAPPUCCIO 无命中；NERELLO 前缀仅返回 MASCALESE #8480/CATANESE #8479；CAPPUCCIO #42229（NOIR/ITALY）身份无法确认，不予引用；核验日期 2026-12-18"
+  },
+  {
+   "id": "vermentino",
+   "zh": "维蒙蒂诺",
+   "en": "Vermentino",
+   "color": "white",
+   "synonyms": [
+    "Rolle（法国普罗旺斯语境）"
+   ],
+   "origin": "意大利；撒丁岛为主产区，岛上亦用于甜型与起泡白葡萄酒（Wikipedia）；在法国同一品种称 Rolle（Wikipedia）；DNA 分型确认 Vermentino 与 Pigato 为同一品种——Pigato 亦被描述为西利古里亚数百年栽培中积累突变的生物型/克隆（Wikipedia）；与托斯卡纳 Vermentino nero 的关系未知，可能是颜色突变（Wikipedia）",
+   "parents": "VIVC 无 marker 杂交记录",
+   "flavor": {},
+   "typical_regions": [
+    "region-sardinia",
+    "region-provence"
+   ],
+   "winemaking": "条目未载结构级别 → 中性默认；撒丁岛除静态干白外亦产甜型与起泡变体（Wikipedia）",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Vermentino",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 12989,
+    "prime_name": "VERMENTINO",
+    "origin_country": "ITALY",
+    "pedigree_markers": "未记录",
+    "full_pedigree": false,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12989",
+    "accessed": "2026-12-18",
+    "note": "VIVC 另有 VERMENTINO DI TEMPIO #12990、VERMENTINO FINALE #12991 等产区记录，本条目锚定标准 leitname。"
+   },
+   "verification_evidence": "Wikipedia《Vermentino》(Q387147) 全文锚点：「In France, the same variety is known as Rolle」→ 同义词 Rolle 直接解析种子引用「Rolle (Vermentino)」；VIVC #12989 VERMENTINO BLANC ITALY 交叉；核验日期 2026-12-18"
+  },
+  {
+   "id": "mourvedre",
+   "zh": "慕合怀特",
+   "en": "Mourvèdre",
+   "color": "red",
+   "synonyms": [
+    "Monastrell（西班牙语境）",
+    "Mataro（旧称/澳大利亚历史语境）"
+   ],
+   "origin": "世界多产区种植的红葡萄（Wikipedia 首句）；条目首句明示「also known as Mataro or Monastrell」；在西班牙称 Monastrell 的原因不明，Oz Clarke 推测是选用「中性」名称以避关联——条目同时记录其与 Murviedro/Mataró 的地名联想（Wikipedia）",
+   "parents": "VIVC 无 marker 杂交记录",
+   "flavor": {
+    "aroma": [
+     "樱桃果味，带烟熏、香料与野味气息（华盛顿语境描述）（Wikipedia）",
+     "过熟失水后发展出「prune-y」李干风味（Wikipedia 原文完整句）"
+    ],
+    "body": "中",
+    "tannin": "高"
+   },
+   "typical_regions": [
+    "region-languedoc",
+    "region-jumilla"
+   ],
+   "winemaking": "果穗中等紧密、圆锥形带小副穗（疏果时可去除）；果粒小、皮厚，花色素与风味酚类物质含量高——具备酿出颜色极深、「very tannic」酒款的潜力（Wikipedia）；华盛顿语境下提供 medium body 结构（Wikipedia）；成熟后采收窗口很短：酸度骤降、果实迅速失水（Wikipedia）；Jancis Robinson 对其风格有专述（条目引用）",
+   "related_variables": [
+    "v03-variety",
+    "v04-terroir"
+   ],
+   "wiki_title": "Mourvèdre",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 7915,
+    "prime_name": "MONASTRELL",
+    "origin_country": "SPAIN",
+    "pedigree_markers": "未记录",
+    "full_pedigree": false,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=7915",
+    "accessed": "2026-12-18",
+    "note": "VIVC 以西班牙名 MONASTRELL 为 leitname（NOIR）；MOURVEDRE 检索仅返回变体记录 MOURVEDRE GRIS #17318/MOURVEDRE HICHLE #8091，无独立红果 MOURVEDRE 条目——同一品种两名并行披露。VIVC  origin country SPAIN 与条目「多产区种植/法国地名联想」并呈，不裁决。"
+   },
+   "verification_evidence": "Wikipedia《Mourvèdre》(Q161864) 全文锚点：首句同义关系（Mataro/Monastrell）；body 中（「medium body structure」，华盛顿语境原文入档）；tannin 高（「very tannic」潜力表述，原文入档）；酸度仅述过熟骤降、无级别 → 中性。VIVC #7915 MONASTRELL NOIR SPAIN 交叉；核验日期 2026-12-18"
+  },
+  {
+   "id": "macabeo",
+   "zh": "马家婆",
+   "en": "Macabeo",
+   "color": "white",
+   "synonyms": [
+    "Viura（里奥哈语境）",
+    "Macabeu（加泰罗尼亚语境）"
+   ],
+   "origin": "白葡萄品种；条目首句明示「also called Viura or Macabeu」；广泛种植于西班牙东北部里奥哈、巴塞罗那以南的 Cava 产区、法国朗格多-鲁西永（Wikipedia）",
+   "parents": "VIVC marker 记录（VIURA #13127）：HEBEN X BRUSTIANO FAUX（full pedigree）",
+   "flavor": {
+    "aroma": [
+     "典型酒款为温和酸度的年轻白葡萄酒，适饮期早或用于混酿（Wikipedia）",
+     "比利牛斯山麓种植的最出色酒款带高咸感与质地（Wikipedia）",
+     "里奥哈 Reserva/Gran Reserva 经可长达数十年的陈年，形成高度独特的芳香型酒款（Wikipedia）"
+    ]
+   },
+   "typical_regions": [
+    "appellation-cava",
+    "region-rioja"
+   ],
+   "winemaking": "条目对酸度的表述为「mildly acidic」（描述典型年轻酒款风格，非级别定级）→ 引擎保持中性默认，原文入档（Wikipedia）；Cava 传统三品种之一（与 Xarel·lo、Parellada 并列）",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Macabeo",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 13127,
+    "prime_name": "VIURA",
+    "origin_country": "SPAIN",
+    "pedigree_markers": "HEBEN X BRUSTIANO FAUX",
+    "full_pedigree": true,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=13127",
+    "accessed": "2026-12-18",
+    "note": "VIVC 以里奥哈名 VIURA 为 leitname；MACABEO NEGRO #26301 为独立变体记录，不予混同。种子引用「Macabeo (Macabeu)」「Viura」均解析至本条目。"
+   },
+   "verification_evidence": "Wikipedia《Macabeo》(Q1756570) 全文锚点（首句三名并列）；VIVC #13127 VIURA BLANC SPAIN（HEBEN X BRUSTIANO FAUX）交叉；核验日期 2026-12-18"
+  },
+  {
+   "id": "xarello",
+   "zh": "沙雷洛",
+   "en": "Xarel·lo",
+   "color": "white",
+   "synonyms": [
+    "Xarello（无中间点拼法/VIVC 拼法）"
+   ],
+   "origin": "西班牙加泰罗尼亚；2008 年种植面积约 8,043 公顷（Wikipedia）",
+   "parents": "VIVC marker 记录：GIBI X BRUSTIANO FAUX（full pedigree）",
+   "flavor": {
+    "aroma": [
+     "条目明示：风味强劲、比另两个 Cava 品种（Macabeo/Parellada）更芳香（Wikipedia）"
+    ]
+   },
+   "typical_regions": [
+    "appellation-cava"
+   ],
+   "winemaking": "Cava 传统三品种之一；条目未载结构级别 → 中性默认（Wikipedia）",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Xarel·lo",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 13270,
+    "prime_name": "XARELLO",
+    "origin_country": "SPAIN",
+    "pedigree_markers": "GIBI X BRUSTIANO FAUX",
+    "full_pedigree": true,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=13270",
+    "accessed": "2026-12-18",
+    "note": "VIVC 拼写无加泰罗尼亚中间点（XARELLO）；另有 XARELLO CATALUNA #13271 记录，本条目锚定标准 leitname。"
+   },
+   "verification_evidence": "Wikipedia《Xarel·lo》(Q127174) 全文锚点（Cava 三品种 + 「strongly flavored and more aromatic」原文）；VIVC #13270 XARELLO BLANC SPAIN（GIBI X BRUSTIANO FAUX）交叉；核验日期 2026-12-18"
+  },
+  {
+   "id": "silvaner",
+   "zh": "西万尼",
+   "en": "Silvaner",
+   "color": "white",
+   "synonyms": [
+    "Sylvaner（英语/旧拼法）",
+    "Silvaner Gruen（VIVC 白果全名）"
+   ],
+   "origin": "德国语境为主（Liebfraumilch 组成品种；弗兰肯为标志性产区——种子引用 region-franken）；2006 年起列入阿尔萨斯 Grand Cru 许可品种（Wikipedia）；VIVC origin country 记为 AUSTRIA，与条目德/阿语境并呈不裁决（VIVC vs Wikipedia）",
+   "parents": "DNA 指纹确认：Traminer × 「hunnic」品种 Österreichisch-Weiß（奥地利白）——Wikipedia 与 VIVC marker 记录（TRAMINER X OESTERREICHISCH WEISS）双源一致",
+   "flavor": {
+    "aroma": [
+     "风味中性、藤势旺盛——不控产则易平淡（Wikipedia）"
+    ],
+    "acidity": "高"
+   },
+   "typical_regions": [
+    "region-franken",
+    "region-alsace"
+   ],
+   "winemaking": "酸度高但天然可达高葡萄汁比重，常与 Riesling/Elbling 等混酿，亦偶用于甜酒（Wikipedia）；在德国最为人知的是作为 Liebfraumilch 的成分（Wikipedia）",
+   "related_variables": [
+    "v03-variety"
+   ],
+   "wiki_title": "Silvaner",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 11805,
+    "prime_name": "SILVANER GRUEN",
+    "origin_country": "AUSTRIA",
+    "pedigree_markers": "TRAMINER X OESTERREICHISCH WEISS",
+    "full_pedigree": true,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=11805",
+    "accessed": "2026-12-18",
+    "note": "VIVC 另有 SILVANER BLAU #11804（NOIR），其 pedigree 字段明示为 SILVANER GRUEN 的突变——本条目锚定白果标准记录。origin country AUSTRIA（VIVC）与条目德国/阿尔萨斯重心并呈披露。"
+   },
+   "verification_evidence": "Wikipedia《Silvaner》(Q1133517) 全文锚点：「It has high acidity」→ acidity 高；DNA 双源一致（Traminer × Österreichisch-Weiß）；VIVC #11805 SILVANER GRUEN BLANC 交叉；核验日期 2026-12-18"
+  },
+  {
+   "id": "zinfandel",
+   "zh": "仙粉黛",
+   "en": "Zinfandel",
+   "color": "red",
+   "synonyms": [
+    "Primitivo（意大利语境）",
+    "Tribidrag（克罗地亚旧称，1444 年最早记载名）",
+    "Crljenak Kaštelanski（克罗地亚）",
+    "Kratošija（黑山）"
+   ],
+   "origin": "1990 年代 DNA 分析（历经三十年追寻）揭示多个地区名为同一遗传身份：意大利 Primitivo、黑山 Kratošija、克罗地亚 Tribidrag/Crljenak Kaštelanski（Wikipedia）；最可能原产今黑山海岸或当时的 Venetian Albania——Kratošija 在当地远比他处常见（Wikipedia）；1444 年以 Tribidrag 之名首次见于记载（Vodice 圣十字教堂司铎 don Juraj Radičević 手证）（Wikipedia）；1790 年代 Bari 对岸 Gioia del Colle 的 Indellicati 司铎有早期记录（Wikipedia）；1850 年代传入加州的苗木与 1870 年代定名的 Zinfandel 为同一物（Wikipedia）",
+   "parents": "VIVC 无 marker 杂交记录",
+   "flavor": {
+    "aroma": [
+     "凉爽产区以覆盆子等红果主导；温暖产区多黑莓、茴香与胡椒气息（Wikipedia）"
+    ]
+   },
+   "typical_regions": [
+    "appellation-dry-creek-valley",
+    "region-puglia",
+    "region-california"
+   ],
+   "winemaking": "1993 年 DNA 指纹确认 Primitivo 与 Zinfandel 为同一品种的克隆（Meredith）；2008 年研究确认黑山 Kratošija 与二者 DNA 完全一致（Wikipedia）；1972 年 Sutter Home 的 Trinchero 尝试排放部分汁液以增单宁与颜色，意外带起中等甜度的 White Zinfandel 风潮（继 Mateus Rosé 之后的成功范式）（Wikipedia）；条目未载结构级别 → 中性默认",
+   "related_variables": [
+    "v03-variety",
+    "v04-terroir"
+   ],
+   "wiki_title": "Zinfandel",
+   "verification_status": "verified",
+   "vivc": {
+    "number": 9703,
+    "prime_name": "PRIMITIVO",
+    "origin_country": "BALKAN",
+    "pedigree_markers": "未记录",
+    "full_pedigree": false,
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=9703",
+    "accessed": "2026-12-18",
+    "note": "VIVC 以意大利名 PRIMITIVO 为 leitname；ZINFANDEL 检索无命中（披露）；PRIMITIVO DI TURI #9704/SEEDLESS #22963 等为变体记录。origin country BALKAN 与条目黑山海岸起源叙事一致。种子引用「Primitivo」（region-puglia）经同义词解析至本条目。"
+   },
+   "verification_evidence": "Wikipedia《Zinfandel》(Q204433) 全文锚点：1993 DNA 克隆确认 + 1444 Tribidrag 记载 + 气候风味句；VIVC #9703 PRIMITIVO NOIR BALKAN 交叉（命名三角披露）；核验日期 2026-12-18"
+  }
+ ]
+}

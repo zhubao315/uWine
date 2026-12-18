@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_from": "pipelines/sommelier/recommendation.py",
-  "count": 207,
+  "count": 221,
   "grapes": [
     {
       "id": "cabernet-sauvignon",
@@ -497,6 +497,313 @@
         "白胡椒",
         "青苹果",
         "柑橘"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "aglianico",
+      "name_zh": "阿利亚尼科",
+      "name_en": "Aglianico",
+      "type": "grape",
+      "color": "red",
+      "body": "full",
+      "tannin": "high",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "creamy_sauce",
+        "fried_food",
+        "game",
+        "red_meat",
+        "shellfish"
+      ],
+      "aroma": [
+        "陈年后果味更突出、单宁更平衡（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "dolcetto",
+      "name_zh": "多切托",
+      "name_en": "Dolcetto",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [
+        "黑樱桃/甘草/李子果味，特征性苦杏仁余味（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "negroamaro",
+      "name_zh": "内格罗阿马罗",
+      "name_en": "Negroamaro",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [
+        "名称即风味暗示：黑而苦（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "verdicchio",
+      "name_zh": "维蒂奇奥",
+      "name_en": "Verdicchio",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "柑橘香调，近乎无色酒体（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "cortese",
+      "name_zh": "科尔特塞",
+      "name_en": "Cortese",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "清淡精细风味，宜配细腻鱼鲜（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "fiano",
+      "name_zh": "菲亚诺",
+      "name_en": "Fiano",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "年轻时浓郁芳香带蜂蜜香调；陈年发展出香料与坚果调（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "rondinella",
+      "name_zh": "隆迪内拉",
+      "name_en": "Rondinella",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "nerello-cappuccio",
+      "name_zh": "内雷洛·卡普乔",
+      "name_en": "Nerello Cappuccio",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "vermentino",
+      "name_zh": "维蒙蒂诺",
+      "name_en": "Vermentino",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "mourvedre",
+      "name_zh": "慕合怀特",
+      "name_en": "Mourvèdre",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "high",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "aged_cheese",
+        "game",
+        "red_meat"
+      ],
+      "aroma": [
+        "樱桃果味，带烟熏、香料与野味气息（华盛顿语境描述）（Wikipedia）",
+        "过熟失水后发展出「prune-y」李干风味（Wikipedia 原文完整句）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "macabeo",
+      "name_zh": "马家婆",
+      "name_en": "Macabeo",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "典型酒款为温和酸度的年轻白葡萄酒，适饮期早或用于混酿（Wikipedia）",
+        "比利牛斯山麓种植的最出色酒款带高咸感与质地（Wikipedia）",
+        "里奥哈 Reserva/Gran Reserva 经可长达数十年的陈年，形成高度独特的芳香型酒款（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "xarello",
+      "name_zh": "沙雷洛",
+      "name_en": "Xarel·lo",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
+      "aroma": [
+        "条目明示：风味强劲、比另两个 Cava 品种（Macabeo/Parellada）更芳香（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "silvaner",
+      "name_zh": "西万尼",
+      "name_en": "Silvaner",
+      "type": "grape",
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
+      "sweetness": "dry",
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
+      "aroma": [
+        "风味中性、藤势旺盛——不控产则易平淡（Wikipedia）"
+      ],
+      "signature_grapes": [],
+      "styles": []
+    },
+    {
+      "id": "zinfandel",
+      "name_zh": "仙粉黛",
+      "name_en": "Zinfandel",
+      "type": "grape",
+      "color": "red",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
+      "sweetness": "dry",
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat"
+      ],
+      "aroma": [
+        "凉爽产区以覆盆子等红果主导；温暖产区多黑莓、茴香与胡椒气息（Wikipedia）"
       ],
       "signature_grapes": [],
       "styles": []
@@ -2784,19 +3091,15 @@
       "name_zh": "埃特纳",
       "name_en": "Etna",
       "type": "appellation",
-      "color": "white",
+      "color": "red",
       "body": "medium",
       "tannin": "medium",
-      "acidity": "high",
+      "acidity": "medium",
       "sweetness": "dry",
       "food_pairings": [
-        "creamy_sauce",
-        "fried_food",
         "mushroom",
         "poultry",
-        "red_meat",
-        "shellfish",
-        "white_fish"
+        "red_meat"
       ],
       "aroma": [],
       "signature_grapes": [
@@ -2859,12 +3162,17 @@
       "name_zh": "加维",
       "name_en": "Gavi",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "科尔泰塞"
@@ -2878,12 +3186,20 @@
       "name_zh": "耶西维尔迪基奥",
       "name_en": "Verdicchio dei Castelli di Jesi",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "high",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "creamy_sauce",
+        "fried_food",
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "shellfish",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "维尔迪基奥"
@@ -3020,12 +3336,17 @@
       "name_zh": "卡瓦（佩内德斯起泡）",
       "name_en": "Cava (Penedès)",
       "type": "appellation",
-      "color": null,
-      "body": null,
-      "tannin": null,
-      "acidity": null,
+      "color": "white",
+      "body": "medium",
+      "tannin": "medium",
+      "acidity": "medium",
       "sweetness": "dry",
-      "food_pairings": [],
+      "food_pairings": [
+        "mushroom",
+        "poultry",
+        "red_meat",
+        "white_fish"
+      ],
       "aroma": [],
       "signature_grapes": [
         "麦卡贝奥",
@@ -3631,13 +3952,13 @@
       "name_en": "Dry Creek Valley",
       "type": "appellation",
       "color": "red",
-      "body": "full",
-      "tannin": "high",
+      "body": "medium",
+      "tannin": "medium",
       "acidity": "medium",
       "sweetness": "dry",
       "food_pairings": [
-        "aged_cheese",
-        "game",
+        "mushroom",
+        "poultry",
         "red_meat"
       ],
       "aroma": [],
