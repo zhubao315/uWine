@@ -248,3 +248,14 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **feature-status 更新**：mobile-experience `in-progress` → `completed`（verified=true）。原 limitations「地图控件拥挤」「列表回退不流畅」经实测已不成立；诚实保留：iOS safe-area 未真机验证、无滑动手势（按钮导航为主交互）。
 
 **验证**：392 测试 OK；validation passes。
+
+## R15 — 文库车道扩充（2026-12-18）✅ `c719a11`
+
+**源库存评估**（24 个剩余候选）：
+- ✓ 发布：**卢埃达+杜埃罗河岸入门**——官方 DO 素材事实摘要（面积/气候/土壤/品种/历史年表），不含商业酒款推荐。
+- ✓ 发布：**加州 AVA 索引**——约 98 个 AVA 按地理区域分组，结构性参考。
+- ✗ 排除：空文件/乱码（2021SeminarsTech）、威士忌课程（超出葡萄酒范围）、单一酒庄推广材料（橙色庄园/雄鹿堡/Donnafugata）、如意顶汇画册（HOLD）、进口流程+关税（贸易物流）。
+
+**文库车道**：13 → **15 项**。Schema 校验通过；两页面渲染确认（表格+来源署名）。
+
+**验证**：392 测试 OK；30,375 链接 0 断链；构建 752 页。
