@@ -1,0 +1,29 @@
+{
+  "id": "content-rueda-ribera-del-duero-intro",
+  "slug": "rueda-ribera-del-duero-intro",
+  "content_type": "guide",
+  "title": "西班牙精品产区入门：卢埃达（Rueda）与杜埃罗河岸（Ribera del Duero）",
+  "language": "zh-CN",
+  "category": "regions",
+  "summary": "基于 2021 年北京西班牙精品葡萄酒入门讲座（Food & Wines from Spain / DO 官方素材）的事实摘要：两产区地理数据、气候、土壤、法定品种与历史年表。不含商业酒款推荐。",
+  "published_at": "2026-12-18",
+  "updated_at": "2026-12-18",
+  "author": "uWine 整理",
+  "source_type": "official",
+  "quality_grade": "B",
+  "verification_notes": "讲座素材来源为 Food & Wines from Spain 及 DO Rueda / DO Ribera del Duero 官方推广材料（2021-03 北京）。产区数据（面积/海拔/降雨）为讲座口径，可能与最新官方统计有出入。历史年表按讲座原文整理。",
+  "license_status": "licensed",
+  "related_topics": [
+    "spain",
+    "rueda",
+    "ribera-del-duero",
+    "verdejo",
+    "tempranillo"
+  ],
+  "related_regions": [
+    "region-rioja"
+  ],
+  "citations": [
+    "2021 西班牙精品葡萄酒入门讲座：杜埃罗河岸&卢埃达（北京，Food & Wines from Spain / DO 官方素材）"
+  ]
+}

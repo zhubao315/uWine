@@ -1,0 +1,25 @@
+{
+  "id": "content-california-ava-index",
+  "slug": "california-ava-index",
+  "content_type": "guide",
+  "title": "加州葡萄种植区（AVA）索引：按地理区域分组的编号列表",
+  "language": "en",
+  "category": "regions",
+  "summary": "California AVAs 按地理区域（Far North / North Coast / Central Coast / Southern California 等）分组的编号索引，约 98 个 AVA。结构性参考数据，不含品鉴评价。",
+  "published_at": "2026-12-18",
+  "updated_at": "2026-12-18",
+  "author": "uWine 整理",
+  "source_type": "other",
+  "quality_grade": "C",
+  "verification_notes": "来源为用户收藏的加州 AVA 编号列表文档（AAVAsPoste.md）。条目数量与分组按原文整理；未逐一对照 TTB 官方最新名录。",
+  "license_status": "licensed",
+  "related_topics": [
+    "california",
+    "ava",
+    "wine-regions"
+  ],
+  "related_regions": [],
+  "citations": [
+    "用户收藏素材 AAVAsPoste.md（加州 AVA 编号列表）"
+  ]
+}
