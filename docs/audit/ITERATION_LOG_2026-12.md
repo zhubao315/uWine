@@ -97,3 +97,21 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - 「石灰岩」→ 勃艮第/阿尔萨斯/朗格多克-鲁西荣/普罗旺斯/**汝拉**/普利亚 ✅
 - 「黑醋栗」→ **黑少女（Fetească Neagră）** ✅
 - 条目数不变（661）；749 页 / 29,970 链接 0 断链；347 测试 OK；CI 全绿。
+
+## R6 — 餐酒搭配深度审计与来源锚定扩展（2026-12-18）✅ `a4dad45`
+
+**审计（108 品种）**：
+- 详情页「6 · 餐酒搭配科学」节由 g.pairing 渲染；覆盖 36/108（deep 24 + betterwine 6 + sicily 6），均带 logic/chinese/western/pitfalls + 来源标注。
+- 候选 food_pairings 为结构派生（单宁/酸度/颜色化学），无合成菜单——保持不变。
+
+**扩展（仅在 Wikipedia 有明确搭配表述处）**：
+- 新增 `data/seed/grapes-pairing-ext.json`：aglianico（rich meats/lamb）、dolcetto（pastas/pizza，有专门 Food pairing 节）、verdicchio（Clarke：variety of foods）、cortese（热那亚海鲜）、silvaner（food-friendly）、piquepoul-blanc（seafood，lip-stinging 酸度）、posip（fish/Pršut/Paški sir）——共 7 品种。
+- 每条 logic 引用 Wikipedia 锚句；中菜案例超出锚点处带「转译/锚点」标记；无甜点/甜度声明（来源中不存在，不发明）。
+- data.ts getGrapes() 在 deep 之后合并 ext；ext 仅含 pairing 键，零覆盖冲突。
+
+**验证**：
+- +9 测试（test_pairing_extension.py）：结构、锚句与保存的 Wikipedia 摘录逐条比对、与 deep 无重叠、集成。356 测试 OK。
+- 749 页 / 29,970 链接 0 断链；pipeline validate OK；CI 全绿。
+- 线上实测 7/7 页面：搭配节渲染 + Wikipedia 锚点存在 + 0 JS 错误。
+
+**覆盖率变化**：品种级配对数据 36/108 → **43/108**。剩余未覆盖品种的 Wikipedia 摘录中无明确搭配表述（如 airén/saperavi 仅植物学描述），按「来源支持处扩展」原则不写入。

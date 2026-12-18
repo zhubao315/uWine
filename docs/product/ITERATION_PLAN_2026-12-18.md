@@ -13,7 +13,7 @@
 | R3 | C | 葡萄批次 4：新世界/其他（zinfandel、pinotage、tannat、bonarda、vidiano、furmint、hárslevelű、rkatsiteli、saperavi、airén、alfrocheiro、castelão、baga、maria gomes、muscat ottonel） | 同 R2；歧义名（裸 trebbiano/malmsey）跳过并披露 | ☑ |
 | R4 | U | GrapeExplorer 能力审计 + 增强（颜色/产区筛选或搜索，视现状定） | 交互可用；测试；线上验证 | ☑ `4c95e53` |
 | R5 | U | 站内搜索覆盖审计 + 改进（品种/产区/法定产区/文库/雷达是否全索引） | 覆盖率实测报告；缺口修复 | ☑ `0528b95` |
-| R6 | C | 食物配餐深度：引擎化学配对已存在——审计种子配对数据覆盖，仅在来源支持处扩展 | 配对数据有出处；导出一致；测试 | ☐ |
+| R6 | C | 食物配餐深度：引擎化学配对已存在——审计种子配对数据覆盖，仅在来源支持处扩展 | 配对数据有出处；导出一致；测试 | ☑ `a4dad45` |
 | R7 | U | 品种页交叉链接质量：同族/同色相关品种、typical_regions 渲染、产区页→品种回链 | 渲染抽查；缺口修复 | ☐ |
 | R8 | C | 产区/法定产区深度字段：「待核」土壤/气候在 Wikipedia 锚点处回填（限被引用最多的头部产区） | 每字段有出处；测试 | ☐ |
 | R9 | U | 无障碍专项：对比度（WCAG AA）、键盘导航、交互组件 aria（GrapeExplorer/SommelierApp/AtlasMap） | 审计清单 + 修复；复测 | ☐ |
@@ -37,3 +37,4 @@
 - 2026-12-18：R3 完成（`6592186`+`c059787`）——批次 4 共 26 品种入档（`grapes-batch4.json`），未解析 34→8（剩余全部为有文档的歧义/总称名：muscat、trebbiano、bonarda、lambrusco、melnik、muscadelle、torrontés、malmsey）；baga 不主张 TN 同一性、boal/melon-bourgogne vivc null 披露、kerner/pinotage/muscat-ottonel 双源一致；347 测试通过、749 页、29,970 链接 0 断链；CI/Link check/Pages deploy 全绿，线上抽查 200。验收详见 `docs/audit/ITERATION_LOG_2026-12.md`。
 - 2026-12-18：R4 完成（`4c95e53`）——GrapeExplorer 审计发现 pink 缺失/徽章误标/无产区筛选/搜索覆盖不足四项缺口并全部修复；线上实测 pink 3/108、汝拉 2/108、乌拉圭 origin 搜索 1/108 通过。
 - 2026-12-18：R5 完成（`0528b95`）——搜索索引 661 条目 URL 全解析；品种 hay 扩展 origin/aroma/产区名、产区 hay 扩展 styles/terroir；线上实测「乌拉圭→丹娜」「石灰岩→汝拉等 6 产区」「黑醋栗→黑少女」通过。
+- 2026-12-18：R6 完成（`a4dad45`）——配对覆盖审计 36/108；Wikipedia 锚定扩展 7 品种（aglianico/dolcetto/verdicchio/cortese/silvaner/piquepoul-blanc/posip）→ 43/108；+9 测试；线上 7/7 验证通过。
