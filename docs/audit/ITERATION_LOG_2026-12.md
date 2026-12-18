@@ -177,3 +177,21 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **修复**：14 个知识图示缺 alt（种子数据缺口）——全部以 title_zh 补齐；重建后全站 0 张无 alt 图片。
 
 **验证**：+9 测试（test_accessibility.py：alt 覆盖、全令牌对比度数学、focus 规则、组件 aria）。373 测试 OK；30,250 链接 0 断链；CI 全绿。线上实测：vt-005 图片 alt 渲染 + Tab 焦点环（solid 3px）确认。
+
+## R11 — 真实浏览器性能复测（2026-12-18）✅ `4ae46ee`
+
+**方法**：Chrome headless shell + CDP，目标为 GitHub Pages **线上站点**（真实网络栈），缓存禁用，`load` + 1.2s 静置窗口。
+
+**实测（6 页）**：
+| 页面 | wire | FCP |
+|------|------|-----|
+| 首页 | 1,419 KB（=基线） | 184–208ms |
+| 品种索引 | 1,927–2,009 KB（<基线 3,904*） | 116–120ms |
+| Atlas | 1,727 KB（**-293 KB** vs 基线） | 112ms |
+| 侍酒师 | 1,406 KB（≈基线） | 128–312ms |
+| 品种详情 | 1,517 KB（新数据点） | 424ms |
+| 知识章节 | 1,295 KB（新数据点） | 432ms |
+
+\* 基线窗口内 MapLibre 全量加载 + 近 viewport 图片；本轮懒加载未全部触发——口径差异已入档，非回退。
+
+**结论**：无回归。关键页 wire ≤ 2 MB（含字体 1.1 MB），线上 FCP < 500ms。PERFORMANCE_REPORT.md §4 已更新（含方法论说明）。
