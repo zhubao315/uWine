@@ -34,3 +34,4 @@
 - 2026-12-18：计划建立。前置完成：签名葡萄批次 1（`90948da`+`5d724d9`）、批次 2（`b31bcf6`）——≥2x 缺口已清零，剩余 52 个未解析名称全部为 1x 单点或歧义项。
 - 2026-12-18：R1 完成（`018dcfb`）——两个 radar broken 状态核实关账（均早已修复，yaml 陈旧），pin 测试改为「resolved + 证据」断言。
 - 2026-12-18：R2 完成——批次 3 共 14 品种入档（`grapes-batch3.json`）；primitivo→Zinfandel、monastrell→Mourvèdre 经 DNA/条目首句确认为同物异名，转同义词解析而非新增实体；未解析 52→34；333 测试通过、723 页、28,878 链接 0 断链。验收详见 `docs/audit/ITERATION_LOG_2026-12.md`。
+- 2026-12-18：R3 完成（`6592186`+`c059787`）——批次 4 共 26 品种入档（`grapes-batch4.json`），未解析 34→8（剩余全部为有文档的歧义/总称名：muscat、trebbiano、bonarda、lambrusco、melnik、muscadelle、torrontés、malmsey）；baga 不主张 TN 同一性、boal/melon-bourgogne vivc null 披露、kerner/pinotage/muscat-ottonel 双源一致；347 测试通过、749 页、29,970 链接 0 断链；CI/Link check/Pages deploy 全绿，线上抽查 200。验收详见 `docs/audit/ITERATION_LOG_2026-12.md`。
