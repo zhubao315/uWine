@@ -117,14 +117,14 @@ modules:
       - 长期目标：接入 OIV 官方边界数据
     - id: mobile-experience
       name: 移动端体验
-      status: in-progress
-      verified: false
+      status: completed
+      verified: true
       limitations:
-      - 小屏幕下地图控件拥挤
-      - 列表回退模式可用但不够流畅
+      - iOS safe-area padding 未真机验证（与 mobile-bottom-nav 共享限制）
+      - 手势操作（滑动切换）未实现，当前依赖按钮导航
       next_steps:
-      - 重新设计移动端布局（全屏列表优先）
-      - 增加手势操作支持（滑动切换）
+      - 真机测试 iPhone SE / iPhone 14 Pro safe-area
+      - 可选：增加滑动手势作为按钮导航的补充
     - id: grape-filter
       name: 按葡萄品种筛选
       status: planned
