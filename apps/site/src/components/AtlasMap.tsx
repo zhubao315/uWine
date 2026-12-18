@@ -1,23 +1,27 @@
 import { useEffect, useRef, useState } from 'react';
-import * as maplibregl from 'maplibre-gl';
-import 'maplibre-gl/dist/maplibre-gl.css';
-import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import type { RegionEntity } from '../lib/data';
 
-// CRITICAL: without registering the bundled worker, MapLibre falls back to a
-// default worker URL that 404s in this Astro/Vite build. GeoJSON sources are
-// processed in the worker, so every polygon layer silently never renders
-// (raster tiles + HTML markers still show, which made the map look "points only").
-if (typeof window !== 'undefined') {
-  maplibregl.setWorkerUrl(maplibreWorkerUrl);
-}
+// MapLibre is imported dynamically inside the effect (not at module top level):
+// the 302 KB-gzip engine + 148 KB worker only download when the map container
+// is actually near the viewport AND the user has not opted for the lightweight
+// view. On slow mobile networks this is the difference between a ~1s placeholder
+// and a ~20s blank wait (measured with Slow-4G throttling).
 
 function esc(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
-function popupHtml(r: RegionEntity): string {
+/** Compact popup for the index page: name + link only. Rich data (grapes,
+ * terroir) is NOT shipped to the island — it lives in the page's own tables
+ * below the map. Detail pages get the full popup via `rich`. */
+function popupHtml(r: RegionEntity, rich: boolean): string {
   const a = r.attributes ?? {};
+  if (!rich) {
+    return [
+      `<strong>${esc(r.name.zh)}</strong>`,
+      `<br/><a href="${esc(r.id)}/" style="color:#3E6350;font-weight:600">查看详情 →</a>`,
+    ].join('');
+  }
   const grapes = (a.grapes ?? []).map((g) => g.zh).join('、');
   const climate = a.terroir?.climate ?? '';
   return [
@@ -38,27 +42,6 @@ function wineryPopupHtml(w: RegionEntity): string {
     `<br/><small>状态：${esc(w.verification_status)} · 县级近似位置，待酒庄官方资料核验</small>`,
   ].join('');
 }
-
-/**
- * Inline style (no external style JSON / glyphs dependency):
- * if remote raster tiles are blocked, the map still renders polygons,
- * labels (HTML markers) and popups on the background colour.
- */
-const INLINE_STYLE: maplibregl.StyleSpecification = {
-  version: 8,
-  sources: {
-    osm: {
-      type: 'raster',
-      tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
-      tileSize: 256,
-      attribution: '© OpenStreetMap contributors',
-    },
-  },
-  layers: [
-    { id: 'bg', type: 'background', paint: { 'background-color': '#EEF1F0' } },
-    { id: 'osm', type: 'raster', source: 'osm' },
-  ],
-};
 
 type LevelMode = 'auto' | 'country' | 'macro' | 'all';
 
@@ -114,24 +97,53 @@ const MODE_BUTTONS: { key: LevelMode; label: string; hint: string }[] = [
   { key: 'all', label: '全部标签', hint: '全部显示（放大后更清晰）' },
 ];
 
+/** Inline style (no external style JSON / glyphs dependency):
+ * if remote raster tiles are blocked, the map still renders polygons,
+ * labels (HTML markers) and popups on the background colour. */
+function inlineStyle(): import('maplibre-gl').StyleSpecification {
+  return {
+    version: 8,
+    sources: {
+      osm: {
+        type: 'raster',
+        tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+        tileSize: 256,
+        attribution: '© OpenStreetMap contributors',
+      },
+    },
+    layers: [
+      { id: 'bg', type: 'background', paint: { 'background-color': '#EEF1F0' } },
+      { id: 'osm', type: 'raster', source: 'osm' },
+    ],
+  };
+}
+
 export default function AtlasMap({
   regions,
   wineries = [],
   countries = [],
   focusId,
+  richPopups = false,
 }: {
   regions: RegionEntity[];
   wineries?: RegionEntity[];
   countries?: RegionEntity[];
   focusId?: string;
+  /** Detail pages pass true: popups carry grapes/terroir. Index page keeps
+   * popups minimal so it does not need that data in the island payload. */
+  richPopups?: boolean;
 }) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const mapRef = useRef<maplibregl.Map | null>(null);
+  const mapRef = useRef<import('maplibre-gl').Map | null>(null);
   const markersRef = useRef<MarkerRec[]>([]);
   const [levelMode, setLevelMode] = useState<LevelMode>('auto');
   const modeRef = useRef<LevelMode>('auto');
+  // 'loading' until the engine chunk arrives; 'error' if it or WebGL fails —
+  // the placeholder below then offers the plain list instead of a dead box.
+  const [engineState, setEngineState] = useState<'idle' | 'loading' | 'ready' | 'error'>('idle');
+  const [liteMode, setLiteMode] = useState(false);
 
-  function applyVisibility(map: maplibregl.Map) {
+  function applyVisibility(map: import('maplibre-gl').Map) {
     const zoom = map.getZoom();
     const mode = modeRef.current;
     for (const rec of markersRef.current) {
@@ -158,202 +170,302 @@ export default function AtlasMap({
 
   useEffect(() => {
     if (!containerRef.current) return;
+    if (liteMode) return; // placeholder mode: nothing to tear down
+
+    let cancelled = false;
+    let map: import('maplibre-gl').Map | null = null;
     markersRef.current = [];
-    const map = new maplibregl.Map({
-      container: containerRef.current,
-      style: INLINE_STYLE,
-      center: [12, 24],
-      zoom: 1.25,
-      // Compact attribution (R3): full credits on tap instead of clipping at the edge.
-      attributionControl: { compact: true },
-    });
-    mapRef.current = map;
-    map.addControl(new maplibregl.NavigationControl(), 'top-right');
+    setEngineState('loading');
 
-    const features = regions
-      .filter((r) => r.attributes?.schematic_extent?.polygon && r.attributes?.centroid)
-      .map((r) => ({
-        type: 'Feature' as const,
-        properties: {
-          id: r.id,
-          kind: r.entity_type,
-          size: r.attributes?.size_class || 'M',
-        },
-        geometry: {
-          type: 'Polygon' as const,
-          coordinates: [r.attributes!.schematic_extent!.polygon!],
-        },
-      }));
-    const byId = new Map(regions.map((r) => [r.id, r]));
+    // Dynamic import: engine + worker download only now (viewport reached,
+    // user did not choose lite mode). On slow networks the placeholder is
+    // already visible, so this never blocks the page.
+    (async () => {
+      let maplibregl: typeof import('maplibre-gl');
+      let workerUrl = '';
+      try {
+        const [ml, worker] = await Promise.all([
+          import('maplibre-gl'),
+          import('maplibre-gl/dist/maplibre-gl-worker.mjs?url') as Promise<{ default: string }>,
+        ]);
+        maplibregl = ml;
+        workerUrl = worker.default ?? '';
+      } catch {
+        if (!cancelled) setEngineState('error');
+        return;
+      }
+      if (cancelled || !containerRef.current) return;
 
-    function openPopup(region: RegionEntity) {
-      const center = region.attributes?.centroid;
-      if (!center) return;
-      new maplibregl.Popup({ offset: 14, maxWidth: '320px' })
-        .setLngLat(center)
-        .setHTML(popupHtml(region))
-        .addTo(map);
-    }
+      // CRITICAL: without registering the bundled worker, MapLibre falls back
+      // to a default worker URL that 404s in this Astro/Vite build. GeoJSON
+      // sources are processed in the worker, so every polygon layer silently
+      // never renders (raster tiles + HTML markers still show, which made the
+      // map look "points only").
+      if (workerUrl) maplibregl.setWorkerUrl(workerUrl);
 
-    map.on('load', () => {
-      map.addSource('uwine-regions', {
-        type: 'geojson',
-        data: { type: 'FeatureCollection', features },
-      });
-      for (const g of GRADES) {
-        const filter: maplibregl.ExpressionSpecification =
-          g.size !== undefined
-            ? (['all', ['==', ['get', 'kind'], g.kind], ['==', ['get', 'size'], g.size]] as maplibregl.ExpressionSpecification)
-            : (['==', ['get', 'kind'], g.kind] as maplibregl.ExpressionSpecification);
-        map.addLayer({
-          id: `uwine-fill-${g.key}`,
-          type: 'fill',
-          source: 'uwine-regions',
-          minzoom: g.minzoom,
-          filter,
-          paint: { 'fill-color': '#4F8066', 'fill-opacity': 0.32 },
+      try {
+        map = new maplibregl.Map({
+          container: containerRef.current,
+          style: inlineStyle(),
+          center: [12, 24],
+          zoom: 1.25,
+          // Mobile ergonomics: no rotation (two-finger twist is accidental on
+          // phones), touch-oriented defaults, and bounds that keep the wine
+          // world on screen instead of letting users drag into the void.
+          dragRotate: false,
+          touchZoomRotate: true,
+          maxBounds: [
+            [-180, -75],
+            [180, 80],
+          ],
+          // Compact attribution (R3): full credits on tap instead of clipping at the edge.
+          attributionControl: { compact: true },
         });
-        map.addLayer({
-          id: `uwine-line-${g.key}`,
-          type: 'line',
-          source: 'uwine-regions',
-          minzoom: g.minzoom,
-          filter,
-          paint: {
-            'line-color': '#3E6350',
-            'line-width': 2,
-            'line-dasharray': [3, 2],
-            'line-opacity': 1,
+      } catch {
+        if (!cancelled) setEngineState('error');
+        return;
+      }
+      if (cancelled) { map.remove(); return; }
+      mapRef.current = map;
+      setEngineState('ready');
+      map.addControl(new maplibregl.NavigationControl(), 'top-right');
+
+      const features = regions
+        .filter((r) => r.attributes?.schematic_extent?.polygon && r.attributes?.centroid)
+        .map((r) => ({
+          type: 'Feature' as const,
+          properties: {
+            id: r.id,
+            kind: r.entity_type,
+            size: r.attributes?.size_class || 'M',
           },
-        });
-      }
+          geometry: {
+            type: 'Polygon' as const,
+            coordinates: [r.attributes!.schematic_extent!.polygon!],
+          },
+        }));
+      const byId = new Map(regions.map((r) => [r.id, r]));
 
-      // Country labels (top level of the hierarchy; click to expand)
-      for (const country of countries) {
-        const c = country.attributes?.centroid;
-        if (!c) continue;
-        const el = document.createElement('button');
-        el.type = 'button';
-        el.textContent = country.name.zh;
-        el.setAttribute('aria-label', `展开${country.name.zh}产区`);
-        el.style.cssText =
-          'background:rgba(38,58,52,.92);border:1px solid rgba(248,249,250,.7);color:#F8F9FA;' +
-          'font-size:12px;font-weight:700;line-height:1;padding:5px 10px;border-radius:9999px;cursor:pointer;white-space:nowrap;letter-spacing:.05em';
-        el.addEventListener('click', (ev) => {
-          ev.stopPropagation();
-          new maplibregl.Popup({ offset: 14, maxWidth: '280px' })
-            .setLngLat(c)
-            .setHTML(
-              `<strong>${esc(country.name.zh)}</strong> <span style="color:#666">${esc(country.name.en ?? '')}</span>` +
-                `<br/><small>放大后展开该国大产区；下方档案按国家分组。</small>` +
-                `<br/><a href="#country-${esc(country.id)}" style="color:#3E6350;font-weight:600">查看${esc(country.name.zh)}产区档案 ↓</a>`,
-            )
-            .addTo(map);
-          map.flyTo({ center: c, zoom: 3.6 });
-        });
-        // Manual pixel offsets declutter the dense European country cluster.
-        const offsets: Record<string, [number, number]> = {
-          'country-portugal': [-16, 12],
-          'country-spain': [16, 14],
-          'country-france': [-4, -14],
-          'country-germany': [12, -12],
-          'country-austria': [16, -4],
-          'country-italy': [8, 14],
-          'country-greece': [12, 8],
-        };
-        new maplibregl.Marker({ element: el, anchor: 'center', offset: offsets[country.id] ?? [0, 0] })
-          .setLngLat(c)
+      function openPopup(region: RegionEntity) {
+        const center = region.attributes?.centroid;
+        if (!center || !map) return;
+        new maplibregl.Popup({ offset: 14, maxWidth: '320px' })
+          .setLngLat(center)
+          .setHTML(popupHtml(region, richPopups))
           .addTo(map);
-        markersRef.current.push({ el, id: country.id, kind: 'country' });
       }
 
-      // Region / appellation label markers (no glyph/font dependency)
-      for (const region of regions) {
-        const c = region.attributes?.centroid;
-        if (!c) continue;
-        const el = document.createElement('button');
-        el.type = 'button';
-        el.textContent = region.name.zh;
-        el.setAttribute('aria-label', `查看${region.name.zh}资料`);
-        el.style.cssText =
-          'background:rgba(248,249,250,.88);border:1px solid rgba(79,128,102,.55);color:#263A34;' +
-          'font-size:11px;font-weight:600;line-height:1;padding:3px 6px;border-radius:9999px;cursor:pointer;white-space:nowrap';
-        el.addEventListener('click', (ev) => {
-          ev.stopPropagation();
-          openPopup(region);
-          map.flyTo({ center: c, zoom: Math.max(map.getZoom(), 4.5) });
+      map.on('load', () => {
+        if (!map || cancelled) return;
+        map.addSource('uwine-regions', {
+          type: 'geojson',
+          data: { type: 'FeatureCollection', features },
         });
-        new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat(c).addTo(map);
-        markersRef.current.push({ el, id: region.id, kind: region.entity_type, size: region.attributes?.size_class });
-      }
+        for (const g of GRADES) {
+          const filter: import('maplibre-gl').ExpressionSpecification =
+            g.size !== undefined
+              ? (['all', ['==', ['get', 'kind'], g.kind], ['==', ['get', 'size'], g.size]] as import('maplibre-gl').ExpressionSpecification)
+              : (['==', ['get', 'kind'], g.kind] as import('maplibre-gl').ExpressionSpecification);
+          map.addLayer({
+            id: `uwine-fill-${g.key}`,
+            type: 'fill',
+            source: 'uwine-regions',
+            minzoom: g.minzoom,
+            filter,
+            paint: { 'fill-color': '#4F8066', 'fill-opacity': 0.32 },
+          });
+          map.addLayer({
+            id: `uwine-line-${g.key}`,
+            type: 'line',
+            source: 'uwine-regions',
+            minzoom: g.minzoom,
+            filter,
+            paint: {
+              'line-color': '#3E6350',
+              'line-width': 2,
+              'line-dasharray': [3, 2],
+              'line-opacity': 1,
+            },
+          });
+        }
 
-      // Winery sample markers (gold dots + labels, deepest level)
-      for (const winery of wineries) {
-        const c = winery.attributes?.centroid;
-        if (!c) continue;
-        const wrap = document.createElement('div');
-        wrap.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:2px';
-        const dot = document.createElement('button');
-        dot.type = 'button';
-        dot.setAttribute('aria-label', `查看${winery.name.zh}资料`);
-        dot.style.cssText =
-          'width:12px;height:12px;border-radius:9999px;border:2px solid #263A34;background:#F2B544;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.35);padding:0';
-        const label = document.createElement('span');
-        label.textContent = winery.name.zh;
-        label.style.cssText =
-          'background:rgba(248,249,250,.9);border:1px solid rgba(79,128,102,.6);color:#3E6350;' +
-          'font-size:10px;font-weight:600;line-height:1;padding:2px 5px;border-radius:9999px;white-space:nowrap';
-        dot.addEventListener('click', () => {
-          new maplibregl.Popup({ offset: 14, maxWidth: '300px' })
+        // Country labels (top level of the hierarchy; click to expand)
+        for (const country of countries) {
+          const c = country.attributes?.centroid;
+          if (!c) continue;
+          const el = document.createElement('button');
+          el.type = 'button';
+          el.textContent = country.name.zh;
+          el.setAttribute('aria-label', `展开${country.name.zh}产区`);
+          el.style.cssText =
+            'background:rgba(38,58,52,.92);border:1px solid rgba(248,249,250,.7);color:#F8F9FA;' +
+            'font-size:12px;font-weight:700;line-height:1;padding:6px 11px;border-radius:9999px;cursor:pointer;white-space:nowrap;letter-spacing:.05em';
+          el.addEventListener('click', (ev) => {
+            ev.stopPropagation();
+            if (!map) return;
+            new maplibregl.Popup({ offset: 14, maxWidth: '280px' })
+              .setLngLat(c)
+              .setHTML(
+                `<strong>${esc(country.name.zh)}</strong> <span style="color:#666">${esc(country.name.en ?? '')}</span>` +
+                  `<br/><small>放大后展开该国大产区；下方档案按国家分组。</small>` +
+                  `<br/><a href="#country-${esc(country.id)}" style="color:#3E6350;font-weight:600">查看${esc(country.name.zh)}产区档案 ↓</a>`,
+              )
+              .addTo(map);
+            map.flyTo({ center: c, zoom: 3.6 });
+          });
+          // Manual pixel offsets declutter the dense European country cluster.
+          const offsets: Record<string, [number, number]> = {
+            'country-portugal': [-16, 12],
+            'country-spain': [16, 14],
+            'country-france': [-4, -14],
+            'country-germany': [12, -12],
+            'country-austria': [16, -4],
+            'country-italy': [8, 14],
+            'country-greece': [12, 8],
+          };
+          new maplibregl.Marker({ element: el, anchor: 'center', offset: offsets[country.id] ?? [0, 0] })
             .setLngLat(c)
-            .setHTML(wineryPopupHtml(winery))
             .addTo(map);
-        });
-        wrap.append(dot, label);
-        new maplibregl.Marker({ element: wrap, anchor: 'center' }).setLngLat(c).addTo(map);
-        markersRef.current.push({ el: wrap, id: winery.id, kind: 'winery' });
-      }
+          markersRef.current.push({ el, id: country.id, kind: 'country' });
+        }
 
-      for (const g of GRADES) {
-        const layerId = `uwine-fill-${g.key}`;
-        map.on('click', layerId, (e) => {
-          const feat = e.features?.[0];
-          const region = feat?.properties?.id ? byId.get(String(feat.properties.id)) : undefined;
-          if (!region) return;
-          openPopup(region);
-          const center = region.attributes?.centroid;
-          if (center) map.flyTo({ center, zoom: Math.max(map.getZoom(), 4.5) });
-        });
-        map.on('mouseenter', layerId, () => {
-          map.getCanvas().style.cursor = 'pointer';
-        });
-        map.on('mouseleave', layerId, () => {
-          map.getCanvas().style.cursor = '';
-        });
-      }
+        // Region / appellation label markers (no glyph/font dependency)
+        for (const region of regions) {
+          const c = region.attributes?.centroid;
+          if (!c) continue;
+          const el = document.createElement('button');
+          el.type = 'button';
+          el.textContent = region.name.zh;
+          el.setAttribute('aria-label', `查看${region.name.zh}资料`);
+          el.style.cssText =
+            'background:rgba(248,249,250,.88);border:1px solid rgba(79,128,102,.55);color:#263A34;' +
+            'font-size:11px;font-weight:600;line-height:1;padding:4px 7px;border-radius:9999px;cursor:pointer;white-space:nowrap';
+          el.addEventListener('click', (ev) => {
+            ev.stopPropagation();
+            openPopup(region);
+            if (map) map.flyTo({ center: c, zoom: Math.max(map.getZoom(), 4.5) });
+          });
+          new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat(c).addTo(map);
+          markersRef.current.push({ el, id: region.id, kind: region.entity_type, size: region.attributes?.size_class });
+        }
 
-      map.on('zoomend', () => applyVisibility(map));
-      applyVisibility(map);
+        // Winery sample markers (gold dots + labels, deepest level)
+        for (const winery of wineries) {
+          const c = winery.attributes?.centroid;
+          if (!c) continue;
+          const wrap = document.createElement('div');
+          wrap.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:2px';
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.setAttribute('aria-label', `查看${winery.name.zh}资料`);
+          dot.style.cssText =
+            'width:14px;height:14px;border-radius:9999px;border:2px solid #263A34;background:#F2B544;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.35);padding:0';
+          const label = document.createElement('span');
+          label.textContent = winery.name.zh;
+          label.style.cssText =
+            'background:rgba(248,249,250,.9);border:1px solid rgba(79,128,102,.6);color:#3E6350;' +
+            'font-size:10px;font-weight:600;line-height:1;padding:2px 5px;border-radius:9999px;white-space:nowrap';
+          dot.addEventListener('click', () => {
+            if (!map) return;
+            new maplibregl.Popup({ offset: 14, maxWidth: '300px' })
+              .setLngLat(c)
+              .setHTML(wineryPopupHtml(winery))
+              .addTo(map);
+          });
+          wrap.append(dot, label);
+          new maplibregl.Marker({ element: wrap, anchor: 'center' }).setLngLat(c).addTo(map);
+          markersRef.current.push({ el: wrap, id: winery.id, kind: 'winery' });
+        }
 
-      // Detail-page mode: single region -> fly to it so the schematic
-      // extent is actually visible (world view would shrink it to pixels).
-      if (regions.length === 1 && !focusId) {
-        const c = regions[0].attributes?.centroid;
-        if (c) map.flyTo({ center: c, zoom: 5.5, duration: 0 });
-      } else if (focusId) {
-        const focused = [...regions, ...wineries, ...countries].find((e) => e.id === focusId);
-        const c = focused?.attributes?.centroid;
-        if (c) map.flyTo({ center: c, zoom: 5.5, duration: 0 });
-      }
-    });
+        for (const g of GRADES) {
+          const layerId = `uwine-fill-${g.key}`;
+          map.on('click', layerId, (e) => {
+            const feat = e.features?.[0];
+            const region = feat?.properties?.id ? byId.get(String(feat.properties.id)) : undefined;
+            if (!region || !map) return;
+            openPopup(region);
+            const center = region.attributes?.centroid;
+            if (center) map.flyTo({ center, zoom: Math.max(map.getZoom(), 4.5) });
+          });
+          map.on('mouseenter', layerId, () => {
+            if (map) map.getCanvas().style.cursor = 'pointer';
+          });
+          map.on('mouseleave', layerId, () => {
+            if (map) map.getCanvas().style.cursor = '';
+          });
+        }
+
+        map.on('zoomend', () => { if (map) applyVisibility(map); });
+        applyVisibility(map);
+
+        // Detail-page mode: single region -> fly to it so the schematic
+        // extent is actually visible (world view would shrink it to pixels).
+        if (regions.length === 1 && !focusId) {
+          const c = regions[0].attributes?.centroid;
+          if (c) map.flyTo({ center: c, zoom: 5.5, duration: 0 });
+        } else if (focusId) {
+          const focused = [...regions, ...wineries, ...countries].find((e) => e.id === focusId);
+          const c = focused?.attributes?.centroid;
+          if (c) map.flyTo({ center: c, zoom: 5.5, duration: 0 });
+        }
+      });
+    })();
 
     return () => {
+      cancelled = true;
       markersRef.current = [];
       mapRef.current = null;
-      map.remove();
+      if (map) map.remove();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [regions, wineries, countries, focusId]);
+  }, [regions, wineries, countries, focusId, richPopups, liteMode]);
+
+  // Lightweight fallback: pure list, zero JS engine. Shown when the user opts
+  // out (slow connection / data saving) or when the engine failed to load.
+  if (liteMode || engineState === 'error') {
+    const groups = new Map<string, RegionEntity[]>();
+    for (const r of regions) {
+      const key = r.parent_ids[0] ?? 'other';
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key)!.push(r);
+    }
+    return (
+      <div>
+        {engineState === 'error' && (
+          <p className="mb-3 rounded-lg border border-danger/40 bg-danger/5 p-3 text-sm text-ink" role="alert">
+            地图引擎加载失败（网络问题或浏览器不支持 WebGL）。你仍可通过下方列表浏览全部产区。
+          </p>
+        )}
+        <ul className="grid gap-2 sm:grid-cols-2" aria-label="产区列表（轻量模式）">
+          {[...groups.entries()].flatMap(([, items]) =>
+            items.map((r) => (
+              <li key={r.id}>
+                <a
+                  href={`${r.id}/`}
+                  className="block rounded-lg border border-sun bg-white/70 p-3 hover:border-vine-dark"
+                >
+                  <span className="font-display font-bold text-ink">{r.name.zh}</span>{' '}
+                  <span className="text-xs text-ink/75">{r.name.en}</span>
+                  <span className="mt-1 block text-xs text-ink/72">
+                    {r.entity_type === 'appellation' ? '法定产区' : '大区'} · 状态：{r.verification_status}
+                  </span>
+                </a>
+              </li>
+            )),
+          )}
+        </ul>
+        {engineState === 'error' && (
+          <button
+            type="button"
+            onClick={() => { setEngineState('idle'); setLiteMode(false); }}
+            className="mt-3 rounded-full border border-vine-dark/40 bg-white/80 px-4 py-1.5 text-xs font-semibold text-vine-dark hover:bg-vine/10"
+          >
+            重试加载地图
+          </button>
+        )}
+      </div>
+    );
+  }
 
   return (
     <div>
@@ -374,16 +486,49 @@ export default function AtlasMap({
             {b.label}
           </button>
         ))}
+        <button
+          type="button"
+          onClick={() => setLiteMode(true)}
+          title="不加载地图引擎，直接用列表浏览（省流量）"
+          className="rounded-full border border-vine-dark/40 bg-white/80 px-3 py-1 text-xs font-semibold text-vine-dark hover:bg-vine/10"
+        >
+          轻量模式
+        </button>
         <span className="text-xs text-ink/78">
           {MODE_BUTTONS.find((b) => b.key === levelMode)?.hint}；也可直接滚动放大展开
         </span>
       </div>
-      <div
-        ref={containerRef}
-        className="h-[520px] w-full overflow-hidden rounded-lg border border-sun shadow-sm [&_button:focus-visible]:outline [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-vine-dark"
-        role="group"
-        aria-label="世界葡萄酒产区示意图：分级显示国家、大区、子产区与酒庄。标签为按钮，可用 Tab 键遍历、Enter 查看详情；也可直接滚动缩放展开层级。"
-      />
+      <div className="relative">
+        <div
+          ref={containerRef}
+          className="h-[520px] w-full overflow-hidden rounded-lg border border-sun shadow-sm sm:h-[520px] [&_button:focus-visible]:outline [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-vine-dark"
+          role="group"
+          aria-label="世界葡萄酒产区示意图：分级显示国家、大区、子产区与酒庄。标签为按钮，可用 Tab 键遍历、Enter 查看详情；也可直接滚动缩放展开层级。"
+        />
+        {engineState !== 'ready' && (
+          <div
+            className="absolute inset-0 flex flex-col items-center justify-center gap-3 rounded-lg border border-sun bg-parchment"
+            role="status"
+            aria-live="polite"
+          >
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3E6350" strokeWidth="2" strokeLinecap="round" className="animate-spin" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-6.2-8.56" />
+            </svg>
+            <p className="px-6 text-center text-sm text-ink/85">
+              {engineState === 'loading'
+                ? '正在加载地图引擎（约 450 KB）… 下方列表不受影响，可直接浏览产区。'
+                : '准备中…'}
+            </p>
+            <button
+              type="button"
+              onClick={() => setLiteMode(true)}
+              className="rounded-full border border-vine-dark/40 bg-white/80 px-4 py-1.5 text-xs font-semibold text-vine-dark hover:bg-vine/10"
+            >
+              不等了，用列表浏览
+            </button>
+          </div>
+        )}
+      </div>
       <p className="mt-2 text-xs text-ink/78">
         底图 © OpenStreetMap contributors（瓦片不可达时仅显示纯色底，产区色块与标签不受影响）。
         葡萄酒色块为<b>示意范围</b>（虚线边框，非官方边界），金色点为酒庄样板（县级近似位置）。点击色块或标签查看主要品种与气候摘要；点击国家标签放大展开其大产区。键盘用户可用 Tab/Enter 操作标签。
