@@ -17,12 +17,14 @@ function grapeLite(g: GrapeVariety): GrapeVariety {
     synonyms: g.synonyms, traits: g.traits, flavor: g.flavor,
     tier: g.tier, climate_pref: g.climate_pref, phenology: g.phenology,
     sensory: g.sensory, serving_temp: g.serving_temp,
+    typical_regions: g.typical_regions, origin: g.origin,
   };
 }
 const grapesLite = grapes.map(grapeLite);
 
-// GrapeExplorer only uses region.id for includes() matching — strip everything else
-const regionsLite = regions.map((r) => ({ id: r.id }) as RegionEntity);
+// GrapeExplorer uses region.id for includes() matching and region.name.zh/en for
+// the region filter labels — keep those two fields, strip the rest.
+const regionsLite = regions.map((r) => ({ id: r.id, name: r.name }) as RegionEntity);
 
 // Card images: only the cluster thumbnail matters here (local_url preferred,
 // thumb_url as fallback). License/credit/page_url live on the detail pages.

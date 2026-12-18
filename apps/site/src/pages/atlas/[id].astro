@@ -152,7 +152,7 @@ const image = getImages()[entity.id];
         <p class="mt-1 text-sm text-ink/80">以下品种档案把本产区列为典型产区——点击进入品种深度档案（栽培/酿造/感官/搭配）。</p>
         <div class="mt-3 flex flex-wrap gap-2">
           {linked.map((g) => (
-            <a class={`rounded-full px-3 py-1 text-sm font-semibold hover:opacity-80 ${g.color === 'red' ? 'bg-vine text-ivory' : 'bg-sun text-ink'}`} href={href(`knowledge/grapes/${g.id}/`)}>
+            <a class={`rounded-full px-3 py-1 text-sm font-semibold hover:opacity-80 ${g.color === 'red' ? 'bg-vine text-ivory' : g.color === 'pink' ? 'bg-rose-200 text-ink' : 'bg-sun text-ink'}`} href={href(`knowledge/grapes/${g.id}/`)}>
               {g.zh} · {g.en}
             </a>
           ))}

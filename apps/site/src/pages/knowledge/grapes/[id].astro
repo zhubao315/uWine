@@ -59,7 +59,7 @@ const jsonLd = {
   <header class="mt-4 flex flex-wrap items-start justify-between gap-3">
     <div>
       <p class="text-xs font-bold uppercase tracking-[0.25em] text-vine-dark">
-        {g.color === 'red' ? '红葡萄 Noir' : '白葡萄 Blanc'} · {g.tier ? tierLabels[g.tier] : '核心品种'} · Grape Variety
+        {g.color === 'red' ? '红葡萄 Noir' : g.color === 'pink' ? '粉葡萄 Rosé' : '白葡萄 Blanc'} · {g.tier ? tierLabels[g.tier] : '核心品种'} · Grape Variety
       </p>
       <h1 class="mt-1 font-display text-4xl font-bold text-ink">{g.zh} <span class="text-xl font-sans font-normal text-ink/75">{g.en}</span></h1>
       {(g.synonyms?.length ?? 0) > 1 && <p class="mt-1 text-sm text-ink/78">同义名：{(g.synonyms ?? []).join(' · ')}</p>}

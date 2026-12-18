@@ -396,7 +396,7 @@ export interface GrapeVariety {
   id: string;
   zh: string;
   en: string;
-  color: 'red' | 'white';
+  color: 'red' | 'white' | 'pink';
   synonyms?: string[];
   origin?: string;
   parents?: string;

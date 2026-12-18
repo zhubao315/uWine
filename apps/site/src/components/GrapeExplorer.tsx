@@ -8,6 +8,12 @@ const TIER_LABELS: Record<number, string> = {
   3: 'Tier 3 · 珍稀本土瑰宝',
 };
 
+const COLOR_META: Record<string, { label: string; cls: string }> = {
+  red: { label: '红', cls: 'bg-vine text-ivory' },
+  white: { label: '白', cls: 'bg-sun text-ink' },
+  pink: { label: '粉', cls: 'bg-rose-200 text-ink' },
+};
+
 function bodyGroup(g: GrapeVariety): string {
   const b = g.flavor?.body ?? '';
   if (b.includes('重')) return 'full';
@@ -32,8 +38,24 @@ export default function GrapeExplorer({
   const [climate, setClimate] = useState('all');
   const [body, setBody] = useState('all');
   const [ripening, setRipening] = useState('all');
+  const [regionId, setRegionId] = useState('all');
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [mapGrapeId, setMapGrapeId] = useState<string | null>(null);
+
+  // Region options derived from actual data: only regions referenced by ≥1 variety,
+  // sorted by Chinese name for stable scanning.
+  const regionOptions = useMemo(() => {
+    const used = new Map<string, string>();
+    for (const g of grapes) {
+      for (const rid of g.typical_regions ?? []) {
+        if (!used.has(rid)) {
+          const r = regions.find((x) => x.id === rid);
+          used.set(rid, r?.name?.zh || r?.name?.en || rid);
+        }
+      }
+    }
+    return [...used.entries()].sort((a, b) => a[1].localeCompare(b[1], 'zh'));
+  }, [grapes, regions]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -48,13 +70,19 @@ export default function GrapeExplorer({
         if (ripening === 'late' && !r.includes('晚')) return false;
         if (ripening === 'mid' && r.includes('早') && r.includes('晚')) return false;
       }
+      if (regionId !== 'all' && !(g.typical_regions ?? []).includes(regionId)) return false;
       if (q) {
-        const hay = [g.zh, g.en, ...(g.synonyms ?? []), ...(g.flavor?.aroma ?? [])].join(' ').toLowerCase();
+        const regionNames = (g.typical_regions ?? [])
+          .map((rid) => regions.find((x) => x.id === rid)?.name?.zh ?? '')
+          .join(' ');
+        const hay = [g.zh, g.en, ...(g.synonyms ?? []), ...(g.flavor?.aroma ?? []), g.origin ?? '', regionNames]
+          .join(' ')
+          .toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
-  }, [grapes, query, color, tier, climate, body, ripening]);
+  }, [grapes, regions, query, color, tier, climate, body, ripening, regionId]);
 
   const compareGrapes = grapes.filter((g) => compareIds.includes(g.id));
   const mapGrape = grapes.find((g) => g.id === mapGrapeId) ?? null;
@@ -94,6 +122,7 @@ export default function GrapeExplorer({
             <option value="all">全部颜色</option>
             <option value="red">红葡萄 Noir</option>
             <option value="white">白葡萄 Blanc</option>
+            <option value="pink">粉葡萄 Roseé</option>
           </select>
         </label>
         <label className="text-sm">
@@ -132,6 +161,15 @@ export default function GrapeExplorer({
             <option value="late">晚熟型</option>
           </select>
         </label>
+        <label className="text-sm">
+          <span className="mb-1 block font-semibold text-ink">产区</span>
+          <select className={selectCls} value={regionId} onChange={(e) => setRegionId(e.target.value)}>
+            <option value="all">全部产区</option>
+            {regionOptions.map(([rid, name]) => (
+              <option key={rid} value={rid}>{name}</option>
+            ))}
+          </select>
+        </label>
         <span className="ml-auto text-sm text-ink/78">显示 {filtered.length} / {grapes.length}</span>
       </div>
 
@@ -147,8 +185,8 @@ export default function GrapeExplorer({
               )}
               <div className="p-4">
                 <div className="flex items-center justify-between gap-2">
-                  <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${g.color === 'red' ? 'bg-vine text-ivory' : 'bg-sun text-ink'}`}>
-                    {g.color === 'red' ? '红' : '白'}
+                  <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${COLOR_META[g.color]?.cls ?? COLOR_META.white.cls}`}>
+                    {COLOR_META[g.color]?.label ?? '白'}
                   </span>
                   {g.tier && <span className="text-[11px] font-semibold text-vine-dark">{TIER_LABELS[g.tier]}</span>}
                 </div>
