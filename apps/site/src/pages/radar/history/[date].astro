@@ -34,7 +34,11 @@ const href = (p: string) => `${base}${p}`;
         {it.summary_zh && <p class="mt-2 text-sm text-ink/80">{it.summary_zh}</p>}
         <p class="mt-2 text-xs text-ink/75">
           {it.publisher} · {(it.published_at ?? '').slice(0, 10) || '时间未提供'}
-          {(it.entities?.length ?? 0) > 0 && <> · {(it.entities ?? []).map((e) => e.name_zh).join('、')}</>}
+          {(it.entities?.length ?? 0) > 0 && (
+            <> · {it.entities.map((e, idx) => (
+              <>{idx > 0 && '、'}<a class="text-vine-dark underline-offset-4 hover:underline" href={href(e.id.startsWith('country-') ? `atlas/country/${e.id}/` : `atlas/${e.id}/`)}>{e.name_zh}</a></>
+            ))}</>
+          )}
         </p>
       </article>
     ))}

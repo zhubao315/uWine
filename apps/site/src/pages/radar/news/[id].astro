@@ -91,10 +91,8 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
       <section class="mt-8" aria-labelledby="entities-heading">
         <h2 id="entities-heading" class="font-display text-xl font-bold text-ink">关联产区/实体</h2>
         <p class="mt-3 flex flex-wrap gap-1.5">
-          {(item.entities ?? []).map((e) => e.id.startsWith('country-') ? (
-            <span class="rounded-full bg-sun/60 px-2.5 py-1 text-xs font-semibold text-ink/75">{e.name_zh}</span>
-          ) : (
-            <a class="rounded-full bg-vine/10 px-2.5 py-1 text-xs font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href(`atlas/${e.id}/`)}>{e.name_zh}</a>
+          {(item.entities ?? []).map((e) => (
+            <a class="rounded-full bg-vine/10 px-2.5 py-1 text-xs font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href(e.id.startsWith('country-') ? `atlas/country/${e.id}/` : `atlas/${e.id}/`)}>{e.name_zh}</a>
           ))}
         </p>
       </section>
