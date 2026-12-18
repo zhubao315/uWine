@@ -81,3 +81,19 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - 0 JS 错误；749 页 / 29,970 链接 0 断链；347 测试 OK；CI/Link check/Pages deploy 全绿。
 
 **过程披露**：headless 验证中站点级搜索框（BaseLayout 全局搜索，placeholder「搜索产区、酒庄…」）与 GrapeExplorer 搜索框同选择器——首轮误测全局框导致假阴性；定位到 island 内正确输入框后全部通过。
+
+## R5 — 站内搜索覆盖审计与改进（2026-12-18）✅ `0528b95`
+
+**审计（661 条目全量核查）**：
+- URL 解析全部通过：产区/法定产区/国家 280、酒庄 56、葡萄品种 108、新闻 168（上限 300 未触顶）、知识 24、资料库 12、变量 12、工具 1。
+- 同义词搜索正常（Shiraz→西拉、Pinot Gris→灰皮诺）；SiteSearch 组件键盘导航/ARIA 完整。
+
+**缺口与修复**：
+- 品种 hay 仅含 zh/en/synonyms/id——风格与产地查询（乌拉圭、黑醋栗、汝拉）无法命中品种。现扩展至 origin + aroma 列表 + 典型产区中文名。
+- 产区 hay 缺 styles/terroir 关键词——土壤/气候查询（石灰岩、氧化）无法命中产区。现纳入 styles + climate + soil（全部来自既有策展种子数据，零合成）。
+
+**线上实测（部署后真实浏览器）**：
+- 「乌拉圭」→ 国家乌拉圭 + 新闻 + **丹娜（Tannat）** ✅
+- 「石灰岩」→ 勃艮第/阿尔萨斯/朗格多克-鲁西荣/普罗旺斯/**汝拉**/普利亚 ✅
+- 「黑醋栗」→ **黑少女（Fetească Neagră）** ✅
+- 条目数不变（661）；749 页 / 29,970 链接 0 断链；347 测试 OK；CI 全绿。
