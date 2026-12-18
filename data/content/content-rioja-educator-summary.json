@@ -1,0 +1,29 @@
+{
+  "id": "content-rioja-educator-summary",
+  "slug": "rioja-educator-program-summary",
+  "content_type": "guide",
+  "title": "里奥哈葡萄酒教育计划：教材结构与分级体系摘要",
+  "language": "zh-CN",
+  "category": "regions",
+  "summary": "Rioja Wine Educator Program 中文教材（邢威译）的结构与事实摘要：三子产区地理、法定品种、四级陈年分级（Crianza/Reserva/Gran Reserva 法规时间）、质量管理与产区历史。仅收录结构性信息与法规事实，全文版权归原教材。",
+  "published_at": "2026-12-18",
+  "updated_at": "2026-12-18",
+  "author": "uWine 整理",
+  "source_type": "other",
+  "quality_grade": "C",
+  "verification_notes": "教材原著为 Rioja Wine Educator Program（产区官方教育项目），中文版由邢威翻译。本条目仅提取章节结构、法规事实（陈年时间要求）与产区数据，不复制教材正文叙述。分级时间要求与西班牙法规一致（1979 年写入法律）。",
+  "license_status": "licensed",
+  "related_topics": [
+    "rioja",
+    "spain",
+    "tempranillo",
+    "aging-classification"
+  ],
+  "related_regions": [
+    "region-rioja",
+    "appellation-rioja-alavesa"
+  ],
+  "citations": [
+    "Rioja Wine Educator Program 中文教材（邢威译）——用户收藏素材；结构摘要与法规事实提取，非全文转载"
+  ]
+}

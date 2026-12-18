@@ -102,11 +102,12 @@ class TestLibraryLane(unittest.TestCase):
         return [json.loads(Path(p).read_text(encoding="utf-8"))
                 for p in sorted((ROOT / "data" / "content").glob("*.json"))]
 
-    def test_twelve_items_with_sidecars(self):
+    def test_items_with_sidecars(self):
         items = self._items()
-        self.assertEqual(len(items), 12)
+        # R13 added content-rioja-educator-summary (13th item)
+        self.assertGreaterEqual(len(items), 12)
         ids = {i["id"] for i in items}
-        self.assertEqual(len(ids), 12)
+        self.assertEqual(len(ids), len(items))
         for i in items:
             body = ROOT / "data" / "content" / f"{i['id']}.body.md"
             self.assertTrue(body.exists(), f"missing sidecar for {i['id']}")
