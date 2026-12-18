@@ -22,6 +22,13 @@ const href = (p: string) => `${base}${p}`;
 const typicalRegions = (g.typical_regions ?? [])
   .map((id) => regionById.get(id))
   .filter(Boolean) as NonNullable<ReturnType<typeof regionById.get>>[];
+// R8: region-sharing related varieties — computed from existing typical_regions
+// data, no fabrication. Only emitted when ≥1 relative exists.
+const allGrapes = getGrapes();
+const myRegionSet = new Set(g.typical_regions ?? []);
+const relatedGrapes = allGrapes
+  .filter((o) => o.id !== g.id && (o.typical_regions ?? []).some((r) => myRegionSet.has(r)))
+  .slice(0, 8);
 const vineyardImgEntry = typicalRegions.map((r) => regionImages[r.id]).find(Boolean);
 const vineyardRegion = typicalRegions.find((r) => regionImages[r.id]);
 
@@ -235,6 +242,24 @@ const jsonLd = {
       </>
     )}
   </section>
+
+  {/* R8: region-sharing related varieties */}
+  {relatedGrapes.length > 0 && (
+    <section class="mt-10" aria-labelledby="related-grapes-heading">
+      <h2 id="related-grapes-heading" class="font-display text-2xl font-bold">同产区品种</h2>
+      <p class="mt-2 text-sm text-ink/75">以下品种与本站「{g.zh}」共享典型产区（依据既有档案数据计算，非人工推荐）——同产区不同品种往往反映不同的风土表达。</p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        {relatedGrapes.map((o) => (
+          <a
+            class={`rounded-full px-3 py-1 text-sm font-semibold hover:opacity-80 ${o.color === 'red' ? 'bg-vine text-ivory' : o.color === 'pink' ? 'bg-rose-200 text-ink' : 'bg-sun text-ink'}`}
+            href={href(`knowledge/grapes/${o.id}/`)}
+          >
+            {o.zh} <span class="font-normal opacity-75">{o.en}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 
   {/* 6. Pairing */}
   {(g.pairing?.logic || g.pairing?.chinese?.length) && (
