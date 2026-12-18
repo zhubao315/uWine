@@ -293,10 +293,17 @@ function isDemotedForHomepage(it: IntelItem): boolean {
  *    homepage picks (they remain browsable in the Radar archive). A rediscovered
  *    2021 article must not read as today's news.
  */
-export function getHomePicks(perPerspective = 3): Record<IntelPerspective, IntelItem[]> {
-  const now = Date.now();
+export interface HomePicksOptions {
+  /** Test seam: evaluation timestamp (ms epoch). Defaults to Date.now(). */
+  now?: number;
+  /** Test seam: candidate items. Defaults to the live feed (getIntelItemsAll()). */
+  items?: IntelItem[];
+}
+
+export function getHomePicks(perPerspective = 3, opts: HomePicksOptions = {}): Record<IntelPerspective, IntelItem[]> {
+  const now = opts.now ?? Date.now();
   const FRESHNESS_CUTOFF_DAYS = 30;
-  const items = getIntelItemsAll()
+  const items = (opts.items ?? getIntelItemsAll())
     .filter((it) => !isDemotedForHomepage(it))
     .filter((it) => {
       const ts = Date.parse(it.published_at ?? it.captured_at ?? '');
