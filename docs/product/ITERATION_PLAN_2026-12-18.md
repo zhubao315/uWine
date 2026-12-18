@@ -10,7 +10,7 @@
 |---|------|------|----------|------|
 | R1 | U·修复 | Radar 两个 broken 项核实与修复（news-archive-page / pages-deployment-trigger），feature-status.yaml 与现实对齐 | 无未解释的 broken；yaml 更新；线上抽查通过 | ☑ `018dcfb` |
 | R2 | C | 葡萄批次 3：旧世界单点品种（aglianico、dolcetto、primitivo、negroamaro、vermentino、monastrell、silvaner、savagnin、poulsard 等） | Wikipedia 锚点 + VIVC 交叉；未解析数下降；测试通过 | ☑ primitivo/monastrell 转同义词（Zinfandel/Mourvèdre 实体）；savagnin/poulsard 移批次 4；52→34 |
-| R3 | C | 葡萄批次 4：新世界/其他（zinfandel、pinotage、tannat、bonarda、vidiano、furmint、hárslevelű、rkatsiteli、saperavi、airén、alfrocheiro、castelão、baga、maria gomes、muscat ottonel） | 同 R2；歧义名（裸 trebbiano/malmsey）跳过并披露 | ☐ |
+| R3 | C | 葡萄批次 4：新世界/其他（zinfandel、pinotage、tannat、bonarda、vidiano、furmint、hárslevelű、rkatsiteli、saperavi、airén、alfrocheiro、castelão、baga、maria gomes、muscat ottonel） | 同 R2；歧义名（裸 trebbiano/malmsey）跳过并披露 | ☑ |
 | R4 | U | GrapeExplorer 能力审计 + 增强（颜色/产区筛选或搜索，视现状定） | 交互可用；测试；线上验证 | ☐ |
 | R5 | U | 站内搜索覆盖审计 + 改进（品种/产区/法定产区/文库/雷达是否全索引） | 覆盖率实测报告；缺口修复 | ☐ |
 | R6 | C | 食物配餐深度：引擎化学配对已存在——审计种子配对数据覆盖，仅在来源支持处扩展 | 配对数据有出处；导出一致；测试 | ☐ |

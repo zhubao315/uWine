@@ -42,3 +42,20 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 
 **边界**：剩余 34 个未解析名称 = 歧义跳过项（裸 muscat/trebbiano/malmsey/muscadelle/torrontés，维持披露）+ 批次 4 候选（savagnin、poulsard、kerner、moristel、vidiano、alfrocheiro、castelão、maria gomes、baga→TN 同义待核、tannat、bonarda、airén、pinotage、rkatsiteli、saperavi、furmint、hárslevelű、muscat ottonel）。
 **提交**：本次提交（feat(grapes): batch 3）
+
+## R3 — 签名葡萄批次 4（2026-12-18）✅ `6592186`
+
+**范围**：剩余单点引用缺口中全部可核验品种，26 个实体入 `data/seed/grapes-batch4.json`。
+
+**新增品种**：airén、alfrocheiro、arinto、baga、boal（Bual  synonym）、castelão、fetească neagră、friulano（wiki 锚定 Sauvignonasse 条目）、furmint、harslevelű、kerner、malvazija-istarska、fernão pires（Maria Gomes synonym）、marsanne、melon de bourgogne、moristel、muscat ottonel、pinotage、piquepoul blanc、poulsard（Ploussard synonym）、pošip、rkatsiteli、saperavi、savagnin、tannat、vidiano。
+
+**关键判定（全部披露，不裁决）**：
+- **未解析 34 → 8**：剩余全部为歧义/总称名——muscat（家族）、trebbiano（家族）、bonarda（消歧义页列 4 品种）、lambrusco（总称）、melnik（多品种共享镇名，条目自述歧义）、muscadelle、torrontés、malmsey (malvasia)。
+- **baga**：VIVC 独立记录 #885（ARINTO DO DAO X ?）；Wikipedia「Baga」为消歧义页；TN 同义词表未列 Baga → **不主张与 Touriga Nacional 同一性**。
+- **boal / melon-bourgogne**：vivc null + 披露（VIVC 多记录无法确认对应 / leitname 检索 miss，MELON #7615 不予引用）。
+- **双源一致**：kerner（Trollinger×Riesling）、pinotage（1925 Pinot Noir×Cinsaut）、muscat ottonel（Chasselas×Muscat de Saumur）——Wikipedia × VIVC marker 记录交叉。
+- **结构级别仅取显式陈述**：harslevelű body 饱满、rkatsiteli/saperavi/arinto acidity 高、tannat tannin 高、vidiano acidity 中；kerner/marsanne 比较级表述保持中性、原文入档。
+
+**链路**：export 247 candidates（双副本同步）→ build 749 页 / 29,970 链接 0 断 → tests +14（347 total）→ astro check OK → commit `6592186` 已推送。
+
+**里程碑**：葡萄网络在诚实边界内完成——全部剩余未解析项均为有文档的歧义名，无虚构缺口。
