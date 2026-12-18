@@ -235,3 +235,16 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **Schema 修正**：content_type=guide / language=zh-CN / source_type=other / quality_grade=C / license_status=licensed / citations 字符串化。
 
 **验证**：392 测试 OK；30,295 链接 0 断链；构建 750 页；线上实测 5/5（文库索引 + 详情页标题/分级表/版权说明/1979 法规事实）。CI 全绿。
+
+## R14 — 移动端体验收尾（2026-12-18）✅ `9cce739`
+
+**视口模拟实测**（iPhone SE 375×668 + iPhone 14 Pro 393×852，isMobile+hasTouch）：
+- 5 个关键页（首页/品种索引/Atlas/侍酒师/文库）**零水平溢出**。
+- 底部导航 5 链接全部可见可用。
+- Atlas 地图控件适配视口（总宽 320px < 375px），5 个层级按钮可访问，切换后 280 markers 渲染。
+- **轻量模式**：254 产区链接，导航至详情页实测通过（波尔多 → `/atlas/region-bordeaux/`，h1 正确）。
+- GrapeExplorer 筛选器适配视口（343px < 375px），6 select + 1 input。
+
+**feature-status 更新**：mobile-experience `in-progress` → `completed`（verified=true）。原 limitations「地图控件拥挤」「列表回退不流畅」经实测已不成立；诚实保留：iOS safe-area 未真机验证、无滑动手势（按钮导航为主交互）。
+
+**验证**：392 测试 OK；validation passes。
