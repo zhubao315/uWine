@@ -48,7 +48,8 @@
       "title_zh": "酒泥管理与酵母自溶动力学",
       "type": "diagram",
       "status": "completed",
-      "src": "/images/knowledge/lees-management.svg"
+      "src": "/images/knowledge/lees-management.svg",
+      "alt": "酒泥管理与酵母自溶动力学"
     }
   ],
   "data_points": [

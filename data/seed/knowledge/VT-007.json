@@ -48,7 +48,8 @@
       "title_zh": "人文因素决策框架",
       "type": "diagram",
       "status": "completed",
-      "src": "/images/knowledge/human-factors-viticulture.svg"
+      "src": "/images/knowledge/human-factors-viticulture.svg",
+      "alt": "人文因素决策框架"
     }
   ],
   "data_points": [

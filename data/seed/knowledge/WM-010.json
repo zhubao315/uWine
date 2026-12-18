@@ -48,7 +48,8 @@
       "title_zh": "稳定化处理技术选择与决策流程",
       "type": "diagram",
       "status": "completed",
-      "src": "/images/knowledge/stabilization-techniques.svg"
+      "src": "/images/knowledge/stabilization-techniques.svg",
+      "alt": "稳定化处理技术选择与决策流程"
     }
   ],
   "data_points": [

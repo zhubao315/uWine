@@ -48,7 +48,8 @@
       "title_zh": "气候变化适应策略分类",
       "type": "diagram",
       "status": "completed",
-      "src": "/images/knowledge/climate-change-adaptation.svg"
+      "src": "/images/knowledge/climate-change-adaptation.svg",
+      "alt": "气候变化适应策略分类"
     }
   ],
   "data_points": [

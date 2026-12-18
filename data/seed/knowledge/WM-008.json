@@ -48,7 +48,8 @@
       "title_zh": "三种特殊工艺对比",
       "type": "diagram",
       "status": "completed",
-      "src": "/images/knowledge/special-techniques.svg"
+      "src": "/images/knowledge/special-techniques.svg",
+      "alt": "三种特殊工艺对比"
     }
   ],
   "data_points": [

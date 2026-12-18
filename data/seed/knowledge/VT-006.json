@@ -48,7 +48,8 @@
       "title_zh": "海拔、坡度和坡向影响图",
       "type": "diagram",
       "status": "completed",
-      "src": "/images/knowledge/topography-microclimate.svg"
+      "src": "/images/knowledge/topography-microclimate.svg",
+      "alt": "海拔、坡度和坡向影响图"
     }
   ],
   "data_points": [

@@ -48,7 +48,8 @@
       "title_zh": "微生物风险控制体系与排查流程",
       "type": "diagram",
       "status": "completed",
-      "src": "/images/knowledge/hygiene-microbial-control.svg"
+      "src": "/images/knowledge/hygiene-microbial-control.svg",
+      "alt": "微生物风险控制体系与排查流程"
     }
   ],
   "data_points": [
