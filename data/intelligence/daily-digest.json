@@ -1,107 +1,109 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "recommended": [
     {
-      "item_id": "intel-626c5333448cb7ab",
-      "title": "宁夏首个水上全景餐酒船引游人 - Sohu",
-      "title_zh": "宁夏首个水上全景餐酒船引游人 - Sohu",
-      "publisher": "Sohu",
-      "grade": "D",
-      "score": 46,
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LVTE5bDZNVVVXSU90U3RCb1Eyc2NYLXZMWnNoWXo2TUp4SGdaZVNURU9PNTRxRnZCaTN5aEVBeTJsdHAtMVJQMmg5SzVDODhuNVZoZENpdXljQW03WC1CUjctLXZVM1U?oc=5"
+      "item_id": "intel-35dbe83655fef01c",
+      "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
+      "title_zh": null,
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 60,
+      "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/"
     },
     {
-      "item_id": "intel-29850d9e7db996c8",
-      "title": "Serious About Champagne? Here’s How To Taste It",
-      "title_zh": "对香槟情有独钟？不妨了解一下品鉴香槟的正确方式",
-      "publisher": "Wine Folly",
-      "grade": "D",
-      "score": 46,
-      "url": "https://winefolly.com/episode/serious-about-champagne-heres-how-to-taste-it/"
+      "item_id": "intel-94a7c50b84454bd1",
+      "title": "Riesling to brighten the dark days",
+      "title_zh": null,
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 59,
+      "url": "https://www.jancisrobinson.com/articles/riesling-brighten-dark-days"
     },
     {
-      "item_id": "intel-f4e333421cf4146f",
-      "title": "AOC Wine: Decoding French Wine Classifications",
-      "title_zh": "AOC 葡萄酒：解读法国葡萄酒分级制度",
-      "publisher": "Wine Folly",
-      "grade": "D",
-      "score": 45,
-      "url": "https://winefolly.com/deep-dive/what-is-aoc-wine/"
+      "item_id": "intel-2d03f6cdee5d9a09",
+      "title": "Artelium Kitchen, Hassocks, East Sussex",
+      "title_zh": null,
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 57,
+      "url": "https://www.jancisrobinson.com/articles/artelium-kitchen-hassocks-east-sussex"
     },
     {
-      "item_id": "intel-64c5a50f2cffbcb8",
-      "title": "Getting Started With The Wines of France (Video)",
-      "title_zh": "法国葡萄酒入门（视频）",
-      "publisher": "Wine Folly",
-      "grade": "D",
-      "score": 45,
-      "url": "https://winefolly.com/episode/getting-started-with-the-wines-of-france-video/"
+      "item_id": "intel-f321390fed0c5f80",
+      "title": "Wines for the 2026 festivities – sweet and/or strong",
+      "title_zh": null,
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 56,
+      "url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-sweet-andor-strong"
     },
     {
-      "item_id": "intel-088d431dfdb753d1",
-      "title": "中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 - MNewsTV",
-      "title_zh": "中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 - MNewsTV",
-      "publisher": "MNewsTV",
-      "grade": "D",
-      "score": 44,
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wTkp3TktXaTRjQ1BWXzVaYTlTZzNpOHdveGJMZjg2UHRoS01RczFPYVRmQmVxUVFsSkVzNmNJWXZrUVAxWEZPYnJqVQ?oc=5"
+      "item_id": "intel-6b1d0c011cf4f543",
+      "title": "Drams for festive dramming",
+      "title_zh": null,
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 55,
+      "url": "https://www.jancisrobinson.com/articles/drams-festive-dramming"
     },
     {
-      "item_id": "intel-5037f90c4834926b",
-      "title": "Wine and Hummus: 9 Delicious Wine and Middle Eastern Pairings",
-      "title_zh": "葡萄酒与鹰嘴豆泥：9种美味的葡萄酒与中东美食搭配",
+      "item_id": "intel-50b31b114d6716ef",
+      "title": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
+      "title_zh": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
+      "publisher": "新浪财经",
+      "grade": "D",
+      "score": 47,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzk5NVFnV0JvbEJJamxEVXVNanRoc21FOTVYU01MMlFhQUYwVzRleTVyUFI3c2dtZ1RtQ3FPT19ENWxOZGpVa0t5eWZzOXBPQUtBcHdMcGVnX3hoNTNJSGxRRllYZG41R2kyN2h0UFdvS1IyNTRYR0ZieC1YbTM2aWFhT1pIMmc?oc=5"
+    },
+    {
+      "item_id": "intel-a9c14e261b8295f1",
+      "title": "6 Italian White Wines That Are Hugely Underrated",
+      "title_zh": null,
       "publisher": "Wine Folly",
       "grade": "D",
       "score": 43,
-      "url": "https://winefolly.com/wine-pairing/wine-and-hummus-9-delicious-wine-and-middle-eastern-pairings/"
+      "url": "https://winefolly.com/tips/6-italian-white-wines-that-are-underrated/"
     },
     {
-      "item_id": "intel-5f753ac38496ac0a",
-      "title": "Light Strike: Why Wine and Sunlight Don’t Mix",
-      "title_zh": "光照影响：为什么葡萄酒和阳光不相容",
+      "item_id": "intel-81dfa92003b7cc8c",
+      "title": "The Best Advice I Ever Got Choosing Wine at the Store",
+      "title_zh": null,
       "publisher": "Wine Folly",
       "grade": "D",
-      "score": 43,
-      "url": "https://winefolly.com/deep-dive/light-strike-why-wine-and-sunlight-dont-mix/"
+      "score": 40,
+      "url": "https://winefolly.com/episode/the-best-advice-i-ever-got-choosing-wine-at-the-store/"
     },
     {
-      "item_id": "intel-f72ee04a1452a656",
-      "title": "The Wine Adventure Guide: 8 Unforgettable Wine Trips",
-      "title_zh": "葡萄酒探险指南：8次难忘的葡萄酒之旅",
+      "item_id": "intel-8a27f76199f3a856",
+      "title": "10 Wine and Grill Food Pairings Made For The Porch",
+      "title_zh": null,
       "publisher": "Wine Folly",
       "grade": "D",
-      "score": 42,
-      "url": "https://winefolly.com/tips/8-regions-for-an-outdoor-wine-trip/"
+      "score": 40,
+      "url": "https://winefolly.com/wine-pairing/10-wine-and-grill-food-pairings-made-for-the-porch/"
     },
     {
-      "item_id": "intel-78b4da63413e2043",
-      "title": "Love Chardonnay? Try Sauvignon Blanc-Sémillon (Video)",
-      "title_zh": "喜欢霞多丽？不妨试试长相思-赛美蓉（视频）",
+      "item_id": "intel-e0179b45da7fd8c1",
+      "title": "5 Wine Flaws That Can Actually Be Very Good",
+      "title_zh": null,
       "publisher": "Wine Folly",
       "grade": "D",
-      "score": 42,
-      "url": "https://winefolly.com/episode/love-chardonnay-try-sauvignon-blanc-semillon/"
-    },
-    {
-      "item_id": "intel-65b8084fdb74bf89",
-      "title": "What Makes a Good Wine Cellar? Some Organizational Tips",
-      "title_zh": "如何打造一个好的酒窖？一些整理窍门",
-      "publisher": "Wine Folly",
-      "grade": "D",
-      "score": 42,
-      "url": "https://winefolly.com/deep-dive/what-makes-a-good-wine-cellar/"
+      "score": 40,
+      "url": "https://winefolly.com/deep-dive/5-wine-flaws-that-can-actually-be-very-good/"
     }
   ],
   "stats": {
-    "total_items": 14,
+    "total_items": 18,
     "grade_distribution": {
-      "D": 14
+      "C": 5,
+      "D": 13
     },
     "unique_entities": 4,
     "top_sources": [
+      "新浪财经",
+      "Jancis Robinson",
       "Wine Folly",
-      "MNewsTV",
-      "Sohu"
+      "Decanter"
     ]
   }
 }

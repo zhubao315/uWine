@@ -1,10 +1,11 @@
 # Wine Radar 周报汇总（近 7 天滚动）
 
-> Generated: 2026-12-18T06:02:00Z · 条目为采集线索（S1），引用前请打开原文核验。
-> 本周窗口条目: 36
+> Generated: 2026-12-19T05:50:35Z · 条目为采集线索（S1），引用前请打开原文核验。
+> 本周窗口条目: 37
 
-## src-decanter（19 条）
+## src-decanter（17 条）
 
+- [2026-12-18] Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa — Decanter
 - [2026-12-17] 2026 年新西兰黑皮诺报告 — Decanter
 - [2026-12-17] 瑞典西海岸的美食家旅行指南 — Decanter
 - [2026-12-17] 品鉴小组品鉴结果：“令人愉悦”的2018和2019年份香槟 — Decanter
@@ -21,12 +22,10 @@
 - [2026-12-14] 深入了解夏布利 2025：塑造该产区未来的酿酒师 — Decanter
 - [2026-12-14] 在2025年夏布利年份酒中发现价值：顶级建议和精选佳酿 — Decanter
 - [2026-12-14] 2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的均衡风味 — Decanter
-- [2026-12-11] 烈酒简讯：Bar Humbug的节日鸡尾酒指南 — Decanter
-- [2026-12-11] 梦幻目的地：意大利南蒂罗尔的 Seeleiten Lake Spa Hotel — Decanter
-- [2026-12-11] 罗讷河谷 2025 年份酒：评分表 — Decanter
 
-## src-google-news-china-wine（2 条）
+## src-google-news-china-wine（3 条）
 
+- [2026-12-18] 甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经 — 新浪财经
 - [2026-12-16] 中国反腐整风致葡萄酒市场遇冷 财富阶层受牵连 - MNewsTV — MNewsTV
 - [2026-12-15] 中国南方航空餐饮子公司授予合同，预计采购184.86万瓶进口葡萄酒 - Vinetur — Vinetur
 
@@ -39,8 +38,12 @@
 - [2026-12-16] 宁夏数字化服务站专家登上FAO讲台 分享中国产区智慧葡萄园实践经验 - 凤凰网 — 凤凰网
 - [2026-12-15] 贺兰山东麓旅游环线建设提速 “紫色大道”串联产业融合新图景 - 华人头条 — 华人头条
 
-## src-jancis-robinson（9 条）
+## src-jancis-robinson（11 条）
 
+- [2026-12-19] Wines for the 2026 festivities – sweet and/or strong — Jancis Robinson
+- [2026-12-19] Artelium Kitchen, Hassocks, East Sussex — Jancis Robinson
+- [2026-12-18] Drams for festive dramming — Jancis Robinson
+- [2026-12-18] Riesling to brighten the dark days — Jancis Robinson
 - [2026-12-17] 保护普罗舍克——达尔马提亚的甜葡萄酒 — Jancis Robinson
 - [2026-12-16] 希腊葡萄酒产区分布 — Jancis Robinson
 - [2026-12-16] 专注于希腊大陆葡萄酒 — Jancis Robinson
@@ -48,8 +51,6 @@
 - [2026-12-14] 2024 年波尔多智能评估 — Jancis Robinson
 - [2026-12-13] 芬兰的汽水和美食的命运 — Jancis Robinson
 - [2026-12-12] 2026 年节日佳酿——白葡萄酒、桃红葡萄酒和橙酒 — Jancis Robinson
-- [2026-12-11] 超值波尔多葡萄酒 — Jancis Robinson
-- [2026-12-11] 勃艮第 2025 – 概览 — Jancis Robinson
 
 ---
 
