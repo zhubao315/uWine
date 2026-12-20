@@ -19,7 +19,7 @@ function popupHtml(r: RegionEntity, rich: boolean): string {
   if (!rich) {
     return [
       `<strong>${esc(r.name.zh)}</strong>`,
-      `<br/><a href="${esc(r.id)}/" style="color:#3E6350;font-weight:600">查看详情 →</a>`,
+      `<br/><a href="${esc(r.id)}/" style="color:#243C32;font-weight:600">查看详情 →</a>`,
     ].join('');
   }
   const grapes = (a.grapes ?? []).map((g) => g.zh).join('、');
@@ -29,8 +29,8 @@ function popupHtml(r: RegionEntity, rich: boolean): string {
     grapes ? `<br/>主要品种：${esc(grapes)}` : '',
     climate ? `<br/><span style="color:#444">${esc(climate)}</span>` : '',
     `<br/><small>状态：${esc(r.verification_status)} · 中心点来源：${esc(a.centroid_source ?? '—')}</small>`,
-    `<br/><small style="color:#3E6350">面状范围为示意轮廓，非官方/法定边界</small>`,
-    `<br/><a href="${esc(r.id)}/" style="color:#3E6350;font-weight:600">查看${esc(r.name.zh)}详情 →</a>`,
+    `<br/><small style="color:#243C32">面状范围为示意轮廓，非官方/法定边界</small>`,
+    `<br/><a href="${esc(r.id)}/" style="color:#243C32;font-weight:600">查看${esc(r.name.zh)}详情 →</a>`,
   ].join('');
 }
 
@@ -112,7 +112,7 @@ function inlineStyle(): import('maplibre-gl').StyleSpecification {
       },
     },
     layers: [
-      { id: 'bg', type: 'background', paint: { 'background-color': '#EEF1F0' } },
+      { id: 'bg', type: 'background', paint: { 'background-color': '#EAE4D7' } },
       { id: 'osm', type: 'raster', source: 'osm' },
     ],
   };
@@ -272,7 +272,7 @@ export default function AtlasMap({
             source: 'uwine-regions',
             minzoom: g.minzoom,
             filter,
-            paint: { 'fill-color': '#4F8066', 'fill-opacity': 0.32 },
+            paint: { 'fill-color': '#3F6653', 'fill-opacity': 0.32 },
           });
           map.addLayer({
             id: `uwine-line-${g.key}`,
@@ -281,7 +281,7 @@ export default function AtlasMap({
             minzoom: g.minzoom,
             filter,
             paint: {
-              'line-color': '#3E6350',
+              'line-color': '#243C32',
               'line-width': 2,
               'line-dasharray': [3, 2],
               'line-opacity': 1,
@@ -298,7 +298,7 @@ export default function AtlasMap({
           el.textContent = country.name.zh;
           el.setAttribute('aria-label', `展开${country.name.zh}产区`);
           el.style.cssText =
-            'background:rgba(38,58,52,.92);border:1px solid rgba(248,249,250,.7);color:#F8F9FA;' +
+            'background:rgba(36,60,50,.95);border:1px solid rgba(244,240,231,.7);color:#F4F0E7;' +
             'font-size:12px;font-weight:700;line-height:1;padding:6px 11px;border-radius:9999px;cursor:pointer;white-space:nowrap;letter-spacing:.05em';
           el.addEventListener('click', (ev) => {
             ev.stopPropagation();
@@ -308,7 +308,7 @@ export default function AtlasMap({
               .setHTML(
                 `<strong>${esc(country.name.zh)}</strong> <span style="color:#666">${esc(country.name.en ?? '')}</span>` +
                   `<br/><small>放大后展开该国大产区；下方档案按国家分组。</small>` +
-                  `<br/><a href="#country-${esc(country.id)}" style="color:#3E6350;font-weight:600">查看${esc(country.name.zh)}产区档案 ↓</a>`,
+                  `<br/><a href="#country-${esc(country.id)}" style="color:#243C32;font-weight:600">查看${esc(country.name.zh)}产区档案 ↓</a>`,
               )
               .addTo(map);
             map.flyTo({ center: c, zoom: 3.6 });
@@ -338,7 +338,7 @@ export default function AtlasMap({
           el.textContent = region.name.zh;
           el.setAttribute('aria-label', `查看${region.name.zh}资料`);
           el.style.cssText =
-            'background:rgba(248,249,250,.88);border:1px solid rgba(79,128,102,.55);color:#263A34;' +
+            'background:rgba(252,249,242,.9);border:1px solid rgba(63,102,83,.55);color:#23322C;' +
             'font-size:11px;font-weight:600;line-height:1;padding:4px 7px;border-radius:9999px;cursor:pointer;white-space:nowrap';
           el.addEventListener('click', (ev) => {
             ev.stopPropagation();
@@ -359,11 +359,11 @@ export default function AtlasMap({
           dot.type = 'button';
           dot.setAttribute('aria-label', `查看${winery.name.zh}资料`);
           dot.style.cssText =
-            'width:14px;height:14px;border-radius:9999px;border:2px solid #263A34;background:#F2B544;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.35);padding:0';
+            'width:14px;height:14px;border-radius:9999px;border:2px solid #23322C;background:#B69B64;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.35);padding:0';
           const label = document.createElement('span');
           label.textContent = winery.name.zh;
           label.style.cssText =
-            'background:rgba(248,249,250,.9);border:1px solid rgba(79,128,102,.6);color:#3E6350;' +
+            'background:rgba(252,249,242,.92);border:1px solid rgba(63,102,83,.6);color:#243C32;' +
             'font-size:10px;font-weight:600;line-height:1;padding:2px 5px;border-radius:9999px;white-space:nowrap';
           dot.addEventListener('click', () => {
             if (!map) return;

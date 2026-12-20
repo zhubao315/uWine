@@ -382,3 +382,19 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **修改文件**：`apps/site/src/layouts/BaseLayout.astro`、`components/MobileNav.astro`、`components/SiteSearch.astro`、`pages/me/index.astro`、`pages/404.astro`、`pages/search-index.json.ts`、`tests/test_navigation_ia.py`（新增 8 项）、`tests/test_sommelier_web.py`（导航标签契约更新）。
 
 **验证**：`pipelines.cli validate` OK · Python 测试 418/418 OK · `astro check` 0 错误 · 构建 808 页 · 内部链接 36,579 条 0 断链 · 站内单测 10/10 · 搜索索引 710 条（静态页面 12）。
+
+---
+
+## R23 — V1.0 视觉令牌 + 首页/移动端重构（2026-12-20）✅
+
+**依据**：提示词 02（视觉）、09（首页/响应式）；计划第 2 轮。
+
+**完成**：
+- **新色板落地**：Forest `#243C32`、Warm Cream `#F4F0E7`、Terracotta `#A85C48`、Champagne Gold `#B69B64`、Slate `#303B49`。`tailwind.config.mjs` 改为 CSS 变量引用（`rgb(var(--c-*) / <alpha-value>)`），`global.css` 声明亮/暗两套 RGB 令牌，原有全部类名（含 `bg-ivory/90`、`bg-white/70`、`text-ink/75`）自动随 `prefers-color-scheme` 切换；`white` 映射为暖纸表面，避免暗色模式卡片刺眼。
+- **无障碍**：更新 `tests/test_accessibility.py`（亮/暗两套 ink 透明阶、vine-dark 链接、ink-on-sun、按钮反转、focus ring ≥3:1、旧 hex 禁入、Tailwind 令牌绑定，共 10 项）；`text-ink/72` 下限在 parchment 实测 4.84；补充 `opacity 72/78` 刻度。
+- **焦点与动效**：焦点环改为 `--c-focus`（亮 `#745D34` 对 ivory 5.5 / 暗 `#D8C08C` 对 ivory 9.87）；`.hero-shell` 固定 Forest 深底保证暗色模式不反转；保留 `prefers-reduced-motion`。
+- **首页重构**：`index.astro` 重写为深色 Hero（本地圣埃米利昂摄影 + CC 署名）+ 6 个任务入口（学葡萄酒/探索产区/行业情报/AI 侍酒师/品鉴实验室/我的酒窖）+ 四段闭环 `KNOWLEDGE → INTELLIGENCE → DISCOVERY → NETWORK` + 典型使用闭环 + 知识域 + Radar 三视角 + AI 侍酒师状态声明（本地规则引擎 / 规划中云端对话）+ 方法论双卡；全部计数实时取数。
+- AtlasMap 内联旧色值（背景 `#EAE4D7`、面 `#3F6653`、线/链接 Forest）与粉品种 chip 文字对比度、搜索遮罩深色同步更新。
+- 文档：`docs/brand/design-tokens.md` 增加 V1.0 Token 表与明暗对比度实测。
+
+**验证**：`pipelines.cli validate` OK · Python 419/419 OK · `astro check` 0 错误 · 构建 808 页 · 内链 36,591 条 0 断链 · 站内单测 10/10 · Playwright 明/暗 × 4 视口（1440/768/390/360）× 5 页面 = 40 组合：横向溢出全为 0；亮色实测 body `rgb(244,240,231)` / `rgb(35,50,44)`，暗色 `rgb(20,27,24)` / `rgb(236,231,219)`；首页桌面与 390px 截图人工检查通过。

@@ -11,7 +11,7 @@ const TIER_LABELS: Record<number, string> = {
 const COLOR_META: Record<string, { label: string; cls: string }> = {
   red: { label: '红', cls: 'bg-vine text-ivory' },
   white: { label: '白', cls: 'bg-sun text-ink' },
-  pink: { label: '粉', cls: 'bg-rose-200 text-ink' },
+  pink: { label: '粉', cls: 'bg-rose-200 text-[#5B2433]' },
 };
 
 function bodyGroup(g: GrapeVariety): string {

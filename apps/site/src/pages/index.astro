@@ -1,7 +1,17 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
-import { getHomePicks, getVariables, getImages, getRegions, getWineries, getGrapes, type IntelPerspective } from '../lib/data';
+import {
+  getHomePicks,
+  getVariables,
+  getImages,
+  getRegions,
+  getWineries,
+  getGrapes,
+  getKnowledgeModule,
+  getLibraryItems,
+  type IntelPerspective,
+} from '../lib/data';
 
 const picks = getHomePicks(3);
 const perspectiveMeta: Record<IntelPerspective, { label: string; desc: string }> = {
@@ -17,26 +27,54 @@ const regionCount = allRegions.filter((e) => e.entity_type === 'region').length;
 const appellationCount = allRegions.filter((e) => e.entity_type === 'appellation').length;
 const wineryCount = getWineries().length;
 const grapeCount = getGrapes().length;
+const viticultureCount = getKnowledgeModule('viticulture').length;
+const winemakingCount = getKnowledgeModule('winemaking').length;
+const libraryCount = getLibraryItems().length;
 const atlasLine = `${countryCount} 国 · ${regionCount} 大区 · ${appellationCount} 法定产区 · ${wineryCount} 酒庄档案`;
+
 // Licensed hero photograph (Wikimedia Commons, credit in caption). Served from
-// a self-hosted optimized copy (137 KB vs 232 KB external) so the LCP element
-// never depends on a third-party origin; license/credit still point to source.
+// a self-hosted optimized copy so the LCP element never depends on a third-party
+// origin; license/credit still point to source.
 const heroImg = getImages()['appellation-saint-emilion'];
-const HERO_SRC = `${import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/'}images/hero/saint-emilion.jpg`;
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const HERO_SRC = `${base}images/hero/saint-emilion.jpg`;
 const href = (p: string) => `${base}${p}`;
 
+const tasks = [
+  { en: 'KNOWLEDGE', title: '学葡萄酒', desc: `品种、栽培与风土、酿造、历史与资料库；12 变量作为底层方法。`, path: 'knowledge/', cta: '开始学习' },
+  { en: 'EXPLORE', title: '探索产区', desc: atlasLine, path: 'atlas/', cta: '打开产区地图' },
+  { en: 'INTELLIGENCE', title: '行业情报', desc: 'Wine Radar 每日采集线索、S1–S4 分级与历史归档。', path: 'radar/', cta: '看今日情报' },
+  { en: 'SOMMELIER', title: 'AI 侍酒师', desc: '按酒体、单宁、酸度与餐食结构匹配，解释理由与边界。', path: 'sommelier/', cta: '问侍酒师' },
+  { en: 'TASTING', title: '品鉴实验室', desc: '12 变量对照实验与结构化品鉴记录，只保存在本机浏览器。', path: 'discovery/', cta: '做一次对照实验' },
+  { en: 'MY WINE', title: '我的酒窖', desc: '本机藏酒记录与品鉴档案；账户与云同步标记为规划中。', path: 'me/', cta: '查看本机功能' },
+];
+
+const loop = [
+  { no: '01', en: 'KNOWLEDGE', title: '专业知识', desc: `${grapeCount} 个品种档案、${viticultureCount + winemakingCount} 篇栽培与酿造章节、${libraryCount} 条资料库条目，以及 12 变量框架。`, path: 'knowledge/', link: '进入知识体系' },
+  { no: '02', en: 'INTELLIGENCE', title: '行业情报', desc: 'Source → Evidence → Event → Signal；发布时间与采集时间分离，S1 线索不等于已核验事实。', path: 'radar/', link: '查看 Radar' },
+  { no: '03', en: 'DISCOVERY', title: '发现与 AI', desc: '规则透明、可解释的 AI 侍酒师与本地品鉴实验室，让知识转成自己的判断。', path: 'sommelier/', link: '试用侍酒师' },
+  { no: '04', en: 'NETWORK', title: '产业连接', desc: '酒庄、产区与产业合作的公开入口；付费与商业合作不改变客观评价。', path: 'business/', link: '了解产业合作' },
+];
+
+const domains = [
+  ['葡萄品种', `${grapeCount} 个品种档案 · 起源、风味与典型产区`, 'knowledge/grapes/'],
+  ['栽培与风土', `${viticultureCount} 章 · 气候、土壤、地形与农事`, 'knowledge/viticulture/'],
+  ['酿造工艺', `${winemakingCount} 章 · 从采收、发酵到陈酿装瓶`, 'knowledge/winemaking/'],
+  ['葡萄酒历史', '世界与中国双时间线 · 证据类型标注', 'knowledge/history/'],
+  ['资料库', `${libraryCount} 条 · 技能、产区教程与参考书目`, 'knowledge/library/'],
+  ['12 变量框架', `${variables.length} 个变量 · 可比较、可积累的品鉴语言`, 'framework/'],
+];
 ---
 
-<BaseLayout title="葡萄酒知识与产业情报平台" description="uWine 以专业知识为基础、持续情报监测为引擎，连接爱好者、商家与酒庄。让好酒被看见，让懂酒的人获利。">
-  <section class="relative overflow-hidden rounded-2xl bg-ink px-6 py-14 text-ivory sm:px-12">
+<BaseLayout title="葡萄酒知识与产业情报平台" description="uWine 以专业知识为基础、持续情报监测为引擎、AI 侍酒师为入口，连接爱好者、商家与酒庄。让好酒被看见，让懂酒的人获利。">
+  <section class="hero-shell relative overflow-hidden rounded-2xl px-6 py-14 sm:px-12 sm:py-16">
     {heroImg && (
       <>
         <img
           src={HERO_SRC}
           alt=""
           aria-hidden="true"
-          class="absolute inset-0 h-full w-full object-cover"
+          class="absolute inset-0 h-full w-full object-cover opacity-45"
           loading="eager"
           fetchpriority="high"
           width="960"
@@ -44,25 +82,39 @@ const href = (p: string) => `${base}${p}`;
         />
         <div
           class="absolute inset-0"
-          style="background: linear-gradient(90deg, rgba(38,58,52,.95) 25%, rgba(38,58,52,.78) 60%, rgba(38,58,52,.45) 100%)"
+          style="background: linear-gradient(90deg, rgba(20,33,27,.96) 22%, rgba(20,33,27,.82) 58%, rgba(20,33,27,.45) 100%)"
           aria-hidden="true"
         ></div>
       </>
     )}
-    <h1 class="relative font-display text-4xl font-bold leading-tight sm:text-5xl">
-      让好酒被看见，<br />让懂酒的人获利。
-    </h1>
-    <p class="relative mt-5 max-w-xl text-lg leading-relaxed text-ivory/80">
-      用证据判断一款酒值不值得喝，以及行业正在发生什么。
-    </p>
-    <div class="relative mt-8 flex flex-wrap gap-3">
-      <a href={href('knowledge/')} class="rounded bg-sun px-5 py-2.5 font-semibold text-ink hover:bg-sun-dark">开始学习</a>
-      <a href={href('radar/')} class="rounded border border-ivory/40 px-5 py-2.5 font-semibold text-ivory/90 hover:border-ivory hover:text-ivory">看今日情报</a>
+    <div class="relative max-w-3xl">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#D8C08C]">Wine Intelligence &amp; Industry Network</p>
+      <h1 class="mt-4 font-display text-4xl font-bold leading-tight text-[#F4F0E7] sm:text-5xl">
+        让好酒被看见，<br />让懂酒的人获利。
+      </h1>
+      <p class="mt-5 max-w-xl text-lg leading-relaxed text-[#F4F0E7]/85">
+        专业是底座，证据是规则，AI 是入口。从学一个葡萄品种、读懂一块风土，到用可解释的理由判断一款酒值不值得喝。
+      </p>
+      <div class="mt-8 flex flex-wrap items-center gap-3">
+        <a
+          href={href('knowledge/')}
+          class="inline-flex min-h-[44px] items-center rounded bg-[#B69B64] px-5 py-2.5 font-semibold text-[#1B2B25] transition-colors hover:bg-[#C7AE78]"
+        >从学葡萄酒开始</a>
+        <a
+          href={href('sommelier/')}
+          class="inline-flex min-h-[44px] items-center rounded border border-[#F4F0E7]/45 px-5 py-2.5 font-semibold text-[#F4F0E7] transition-colors hover:border-[#F4F0E7] hover:bg-[#F4F0E7]/10"
+        >打开 AI 侍酒师</a>
+      </div>
+      <p class="mt-5 text-sm text-[#F4F0E7]/80">
+        {grapeCount} 个品种档案 · {regionCount + appellationCount} 个产区/法定产区 · {wineryCount} 家酒庄 · {variables.length} 个变量
+        <span class="mx-2 opacity-60" aria-hidden="true">|</span>
+        无需账号；品鉴与酒窖记录只存本机浏览器
+      </p>
     </div>
     {heroImg && (
-      <p class="absolute bottom-3 right-4 hidden text-[10px] text-ivory/70 sm:block">
+      <p class="absolute bottom-3 right-4 hidden text-[10px] text-[#F4F0E7]/75 sm:block">
         封面：圣埃米利昂葡萄园航拍 ·
-        <a class="underline hover:text-ivory" href={heroImg.page_url} target="_blank" rel="noopener noreferrer">
+        <a class="underline hover:text-[#F4F0E7]" href={heroImg.page_url} target="_blank" rel="noopener noreferrer">
           {heroImg.license} · {heroImg.credit}
         </a>
         （Wikimedia Commons）
@@ -70,118 +122,142 @@ const href = (p: string) => `${base}${p}`;
     )}
   </section>
 
-  <section class="mt-12" aria-labelledby="tasks-heading">
-    <SectionHeading id="tasks-heading" title="你现在想做什么？" />
-    <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-      {[
-        ['学习葡萄酒', '知识体系与 12 变量方法论', 'knowledge/'],
-        ['探索世界产区', atlasLine, 'atlas/'],
-        ['查看行业情报', 'Wine Radar 每日动态与历史归档', 'radar/'],
-        ['记录个人品鉴', '本地品鉴实验室（不上传）', 'discovery/'],
-      ].map(([t, d, u]) => (
-        <a href={href(u)} class="card card-hover block">
-          <p class="font-display text-lg font-bold text-ink">{t}</p>
-          <p class="mt-1 text-sm text-ink/75">{d}</p>
+  <section class="mt-14" aria-labelledby="tasks-heading">
+    <SectionHeading id="tasks-heading" title="你想先做什么？" meta="按任务进入，而不是按模块找入口" />
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {tasks.map((t) => (
+        <a href={href(t.path)} class="card card-hover group flex flex-col">
+          <p class="eyebrow">{t.en}</p>
+          <h3 class="mt-2 font-display text-xl font-bold text-ink group-hover:text-vine-dark">{t.title}</h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-ink/75">{t.desc}</p>
+          <p class="mt-4 text-sm font-semibold text-vine-dark">{t.cta} <span aria-hidden="true">→</span></p>
         </a>
       ))}
     </div>
   </section>
 
-  <section class="mt-14" aria-labelledby="knowledge-domains-heading">
-    <SectionHeading id="knowledge-domains-heading" title="探索葡萄酒世界 · 六大知识域">
+  <section class="mt-16" aria-labelledby="loop-heading">
+    <SectionHeading id="loop-heading" title="uWine 如何把知识变成判断" meta="KNOWLEDGE → INTELLIGENCE → DISCOVERY → NETWORK" />
+    <div class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+      {loop.map((step) => (
+        <a href={href(step.path)} class="group rounded-lg border border-sun/60 bg-white/60 p-5 transition-colors hover:border-vine-dark">
+          <p class="flex items-baseline gap-2">
+            <span class="font-display text-2xl font-bold text-sun-dark">{step.no}</span>
+            <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink/75">{step.en}</span>
+          </p>
+          <h3 class="mt-2 font-display text-lg font-bold text-ink group-hover:text-vine-dark">{step.title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-ink/75">{step.desc}</p>
+          <p class="mt-3 text-sm font-semibold text-vine-dark">{step.link} <span aria-hidden="true">→</span></p>
+        </a>
+      ))}
+    </div>
+    <div class="mt-5 rounded-lg border border-sun/60 bg-parchment px-5 py-4">
+      <p class="text-sm font-semibold text-ink">一个典型的使用闭环</p>
+      <ol class="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-sm text-ink/80">
+        <li><a class="underline underline-offset-4 hover:text-vine-dark" href={href('knowledge/grapes/')}>学一个葡萄品种</a></li>
+        <li aria-hidden="true" class="text-sun-dark">→</li>
+        <li><a class="underline underline-offset-4 hover:text-vine-dark" href={href('atlas/')}>在地图找到它的产区</a></li>
+        <li aria-hidden="true" class="text-sun-dark">→</li>
+        <li><a class="underline underline-offset-4 hover:text-vine-dark" href={href('radar/')}>看一条相关情报</a></li>
+        <li aria-hidden="true" class="text-sun-dark">→</li>
+        <li><a class="underline underline-offset-4 hover:text-vine-dark" href={href('discovery/')}>记录一次品鉴</a></li>
+        <li aria-hidden="true" class="text-sun-dark">→</li>
+        <li><a class="underline underline-offset-4 hover:text-vine-dark" href={href('sommelier/')}>让侍酒师按偏好推荐下一瓶</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="mt-16" aria-labelledby="knowledge-domains-heading">
+    <SectionHeading id="knowledge-domains-heading" title="专业知识 · 从品种到风味">
       <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/')}>知识体系总览 →</a>
     </SectionHeading>
-    <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {[
-        ['葡萄品种', `${grapeCount} 个品种档案（起源·风味·典型产区）`, 'knowledge/grapes/'],
-        ['葡萄栽培与风土', '气候、土壤、地形与人文', 'knowledge/viticulture/'],
-        ['酿造工艺', '从葡萄到酒瓶全流程', 'knowledge/winemaking/'],
-        ['葡萄酒历史', '世界与中国双时间线', 'knowledge/history/'],
-        ['世界产区', atlasLine, 'atlas/'],
-        ['品鉴与术语', '术语锁 + 个人品鉴实验室', 'discovery/'],
-      ].map(([t, d, u]) => (
-        <a href={href(u)} class="rounded-lg border border-sun bg-white/70 p-4 hover:border-vine-dark">
-          <p class="font-display font-bold text-ink">{t}</p>
-          <p class="mt-1 text-sm text-ink/75">{d}</p>
+    <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {domains.map(([t, d, u]) => (
+        <a href={href(u)} class="card card-hover group">
+          <h3 class="font-display text-lg font-bold text-ink group-hover:text-vine-dark">{t}</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-ink/75">{d}</p>
         </a>
       ))}
     </div>
   </section>
 
-  <section class="mt-14" aria-labelledby="radar-heading">
+  <section class="mt-16" aria-labelledby="radar-heading">
     <SectionHeading id="radar-heading" title="Wine Radar · 每日精选">
       <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('radar/')}>全部每日情报与信号系统 →</a>
     </SectionHeading>
-    <p class="mt-2 text-sm text-ink/72">每日更新，均为采集线索。</p>
+    <p class="mt-2 max-w-3xl text-sm text-ink/75">
+      以下均为采集线索（S1），不等于已核验事实；点开条目可看原始来源、发布时间与采集时间。合成样例不进入首页。
+    </p>
     <div class="mt-5 grid gap-4 md:grid-cols-3">
       {(Object.keys(perspectiveMeta) as IntelPerspective[]).map((persp) => (
-        <div class="rounded-lg border border-sun bg-white/70 p-5">
+        <div class="rounded-lg border border-sun/60 bg-white/70 p-5">
           <h3 class="font-display text-lg font-bold text-vine-dark">{perspectiveMeta[persp].label}</h3>
-          <p class="text-xs text-ink/72">{perspectiveMeta[persp].desc}</p>
+          <p class="text-xs text-ink/75">{perspectiveMeta[persp].desc}</p>
           <ul class="mt-3 space-y-3">
             {picks[persp].map((it) => (
               <li>
                 <a class="font-semibold text-ink underline-offset-4 hover:text-vine-dark hover:underline" href={href(`radar/news/${it.item_id}/`)}>
                   {it.title_zh || it.title}
                 </a>
-                <p class="text-xs text-ink/72">{it.publisher} · {(it.published_at ?? '').slice(0, 10)}</p>
+                <p class="mt-0.5 text-xs text-ink/75">{it.publisher} · {(it.published_at ?? '').slice(0, 10)}</p>
                 {it.summary_zh && <p class="mt-1 line-clamp-3 text-sm text-ink/75">{it.summary_zh}</p>}
               </li>
             ))}
-            {picks[persp].length === 0 && <li class="text-sm text-ink/72">该视角暂无优选条目。</li>}
+            {picks[persp].length === 0 && <li class="text-sm text-ink/75">该视角暂无优选条目。</li>}
           </ul>
         </div>
       ))}
     </div>
   </section>
 
-  <p class="mt-14 text-sm text-ink/72">
-    奖项不等于消费者需求，评分不等于市场价格，低价不必然代表高性价比。
-  </p>
-
-  <section class="mt-14 rounded-lg bg-parchment p-6" aria-labelledby="framework-heading">
-    <SectionHeading id="framework-heading" title="uWine 12 Variables Framework" meta={`共 ${variables.length} 个章节变量`} />
-    <p class="mt-2 max-w-2xl text-ink/75">
-      先定坐标系，再调可控变量。{variables.length} 个变量，来自朱宝《一杯酒的变量》。
-    </p>
-    <a class="mt-4 inline-block rounded bg-vine-dark px-4 py-2 text-sm font-semibold text-ivory hover:bg-ink" href={href('framework/')}>
-      进入框架页
-    </a>
-  </section>
-
-  <section class="mt-14" aria-labelledby="sommelier-heading">
-    <SectionHeading id="sommelier-heading" title="AI 侍酒师 · 懂酒，更懂生活" meta="Know Wine. Understand Life.">
-      <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('sommelier/')}>进入诗酒师 →</a>
+  <section class="mt-16" aria-labelledby="sommelier-heading">
+    <SectionHeading id="sommelier-heading" title="AI 侍酒师 · 懂酒，更懂生活" meta="推荐是核心，诗意是差异化体验">
+      <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('sommelier/')}>进入 AI 侍酒师 →</a>
     </SectionHeading>
-    <p class="mt-2 max-w-2xl text-sm text-ink/75">
-      专业是底座，推荐是核心，诗意是差异化体验。餐酒搭配、侍酒服务、品鉴框架——
-      全部基于可核验的知识数据，不编造酒款与评分。
-    </p>
-    <div class="mt-4 grid gap-3 sm:grid-cols-3">
+    <div class="mt-5 grid gap-4 md:grid-cols-3">
       {[
-        ['餐酒搭配', '酸度-脂肪、单宁-蛋白、甜度-辣度的机理解释', 'sommelier/'],
-        ['侍酒服务', '温度区间、杯型、醒酒理由与适饮窗口', 'sommelier/'],
-        ['诗酒意趣', '基于真实酒款属性的风格化表达（非品鉴结论）', 'sommelier/'],
+        ['选酒与配餐', '按酒体、单宁、酸度与菜品结构匹配，给出理由、替代方案与信息缺口。', 'sommelier/'],
+        ['侍酒与品鉴', '温度区间、杯型、醒酒理由、系统品鉴框架与 12 变量对照。', 'sommelier/'],
+        ['本机酒窖与记录', '把推荐加入本机酒窖，用 12 变量记录品鉴；数据只存浏览器。', 'me/'],
       ].map(([t, d, u]) => (
-        <a href={href(u)} class="rounded-lg border border-sun bg-white/70 p-4 hover:border-vine-dark">
-          <p class="font-display font-bold text-ink">{t}</p>
-          <p class="mt-1 text-sm text-ink/75">{d}</p>
+        <a href={href(u)} class="card card-hover group">
+          <h3 class="font-display text-lg font-bold text-ink group-hover:text-vine-dark">{t}</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-ink/75">{d}</p>
         </a>
       ))}
     </div>
+    <p class="mt-4 rounded-lg border border-sun/60 bg-sun/20 p-4 text-sm text-ink">
+      状态说明：当前为<strong>本地规则引擎</strong>（可解释、无需 API Key、不编造库存/价格/评分）；
+      云端大模型对话、酒单 OCR 识别与账户同步均为<strong>规划中</strong>，页面不会伪装成已交付。
+    </p>
   </section>
 
-  <section class="mt-14" aria-labelledby="network-heading">
-    <SectionHeading id="network-heading" title="连接产区与产业" />
-    <div class="mt-4 grid gap-3 sm:grid-cols-2">
-      <a href={href('business/')} class="card card-hover block">
-        <p class="font-display text-lg font-bold text-ink">产业合作</p>
-        <p class="mt-1 text-sm text-ink/75">酒庄档案、商务联络与平台合作入口。</p>
-      </a>
-      <a href={href('about/')} class="card card-hover block">
-        <p class="font-display text-lg font-bold text-ink">关于 uWine</p>
-        <p class="mt-1 text-sm text-ink/75">方法论、数据来源与团队愿景。</p>
-      </a>
+  <section class="mt-16" aria-labelledby="method-heading">
+    <SectionHeading id="method-heading" title="方法先于结论" />
+    <div class="mt-5 grid gap-4 md:grid-cols-2">
+      <article class="rounded-lg border border-sun/60 bg-white/70 p-5">
+        <p class="eyebrow">12 Variables Framework</p>
+        <h3 class="mt-1.5 font-display text-lg font-bold text-ink">12 变量不是第 13 个栏目</h3>
+        <p class="mt-2 text-sm leading-relaxed text-ink/80">
+          它是学习、品鉴与 AI 侍酒师共用的坐标系：先定坐标，再调可控变量。{variables.length} 个变量来自朱宝《一杯酒的变量》。
+        </p>
+        <div class="mt-3 flex flex-wrap gap-3 text-sm font-semibold">
+          <a class="text-vine-dark underline-offset-4 hover:underline" href={href('framework/')}>查看框架 →</a>
+          <a class="text-vine-dark underline-offset-4 hover:underline" href={href('discovery/')}>在品鉴实验室使用 →</a>
+        </div>
+      </article>
+      <article class="rounded-lg border border-sun/60 bg-white/70 p-5">
+        <p class="eyebrow">Evidence Before Insight</p>
+        <h3 class="mt-1.5 font-display text-lg font-bold text-ink">证据先于洞见</h3>
+        <p class="mt-2 text-sm leading-relaxed text-ink/80">
+          Source → Evidence → Event → Signal。奖项不等于消费者需求，评分不等于市场价格，低价不必然代表高性价比；
+          付费与商业合作不改变客观评价。
+        </p>
+        <div class="mt-3 flex flex-wrap gap-3 text-sm font-semibold">
+          <a class="text-vine-dark underline-offset-4 hover:underline" href={href('about/')}>方法论与治理 →</a>
+          <a class="text-vine-dark underline-offset-4 hover:underline" href={href('business/')}>产业合作边界 →</a>
+        </div>
+      </article>
     </div>
   </section>
 </BaseLayout>

@@ -55,37 +55,69 @@ class DiagramAltTests(unittest.TestCase):
 class ContrastTests(unittest.TestCase):
     """WCAG AA: normal text ≥ 4.5, large text ≥ 3.0."""
 
-    BACKGROUNDS = {
-        "white": (255, 255, 255),
-        "ivory": _hex_to_rgb("F8F9FA"),
-        "parchment": _hex_to_rgb("EEF1F0"),
+    # R23 (2026-12-20) V1.0 palette + dark scheme, mirroring :root tokens
+    # in src/styles/global.css. Keys map to token roles, not literal names.
+    LIGHT = {
+        "surface": (252, 249, 242),
+        "ivory": (244, 240, 231),
+        "parchment": (234, 228, 215),
     }
+    LIGHT_TEXT = {"ink": (35, 50, 44), "vine-dark": (36, 60, 50), "sun": (182, 155, 100), "focus": (116, 93, 52)}
+    DARK = {
+        "surface": (34, 45, 40),
+        "ivory": (20, 27, 24),
+        "parchment": (27, 36, 32),
+    }
+    DARK_TEXT = {"ink": (236, 231, 219), "vine-dark": (163, 196, 178), "sun": (107, 87, 50), "focus": (216, 192, 140)}
 
-    def test_ink_opacity_steps_pass_aa(self):
-        ink = _hex_to_rgb("263A34")
-        for alpha in (0.72, 0.75, 0.78, 0.80, 0.85):
-            for name, bg in self.BACKGROUNDS.items():
+    def _check_opacity(self, text, backgrounds, label):
+        ink = text["ink"]
+        for alpha in (0.72, 0.75, 0.80):
+            for name, bg in backgrounds.items():
                 fg = _composite(ink, bg, alpha)
                 ratio = _contrast(fg, bg)
                 self.assertGreaterEqual(
-                    ratio, 4.5, f"ink/{int(alpha * 100)} on {name}: {ratio:.2f} < 4.5"
+                    ratio, 4.5, f"{label} ink/{int(alpha * 100)} on {name}: {ratio:.2f} < 4.5"
                 )
 
-    def test_vine_dark_links_pass_aa(self):
-        vine_dark = _hex_to_rgb("3E6350")
-        for name in ("white", "ivory"):
-            ratio = _contrast(vine_dark, self.BACKGROUNDS[name])
-            self.assertGreaterEqual(ratio, 4.5, f"vine-dark on {name}: {ratio:.2f}")
+    def _check_links_and_fills(self, text, backgrounds, label):
+        for bg_name, bg in backgrounds.items():
+            ratio = _contrast(text["vine-dark"], bg)
+            self.assertGreaterEqual(ratio, 4.5, f"{label} vine-dark on {bg_name}: {ratio:.2f}")
+        # body text on brand fills (ink on sun, and the flipped pair in dark)
+        ink_on_sun = _contrast(text["ink"], text["sun"])
+        self.assertGreaterEqual(ink_on_sun, 4.5, f"{label} ink on sun: {ink_on_sun:.2f}")
+        # text-ivory / text-white on vine-dark buttons: roles invert with scheme
+        for fg_name, fg in (("ivory", backgrounds["ivory"]), ("surface", backgrounds["surface"])):
+            ratio = _contrast(fg, text["vine-dark"])
+            self.assertGreaterEqual(ratio, 4.5, f"{label} {fg_name} on vine-dark: {ratio:.2f}")
 
-    def test_white_on_vine_dark_buttons_pass_aa(self):
-        vine_dark = _hex_to_rgb("3E6350")
-        ratio = _contrast((255, 255, 255), vine_dark)
-        self.assertGreaterEqual(ratio, 4.5, f"white on vine-dark: {ratio:.2f}")
+    def test_light_scheme_tokens_pass_aa(self):
+        self._check_opacity(self.LIGHT_TEXT, self.LIGHT, "light")
+        self._check_links_and_fills(self.LIGHT_TEXT, self.LIGHT, "light")
 
-    def test_ink_on_sun_passes_aa(self):
-        # sun (#F2B544) is used as a background with ink text (badges, chips)
-        ratio = _contrast(_hex_to_rgb("263A34"), _hex_to_rgb("F2B544"))
-        self.assertGreaterEqual(ratio, 4.5, f"ink on sun: {ratio:.2f}")
+    def test_dark_scheme_tokens_pass_aa(self):
+        self._check_opacity(self.DARK_TEXT, self.DARK, "dark")
+        self._check_links_and_fills(self.DARK_TEXT, self.DARK, "dark")
+
+    def test_focus_ring_contrast(self):
+        self.assertGreaterEqual(_contrast(self.LIGHT_TEXT["focus"], self.LIGHT["ivory"]), 3.0)
+        self.assertGreaterEqual(_contrast(self.LIGHT_TEXT["focus"], self.LIGHT["parchment"]), 3.0)
+        self.assertGreaterEqual(_contrast(self.DARK_TEXT["focus"], self.DARK["ivory"]), 3.0)
+        self.assertGreaterEqual(_contrast(self.DARK_TEXT["focus"], self.DARK["parchment"]), 3.0)
+
+    def test_css_declares_light_and_dark_token_sets(self):
+        css = (SITE_SRC / "styles" / "global.css").read_text(encoding="utf-8")
+        self.assertIn("--c-ivory: 244 240 231", css)
+        self.assertIn("prefers-color-scheme: dark", css)
+        self.assertIn("--c-focus: 216 192 140", css)
+        self.assertNotIn("#f8f9fa", css.lower(), "legacy cool-white hex must be gone")
+        self.assertNotIn("#f2b544", css.lower(), "legacy yellow accent must be gone")
+
+    def test_tailwind_tokens_are_variable_backed(self):
+        cfg = (SITE_SRC.parent / "tailwind.config.mjs").read_text(encoding="utf-8")
+        for pair in ("token('ivory')", "token('parchment')", "token('ink')", "token('vine-dark')", "token('sun')", "token('terracotta')", "token('slate')"):
+            self.assertIn(pair, cfg, f"tailwind config missing {pair}")
 
 
 class FocusVisibleTests(unittest.TestCase):

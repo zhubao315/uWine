@@ -1,5 +1,34 @@
-# uWine 设计系统 Token 与组件规范（Round 04 · 2026-12-15 第一批）
+# uWine 设计系统 Token 与组件规范
 
+> **当前版本（R23 · 2026-12-20 · V1.0）**：品牌色板已切换为 **Forest `#243C32` · Warm Cream `#F4F0E7` · Terracotta `#A85C48` · Champagne Gold `#B69B64` · Slate `#303B49`**。
+> Token 以 CSS 变量 RGB 三元组声明（`apps/site/src/styles/global.css` 的 `:root` 与 `@media (prefers-color-scheme: dark)`），`tailwind.config.mjs` 通过 `rgb(var(--c-*) / <alpha-value>)` 引用；同名 Tailwind 类（`bg-ivory/90`、`text-ink/75`、`bg-white/70`…）在明/暗两套主题下自动解析，页面无需双份类名。下方 Round 04–05 记录为历史归档。
+
+## 0. V1.0 Token 表（2026-12-20）
+
+| Token | 亮色值 | 暗色值 | 角色 | 对比度（实测） |
+|---|---|---|---|---|
+| `ivory` | `#F4F0E7` | `#141B18` | 页面底（Warm Cream ↔ 深夜墨绿） | ink 对 ivory 11.81；暗色 14.19 ✅ |
+| `parchment` | `#EAE4D7` | `#1B2420` | 次级底 / 信息区块 | ink 对 parchment 10.60；暗色 12.90 ✅ |
+| `white`→`surface` | `#FCF9F2` | `#222D28` | 卡片/纸张表面 | ink/72 对 surface 5.34；暗色 6.74 ✅ |
+| `ink` | `#23322C` | `#ECE7DB` | 正文 / 固定深底锚点 | — |
+| `vine-dark` | `#243C32` | `#A3C4B2` | 品牌文字/标题/链接 | 对 ivory 10.45；暗色 9.25 ✅ |
+| `vine` | `#3F6653` | `#6E9B83` | 品牌填充/图形（正文小字禁用） | surface 对 vine 6.17；暗色 4.53（大字/填充） |
+| `vine-light` | `#6F9380` | `#4F7A65` | 装饰填充 | 不作文字 |
+| `sun` | `#B69B64` | `#6B5732` | Champagne Gold 强调填充 | ink 对 sun 5.03；暗色 5.61 ✅ |
+| `sun-dark` | `#745D34` | `#D8C08C` | 金色语义文字/hover | 对 ivory 5.5；暗色 9.87 ✅ |
+| `terracotta` | `#A85C48` | `#D68A73` | Terracotta 填充（品鉴/行动强调） | ink 对 terracotta 4.94；暗色 5.25 ✅ |
+| `terracotta-dark` | `#7E4030` | `#E6AA96` | Terracotta 文字 | 对 ivory 7.2；暗色 8.0+ ✅ |
+| `slate` | `#303B49` | `#C4CEDC` | Slate 信息/结构辅助 | 对 ivory 9.99；暗色 11.01 ✅ |
+| `focus` | `#745D34` | `#D8C08C` | `:focus-visible` 3px 焦点环 | 对 ivory 5.5 / 暗 9.87（≥3:1）✅ |
+| `success` / `danger` | `#1F7A4D` / `#A8322A` | `#7EC8A0` / `#F08A80` | 语义状态 | 亮色对 ivory 4.68 / 5.85；暗色 8.88 / 7.21 ✅ |
+
+- 透明度阶：`text-ink/72`（ACL AA 下限，parchment 4.84）、`/75`、`/78`、`/80`、`/85` 均在 `tailwind.config.mjs` 显式登记，由 `tests/test_knowledge.py` 与 `tests/test_accessibility.py` 双重校验。
+- 始终深色 Hero 使用固定 `.hero-shell`（Forest 渐变 + Warm Cream 文字），不随暗色模式反转角色；色块对比以 `docs/brand/design-tokens.md` 与测试为准。
+- 暗色方案仅在 `prefers-color-scheme: dark` 生效，不做手动切换（无状态、无闪烁、零 JS）；如后续新增固定深底块，必须同时给出固定前景色（禁止 `bg-[#243C32] text-white` 这类会随 `white` 反转的组合）。
+
+---
+
+# 历史记录（Round 04–05 · 2026-12-15/16）
 > 状态：**第一批已落地并构建通过**（全局 Token、Header/Footer 换标、首页 + Radar 样板页、Favicon 替换）。其余页面类名迁移与组件推广为 Round 05 债务（见 §5）。
 
 ## 1. 色彩 Token（`apps/site/tailwind.config.mjs`）

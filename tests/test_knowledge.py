@@ -357,12 +357,12 @@ class TestKnowledgeIntegrity(unittest.TestCase):
     def test_text_opacity_meets_wcag_aa(self):
         """ink at low opacity silently fails contrast on both brand backgrounds.
 
-        Measured against the Round-09 cool palette (ivory #F8F9FA, parchment
-        #EEF1F0): /55 -> 3.06, /60 -> 3.47, /70 -> 4.51 parchment / 4.70 ivory.
-        AA needs 4.5 for body text. The floor stays 72 (4.78 parchment / 4.99
-        ivory) to keep a safety margin above the exact threshold — /70 passes
-        but with effectively zero headroom against rounding and sub-pixel
-        rendering differences.
+        Measured against the R23 Warm Cream palette (ivory #F4F0E7,
+        parchment #EAE4D7, surface #FCF9F2). AA needs 4.5 for body text;
+        ink/72 lands at 4.84 on parchment / 5.15 on ivory / 5.34 on surface.
+        The floor stays 72 so every low-opacity ink label keeps a margin above
+        the exact threshold. Dark-scheme pairs are tested in
+        tests/test_accessibility.py.
         """
         import re
 

@@ -2,6 +2,56 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ---- Design tokens (R23 · 2026-12-20) -------------------------------------
+   V1.0 palette: Forest #243C32 · Warm Cream #F4F0E7 · Terracotta #A85C48
+   · Champagne Gold #B69B64 · Slate #303B49.
+   Declared as RGB triplets so Tailwind alpha modifiers (bg-ivory/90,
+   text-ink/75) keep working. Light + dark schemes share the same class set;
+   tokens flip roles (ink text becomes light, surfaces become dark) and
+   contrast pairs are verified in tests/test_accessibility.py. */
+:root {
+  color-scheme: light dark;
+  --c-ivory: 244 240 231;        /* Warm Cream page background */
+  --c-parchment: 234 228 215;    /* secondary surface */
+  --c-surface: 252 249 242;      /* card / paper surface (Tailwind `white`) */
+  --c-ink: 35 50 44;             /* primary text / always-dark fills */
+  --c-vine: 63 102 83;
+  --c-vine-dark: 36 60 50;       /* Forest anchor */
+  --c-vine-light: 111 147 128;
+  --c-sun: 182 155 100;          /* Champagne Gold fill */
+  --c-sun-dark: 116 93 52;       /* accessible gold text/focus on cream */
+  --c-focus: 116 93 52;
+  --c-terracotta: 168 92 72;
+  --c-terracotta-dark: 126 64 48;
+  --c-slate: 48 59 73;
+  --c-sky: 131 185 213;
+  --c-coral: 237 138 104;
+  --c-success: 31 122 77;
+  --c-danger: 168 50 42;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-ivory: 20 27 24;
+    --c-parchment: 27 36 32;
+    --c-surface: 34 45 40;
+    --c-ink: 236 231 219;
+    --c-vine: 110 155 131;
+    --c-vine-dark: 163 196 178;
+    --c-vine-light: 79 122 101;
+    --c-sun: 107 87 50;
+    --c-sun-dark: 216 192 140;
+    --c-focus: 216 192 140;
+    --c-terracotta: 214 138 115;
+    --c-terracotta-dark: 230 170 150;
+    --c-slate: 196 206 220;
+    --c-sky: 44 84 104;
+    --c-coral: 150 78 56;
+    --c-success: 126 200 160;
+    --c-danger: 240 138 128;
+  }
+}
+
 /* Self-hosted CJK subsets (OFL): Noto Sans SC variable 400–700 + Noto Serif SC
    700, subsetted to the site's exact charset (all 2,294 rendered chars covered
    at correct weights — the previous Google-sourced files had wrong weight
@@ -48,20 +98,20 @@ html {
   scroll-behavior: smooth;
   /* Anchor targets clear the sticky header. */
   scroll-padding-top: 80px;
+  background-color: rgb(var(--c-ivory));
 }
 
 body {
-  /* Round-09: cool near-white page background (was warm cream #fff8ec).
-     Vine green + champagne gold accents unchanged. */
-  background-color: #f8f9fa;
-  color: #263a34;
+  /* R23: Warm Cream page background, Forest ink, theme-aware via tokens. */
+  background-color: rgb(var(--c-ivory));
+  color: rgb(var(--c-ink));
   /* UX1: comfortable CJK reading line-height. */
   line-height: 1.65;
 }
 
 ::selection {
-  background-color: #f2b544;
-  color: #263a34;
+  background-color: rgb(var(--c-sun));
+  color: rgb(var(--c-ink));
 }
 
 /* UX1: balanced headings, tabular figures for data tables. */
@@ -75,9 +125,9 @@ table {
   font-feature-settings: 'tnum' 1;
 }
 
-/* UX2: visible keyboard focus everywhere (sun ring, AA on ivory). */
+/* UX2: visible keyboard focus everywhere (gold ring, >=5:1 on cream). */
 :focus-visible {
-  outline: 3px solid #f2b544;
+  outline: 3px solid rgb(var(--c-focus));
   outline-offset: 2px;
   border-radius: 4px;
 }
@@ -161,14 +211,14 @@ summary {
   width: 100%;
   transform-origin: 0 50%;
   transform: scaleX(var(--read, 0));
-  background: var(--color-sun, #f2b544);
+  background: rgb(var(--c-sun));
   z-index: 40;
   pointer-events: none;
 }
 
 /* ---- Active-section highlight in the article outline --------------------- */
 .toc-link[aria-current='true'] {
-  color: var(--color-vine-dark, #3e6350);
+  color: rgb(var(--c-vine-dark));
   font-weight: 600;
 }
 
@@ -272,11 +322,23 @@ dialog[data-search-dialog][open] {
     @apply border-vine-dark text-vine-dark;
   }
 
-  /* Hero sunrise glow over ink (decorative, no photography required). */
+  /* Always-dark editorial hero surface: fixed Forest palette so it does not
+     invert when the dark scheme flips `ink`/`ivory` roles. */
+  .hero-shell {
+    background:
+      radial-gradient(120% 150% at 88% -10%, rgba(182, 155, 100, 0.28), transparent 55%),
+      radial-gradient(90% 120% at -10% 110%, rgba(63, 102, 83, 0.4), transparent 60%),
+      linear-gradient(135deg, #243c32 0%, #1a2e26 100%);
+    color: #f4f0e7;
+  }
+  /* Small uppercase section eyebrow (shared editorial rhythm). */
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-vine-dark;
+  }
   .hero-sunrise {
     background:
-      radial-gradient(120% 150% at 88% -10%, rgba(242, 181, 68, 0.32), transparent 55%),
-      radial-gradient(90% 120% at -10% 110%, rgba(79, 128, 102, 0.35), transparent 60%),
-      linear-gradient(135deg, #263a34 0%, #1e332b 100%);
+      radial-gradient(120% 150% at 88% -10%, rgba(182, 155, 100, 0.28), transparent 55%),
+      radial-gradient(90% 120% at -10% 110%, rgba(63, 102, 83, 0.4), transparent 60%),
+      linear-gradient(135deg, #243c32 0%, #1a2e26 100%);
   }
 }
