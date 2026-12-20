@@ -46,30 +46,28 @@ const webSiteSchema = {
   },
 };
 
-// Primary navigation (unified 2026-12-16): 知识 / 产区 / 情报 / 12变量 / 品鉴 / 产业合作.
-// Logo links home; Docs/About/Me live in the footer. Sub-routes highlight
-// their parent via prefix match (isActive above).
+// Primary navigation (2026-12-20, task-oriented IA): 首页 / 学葡萄酒 / 探索产区 /
+// 行业情报 / AI 侍酒师 / 我的酒窖. 12 Variables and Docs are methodology /
+// governance entries, kept in the footer and linked from Learn & My Cellar.
+// Sub-routes highlight their parent via prefix match (isActive above).
 // Secondary dropdowns: ONLY real existing routes (no dead links per audit discipline).
 const nav = [
-  { label: '知识', path: 'knowledge/', children: [
+  { label: '首页', path: '' },
+  { label: '学葡萄酒', path: 'knowledge/', children: [
+    { label: '知识体系总览', path: 'knowledge/' },
     { label: '葡萄品种', path: 'knowledge/grapes/' },
-    { label: '葡萄栽培与风土', path: 'knowledge/viticulture/' },  // ✅ Added per audit finding
+    { label: '栽培与风土', path: 'knowledge/viticulture/' },
     { label: '酿造工艺', path: 'knowledge/winemaking/' },
     { label: '葡萄酒历史', path: 'knowledge/history/' },
+    { label: '资料库', path: 'knowledge/library/' },
   ]},
-  { label: '产区', path: 'atlas/' },
-  { label: '情报', path: 'radar/', children: [
+  { label: '探索产区', path: 'atlas/' },
+  { label: '行业情报', path: 'radar/', children: [
     { label: '今日动态', path: 'radar/' },
     { label: '历史归档', path: 'radar/history/' },
-    // 2026-12-18: dead link removed — archive lives at /radar/history/ (date-axis);
-    // no bare /radar/news/ route exists by design (detail pages are /radar/news/<id>/).
   ]},
-  { label: '12 变量', path: 'framework/' },
-  { label: '品鉴', path: 'discovery/', children: [
-    { label: '品鉴实验室', path: 'discovery/' },
-    { label: 'AI 诗酒师', path: 'sommelier/' },
-  ]},
-  { label: '产业合作', path: 'business/' },
+  { label: 'AI 侍酒师', path: 'sommelier/' },
+  { label: '我的酒窖', path: 'me/' },
 ];
 ---
 
@@ -162,35 +160,43 @@ const nav = [
     </main>
 
     <footer class="border-t border-sun/50 bg-parchment">
-      <div class="mx-auto grid max-w-site gap-8 px-4 py-10 text-sm sm:px-6 md:grid-cols-3">
+      <div class="mx-auto grid max-w-site gap-8 px-4 py-10 text-sm sm:px-6 md:grid-cols-4">
         <div>
           <p class="flex items-center gap-2 font-display text-lg font-bold text-ink">
             <BrandMark size={26} /> uWine
           </p>
           <p class="mt-2 text-ink/75">让好酒被看见，让懂酒的人获利。</p>
-          <p class="mt-1 text-ink/78">Wine Intelligence. Knowledge. Community. Business.</p>
+          <p class="mt-1 text-ink/75">Wine Intelligence &amp; Industry Network</p>
         </div>
-        <div>
-          <p class="font-semibold text-ink">产品</p>
+        <nav aria-label="页脚产品导航">
+          <p class="font-semibold text-ink">探索</p>
           <ul class="mt-2 space-y-1 text-ink/75">
-            <li><a class="hover:text-vine-dark" href={href('knowledge/')}>知识体系</a></li>
-            <li><a class="hover:text-vine-dark" href={href('atlas/')}>世界产区地图</a></li>
-            <li><a class="hover:text-vine-dark" href={href('radar/')}>Wine Radar 情报</a></li>
-            <li><a class="hover:text-vine-dark" href={href('framework/')}>12 Variables 认知框架</a></li>
-            <li><a class="hover:text-vine-dark" href={href('discovery/')}>品鉴实验室（本地记录）</a></li>
-            <li><a class="hover:text-vine-dark" href={href('business/')}>产业合作</a></li>
+            <li><a class="hover:text-vine-dark" href={href('knowledge/')}>学葡萄酒</a></li>
+            <li><a class="hover:text-vine-dark" href={href('atlas/')}>探索产区</a></li>
+            <li><a class="hover:text-vine-dark" href={href('radar/')}>行业情报</a></li>
+            <li><a class="hover:text-vine-dark" href={href('sommelier/')}>AI 侍酒师</a></li>
+            <li><a class="hover:text-vine-dark" href={href('me/')}>我的酒窖（本机）</a></li>
+            <li><a class="hover:text-vine-dark" href={href('discovery/')}>品鉴实验室（本机）</a></li>
+            <li><a class="hover:text-vine-dark" href={href('knowledge/library/')}>资料库</a></li>
           </ul>
-        </div>
-        <div>
-          <p class="font-semibold text-ink">治理</p>
+        </nav>
+        <nav aria-label="页脚方法与治理导航">
+          <p class="font-semibold text-ink">方法与治理</p>
           <ul class="mt-2 space-y-1 text-ink/75">
-            <li>证据先于洞见：Source → Evidence → Event → Signal</li>
-            <li>付费不改变客观评价与信号可信度</li>
+            <li><a class="hover:text-vine-dark" href={href('framework/')}>12 Variables 认知框架</a></li>
             <li><a class="hover:text-vine-dark" href={href('docs/')}>开发者文档</a></li>
             <li><a class="hover:text-vine-dark" href={href('about/')}>关于项目与命名说明</a></li>
-            <li><a class="hover:text-vine-dark" href={href('me/')}>我的（本地功能预览）</a></li>
+            <li>证据先于洞见：Source → Evidence → Event → Signal</li>
+            <li>付费不改变客观评价与信号可信度</li>
           </ul>
-        </div>
+        </nav>
+        <nav aria-label="页脚合作导航">
+          <p class="font-semibold text-ink">产业合作</p>
+          <ul class="mt-2 space-y-1 text-ink/75">
+            <li><a class="hover:text-vine-dark" href={href('business/')}>产业合作入口</a></li>
+            <li><a class="hover:text-vine-dark" href={href('about/')}>方法论出处</a></li>
+          </ul>
+        </nav>
       </div>
       <p class="border-t border-sun/40 py-4 text-center text-xs text-ink/75">
         未成年人保护：本站不向未成年人销售酒类，不发布诱导性饮酒内容。

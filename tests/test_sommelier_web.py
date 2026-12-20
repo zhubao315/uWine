@@ -113,7 +113,10 @@ class TestWebSourceContracts(unittest.TestCase):
         self.assertIn("专业是底座，推荐是核心，诗意是差异化体验", self.page)
 
     def test_navigation_and_search_renamed(self):
-        self.assertIn("AI 诗酒师", NAV.read_text(encoding="utf-8"))
+        # R22 (2026-12-20): task-oriented primary nav uses 任务词「AI 侍酒师」;
+        # the product page keeps its brand heading「AI 诗酒师」 and both names stay searchable.
+        nav_text = NAV.read_text(encoding="utf-8")
+        self.assertIn("AI 侍酒师", nav_text)
         search = SEARCH.read_text(encoding="utf-8")
         self.assertIn("AI 诗酒师", search)
         self.assertIn("餐酒搭配", search)

@@ -1,7 +1,9 @@
 ---
-// Mobile bottom navigation: 首页 / 情报 / 产区 / 知识 / 品鉴 (unified
-// 2026-12-16). 品鉴 (/discovery/, local tasting lab) takes the slot the
-// not-yet-functional "我的" preview held; /me/ stays reachable via footer.
+// Mobile bottom navigation (2026-12-20, aligned to task-oriented IA):
+// 首页 / 学葡萄酒 / 探索产区 / 行业情报 / AI 侍酒师 / 我的酒窖.
+// Six compact 3-char-max labels fit 320px-wide screens; aria-label carries the
+// full destination name. 12 Variables, Tasting Lab, Docs, About & Business
+// stay reachable via header/footer/in-page links.
 interface Props {
   base: string;
   pathname: string;
@@ -11,11 +13,12 @@ const { base, pathname } = Astro.props;
 const href = (p: string) => `${base}${p}`;
 
 const items = [
-  { label: '首页', path: '', match: (p: string) => p === base || p === `${base}index.html` },
-  { label: '情报', path: 'radar/', match: (p: string) => p.startsWith(`${base}radar/`) },
-  { label: '产区', path: 'atlas/', match: (p: string) => p.startsWith(`${base}atlas/`) },
-  { label: '知识', path: 'knowledge/', match: (p: string) => p.startsWith(`${base}knowledge/`) },
-  { label: '品鉴', path: 'discovery/', match: (p: string) => p.startsWith(`${base}discovery/`) },
+  { label: '首页', name: '首页', path: '', icon: 'home', match: (p: string) => p === base || p === `${base}index.html` },
+  { label: '学酒', name: '学葡萄酒', path: 'knowledge/', icon: 'book', match: (p: string) => p.startsWith(`${base}knowledge/`) },
+  { label: '产区', name: '探索产区', path: 'atlas/', icon: 'pin', match: (p: string) => p.startsWith(`${base}atlas/`) },
+  { label: '情报', name: '行业情报', path: 'radar/', icon: 'radar', match: (p: string) => p.startsWith(`${base}radar/`) },
+  { label: '侍酒师', name: 'AI 侍酒师', path: 'sommelier/', icon: 'glass', match: (p: string) => p.startsWith(`${base}sommelier/`) },
+  { label: '酒窖', name: '我的酒窖', path: 'me/', icon: 'cellar', match: (p: string) => p.startsWith(`${base}me/`) || p.startsWith(`${base}discovery/`) },
 ] as const;
 
 const iconCls = 'h-[22px] w-[22px]';
@@ -26,49 +29,58 @@ const iconCls = 'h-[22px] w-[22px]';
   style="padding-bottom: env(safe-area-inset-bottom)"
   aria-label="移动端导航"
 >
-  <div class="grid grid-cols-5">
+  <div class="grid grid-cols-6">
     {items.map((item) => {
       const active = item.match(pathname);
       return (
         <a
           href={href(item.path)}
+          aria-label={item.name}
           aria-current={active ? 'page' : undefined}
           class:list={[
             'flex min-h-[52px] flex-col items-center justify-center gap-0.5 py-1.5 text-[11px] leading-tight',
             active ? 'font-semibold text-vine-dark' : 'text-ink/75',
           ]}
         >
-          {item.label === '首页' && (
+          {item.icon === 'home' && (
             <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M3 10.5 12 3l9 7.5" />
               <path d="M5 9v11h14V9" />
               <path d="M10 20v-6h4v6" />
             </svg>
           )}
-          {item.label === '情报' && (
+          {item.icon === 'book' && (
+            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 6C10 4.5 7.5 4 4 4v14c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2V4c-3.5 0-6 .5-8 2Z" />
+              <path d="M12 6v14" />
+            </svg>
+          )}
+          {item.icon === 'pin' && (
+            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21s-6.5-5.2-6.5-10A6.5 6.5 0 0 1 12 4.5a6.5 6.5 0 0 1 6.5 6.5c0 4.8-6.5 10-6.5 10Z" />
+              <circle cx="12" cy="11" r="2.3" />
+            </svg>
+          )}
+          {item.icon === 'radar' && (
             <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
               <circle cx="12" cy="12" r="9" />
               <circle cx="12" cy="12" r="4.5" />
               <path d="M12 12 16.5 7.5" />
             </svg>
           )}
-          {item.label === '产区' && (
-            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 21s-6.5-5.2-6.5-10A6.5 6.5 0 0 1 12 4.5a6.5 6.5 0 0 1 6.5 6.5c0 4.8-6.5 10-6.5 10Z" />
-              <circle cx="12" cy="11" r="2.3" />
-            </svg>
-          )}
-          {item.label === '知识' && (
-            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 6C10 4.5 7.5 4 4 4v14c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2V4c-3.5 0-6 .5-8 2Z" />
-              <path d="M12 6v14" />
-            </svg>
-          )}
-          {item.label === '品鉴' && (
+          {item.icon === 'glass' && (
             <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M7 3h10v4.5a5 5 0 0 1-10 0V3Z" />
               <path d="M12 12.5V20" />
               <path d="M8 21h8" />
+            </svg>
+          )}
+          {item.icon === 'cellar' && (
+            <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="4" width="16" height="16" rx="2" />
+              <path d="M4 9h16" />
+              <path d="M4 14h16" />
+              <path d="M9 6.5h1M14 6.5h1M9 11.5h1M14 11.5h1M9 16.5h1M14 16.5h1" />
             </svg>
           )}
           <span>{item.label}</span>

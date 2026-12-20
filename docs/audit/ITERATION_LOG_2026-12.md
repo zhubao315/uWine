@@ -364,3 +364,21 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 ---
 
 ## 🏁 20 轮迭代计划全部完成
+
+---
+
+## R22 — 导航与信息架构重构（2026-12-20）✅
+
+**依据**：V1.0 测评提示词 01（任务型导航）；`docs/audit/ITERATION_PLAN_2026-12-20.md` 第 1 轮。
+
+**完成**：
+- 桌面主导航改为用户任务型 6 项：首页 / 学葡萄酒 / 探索产区 / 行业情报 / AI 侍酒师 / 我的酒窖；学葡萄酒下拉含知识总览、葡萄品种、栽培与风土、酿造工艺、葡萄酒历史、资料库；行业情报下拉含今日动态/历史归档。
+- 12 变量框架、开发者文档、关于项目退出主导航，保留在页脚「方法与治理」与 `/me/`、知识页面内链；产业合作保留页脚入口。
+- 移动端底栏升级为 6 项（首页/学酒/产区/情报/侍酒师/酒窖），`grid-cols-6`，每项 `aria-label` 为完整名称、保留 52px 触控高度与 `aria-current`。
+- `/me/` 升级为「我的酒窖」诚实入口：本机酒窖（AI 侍酒师 → 酒窖标签）与品鉴实验室可用，账户/云同步/酒标识别标「规划中」。404 页更新为新 IA 入口与 `btn-primary/quiet`。
+- 页脚重构为 4 栏（品牌 / 探索 / 方法与治理 / 产业合作），补全资料库、AI 侍酒师、我的酒窖入口。
+- 搜索索引新增 12 个核心静态页面条目（`type: '页面'`，含中英别名），总条目 697 → 710；搜索框占位与提示文案更新。
+
+**修改文件**：`apps/site/src/layouts/BaseLayout.astro`、`components/MobileNav.astro`、`components/SiteSearch.astro`、`pages/me/index.astro`、`pages/404.astro`、`pages/search-index.json.ts`、`tests/test_navigation_ia.py`（新增 8 项）、`tests/test_sommelier_web.py`（导航标签契约更新）。
+
+**验证**：`pipelines.cli validate` OK · Python 测试 418/418 OK · `astro check` 0 错误 · 构建 808 页 · 内部链接 36,579 条 0 断链 · 站内单测 10/10 · 搜索索引 710 条（静态页面 12）。
