@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
-import { getLibraryItem, getLibraryBody, getLibraryItems } from '../../../lib/data';
+import { getLibraryItem, getLibraryBody, getLibraryItems, getVariables } from '../../../lib/data';
 
 export function getStaticPaths() {
   return getLibraryItems().map((item) => ({
@@ -25,7 +25,14 @@ const CATEGORY_LABEL: Record<string, string> = {
   regions: '产区',
   study: '学习资源',
   reference: '参考书目',
+  sustainability: '可持续与认证',
 };
+
+const allVariables = getVariables();
+const relatedVars = (item.related_variables ?? []).flatMap((vid) => {
+  const v = allVariables.find((x) => x.id === vid);
+  return v ? [{ id: v.id, chapter: v.chapter, name: v.chapter_name ?? v.zh }] : [];
+});
 
 const GRADE_NOTE: Record<string, string> = {
   A: '多源核验',
@@ -185,7 +192,7 @@ const title = `${item.title} · uWine 资料库`;
         {item.source_type && (
           <span class="rounded-full bg-sun/20 px-2 py-0.5 font-semibold text-ink/78">{SOURCE_TYPE_LABEL[item.source_type] ?? item.source_type}</span>
         )}
-        {item.language === 'bilingual' && <span class="rounded-full bg-blue-100 px-2 py-0.5 font-semibold text-blue-800">中英对照</span>}
+        {item.language === 'bilingual' && <span class="rounded-full bg-sun/25 px-2 py-0.5 font-semibold text-ink">中英对照</span>}
       </div>
 
       <h1 class="mt-3 font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">{item.title}</h1>
@@ -227,6 +234,24 @@ const title = `${item.title} · uWine 资料库`;
     )}
 
     <div class="prose-library" set:html={bodyWithAnchors} />
+
+    {relatedVars.length > 0 && (
+      <section class="mt-12 border-t border-sun/60 pt-6" aria-labelledby="related-vars-heading">
+        <h2 id="related-vars-heading" class="font-display text-base font-bold text-ink">关联 12 变量</h2>
+        <ul class="mt-3 flex flex-wrap gap-2">
+          {relatedVars.map((v) => (
+            <li>
+              <a
+                href={href(`framework/#v-${v.id}`)}
+                class="inline-flex min-h-[44px] items-center rounded-full border border-sun/70 bg-white/70 px-3 text-sm font-semibold text-vine-dark transition hover:border-vine-dark hover:bg-vine/10"
+              >
+                第 {String(v.chapter).padStart(2, '0')} 章 · {v.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
 
     {siblings.length > 0 && (
       <section class="mt-12 border-t border-sun/60 pt-6" aria-labelledby="siblings-heading">

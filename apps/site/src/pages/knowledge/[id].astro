@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { getKnowledgeArticles, getVariables, type KnowledgeArticleData } from '../../lib/data';
+import { getKnowledgeArticles, getVariables, getGrapes, getRegions, getWineries, getLibraryItems, type KnowledgeArticleData } from '../../lib/data';
 
 export function getStaticPaths() {
   return getKnowledgeArticles().map((article) => ({
@@ -22,11 +22,13 @@ const href = (p: string) => `${base}${p}`;
 const moduleLabel = article.category === 'viticulture' ? '葡萄栽培与风土' : '酿造工艺';
 const moduleHref = article.category === 'viticulture' ? 'knowledge/viticulture/' : 'knowledge/winemaking/';
 
+// Status badges use light/dark-aware design tokens (R24) instead of raw
+// Tailwind palette colours that break contrast when the scheme flips.
 const statusConfig: Record<string, { label: string; cls: string }> = {
-  basic: { label: '基础知识', cls: 'bg-green-100 text-green-800' },
-  research: { label: '专业研究', cls: 'bg-blue-100 text-blue-800' },
-  case_study: { label: '案例分析', cls: 'bg-yellow-100 text-yellow-800' },
-  pending_verification: { label: '待核验', cls: 'bg-red-100 text-red-800' },
+  basic: { label: '基础知识', cls: 'bg-vine/10 text-vine-dark' },
+  research: { label: '专业研究', cls: 'bg-sun/25 text-ink' },
+  case_study: { label: '案例分析', cls: 'bg-terracotta/10 text-ink' },
+  pending_verification: { label: '待核验', cls: 'bg-danger/10 text-ink' },
 };
 const status = statusConfig[article.review_status] ?? statusConfig.pending_verification;
 
@@ -215,9 +217,20 @@ const next = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : undefin
 
 // Resolve related entities to real titles. "文章 VT-004" and
 // "12 Variables · v04-terroir" both tell the reader nothing — they are internal
-// keys. The chapter title and the variable's own name do.
+// keys. The chapter title and the variable's own name do. R24 extends this to
+// every entity type the graph can point at: grapes, regions/appellations,
+// wineries, library items and module homes, each resolved against seed data so
+// a dangling id simply renders nothing instead of a dead link.
 const allArticles = getKnowledgeArticles();
 const allVariables = getVariables();
+const allGrapes = getGrapes();
+const allRegions = getRegions();
+const allWineries = getWineries();
+const allLibrary = getLibraryItems();
+const MODULE_LABELS: Record<string, string> = {
+  viticulture: '葡萄栽培与风土',
+  winemaking: '酿造工艺',
+};
 function relatedLink(rel: { type: string; id: string }): { href: string; label: string } | null {
   if (rel.type === 'article') {
     const target = allArticles.find((a) => a.id === rel.id);
@@ -228,13 +241,54 @@ function relatedLink(rel: { type: string; id: string }): { href: string; label: 
   }
   if (rel.type === 'variable') {
     const v = allVariables.find((x) => x.id === rel.id);
+    // VariableExplorer renders each variable as <li id="v-<id>">.
     return {
-      href: href(`framework/#${rel.id}`),
+      href: href(`framework/#v-${rel.id}`),
       label: v ? `第 ${v.chapter} 章 · ${v.chapter_name ?? v.zh}` : rel.id,
     };
   }
+  if (rel.type === 'module') {
+    const label = MODULE_LABELS[rel.id];
+    return label ? { href: href(`knowledge/${rel.id}/`), label: `${label} · 模块首页` } : null;
+  }
+  if (rel.type === 'grape') {
+    const g = allGrapes.find((x) => x.id === rel.id);
+    return g ? { href: href(`knowledge/grapes/${g.id}/`), label: `品种 · ${g.zh}` } : null;
+  }
+  if (rel.type === 'region' || rel.type === 'appellation' || rel.type === 'country') {
+    const r = allRegions.find((x) => x.id === rel.id);
+    if (!r) return null;
+    const kind = r.entity_type === 'appellation' ? '法定产区' : r.entity_type === 'country' ? '国家' : '产区';
+    const url = r.entity_type === 'country' ? `atlas/#country-${r.id}` : `atlas/${r.id}/`;
+    return { href: href(url), label: `${kind} · ${r.name.zh}` };
+  }
+  if (rel.type === 'winery') {
+    const w = allWineries.find((x) => x.id === rel.id);
+    return w ? { href: href(`atlas/${w.id}/`), label: `酒庄 · ${w.name.zh}` } : null;
+  }
+  if (rel.type === 'library') {
+    const item = allLibrary.find((x) => x.id === rel.id);
+    return item ? { href: href(`knowledge/library/${item.id}/`), label: `资料 · ${item.title}` } : null;
+  }
   return null;
 }
+
+const relatedLinks: Array<{
+  relationZh?: string;
+  href: string;
+  label: string;
+}> = [];
+for (const rel of article.related_entities ?? []) {
+  const link = relatedLink(rel);
+  if (link) relatedLinks.push({ relationZh: rel.relation_zh, href: link.href, label: link.label });
+}
+
+// framework_variables is the machine-readable list of 12-Variable anchors an
+// article depends on; R24 surfaces it as visible chips (it was data-only).
+const frameworkVars = (article.framework_variables ?? []).flatMap((id) => {
+  const v = allVariables.find((x) => x.id === id);
+  return v ? [{ id: v.id, chapter: v.chapter, name: v.chapter_name ?? v.zh }] : [];
+});
 
 const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}` : ''} · uWine Knowledge`;
 
@@ -452,32 +506,49 @@ const navOutline = outline.filter((h) => !NAV_SKIP.has(h));
       </details>
     )}
 
+    {/* ---- 分：本章用到的 12 变量 ---- */}
+    {frameworkVars.length > 0 && (
+      <section class="rule-top mt-12" aria-labelledby="framework-vars-heading">
+        <h2 id="framework-vars-heading" class="font-display text-lg font-bold text-ink">关联 12 变量</h2>
+        <p class="mt-1 text-sm text-ink/75">本章用到的结构化观察维度；点击进入变量定义与对照实验。</p>
+        <ul class="mt-3 flex flex-wrap gap-2">
+          {frameworkVars.map((v) => (
+            <li>
+              <a
+                href={href(`framework/#v-${v.id}`)}
+                class="inline-flex min-h-[44px] items-center rounded-full border border-sun/70 bg-white/70 px-3 text-sm font-semibold text-vine-dark transition hover:border-vine-dark hover:bg-vine/10"
+              >
+                第 {String(v.chapter).padStart(2, '0')} 章 · {v.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
     {/* ---- 分：延伸阅读（按需展开）---- */}
-    {(article.related_entities ?? []).length > 0 && (
+    {relatedLinks.length > 0 && (
       <details class="reveal rule-top mt-12">
         <summary class="flex items-center gap-2 font-display text-lg font-bold text-ink">
           <svg class="reveal-caret h-4 w-4 text-vine-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="m9 6 6 6-6 6" />
           </svg>
-          延伸阅读 {(article.related_entities ?? []).length} 篇
+          延伸阅读 {relatedLinks.length} 篇
         </summary>
         <div class="reveal-body">
           <div>
             <ul class="mt-4 space-y-2">
-              {(article.related_entities ?? []).map((rel) => {
-                const link = relatedLink(rel);
-                return link ? (
-                  <li class="text-sm leading-relaxed">
-                    <a href={link.href} class="text-vine-dark underline-offset-4 hover:underline">{link.label}</a>
-                    {/* A bare list of links gives the reader nothing to decide on.
-                        The relation says whether it is a prerequisite, a contrast
-                        or an example — but only when we actually know. The 67
-                        machine-generated relation keys are internal and unreadable,
-                        so they render as nothing rather than as noise. */}
-                    {rel.relation_zh && <span class="text-ink/75"> · {rel.relation_zh}</span>}
-                  </li>
-                ) : null;
-              })}
+              {relatedLinks.map((item) => (
+                <li class="text-sm leading-relaxed">
+                  <a href={item.href} class="text-vine-dark underline-offset-4 hover:underline">{item.label}</a>
+                  {/* A bare list of links gives the reader nothing to decide on.
+                      The relation says whether it is a prerequisite, a contrast
+                      or an example — but only when we actually know. The 67
+                      machine-generated relation keys are internal and unreadable,
+                      so they render as nothing rather than as noise. */}
+                  {item.relationZh && <span class="text-ink/75"> · {item.relationZh}</span>}
+                </li>
+              ))}
             </ul>
           </div>
         </div>

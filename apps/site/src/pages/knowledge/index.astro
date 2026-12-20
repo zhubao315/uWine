@@ -1,54 +1,257 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { KNOWLEDGE_MODULES, getVariables, getRegions, getWineries, getGrapes, getKnowledgeModule, getLibraryItems } from '../../lib/data';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import {
+  KNOWLEDGE_MODULES,
+  getVariables,
+  getRegions,
+  getWineries,
+  getGrapes,
+  getKnowledgeArticles,
+  getKnowledgeModule,
+  getHistory,
+  getLibraryItems,
+  getIntelItemsAll,
+} from '../../lib/data';
 
-const modules = KNOWLEDGE_MODULES;
 const variables = getVariables();
 const varById = new Map(variables.map((v) => [v.id, v]));
-// Live counts (never hard-code entity totals).
-const allRegions = getRegions();
-const atlasLine = `${allRegions.filter((e) => e.entity_type === 'country').length} 国 · ${allRegions.filter((e) => e.entity_type === 'region').length} 大区 · ${allRegions.filter((e) => e.entity_type === 'appellation').length} 法定产区 · ${getWineries().length} 酒庄`;
+const grapes = getGrapes();
+const allArticles = getKnowledgeArticles();
 const vitArticles = getKnowledgeModule('viticulture');
 const wmArticles = getKnowledgeModule('winemaking');
+const history = getHistory();
+const library = getLibraryItems();
+const intel = getIntelItemsAll();
+const pairingGrapes = grapes.filter((g) => {
+  const p = g.pairing;
+  return Boolean(p && (p.logic || (p.chinese ?? []).length || (p.western ?? []).length));
+}).length;
+
+// Live counts (never hard-code entity totals).
+const allRegions = getRegions();
+const countryCount = allRegions.filter((e) => e.entity_type === 'country').length;
+const regionCount = allRegions.filter((e) => e.entity_type === 'region').length;
+const appellationCount = allRegions.filter((e) => e.entity_type === 'appellation').length;
+const wineryCount = getWineries().length;
+const atlasLine = `${countryCount} 国 · ${regionCount} 大区 · ${appellationCount} 法定产区 · ${wineryCount} 酒庄`;
+
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
+
+type DomainStatus = 'live' | 'partial';
+const STATUS_LABEL: Record<DomainStatus, string> = {
+  live: '已开放',
+  partial: '部分开放 · 规划中内容明示',
+};
+const STATUS_CLS: Record<DomainStatus, string> = {
+  live: 'bg-vine/10 text-vine-dark',
+  partial: 'bg-sun/25 text-ink',
+};
+
+// 10 knowledge domains (V1.0 audit framework). Every card points only at a
+// real route; domains whose systematic articles are not shipped yet say so and
+// count the tool / entry that IS live — no placeholder articles.
+const domains: Array<{
+  no: string;
+  zh: string;
+  en: string;
+  desc: string;
+  url: string;
+  meta: string;
+  status: DomainStatus;
+  extra?: Array<{ label: string; url: string }>;
+}> = [
+  {
+    no: '01', zh: '葡萄酒基础', en: 'Wine Fundamentals',
+    desc: `${variables.length} 个变量与 ${KNOWLEDGE_MODULES.length} 本实操手册：先定坐标系，再谈品种、风土、温度与配餐。`,
+    url: 'framework/', meta: `${variables.length} 变量 · ${KNOWLEDGE_MODULES.length} 手册`, status: 'live',
+  },
+  {
+    no: '02', zh: '葡萄品种', en: 'Grape Varieties',
+    desc: '起源、亲本、栽培特性、风味结构、典型产区与配餐线索；逐条标注核验状态。',
+    url: 'knowledge/grapes/', meta: `${grapes.length} 个品种档案`, status: 'live',
+  },
+  {
+    no: '03', zh: '葡萄栽培与风土', en: 'Viticulture & Terroir',
+    desc: '气候、土壤、地形、人文四维；从葡萄藤生物学到成熟采收与气候变化。',
+    url: 'knowledge/viticulture/', meta: `${vitArticles.length} / 12 章`, status: 'live',
+  },
+  {
+    no: '04', zh: '酿造工艺', en: 'Winemaking',
+    desc: '从采收、发酵、苹果酸-乳酸发酵、橡木桶陈酿到稳定与装瓶的工艺逻辑。',
+    url: 'knowledge/winemaking/', meta: `${wmArticles.length} / 12 章`, status: 'live',
+  },
+  {
+    no: '05', zh: '世界产区', en: 'Wine Regions',
+    desc: `国家—大区—法定产区—酒庄的地理与风土档案；地图下钻，坐标与边界精度逐项标注（${atlasLine}）。`,
+    url: 'atlas/', meta: `${countryCount} 国 · ${regionCount + appellationCount} 产区`, status: 'live',
+  },
+  {
+    no: '06', zh: '葡萄酒历史', en: 'Wine History',
+    desc: '世界与中国双时间线；考古证据、文献记载、学术推断与争议分级呈现。',
+    url: 'knowledge/history/', meta: `${history.length} 个历史事件`, status: 'live',
+  },
+  {
+    no: '07', zh: '品鉴与感官科学', en: 'Tasting & Sensory Science',
+    desc: '视觉、香气、口感、余味的结构化描述语言；12 变量对照实验与本地品鉴记录已可用，系统文章规划中。',
+    url: 'discovery/', meta: `${variables.length} 变量 · 本机实验室`, status: 'partial',
+    extra: [{ label: '感官分辨率（第 02 变量）', url: 'framework/#v-v02-sensory-resolution' }],
+  },
+  {
+    no: '08', zh: '侍酒与服务', en: 'Wine Service',
+    desc: '侍酒温度、杯型、醒酒与储存的规则引擎已开放；系统侍酒文章仍规划中。',
+    url: 'sommelier/', meta: '规则引擎已开放', status: 'partial',
+    extra: [{ label: '侍酒温度（第 06 变量）', url: 'framework/#v-v06-temperature' }],
+  },
+  {
+    no: '09', zh: '餐酒搭配', en: 'Food Pairing',
+    desc: `按酸度、单宁、甜度、酒体与菜品结构给出可解释搭配；${pairingGrapes} 个品种已有配餐字段，系统配餐文章规划中。`,
+    url: 'sommelier/', meta: `${pairingGrapes} 品种配餐字段`, status: 'partial',
+    extra: [{ label: '配餐酸度总开关（第 10 变量）', url: 'framework/#v-v10-acidity' }],
+  },
+  {
+    no: '10', zh: '酒业与商业', en: 'Wine Business',
+    desc: `Wine Radar 每日情报（${intel.length} 条线索）与产业合作入口已开放；系统商业课程与市场数据报告规划中。`,
+    url: 'radar/', meta: `${intel.length} 条情报线索`, status: 'partial',
+    extra: [{ label: '产业合作边界', url: 'business/' }],
+  },
+];
+
+const liveCount = domains.filter((d) => d.status === 'live').length;
+const partialCount = domains.length - liveCount;
+
+const learningPaths = [
+  {
+    title: '入门 · 先建立坐标系',
+    time: '约 60 分钟',
+    desc: '先理解 12 个变量如何描述一杯酒，再进入品种与基础术语。',
+    steps: [
+      { label: '01 葡萄酒基础 · 12 变量', url: 'framework/' },
+      { label: '02 葡萄品种 · 从 3 个主流品种开始', url: 'knowledge/grapes/' },
+      { label: '07 品鉴实验室 · 做一次记录', url: 'discovery/' },
+    ],
+  },
+  {
+    title: '系统进阶 · 从原料到产区',
+    time: '约 12 章 + 12 章',
+    desc: '栽培与风土决定原料上限，酿造决定表达方式，产区与历史把两者放回地理与时间。',
+    steps: [
+      { label: '03 栽培与风土（12 章）', url: 'knowledge/viticulture/' },
+      { label: '04 酿造工艺（12 章）', url: 'knowledge/winemaking/' },
+      { label: '05 世界产区地图', url: 'atlas/' },
+      { label: '06 葡萄酒历史时间线', url: 'knowledge/history/' },
+    ],
+  },
+  {
+    title: '生活应用 · 从选酒到产业',
+    time: '按需查阅',
+    desc: '把知识变成餐桌与生意上的判断：侍酒、配餐、读懂行业信号。',
+    steps: [
+      { label: '08 侍酒与服务 · AI 侍酒师', url: 'sommelier/' },
+      { label: '09 餐酒搭配 · 给出理由与替代', url: 'sommelier/' },
+      { label: '10 酒业与商业 · 行业情报', url: 'radar/' },
+      { label: '资料库 · 讲义与参考书目', url: 'knowledge/library/' },
+    ],
+  },
+];
 ---
 
-<BaseLayout title="Wine Knowledge 知识体系" description="以 12 变量框架为骨架的葡萄酒知识体系：12 本实操手册模块、品种与产区关系、来源与审核状态。">
-  <h1 class="font-display text-3xl font-bold text-ink">Wine Knowledge <span class="text-lg font-sans font-normal text-ink/78">专业知识体系</span></h1>
-  <p class="mt-3 max-w-3xl text-ink/80">
-    知识不是文章堆砌：七大知识域彼此关联，每条知识保留来源、审核状态与更新时间；商业宣传文案不当作客观专业结论。
-    12 变量是贯穿全部知识域的统一语言（品种属第 03 变量、风土属第 04 变量、品鉴属第 02/10 变量等），不是另起炉灶的百科栏目。
-  </p>
+<BaseLayout title="学葡萄酒 · 知识体系（10 大知识域）" description="uWine 学葡萄酒入口：10 大知识域地图、真实覆盖计数与学习路径。品种档案、栽培与风土、酿造工艺、产区、历史、品鉴、侍酒、配餐与酒业情报，逐项标注已开放与规划中状态。">
+  <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: '知识' }]} />
 
-  <section class="mt-8" aria-labelledby="domains-heading">
-    <h2 id="domains-heading" class="font-display text-xl font-bold">七大知识域</h2>
-    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {[
-        { no: '01', zh: '葡萄品种', en: 'Grape Varieties', desc: `起源、栽培、风味与典型产区；${getGrapes().length} 个品种档案。`, url: 'knowledge/grapes/', meta: `${getGrapes().length} 篇` },
-        { no: '02', zh: '葡萄栽培与风土', en: 'Viticulture & Terroir', desc: '气候、土壤、地形、人文四维；第 04 变量的系统展开。', url: 'knowledge/viticulture/', meta: `${vitArticles.length} / 12 章` },
-        { no: '03', zh: '酿造工艺', en: 'Winemaking', desc: '从葡萄到酒瓶：工艺流程与关键技术卡（为什么/怎么做/影响/风险）。', url: 'knowledge/winemaking/', meta: `${wmArticles.length} / 12 章` },
-        { no: '04', zh: '葡萄酒历史', en: 'Wine History', desc: '世界与中国两条时间线；考古/文献/推断/争议逐条分级。', url: 'knowledge/history/', meta: '' },
-        { no: '05', zh: '世界产区', en: 'Regions (Atlas)', desc: `国家—大区—子产区—酒庄的地理探索（${atlasLine}），均可地图下钻。`, url: 'atlas/', meta: '' },
-        { no: '06', zh: '品鉴与术语', en: 'Tasting & Vocabulary', desc: '术语锁、对照实验与个人品鉴实验室（本地记录）。', url: 'discovery/', meta: '' },
-        { no: '07', zh: '资料库', en: 'Library', desc: `酒标解读、产区教程、学习资源与参考书目：授权资料整理，逐条标注来源与质量等级。`, url: 'knowledge/library/', meta: `${getLibraryItems().length} 条` },
-      ].map((d) => (
-        <a href={href(d.url)} class="group rounded-lg border border-sun bg-white/70 p-5 hover:border-vine-dark">
+  <header class="mt-6 max-w-3xl">
+    <p class="eyebrow">Learn Wine · Knowledge Map</p>
+    <h1 class="mt-2 font-display text-3xl font-bold text-ink sm:text-4xl">学葡萄酒</h1>
+    <p class="mt-4 text-lg leading-relaxed text-ink/80">
+      知识不是文章堆砌。以下 <strong>10 大知识域</strong>来自 V1.0 测评框架，彼此通过 12 变量、品种、产区与证据相互关联；
+      每个域都标注<strong>真实覆盖计数</strong>与<strong>开放状态</strong>，规划中的系统文章不伪装成已交付内容。
+    </p>
+    <p class="mt-3 text-sm text-ink/75">
+      {liveCount} 个知识域已开放 · {partialCount} 个知识域工具/入口已开放、系统文章规划中 · 共 {allArticles.length} 篇专业知识文章 · {library.length} 条资料库条目
+    </p>
+  </header>
+
+  <section class="mt-10" aria-labelledby="domains-heading">
+    <div class="flex flex-wrap items-end justify-between gap-2">
+      <h2 id="domains-heading" class="font-display text-2xl font-bold text-ink">10 大知识域</h2>
+      <p class="text-xs text-ink/75">证据先于结论 · 计数构建时实时生成</p>
+    </div>
+    <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {domains.map((d) => (
+        <article class="flex flex-col rounded-lg border border-sun/70 bg-white/70 p-5">
           <div class="flex items-start justify-between gap-2">
-            <p class="text-xs font-semibold text-vine-dark">{d.no}</p>
-            {d.meta && (
-              <span class="shrink-0 rounded-full bg-parchment px-2 py-0.5 text-[11px] font-semibold text-ink/78">{d.meta}</span>
-            )}
+            <span class="font-mono text-xs font-semibold text-vine-dark">{d.no}</span>
+            <span class={`shrink-0 rounded-full px-2 py-0.5 text-[11px] font-semibold ${STATUS_CLS[d.status]}`}>{STATUS_LABEL[d.status]}</span>
           </div>
-          <h3 class="mt-1 font-display text-lg font-bold text-ink group-hover:text-vine-dark">{d.zh}</h3>
-          <p class="mt-1 text-sm text-ink/75">{d.desc}</p>
-        </a>
+          <h3 class="mt-2 font-display text-lg font-bold text-ink">
+            <a href={href(d.url)} class="underline-offset-4 hover:text-vine-dark hover:underline">{d.zh}</a>
+          </h3>
+          <p class="text-xs uppercase tracking-wide text-ink/75">{d.en}</p>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-ink/75">{d.desc}</p>
+          <p class="mt-3 rounded bg-parchment/70 px-2 py-1 text-xs font-semibold text-ink/80">{d.meta}</p>
+          <div class="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-sm font-semibold">
+            <a class="text-vine-dark underline-offset-4 hover:underline" href={href(d.url)}>进入 →</a>
+            {(d.extra ?? []).map((x) => (
+              <a class="text-ink/75 underline-offset-4 hover:text-vine-dark hover:underline" href={href(x.url)}>{x.label}</a>
+            ))}
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="mt-4 rounded-lg border border-sun/60 bg-parchment p-4 text-sm leading-relaxed text-ink/80">
+      <strong class="text-ink">状态口径：</strong>「已开放」表示该域已有可核验的正文、档案或工具；「部分开放」表示规则引擎、地图、情报或本地工具已可用，但系统文章/课程仍在规划中。
+      规划中功能是否上线以产品阶段为准；页面不会为凑数创建空壳文章。
+    </p>
+  </section>
+
+  <section class="mt-12" aria-labelledby="paths-heading">
+    <h2 id="paths-heading" class="font-display text-2xl font-bold text-ink">三条学习路径</h2>
+    <p class="mt-2 max-w-3xl text-sm text-ink/75">按目标选择顺序；每一步都指向已经存在的页面，不引用未核验内容。</p>
+    <div class="mt-5 grid gap-4 lg:grid-cols-3">
+      {learningPaths.map((p) => (
+        <article class="flex flex-col rounded-lg border border-sun/70 bg-white/70 p-5">
+          <p class="eyebrow">{p.time}</p>
+          <h3 class="mt-1 font-display text-lg font-bold text-ink">{p.title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-ink/75">{p.desc}</p>
+          <ol class="mt-4 space-y-2 text-sm">
+            {p.steps.map((s, i) => (
+              <li class="flex gap-2">
+                <span class="font-mono text-xs text-ink/75">{i + 1}.</span>
+                <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href(s.url)}>{s.label}</a>
+              </li>
+            ))}
+          </ol>
+        </article>
       ))}
     </div>
   </section>
 
-  <section class="mt-10" id="tasting" aria-labelledby="terms-heading">
-    <h2 id="terms-heading" class="font-display text-xl font-bold">品鉴术语锁（《一杯酒的变量》统一口径表）</h2>
+  <section class="mt-12" aria-labelledby="modules-heading">
+    <h2 id="modules-heading" class="font-display text-2xl font-bold text-ink">12 本实操手册模块</h2>
+    <p class="mt-1 text-sm text-ink/75">
+      模块清单核对自《一杯酒的变量》书工程目录（12 本实操手册，2026-12-15 实测存在）。
+      点击任一模块查看其变量定义与实验设计（框架页）。
+    </p>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {KNOWLEDGE_MODULES.map((m) => {
+        const v = varById.get(m.variableId);
+        return (
+          <article class="rounded-lg border border-sun/70 bg-white/70 p-5">
+            <p class="font-mono text-xs text-ink/75">第 {String(m.chapter).padStart(2, '0')} 章 · {m.manual}</p>
+            <h3 class="mt-1 font-display text-lg font-bold text-ink">{m.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/75">{v?.plain ?? ''}</p>
+            <a class="mt-3 inline-block text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={`${href('framework/')}#v-${m.variableId}`}>
+              查看变量定义 →
+            </a>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="mt-12" id="tasting" aria-labelledby="terms-heading">
+    <h2 id="terms-heading" class="font-display text-2xl font-bold text-ink">品鉴术语锁（《一杯酒的变量》统一口径表）</h2>
     <p class="mt-1 text-sm text-ink/75">写作与品鉴记录共用这套写法；比喻不作证据。</p>
     <div class="mt-3 overflow-x-auto">
       <table class="w-full min-w-[640px] border-collapse text-left text-sm">
@@ -100,28 +303,6 @@ const href = (p: string) => `${base}${p}`;
     <p class="mt-3 text-sm">
       <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('discovery/')}>进入个人品鉴实验室（本地记录对照实验）→</a>
     </p>
-  </section>
-
-  <section class="mt-8" aria-labelledby="modules-heading">
-    <h2 id="modules-heading" class="font-display text-xl font-bold">12 本实操手册模块</h2>
-    <p class="mt-1 text-sm text-ink/75">
-      模块清单核对自《一杯酒的变量》书工程目录（12 本实操手册，2026-12-15 实测存在）。
-      点击任一模块查看其变量定义与实验设计（框架页）。
-    </p>
-    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {modules.map((m) => {
-        const v = varById.get(m.variableId);
-        return (
-          <article class="rounded-lg border border-sun/70 bg-white/70 p-5">
-            <h3 class="font-display text-lg font-bold text-ink">{m.title}</h3>
-            <p class="mt-2 text-sm leading-relaxed text-ink/80">{v?.plain ?? ''}</p>
-            <a class="mt-3 inline-block text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={`${href('framework/')}#v-${m.variableId}`}>
-              查看变量定义 →
-            </a>
-          </article>
-        );
-      })}
-    </div>
   </section>
 
   <section class="mt-12 grid gap-4 md:grid-cols-2" aria-label="知识规范">

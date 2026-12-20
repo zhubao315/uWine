@@ -1,9 +1,11 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
-import { getLibraryItems } from '../../../lib/data';
+import { getLibraryItems, getVariables } from '../../../lib/data';
 
 const items = getLibraryItems().sort((a, b) => (b.published_at ?? '').localeCompare(a.published_at ?? ''));
+const variables = getVariables();
+const varById = new Map(variables.map((v) => [v.id, v]));
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
 
@@ -12,7 +14,10 @@ const CATEGORY_LABEL: Record<string, string> = {
   regions: '产区',
   study: '学习资源',
   reference: '参考书目',
+  sustainability: '可持续与认证',
 };
+
+const CATEGORY_ORDER = ['skills', 'regions', 'study', 'reference', 'sustainability'];
 
 const GRADE_NOTE: Record<string, string> = {
   A: '多源核验',
@@ -22,12 +27,26 @@ const GRADE_NOTE: Record<string, string> = {
   E: '草稿',
 };
 
-const groups = ['skills', 'regions', 'study', 'reference']
-  .map((cat) => ({ cat, items: items.filter((i) => i.category === cat) }))
+// Categories are derived from data, not a hard-coded closed list: a new
+// category (e.g. sustainability, added with the CSWP guide) must show up
+// without editing this page again.
+const presentCategories = [
+  ...CATEGORY_ORDER.filter((cat) => items.some((i) => i.category === cat)),
+  ...Array.from(new Set(items.map((i) => i.category))).filter((cat) => !CATEGORY_ORDER.includes(cat)),
+];
+
+const groups = presentCategories
+  .map((cat) => ({ cat, label: CATEGORY_LABEL[cat] ?? cat, items: items.filter((i) => i.category === cat) }))
   .filter((g) => g.items.length > 0);
+
+const gradeCounts = Object.keys(GRADE_NOTE)
+  .map((g) => ({ grade: g, n: items.filter((i) => i.quality_grade === g).length }))
+  .filter((x) => x.n > 0);
+
+const languageLabel = (lang: string) => lang === 'bilingual' ? '中英对照' : lang === 'en' ? 'English' : '中文';
 ---
 
-<BaseLayout title="资料库 · uWine Knowledge" description="技能指南、产区教程、学习资源与参考书目：整理自授权用户资料与官方推广册，逐条标注来源、质量等级与使用边界。">
+<BaseLayout title="资料库 · uWine Knowledge" description="技能指南、产区教程、学习资源、参考书目与可持续认证资料：整理自公开资料与授权用户资料，逐条标注来源、质量等级与使用边界。">
   <Breadcrumbs items={[
     { label: '首页', href: href('') },
     { label: '知识', href: href('knowledge/') },
@@ -35,35 +54,75 @@ const groups = ['skills', 'regions', 'study', 'reference']
   ]} />
 
   <header class="mt-6 max-w-3xl">
-    <h1 class="font-display text-3xl font-bold text-ink">资料库</h1>
+    <p class="eyebrow">Library · 原始资料整理</p>
+    <h1 class="mt-2 font-display text-3xl font-bold text-ink">资料库</h1>
     <p class="mt-3 leading-relaxed text-ink/80">
-      知识体系之外的授权资料整理：酒标解读、产区教程、WSET 学习资源与参考书目。
+      知识域之外的授权资料整理：酒标解读、产区教程、学习资源、参考书目与可持续认证摘要。
       每条内容标注来源类型、质量等级与使用边界；商业宣传与未核验材料不作为事实呈现。
     </p>
-    <p class="mt-3 text-sm text-ink/75">共 {items.length} 条 · 质量等级：{Object.entries(GRADE_NOTE).map(([g, n]) => `${g} ${n}`).join(' / ')}</p>
+    <p class="mt-3 text-sm text-ink/75">
+      共 {items.length} 条 · {groups.length} 个分类
+      {gradeCounts.length > 0 && <span> · 质量等级：{gradeCounts.map((g) => `${g.grade}×${g.n}`).join(' / ')}</span>}
+    </p>
+    <nav aria-label="资料分类" class="mt-4 flex flex-wrap gap-2 text-sm">
+      {groups.map((g) => (
+        <a
+          href={`#lib-${g.cat}`}
+          class="inline-flex min-h-[44px] items-center rounded-full border border-sun/70 bg-white/70 px-3 font-semibold text-ink/85 transition hover:border-vine-dark hover:text-vine-dark"
+        >
+          {g.label} <span class="ml-1.5 text-xs font-normal text-ink/75">{g.items.length}</span>
+        </a>
+      ))}
+    </nav>
+    <p class="mt-4 text-sm text-ink/75">
+      想按 10 大知识域系统学习？<a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/')}>回到知识地图 →</a>
+    </p>
   </header>
 
   {groups.map((g) => (
-    <section class="mt-10" aria-labelledby={`lib-${g.cat}`}>
-      <h2 id={`lib-${g.cat}`} class="font-display text-xl font-bold">
-        {CATEGORY_LABEL[g.cat] ?? g.cat}
+    <section class="mt-10" id={`lib-${g.cat}`} aria-labelledby={`lib-${g.cat}-heading`}>
+      <h2 id={`lib-${g.cat}-heading`} class="font-display text-xl font-bold">
+        {g.label}
         <span class="ml-2 text-sm font-sans font-normal text-ink/75">{g.items.length} 条</span>
       </h2>
       <div class="mt-4 grid gap-4 sm:grid-cols-2">
         {g.items.map((item) => (
-          <a href={href(`knowledge/library/${item.id}/`)} class="group rounded-lg border border-sun bg-white/70 p-5 transition hover:border-vine-dark hover:shadow-md">
+          <article class="group flex flex-col rounded-lg border border-sun bg-white/70 p-5 transition hover:border-vine-dark hover:shadow-md">
             <div class="flex items-start justify-between gap-2">
-              <span class="rounded-full bg-parchment px-2 py-0.5 text-[11px] font-semibold text-ink/78">{item.language === 'bilingual' ? '中英对照' : item.language === 'en' ? 'English' : '中文'}</span>
+              <span class="rounded-full bg-parchment px-2 py-0.5 text-[11px] font-semibold text-ink/78">{languageLabel(item.language)}</span>
               {item.quality_grade && (
                 <span class="shrink-0 rounded-full bg-vine/10 px-2 py-0.5 text-[11px] font-semibold text-vine-dark" title={GRADE_NOTE[item.quality_grade]}>
-                  等级 {item.quality_grade}
+                  等级 {item.quality_grade} · {GRADE_NOTE[item.quality_grade] ?? '待补说明'}
                 </span>
               )}
             </div>
-            <h3 class="mt-2 font-display text-base font-bold leading-snug text-ink group-hover:text-vine-dark">{item.title}</h3>
-            <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-ink/75">{item.summary}</p>
+            <h3 class="mt-2 font-display text-base font-bold leading-snug text-ink">
+              <a href={href(`knowledge/library/${item.id}/`)} class="underline-offset-4 group-hover:text-vine-dark group-hover:underline">{item.title}</a>
+            </h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-ink/75">{item.summary}</p>
             {item.author && <p class="mt-2 text-xs text-ink/75">{item.author}</p>}
-          </a>
+            {(item.related_variables ?? []).length > 0 && (
+              <div class="mt-3 flex flex-wrap gap-1.5 text-xs">
+                {(item.related_variables ?? []).map((vid) => {
+                  const v = varById.get(vid);
+                  return v ? (
+                    <a
+                      href={href(`framework/#v-${v.id}`)}
+                      class="rounded-full border border-sun/70 bg-parchment/70 px-2 py-1 font-semibold text-vine-dark transition hover:border-vine-dark"
+                    >
+                      第 {String(v.chapter).padStart(2, '0')} 章 · {v.chapter_name ?? v.zh}
+                    </a>
+                  ) : null;
+                })}
+              </div>
+            )}
+            {(item.related_topics ?? []).length > 0 && (
+              <p class="mt-3 text-xs text-ink/75">
+                <span class="sr-only">主题：</span>
+                {(item.related_topics ?? []).slice(0, 5).map((t) => `#${t}`).join(' ')}
+              </p>
+            )}
+          </article>
         ))}
       </div>
     </section>

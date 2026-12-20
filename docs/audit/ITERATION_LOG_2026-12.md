@@ -398,3 +398,22 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - 文档：`docs/brand/design-tokens.md` 增加 V1.0 Token 表与明暗对比度实测。
 
 **验证**：`pipelines.cli validate` OK · Python 419/419 OK · `astro check` 0 错误 · 构建 808 页 · 内链 36,591 条 0 断链 · 站内单测 10/10 · Playwright 明/暗 × 4 视口（1440/768/390/360）× 5 页面 = 40 组合：横向溢出全为 0；亮色实测 body `rgb(244,240,231)` / `rgb(35,50,44)`，暗色 `rgb(20,27,24)` / `rgb(236,231,219)`；首页桌面与 390px 截图人工检查通过。
+
+---
+
+## R24 — 知识体系升级：10 大知识域 + 文章交叉链接 + 内容标准（2026-12-20）✅
+
+**依据**：提示词 03（知识内容）；计划第 3 轮。
+
+**完成**：
+- **知识首页重构**（`/knowledge/`）：从「七大知识域 + 术语长表」升级为 V1.0 **10 大知识域地图**（01 葡萄酒基础 / 02 葡萄品种 / 03 葡萄栽培与风土 / 04 酿造工艺 / 05 世界产区 / 06 葡萄酒历史 / 07 品鉴与感官科学 / 08 侍酒与服务 / 09 餐酒搭配 / 10 酒业与商业），每张卡片展示实时计数与「已开放 / 部分开放（系统文章规划中）」状态；新增三条只指向真实页面的学习路径；保留 12 本实操手册模块与品鉴术语锁；全部计数由 `getVariables/getKnowledgeArticles/getGrapes/getRegions/getWineries/getHistory/getLibraryItems` 构建时实时生成，无硬编码。
+- **专业文章页**（`knowledge/[id].astro`）：新增「关联 12 变量」芯片区，把此前仅存数据的 `framework_variables` 渲染为可点击链接（24 篇文章全覆盖）；`related_entities` 解析扩展到 article / variable / module / grape / region / appellation / country / winery / library，均按种子数据解析、解析失败静默不渲染；修正 12 变量关联锚点缺 `v-` 前缀导致锚点失效的问题（`framework/#v-<id>`）；状态徽章与历史页证据徽章改用亮暗模式安全的设计令牌，移除遗留 Tailwind 调色板类；修正栽培模块页同样缺失的 `v-` 锚点。
+- **资料库发现性**（`knowledge/library/`）：修复 `sustainability` 分类（CSWP 条目）因硬编码四分类而不显示的问题，分类改为按数据动态分组并补「可持续与认证」标签；卡片展示 `related_variables`（→ 12 变量锚点）与主题标签，增加分类锚点导航；资料详情页新增「关联 12 变量」并替换遗留蓝色徽章；详情页与首页互链知识地图。
+- **内容标准**：`docs/knowledge/CONTENT_STANDARDS.md` 修订为 R24 版——10 大知识域状态表与实测计数、A–F 证据分级、统一文章模型（必填/可选字段、`related_entities` 类型路由表、`framework_variables` 规则、正文写法）、品种/产区/资料库标准、**专家内容质量检查清单**（19 项可勾选）、学习路径与质量报告口径；计数对齐 2026-12-20 实测（108 品种、24 篇文章、26 国/122 大区/132 法定产区/59 酒庄、17 历史事件、16 资料库条目）。
+
+**修改文件**：`apps/site/src/pages/knowledge/index.astro`、`knowledge/[id].astro`、`knowledge/library/index.astro`、`knowledge/library/[id].astro`、`knowledge/viticulture/index.astro`、`knowledge/history/index.astro`、`components/KnowledgeArticle.astro`、`docs/knowledge/CONTENT_STANDARDS.md`、`tests/test_knowledge_domains.py`（新增 24 项）。
+
+**验证**：
+- `pipelines.cli validate` OK · Python 测试 **443/443** OK · `astro check` 0 错误 · 构建 **808 页** · 内链 **36,685** 条 0 断链 · 站内单测 10/10。
+- 构建产物实查：`/knowledge/` 10 域与状态渲染完整；`/knowledge/vt-001/` 出现 4 个 `framework/#v-` 芯片（第 03 章 品种 / 第 04 章 风土）与延伸阅读；`/knowledge/library/` 5 个分类含 CSWP 标题。
+- Playwright 明/暗 × 3 视口（1440/390/360）× 5 页面（知识首页/文章/资料库首页/CSWP 资料/栽培模块）= 30 组合：横向溢出 0、JS 错误 0、`href="#"` 0；截图抽查知识首页与文章页。

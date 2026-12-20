@@ -20,10 +20,10 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 const href = (p: string) => `${base}${p}`;
 
 const statusConfig = {
-  basic: { label: '基础知识', color: 'bg-green-100 text-green-800', icon: '🟢' },
-  research: { label: '专业研究', color: 'bg-blue-100 text-blue-800', icon: '🔵' },
-  case_study: { label: '案例分析', color: 'bg-yellow-100 text-yellow-800', icon: '🟡' },
-  pending_verification: { label: '待核验', color: 'bg-red-100 text-red-800', icon: '🔴' },
+  basic: { label: '基础知识', color: 'bg-vine/10 text-vine-dark', icon: '🟢' },
+  research: { label: '专业研究', color: 'bg-sun/25 text-ink', icon: '🔵' },
+  case_study: { label: '案例分析', color: 'bg-terracotta/10 text-ink', icon: '🟡' },
+  pending_verification: { label: '待核验', color: 'bg-danger/10 text-ink', icon: '🔴' },
 };
 
 const status = statusConfig[article.review_status];
@@ -32,7 +32,7 @@ const status = statusConfig[article.review_status];
 <BaseLayout title={`${article.title_zh} · uWine Knowledge`} description={article.summary}>
   <Breadcrumbs items={[
     { label: '首页', href: href('') },
-    { label: 'Knowledge', href: href('knowledge/') },
+    { label: '知识', href: href('knowledge/') },
     { label: article.chapter, href: href(`knowledge/${article.id.toLowerCase().substring(0, 2)}/`) },
     { label: article.title_zh },
   ]} />
