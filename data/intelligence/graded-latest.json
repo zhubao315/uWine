@@ -1,37 +1,45 @@
 [
   {
-    "item_id": "intel-35dbe83655fef01c",
-    "content_hash": "35dbe83655fef01c40265c79be2f5650fe2e1f71501cb933d6b3eae34cd29d86",
-    "source_id": "src-decanter",
-    "publisher": "Decanter",
-    "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
-    "summary_excerpt": "The Galician winery is the latest project in the increasingly diverse collection of Tempos Vega Sicilia, the group headlined by the Ribera del Duero powerhouse.",
-    "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/",
-    "canonical_url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa",
+    "item_id": "intel-56639f4f09efef83",
+    "content_hash": "56639f4f09efef837cac5517ec62e1d07d8f374b1e31f79ea2a79daf6c61635b",
+    "source_id": "src-winefolly",
+    "publisher": "Wine Folly",
+    "title": "Love Pinot Grigio? Discover 4 Great Alternatives (Video)",
+    "summary_excerpt": "If you love New Zealand Sauvignon Blanc or Italian Pinot Grigio, then you should know about these 4 lesser-known white wine varieties.",
+    "url": "https://winefolly.com/episode/love-pinot-grigio-discover-4-great-alternatives-video/",
+    "canonical_url": "https://winefolly.com/episode/love-pinot-grigio-discover-4-great-alternatives-video",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2026-12-18T10:39:19Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2020-05-22T00:33:30Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [
       {
-        "id": "region-ribera-del-duero",
-        "name_zh": "杜罗河岸",
-        "name_en": "Ribera del Duero",
-        "matched": "Ribera del Duero"
+        "id": "country-newzealand",
+        "name_zh": "新西兰",
+        "name_en": "New Zealand",
+        "matched": "New Zealand"
+      },
+      {
+        "id": "country-italy",
+        "name_zh": "意大利",
+        "name_en": "Italy",
+        "matched": "Italian"
       }
     ],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Decanter报道：Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa\nThe Galician winery is the latest project in the increasingly diverse collection of Tempos Vega Sicilia, the group headlined by the Ribera del Duero powerhouse.\n（发布时间 2026-12-18 · 涉及 杜罗河岸）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：杜罗河岸。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
+    "title_zh": "喜欢灰皮诺？探索 4 款绝佳替代品（视频）",
+    "excerpt_zh": "如果您喜欢新西兰的长相思或意大利的灰皮诺，那么您应该了解这 4 种鲜为人知的白葡萄酒品种。",
+    "summary_zh": "【内容摘要】据Wine Folly报道：喜欢灰皮诺？探索 4 款绝佳替代品（视频）\n如果您喜欢新西兰的长相思或意大利的灰皮诺，那么您应该了解这 4 种鲜为人知的白葡萄酒品种。\n（发布时间 2020-05-22 · 涉及 新西兰、意大利）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。 涉及国家：新西兰, 意大利。这可能反映国家级市场趋势或政策变化。",
     "verification": {
       "confidence": 90,
       "status": "verified",
       "checks": {
         "url": {
           "valid": true,
-          "domain": "www.decanter.com",
+          "domain": "winefolly.com",
           "trusted": true,
           "scheme": "https"
         },
@@ -40,301 +48,6 @@
           "flags": [
             "suspicious_pattern:(?!^)[A-Z]{5,}"
           ]
-        },
-        "summary": {
-          "quality": "good",
-          "flags": []
-        },
-        "entity": {
-          "consistent": true
-        }
-      }
-    },
-    "grading": {
-      "grade": "C",
-      "recommendation_score": 60,
-      "breakdown": {
-        "source": 95,
-        "entity": 15,
-        "content": 25,
-        "recency": 90
-      }
-    }
-  },
-  {
-    "item_id": "intel-94a7c50b84454bd1",
-    "content_hash": "94a7c50b84454bd1f929a1fc87c3b733f86dedf82a45ea9fa753eb70bb1c95cc",
-    "source_id": "src-jancis-robinson",
-    "publisher": "Jancis Robinson",
-    "title": "Riesling to brighten the dark days",
-    "summary_excerpt": "Lemon-bright, limestone-lean Rheinhessen Riesling for winter braises and Boxing Day burgers.",
-    "url": "https://www.jancisrobinson.com/articles/riesling-brighten-dark-days",
-    "canonical_url": "https://www.jancisrobinson.com/articles/riesling-brighten-dark-days",
-    "event_at": null,
-    "event_at_confidence": "seasonal-only",
-    "published_at": "2026-12-18T08:45:00Z",
-    "captured_at": "2026-12-19T05:50:35Z",
-    "language": "en",
-    "entities": [
-      {
-        "id": "region-rheinhessen",
-        "name_zh": "莱茵黑森",
-        "name_en": "Rheinhessen",
-        "matched": "Rheinhessen"
-      }
-    ],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "summary_zh": "【内容摘要】据Jancis Robinson报道：Riesling to brighten the dark days\nLemon-bright, limestone-lean Rheinhessen Riesling for winter braises and Boxing Day burgers.\n（发布时间 2026-12-18 · 涉及 莱茵黑森）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：莱茵黑森。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
-    "verification": {
-      "confidence": 90,
-      "status": "verified",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "www.jancisrobinson.com",
-          "trusted": true,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": true,
-          "flags": [
-            "suspicious_pattern:(?!^)[A-Z]{5,}"
-          ]
-        },
-        "summary": {
-          "quality": "good",
-          "flags": []
-        },
-        "entity": {
-          "consistent": true
-        }
-      }
-    },
-    "grading": {
-      "grade": "C",
-      "recommendation_score": 59,
-      "breakdown": {
-        "source": 98,
-        "entity": 15,
-        "content": 15,
-        "recency": 90
-      }
-    }
-  },
-  {
-    "item_id": "intel-2d03f6cdee5d9a09",
-    "content_hash": "2d03f6cdee5d9a09df078179972d7d3a9a7a1c910cc7f9549c9ca8a0829fb42b",
-    "source_id": "src-jancis-robinson",
-    "publisher": "Jancis Robinson",
-    "title": "Artelium Kitchen, Hassocks, East Sussex",
-    "summary_excerpt": "The art of wine and food in situ: a good Sunday lunch in a vineyard in the heart of the… …",
-    "url": "https://www.jancisrobinson.com/articles/artelium-kitchen-hassocks-east-sussex",
-    "canonical_url": "https://www.jancisrobinson.com/articles/artelium-kitchen-hassocks-east-sussex",
-    "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2026-12-19T00:50:00Z",
-    "captured_at": "2026-12-19T05:50:35Z",
-    "language": "en",
-    "entities": [],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "summary_zh": "【内容摘要】据Jancis Robinson报道：Artelium Kitchen, Hassocks, East Sussex\nThe art of wine and food in situ: a good Sunday lunch in a vineyard in the heart of the… …\n（发布时间 2026-12-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。",
-    "verification": {
-      "confidence": 70,
-      "status": "needs_review",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "www.jancisrobinson.com",
-          "trusted": true,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": true,
-          "flags": [
-            "suspicious_pattern:(?!^)[A-Z]{5,}"
-          ]
-        },
-        "summary": {
-          "quality": "needs_review",
-          "flags": [
-            "possibly_truncated"
-          ]
-        },
-        "entity": {
-          "consistent": false,
-          "flag": "wine_content_without_entities",
-          "suggestion": "Consider manual entity tagging"
-        }
-      }
-    },
-    "grading": {
-      "grade": "C",
-      "recommendation_score": 57,
-      "breakdown": {
-        "source": 98,
-        "entity": 0,
-        "content": 15,
-        "recency": 100
-      }
-    }
-  },
-  {
-    "item_id": "intel-f321390fed0c5f80",
-    "content_hash": "f321390fed0c5f806773d228e6c9df67e0a969519eddc8b6d7cec9f11c14d60f",
-    "source_id": "src-jancis-robinson",
-    "publisher": "Jancis Robinson",
-    "title": "Wines for the 2026 festivities – sweet and/or strong",
-    "summary_excerpt": "It’s that time of year again.",
-    "url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-sweet-andor-strong",
-    "canonical_url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-sweet-andor-strong",
-    "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2026-12-19T01:00:00Z",
-    "captured_at": "2026-12-19T05:50:35Z",
-    "language": "en",
-    "entities": [],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "summary_zh": "【内容摘要】据Jancis Robinson报道：Wines for the 2026 festivities – sweet and/or strong\nIt’s that time of year again.\n（发布时间 2026-12-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。",
-    "verification": {
-      "confidence": 80,
-      "status": "verified",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "www.jancisrobinson.com",
-          "trusted": true,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": true,
-          "flags": [
-            "suspicious_pattern:(?!^)[A-Z]{5,}"
-          ]
-        },
-        "summary": {
-          "quality": "good",
-          "flags": []
-        },
-        "entity": {
-          "consistent": false,
-          "flag": "wine_content_without_entities",
-          "suggestion": "Consider manual entity tagging"
-        }
-      }
-    },
-    "grading": {
-      "grade": "C",
-      "recommendation_score": 56,
-      "breakdown": {
-        "source": 98,
-        "entity": 0,
-        "content": 10,
-        "recency": 100
-      }
-    }
-  },
-  {
-    "item_id": "intel-6b1d0c011cf4f543",
-    "content_hash": "6b1d0c011cf4f543257c1fd8912482031f7d2fd6fa668cabb1fe4f7cee426b6f",
-    "source_id": "src-jancis-robinson",
-    "publisher": "Jancis Robinson",
-    "title": "Drams for festive dramming",
-    "summary_excerpt": "Some of the most exciting whiskies of 2026 – from under £45 to £1,250.",
-    "url": "https://www.jancisrobinson.com/articles/drams-festive-dramming",
-    "canonical_url": "https://www.jancisrobinson.com/articles/drams-festive-dramming",
-    "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2026-12-18T08:45:00Z",
-    "captured_at": "2026-12-19T05:50:35Z",
-    "language": "en",
-    "entities": [],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "summary_zh": "【内容摘要】据Jancis Robinson报道：Drams for festive dramming\nSome of the most exciting whiskies of 2026 – from under £45 to £1,250.\n（发布时间 2026-12-18）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。",
-    "verification": {
-      "confidence": 90,
-      "status": "verified",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "www.jancisrobinson.com",
-          "trusted": true,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": true,
-          "flags": [
-            "suspicious_pattern:(?!^)[A-Z]{5,}"
-          ]
-        },
-        "summary": {
-          "quality": "good",
-          "flags": []
-        },
-        "entity": {
-          "consistent": true
-        }
-      }
-    },
-    "grading": {
-      "grade": "C",
-      "recommendation_score": 55,
-      "breakdown": {
-        "source": 98,
-        "entity": 0,
-        "content": 15,
-        "recency": 90
-      }
-    }
-  },
-  {
-    "item_id": "intel-50b31b114d6716ef",
-    "content_hash": "50b31b114d6716efcbef5fc001051e2386444b39f099be87450a798b0ee86f7f",
-    "source_id": "src-google-news-china-wine",
-    "publisher": "新浪财经",
-    "title": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
-    "summary_excerpt": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzk5NVFnV0JvbEJJamxEVXVNanRoc21FOTVYU01MMlFhQUYwVzRleTVyUFI3c2dtZ1RtQ3FPT19ENWxOZGpVa0t5eWZzOXBPQUtBcHdMcGVnX3hoNTNJSGxRRllYZG41R2kyN2h0UFdvS1IyNTRYR0ZieC1YbTM2aWFhT1pIMmc?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzk5NVFnV0JvbEJJamxEVXVNanRoc21FOTVYU01MMlFhQUYwVzRleTVyUFI3c2dtZ1RtQ3FPT19ENWxOZGpVa0t5eWZzOXBPQUtBcHdMcGVnX3hoNTNJSGxRRllYZG41R2kyN2h0UFdvS1IyNTRYR0ZieC1YbTM2aWFhT1pIMmc?oc=5",
-    "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2026-12-18T10:03:35Z",
-    "captured_at": "2026-12-19T05:50:35Z",
-    "language": "zh",
-    "entities": [
-      {
-        "id": "country-china",
-        "name_zh": "中国",
-        "name_en": "China",
-        "matched": "中国"
-      }
-    ],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "title_zh": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
-    "excerpt_zh": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 新浪财经",
-    "summary_zh": "【内容摘要】据新浪财经报道：甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经\n甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 新浪财经\n（发布时间 2026-12-18 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：中国葡萄酒行业新闻源。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。",
-    "verification": {
-      "confidence": 85,
-      "status": "verified",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "news.google.com",
-          "trusted": false,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": false,
-          "flags": []
         },
         "summary": {
           "quality": "good",
@@ -349,39 +62,41 @@
       "grade": "D",
       "recommendation_score": 47,
       "breakdown": {
-        "source": 65,
-        "entity": 13,
-        "content": 15,
-        "recency": 90
+        "source": 90,
+        "entity": 21,
+        "content": 35,
+        "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-a9c14e261b8295f1",
-    "content_hash": "a9c14e261b8295f1a19abac53d10195f3c2950011bcac9e51f71cd11e187956c",
+    "item_id": "intel-606ce360eca9c7cf",
+    "content_hash": "606ce360eca9c7cff4ac972c6622698e4daeae8399cc65d74a0439f2247819eb",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "6 Italian White Wines That Are Hugely Underrated",
-    "summary_excerpt": "There’s an amazing abundance of extraordinary Italian white wines out there that can rock your world as well as quench your thirst. Sadly, most are shamefully undervalued or completely overlooked.",
-    "url": "https://winefolly.com/tips/6-italian-white-wines-that-are-underrated/",
-    "canonical_url": "https://winefolly.com/tips/6-italian-white-wines-that-are-underrated",
+    "title": "Wine and Health: A Bio-Psycho-Social Perspective",
+    "summary_excerpt": "What’s the truth behind wine and health? From the French Paradox to the Mediterranean Diet and the latest science of aging, let’s get to grips with the debate.",
+    "url": "https://winefolly.com/deep-dive/wine-and-health-a-bio-psycho-social-perspective/",
+    "canonical_url": "https://winefolly.com/deep-dive/wine-and-health-a-bio-psycho-social-perspective",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2021-07-20T00:39:00Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2020-05-26T05:37:38Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [
       {
-        "id": "country-italy",
-        "name_zh": "意大利",
-        "name_en": "Italy",
-        "matched": "Italian"
+        "id": "country-france",
+        "name_zh": "法国",
+        "name_en": "France",
+        "matched": "French"
       }
     ],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：6 Italian White Wines That Are Hugely Underrated\nThere’s an amazing abundance of extraordinary Italian white wines out there that can rock your world as well as quench your thirst. Sadly, most are shamefully undervalued or completely overlooked.\n（发布时间 2021-07-20 · 涉及 意大利）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。",
+    "title_zh": "葡萄酒与健康：生物-心理-社会视角",
+    "excerpt_zh": "葡萄酒与健康背后的真相是什么？从“法国悖论”到地中海饮食，再到最新的衰老科学，让我们深入了解这场争论。",
+    "summary_zh": "【内容摘要】据Wine Folly报道：葡萄酒与健康：生物-心理-社会视角\n葡萄酒与健康背后的真相是什么？从“法国悖论”到地中海饮食，再到最新的衰老科学，让我们深入了解这场争论。\n（发布时间 2020-05-26 · 涉及 法国）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。",
     "verification": {
       "confidence": 90,
       "status": "verified",
@@ -409,34 +124,100 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 43,
+      "recommendation_score": 45,
       "breakdown": {
         "source": 90,
         "entity": 13,
-        "content": 25,
+        "content": 35,
         "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-81dfa92003b7cc8c",
-    "content_hash": "81dfa92003b7cc8c44e912e084fa46d9cc090f9291d070e17b50c48437602ba0",
+    "item_id": "intel-d7c5a0f93f20405c",
+    "content_hash": "d7c5a0f93f20405cccdfcf77398f1fc6558e163072aadaf401490da7b2aabaef",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "The Best Advice I Ever Got Choosing Wine at the Store",
-    "summary_excerpt": "Choosing wine is easy, even for a novice if you follow this simple tactic. All it takes is a little planning!",
-    "url": "https://winefolly.com/episode/the-best-advice-i-ever-got-choosing-wine-at-the-store/",
-    "canonical_url": "https://winefolly.com/episode/the-best-advice-i-ever-got-choosing-wine-at-the-store",
+    "title": "Wine And Chinese Food: 7 Delicious Pairings",
+    "summary_excerpt": "Pairing wine and Chinese food might not seem the most obvious choice in the world, but the right choices can push your takeout above and beyond!",
+    "url": "https://winefolly.com/wine-pairing/wine-and-chinese-food-7-delicious-pairings/",
+    "canonical_url": "https://winefolly.com/wine-pairing/wine-and-chinese-food-7-delicious-pairings",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2020-08-19T03:16:07Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2020-05-17T00:20:02Z",
+    "captured_at": "2026-12-20T05:47:57Z",
+    "language": "en",
+    "entities": [
+      {
+        "id": "country-china",
+        "name_zh": "中国",
+        "name_en": "China",
+        "matched": "Chinese"
+      }
+    ],
+    "status": "pending",
+    "tier": "S1",
+    "sample": false,
+    "title_zh": "葡萄酒与中餐：7种美味搭配",
+    "excerpt_zh": "将葡萄酒与中餐搭配可能不是世界上最显而易见的搭配，但正确的选择可以让您的外卖更上一层楼！",
+    "summary_zh": "【内容摘要】据Wine Folly报道：葡萄酒与中餐：7种美味搭配\n将葡萄酒与中餐搭配可能不是世界上最显而易见的搭配，但正确的选择可以让您的外卖更上一层楼！\n（发布时间 2020-05-17 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。",
+    "verification": {
+      "confidence": 90,
+      "status": "verified",
+      "checks": {
+        "url": {
+          "valid": true,
+          "domain": "winefolly.com",
+          "trusted": true,
+          "scheme": "https"
+        },
+        "title": {
+          "suspicious": true,
+          "flags": [
+            "suspicious_pattern:(?!^)[A-Z]{5,}"
+          ]
+        },
+        "summary": {
+          "quality": "good",
+          "flags": []
+        },
+        "entity": {
+          "consistent": true
+        }
+      }
+    },
+    "grading": {
+      "grade": "D",
+      "recommendation_score": 45,
+      "breakdown": {
+        "source": 90,
+        "entity": 13,
+        "content": 35,
+        "recency": 20
+      }
+    }
+  },
+  {
+    "item_id": "intel-ab2695bfc2487983",
+    "content_hash": "ab2695bfc2487983c19b06fe989ee62d570b48306477f2b80f78229ca2f4e09e",
+    "source_id": "src-winefolly",
+    "publisher": "Wine Folly",
+    "title": "Guide to Online Wine Courses (Free & Paid)",
+    "summary_excerpt": "Whether you work in wine or just want to refine your knowledge, online wine courses offer a great way to build your foundation. Plus, you don’t even have to leave the house.",
+    "url": "https://winefolly.com/deep-dive/guide-to-online-wine-courses/",
+    "canonical_url": "https://winefolly.com/deep-dive/guide-to-online-wine-courses",
+    "event_at": null,
+    "event_at_confidence": null,
+    "published_at": "2021-09-15T23:07:12Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：The Best Advice I Ever Got Choosing Wine at the Store\nChoosing wine is easy, even for a novice if you follow this simple tactic. All it takes is a little planning!\n（发布时间 2020-08-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
+    "title_zh": "线上葡萄酒课程指南（免费与付费）",
+    "excerpt_zh": "无论您是从事葡萄酒行业，还是只想提升自己的葡萄酒知识，在线葡萄酒课程都是打好基础的绝佳途径。此外，您甚至不必出门。",
+    "summary_zh": "【内容摘要】据Wine Folly报道：线上葡萄酒课程指南（免费与付费）\n无论您是从事葡萄酒行业，还是只想提升自己的葡萄酒知识，在线葡萄酒课程都是打好基础的绝佳途径。此外，您甚至不必出门。\n（发布时间 2021-09-15）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。 内容类型：实用指南，适合操作参考。",
     "verification": {
       "confidence": 80,
       "status": "verified",
@@ -466,34 +247,36 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 40,
+      "recommendation_score": 42,
       "breakdown": {
         "source": 90,
         "entity": 0,
-        "content": 25,
+        "content": 35,
         "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-8a27f76199f3a856",
-    "content_hash": "8a27f76199f3a8561167a24d4b933dfb27ddfec7b818e8521cb066e19a740a3e",
+    "item_id": "intel-0ce7e705deea17a6",
+    "content_hash": "0ce7e705deea17a6b5c74b223aea85a612676acacda3ba920855d5a715f7e045",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "10 Wine and Grill Food Pairings Made For The Porch",
-    "summary_excerpt": "Beer might be the traditional drink for a hot day over the coals, but we believe that wine and grill food can make amazing pairings! Here are 10 of our favorites.",
-    "url": "https://winefolly.com/wine-pairing/10-wine-and-grill-food-pairings-made-for-the-porch/",
-    "canonical_url": "https://winefolly.com/wine-pairing/10-wine-and-grill-food-pairings-made-for-the-porch",
+    "title": "Put Down The White Claw, Try One Of These Canned Wines",
+    "summary_excerpt": "Looking for the perfect summer wine? Grab a can. We’re exploring some of our go-to canned wines and why they make the perfect beach bag and camping pack accessory.",
+    "url": "https://winefolly.com/tips/why-canned-wine-is-our-summer-go-to/",
+    "canonical_url": "https://winefolly.com/tips/why-canned-wine-is-our-summer-go-to",
     "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2020-07-29T03:17:19Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "event_at_confidence": "seasonal-only",
+    "published_at": "2021-06-23T03:13:50Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：10 Wine and Grill Food Pairings Made For The Porch\nBeer might be the traditional drink for a hot day over the coals, but we believe that wine and grill food can make amazing pairings! Here are 10 of our favorites.\n（发布时间 2020-07-29）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
+    "title_zh": "放下White Claw，尝尝这些罐装葡萄酒吧",
+    "excerpt_zh": "正在寻找完美的夏日葡萄酒？拿一罐吧。我们将探索一些我们最喜爱的罐装葡萄酒，以及它们为何是海滩包和露营包的完美搭档。",
+    "summary_zh": "【内容摘要】据Wine Folly报道：放下White Claw，尝尝这些罐装葡萄酒吧\n正在寻找完美的夏日葡萄酒？拿一罐吧。我们将探索一些我们最喜爱的罐装葡萄酒，以及它们为何是海滩包和露营包的完美搭档。\n（发布时间 2021-06-23）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
     "verification": {
       "confidence": 80,
       "status": "verified",
@@ -523,34 +306,36 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 40,
+      "recommendation_score": 42,
       "breakdown": {
         "source": 90,
         "entity": 0,
-        "content": 25,
+        "content": 35,
         "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-e0179b45da7fd8c1",
-    "content_hash": "e0179b45da7fd8c154072e4f8f1a2693ed4835c01294a94802d4c0d38d4eec46",
+    "item_id": "intel-b315bc6c62ccb7fb",
+    "content_hash": "b315bc6c62ccb7fb44fdc28a042806dbd85d420cd70fdd83567152d91955920f",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "5 Wine Flaws That Can Actually Be Very Good",
-    "summary_excerpt": "Not all wine faults are created equal: some are used intentionally to enhance a wine’s unique character! Learn what makes some “flawed” wines so appealing.",
-    "url": "https://winefolly.com/deep-dive/5-wine-flaws-that-can-actually-be-very-good/",
-    "canonical_url": "https://winefolly.com/deep-dive/5-wine-flaws-that-can-actually-be-very-good",
+    "title": "Expert Tips On Choosing Dry White Wines (Video)",
+    "summary_excerpt": "Explore some expert tips on choosing dry white wines for quality and texture. In this video compare how variety and winemaking affects white wines.",
+    "url": "https://winefolly.com/episode/expert-tips-on-choosing-dry-white-wines-video/",
+    "canonical_url": "https://winefolly.com/episode/expert-tips-on-choosing-dry-white-wines-video",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2020-07-28T02:40:01Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2021-04-09T00:52:33Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：5 Wine Flaws That Can Actually Be Very Good\nNot all wine faults are created equal: some are used intentionally to enhance a wine’s unique character! Learn what makes some “flawed” wines so appealing.\n（发布时间 2020-07-28）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
+    "title_zh": "关于选择干白葡萄酒的专家建议（视频）",
+    "excerpt_zh": "了解一些专家建议，学习如何根据品质和口感选择干白葡萄酒。本视频将比较葡萄品种和酿酒工艺对白葡萄酒的影响。",
+    "summary_zh": "【内容摘要】据Wine Folly报道：关于选择干白葡萄酒的专家建议（视频）\n了解一些专家建议，学习如何根据品质和口感选择干白葡萄酒。本视频将比较葡萄品种和酿酒工艺对白葡萄酒的影响。\n（发布时间 2021-04-09）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
     "verification": {
       "confidence": 80,
       "status": "verified",
@@ -580,34 +365,36 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 40,
+      "recommendation_score": 42,
       "breakdown": {
         "source": 90,
         "entity": 0,
-        "content": 25,
+        "content": 35,
         "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-c5e2de6dc79c1082",
-    "content_hash": "c5e2de6dc79c10824afe52e0f1dcbf8831dbb313c1244477108c69fb2933a982",
+    "item_id": "intel-6da7dfbd4bebdef7",
+    "content_hash": "6da7dfbd4bebdef7fa025e0faddda1cca31d3e646f9512757230f2087501bf2c",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "How To Make A Mouthwatering Charcuterie Board",
-    "summary_excerpt": "Wine, cheese, and charcuterie. What more do you need? Here is a framework to create the perfectly paired charcuterie board with this heavenly trio and more.",
-    "url": "https://winefolly.com/wine-pairing/how-to-make-a-mouthwatering-charcuterie-board/",
-    "canonical_url": "https://winefolly.com/wine-pairing/how-to-make-a-mouthwatering-charcuterie-board",
+    "title": "Hot Wines, Hot Wings: Pairing Wine and Wings",
+    "summary_excerpt": "Uncorking a beautiful bottle of wine to eat with hot wings isn’t exactly a common mental image. But believe it or not, pairing wine and wings is easier and tastier than you’d expect!",
+    "url": "https://winefolly.com/wine-pairing/hot-wines-hot-wings-pairing-wine-and-wings/",
+    "canonical_url": "https://winefolly.com/wine-pairing/hot-wines-hot-wings-pairing-wine-and-wings",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2020-07-24T01:07:21Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2020-08-19T21:30:35Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：How To Make A Mouthwatering Charcuterie Board\nWine, cheese, and charcuterie. What more do you need? Here is a framework to create the perfectly paired charcuterie board with this heavenly trio and more.\n（发布时间 2020-07-24）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。 内容类型：实用指南，适合操作参考。",
+    "title_zh": "热红酒，辣鸡翅：葡萄酒与鸡翅的搭配",
+    "excerpt_zh": "开一瓶漂亮的葡萄酒来搭配辣鸡翅，这并不是一个常见的联想。但信不信由你，葡萄酒和鸡翅的搭配比你想象的要容易，味道也更美味！",
+    "summary_zh": "【内容摘要】据Wine Folly报道：热红酒，辣鸡翅：葡萄酒与鸡翅的搭配\n开一瓶漂亮的葡萄酒来搭配辣鸡翅，这并不是一个常见的联想。但信不信由你，葡萄酒和鸡翅的搭配比你想象的要容易，味道也更美味！\n（发布时间 2020-08-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
     "verification": {
       "confidence": 80,
       "status": "verified",
@@ -637,34 +424,36 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 40,
+      "recommendation_score": 42,
       "breakdown": {
         "source": 90,
         "entity": 0,
-        "content": 25,
+        "content": 35,
         "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-955a7b1e5800988a",
-    "content_hash": "955a7b1e5800988ac9d0f3a0ee9db4bf7e798852a6d7b4e43d041a3d4695822a",
+    "item_id": "intel-405b5327bd7b3e6f",
+    "content_hash": "405b5327bd7b3e6fbe8c528653fb23c4ad3f5584688c21a6e300729694918eb3",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "6 Rosé Wines You Never Knew You Always Wanted",
-    "summary_excerpt": "Rosé’s value and versatility lies in its wide range of varieties and styles. These 6 rosé wines might be just what you’re looking for this season.",
-    "url": "https://winefolly.com/tips/6-rose-wines-2020/",
-    "canonical_url": "https://winefolly.com/tips/6-rose-wines-2020",
+    "title": "Some Nifty Science to Help You Identify Wine Aromas",
+    "summary_excerpt": "Let’s understand wine aromas through the science behind them. As it turns out, those little whiffs of fruit, flowers, and “minerality” help us deconstruct a wine.",
+    "url": "https://winefolly.com/deep-dive/some-science-to-wine-aromas/",
+    "canonical_url": "https://winefolly.com/deep-dive/some-science-to-wine-aromas",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2020-07-17T09:32:06Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2020-05-15T02:17:10Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：6 Rosé Wines You Never Knew You Always Wanted\nRosé’s value and versatility lies in its wide range of varieties and styles. These 6 rosé wines might be just what you’re looking for this season.\n（发布时间 2020-07-17）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
+    "title_zh": "一些巧妙的科学知识，帮助您辨别葡萄酒的香气",
+    "excerpt_zh": "让我们通过葡萄酒香气背后的科学来了解葡萄酒香气。事实证明，那些淡淡的水果、花朵和“矿物”气息有助于我们剖析一款葡萄酒。",
+    "summary_zh": "【内容摘要】据Wine Folly报道：一些巧妙的科学知识，帮助您辨别葡萄酒的香气\n让我们通过葡萄酒香气背后的科学来了解葡萄酒香气。事实证明，那些淡淡的水果、花朵和“矿物”气息有助于我们剖析一款葡萄酒。\n（发布时间 2020-05-15）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
     "verification": {
       "confidence": 80,
       "status": "verified",
@@ -694,34 +483,36 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 40,
+      "recommendation_score": 42,
       "breakdown": {
         "source": 90,
         "entity": 0,
-        "content": 25,
+        "content": 35,
         "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-7427928d77297220",
-    "content_hash": "7427928d7729722061ac489547fbf6aba9a5c6fe0a221183e8b7cfecc667d730",
+    "item_id": "intel-c5525dab73144b8c",
+    "content_hash": "c5525dab73144b8ccea29fe4b0d328822699d1ef26fc7a9ed8005ed4a9c6967a",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "What Winemakers Don’t Tell You About Making Wine",
-    "summary_excerpt": "The role of a winemaker is often a romanticized profession. But the truth is that winemakers manage an infinite number of variables to produce the wine in your glass.",
-    "url": "https://winefolly.com/deep-dive/what-winemakers-dont-tell-you-about-making-wine/",
-    "canonical_url": "https://winefolly.com/deep-dive/what-winemakers-dont-tell-you-about-making-wine",
+    "title": "Concrete Egg Fermenters: Classic or Cracked Fad?",
+    "summary_excerpt": "Concrete egg-shaped fermenters: One of the newest trends in innovative wine-making? Or a doomed fad destined to go the way of the mullet?",
+    "url": "https://winefolly.com/deep-dive/concrete-egg-fermenters-classic-or-cracked-fad/",
+    "canonical_url": "https://winefolly.com/deep-dive/concrete-egg-fermenters-classic-or-cracked-fad",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2020-07-10T21:36:01Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2020-04-27T21:46:21Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：What Winemakers Don’t Tell You About Making Wine\nThe role of a winemaker is often a romanticized profession. But the truth is that winemakers manage an infinite number of variables to produce the wine in your glass.\n（发布时间 2020-07-10）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
+    "title_zh": "混凝土蛋形发酵罐：经典之作还是昙花一现？",
+    "excerpt_zh": "混凝土蛋形发酵罐：创新酿酒的最新趋势之一？还是注定要像“蘑菇头”发型一样昙花一现的潮流？",
+    "summary_zh": "【内容摘要】据Wine Folly报道：混凝土蛋形发酵罐：经典之作还是昙花一现？\n混凝土蛋形发酵罐：创新酿酒的最新趋势之一？还是注定要像“蘑菇头”发型一样昙花一现的潮流？\n（发布时间 2020-04-27）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
     "verification": {
       "confidence": 80,
       "status": "verified",
@@ -751,34 +542,36 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 40,
+      "recommendation_score": 42,
       "breakdown": {
         "source": 90,
         "entity": 0,
-        "content": 25,
+        "content": 35,
         "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-50543229cc2485c1",
-    "content_hash": "50543229cc2485c142fd7c4256aa8ff509d2f5cc2f107de631cc479685f2c5ad",
+    "item_id": "intel-9f31cf8247d98e13",
+    "content_hash": "9f31cf8247d98e13417794e942ce03eade5dc4f4ec90c7f8b3e74f0527917550",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "Stemmy Wines? Let’s Talk Whole Cluster Fermentation!",
-    "summary_excerpt": "We hear about whole cluster fermentation more and more each year. Perhaps you’ve also heard how wines sometimes taste “stemmy.” So, what’s the benefit?",
-    "url": "https://winefolly.com/deep-dive/stemmy-wines-lets-talk-whole-cluster-fermentation/",
-    "canonical_url": "https://winefolly.com/deep-dive/stemmy-wines-lets-talk-whole-cluster-fermentation",
+    "title": "Wine With Mexican Food: Starting With The Basics",
+    "summary_excerpt": "Want to try something other than a Margarita with your tacos? Here’s a guide that’ll take the guesswork out of pairing your favorite wine with Mexican food.",
+    "url": "https://winefolly.com/wine-pairing/wine-with-mexican-food-starting-with-the-basics/",
+    "canonical_url": "https://winefolly.com/wine-pairing/wine-with-mexican-food-starting-with-the-basics",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2020-06-29T23:41:06Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2020-04-23T21:12:23Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：Stemmy Wines? Let’s Talk Whole Cluster Fermentation!\nWe hear about whole cluster fermentation more and more each year. Perhaps you’ve also heard how wines sometimes taste “stemmy.” So, what’s the benefit?\n（发布时间 2020-06-29）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
+    "title_zh": "墨西哥美食佐葡萄酒：从基础开始",
+    "excerpt_zh": "想在享用墨西哥玉米饼时尝试一下玛格丽特鸡尾酒以外的饮品吗？以下指南将帮助您不再为如何将您最喜爱的葡萄酒与墨西哥美食搭配而苦恼。",
+    "summary_zh": "【内容摘要】据Wine Folly报道：墨西哥美食佐葡萄酒：从基础开始\n想在享用墨西哥玉米饼时尝试一下玛格丽特鸡尾酒以外的饮品吗？以下指南将帮助您不再为如何将您最喜爱的葡萄酒与墨西哥美食搭配而苦恼。\n（发布时间 2020-04-23）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
     "verification": {
       "confidence": 80,
       "status": "verified",
@@ -808,34 +601,36 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 40,
+      "recommendation_score": 42,
       "breakdown": {
         "source": 90,
         "entity": 0,
-        "content": 25,
+        "content": 35,
         "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-b5d047372c349f51",
-    "content_hash": "b5d047372c349f510c334d861377af6576a40946e19a62125115b8b58222de0f",
+    "item_id": "intel-1a6edefd4c07ad39",
+    "content_hash": "1a6edefd4c07ad39d4bec20319dd91b5a23557739b90200f07faafe4f78430b5",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "Started at Moscato, Now We Here… (cue the melody)",
-    "summary_excerpt": "What if a stereotype shamed you when you began exploring wine–and every time after that? Let’s learn how wine culture can be more welcoming.",
-    "url": "https://winefolly.com/lifestyle/started-at-moscato-now-we-here-wine-culture/",
-    "canonical_url": "https://winefolly.com/lifestyle/started-at-moscato-now-we-here-wine-culture",
+    "title": "50 of the Most Eye-Rolling Wine Snob Moments",
+    "summary_excerpt": "Here are 50 of the most aggravating, insane, and hilarious wine snob moments we could find.",
+    "url": "https://winefolly.com/lifestyle/50-of-the-most-eye-rolling-wine-snob-moments/",
+    "canonical_url": "https://winefolly.com/lifestyle/50-of-the-most-eye-rolling-wine-snob-moments",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2020-06-26T21:45:29Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2020-06-09T10:13:53Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：Started at Moscato, Now We Here… (cue the melody)\nWhat if a stereotype shamed you when you began exploring wine–and every time after that? Let’s learn how wine culture can be more welcoming.\n（发布时间 2020-06-26）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
+    "title_zh": "50个最令人无语的葡萄酒“装腔作势”时刻",
+    "excerpt_zh": "以下是我们找到的 50 个最令人恼火、最荒谬和最搞笑的葡萄酒势利眼时刻。",
+    "summary_zh": "【内容摘要】据Wine Folly报道：50个最令人无语的葡萄酒“装腔作势”时刻\n以下是我们找到的 50 个最令人恼火、最荒谬和最搞笑的葡萄酒势利眼时刻。\n（发布时间 2020-06-09）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
     "verification": {
       "confidence": 80,
       "status": "verified",
@@ -865,34 +660,36 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 40,
+      "recommendation_score": 41,
       "breakdown": {
         "source": 90,
         "entity": 0,
-        "content": 25,
+        "content": 30,
         "recency": 20
       }
     }
   },
   {
-    "item_id": "intel-0af75a11d36e5ce1",
-    "content_hash": "0af75a11d36e5ce148a397ac97f9bbf3553878ae479c9e39c4c5ae7334b4d909",
+    "item_id": "intel-578f86f100d5fcd4",
+    "content_hash": "578f86f100d5fcd4880051867e2878286f0ff6d8d8734a01b2f199120955a642",
     "source_id": "src-winefolly",
     "publisher": "Wine Folly",
-    "title": "8 Wine Podcasts Worth Listening To",
-    "summary_excerpt": "Wine podcasts are a great way to sneak in some knowledge during our day to day activities. Here are 7 of our absolute favorites!",
-    "url": "https://winefolly.com/lifestyle/7-wine-podcasts-worth-listening-to/",
-    "canonical_url": "https://winefolly.com/lifestyle/7-wine-podcasts-worth-listening-to",
+    "title": "Savvy Sauvignon Blanc Substitutes",
+    "summary_excerpt": "Remember the first time the intense aroma of Sauvignon Blanc smacked you in the face? Have you been chasing that in other wines? Then this list is for you!",
+    "url": "https://winefolly.com/tips/savvy-sauvignon-blanc-substitutes/",
+    "canonical_url": "https://winefolly.com/tips/savvy-sauvignon-blanc-substitutes",
     "event_at": null,
     "event_at_confidence": null,
-    "published_at": "2020-08-26T05:27:35Z",
-    "captured_at": "2026-12-19T05:50:35Z",
+    "published_at": "2020-04-25T03:57:28Z",
+    "captured_at": "2026-12-20T05:47:57Z",
     "language": "en",
     "entities": [],
     "status": "pending",
     "tier": "S1",
     "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：8 Wine Podcasts Worth Listening To\nWine podcasts are a great way to sneak in some knowledge during our day to day activities. Here are 7 of our absolute favorites!\n（发布时间 2020-08-26）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
+    "title_zh": "明智的霞多丽替代品",
+    "excerpt_zh": "还记得第一次被长相思浓郁的香气扑面而来时的感受吗？您是否一直在其他葡萄酒中追寻这种味道？那么这份清单就是为您准备的！",
+    "summary_zh": "【内容摘要】据Wine Folly报道：明智的霞多丽替代品\n还记得第一次被长相思浓郁的香气扑面而来时的感受吗？您是否一直在其他葡萄酒中追寻这种味道？那么这份清单就是为您准备的！\n（发布时间 2020-04-25）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
     "verification": {
       "confidence": 80,
       "status": "verified",
@@ -922,125 +719,11 @@
     },
     "grading": {
       "grade": "D",
-      "recommendation_score": 39,
+      "recommendation_score": 41,
       "breakdown": {
         "source": 90,
         "entity": 0,
-        "content": 20,
-        "recency": 20
-      }
-    }
-  },
-  {
-    "item_id": "intel-25cca90c1f95ed67",
-    "content_hash": "25cca90c1f95ed6776608504edbeff729344adb8d36c8041274e1aa94d176b46",
-    "source_id": "src-winefolly",
-    "publisher": "Wine Folly",
-    "title": "Practice Your Red Wine Vocabulary",
-    "summary_excerpt": "Red wine vocabulary starts with an understanding of basic wine traits. This wine palate training exercise is easy to try at home with a bottle of red wine.",
-    "url": "https://winefolly.com/episode/practice-your-red-wine-vocabulary/",
-    "canonical_url": "https://winefolly.com/episode/practice-your-red-wine-vocabulary",
-    "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2020-08-19T02:56:49Z",
-    "captured_at": "2026-12-19T05:50:35Z",
-    "language": "en",
-    "entities": [],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：Practice Your Red Wine Vocabulary\nRed wine vocabulary starts with an understanding of basic wine traits. This wine palate training exercise is easy to try at home with a bottle of red wine.\n（发布时间 2020-08-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
-    "verification": {
-      "confidence": 80,
-      "status": "verified",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "winefolly.com",
-          "trusted": true,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": true,
-          "flags": [
-            "suspicious_pattern:(?!^)[A-Z]{5,}"
-          ]
-        },
-        "summary": {
-          "quality": "good",
-          "flags": []
-        },
-        "entity": {
-          "consistent": false,
-          "flag": "wine_content_without_entities",
-          "suggestion": "Consider manual entity tagging"
-        }
-      }
-    },
-    "grading": {
-      "grade": "D",
-      "recommendation_score": 39,
-      "breakdown": {
-        "source": 90,
-        "entity": 0,
-        "content": 20,
-        "recency": 20
-      }
-    }
-  },
-  {
-    "item_id": "intel-7ff3e5591c421145",
-    "content_hash": "7ff3e5591c42114565af06ca8651bd805f38850790a7712d1de1c3eed1db19a0",
-    "source_id": "src-winefolly",
-    "publisher": "Wine Folly",
-    "title": "Only One Rule To Holding a Glass of Wine",
-    "summary_excerpt": "There’s really only one rule when it comes to holding a glass of wine: Don’t hold it by the big round part. Here are 3 tips on holding a wine glass like a pro.",
-    "url": "https://winefolly.com/episode/only-one-rule-to-holding-a-glass-of-wine/",
-    "canonical_url": "https://winefolly.com/episode/only-one-rule-to-holding-a-glass-of-wine",
-    "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2020-08-19T02:45:48Z",
-    "captured_at": "2026-12-19T05:50:35Z",
-    "language": "en",
-    "entities": [],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "summary_zh": "【内容摘要】据Wine Folly报道：Only One Rule To Holding a Glass of Wine\nThere’s really only one rule when it comes to holding a glass of wine: Don’t hold it by the big round part. Here are 3 tips on holding a wine glass like a pro.\n（发布时间 2020-08-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒教育平台，内容面向爱好者和初学者。",
-    "verification": {
-      "confidence": 80,
-      "status": "verified",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "winefolly.com",
-          "trusted": true,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": true,
-          "flags": [
-            "suspicious_pattern:(?!^)[A-Z]{5,}"
-          ]
-        },
-        "summary": {
-          "quality": "good",
-          "flags": []
-        },
-        "entity": {
-          "consistent": false,
-          "flag": "wine_content_without_entities",
-          "suggestion": "Consider manual entity tagging"
-        }
-      }
-    },
-    "grading": {
-      "grade": "D",
-      "recommendation_score": 39,
-      "breakdown": {
-        "source": 90,
-        "entity": 0,
-        "content": 20,
+        "content": 30,
         "recency": 20
       }
     }

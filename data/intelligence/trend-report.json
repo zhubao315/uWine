@@ -1,28 +1,28 @@
 {
-  "analysis_date": "2026-12-19",
+  "analysis_date": "2026-12-20",
   "period_days": 7,
-  "total_items_analyzed": 244,
+  "total_items_analyzed": 256,
   "entity_trends": {
     "top_entities": [
       {
         "entity": "法国",
-        "count": 10
+        "count": 11
       },
       {
         "entity": "意大利",
-        "count": 9
+        "count": 10
       },
       {
         "entity": "新西兰",
+        "count": 9
+      },
+      {
+        "entity": "中国",
         "count": 8
       },
       {
         "entity": "波尔多",
         "count": 8
-      },
-      {
-        "entity": "中国",
-        "count": 7
       },
       {
         "entity": "香槟",
@@ -85,28 +85,28 @@
     "source_distribution": [
       {
         "source_id": "src-winefolly",
-        "count": 108,
-        "percentage": 44.3
+        "count": 120,
+        "percentage": 46.9
       },
       {
         "source_id": "src-decanter",
         "count": 75,
-        "percentage": 30.7
+        "percentage": 29.3
       },
       {
         "source_id": "src-jancis-robinson",
         "count": 42,
-        "percentage": 17.2
+        "percentage": 16.4
       },
       {
         "source_id": "src-oiv",
         "count": 10,
-        "percentage": 4.1
+        "percentage": 3.9
       },
       {
         "source_id": "src-google-news-ningxia",
         "count": 6,
-        "percentage": 2.5
+        "percentage": 2.3
       },
       {
         "source_id": "src-google-news-china-wine",
@@ -117,7 +117,7 @@
     "publisher_distribution": [
       {
         "publisher": "Wine Folly",
-        "count": 108
+        "count": 120
       },
       {
         "publisher": "Decanter",
@@ -156,7 +156,7 @@
         "count": 1
       }
     ],
-    "diversity_score": 0.73,
+    "diversity_score": 0.71,
     "unique_sources": 6,
     "unique_publishers": 11
   },
@@ -164,8 +164,8 @@
     "grade_distribution": {},
     "average_confidence": 0,
     "average_entities_per_item": 0.6,
-    "items_with_entities": 122,
-    "items_without_entities": 122
+    "items_with_entities": 125,
+    "items_without_entities": 131
   },
   "coverage_gaps": {
     "missing_major_regions": [
@@ -202,10 +202,10 @@
       "圣托里尼": 1
     },
     "country_coverage": {
-      "法国": 10,
-      "意大利": 9,
-      "新西兰": 8,
-      "中国": 7,
+      "法国": 11,
+      "意大利": 10,
+      "新西兰": 9,
+      "中国": 8,
       "西班牙": 6,
       "阿根廷": 6,
       "南非": 6,

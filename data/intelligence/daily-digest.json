@@ -1,109 +1,105 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "recommended": [
     {
-      "item_id": "intel-35dbe83655fef01c",
-      "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
-      "title_zh": null,
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 60,
-      "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/"
-    },
-    {
-      "item_id": "intel-94a7c50b84454bd1",
-      "title": "Riesling to brighten the dark days",
-      "title_zh": null,
-      "publisher": "Jancis Robinson",
-      "grade": "C",
-      "score": 59,
-      "url": "https://www.jancisrobinson.com/articles/riesling-brighten-dark-days"
-    },
-    {
-      "item_id": "intel-2d03f6cdee5d9a09",
-      "title": "Artelium Kitchen, Hassocks, East Sussex",
-      "title_zh": null,
-      "publisher": "Jancis Robinson",
-      "grade": "C",
-      "score": 57,
-      "url": "https://www.jancisrobinson.com/articles/artelium-kitchen-hassocks-east-sussex"
-    },
-    {
-      "item_id": "intel-f321390fed0c5f80",
-      "title": "Wines for the 2026 festivities – sweet and/or strong",
-      "title_zh": null,
-      "publisher": "Jancis Robinson",
-      "grade": "C",
-      "score": 56,
-      "url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-sweet-andor-strong"
-    },
-    {
-      "item_id": "intel-6b1d0c011cf4f543",
-      "title": "Drams for festive dramming",
-      "title_zh": null,
-      "publisher": "Jancis Robinson",
-      "grade": "C",
-      "score": 55,
-      "url": "https://www.jancisrobinson.com/articles/drams-festive-dramming"
-    },
-    {
-      "item_id": "intel-50b31b114d6716ef",
-      "title": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
-      "title_zh": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
-      "publisher": "新浪财经",
+      "item_id": "intel-56639f4f09efef83",
+      "title": "Love Pinot Grigio? Discover 4 Great Alternatives (Video)",
+      "title_zh": "喜欢灰皮诺？探索 4 款绝佳替代品（视频）",
+      "publisher": "Wine Folly",
       "grade": "D",
       "score": 47,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzk5NVFnV0JvbEJJamxEVXVNanRoc21FOTVYU01MMlFhQUYwVzRleTVyUFI3c2dtZ1RtQ3FPT19ENWxOZGpVa0t5eWZzOXBPQUtBcHdMcGVnX3hoNTNJSGxRRllYZG41R2kyN2h0UFdvS1IyNTRYR0ZieC1YbTM2aWFhT1pIMmc?oc=5"
+      "url": "https://winefolly.com/episode/love-pinot-grigio-discover-4-great-alternatives-video/"
     },
     {
-      "item_id": "intel-a9c14e261b8295f1",
-      "title": "6 Italian White Wines That Are Hugely Underrated",
-      "title_zh": null,
+      "item_id": "intel-606ce360eca9c7cf",
+      "title": "Wine and Health: A Bio-Psycho-Social Perspective",
+      "title_zh": "葡萄酒与健康：生物-心理-社会视角",
       "publisher": "Wine Folly",
       "grade": "D",
-      "score": 43,
-      "url": "https://winefolly.com/tips/6-italian-white-wines-that-are-underrated/"
+      "score": 45,
+      "url": "https://winefolly.com/deep-dive/wine-and-health-a-bio-psycho-social-perspective/"
     },
     {
-      "item_id": "intel-81dfa92003b7cc8c",
-      "title": "The Best Advice I Ever Got Choosing Wine at the Store",
-      "title_zh": null,
+      "item_id": "intel-d7c5a0f93f20405c",
+      "title": "Wine And Chinese Food: 7 Delicious Pairings",
+      "title_zh": "葡萄酒与中餐：7种美味搭配",
       "publisher": "Wine Folly",
       "grade": "D",
-      "score": 40,
-      "url": "https://winefolly.com/episode/the-best-advice-i-ever-got-choosing-wine-at-the-store/"
+      "score": 45,
+      "url": "https://winefolly.com/wine-pairing/wine-and-chinese-food-7-delicious-pairings/"
     },
     {
-      "item_id": "intel-8a27f76199f3a856",
-      "title": "10 Wine and Grill Food Pairings Made For The Porch",
-      "title_zh": null,
+      "item_id": "intel-ab2695bfc2487983",
+      "title": "Guide to Online Wine Courses (Free & Paid)",
+      "title_zh": "线上葡萄酒课程指南（免费与付费）",
       "publisher": "Wine Folly",
       "grade": "D",
-      "score": 40,
-      "url": "https://winefolly.com/wine-pairing/10-wine-and-grill-food-pairings-made-for-the-porch/"
+      "score": 42,
+      "url": "https://winefolly.com/deep-dive/guide-to-online-wine-courses/"
     },
     {
-      "item_id": "intel-e0179b45da7fd8c1",
-      "title": "5 Wine Flaws That Can Actually Be Very Good",
-      "title_zh": null,
+      "item_id": "intel-0ce7e705deea17a6",
+      "title": "Put Down The White Claw, Try One Of These Canned Wines",
+      "title_zh": "放下White Claw，尝尝这些罐装葡萄酒吧",
       "publisher": "Wine Folly",
       "grade": "D",
-      "score": 40,
-      "url": "https://winefolly.com/deep-dive/5-wine-flaws-that-can-actually-be-very-good/"
+      "score": 42,
+      "url": "https://winefolly.com/tips/why-canned-wine-is-our-summer-go-to/"
+    },
+    {
+      "item_id": "intel-b315bc6c62ccb7fb",
+      "title": "Expert Tips On Choosing Dry White Wines (Video)",
+      "title_zh": "关于选择干白葡萄酒的专家建议（视频）",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 42,
+      "url": "https://winefolly.com/episode/expert-tips-on-choosing-dry-white-wines-video/"
+    },
+    {
+      "item_id": "intel-6da7dfbd4bebdef7",
+      "title": "Hot Wines, Hot Wings: Pairing Wine and Wings",
+      "title_zh": "热红酒，辣鸡翅：葡萄酒与鸡翅的搭配",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 42,
+      "url": "https://winefolly.com/wine-pairing/hot-wines-hot-wings-pairing-wine-and-wings/"
+    },
+    {
+      "item_id": "intel-405b5327bd7b3e6f",
+      "title": "Some Nifty Science to Help You Identify Wine Aromas",
+      "title_zh": "一些巧妙的科学知识，帮助您辨别葡萄酒的香气",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 42,
+      "url": "https://winefolly.com/deep-dive/some-science-to-wine-aromas/"
+    },
+    {
+      "item_id": "intel-c5525dab73144b8c",
+      "title": "Concrete Egg Fermenters: Classic or Cracked Fad?",
+      "title_zh": "混凝土蛋形发酵罐：经典之作还是昙花一现？",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 42,
+      "url": "https://winefolly.com/deep-dive/concrete-egg-fermenters-classic-or-cracked-fad/"
+    },
+    {
+      "item_id": "intel-9f31cf8247d98e13",
+      "title": "Wine With Mexican Food: Starting With The Basics",
+      "title_zh": "墨西哥美食佐葡萄酒：从基础开始",
+      "publisher": "Wine Folly",
+      "grade": "D",
+      "score": 42,
+      "url": "https://winefolly.com/wine-pairing/wine-with-mexican-food-starting-with-the-basics/"
     }
   ],
   "stats": {
-    "total_items": 18,
+    "total_items": 12,
     "grade_distribution": {
-      "C": 5,
-      "D": 13
+      "D": 12
     },
     "unique_entities": 4,
     "top_sources": [
-      "新浪财经",
-      "Jancis Robinson",
-      "Wine Folly",
-      "Decanter"
+      "Wine Folly"
     ]
   }
 }

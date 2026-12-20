@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-19T05:50:35Z",
+  "generated_at": "2026-12-20T05:47:57Z",
   "window_days": 7,
   "sources": [
     {
       "source_id": "src-decanter",
       "ok": true,
       "fetched": 50,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 0
     },
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 37,
-      "kept": 1,
+      "fetched": 30,
+      "kept": 0,
       "error": null,
-      "filtered": 36
+      "filtered": 30
     },
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 4,
+      "fetched": 2,
       "kept": 0,
       "error": null,
-      "filtered": 3
+      "filtered": 2
     },
     {
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 4,
+      "kept": 0,
       "error": null,
       "filtered": 0
     },
@@ -70,7 +70,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Wines for the 2026 festivities – sweet and/or strong\nIt’s that time of year again.\n（发布时间 2026-12-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：适合 2026 年庆祝活动的葡萄酒——甜度和/或酒精度较高的葡萄酒\n又是每年的这个时候。\n（发布时间 2026-12-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。",
+      "title_zh": "适合 2026 年庆祝活动的葡萄酒——甜度和/或酒精度较高的葡萄酒",
+      "excerpt_zh": "又是每年的这个时候。"
     },
     {
       "item_id": "intel-2d03f6cdee5d9a09",
@@ -90,7 +92,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Artelium Kitchen, Hassocks, East Sussex\nThe art of wine and food in situ: a good Sunday lunch in a vineyard in the heart of the… …\n（发布时间 2026-12-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：东萨塞克斯郡哈索克斯 Artelium 厨房\n原汁原味的葡萄酒与美食艺术：在……中心的葡萄园享用一顿惬意的周日午餐……\n（发布时间 2026-12-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。",
+      "title_zh": "东萨塞克斯郡哈索克斯 Artelium 厨房",
+      "excerpt_zh": "原汁原味的葡萄酒与美食艺术：在……中心的葡萄园享用一顿惬意的周日午餐……"
     },
     {
       "item_id": "intel-35dbe83655fef01c",
@@ -117,7 +121,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa\nThe Galician winery is the latest project in the increasingly diverse collection of Tempos Vega Sicilia, the group headlined by the Ribera del Duero powerhouse.\n（发布时间 2026-12-18 · 涉及 杜罗河岸）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：杜罗河岸。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Decanter报道：Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目\n这家加利西亚酒庄是 Tempos Vega Sicilia 旗下日益多元化的酒庄组合中的最新项目，该集团由里贝拉·德·杜罗产区的龙头企业领衔。\n（发布时间 2026-12-18 · 涉及 杜罗河岸）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：杜罗河岸。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
+      "title_zh": "Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目",
+      "excerpt_zh": "这家加利西亚酒庄是 Tempos Vega Sicilia 旗下日益多元化的酒庄组合中的最新项目，该集团由里贝拉·德·杜罗产区的龙头企业领衔。"
     },
     {
       "item_id": "intel-50b31b114d6716ef",
@@ -166,7 +172,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Drams for festive dramming\nSome of the most exciting whiskies of 2026 – from under £45 to £1,250.\n（发布时间 2026-12-18）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：用于节日欢庆的酒杯\n2026 年最令人兴奋的威士忌之一——价格从不到 45 英镑到 1,250 英镑不等。\n（发布时间 2026-12-18）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。",
+      "title_zh": "用于节日欢庆的酒杯",
+      "excerpt_zh": "2026 年最令人兴奋的威士忌之一——价格从不到 45 英镑到 1,250 英镑不等。"
     },
     {
       "item_id": "intel-94a7c50b84454bd1",
@@ -193,7 +201,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Riesling to brighten the dark days\nLemon-bright, limestone-lean Rheinhessen Riesling for winter braises and Boxing Day burgers.\n（发布时间 2026-12-18 · 涉及 莱茵黑森）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：莱茵黑森。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：雷司令点亮阴霾的日子\n这款莱茵黑森雷司令葡萄酒色泽明亮如柠檬，带有石灰岩风味，适合搭配冬季炖菜和节礼日汉堡。\n（发布时间 2026-12-18 · 涉及 莱茵黑森）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：莱茵黑森。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
+      "title_zh": "雷司令点亮阴霾的日子",
+      "excerpt_zh": "这款莱茵黑森雷司令葡萄酒色泽明亮如柠檬，带有石灰岩风味，适合搭配冬季炖菜和节礼日汉堡。"
     },
     {
       "item_id": "intel-1236827c57b9618b",
@@ -946,26 +956,6 @@
       "summary_zh": "【内容摘要】据Jancis Robinson报道：芬兰的汽水和美食的命运\nNick 在赫尔辛基度过了愉快的长周末，并带回了一款面包食谱。\n（发布时间 2026-12-13）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "芬兰的汽水和美食的命运",
       "excerpt_zh": "Nick 在赫尔辛基度过了愉快的长周末，并带回了一款面包食谱。"
-    },
-    {
-      "item_id": "intel-df99963f54ac265c",
-      "content_hash": "df99963f54ac265ccbf2221b531915bc532e83a404f1be0ae17fa54ecf653e9f",
-      "source_id": "src-jancis-robinson",
-      "publisher": "Jancis Robinson",
-      "title": "Wines for the 2026 festivities - whites, pinks and oranges",
-      "summary_excerpt": "A wealth of different styles to choose from at prices from under £8 to £70.50.",
-      "url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-whites-pinks-and-oranges",
-      "canonical_url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-whites-pinks-and-oranges",
-      "published_at": "2026-12-12T01:00:00Z",
-      "captured_at": "2026-12-17T06:55:40Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：2026 年节日佳酿——白葡萄酒、桃红葡萄酒和橙酒\n款式丰富多样，价格从不到8英镑到70.50英镑不等。\n（发布时间 2026-12-12）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：5 天内发布，仍具参考价值。",
-      "title_zh": "2026 年节日佳酿——白葡萄酒、桃红葡萄酒和橙酒",
-      "excerpt_zh": "款式丰富多样，价格从不到8英镑到70.50英镑不等。"
     }
   ]
 }
