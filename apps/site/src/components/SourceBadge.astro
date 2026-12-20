@@ -1,0 +1,28 @@
+---
+import { getIntelSourceMeta } from '../lib/data';
+
+interface Props {
+  sourceId: string;
+}
+
+const { sourceId } = Astro.props;
+const meta = getIntelSourceMeta()[sourceId];
+const typeLabel = meta?.type_label ?? '其他来源';
+const authority = meta?.authority_level;
+const title = meta
+  ? `${meta.name || '已登记来源'} · ${typeLabel}${authority ? ` · 权威等级 ${authority}` : ''}`
+  : '该来源尚未登记到来源注册表';
+---
+
+<span
+  class="inline-flex items-center gap-1 rounded border border-sun/80 bg-parchment/70 px-2 py-0.5 text-xs font-medium text-ink/78"
+  title={title}
+>
+  <span>{typeLabel}</span>
+  {authority && (
+    <>
+      <span aria-hidden="true">·</span>
+      <span>{authority} 级</span>
+    </>
+  )}
+</span>

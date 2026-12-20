@@ -1,0 +1,221 @@
+{
+  "schema": "uwine.radar-quality.v1",
+  "generated_at": "2026-12-20T10:09:16Z",
+  "based_on": {
+    "latest_generated_at": "2026-12-20T05:47:57Z",
+    "window_days": 7,
+    "window_start": "2026-12-13",
+    "window_end": "2026-12-20"
+  },
+  "totals": {
+    "items": 35,
+    "active_sources": 4,
+    "entities_tagged": 20,
+    "entity_coverage": 0.571
+  },
+  "checks": {
+    "duplicates": "pass",
+    "dates": "pass",
+    "summaries": "pass",
+    "status_tier": "pass"
+  },
+  "passed": true,
+  "duplicates": {
+    "groups": [],
+    "group_count": 0,
+    "duplicate_item_ids": [],
+    "url_groups": 0,
+    "title_groups": 0,
+    "near_title_groups": 0,
+    "threshold": 0.72
+  },
+  "dates": {
+    "valid": 35,
+    "missing": 0,
+    "invalid": 0,
+    "future": 0,
+    "outside_window": 0,
+    "issue_item_ids": []
+  },
+  "summaries": {
+    "complete": 35,
+    "incomplete": 0,
+    "completion_rate": 1.0,
+    "min_length": 140,
+    "avg_length": 183,
+    "required_sections": [
+      "【内容摘要】",
+      "【uWine 专业分析】"
+    ],
+    "issue_items": []
+  },
+  "status_tier": {
+    "status_distribution": {
+      "pending": 35
+    },
+    "tier_distribution": {
+      "S1": 35
+    },
+    "allowed_statuses": [
+      "pending",
+      "verified",
+      "disputed",
+      "retracted"
+    ],
+    "allowed_tiers": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "invalid_status_item_ids": [],
+    "invalid_tier_item_ids": [],
+    "separation_note": "信号分级 S1–S4 是信号等级，核验状态是 pending/verified/disputed/retracted，两者独立字段、独立展示。"
+  },
+  "sources": {
+    "src-decanter": {
+      "source_id": "src-decanter",
+      "name": "Decanter",
+      "type": "professional_media",
+      "type_label": "专业媒体",
+      "authority_level": "B",
+      "domain": "decanter.com",
+      "items": 17
+    },
+    "src-dwwa": {
+      "source_id": "src-dwwa",
+      "name": "Decanter World Wine Awards (official results)",
+      "type": "award_organizer",
+      "type_label": "赛事机构",
+      "authority_level": "A",
+      "domain": "decanter.com",
+      "items": 0
+    },
+    "src-google-news-china-wine": {
+      "source_id": "src-google-news-china-wine",
+      "name": "Google News — 中国葡萄酒 (discovery)",
+      "type": "social",
+      "type_label": "发现源",
+      "authority_level": "C",
+      "domain": "news.google.com",
+      "items": 3
+    },
+    "src-google-news-ningxia": {
+      "source_id": "src-google-news-ningxia",
+      "name": "Google News — 宁夏葡萄酒 (discovery)",
+      "type": "social",
+      "type_label": "发现源",
+      "authority_level": "C",
+      "domain": "news.google.com",
+      "items": 5
+    },
+    "src-jancis-robinson": {
+      "source_id": "src-jancis-robinson",
+      "name": "Jancis Robinson",
+      "type": "professional_media",
+      "type_label": "专业媒体",
+      "authority_level": "B",
+      "domain": "jancisrobinson.com",
+      "items": 10
+    },
+    "src-ningxia-official": {
+      "source_id": "src-ningxia-official",
+      "name": "Helan Mountain East Foothills wine region authority (official site TBD)",
+      "type": "appellation_authority",
+      "type_label": "产区机构",
+      "authority_level": "pending",
+      "domain": "pending",
+      "items": 0
+    },
+    "src-oiv": {
+      "source_id": "src-oiv",
+      "name": "International Organisation of Vine and Wine (OIV)",
+      "type": "official_body",
+      "type_label": "官方机构",
+      "authority_level": "A",
+      "domain": "oiv.org",
+      "items": 0
+    },
+    "src-synthetic-sample": {
+      "source_id": "src-synthetic-sample",
+      "name": "Synthetic sample source (local only)",
+      "type": "unknown",
+      "type_label": "其他来源",
+      "authority_level": "C",
+      "domain": "local",
+      "items": 0
+    },
+    "src-user-docs": {
+      "source_id": "src-user-docs",
+      "name": "User-provided industry documents (importer/brand materials)",
+      "type": "commercial_service",
+      "type_label": "商业服务",
+      "authority_level": "C",
+      "domain": "local-archive",
+      "items": 0
+    },
+    "src-wikidata": {
+      "source_id": "src-wikidata",
+      "name": "Wikidata (icon/place coordinates via Wikipedia API)",
+      "type": "unknown",
+      "type_label": "其他来源",
+      "authority_level": "B",
+      "domain": "wikidata.org",
+      "items": 0
+    },
+    "src-wikipedia": {
+      "source_id": "src-wikipedia",
+      "name": "Wikipedia (article titles/links only)",
+      "type": "unknown",
+      "type_label": "其他来源",
+      "authority_level": "B",
+      "domain": "en.wikipedia.org",
+      "items": 0
+    },
+    "src-wine-searcher": {
+      "source_id": "src-wine-searcher",
+      "name": "Wine-Searcher",
+      "type": "commercial_service",
+      "type_label": "商业服务",
+      "authority_level": "B",
+      "domain": "wine-searcher.com",
+      "items": 0
+    },
+    "src-wine-spectator": {
+      "source_id": "src-wine-spectator",
+      "name": "Wine Spectator",
+      "type": "professional_media",
+      "type_label": "专业媒体",
+      "authority_level": "B",
+      "domain": "winespectator.com",
+      "items": 0
+    },
+    "src-winefolly": {
+      "source_id": "src-winefolly",
+      "name": "Wine Folly",
+      "type": "professional_media",
+      "type_label": "专业媒体",
+      "authority_level": "B",
+      "domain": "winefolly.com",
+      "items": 0
+    }
+  },
+  "cleanup": {
+    "applied_at": "2026-12-20T10:03:20Z",
+    "removed_stale": 201,
+    "removed_invalid_date": 0,
+    "removed_duplicates": 1,
+    "files_touched": [
+      "daily/2026-12-16.json",
+      "daily/2026-12-17.json",
+      "daily/2026-12-18.json",
+      "daily/2026-12-19.json",
+      "daily/2026-12-20.json",
+      "latest.json"
+    ],
+    "sample_removed_ids": [],
+    "duplicate_removed_ids": [
+      "intel-2140e43b1f515dc4"
+    ]
+  }
+}

@@ -10,24 +10,60 @@ const REPO_ROOT = resolve(process.cwd(), '../..');
 /**
  * Source registry lookup. Atlas pages used to render raw source ids
  * (`src-wikidata`) as 数据来源, which tells a reader nothing. The registry
- * already carries the readable name; parse it once at build time.
+ * already carries the readable name, type and authority level; parse the
+ * scalar fields once at build time.
  */
-export function getSourceNames(): Record<string, string> {
-  const rel = 'data/sources/registry.yaml';
-  const abs = resolve(REPO_ROOT, rel);
+export const RADAR_SOURCE_TYPE_LABELS: Record<string, string> = {
+  official_body: '官方机构',
+  award_organizer: '赛事机构',
+  appellation_authority: '产区机构',
+  professional_media: '专业媒体',
+  commercial_service: '商业服务',
+  social: '发现源',
+  unknown: '其他来源',
+};
+
+export interface IntelSourceMeta {
+  source_id: string;
+  name: string;
+  type: string;
+  type_label: string;
+  authority_level?: string;
+  domain?: string;
+}
+
+export function getIntelSourceMeta(): Record<string, IntelSourceMeta> {
+  const abs = resolve(REPO_ROOT, 'data/sources/registry.yaml');
   if (!existsSync(abs)) return {};
-  const out: Record<string, string> = {};
-  // Minimal parse: the registry is a flat list of `source_id` / `name` pairs.
-  // A YAML dependency is not worth it for two fields.
-  let currentId: string | null = null;
+  const out: Record<string, IntelSourceMeta> = {};
+  let current: IntelSourceMeta | null = null;
+  const unquote = (v: string) => v.trim().replace(/^["']|["']$/g, '');
   for (const line of readFileSync(abs, 'utf-8').split('\n')) {
-    const idMatch = line.match(/^\s*-\s*source_id:\s*(\S+)/);
-    if (idMatch) { currentId = idMatch[1]; continue; }
-    const nameMatch = line.match(/^\s{4}name:\s*(.+)$/);
-    if (nameMatch && currentId) {
-      out[currentId] = nameMatch[1].trim().replace(/^["']|["']$/g, '');
-      currentId = null;
+    const idMatch = line.match(/^\s*-\s*source_id:\s*(.+?)\s*$/);
+    if (idMatch) {
+      current = { source_id: unquote(idMatch[1]), name: '', type: 'unknown', type_label: RADAR_SOURCE_TYPE_LABELS.unknown };
+      out[current.source_id] = current;
+      continue;
     }
+    if (!current) continue;
+    const field = line.match(/^ {4}(name|type|authority_level|domain):\s*(.*)$/);
+    if (!field) continue;
+    const value = unquote(field[2]);
+    if (!value || value === 'null' || value === '~') continue;
+    if (field[1] === 'name') current.name = value;
+    else if (field[1] === 'type') {
+      current.type = value;
+      current.type_label = RADAR_SOURCE_TYPE_LABELS[value] ?? value;
+    } else if (field[1] === 'authority_level') current.authority_level = value;
+    else if (field[1] === 'domain') current.domain = value;
+  }
+  return out;
+}
+
+export function getSourceNames(): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const [id, meta] of Object.entries(getIntelSourceMeta())) {
+    out[id] = meta.name || id;
   }
   return out;
 }
@@ -175,6 +211,50 @@ export interface IntelFeed {
   generated_at?: string;
   sources?: { source_id: string; ok: boolean; fetched: number; kept: number; error?: string | null }[];
   items: IntelItem[];
+}
+
+/** Verification status (workflow state) — separate axis from signal tier. */
+export const RADAR_STATUS_LABELS: Record<string, string> = {
+  pending: '待核验',
+  verified: '已核验',
+  disputed: '有争议',
+  retracted: '已撤回',
+};
+
+export function radarStatusLabel(status: string): string {
+  return RADAR_STATUS_LABELS[status] ?? status;
+}
+
+export interface RadarQualityReport {
+  schema?: string;
+  generated_at?: string;
+  passed?: boolean;
+  totals?: {
+    items?: number;
+    active_sources?: number;
+    entities_tagged?: number;
+    entity_coverage?: number;
+  };
+  checks?: Record<string, string>;
+  duplicates?: { group_count?: number; url_groups?: number; title_groups?: number; near_title_groups?: number; threshold?: number };
+  dates?: { valid?: number; missing?: number; invalid?: number; future?: number; outside_window?: number };
+  summaries?: { complete?: number; incomplete?: number; completion_rate?: number; min_length?: number; avg_length?: number };
+  status_tier?: { status_distribution?: Record<string, number>; tier_distribution?: Record<string, number> };
+  cleanup?: { applied_at?: string; removed_stale?: number; removed_duplicates?: number };
+}
+
+/**
+ * Latest generated Radar quality snapshot (pipelines/radar_quality.py).
+ * Missing report is an honest "unknown" (null), never a fabricated pass.
+ */
+export function getRadarQuality(): RadarQualityReport | null {
+  const path = resolve(REPO_ROOT, 'data/intelligence/quality-report.json');
+  if (!existsSync(path)) return null;
+  try {
+    return JSON.parse(readFileSync(path, 'utf-8')) as RadarQualityReport;
+  } catch {
+    return null;
+  }
 }
 
 export function getIntel(): IntelFeed {

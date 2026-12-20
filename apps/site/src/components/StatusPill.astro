@@ -1,17 +1,15 @@
 ---
+import { radarStatusLabel } from '../lib/data';
+
 interface Props {
   status: string;
   tier?: string;
+  /** Prefix pills with 信号 / 状态 so signal tier and verification status
+   *  are visibly two separate axes (Radar pages). */
+  labelled?: boolean;
 }
 
-const { status, tier } = Astro.props;
-
-const statusLabel: Record<string, string> = {
-  verified: '已核验',
-  pending: '待核验',
-  disputed: '有争议',
-  retracted: '已撤回',
-};
+const { status, tier, labelled = false } = Astro.props;
 
 // Semantic status colors (Round-04 tokens): independent of brand fills.
 // Contrast on paired text >= 4.5 (see docs/brand/design-tokens.md).
@@ -21,11 +19,18 @@ const statusClass: Record<string, string> = {
   disputed: 'bg-danger text-ivory',
   retracted: 'bg-ink/70 text-ivory',
 };
+const label = radarStatusLabel(status);
 ---
 
 <span class="inline-flex flex-wrap items-center gap-1.5">
-  {tier && <span class="rounded bg-vine-dark px-2 py-0.5 text-xs font-bold text-ivory">{tier}</span>}
-  <span class={`rounded px-2 py-0.5 text-xs font-semibold ${statusClass[status] ?? 'bg-ink/15 text-ink'}`}>
-    {statusLabel[status] ?? status}
-  </span>
+  {tier && (
+    <span
+      class="rounded bg-vine-dark px-2 py-0.5 text-xs font-bold text-ivory"
+      title={labelled ? '信号等级 S1–S4（内容属性）' : undefined}
+    >{labelled ? `信号 ${tier}` : tier}</span>
+  )}
+  <span
+    class={`rounded px-2 py-0.5 text-xs font-semibold ${statusClass[status] ?? 'bg-ink/15 text-ink'}`}
+    title={labelled ? '核验状态（流程属性）' : undefined}
+  >{labelled ? `状态 ${label}` : label}</span>
 </span>

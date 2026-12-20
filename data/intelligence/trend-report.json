@@ -1,68 +1,68 @@
 {
   "analysis_date": "2026-12-20",
   "period_days": 7,
-  "total_items_analyzed": 256,
+  "total_items_analyzed": 54,
   "entity_trends": {
     "top_entities": [
       {
-        "entity": "法国",
-        "count": 11
-      },
-      {
-        "entity": "意大利",
-        "count": 10
-      },
-      {
-        "entity": "新西兰",
-        "count": 9
-      },
-      {
         "entity": "中国",
-        "count": 8
-      },
-      {
-        "entity": "波尔多",
-        "count": 8
-      },
-      {
-        "entity": "香槟",
-        "count": 7
-      },
-      {
-        "entity": "西班牙",
         "count": 6
-      },
-      {
-        "entity": "勃艮第",
-        "count": 6
-      },
-      {
-        "entity": "纳帕谷",
-        "count": 6
-      },
-      {
-        "entity": "阿根廷",
-        "count": 6
-      },
-      {
-        "entity": "南非",
-        "count": 6
-      },
-      {
-        "entity": "奥地利",
-        "count": 6
-      },
-      {
-        "entity": "加利福尼亚",
-        "count": 5
-      },
-      {
-        "entity": "贺兰山东麓（宁夏）",
-        "count": 4
       },
       {
         "entity": "夏布利",
         "count": 4
+      },
+      {
+        "entity": "贺兰山东麓（宁夏）",
+        "count": 3
+      },
+      {
+        "entity": "意大利",
+        "count": 2
+      },
+      {
+        "entity": "波尔多",
+        "count": 2
+      },
+      {
+        "entity": "纳帕谷",
+        "count": 2
+      },
+      {
+        "entity": "普罗旺斯",
+        "count": 2
+      },
+      {
+        "entity": "杜罗河岸",
+        "count": 1
+      },
+      {
+        "entity": "莱茵黑森",
+        "count": 1
+      },
+      {
+        "entity": "达尔马提亚",
+        "count": 1
+      },
+      {
+        "entity": "克罗地亚",
+        "count": 1
+      },
+      {
+        "entity": "新西兰",
+        "count": 1
+      },
+      {
+        "entity": "香槟",
+        "count": 1
+      },
+      {
+        "entity": "葡萄牙",
+        "count": 1
+      },
+      {
+        "entity": "西班牙",
+        "count": 1
       }
     ],
     "emerging_topics": [
@@ -71,69 +71,45 @@
         "recent_count": 5,
         "older_count": 1,
         "trend": "emerging"
-      },
-      {
-        "entity": "贺兰山东麓（宁夏）",
-        "recent_count": 3,
-        "older_count": 1,
-        "trend": "emerging"
       }
     ],
-    "total_unique_entities": 37
+    "total_unique_entities": 17
   },
   "source_diversity": {
     "source_distribution": [
       {
-        "source_id": "src-winefolly",
-        "count": 120,
-        "percentage": 46.9
-      },
-      {
         "source_id": "src-decanter",
-        "count": 75,
-        "percentage": 29.3
+        "count": 31,
+        "percentage": 57.4
       },
       {
         "source_id": "src-jancis-robinson",
-        "count": 42,
-        "percentage": 16.4
-      },
-      {
-        "source_id": "src-oiv",
-        "count": 10,
-        "percentage": 3.9
+        "count": 15,
+        "percentage": 27.8
       },
       {
         "source_id": "src-google-news-ningxia",
-        "count": 6,
-        "percentage": 2.3
+        "count": 5,
+        "percentage": 9.3
       },
       {
         "source_id": "src-google-news-china-wine",
         "count": 3,
-        "percentage": 1.2
+        "percentage": 5.6
       }
     ],
     "publisher_distribution": [
       {
-        "publisher": "Wine Folly",
-        "count": 120
-      },
-      {
         "publisher": "Decanter",
-        "count": 75
+        "count": 31
       },
       {
         "publisher": "Jancis Robinson",
-        "count": 42
-      },
-      {
-        "publisher": "International Organisation of Vine and Wine (OIV)",
-        "count": 10
+        "count": 15
       },
       {
         "publisher": "Sohu",
-        "count": 3
+        "count": 2
       },
       {
         "publisher": "新浪财经",
@@ -154,18 +130,22 @@
       {
         "publisher": "Vinetur",
         "count": 1
+      },
+      {
+        "publisher": "华人头条",
+        "count": 1
       }
     ],
-    "diversity_score": 0.71,
-    "unique_sources": 6,
-    "unique_publishers": 11
+    "diversity_score": 0.76,
+    "unique_sources": 4,
+    "unique_publishers": 9
   },
   "quality_patterns": {
     "grade_distribution": {},
     "average_confidence": 0,
     "average_entities_per_item": 0.6,
-    "items_with_entities": 125,
-    "items_without_entities": 131
+    "items_with_entities": 28,
+    "items_without_entities": 26
   },
   "coverage_gaps": {
     "missing_major_regions": [
@@ -174,6 +154,7 @@
       "托斯卡纳",
       "皮埃蒙特",
       "威尼托",
+      "里奥哈",
       "索诺玛",
       "巴罗萨谷",
       "玛格丽特河",
@@ -181,46 +162,36 @@
       "门多萨",
       "贺兰山东麓"
     ],
-    "undercovered_regions": [],
+    "undercovered_regions": [
+      "波尔多",
+      "勃艮第",
+      "香槟",
+      "纳帕谷"
+    ],
     "region_coverage": {
-      "波尔多": 8,
-      "香槟": 7,
-      "勃艮第": 6,
-      "纳帕谷": 6,
-      "加利福尼亚": 5,
-      "贺兰山东麓（宁夏）": 4,
       "夏布利": 4,
-      "杜罗河岸": 3,
-      "普罗旺斯": 3,
-      "博若莱": 3,
-      "里奥哈": 3,
-      "托卡伊": 2,
-      "索甸（苏玳）": 2,
+      "贺兰山东麓（宁夏）": 3,
+      "波尔多": 2,
+      "纳帕谷": 2,
+      "普罗旺斯": 2,
+      "杜罗河岸": 1,
       "莱茵黑森": 1,
       "达尔马提亚": 1,
-      "马尔堡": 1,
-      "圣托里尼": 1
+      "香槟": 1,
+      "勃艮第": 1,
+      "托卡伊": 1
     },
     "country_coverage": {
-      "法国": 11,
-      "意大利": 10,
-      "新西兰": 9,
-      "中国": 8,
-      "西班牙": 6,
-      "阿根廷": 6,
-      "南非": 6,
-      "奥地利": 6,
-      "巴西": 4,
-      "智利": 4,
-      "希腊": 3,
-      "日本": 2,
+      "中国": 6,
+      "意大利": 2,
       "克罗地亚": 1,
+      "新西兰": 1,
       "葡萄牙": 1,
-      "乌拉圭": 1
+      "西班牙": 1
     }
   },
   "recommendations": [
     "Consider adding sources covering: 罗讷河谷, 卢瓦尔河谷, 托斯卡纳, 皮埃蒙特, 威尼托",
-    "Emerging topics to monitor: 中国, 贺兰山东麓（宁夏）"
+    "Emerging topics to monitor: 中国"
   ]
 }

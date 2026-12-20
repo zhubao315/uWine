@@ -18,6 +18,15 @@ from typing import Any
 
 from .collectors.rss import canonical_url, fetch_url, parse_feed
 from .event_time import extract_event_time
+from .radar_quality import (
+    FRESHNESS_WINDOW_DAYS,
+    build_quality_report,
+    date_status,
+    dedupe_items,
+    parse_iso,
+    read_cleanup_log,
+    write_quality_report,
+)
 from .verification.checker import find_forbidden
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,6 +36,7 @@ _PER_SOURCE_CAP = 12
 _DAILY_CAP = 60
 _LATEST_CAP = 150
 _SEEN_CAP = 5000
+_FRESHNESS_WINDOW_DAYS = FRESHNESS_WINDOW_DAYS
 
 
 def _now() -> datetime:
@@ -199,6 +209,7 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
     """Collect from every source that has feed_url/query_url configured."""
     today = today or _now().date().isoformat()
     captured_at = _now_iso()
+    captured_dt = parse_iso(captured_at) or _now()
     aliases = load_alias_index()
     state = load_seen()
     seen_hashes: set[str] = set((state.get("hashes") or {}).keys())
@@ -211,7 +222,10 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
         feed_url = src.get("feed_url") or src.get("query_url")
         if not feed_url:
             continue
-        report: dict[str, Any] = {"source_id": source_id, "ok": False, "fetched": 0, "kept": 0, "error": None}
+        report: dict[str, Any] = {
+            "source_id": source_id, "ok": False, "fetched": 0, "kept": 0,
+            "error": None, "filtered": 0, "dropped_date": 0,
+        }
         try:
             raw = fetch_url(feed_url)
             parsed = parse_feed(raw, source_id=source_id, publisher_default=src.get("name", ""))
@@ -222,6 +236,7 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
         report["ok"] = True
         report["fetched"] = len(parsed)
         report["filtered"] = 0
+        report["dropped_date"] = 0
         kept_for_source = 0
         for item in parsed:
             if kept_for_source >= _PER_SOURCE_CAP or len(new_items) >= _DAILY_CAP:
@@ -233,6 +248,14 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
             if find_forbidden(text):
                 report["filtered"] += 1
                 continue  # governance: marketing-flavoured headlines are dropped, not published
+            # Date validity gate: feed archives routinely expose old posts as
+            # "new" entries. Reject missing/invalid/future/out-of-window dates
+            # instead of presenting stale articles as daily news.
+            if date_status({"published_at": item.get("published_at")}, captured_dt,
+                           window_days=_FRESHNESS_WINDOW_DAYS) != "valid":
+                report["filtered"] += 1
+                report["dropped_date"] += 1
+                continue
             canonical = canonical_url(item["url"])
             chash = content_hash(source_id, canonical, item["title"])
             if chash in seen_hashes or chash in seen_in_run:
@@ -271,11 +294,21 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
         report["kept"] = kept_for_source
         source_reports.append(report)
 
+    # Cross-source dedupe within this run (canonical URL / normalised title /
+    # near-identical title); curated sources win over discovery feeds.
+    new_items, dedup_groups = dedupe_items(new_items)
+    deduped_in_run = sum(len(g["removed_ids"]) for g in dedup_groups)
+    kept_by_source = {}
+    for it in new_items:
+        kept_by_source[it["source_id"]] = kept_by_source.get(it["source_id"], 0) + 1
+    for rep in source_reports:
+        rep["kept"] = kept_by_source.get(rep["source_id"], 0)
     new_items.sort(key=lambda i: (i["published_at"] or ""), reverse=True)
     summary = {
         "generated_at": captured_at,
         "date": today,
         "new_items": len(new_items),
+        "deduped_in_run": deduped_in_run,
         "sources": source_reports,
     }
     if dry_run:
@@ -322,6 +355,24 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
         i for i in merged.values()
         if (i.get("published_at") or i.get("captured_at") or "")[:10] >= cutoff
     ]
+    # Dedupe the rolling window (e.g. same story arriving via a discovery
+    # feed after the curated source) and drop losers from daily archives too
+    # so the site's merged archive never resurrects a duplicate.
+    rolling, rolling_groups = dedupe_items(rolling)
+    rolling_removed_ids = {rid for g in rolling_groups for rid in g["removed_ids"]}
+    deduped_rolling = len(rolling_removed_ids)
+    if rolling_removed_ids:
+        daily_dir = INTEL_DIR / "daily"
+        for dp in sorted(daily_dir.glob("*.json")):
+            try:
+                day_data = json.loads(dp.read_text(encoding="utf-8"))
+            except (ValueError, OSError):
+                continue
+            day_items = day_data.get("items") or []
+            kept_day = [i for i in day_items if i.get("item_id") not in rolling_removed_ids]
+            if len(kept_day) != len(day_items):
+                day_data["items"] = kept_day
+                dp.write_text(json.dumps(day_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     rolling.sort(key=lambda i: (i.get("published_at") or i.get("captured_at") or ""), reverse=True)
     rolling = rolling[:_LATEST_CAP]
     # Backfill translation/summary for older rolling items collected before
@@ -331,6 +382,14 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
     (INTEL_DIR / "latest.json").write_text(
         json.dumps({"generated_at": captured_at, "window_days": 7, "sources": source_reports, "items": rolling},
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    quality = build_quality_report(
+        rolling,
+        latest_generated_at=captured_at,
+        window_days=7,
+        cleanup=read_cleanup_log(),
+    )
+    write_quality_report(quality)
 
     from .reports.daily import render_daily_report, render_weekly_digest
 
@@ -343,6 +402,8 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
     (radar_dir / "weekly-latest.md").write_text(weekly_md, encoding="utf-8")
 
     return {**summary, "items": new_items, "dry_run": False, "latest_total": len(rolling),
+            "deduped_rolling": deduped_rolling, "quality_passed": quality["passed"],
+            "quality_checks": quality["checks"],
             "enriched_new": enriched_new, "enriched_backfill": enriched_backfill}
 
 

@@ -1,6 +1,6 @@
 # Wine Radar Intelligence System Architecture
 
-**Last updated**: 2026-12-17  
+**Last updated**: 2026-12-20  
 **Status**: Production-ready with automated daily collection
 
 ## Overview
@@ -19,7 +19,11 @@ The Wine Radar system is a multi-layered intelligence pipeline that collects, ve
 - Parse and normalize items (title, summary, URL, publication date)
 - Apply relevance filters (source-specific gates for discovery feeds)
 - Entity tagging using alias index from seed data
-- Deduplication via content hash + canonical URL + seen-state tracking
+- Deduplication via content hash + seen-state tracking, plus cross-source dedupe:
+  canonical URL, publisher-suffix-normalised title, and near-title similarity
+  (CJK-safe char-bigram / word Jaccard ≥ 0.72; curated sources beat discovery feeds)
+- Date validity gate: missing / invalid / future (+2h tolerance) / older than the
+  7-day window is rejected at collection time
 - Generate Markdown reports
 
 **Current sources**:
@@ -35,6 +39,22 @@ The Wine Radar system is a multi-layered intelligence pipeline that collects, ve
 - Daily cap: 60 items
 - Latest window cap: 150 items
 - Seen-state cap: 5,000 hashes
+
+### 1b. Quality Governance (`pipelines/radar_quality.py`)
+
+**Output**: `data/intelligence/quality-report.json` + `docs/radar/quality-report.md`
+
+Deterministic checks over the rolling latest window:
+- **Duplicates**: canonical URL / normalised title / near-title clusters with explicit keeper and removed ids
+- **Dates**: `published_at` present, parseable, not future, inside the 7-day window
+- **Summaries**: `summary_zh` requires `【内容摘要】` + `【uWine 专业分析】`, ≥ 60 chars, no placeholder labels
+- **Status vs tier**: signal tier S1–S4 (content attribute) and verification status
+  `pending/verified/disputed/retracted` (workflow attribute) are independent fields
+- **Source badges**: source type + authority level A/B/C come from `data/sources/registry.yaml`
+
+Run `python3 -m pipelines.cli radar-quality` to regenerate the report,
+`--fix` to remove stale/invalid/duplicate archive entries first, or `--check`
+to fail the command when any gate does not pass.
 
 ### 2. Verification (`pipelines/intelligence_verification.py`)
 

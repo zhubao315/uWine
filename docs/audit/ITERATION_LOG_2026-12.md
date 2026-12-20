@@ -417,3 +417,31 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - `pipelines.cli validate` OK · Python 测试 **443/443** OK · `astro check` 0 错误 · 构建 **808 页** · 内链 **36,685** 条 0 断链 · 站内单测 10/10。
 - 构建产物实查：`/knowledge/` 10 域与状态渲染完整；`/knowledge/vt-001/` 出现 4 个 `framework/#v-` 芯片（第 03 章 品种 / 第 04 章 风土）与延伸阅读；`/knowledge/library/` 5 个分类含 CSWP 标题。
 - Playwright 明/暗 × 3 视口（1440/390/360）× 5 页面（知识首页/文章/资料库首页/CSWP 资料/栽培模块）= 30 组合：横向溢出 0、JS 错误 0、`href="#"` 0；截图抽查知识首页与文章页。
+
+---
+
+## R25 — Wine Radar 质量治理（2026-12-20）✅
+
+**依据**：提示词 05（Radar 质量治理）；计划第 4 轮。
+
+**完成**：
+- **质量引擎**（新增 `pipelines/radar_quality.py`，schema `uwine.radar-quality.v1`）：
+  - **去重**：canonical URL / 标准化标题（去发布方后缀、NFKC、标点归一；通用短后缀剥离仅用于发现源，避免误合并精编媒体同前缀标题）/ 近似标题（字符二元组 + 词 Jaccard 阈值 0.72，CJK 安全）；并查集聚类，保留优先级：非发现源 > 摘要更完整 > 更早抓取 > 更早发布 > item_id；输出每条保留者与移除 id。
+  - **日期有效性**：`published_at` 必须可解析、不晚于采集参考时间（2h 容差）、不早于采集日 7 天窗口；`missing / invalid / future / outside_window` 分类报告。
+  - **摘要完整性**：`summary_zh` 须同时包含 `【内容摘要】` 与 `【uWine 专业分析】`、长度 ≥ 60 字、无「待核验/详情请以原文为准」等占位标签。
+  - **状态与分级分离**：`status`（pending/verified/disputed/retracted，流程属性）与 `tier`（S1–S4，内容属性）独立校验；来源类型标签映射到 `data/sources/registry.yaml` 的 `type`（官方机构 / 赛事机构 / 产区机构 / 专业媒体 / 商业服务 / 发现源）。
+  - 报告输出：`data/intelligence/quality-report.json` + `docs/radar/quality-report.md`（含清理记录与口径说明）。
+- **管线加固**（`pipelines/intelligence.py`）：采集时逐条做发布日期门（拒绝无效/未来/超窗，`dropped_date` 计入来源统计）；单轮新条目先做跨源去重（`deduped_in_run`）并重算每源 `kept`；滚动 7 天窗口去重后，从全部 daily 归档中删除被淘汰条目（`deduped_rolling`）；每次采集结束写质量报告。
+- **CLI**（`pipelines/cli.py`）：新增 `radar-quality [--fix|--check]`；`--fix` 幂等清理过期/日期无效/重复条目并重建 graded-latest / daily-digest / verification-report / trend-report；`--check` 在门禁失败时退出 1。
+- **存量清理**：执行 `--fix` 移除逐文件计数的过期/超窗条目 201 条、重复条目 1 条（`intel-2140e43b1f515dc4`，与 `intel-626c5333448cb7ab` 同一 Sohu 标题）；`latest.json` 现为 35 条，全部待核验、S1、日期有效、摘要完整（最短 140 字 / 均长 183 字），实体标注 20 条（57.1%），活跃来源 4 个，4 项质量门全部 pass；归档并集 49 条。
+- **Radar UI 诚实化**：
+  - `StatusPill.astro` 增加 `labelled` 模式：徽章显示「信号 S1」+「状态 待核验」，带 title 说明两轴；Radar 首页、情报详情、历史日期页全部改为读取 `item.status` / `item.tier`（移除硬编码 `pending`/`S1`）；详情页新增「状态与分级」说明两轴独立、不互相替代。
+  - 新增 `SourceBadge.astro`：从 registry 读取来源类型与 A/B/C 权威等级，显示「专业媒体 · B 级」「发现源 · C 级」等，title 展示来源名与类型；Radar 首页、详情、历史日期页均接入。
+  - `data.ts`：新增 `getIntelSourceMeta()`、`getRadarQuality()`、`radarStatusLabel()`；`getSourceNames()` 复用 registry 解析。
+  - Radar 首页新增两轴图例（`信号 S1–S4 ≠ 状态` + 来源徽章说明）与「采集质量快照」条（通过状态、生成时间、重复组、日期有效、摘要完整、实体标注 coverage）。
+- **文档**：`docs/radar/SYSTEM_ARCHITECTURE.md` 增补 1b 质量治理节与采集去重/日期门说明；`docs/radar/quality-report.md` 新生成。
+- **测试**：新增 `tests/test_radar_quality.py`（23 项）：URL / 标题后缀 / 中文近似标题去重、保留者选择、非重复保留、日期边界、摘要质量、存量报告与重算一致、清理幂等与按文件判定、Radar 页面源码契约、管线与 CLI 钩子。
+
+**修改文件**：`pipelines/radar_quality.py`（新）、`pipelines/intelligence.py`、`pipelines/cli.py`、`apps/site/src/components/StatusPill.astro`、`apps/site/src/components/SourceBadge.astro`（新）、`apps/site/src/lib/data.ts`、`apps/site/src/pages/radar/index.astro`、`apps/site/src/pages/radar/news/[id].astro`、`apps/site/src/pages/radar/history/[date].astro`、`data/intelligence/quality-report.json`（新）、`data/intelligence/{latest,daily/*,daily-digest,graded-latest,trend-report,verification-report}.json`、`docs/radar/quality-report.md`（新）、`docs/radar/SYSTEM_ARCHITECTURE.md`、`tests/test_radar_quality.py`（新）。
+
+**验证**：`pipelines.cli validate` OK · Python 测试 **466/466** OK · `pipelines.cli radar-quality --check` 4 门 pass · `astro check` 0 错误（8 hints）· 构建 **565 页**（清理移除过期 Radar 详情页后如实下降）· 内链 **26,252** 条 0 断链 · 站内单测 10/10 · 搜索索引 561 条 · Playwright 明/暗 × 3 视口（1440/390/360）× 4 页面 = 24 组合：横向溢出 0、JS 错误 0、`href="#"` 0；构建产物抽检首页 31 条卡片全部显示「信号 S1 / 状态 待核验」与来源徽章，详情页含权威等级 C 与两轴说明。

@@ -1,9 +1,11 @@
-"""uWine pipeline CLI: validate | run | report.
+"""uWine pipeline CLI: validate | run | report | collect | radar-quality.
 
 Usage:
   python3 -m pipelines.cli validate
   python3 -m pipelines.cli run [--dry-run]
   python3 -m pipelines.cli report [--dry-run]
+  python3 -m pipelines.cli collect [--dry-run] [--date YYYY-MM-DD]
+  python3 -m pipelines.cli radar-quality [--fix|--check] [--json]
 
 Dependencies: PyYAML and jsonschema (pip install pyyaml jsonschema).
 No network, no API keys.
@@ -355,6 +357,96 @@ def cmd_report(args) -> int:
     return 0
 
 
+def cmd_radar_quality(args) -> int:
+    """Inspect (and optionally clean) collected intelligence quality.
+
+    - default: recompute data/intelligence/quality-report.json + docs/radar/quality-report.md
+    - --fix: remove stale/duplicate leads from stored archives, regenerate
+      derived reports, then write the quality report with a cleanup record
+    - --check: recompute only; exit 1 when any quality gate fails
+    """
+    from pipelines.radar_quality import (
+        INTEL_DIR,
+        build_quality_report,
+        clean_intelligence,
+        read_cleanup_log,
+        write_quality_report,
+    )
+
+    if args.fix:
+        previous_cleanup = read_cleanup_log()
+        cleanup = clean_intelligence()
+        latest_path = INTEL_DIR / "latest.json"
+        data = json.loads(latest_path.read_text(encoding="utf-8"))
+        items = data.get("items") or []
+        # Keep derived reports in sync with the cleaned latest window.
+        from pipelines.intelligence_grading import grade_all_items, generate_daily_digest
+        from pipelines.intelligence_trends import generate_trend_report, load_recent_items
+        from pipelines.intelligence_verification import generate_verification_report, verify_all_items
+
+        verified = verify_all_items(items)
+        graded = grade_all_items(verified)
+        (INTEL_DIR / "graded-latest.json").write_text(
+            json.dumps(graded, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        (INTEL_DIR / "daily-digest.json").write_text(
+            json.dumps(generate_daily_digest(graded, top_n=10), ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8")
+        (INTEL_DIR / "verification-report.json").write_text(
+            json.dumps(generate_verification_report(verified), ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8")
+        (INTEL_DIR / "trend-report.json").write_text(
+            json.dumps(generate_trend_report(load_recent_items(days=7), days=7), ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8")
+        changed = bool(cleanup.get("files_touched")) or any(
+            cleanup.get(k, 0) for k in ("removed_stale", "removed_invalid_date", "removed_duplicates")
+        )
+        # A no-op re-run must not erase the record of the previous cleanup.
+        recorded_cleanup = cleanup if changed else (previous_cleanup or cleanup)
+        report = build_quality_report(
+            items,
+            latest_generated_at=data.get("generated_at"),
+            window_days=int(data.get("window_days") or 7),
+            cleanup=recorded_cleanup,
+        )
+        write_quality_report(report)
+    elif args.check:
+        latest_path = INTEL_DIR / "latest.json"
+        data = json.loads(latest_path.read_text(encoding="utf-8"))
+        report = build_quality_report(
+            data.get("items") or [],
+            latest_generated_at=data.get("generated_at"),
+            window_days=int(data.get("window_days") or 7),
+            cleanup=read_cleanup_log(),
+        )
+        if args.json:
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+        else:
+            print(json.dumps({"passed": report["passed"], "checks": report["checks"],
+                              "totals": report["totals"]}, ensure_ascii=False, indent=2))
+        return 0 if report["passed"] else 1
+    else:
+        from pipelines.radar_quality import write_report_for_latest
+        report = write_report_for_latest()
+
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        print(json.dumps({
+            "passed": report["passed"],
+            "checks": report["checks"],
+            "totals": report["totals"],
+            "dates": {k: report["dates"][k] for k in ("valid", "missing", "invalid", "future", "outside_window")},
+            "duplicates": {k: report["duplicates"][k] for k in ("group_count", "url_groups", "title_groups", "near_title_groups")},
+            "summaries": {k: report["summaries"][k] for k in ("complete", "incomplete", "completion_rate")},
+            "report": "data/intelligence/quality-report.json + docs/radar/quality-report.md",
+        }, ensure_ascii=False, indent=2))
+        if report.get("cleanup"):
+            c = report["cleanup"]
+            print(f"cleanup: stale={c['removed_stale']} invalid_date={c['removed_invalid_date']} "
+                  f"duplicates={c['removed_duplicates']} files={len(c['files_touched'])}")
+    return 0
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(prog="uwine-pipeline", description="uWine intelligence pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -366,6 +458,10 @@ def main(argv=None) -> int:
     p_col = sub.add_parser("collect", help="collect daily intelligence from configured RSS sources")
     p_col.add_argument("--dry-run", action="store_true")
     p_col.add_argument("--date", default=None, help="archive date YYYY-MM-DD (default: today UTC)")
+    p_rq = sub.add_parser("radar-quality", help="inspect / clean collected intelligence quality (dedupe, dates, summaries)")
+    p_rq.add_argument("--fix", action="store_true", help="remove stale/invalid/duplicate leads from stored archives")
+    p_rq.add_argument("--check", action="store_true", help="recompute only; exit 1 when a quality gate fails")
+    p_rq.add_argument("--json", action="store_true", help="print the full JSON report")
     args = parser.parse_args(argv)
     if args.command == "validate":
         return cmd_validate(args)
@@ -375,6 +471,8 @@ def main(argv=None) -> int:
         return cmd_report(args)
     if args.command == "collect":
         return cmd_collect(args)
+    if args.command == "radar-quality":
+        return cmd_radar_quality(args)
     return 2
 
 

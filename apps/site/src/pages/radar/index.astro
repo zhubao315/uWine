@@ -3,10 +3,12 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import SignalCard from '../../components/SignalCard.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StatusPill from '../../components/StatusPill.astro';
-import { getSignals, getIntel } from '../../lib/data';
+import SourceBadge from '../../components/SourceBadge.astro';
+import { getSignals, getIntel, getRadarQuality } from '../../lib/data';
 
 const signals = getSignals();
 const intel = getIntel();
+const quality = getRadarQuality();
 // Timeline grouping: recent collected items grouped by published date (desc).
 const dayMap = new Map<string, typeof intel.items>();
 for (const it of intel.items.slice(0, 30)) {
@@ -28,6 +30,35 @@ const href = (p: string) => `${base}${p}`;
     下半部分为证据分级信号系统：每条信号保留来源、证据、置信度并生成爱好者、商家、酒庄三个视角。
     奖项不等于需求，评分不等于价格；信号给出证据与适用范围，不替任何人做交易决定。
   </p>
+
+  <div class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-ink/78">
+    <span class="inline-flex flex-wrap items-center gap-1.5">
+      <span class="rounded bg-vine-dark px-2 py-0.5 font-bold text-ivory">信号 S1–S4</span>
+      <span aria-hidden="true">≠</span>
+      <span class="rounded bg-sun px-2 py-0.5 font-semibold text-ink">状态 待核验</span>
+    </span>
+    <span>信号等级 S1–S4 表示线索的内容属性；核验状态（待核验/已核验/有争议/已撤回）表示流程进度，二者独立展示、互不替代。来源徽章来自来源注册表（来源类型 · A/B/C 权威等级）。</span>
+    <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href="#tiers-heading">查看分级定义</a>
+  </div>
+
+  {quality && (
+    <section class="mt-5 rounded-lg border border-sun bg-parchment/60 p-4" aria-labelledby="quality-heading">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <h2 id="quality-heading" class="font-display text-base font-bold text-ink">采集质量快照</h2>
+        <span class:list={['rounded px-2 py-0.5 text-xs font-semibold', quality.passed ? 'bg-success text-ivory' : 'bg-danger text-ivory']}>
+          {quality.passed ? '质量门通过' : '存在待处理项'}
+        </span>
+        {quality.generated_at && <span class="text-xs text-ink/75">报告生成于 {quality.generated_at}（UTC）</span>}
+      </div>
+      <dl class="mt-2 grid grid-cols-2 gap-x-5 gap-y-1 text-xs sm:grid-cols-4">
+        <div><dt class="inline text-ink/75">重复组：</dt><dd class="inline font-semibold">{quality.duplicates?.group_count ?? 0}</dd></div>
+        <div><dt class="inline text-ink/75">日期有效：</dt><dd class="inline font-semibold">{quality.dates?.valid ?? 0} / {quality.totals?.items ?? intel.items.length}</dd></div>
+        <div><dt class="inline text-ink/75">摘要完整：</dt><dd class="inline font-semibold">{quality.summaries?.complete ?? 0} / {quality.totals?.items ?? intel.items.length}</dd></div>
+        <div><dt class="inline text-ink/75">实体标注：</dt><dd class="inline font-semibold">{quality.totals?.entities_tagged ?? 0} 条（{Math.round((quality.totals?.entity_coverage ?? 0) * 100)}%）</dd></div>
+      </dl>
+      <p class="mt-1.5 text-xs text-ink/75">质量引擎逐条校验 URL / 标题相似度去重、发布日期有效性与中文摘要完整性；条目仍为采集线索。</p>
+    </section>
+  )}
 
   <section class="mt-8" aria-labelledby="daily-heading">
     <div class="flex flex-wrap items-end justify-between gap-2">
@@ -57,10 +88,13 @@ const href = (p: string) => `${base}${p}`;
                   <h4 class="font-bold text-ink">
                     <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`radar/news/${it.item_id}/`)}>{it.title_zh || it.title}</a>
                   </h4>
-                  <span class="shrink-0"><StatusPill status="pending" tier="S1" /></span>
+                  <span class="shrink-0"><StatusPill status={it.status} tier={it.tier} labelled /></span>
                 </div>
                 {it.title_zh && it.title_zh !== it.title && <p class="mt-0.5 text-xs text-ink/72">原文：{it.title}</p>}
-                <p class="mt-1 text-xs text-ink/75">{it.publisher} · {(it.published_at ?? '').slice(0, 10) || '发布时间未提供'}</p>
+                <p class="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-ink/75">
+                  <span>{it.publisher} · {(it.published_at ?? '').slice(0, 10) || '发布时间未提供'}</span>
+                  <SourceBadge sourceId={it.source_id} />
+                </p>
                 {(it.summary_zh || it.summary_excerpt) && <p class="mt-2 text-sm text-ink/80">{it.summary_zh || it.summary_excerpt}</p>}
                 {(it.entities?.length ?? 0) > 0 && (
                   <p class="mt-2 flex flex-wrap gap-1">

@@ -1,14 +1,17 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { getIntelItemsAll, type IntelItem } from '../../../lib/data';
+import { getIntelItemsAll, getIntelSourceMeta, radarStatusLabel, type IntelItem } from '../../../lib/data';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import StatusPill from '../../../components/StatusPill.astro';
+import SourceBadge from '../../../components/SourceBadge.astro';
 
 export function getStaticPaths() {
   return getIntelItemsAll().map((item) => ({ params: { id: item.item_id }, props: { item } }));
 }
 
 const { item } = Astro.props as { item: IntelItem };
+const sourceMeta = getIntelSourceMeta()[item.source_id];
+const statusText = radarStatusLabel(item.status);
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
 
@@ -36,7 +39,7 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
   <article class="mt-6">
     <div class="flex flex-wrap items-start justify-between gap-3">
       <h1 class="max-w-3xl font-display text-3xl font-bold text-ink">{displayTitle}</h1>
-      <span class="shrink-0"><StatusPill status="pending" tier="S1" /></span>
+      <span class="shrink-0"><StatusPill status={item.status} tier={item.tier} labelled /></span>
     </div>
     {item.title_zh && item.title_zh !== item.title && (
       <p class="mt-2 text-sm text-ink/75">原文标题：{item.title}</p>
@@ -66,15 +69,25 @@ const newsUrl = (id: string) => href(`radar/news/${id}/`);
       <h2 id="meta-heading" class="font-display text-xl font-bold text-ink">出处与核验状态</h2>
       <dl class="mt-3 grid gap-x-8 gap-y-2 rounded-lg border border-sun bg-white/60 p-5 text-sm sm:grid-cols-2">
         <div><dt class="inline font-semibold text-ink">发布方：</dt><dd class="inline">{item.publisher}</dd></div>
+        <div>
+          <dt class="inline font-semibold text-ink">来源徽章：</dt>
+          <dd class="inline"><SourceBadge sourceId={item.source_id} /></dd>
+        </div>
         <div><dt class="inline font-semibold text-ink">发布时间：</dt><dd class="inline">{item.published_at ?? '（源未提供）'}</dd></div>
         <div><dt class="inline font-semibold text-ink">采集时间：</dt><dd class="inline">{item.captured_at ?? '—'}</dd></div>
         <div><dt class="inline font-semibold text-ink">事件发生时间：</dt><dd class="inline text-ink/78">源数据未提供独立事件时间字段，请以原文表述为准</dd></div>
         <div><dt class="inline font-semibold text-ink">条目语言：</dt><dd class="inline">{item.language ?? '—'}</dd></div>
         <div class="sm:col-span-2">
-          <dt class="inline font-semibold text-ink">条目状态：</dt>
-          <dd class="inline">S1 信息动态线索——引用为事实前请打开原文核实。</dd>
+          <dt class="inline font-semibold text-ink">状态与分级：</dt>
+          <dd class="mt-1 flex flex-wrap items-center gap-2">
+            <StatusPill status={item.status} tier={item.tier} labelled />
+            <span class="text-xs text-ink/78">信号等级 {item.tier}（内容属性）与核验状态「{statusText}」（流程属性）独立展示、互不替代；条目为采集线索，引用为事实前请打开原文核实。</span>
+          </dd>
         </div>
       </dl>
+      <p class="mt-2 text-xs text-ink/75">
+        来源徽章说明：{sourceMeta?.name ?? '已登记来源'} · 类型 {sourceMeta?.type_label ?? '其他来源'}{sourceMeta?.authority_level ? ` · 权威等级 ${sourceMeta.authority_level}` : ''}。权威等级 A = 官方事实与统计；B = 专业媒体、专家或授权商业服务；C = 社交与发现线索（须复核）。
+      </p>
       <p class="mt-4">
         <a
           class="inline-block rounded bg-vine-dark px-5 py-2.5 font-semibold text-ivory hover:bg-vine"
