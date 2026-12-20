@@ -337,4 +337,30 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 
 ---
 
+## R21 — 源素材补全整合（2026-12-20）✅ `fbf362b`
+
+**背景**：用户报告 `/home/hermes/BaiduNetdisk/Zhu_Bao_md/` 有内容更新。全量哈希核验（4,121 文件逐一 SHA-256）确认与 12-18 盘点逐字节一致；但对照 manifest 发现胡米亚 DOP 品鉴会 #6/#8/#9 三家酒庄的「缺失下载」已以 markdown 字幕形式到达（#7 San Dionisio 仍缺）。另有德国酒款单页（Thörle）与加州可持续种植两份教育材料未整合。
+
+**批次 A — 胡米亚酒庄补齐**：
+- 新增 3 家酒庄实体：`winery-madrid-romero`（卡什山谷自然保护区；Monastrell + 15% Syrah）、`winery-bsi`（根瘤蚜前 Pie Franco 老藤 30 年以上——重要农艺史实，字幕口径待复核）、`winery-olivares`（Monastrell + 歌海娜 + 西拉）。
+- 转录归档 `data/assets/betterwine/transcripts/{madrid-romero,bsi,olivares}.txt`；manifest `jumilla_missing_download` 更新为仅 #7。
+- 全部 `verification_status: pending`、坐标沿用胡米亚镇区近似值（诚实标注未核验）。
+
+**批次 B — Thörle 葡萄园数据增补**：
+- `estates.vineyard_details.Hölle`：南坡、海拔 150–225 米、谷地升温快 + 防风小气候、白垩质土壤高石灰石含量（酒款单页口径）。
+- `estates.winemaking_notes`：手工采摘、30 小时皮浸渍、600 升老桶自然发酵、约 9 个月陈酿（自述信息待复核标注）。
+
+**批次 C — 资料库新条目**：
+- `content-california-sustainable-winegrowing`：合并 CSWA 2013 计划手册 + 2020 生态理由文件；CSWP 沿革、CCSW-Certified 认证要点、Certified Wine Logo（2017 年份起 85%/100% 规则）、葡萄园/酒庄实践、与有机/生物动力法关系。
+- **双源口径差异披露**：准则条目数 191（2020）vs 200+（2013），并列呈现不裁决；「全球领先」为来源自述口径；参与数字标注 2013 时点。
+- grade B / licensed / official source_type；机构邮箱按治理规则 `[联系方式从略]`。
+
+**排除项（治理规则）**：报价单/价格表、单一酒庄商业推广画册（如意顶汇 HOLD）、威士忌课程（超出葡萄酒范围）、损坏/空文件、苏富比百科全书全文（版权边界：仅书目信息）。VP 酒庄（Val des Pins）核实为前轮已完整入库，无需重复。
+
+**验证链**：pipelines.cli validate OK · 410 测试 OK · astro check 0 错误 · 构建 807 页 · 33,300 链接 0 断链 · 搜索索引 697 条（4 新条目全部入索引）· 胡米亚产区页正确列出新酒庄。
+
+**推送备注**：远端自动化已先行推送同日雷达数据（851ff45/b548282），本地重复采集提交弃用、整合提交 cherry-pick 至远端之上，保持单一权威历史。
+
+---
+
 ## 🏁 20 轮迭代计划全部完成
