@@ -55,7 +55,11 @@
         "estates": {
           "vineyards": "Hölle / Schlossberg / Probstey 三特级园 + 村级与酒庄级地块",
           "soils": "白垩-石灰岩为主，混黏土与壤土；Probstey 为黄沙与石灰岩（单页口径）",
-          "levels": "Gutswein 酒庄级 / Ortswein 村级 / 单一园特级园；Auslese、Beerenauslese、Spätlese 按-Prädikat 分级"
+          "levels": "Gutswein 酒庄级 / Ortswein 村级 / 单一园特级园；Auslese、Beerenauslese、Spätlese 按-Prädikat 分级",
+          "vineyard_details": {
+            "Hölle": "位于绍尔海姆（Saulheim）镇以西两座小山之间的南坡，海拔 150–225 米；谷地位置升温极快，具防风小气候。白垩质土壤石灰石含量最高，混黏土与壤土。（酒款单页口径，2026-12-20 补充）"
+          },
+          "winemaking_notes": "手工采摘（10 月底完熟）；压榨前葡萄皮浸渍 30 小时以萃取风味化合物；600 升德国老橡木桶中自然发酵（部分桶龄达 50 年）；陈酿约 9 个月。（酒款单页口径，自述信息待复核）"
         },
         "wines": [
           {
@@ -267,7 +271,7 @@
         "src-wikidata"
       ],
       "license_status": "restricted",
-      "updated_at": "2026-12-16T00:00:00Z",
+      "updated_at": "2026-12-20T00:00:00Z",
       "notes": "位于莱茵黑森绍尔海姆的家族酒庄；三块特级园 Hölle（150–225m 南坡、白垩石灰岩）、Schlossberg（170–230m 西坡、重黏土）、Probstey（南坡坡度达35%、黄沙石灰岩，13世纪修道院文献）及村级/酒庄级系列。15 张酒款单页拆解建档。"
     },
     {

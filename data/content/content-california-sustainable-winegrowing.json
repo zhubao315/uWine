@@ -1,0 +1,27 @@
+{
+  "id": "content-california-sustainable-winegrowing",
+  "slug": "california-sustainable-winegrowing",
+  "content_type": "guide",
+  "title": "加州可持续葡萄酒种植计划（CSWP）：认证体系与实践摘要",
+  "language": "zh-CN",
+  "category": "sustainability",
+  "summary": "基于加州可持续葡萄酒联盟（CSWA）两份官方教育材料（2013 计划手册 + 2020 生态理由文件）的事实摘要：CSWP 认证体系、《加州可持续葡萄酒种植准则》评估框架、葡萄园与酒庄可持续实践、与有机/生物动力法的关系。不含商业酒款推荐。",
+  "published_at": "2026-12-20",
+  "updated_at": "2026-12-20",
+  "author": "uWine 整理",
+  "source_type": "official",
+  "quality_grade": "B",
+  "verification_notes": "来源为 CSWA 官方教育材料（用户收藏，2013/2020 两个时点）。准则条目数两处口径不一（191 条 vs 200+ 项实践），按原文并列呈现、不做裁决。「全球领先」表述为来源自述口径。参与数字（1,800+ 酒庄/11,000+ 参与者）为 2013 手册时点数据，现行数字待 CSWA 复核。",
+  "license_status": "licensed",
+  "related_topics": [
+    "california",
+    "sustainability",
+    "winegrowing-practices",
+    "certification"
+  ],
+  "related_regions": [],
+  "citations": [
+    "California Sustainable Winegrowing Program 计划手册（swpbrochure2013，CSWA 教育材料，2013）",
+    "Top Reasons California Wine Is an Eco-Friendly Choice（TopReasonsCAWinesEco2020-WI1，2020）"
+  ]
+}
