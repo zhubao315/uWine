@@ -1698,3 +1698,20 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **来源限制**：普朗/福尔拉茨/平古斯条目较短，面积、品种等字段如实留空；埃伯巴赫条目是修道院建筑条目，不据此编造酿酒参数。
 - **计数**：酒庄 97→101，Atlas 实体 377→381，关系边 454→458，图片资产 399→401（版权台账 191→193），页面 607→611。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 611 页构建 · 图片审计 401 条 0 硬错误 · 版权台账 193 条 0 许可不一致 · 无障碍 611 页 0 问题。
+
+---
+
+## 维护（R61 后）— 第四批名庄：威利·舍费尔、弗里茨·哈格、阿尔多·孔特诺、巴托洛·马斯卡雷洛（2026-12-21）
+
+| 酒庄 | 母产区 | 要点 |
+|---|---|---|
+| 威利·舍费尔 Weingut Willi Schaefer | region-mosel | Graach；摩泽尔生产商；坐标 Wikidata |
+| 弗里茨·哈格 Weingut Fritz Haag | region-mosel | Brauneberg；摩泽尔生产商；坐标 Wikidata |
+| 阿尔多·孔特诺 Poderi Aldo Conterno | appellation-barolo | Monforte d’Alba；巴罗洛；Aldo Conterno（1931–2012） |
+| 巴托洛·马斯卡雷洛 Bartolo Mascarello | appellation-barolo | Cantina Mascarello；1945 年入行；巴罗洛 |
+
+- **排除的错误候选**：`Fontanafredda` 条目是同名弗留利市镇（人口约 1.2 万），不是酒庄，未登记。
+- **进度**：摩泽尔 4、巴罗洛 3 达标；莱茵高 3；杜罗河岸 2、巴巴莱斯科 2、麦克拉伦谷 2、麦波 3（干露/安杜拉加/圣丽塔所在的 Maipo 已达 3? 实为 2）。其余继续。
+- **深度说明**：两处巴罗洛条目是人物条目（酿酒师），只记录条目中明确陈述的酒庄信息；面积、品种等未取得字段留空，不猜测。
+- **计数**：酒庄 101→105，Atlas 实体 381→385，关系边 458→462，页面 611→615（无新增图片，图片资产仍 401，版权台账 193）。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 615 页构建 · 图片审计 401 条 0 硬错误 · 无障碍 615 页 0 问题。

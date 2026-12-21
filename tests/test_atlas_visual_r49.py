@@ -103,9 +103,9 @@ class TestBuiltAtlasPages(unittest.TestCase):
     def test_index_shows_real_coverage(self):
         html = (DIST / "atlas" / "index.html").read_text(encoding="utf-8")
         self.assertIn("图片档案覆盖", html)
-        self.assertIn("253 / 381", html)
+        self.assertIn("253 / 385", html)
         self.assertIn("235 / 254", html)
-        self.assertIn("18 / 101", html)
+        self.assertIn("18 / 105", html)
 
 
 if __name__ == "__main__":

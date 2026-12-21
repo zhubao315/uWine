@@ -39,7 +39,7 @@ class TestRealImageAudit(unittest.TestCase):
         self.assertEqual(cov["grapes_with_leaf"], 18)
         self.assertEqual(cov["articles_with_completed_diagram"], 24)
         self.assertEqual((cov["regions_with_image"], cov["regions_total"]), (235, 280))
-        self.assertEqual((cov["wineries_with_image"], cov["wineries_total"]), (18, 101))
+        self.assertEqual((cov["wineries_with_image"], cov["wineries_total"]), (18, 105))
 
     def test_every_local_file_is_registered_and_sized(self):
         local = [a for a in self.result["assets"] if a.get("file")]

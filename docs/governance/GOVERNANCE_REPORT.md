@@ -301,10 +301,10 @@
 | `datapoint_cited` | 74 |
 | `datapoint_institution` | 16 |
 | `datapoint_unverified` | 6 |
-| `entities_with_centroid` | 381 |
-| `entity_pending` | 161 |
+| `entities_with_centroid` | 385 |
+| `entity_pending` | 165 |
 | `entity_verified` | 220 |
-| `manual_approx_centroid` | 167 |
+| `manual_approx_centroid` | 169 |
 | `verified_but_approx_centroid` | 55 |
 
 - `verified` 实体必须有 `source_ids`；坐标必须声明 `centroid_source`，`manual-approx` 前缀即近似坐标（Atlas 页对含 caveat 字段降级展示）。
