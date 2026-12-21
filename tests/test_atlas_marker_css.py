@@ -37,7 +37,11 @@ class TestAtlasMarkerCss(unittest.TestCase):
             self.skipTest("site build not present")
         css = "\n".join(p.read_text(encoding="utf-8") for p in (DIST / "_astro").glob("*.css"))
         flat = re.sub(r"\s+", "", css)
-        self.assertIn(".maplibregl-marker{position:absolute", flat)
+        # Property order in minified CSS is not stable across toolchain versions:
+        # assert on the rule's declarations, not on their order.
+        marker_rule = re.search(r"\.maplibregl-marker\{([^}]*)\}", flat)
+        self.assertIsNotNone(marker_rule, "MapLibre marker rule missing from built CSS")
+        self.assertIn("position:absolute", marker_rule.group(1))
         map_rule = re.search(r"\.maplibregl-map\{([^}]*)\}", flat)
         self.assertIsNotNone(map_rule)
         self.assertIn("overflow:hidden", map_rule.group(1))
