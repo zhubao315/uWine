@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">桃红葡萄酒酿造流程（Rosé Production）</title>
+  <desc id="desc">三种常见桃红工艺并列：直接压榨、放血法与红白混酿。每一步标注中英文，并说明颜色主要来自短暂皮接触；具体比例与法规因产区而异。</desc>
+
+  <defs>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#3E6350"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="600" fill="#FFF8EC"/>
+  <text x="400" y="34" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="22" font-weight="bold" fill="#263A34">桃红葡萄酒酿造流程 <tspan font-size="14" font-weight="normal" fill="#3E6350">Rosé Production</tspan></text>
+  <text x="400" y="54" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="11" fill="#5C5142">三条常见路径并列 · 颜色深浅由皮接触时间与温度决定 · 具体允许的方法与比例以产区法规为准</text>
+
+  <!-- column 1 -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif">
+    <rect x="55" y="78" width="210" height="34" rx="8" fill="#F4F0E7" stroke="#A85C48" stroke-width="1.6"/>
+    <text x="160" y="94" text-anchor="middle" font-size="13" font-weight="bold" fill="#263A34">直接压榨</text>
+    <text x="160" y="106" text-anchor="middle" font-size="9" fill="#A85C48">Direct press</text>
+
+    <g>
+      <rect x="70" y="132" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="160" y="150" text-anchor="middle" font-size="11" fill="#263A34">采收 <tspan font-size="8.5" fill="#3E6350">Harvest</tspan></text>
+      <line x1="160" y1="160" x2="160" y2="170" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="70" y="172" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="160" y="190" text-anchor="middle" font-size="11" fill="#263A34">快速压榨 <tspan font-size="8.5" fill="#3E6350">Gentle pressing</tspan></text>
+      <line x1="160" y1="200" x2="160" y2="210" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="70" y="212" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="160" y="230" text-anchor="middle" font-size="11" fill="#263A34">低温澄清 <tspan font-size="8.5" fill="#3E6350">Cold settling</tspan></text>
+      <line x1="160" y1="240" x2="160" y2="250" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="70" y="252" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="160" y="270" text-anchor="middle" font-size="11" fill="#263A34">控温发酵 <tspan font-size="8.5" fill="#3E6350">Fermentation</tspan></text>
+      <line x1="160" y1="280" x2="160" y2="290" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="70" y="292" width="180" height="28" rx="5" fill="#263A34" stroke="#263A34"/>
+      <text x="160" y="310" text-anchor="middle" font-size="11" fill="#FFF8EC">装瓶 <tspan font-size="8.5" fill="#D9E3D8">Bottling</tspan></text>
+    </g>
+    <text x="160" y="342" text-anchor="middle" font-size="9" fill="#5C5142">皮接触最短，风格最清爽</text>
+  </g>
+
+  <!-- column 2 -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif">
+    <rect x="295" y="78" width="210" height="34" rx="8" fill="#F4F0E7" stroke="#A85C48" stroke-width="1.6"/>
+    <text x="400" y="94" text-anchor="middle" font-size="13" font-weight="bold" fill="#263A34">放血法</text>
+    <text x="400" y="106" text-anchor="middle" font-size="9" fill="#A85C48">Saignée</text>
+
+    <g>
+      <rect x="310" y="132" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="400" y="150" text-anchor="middle" font-size="11" fill="#263A34">红葡萄短浸渍 <tspan font-size="8.5" fill="#3E6350">Short maceration</tspan></text>
+      <line x1="400" y1="160" x2="400" y2="170" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="310" y="172" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="400" y="190" text-anchor="middle" font-size="11" fill="#263A34">放出部分果汁 <tspan font-size="8.5" fill="#3E6350">Bleeding juice</tspan></text>
+      <line x1="400" y1="200" x2="400" y2="210" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="310" y="212" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="400" y="230" text-anchor="middle" font-size="11" fill="#263A34">发酵 <tspan font-size="8.5" fill="#3E6350">Fermentation</tspan></text>
+      <line x1="400" y1="240" x2="400" y2="250" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="310" y="252" width="180" height="28" rx="5" fill="#263A34" stroke="#263A34"/>
+      <text x="400" y="270" text-anchor="middle" font-size="11" fill="#FFF8EC">装瓶 <tspan font-size="8.5" fill="#D9E3D8">Bottling</tspan></text>
+    </g>
+    <text x="400" y="342" text-anchor="middle" font-size="9" fill="#5C5142">剩余红汁更浓缩；桃红是“副产品”路径</text>
+  </g>
+
+  <!-- column 3 -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif">
+    <rect x="535" y="78" width="210" height="34" rx="8" fill="#F4F0E7" stroke="#A85C48" stroke-width="1.6"/>
+    <text x="640" y="94" text-anchor="middle" font-size="13" font-weight="bold" fill="#263A34">红白混酿</text>
+    <text x="640" y="106" text-anchor="middle" font-size="9" fill="#A85C48">Blending</text>
+
+    <g>
+      <rect x="550" y="132" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="640" y="150" text-anchor="middle" font-size="11" fill="#263A34">红葡萄酒 + 白葡萄酒 <tspan font-size="8.5" fill="#3E6350">Red + white</tspan></text>
+      <line x1="640" y1="160" x2="640" y2="170" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="550" y="172" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="640" y="190" text-anchor="middle" font-size="11" fill="#263A34">按比例混合 <tspan font-size="8.5" fill="#3E6350">Blend ratio</tspan></text>
+      <line x1="640" y1="200" x2="640" y2="210" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="550" y="212" width="180" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="640" y="230" text-anchor="middle" font-size="11" fill="#263A34">稳定与调整 <tspan font-size="8.5" fill="#3E6350">Stabilization</tspan></text>
+      <line x1="640" y1="240" x2="640" y2="250" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="550" y="252" width="180" height="28" rx="5" fill="#263A34" stroke="#263A34"/>
+      <text x="640" y="270" text-anchor="middle" font-size="11" fill="#FFF8EC">装瓶 <tspan font-size="8.5" fill="#D9E3D8">Bottling</tspan></text>
+    </g>
+    <text x="640" y="342" text-anchor="middle" font-size="9" fill="#5C5142">欧盟等产区对混酿桃红有严格限制</text>
+  </g>
+
+  <!-- shared notes -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif" font-size="10" fill="#5C5142">
+    <rect x="55" y="372" width="690" height="118" rx="8" fill="#F4F0E7" stroke="#D9C9A6"/>
+    <text x="70" y="394" font-size="11.5" font-weight="bold" fill="#263A34">共同要点 Common principles</text>
+    <text x="70" y="414">· 颜色来自葡萄皮中的花青素；桃红的皮接触通常只有数小时，而非红葡萄酒的数天到数周。</text>
+    <text x="70" y="432">· 防氧化与低温处理对保持新鲜果香更关键；最终甜度（干型到甜型）随发酵管理与法规而异。</text>
+    <text x="70" y="450">· 同一片葡萄园可以做红、桃红或白：决定因素主要是浸皮时间、压榨时机与是否混酿。</text>
+    <text x="70" y="468">· 本条只讲工艺框架；具体比例、允许方法与标签规则必须以目标产区法规为准（未在此给出数值）。</text>
+  </g>
+
+  <g font-family="'Noto Sans SC', Arial, sans-serif" font-size="9.5" fill="#5C5142">
+    <line x1="90" y1="516" x2="118" y2="516" stroke="#3E6350"/>
+    <text x="124" y="519">流程步骤</text>
+    <rect x="230" y="509" width="34" height="13" rx="3" fill="#263A34"/>
+    <text x="272" y="519">终点步骤（装瓶）</text>
+    <text x="90" y="540">三条路径不是等价选择：直接压榨通常更清爽，放血法更浓郁，混酿受法规限制最大。</text>
+  </g>
+
+  <text x="40" y="584" font-family="'Noto Sans SC', Arial, sans-serif" font-size="10" fill="#5C5142">uWine 原创图解 · 通用工艺框架，不代表任一酒庄的标准操作 · CC BY-SA 4.0</text>
+</svg>

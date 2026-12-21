@@ -2,7 +2,7 @@
   "meta": {
     "generated_by": "scripts/image_audit.py",
     "note": "派生清单：来源、许可与署名以 data/seed 中的原始登记为准；本文件不得手工编辑。",
-    "assets": 321
+    "assets": 324
   },
   "assets": [
     {
@@ -396,6 +396,48 @@
       "sha256": "c57f420fdb610d61766b8bf71eb6920c3c019d4a29b91cb9671606e8fcbe0ce2"
     },
     {
+      "id": "knowledge-WM-002-DIAG-RED-PROCESS",
+      "file": "images/knowledge/red-winemaking-process.svg",
+      "title": "红葡萄酒酿造流程",
+      "alt": "红葡萄酒流程：采收、分选、去梗破碎、冷浸渍、带皮发酵、酒帽管理、压榨、苹乳发酵、陈酿、澄清稳定、装瓶；旁注整串发酵、二氧化碳浸渍、放血法与压帽淋皮。",
+      "category": "scientific",
+      "entity_ids": [
+        "article:WM-002"
+      ],
+      "source": "原创 SVG（uWine Knowledge Team）",
+      "author": "uWine Knowledge Team",
+      "license": "CC BY-SA 4.0",
+      "credit": "uWine Knowledge Team",
+      "usage": "editorial",
+      "status": "completed",
+      "format": "svg",
+      "width": 800,
+      "height": 600,
+      "bytes": 9853,
+      "sha256": "fad027fdee7f7d867e58924fad91c35f824ff813fdfa18f79f8d44461d00f304"
+    },
+    {
+      "id": "knowledge-WM-002-DIAG-ROSE-PROCESS",
+      "file": "images/knowledge/rose-winemaking-process.svg",
+      "title": "桃红葡萄酒酿造流程",
+      "alt": "桃红三条路径并列：直接压榨、放血法与红白混酿，各自列出步骤并说明颜色来自短暂皮接触。",
+      "category": "scientific",
+      "entity_ids": [
+        "article:WM-002"
+      ],
+      "source": "原创 SVG（uWine Knowledge Team）",
+      "author": "uWine Knowledge Team",
+      "license": "CC BY-SA 4.0",
+      "credit": "uWine Knowledge Team",
+      "usage": "editorial",
+      "status": "completed",
+      "format": "svg",
+      "width": 800,
+      "height": 600,
+      "bytes": 8617,
+      "sha256": "aa1c5077cac552f6038c93b624d44a476fa4a7478df470d4342f6dce1a775873"
+    },
+    {
       "id": "knowledge-WM-003-WM-003-D1",
       "file": "images/knowledge/white-winemaking-process.svg",
       "title": "白葡萄酒酿造流程与决策点",
@@ -499,6 +541,27 @@
       "height": 540,
       "bytes": 9429,
       "sha256": "5d259820c525dd482f4b064bf10e1f9242238c38fec1861adb048c49750ac5a4"
+    },
+    {
+      "id": "knowledge-WM-007-DIAG-FORTIFIED-PROCESS",
+      "file": "images/knowledge/fortified-wine-process.svg",
+      "title": "强化葡萄酒工艺流程",
+      "alt": "强化酒流程：采收、发酵、监测糖度、加入葡萄酒精、停止发酵保留残糖、陈酿、装瓶；右侧示意曲线显示强化时点决定甜型或干型。",
+      "category": "scientific",
+      "entity_ids": [
+        "article:WM-007"
+      ],
+      "source": "原创 SVG（uWine Knowledge Team）",
+      "author": "uWine Knowledge Team",
+      "license": "CC BY-SA 4.0",
+      "credit": "uWine Knowledge Team",
+      "usage": "editorial",
+      "status": "completed",
+      "format": "svg",
+      "width": 800,
+      "height": 600,
+      "bytes": 8343,
+      "sha256": "1ac1385ada068cbc8b1defa8978196d5c03253a14b9ed593f693fbb5436eb9c7"
     },
     {
       "id": "knowledge-WM-008-WM-008-D1",

@@ -50,6 +50,26 @@
       "alt": "三块分别说明温度、酒精浓度与果实状态的作用，下方列出常见组合与结果。",
       "caption": "工艺无法弥补采收判断；表中为机制描述，不含普适参数。",
       "status": "completed"
+    },
+    {
+      "id": "DIAG-RED-PROCESS",
+      "title_zh": "红葡萄酒酿造流程",
+      "title_en": "Red Wine Production Flow",
+      "type": "diagram",
+      "src": "/images/knowledge/red-winemaking-process.svg",
+      "alt": "红葡萄酒流程：采收、分选、去梗破碎、冷浸渍、带皮发酵、酒帽管理、压榨、苹乳发酵、陈酿、澄清稳定、装瓶；旁注整串发酵、二氧化碳浸渍、放血法与压帽淋皮。",
+      "caption": "通用工艺框架，实线为常见必需步骤、虚线为可选；浸皮时间与萃取强度决定风格，不代表任一酒庄的标准操作。",
+      "status": "completed"
+    },
+    {
+      "id": "DIAG-ROSE-PROCESS",
+      "title_zh": "桃红葡萄酒酿造流程",
+      "title_en": "Rosé Production Paths",
+      "type": "diagram",
+      "src": "/images/knowledge/rose-winemaking-process.svg",
+      "alt": "桃红三条路径并列：直接压榨、放血法与红白混酿，各自列出步骤并说明颜色来自短暂皮接触。",
+      "caption": "三条路径不是等价选择；允许的方法与混酿比例以产区法规为准，图中不给出数值。",
+      "status": "completed"
     }
   ],
   "data_points": [

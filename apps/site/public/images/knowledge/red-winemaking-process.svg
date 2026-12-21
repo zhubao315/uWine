@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">红葡萄酒酿造流程（Red Wine Production）</title>
+  <desc id="desc">从采收、分选、去梗破碎、发酵前浸渍、带皮酒精发酵、酒帽管理、压榨、苹乳发酵、陈酿、澄清稳定到装瓶的流程；虚线框为可选工艺，旁注整串发酵、二氧化碳浸渍、放血法与压帽/淋皮。</desc>
+
+  <defs>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#3E6350"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="600" fill="#FFF8EC"/>
+  <text x="400" y="34" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="22" font-weight="bold" fill="#263A34">红葡萄酒酿造流程 <tspan font-size="14" font-weight="normal" fill="#3E6350">Red Wine Production</tspan></text>
+  <text x="400" y="54" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="11" fill="#5C5142">通用框架示意 · 实线为常见必需步骤，虚线为可选 · 顺序、时长与温度因酒庄与风格而异</text>
+
+  <!-- main spine -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif">
+    <!-- step template: box + number + zh + en -->
+    <g>
+      <rect x="300" y="84" width="200" height="30" rx="6" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.4"/>
+      <circle cx="316" cy="99" r="9" fill="#B69B64"/><text x="316" y="102.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">1</text>
+      <text x="332" y="96" font-size="12" font-weight="bold" fill="#263A34">采收</text>
+      <text x="332" y="108" font-size="8.5" fill="#3E6350">Harvest · 成熟度判断</text>
+    </g>
+    <line x1="400" y1="114" x2="400" y2="122" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="124" width="200" height="30" rx="6" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.4"/>
+      <circle cx="316" cy="139" r="9" fill="#B69B64"/><text x="316" y="142.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">2</text>
+      <text x="332" y="136" font-size="12" font-weight="bold" fill="#263A34">分选</text>
+      <text x="332" y="148" font-size="8.5" fill="#3E6350">Sorting · 去除霉果与杂物</text>
+    </g>
+    <line x1="400" y1="154" x2="400" y2="162" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="164" width="200" height="30" rx="6" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.4"/>
+      <circle cx="316" cy="179" r="9" fill="#B69B64"/><text x="316" y="182.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">3</text>
+      <text x="332" y="176" font-size="12" font-weight="bold" fill="#263A34">去梗 / 破碎</text>
+      <text x="332" y="188" font-size="8.5" fill="#3E6350">Destemming &amp; crush（可整串）</text>
+    </g>
+    <line x1="400" y1="194" x2="400" y2="202" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="204" width="200" height="30" rx="6" fill="#FFF8EC" stroke="#745D34" stroke-width="1.2" stroke-dasharray="5 3"/>
+      <circle cx="316" cy="219" r="9" fill="#B69B64"/><text x="316" y="222.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">4</text>
+      <text x="332" y="216" font-size="12" font-weight="bold" fill="#263A34">冷浸渍（可选）</text>
+      <text x="332" y="228" font-size="8.5" fill="#3E6350">Cold soak · 萃取颜色与果香</text>
+    </g>
+    <line x1="400" y1="234" x2="400" y2="242" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="244" width="200" height="30" rx="6" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.4"/>
+      <circle cx="316" cy="259" r="9" fill="#B69B64"/><text x="316" y="262.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">5</text>
+      <text x="332" y="256" font-size="12" font-weight="bold" fill="#263A34">酒精发酵（带皮）</text>
+      <text x="332" y="268" font-size="8.5" fill="#3E6350">Alcoholic fermentation · 控温</text>
+    </g>
+    <line x1="400" y1="274" x2="400" y2="282" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="284" width="200" height="30" rx="6" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.4"/>
+      <circle cx="316" cy="299" r="9" fill="#B69B64"/><text x="316" y="302.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">6</text>
+      <text x="332" y="296" font-size="12" font-weight="bold" fill="#263A34">酒帽管理</text>
+      <text x="332" y="308" font-size="8.5" fill="#3E6350">Cap management · 压帽/淋皮</text>
+    </g>
+    <line x1="400" y1="314" x2="400" y2="322" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="324" width="200" height="30" rx="6" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.4"/>
+      <circle cx="316" cy="339" r="9" fill="#B69B64"/><text x="316" y="342.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">7</text>
+      <text x="332" y="336" font-size="12" font-weight="bold" fill="#263A34">压榨</text>
+      <text x="332" y="348" font-size="8.5" fill="#3E6350">Pressing · 分离皮渣与酒液</text>
+    </g>
+    <line x1="400" y1="354" x2="400" y2="362" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="364" width="200" height="30" rx="6" fill="#FFF8EC" stroke="#745D34" stroke-width="1.2" stroke-dasharray="5 3"/>
+      <circle cx="316" cy="379" r="9" fill="#B69B64"/><text x="316" y="382.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">8</text>
+      <text x="332" y="376" font-size="12" font-weight="bold" fill="#263A34">苹乳发酵（可选）</text>
+      <text x="332" y="388" font-size="8.5" fill="#3E6350">MLF · 降酸、增加圆润感</text>
+    </g>
+    <line x1="400" y1="394" x2="400" y2="402" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="404" width="200" height="30" rx="6" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.4"/>
+      <circle cx="316" cy="419" r="9" fill="#B69B64"/><text x="316" y="422.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">9</text>
+      <text x="332" y="416" font-size="12" font-weight="bold" fill="#263A34">陈酿</text>
+      <text x="332" y="428" font-size="8.5" fill="#3E6350">Aging · 橡木桶/不锈钢/酒泥</text>
+    </g>
+    <line x1="400" y1="434" x2="400" y2="442" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="444" width="200" height="30" rx="6" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.4"/>
+      <circle cx="316" cy="459" r="9" fill="#B69B64"/><text x="316" y="462.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">10</text>
+      <text x="332" y="456" font-size="12" font-weight="bold" fill="#263A34">澄清与稳定</text>
+      <text x="332" y="468" font-size="8.5" fill="#3E6350">Fining · 下胶/冷稳/过滤</text>
+    </g>
+    <line x1="400" y1="474" x2="400" y2="482" stroke="#3E6350" marker-end="url(#ar)"/>
+    <g>
+      <rect x="300" y="484" width="200" height="30" rx="6" fill="#263A34" stroke="#263A34"/>
+      <circle cx="316" cy="499" r="9" fill="#B69B64"/><text x="316" y="502.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFF8EC">11</text>
+      <text x="332" y="496" font-size="12" font-weight="bold" fill="#FFF8EC">装瓶</text>
+      <text x="332" y="508" font-size="8.5" fill="#D9E3D8">Bottling · 瓶陈后上市</text>
+    </g>
+  </g>
+
+  <!-- side annotations -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif" font-size="9.5" fill="#5C5142">
+    <line x1="300" y1="179" x2="252" y2="179" stroke="#B69B64" stroke-dasharray="3 2"/>
+    <text x="248" y="176" text-anchor="end" font-weight="bold" fill="#263A34">整串发酵 Whole cluster</text>
+    <text x="248" y="188" text-anchor="end">保留部分果梗，改变结构与香气</text>
+
+    <line x1="300" y1="219" x2="252" y2="219" stroke="#B69B64" stroke-dasharray="3 2"/>
+    <text x="248" y="216" text-anchor="end" font-weight="bold" fill="#263A34">二氧化碳浸渍 Carbonic</text>
+    <text x="248" y="228" text-anchor="end">整串缺氧发酵，果香更突出（可选）</text>
+
+    <line x1="500" y1="219" x2="548" y2="219" stroke="#B69B64" stroke-dasharray="3 2"/>
+    <text x="552" y="216" font-weight="bold" fill="#263A34">放血法 Saignée</text>
+    <text x="552" y="228">放出部分果汁做桃红，红汁更浓缩</text>
+
+    <line x1="500" y1="299" x2="548" y2="299" stroke="#B69B64" stroke-dasharray="3 2"/>
+    <text x="552" y="296" font-weight="bold" fill="#263A34">压帽 / 淋皮</text>
+    <text x="552" y="308">Punch down / pump over：控制萃取</text>
+
+    <line x1="500" y1="419" x2="548" y2="419" stroke="#B69B64" stroke-dasharray="3 2"/>
+    <text x="552" y="416" font-weight="bold" fill="#263A34">容器与比例</text>
+    <text x="552" y="428">新桶比例、桶型与酒泥接触改变风格</text>
+  </g>
+
+  <!-- legend -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif" font-size="9.5" fill="#5C5142">
+    <line x1="90" y1="536" x2="118" y2="536" stroke="#3E6350" stroke-width="1.4"/>
+    <text x="124" y="539">常见必需步骤</text>
+    <line x1="230" y1="536" x2="258" y2="536" stroke="#745D34" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <text x="264" y="539">可选工艺（视风格与法规）</text>
+    <text x="90" y="556">浸皮时间从数小时到数周不等；温度、萃取强度与氧化管理共同决定最终风格，不是单一配方。</text>
+  </g>
+
+  <text x="40" y="584" font-family="'Noto Sans SC', Arial, sans-serif" font-size="10" fill="#5C5142">uWine 原创图解 · 通用工艺框架，不代表任一酒庄的标准操作 · CC BY-SA 4.0</text>
+</svg>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">强化葡萄酒工艺流程（Fortified Wine Production）</title>
+  <desc id="desc">左侧为采收、发酵、监测糖度、加入葡萄酒精强化、停止发酵、陈酿到装瓶的流程；右侧为示意曲线：发酵中糖分下降、酒精上升，强化时点决定残留糖分与最终风格（甜型或干型）。</desc>
+
+  <defs>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#3E6350"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="600" fill="#FFF8EC"/>
+  <text x="400" y="34" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="22" font-weight="bold" fill="#263A34">强化葡萄酒工艺流程 <tspan font-size="14" font-weight="normal" fill="#3E6350">Fortified Wine Production</tspan></text>
+  <text x="400" y="54" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="11" fill="#5C5142">以加入葡萄酒精终止发酵为核心 · 强化时点决定甜/干风格 · 右侧曲线为示意，非实测</text>
+
+  <!-- left flow -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif">
+    <g>
+      <rect x="60" y="84" width="220" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="170" y="102" text-anchor="middle" font-size="11" fill="#263A34">采收 <tspan font-size="8.5" fill="#3E6350">Harvest</tspan></text>
+      <line x1="170" y1="112" x2="170" y2="122" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="60" y="124" width="220" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="170" y="142" text-anchor="middle" font-size="11" fill="#263A34">发酵开始 <tspan font-size="8.5" fill="#3E6350">Fermentation starts</tspan></text>
+      <line x1="170" y1="152" x2="170" y2="162" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="60" y="164" width="220" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="170" y="182" text-anchor="middle" font-size="11" fill="#263A34">监测糖度 / 比重 <tspan font-size="8.5" fill="#3E6350">Monitor sugar &amp; density</tspan></text>
+      <line x1="170" y1="192" x2="170" y2="202" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="60" y="204" width="220" height="28" rx="5" fill="#F4F0E7" stroke="#A85C48" stroke-width="1.6"/>
+      <text x="170" y="222" text-anchor="middle" font-size="11" fill="#263A34">加入葡萄酒精 <tspan font-size="8.5" fill="#A85C48">Add grape spirit</tspan></text>
+      <line x1="170" y1="232" x2="170" y2="242" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="60" y="244" width="220" height="28" rx="5" fill="#F4F0E7" stroke="#A85C48" stroke-width="1.6"/>
+      <text x="170" y="262" text-anchor="middle" font-size="11" fill="#263A34">酵母失活 · 保留残糖 <tspan font-size="8.5" fill="#A85C48">Stops fermentation</tspan></text>
+      <line x1="170" y1="272" x2="170" y2="282" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="60" y="284" width="220" height="28" rx="5" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="170" y="302" text-anchor="middle" font-size="11" fill="#263A34">陈酿（木桶 / 索莱拉）<tspan font-size="8.5" fill="#3E6350"> Aging · Solera</tspan></text>
+      <line x1="170" y1="312" x2="170" y2="322" stroke="#3E6350" marker-end="url(#ar)"/>
+      <rect x="60" y="324" width="220" height="28" rx="5" fill="#263A34" stroke="#263A34"/>
+      <text x="170" y="342" text-anchor="middle" font-size="11" fill="#FFF8EC">装瓶 <tspan font-size="8.5" fill="#D9E3D8">Bottling</tspan></text>
+    </g>
+  </g>
+
+  <!-- right schematic chart -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif">
+    <rect x="360" y="84" width="390" height="270" rx="8" fill="#F4F0E7" stroke="#D9C9A6"/>
+    <text x="376" y="106" font-size="11.5" font-weight="bold" fill="#263A34">强化时点如何决定风格（示意）</text>
+    <text x="376" y="120" font-size="9" fill="#5C5142">非实测曲线；只表达方向，不给出任何数值</text>
+
+    <!-- axes -->
+    <line x1="400" y1="310" x2="720" y2="310" stroke="#263A34" stroke-width="1.4"/>
+    <line x1="400" y1="310" x2="400" y2="140" stroke="#263A34" stroke-width="1.4"/>
+    <text x="560" y="330" text-anchor="middle" font-size="9.5" fill="#263A34">发酵时间 →（示意）</text>
+    <text x="388" y="228" text-anchor="middle" font-size="9.5" fill="#263A34" transform="rotate(-90 388 228)">相对水平</text>
+
+    <!-- sugar down -->
+    <path d="M 400 160 C 460 164 500 200 540 250 L 560 272" fill="none" stroke="#A85C48" stroke-width="2.6"/>
+    <!-- alcohol up -->
+    <path d="M 400 300 C 470 296 520 280 560 240 L 580 214" fill="none" stroke="#3E6350" stroke-width="2.6"/>
+    <!-- fortified continuation: alcohol jumps, sugar freezes -->
+    <path d="M 560 272 L 700 272" fill="none" stroke="#A85C48" stroke-width="2.6" stroke-dasharray="5 3"/>
+    <path d="M 580 214 L 700 150" fill="none" stroke="#3E6350" stroke-width="2.6" stroke-dasharray="5 3"/>
+
+    <!-- fortification line -->
+    <line x1="570" y1="140" x2="570" y2="310" stroke="#B69B64" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="576" y="150" font-size="9.5" font-weight="bold" fill="#745D34">强化 Fortification</text>
+
+    <!-- zone shading -->
+    <rect x="570" y="140" width="150" height="170" fill="#B69B64" opacity="0.10"/>
+
+    <!-- labels -->
+    <text x="410" y="156" font-size="9.5" fill="#A85C48">糖分 Sugar ↓</text>
+    <text x="410" y="316" font-size="9.5" fill="#3E6350">酒精 Alcohol ↑</text>
+    <text x="706" y="266" text-anchor="end" font-size="9" fill="#A85C48">残糖保留</text>
+    <text x="706" y="144" text-anchor="end" font-size="9" fill="#3E6350">酒精度上升</text>
+
+    <!-- two style cards -->
+    <g font-size="9.5">
+      <rect x="376" y="342" width="170" height="52" rx="6" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="388" y="358" font-weight="bold" fill="#263A34">较早强化 → 甜型</text>
+      <text x="388" y="372" fill="#5C5142">残糖高（Port 风格等）</text>
+      <text x="388" y="385" fill="#5C5142">酒精来源与陈酿继续塑形</text>
+
+      <rect x="566" y="342" width="170" height="52" rx="6" fill="#FFF8EC" stroke="#3E6350"/>
+      <text x="578" y="358" font-weight="bold" fill="#263A34">较晚强化 / 不强化 → 干型</text>
+      <text x="578" y="372" fill="#5C5142">发酵更完全（Sherry 风格等）</text>
+      <text x="578" y="385" fill="#5C5142">酒花或氧化陈酿决定另一支路径</text>
+    </g>
+  </g>
+
+  <!-- notes -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif" font-size="10" fill="#5C5142">
+    <text x="60" y="404" font-weight="bold" fill="#263A34" font-size="11.5">关键变量 Key variables</text>
+    <text x="60" y="422">· 强化时点（残糖）· 酒精来源与纯度 · 发酵温度 · 陈酿环境（氧化 / 酒花保护 / 索莱拉）· 最终糖与酒精调整。</text>
+    <text x="60" y="440">· 风格不是单一“加酒精”：甜型、干型、氧化型、酒花型是不同路径；同一产区也可能并存多种。</text>
+    <text x="60" y="458">· 产区法规对允许的酒精来源、最低酒精度与陈酿时长有不同要求（如 Douro、Jerez、Madeira、VDN），此处不列数值。</text>
+    <text x="60" y="476">· 酒精强化不是“提高品质”的同义词；它改变稳定性、甜度与香气走向，也带来更高的酒精度。</text>
+  </g>
+
+  <!-- legend -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif" font-size="9.5" fill="#5C5142">
+    <line x1="90" y1="516" x2="118" y2="516" stroke="#A85C48" stroke-width="2.6"/>
+    <text x="124" y="519">糖分（示意）</text>
+    <line x1="240" y1="516" x2="268" y2="516" stroke="#3E6350" stroke-width="2.6"/>
+    <text x="274" y="519">酒精（示意）</text>
+    <line x1="390" y1="516" x2="418" y2="516" stroke="#B69B64" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="424" y="519">强化时点</text>
+  </g>
+
+  <text x="40" y="584" font-family="'Noto Sans SC', Arial, sans-serif" font-size="10" fill="#5C5142">uWine 原创图解 · 通用工艺框架与示意曲线，不代表任一酒庄标准操作 · CC BY-SA 4.0</text>
+</svg>

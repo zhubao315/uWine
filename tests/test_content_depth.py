@@ -238,7 +238,7 @@ class RenderedDepthTests(unittest.TestCase):
         self.assertIn("机制原理速览（72 条）", vt)
         self.assertIn("典型风土案例（9 个产区 + 综合洞察）", vt)
         wm = self.html("knowledge/winemaking/index.html")
-        self.assertIn("风格路径总览（6 条）", wm)
+        self.assertIn("风格路径总览（7 条）", wm)
         self.assertIn("关键技术：机制 · 操作 · 效果 · 风险（15 项）", wm)
         self.assertIn("机制原理速览（72 条）", wm)
         self.assertIn("典型产区酿造案例（9 个产区 + 综合洞察）", wm)

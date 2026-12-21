@@ -50,6 +50,16 @@
       "status": "completed",
       "src": "/images/knowledge/sweet-wine-paths.svg",
       "alt": "三种甜型葡萄酒路径对比"
+    },
+    {
+      "id": "DIAG-FORTIFIED-PROCESS",
+      "title_zh": "强化葡萄酒工艺流程",
+      "title_en": "Fortified Wine Production",
+      "type": "diagram",
+      "src": "/images/knowledge/fortified-wine-process.svg",
+      "alt": "强化酒流程：采收、发酵、监测糖度、加入葡萄酒精、停止发酵保留残糖、陈酿、装瓶；右侧示意曲线显示强化时点决定甜型或干型。",
+      "caption": "强化时点、酒精来源与陈酿方式共同决定风格；曲线为示意，非实测，产区法规不在此列数值。",
+      "status": "completed"
     }
   ],
   "data_points": [

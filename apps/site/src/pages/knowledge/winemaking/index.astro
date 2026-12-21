@@ -52,6 +52,20 @@ const chapters = chapterMeta.map((c) => {
 
 const published = chapters.filter((c) => c.href).length;
 const { flows, techniques } = getWinemaking();
+// Every completed diagram from the 12 chapters, derived from the articles so
+// the gallery cannot claim a figure that does not exist.
+const diagramGallery = articles.flatMap((a) =>
+  (a.diagrams ?? [])
+    .filter((d) => d.status === 'completed' && d.src)
+    .map((d) => ({
+      articleId: a.id,
+      chapter: a.chapter,
+      title: d.title_zh,
+      src: d.src as string,
+      alt: d.alt ?? d.title_zh,
+      href: href(`knowledge/${a.id.toLowerCase()}/`),
+    })),
+);
 const totalPrinciples = articles.reduce((n, a) => n + (a.scientific_principles?.length ?? 0), 0);
 const totalRefs = articles.reduce((n, a) => n + (a.references?.length ?? 0), 0);
 const dataPoints = articles.flatMap((a) => a.data_points ?? []);
@@ -147,6 +161,32 @@ function splitHeading(title: string): { name: string; angle: string } {
             {flow.steps.map((step) => <li>{step}</li>)}
           </ol>
         </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="mt-12" aria-labelledby="diagrams-heading">
+    <div class="flex flex-wrap items-end justify-between gap-2">
+      <h2 id="diagrams-heading" class="font-display text-2xl font-bold text-ink">工艺图解（{diagramGallery.length}）</h2>
+      <p class="text-xs text-ink/75">原创 SVG · 每图对应一篇章节 · 点击进入完整解释</p>
+    </div>
+    <p class="mt-1 text-sm text-ink/75">
+      只有实际存在的图解才出现在这里；文字流程表可能包含尚无独立图解的路径，不伪造配图。
+    </p>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {diagramGallery.map((d) => (
+        <figure class="rounded-lg border border-sun bg-white/70 p-3">
+          <a href={d.href} class="block overflow-hidden rounded border border-sun/60 bg-white">
+            <img src={href(d.src.replace(/^\//, ''))} alt={d.alt} width="800" height="600" loading="lazy" class="h-auto w-full" />
+          </a>
+          <figcaption class="mt-2 text-xs">
+            <p class="font-semibold text-ink">{d.title}</p>
+            <p class="mt-0.5 text-ink/72">
+              {d.chapter} ·
+              <a class="text-vine-dark underline-offset-2 hover:underline" href={d.href}>{d.articleId}</a>
+            </p>
+          </figcaption>
+        </figure>
       ))}
     </div>
   </section>

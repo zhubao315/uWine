@@ -1071,3 +1071,33 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：既有 24 张 SVG 的配色/字体尚未全部统一到新令牌（R59 一致性 QA 处理）；图解为静态 SVG，无缩放交互。
 
 **下一轮**：R47 酿造工艺流程图。
+
+---
+
+## R47 — 酿造工艺流程图：红/桃红/强化三条路径 + 工艺图解画廊（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 6 轮（酿造工艺）。验收：不同酒种流程图分开、真实摄影与图解区分、移动端可读。
+
+**完成**：
+- **3 张原创 SVG 工艺流程图**（800×600，含 `<title>/<desc>`、中英双语、实线=常见必需 / 虚线=可选）：
+  1. `red-winemaking-process.svg`：采收→分选→去梗破碎→冷浸渍→带皮发酵→酒帽管理→压榨→苹乳发酵→陈酿→澄清稳定→装瓶；旁注整串发酵、二氧化碳浸渍、放血法与压帽/淋皮。
+  2. `rose-winemaking-process.svg`：直接压榨 / 放血法 / 红白混酿三条路径并列，说明颜色来自短暂皮接触、混酿受产区法规限制。
+  3. `fortified-wine-process.svg`：发酵→监测糖度→加入葡萄酒精→终止发酵保留残糖→陈酿→装瓶，并以示意曲线说明强化时点如何决定甜型/干型；明示曲线非实测、不给数值。
+- **登记到真实文章**：WM-002 增加红与桃红流程；WM-007 增加强化流程。全部带 alt 与图注。
+- **风格路径表补齐强化葡萄酒**：`data/seed/winemaking.json` 由 6 条增至 7 条（此前只有图解没有文字流程），并同步既有内容测试。
+- **工艺图解画廊**（`/knowledge/winemaking/`）：从 12 篇文章已完成图解实时派生（15 张），缩略图 + 标题 + 章节 + 文章链接，懒加载、固定宽高、alt 完整；明确「文字流程表可能包含尚无独立图解的路径，不伪造配图」。
+
+**修改文件**：`apps/site/public/images/knowledge/red-winemaking-process.svg`（新）、`rose-winemaking-process.svg`（新）、`fortified-wine-process.svg`（新）、`data/seed/knowledge/WM-002.json`、`WM-007.json`、`data/seed/winemaking.json`、`apps/site/src/pages/knowledge/winemaking/index.astro`、`docs/visual/image-manifest.json`、`docs/visual/IMAGE_AUDIT.md`、`docs/visual/IMAGE_SYSTEM.md`、`tests/test_images_r42.py`、`tests/test_winemaking_process_r47.py`（新）、`tests/test_content_depth.py`、`README.md`、`README.zh-CN.md`、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：`/knowledge/winemaking/` 新增「工艺图解（15）」画廊；风格路径表 7 条（含强化葡萄酒）；WM-002 显示红/桃红流程，WM-007 显示强化流程。
+
+**测试**：
+- Python **757/757** OK（748 + 9）· `astro check` 0 错误 0 警告（12 hints）· 构建 **569 页** · 内链 **28,795** 0 断链 · 图片审计 **324** 条 0 硬错误。
+- 工艺图解测试（9 项）：3 个 SVG 合法且 800×600、title/desc 与双语、无虚构数值（g/L、°Brix、% vol 等）、诚实声明、文章登记、所有登记图解文件存在、7 条风格路径含强化且 id 唯一、画廊派生、构建产物 15 张且全部存在。
+- Playwright 明/暗 × 1440/390 共 4 组合 × 12 项 = **48/48 通过**：画廊 15 张、滚动后全部解码、alt 完整、风格表含强化葡萄酒、三张新图在 WM-002/WM-007 出现且可解码、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：三张图均为原创 SVG 并声明通用框架/非实测；没有下载或生成照片；桃红混酿与强化法规差异明确标注「以产区法规为准」。
+
+**遗留问题**：起泡酒（传统法/罐式法）只有一张对比图，尚无各自独立流程；橙酒/雪莉等特殊工艺依赖既有图解；图解无放大交互。
+
+**下一轮**：R48 历史时间轴视觉。
