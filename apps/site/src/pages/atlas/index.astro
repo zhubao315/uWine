@@ -1,8 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
-import { getRegions, getWineries, getSourceNames, type RegionEntity } from '../../lib/data';
+import { getRegions, getWineries, getSourceNames, getImages, type RegionEntity } from '../../lib/data';
 import { buildAtlasCoverage, ATLAS_STATUS_LABELS } from '../../lib/atlas';
+import { atlasPhotoCoverage } from '../../lib/atlas-visual';
 
 const all = getRegions();
 const allWineries = getWineries();
@@ -10,6 +11,7 @@ const countries = all.filter((e) => e.entity_type === 'country');
 const regions = all.filter((e) => e.entity_type === 'region' || e.entity_type === 'appellation');
 const sourceNames = getSourceNames();
 const coverage = buildAtlasCoverage(all, allWineries, sourceNames);
+const photoCoverage = atlasPhotoCoverage([...all, ...allWineries], getImages());
 const regionCount = regions.filter((r) => r.entity_type === 'region').length;
 const appellationCount = regions.filter((r) => r.entity_type === 'appellation').length;
 
@@ -100,6 +102,23 @@ const grouped = countries
       国家 / 产区标签（可点）
     </li>
   </ul>
+
+  <section class="mt-4 rounded-lg border border-sun/70 bg-white/70 p-5" aria-labelledby="photo-coverage-heading">
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <h2 id="photo-coverage-heading" class="font-display text-xl font-bold">图片档案覆盖</h2>
+      <p class="text-xs text-ink/78">授权真实图片 {photoCoverage.withPhoto} / {photoCoverage.total} · 待补 {photoCoverage.withoutPhoto}</p>
+    </div>
+    <p class="mt-1 max-w-3xl text-xs text-ink/75">
+      图片全部来自已登记来源（当前为 Wikimedia Commons 外链，逐图保留作者与许可）；没有图片的实体显示明确占位，
+      不以生成图、通用葡萄园图或其它产区照片代替。
+    </p>
+    <dl class="mt-3 grid grid-cols-2 gap-3 text-sm sm:grid-cols-4">
+      <div class="rounded bg-parchment/60 p-3"><dt class="text-xs text-ink/75">产区 / 法定产区</dt><dd class="mt-0.5 font-display text-lg font-bold text-vine-dark">{photoCoverage.regions.withPhoto} / {photoCoverage.regions.total}</dd></div>
+      <div class="rounded bg-parchment/60 p-3"><dt class="text-xs text-ink/75">国家</dt><dd class="mt-0.5 font-display text-lg font-bold text-vine-dark">{photoCoverage.countries.withPhoto} / {photoCoverage.countries.total}</dd></div>
+      <div class="rounded bg-parchment/60 p-3"><dt class="text-xs text-ink/75">酒庄</dt><dd class="mt-0.5 font-display text-lg font-bold text-vine-dark">{photoCoverage.wineries.withPhoto} / {photoCoverage.wineries.total}</dd></div>
+      <div class="rounded bg-parchment/60 p-3"><dt class="text-xs text-ink/75">未自托管（外链）</dt><dd class="mt-0.5 font-display text-lg font-bold text-vine-dark">{photoCoverage.externalOnly}</dd></div>
+    </dl>
+  </section>
 
   <section class="mt-6 rounded-lg border border-sun/70 bg-white/70 p-5" aria-labelledby="coverage-heading" id="atlas-coverage">
     <div class="flex flex-wrap items-baseline justify-between gap-2">

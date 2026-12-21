@@ -5,6 +5,8 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StatusPill from '../../components/StatusPill.astro';
 import AtlasProfileSummary from '../../components/AtlasProfileSummary.astro';
 import RelatedEntities from '../../components/RelatedEntities.astro';
+import AtlasPhoto from '../../components/AtlasPhoto.astro';
+import TerroirGlyph from '../../components/TerroirGlyph.astro';
 import { getRegions, getWineries, getImages, getGrapes, getSourceNames, getKnowledgeArticles, getIntelItemsAll, type RegionEntity } from '../../lib/data';
 import { buildRelatedEntities } from '../../lib/related';
 import {
@@ -57,6 +59,11 @@ const parentEntity =
 // Winery parented to a country uses the /atlas/country/ route and the country
 // prop; regions/appellations use the region prop. Keeps every map popup and
 // fallback link on the correct route.
+const parentHref =
+  entity.entity_type === 'winery' && parentEntity
+    ? href(parentEntity.entity_type === 'country' ? `atlas/country/${parentEntity.id}/` : `atlas/${parentEntity.id}/`)
+    : undefined;
+const parentLabel = entity.entity_type === 'winery' ? parentEntity?.name.zh : undefined;
 const mapRegions = parentEntity && parentEntity.entity_type !== 'country' ? [parentEntity] : [];
 const mapCountries = parentEntity && parentEntity.entity_type === 'country' ? [parentEntity] : [];
 const mapWineries = entity.entity_type === 'winery' ? [entity] : childWineries;
@@ -124,22 +131,13 @@ const profileHeading = entity.entity_type === 'winery' ? '酒庄档案字段' : 
 
   <AtlasProfileSummary profile={profile} heading={profileHeading} />
 
-  {image && (
-    <figure class="mt-8">
-      <img
-        src={image.thumb_url}
-        alt={`${entity.name.zh}（${entity.name.en ?? ''}）${typeLabel}示意图`}
-        loading="lazy"
-        class="max-h-[420px] w-full rounded-lg border border-sun/70 object-cover"
-      />
-      <figcaption class="mt-2 text-xs text-ink/78">
-        图片：Wikimedia Commons ·
-        {image.page_url && <a class="underline hover:text-vine-dark" href={image.page_url} target="_blank" rel="noopener noreferrer">原图页</a>}
-        {' · '}{image.license} · 作者/来源：{image.credit}
-        {image.source_page && <> · 条目来源：<a class="underline hover:text-vine-dark" href={image.source_page} target="_blank" rel="noopener noreferrer">Wikipedia</a></>}
-      </figcaption>
-    </figure>
-  )}
+  <AtlasPhoto
+    name={entity.name.zh}
+    typeLabel={typeLabel}
+    image={image ?? null}
+    parentHref={parentHref}
+    parentLabel={parentLabel}
+  />
 
   <section class="mt-8" aria-label={`${entity.name.zh}地图`}>
     <AtlasMap
@@ -180,7 +178,10 @@ const profileHeading = entity.entity_type === 'winery' ? '酒庄档案字段' : 
             data-terroir-field={row.key}
           >
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 class="font-bold text-vine-dark">{row.label}</h3>
+              <h3 class="flex items-center gap-1.5 font-bold text-vine-dark">
+                <TerroirGlyph kind={row.key} />
+                {row.label}
+              </h3>
               <span class={ATLAS_STATUS_CHIP[row.status]}>{ATLAS_STATUS_LABELS[row.status]}</span>
             </div>
             <p class={`mt-1 ${row.status === 'gap' ? 'text-ink/72' : 'text-ink/85'}`}>{row.text}</p>

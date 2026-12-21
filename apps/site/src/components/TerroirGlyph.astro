@@ -1,0 +1,58 @@
+---
+/**
+ * Terroir dimension glyphs (R49): climate / soil / terrain / human.
+ * Decorative line art; the dimension label next to it carries the meaning.
+ */
+interface Props {
+  kind: 'climate' | 'soil' | 'terrain' | 'human' | string;
+  size?: number;
+}
+
+const { kind, size = 20 } = Astro.props;
+---
+
+<svg
+  width={size}
+  height={size}
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+  focusable="false"
+  class="shrink-0"
+>
+  {kind === 'climate' && (
+    <>
+      <circle cx="9" cy="9" r="3.2" />
+      <path d="M9 3.2v1.4M9 13.4v1.4M3.2 9h1.4M13.4 9h1.4M4.9 4.9l1 1M12.1 12.1l1 1M13.1 4.9l-1 1M5.9 12.1l-1 1" opacity=".7" />
+      <path d="M13 17.5h6.2a2.3 2.3 0 0 0 .2-4.6 3.4 3.4 0 0 0-6.5-.8A2.7 2.7 0 0 0 13 17.5Z" />
+    </>
+  )}
+  {kind === 'soil' && (
+    <>
+      <path d="M3 8h18M3 13h18M3 18h18" />
+      <path d="M6 8v10M12 8v10M18 8v10" opacity=".35" stroke-dasharray="2 2" />
+      <path d="M12 4v4" opacity=".7" />
+      <circle cx="6" cy="15.5" r="1" fill="currentColor" stroke="none" opacity=".6" />
+      <circle cx="18" cy="11" r="1" fill="currentColor" stroke="none" opacity=".6" />
+    </>
+  )}
+  {kind === 'terrain' && (
+    <>
+      <path d="M2 19l6-8 4 5 3-4 7 7" />
+      <circle cx="18" cy="6" r="2.4" />
+      <path d="M18 2.8v.8M18 8.4v.8M14.8 6h.8M20.4 6h.8" opacity=".7" />
+    </>
+  )}
+  {kind === 'human' && (
+    <>
+      <circle cx="9" cy="7" r="3" />
+      <path d="M3.5 20c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5" />
+      <path d="M18 4c0 3-2 5-5 5 0-3 2-5 5-5Z" opacity=".8" />
+      <path d="M18 12v6" opacity=".5" />
+    </>
+  )}
+</svg>

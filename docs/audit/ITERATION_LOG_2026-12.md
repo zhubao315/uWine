@@ -1130,3 +1130,34 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：无历史地图/文物图像资产（版权与真实性门槛）；时期按年份粗略划分，跨时期事件（如“希腊化与罗马时期”）只落在起始年份。
 
 **下一轮**：R49 Atlas 视觉档案。
+
+---
+
+## R49 — Atlas 视觉档案：真实图片或明确占位 + 风土图形 + 图片覆盖表（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 8 轮（Atlas）。验收：产区视觉档案统一、缺图不伪造。
+
+**完成**：
+- **图片位组件**（新增 `AtlasPhoto.astro`）：两种分支且只有两种——
+  - 已登记图片：真实摄影（明确写「并非示意生成图」），保留 Wikimedia 原图页、许可、作者/来源与条目来源链接；
+  - 无图片：虚线占位（内联地图线稿 + 「暂无授权图片」+「不以生成图、通用葡萄园图或其它产区照片代替」）；酒庄页附「查看母产区档案」链接（国家/产区路由正确）。
+  - 修正旧 alt 把真实照片称作「示意图」的问题。
+- **风土图形**（新增 `TerroirGlyph.astro`）：气候/土壤/地形/人文四个统一线稿图标，接入现有风土四维卡片标题，`aria-hidden`，纯 `currentColor`。
+- **Atlas 首页图片覆盖**（新增 `lib/atlas-visual.ts` + `atlasPhotoCoverage()`）：授权真实图片 **235 / 339**、待补 104；产区/法定产区 235/254、国家 0/26、酒庄 0/59、外链未自托管 235。全部实时计算并明示不伪造。
+- 清理 Radar 首页随 R34 迁移后遗留的未使用组件导入。
+
+**修改文件**：`apps/site/src/lib/atlas-visual.ts`（新）、`apps/site/src/components/AtlasPhoto.astro`（新）、`apps/site/src/components/TerroirGlyph.astro`（新）、`apps/site/src/pages/atlas/[id].astro`、`apps/site/src/pages/atlas/index.astro`、`apps/site/src/pages/radar/index.astro`、`apps/site/tests/atlas-visual.test.ts`（新）、`tests/test_atlas_visual_r49.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：339 个产区/法定产区/酒庄详情页的图片位统一（有图显示授权实景，无图显示明确占位）；风土四维卡片带图标；Atlas 首页新增图片覆盖表。
+
+**测试**：
+- Python **777/777** OK（765 + 12）· 站内 Node **135/135** OK（130 + 5）。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,854** 0 断链 · 图片审计 324 条 0 硬错误。
+- Atlas 视觉测试（12 项）：组件两分支与诚实文案、占位分支无 `<img>`、alt 不再称示意图、四种风土图形、详情页接入与母产区链接、首页覆盖表、构建产物（波尔多已登记图片、酒庄占位+母产区链接、四张风土卡都有图标、覆盖数字 235/339 与 0/59）。
+- Playwright 明/暗 × 1440/390 共 4 组合 × 10 项 = **40/40 通过**：波尔多授权图片与 alt/许可署名、4 个风土图标、酒庄占位且无伪造图片、母产区链接站内、Atlas 首页覆盖数字、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：没有新增/生成任何图片；无图实体明确说明原因与替代边界；图片许可与作者逐图保留；外国产区图不被冒用。
+
+**遗留问题**：酒庄图片 0/59、国家 0/26；235 张图片仍是外链未自托管；部分实体无图片。
+
+**下一轮**：R50 Radar 视觉组件。

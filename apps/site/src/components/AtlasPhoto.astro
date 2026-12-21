@@ -1,0 +1,61 @@
+---
+/**
+ * Atlas photo slot (R49).
+ *
+ * Renders exactly one of two things:
+ * - a real, credited photo from the image registry (never relabelled as a
+ *   "示意图" -- it is a photograph), with license/credit/source links;
+ * - an explicit placeholder when no licensed photo exists (never a generated
+ *   image, a generic vineyard, or another region's picture).
+ */
+import type { RegionImage } from '../lib/data';
+
+interface Props {
+  name: string;
+  typeLabel: string;
+  image: RegionImage | null;
+  /** Optional parent-region link shown in the placeholder (wineries only). */
+  parentHref?: string;
+  parentLabel?: string;
+}
+
+const { name, typeLabel, image, parentHref, parentLabel } = Astro.props;
+---
+
+{image ? (
+  <figure class="mt-8" data-atlas-photo="registered">
+    <img
+      src={image.thumb_url}
+      alt={`${name}${typeLabel}实景照片`}
+      loading="lazy"
+      class="aspect-[3/2] max-h-[420px] w-full rounded-lg border border-sun/70 object-cover"
+    />
+    <figcaption class="mt-2 text-xs text-ink/78">
+      真实摄影（并非示意生成图）· Wikimedia Commons ·
+      {image.page_url && <a class="underline hover:text-vine-dark" href={image.page_url} target="_blank" rel="noopener noreferrer">原图页</a>}
+      {' · '}{image.license} · 作者/来源：{image.credit}
+      {image.source_page && <> · 条目来源：<a class="underline hover:text-vine-dark" href={image.source_page} target="_blank" rel="noopener noreferrer">Wikipedia</a></>}
+    </figcaption>
+  </figure>
+) : (
+  <figure class="mt-8" data-atlas-photo="placeholder">
+    <div class="flex aspect-[3/1] min-h-[120px] flex-col items-center justify-center gap-1 rounded-lg border border-dashed border-sun bg-parchment/40 px-4 text-center">
+      <svg width="30" height="30" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-ink/72">
+        <path d="M5 15c6-4 12 4 18 0s13-3 20 1" opacity=".55" />
+        <path d="M5 25c6-4 12 4 18 0s13-3 20 1" />
+        <path d="M5 35c6-4 12 4 18 0s13-3 20 1" opacity=".55" />
+        <circle cx="30" cy="18" r="3" />
+      </svg>
+      <p class="text-sm font-semibold text-ink/80">暂无授权图片</p>
+      <p class="max-w-sm text-xs text-ink/72">不以生成图、通用葡萄园图或其它产区照片代替；有来源与许可的图片登记后会显示在这里。</p>
+      {parentHref && parentLabel && (
+        <a class="text-xs font-semibold text-vine-dark underline underline-offset-2 hover:text-ink" href={parentHref}>
+          查看母产区 {parentLabel} 档案 →
+        </a>
+      )}
+    </div>
+    <figcaption class="mt-2 text-xs text-ink/75">
+      {name} · {typeLabel}：图片档案待补充（来源、作者、许可、署名缺一不可）。
+    </figcaption>
+  </figure>
+)}
