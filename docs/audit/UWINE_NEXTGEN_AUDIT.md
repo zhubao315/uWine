@@ -26,7 +26,7 @@ uWine 已经是「有产品、有数据契约、有测试、有治理文档」�
 
 | 检查 | 结果 |
 |---|---|
-| `python3 -m unittest discover -s tests` | 退出码 0（README 自动状态块记 874 项） |
+| `python3 -m unittest discover -s tests` | **895 tests, OK**（修复后；README 自动状态块原先落后 21 项，已用 `docs_check.py --write` 重新生成） |
 | `npm test`（站点 Node） | **169 / 169 通过** |
 | `npm run check`（astro check，Astro 5 基线） | 88 文件：0 errors / 0 warnings / 10 hints |
 | `SITE_BASE=/uWine SITE_URL=https://zhubao315.github.io npm run build` | **569 pages**，17.26s |
