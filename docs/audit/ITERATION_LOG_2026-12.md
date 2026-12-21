@@ -893,3 +893,27 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：集群映射写在 TS 常量中（新增 subcategory 需同步）；404 在本地静态预览服务器下不会自动用于未知路径（GitHub Pages 会）。
 
 **下一轮**：R41 全量回归与最终验收。
+
+---
+
+## R41 — 全量回归与最终验收（2026-12-21）✅
+
+**依据**：总控任务书（第 20 轮）。验收：FINAL_ACCEPTANCE + 全绿 CI。
+
+**完成**：
+- 对 R22–R41 全部生成物与工作流做一次全量回归：数据校验、全部 Python/Node 测试、类型检查、生产构建、内链、JS/CSS 预算、文档状态块、数据治理、关系图谱、品种覆盖、Radar 质量、密钥扫描、功能矩阵生成物。
+- Playwright 全站冒烟：明/暗 × 1440/390 × 14 个页面（首页、知识首页、品种库、品种详情、Atlas 首页、波尔多产区、酒庄、Radar、情报详情、AI 侍酒师、品鉴实验室、产业合作、12 变量、404），每页检查加载、h1、唯一 canonical、无横向溢出、无 JS 错误。
+- 撰写 `docs/audit/FINAL_ACCEPTANCE_2026-12.md`：轮次与提交、最终回归表、关键计数、验收矩阵、与计划基线的差异说明（页面/搜索条目随情报 7 天窗口清理而变化）、已知限制与诚实声明。
+
+**修改文件**：`docs/audit/FINAL_ACCEPTANCE_2026-12.md`（新）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**验证**：
+- Python **698/698** OK · Node **121/121** OK · `astro check` 0 errors / 0 warnings（12 hints）· 构建 **569 页** · 内链 **28,683** 0 断链 · JS **1466.7 KB** / CSS **37.1 KB** 预算内 · 治理/关系/覆盖/Radar 质量/密钥扫描/文档检查全部 OK。
+- Playwright 全站冒烟 **280/280** 通过。
+- 构建后推送并确认 CI / Link check / Deploy GitHub Pages 三个工作流成功，再对线上 `/uWine/` 做冒烟。
+
+**内容质量检查**：未编造数据；基线差异如实解释；限制与未交付项全部列明。
+
+**遗留问题**：见最终报告第 6 节（模型对话/OCR/云同步/支付未交付、OIV 缺口、商标未 clearance、真机与读屏 QA 缺失、npm 传递依赖 critical、商业假设未验证、成熟度为自评）。
+
+**下一轮**：无（20 轮计划结束）。
