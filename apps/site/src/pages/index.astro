@@ -91,24 +91,24 @@ const domains = [
       </>
     )}
     <div class="relative max-w-3xl">
-      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#D8C08C]">Wine Intelligence &amp; Industry Network</p>
-      <h1 class="mt-4 font-display text-4xl font-bold leading-tight text-[#F4F0E7] sm:text-5xl">
+      <p class="hero-accent text-xs font-semibold uppercase tracking-[0.2em]">Wine Intelligence &amp; Industry Network</p>
+      <h1 class="hero-fg mt-4 font-display text-4xl font-bold leading-tight sm:text-5xl">
         让好酒被看见，<br />让懂酒的人获利。
       </h1>
-      <p class="mt-5 max-w-xl text-lg leading-relaxed text-[#F4F0E7]/85">
+      <p class="hero-fg-soft mt-5 max-w-xl text-lg leading-relaxed">
         专业是底座，证据是规则，AI 是入口。从学一个葡萄品种、读懂一块风土，到用可解释的理由判断一款酒值不值得喝。
       </p>
       <div class="mt-8 flex flex-wrap items-center gap-3">
         <a
           href={href('knowledge/')}
-          class="inline-flex min-h-[44px] items-center rounded bg-[#B69B64] px-5 py-2.5 font-semibold text-[#1B2B25] transition-colors hover:bg-[#C7AE78]"
+          class="hero-cta inline-flex min-h-[44px] items-center rounded px-5 py-2.5 font-semibold transition-colors"
         >从学葡萄酒开始</a>
         <a
           href={href('sommelier/')}
-          class="inline-flex min-h-[44px] items-center rounded border border-[#F4F0E7]/45 px-5 py-2.5 font-semibold text-[#F4F0E7] transition-colors hover:border-[#F4F0E7] hover:bg-[#F4F0E7]/10"
+          class="hero-outline inline-flex min-h-[44px] items-center rounded px-5 py-2.5 font-semibold transition-colors"
         >打开 AI 侍酒师</a>
       </div>
-      <p class="mt-5 text-sm text-[#F4F0E7]/80">
+      <p class="hero-fg-soft mt-5 text-sm">
         {grapeCount} 个品种档案 · {regionCount + appellationCount} 个产区/法定产区 · {wineryCount} 家酒庄 · {variables.length} 个变量
         <span class="mx-2 opacity-60" aria-hidden="true">|</span>
         无需账号；品鉴与酒窖记录只存本机浏览器

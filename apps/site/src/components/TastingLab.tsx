@@ -306,7 +306,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
           记录仅保存在本机浏览器（localStorage），不会上传。内容是个人感知，不是客观品质结论。
         </p>
         {!storageOk && (
-          <p className="mt-2 rounded bg-red-50 px-3 py-2 text-xs font-semibold text-red-800" role="alert">
+          <p className="mt-2 rounded bg-danger/10 px-3 py-2 text-xs font-semibold text-danger" role="alert">
             注意：浏览器存储不可用或空间不足，记录仅保存在当前页面内存中，刷新后会丢失。请尽快导出 JSON 备份。
           </p>
         )}
@@ -567,7 +567,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
                     <button type="button" onClick={() => startEdit(r)} className="text-xs font-semibold text-vine-dark underline hover:text-ink" aria-label="编辑记录">
                       编辑
                     </button>
-                    <button type="button" onClick={() => remove(r.id)} className="text-xs text-ink/72 underline hover:text-red-700" aria-label="删除记录">
+                    <button type="button" onClick={() => remove(r.id)} className="text-xs text-ink/72 underline hover:text-danger" aria-label="删除记录">
                       删除
                     </button>
                   </span>

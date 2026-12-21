@@ -328,12 +328,27 @@ dialog[data-search-dialog][open] {
   /* Always-dark editorial hero surface: fixed Forest palette so it does not
      invert when the dark scheme flips `ink`/`ivory` roles. */
   .hero-shell {
+    /* Fixed Forest stage: these colours do NOT follow the light/dark scheme,
+       so they live here once instead of as arbitrary values in the page. */
+    --hero-fg: #f4f0e7;
+    --hero-fg-soft: rgb(244 240 231 / 0.85);
+    --hero-accent: #d8c08c;
+    --hero-cta: #b69b64;
+    --hero-cta-ink: #1b2b25;
+    --hero-cta-hover: #c7ae78;
     background:
       radial-gradient(120% 150% at 88% -10%, rgba(182, 155, 100, 0.28), transparent 55%),
       radial-gradient(90% 120% at -10% 110%, rgba(63, 102, 83, 0.4), transparent 60%),
       linear-gradient(135deg, #243c32 0%, #1a2e26 100%);
-    color: #f4f0e7;
+    color: var(--hero-fg);
   }
+  .hero-fg { color: var(--hero-fg); }
+  .hero-fg-soft { color: var(--hero-fg-soft); }
+  .hero-accent { color: var(--hero-accent); }
+  .hero-cta { background: var(--hero-cta); color: var(--hero-cta-ink); }
+  .hero-cta:hover { background: var(--hero-cta-hover); }
+  .hero-outline { border: 1px solid rgb(244 240 231 / 0.45); color: var(--hero-fg); }
+  .hero-outline:hover { border-color: var(--hero-fg); background: rgb(244 240 231 / 0.1); }
   /* Small uppercase section eyebrow (shared editorial rhythm). */
   .eyebrow {
     @apply text-xs font-semibold uppercase tracking-[0.18em] text-vine-dark;

@@ -1565,7 +1565,7 @@ export default function SommelierApp({ base }: Props) {
                         : fit.fit === 'good'
                           ? 'bg-sun/50 text-ink'
                           : fit.fit === 'avoid'
-                            ? 'bg-red-100 text-red-900'
+                            ? 'bg-danger/15 text-danger'
                             : 'bg-white text-ink/80';
                     return (
                       <li key={wine.id} className="rounded-lg border border-sun/70 bg-white/85 p-4">
@@ -1594,7 +1594,7 @@ export default function SommelierApp({ base }: Props) {
                           {fit.reasons.map((r, ri) => <li key={ri}>{r}</li>)}
                         </ul>
                         {fit.conflicts.length > 0 && (
-                          <ul className="mt-1 list-disc pl-5 text-sm text-red-900">
+                          <ul className="mt-1 list-disc pl-5 text-sm text-danger">
                             {fit.conflicts.map((r, ri) => <li key={ri}>{r}</li>)}
                           </ul>
                         )}
@@ -1703,7 +1703,7 @@ export default function SommelierApp({ base }: Props) {
                 笔记只保存在本机浏览器（localStorage），不上传；内容是个人感知，不是客观品质结论。
               </p>
               {!storageOk && (
-                <p className="mt-2 rounded bg-red-50 px-3 py-2 text-xs font-semibold text-red-800" role="alert">
+                <p className="mt-2 rounded bg-danger/10 px-3 py-2 text-xs font-semibold text-danger" role="alert">
                   注意：浏览器存储不可用或空间不足，笔记仅保存在当前页面内存中，刷新后会丢失。
                 </p>
               )}
@@ -1837,7 +1837,7 @@ export default function SommelierApp({ base }: Props) {
                         <button
                           type="button"
                           onClick={() => deleteTasting(note.id)}
-                          className="mt-2 text-xs font-semibold text-red-800 underline-offset-4 hover:underline"
+                          className="mt-2 text-xs font-semibold text-danger underline-offset-4 hover:underline"
                         >
                           删除这条记录
                         </button>
@@ -1901,7 +1901,7 @@ export default function SommelierApp({ base }: Props) {
                 这里不判断真伪、价格或投资价值。
               </p>
               {!storageOk && (
-                <p className="mt-2 rounded bg-red-50 px-3 py-2 text-xs font-semibold text-red-800" role="alert">
+                <p className="mt-2 rounded bg-danger/10 px-3 py-2 text-xs font-semibold text-danger" role="alert">
                   注意：浏览器存储不可用或空间不足，记录仅保存在当前页面内存中，刷新后会丢失。
                 </p>
               )}
@@ -1995,7 +1995,7 @@ export default function SommelierApp({ base }: Props) {
                         <button
                           type="button"
                           onClick={() => deleteCellar(entry.id)}
-                          className="text-xs font-semibold text-red-800 underline-offset-4 hover:underline"
+                          className="text-xs font-semibold text-danger underline-offset-4 hover:underline"
                         >
                           删除
                         </button>

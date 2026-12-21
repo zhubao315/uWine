@@ -1430,3 +1430,31 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：仓库根目录仍无 LICENSE（需所有者决定）；1 张图片作者不可考；235 张图片仍为外链；未做法律意见。
 
 **下一轮**：R59 全站视觉一致性 QA。
+
+---
+
+## R59 — 全站视觉一致性 QA：令牌扫描 + 568 页真实浏览器检查（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 18 轮（一致性 QA）。验收：全站视觉语言一致、无回归。
+
+**完成**：
+- **一致性扫描器**（新增 `scripts/visual_consistency.py`）：检查低于 AA 下限的 `text-ink/N`（N<72）、原始 Tailwind 调色板类名、任意十六进制类名、行内 style 十六进制、单文件重复 id、多个 h1。87 个源文件。
+  - 首轮发现 **33 项**：SommelierApp/TastingLab 的 `red-*` 原始色 12 项、首页 Hero 固定色任意值 12 项、SiteSearch 背板 1 项、AtlasMap 内联色 9 项。
+  - 修复：红/错误提示改用 `danger` 令牌；Hero 固定配色收进 `global.css` 的 `.hero-shell` 变量与 `.hero-fg/.hero-fg-soft/.hero-accent/.hero-cta/.hero-outline` 工具类；搜索对话框背板改 `bg-ink/60`。
+  - AtlasMap 的 9 处内联色是 MapLibre canvas 绘制表达式，无法读取 Tailwind 类，登记为**显式例外**（报告中写明理由），不是静默忽略。
+  - 最终：**0 项问题 · 9 项已登记例外**；`--check` 已接入 CI。
+- **全站真实浏览器检查**（Playwright，读取 Sitemap 的 568 个页面）：390px 与 1440px 各跑一遍，逐页检查 HTTP 200、**恰好一个 h1**、无重复 id、无横向溢出、无 JS 错误 → **568/568 × 2 全部通过**。
+- 报告：`docs/visual/CONSISTENCY_REPORT.md`。
+
+**修改文件**：`scripts/visual_consistency.py`（新）、`docs/visual/CONSISTENCY_REPORT.md`（新）、`apps/site/src/styles/global.css`、`apps/site/src/pages/index.astro`、`apps/site/src/components/SommelierApp.tsx`、`apps/site/src/components/TastingLab.tsx`、`apps/site/src/components/SiteSearch.astro`、`.github/workflows/ci.yml`、`tests/test_visual_consistency_r59.py`（新）、`docs/visual/ALT_AUDIT.md`、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**测试**：
+- Python **883/883** OK（874 + 9）· `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,855** 0 断链 · 图片审计 383 条 0 硬错误 · 无障碍审计 569 页 0 问题。
+- 一致性测试（9 项）：真实扫描 0 问题、MapLibre 例外有理由、报告最新、调色板正则、合成漂移六类全部检出、Hero 颜色集中、组件中无原始红色、CI 步骤。
+- Playwright 全站：**390px 568/568**、**1440px 568/568**（唯一 h1、重复 id、横向溢出、JS 错误全部通过）。
+
+**内容质量检查**：例外显式登记；不删除检查项来“通过”；修复的是真实漂移（原始色/任意值），不是改报告。
+
+**遗留问题**：MapLibre 内联色仍为硬编码（canvas 限制）；视觉检查是 DOM 级而非人眼审美评审。
+
+**下一轮**：R60 图片工程最终验收。
