@@ -1335,3 +1335,33 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：图为企业链概念示意，不含真实公司案例；架构图为当前静态站现状，未来后端落地需重画。
 
 **下一轮**：R56 图片性能（响应式/格式/懒加载）。
+
+---
+
+## R56 — 图片性能：预生成 WebP 变体 + 响应式图片 + 尺寸/懒加载（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 15 轮（图片性能）。验收：响应式、格式、懒加载、无布局抖动。
+
+**完成**：
+- **WebP 变体管线**（新增 `scripts/image_variants.py` + `data/seed/image-variants.json`）：作者机用 Pillow 预生成（GitHub Pages 是静态托管，构建期不转图），保留原 JPG 作为回退；`--check` 只用标准库验证「每个栅格图有变体或写明回退理由、文件真实存在且是 WebP、宽度一致、比原图小」。
+  - 59 个源文件 → **59 个 WebP 变体**，合计比源文件小约 **1,325 KB**；Hero 生成 480w/960w 两档（960w 质量 70，133 KB < 原 140 KB，作为半透明背景足够）。
+  - 1 张图（Grillo 果串）WebP 压缩后不小于原 JPG → 明确记录「保留原图回退」，不硬塞。
+- **响应式组件**（新增 `components/images/ResponsiveImage.astro`）：`<picture>` + WebP `srcset/sizes` + 原图 JPEG 候选 + `width/height` + `decoding="async"`，按需 `loading`/`fetchpriority`；无变体时退回普通 `<img>`。
+- **接入真实页面**：首页 Hero（480/960w WebP + 960w JPEG，`fetchpriority="high"`、`aria-hidden`、960×513）；品种详情页果串/叶片（700w 或原生宽度 WebP）；品种库卡片（WebP + 真实宽高 + `loading=lazy`/`decoding=async`）。Atlas 摄影补 `decoding="async"`。
+- **图片审计扩展**：WebP 变体作为 `variant_of` 资产登记（继承来源/许可/署名/状态），不重复计入实体覆盖与重复检测；清单从 324 条增至 **383 条**（本地 148 = 59 JPG + 59 WebP + 30 SVG）。
+
+**修改文件**：`scripts/image_variants.py`（新）、`data/seed/image-variants.json`（新）、`apps/site/public/images/**` 下 59 个 WebP（新）、`scripts/image_audit.py`、`apps/site/src/lib/data.ts`、`apps/site/src/components/images/ResponsiveImage.astro`（新）、`apps/site/src/pages/index.astro`、`apps/site/src/pages/knowledge/grapes/[id].astro`、`apps/site/src/pages/knowledge/grapes/index.astro`、`apps/site/src/components/GrapeExplorer.tsx`、`apps/site/src/components/AtlasPhoto.astro`、`apps/site/tests/…`（无）、`tests/test_image_performance_r56.py`（新）、`tests/test_images_r42.py`、`docs/visual/IMAGE_SYSTEM.md`、`docs/visual/image-manifest.json`、`docs/visual/IMAGE_AUDIT.md`、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：Hero 与小屏设备优先拿到 WebP；品种卡片与详情图带真实宽高，避免布局抖动；图片仍懒加载（Hero 例外，首屏优先）。
+
+**测试**：
+- Python **845/845** OK（833 + 12）· 图片审计 383 条 0 硬错误 · `image_variants.py --check` OK · JS 预算 OK。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,855** 0 断链。
+- 性能测试（12 项）：清单结构、每个变体有效且更小、回退条目有理由、Hero 有移动档、不变体不放大、组件保留回退与尺寸、首页/品种页/卡片接入、构建产物 picture/WebP/尺寸属性。
+- Playwright 明/暗 × 1440/390 共 4 组合 × 9 项 = **36/36 通过**：Hero 选中真实 WebP 候选、宽高与 async 解码、已解码；品种页图形使用 WebP 且已解码；卡片使用 WebP 且 lazy/async/有宽高；横向溢出 0、JS 错误 0。
+
+**内容质量检查**：没有下载或替换任何图片；变体继承原图许可与署名；无法变小的图片如实回退；不把 480w 图放大冒充大图（960w 变体在质量可接受时保留）。
+
+**遗留问题**：WebP 变体需要 Pillow 在作者机生成（CI 只校验）；外部 Atlas 图片仍未自托管；未生成 AVIF（无编码器）。
+
+**下一轮**：R57 全站 alt 与无障碍。

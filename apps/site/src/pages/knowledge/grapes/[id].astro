@@ -4,6 +4,7 @@ import { canonicalUrl, contentUrl, definedTermSchema, normalizeBase, normalizeSi
 import AtlasMap from '../../../components/AtlasMap';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import RelatedEntities from '../../../components/RelatedEntities.astro';
+import ResponsiveImage from '../../../components/images/ResponsiveImage.astro';
 import { getGrapes, getGrapeImages, getRegions, getImages, getVariables, getWineries, getKnowledgeArticles, getIntelItemsAll } from '../../../lib/data';
 import { buildRelatedEntities } from '../../../lib/related';
 import type { GrapeVariety } from '../../../lib/data';
@@ -109,7 +110,16 @@ const jsonLd = definedTermSchema({
     <div class="mt-4 grid gap-4 md:grid-cols-3">
       {grapeImages?.cluster && grapeImages.cluster.status !== 'pending_review' && (
         <figure>
-          <img src={grapeImages.cluster.local_url ? href(grapeImages.cluster.local_url.replace(/^\//, '')) : href(grapeImages.cluster.thumb_url)} alt={`${g.zh}果串`} loading="lazy" width="700" height="467" class="h-48 w-full rounded-lg border border-sun object-cover" />
+          {grapeImages.cluster.local_url ? (
+            <ResponsiveImage
+              src={grapeImages.cluster.local_url}
+              alt={`${g.zh}果串`}
+              sizes="(min-width: 768px) 33vw, 100vw"
+              class="h-48 w-full rounded-lg border border-sun object-cover"
+            />
+          ) : (
+            <img src={href(grapeImages.cluster.thumb_url)} alt={`${g.zh}果串`} loading="lazy" decoding="async" width="700" height="467" class="h-48 w-full rounded-lg border border-sun object-cover" />
+          )}
           <figcaption class="mt-1 text-xs text-ink/78">
             果串/果实线索图 · <a class="underline hover:text-vine-dark" href={grapeImages.cluster.page_url} target="_blank" rel="noopener noreferrer">{grapeImages.cluster.license}</a> · {grapeImages.cluster.credit}
           </figcaption>
@@ -117,7 +127,16 @@ const jsonLd = definedTermSchema({
       )}
       {grapeImages?.leaf && grapeImages.leaf.status !== 'pending_review' && (
         <figure>
-          <img src={grapeImages.leaf.local_url ? href(grapeImages.leaf.local_url.replace(/^\//, '')) : href(grapeImages.leaf.thumb_url)} alt={`${g.zh}叶片`} loading="lazy" width="700" height="467" class="h-48 w-full rounded-lg border border-sun object-cover" />
+          {grapeImages.leaf.local_url ? (
+            <ResponsiveImage
+              src={grapeImages.leaf.local_url}
+              alt={`${g.zh}叶片`}
+              sizes="(min-width: 768px) 33vw, 100vw"
+              class="h-48 w-full rounded-lg border border-sun object-cover"
+            />
+          ) : (
+            <img src={href(grapeImages.leaf.thumb_url)} alt={`${g.zh}叶片`} loading="lazy" decoding="async" width="700" height="467" class="h-48 w-full rounded-lg border border-sun object-cover" />
+          )}
           <figcaption class="mt-1 text-xs text-ink/78">
             叶片线索图 · <a class="underline hover:text-vine-dark" href={grapeImages.leaf.page_url} target="_blank" rel="noopener noreferrer">{grapeImages.leaf.license}</a> · {grapeImages.leaf.credit}
           </figcaption>

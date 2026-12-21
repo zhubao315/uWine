@@ -516,6 +516,25 @@ export function getImages(): Record<string, RegionImage> {
   return data ?? {};
 }
 
+export interface ImageVariant {
+  file: string;
+  format: string;
+  width: number;
+  height: number;
+  bytes: number;
+}
+
+export interface ImageVariants {
+  variants: Record<string, ImageVariant[]>;
+  fallback_only: Record<string, string>;
+}
+
+/** Pre-generated WebP variants (R56); the original file stays the fallback. */
+export function getImageVariants(): ImageVariants {
+  const data = readJson<ImageVariants>('data/seed/image-variants.json', { variants: {}, fallback_only: {} });
+  return { variants: data.variants ?? {}, fallback_only: data.fallback_only ?? {} };
+}
+
 export interface GrapeVariety {
   id: string;
   zh: string;
@@ -579,6 +598,10 @@ export interface GrapeImageEntry {
   /** recorded = usable; pending_review = cannot confirm the variety, do not show. */
   status?: 'recorded' | 'pending_review';
   review_note?: string;
+  /** Pre-generated WebP variant (R56), site-relative. */
+  webp_url?: string;
+  width?: number;
+  height?: number;
 }
 
 export type GrapeImages = Record<string, { cluster?: GrapeImageEntry; leaf?: GrapeImageEntry }>;

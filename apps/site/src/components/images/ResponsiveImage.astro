@@ -1,0 +1,75 @@
+---
+/**
+ * Responsive image (R56).
+ *
+ * Uses the pre-generated WebP variants when available and always keeps the
+ * original file as a JPEG fallback candidate. Width/height are emitted to
+ * prevent layout shift. No image is transformed at build time: GitHub Pages
+ * serves the committed files.
+ */
+import { getImageVariants } from '../../lib/data';
+
+interface Props {
+  /** Site-relative path, e.g. /images/grapes/riesling-cluster.jpg */
+  src: string;
+  alt: string;
+  sizes?: string;
+  class?: string;
+  loading?: 'eager' | 'lazy';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  ariaHidden?: boolean;
+  /** Intrinsic size of the original; derived from variants when omitted. */
+  width?: number;
+  height?: number;
+}
+
+const {
+  src,
+  alt,
+  sizes = '100vw',
+  class: className = '',
+  loading = 'lazy',
+  fetchpriority,
+  ariaHidden = false,
+  width,
+  height,
+} = Astro.props;
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const { variants } = getImageVariants();
+const list = [...(variants[src] ?? [])].sort((a, b) => a.width - b.width);
+const largest = list[list.length - 1];
+const intrinsicWidth = width ?? largest?.width;
+const intrinsicHeight = height ?? largest?.height;
+const webpSrcset = list.map((v) => `${base}${v.file.replace(/^\//, '')} ${v.width}w`).join(', ');
+const sourceSrc = `${base}${src.replace(/^\//, '')}`;
+---
+
+{list.length > 0 ? (
+  <picture>
+    <source type="image/webp" srcset={webpSrcset} sizes={sizes} />
+    {intrinsicWidth && <source type="image/jpeg" srcset={`${sourceSrc} ${intrinsicWidth}w`} sizes={sizes} />}
+    <img
+      src={sourceSrc}
+      alt={alt}
+      width={intrinsicWidth}
+      height={intrinsicHeight}
+      loading={loading}
+      fetchpriority={fetchpriority}
+      decoding="async"
+      aria-hidden={ariaHidden ? 'true' : undefined}
+      class={className}
+    />
+  </picture>
+) : (
+  <img
+    src={sourceSrc}
+    alt={alt}
+    width={intrinsicWidth}
+    height={intrinsicHeight}
+    loading={loading}
+    fetchpriority={fetchpriority}
+    decoding="async"
+    aria-hidden={ariaHidden ? 'true' : undefined}
+    class={className}
+  />
+)}

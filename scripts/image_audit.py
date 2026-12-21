@@ -298,6 +298,33 @@ def build_assets() -> dict[str, Any]:
             }
         )
 
+    # 5b. Pre-generated WebP variants (R56): same rights/status as their source,
+    # linked through variant_of so they never count as separate entities.
+    variants_path = ROOT / "data" / "seed" / "image-variants.json"
+    if variants_path.exists():
+        variants_doc = json.loads(variants_path.read_text(encoding="utf-8"))
+        source_by_file: dict[str, dict[str, Any]] = {}
+        for asset in assets:
+            if asset.get("file"):
+                source_by_file.setdefault(asset["file"], asset)
+        for source, entries in (variants_doc.get("variants") or {}).items():
+            origin = source_by_file.get(source.lstrip("/"))
+            if origin is None:
+                continue
+            for entry in entries:
+                add(
+                    {
+                        **{
+                            key: origin.get(key)
+                            for key in ("title", "alt", "category", "entity_ids", "source", "author", "license", "credit", "usage", "status")
+                        },
+                        "id": f"{origin['id']}-webp-{entry['width']}",
+                        "file": entry["file"].lstrip("/"),
+                        "variant_of": origin["id"],
+                        "catalog_ids": [],
+                    }
+                )
+
     # Attach technical facts for every local file.
     for asset in assets:
         if not asset.get("file"):
@@ -376,7 +403,7 @@ def audit(data: dict[str, Any] | None = None) -> dict[str, Any]:
     # error: one photo cannot honestly be two varieties.
     by_hash: dict[str, list[dict[str, Any]]] = {}
     for asset in assets:
-        if asset.get("file") and asset.get("sha256") and asset.get("status") in {"completed", "recorded"}:
+        if asset.get("file") and asset.get("sha256") and asset.get("status") in {"completed", "recorded"} and not asset.get("variant_of"):
             by_hash.setdefault(asset["sha256"], []).append(asset)
     for sha, group in by_hash.items():
         if len(group) > 1:
@@ -455,7 +482,7 @@ def audit(data: dict[str, Any] | None = None) -> dict[str, Any]:
 MANIFEST_FIELDS = (
     "id", "file", "external_url", "title", "alt", "category", "entity_ids",
     "source", "author", "license", "credit", "usage", "status", "format",
-    "width", "height", "bytes", "sha256", "catalog_ids",
+    "width", "height", "bytes", "sha256", "variant_of", "catalog_ids",
 )
 
 

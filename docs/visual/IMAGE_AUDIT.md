@@ -3,12 +3,12 @@
 > 由 `scripts/image_audit.py` 从真实文件与既有登记表生成；硬错误会让 CI 失败，警告逐条列出。
 > 统一清单：`docs/visual/image-manifest.json`（派生文件，不手工编辑）。
 
-- 资产条目：**324**（本地 89 · 仅外链 235）
-- 格式：{"svg": 30, "jpeg": 59}
-- 状态：{"completed": 30, "recorded": 286, "pending_review": 8}
-- 分类：{"scientific": 30, "editorial": 293, "hero": 1}
-- 许可：{"CC BY-SA 4.0": 96, "CC BY-SA 3.0": 109, "Public domain": 63, "CC BY 4.0": 2, "CC BY 2.0": 10, "CC BY-SA 2.0": 20, "CC0": 14, "CC BY-SA 2.5": 2, "CC BY 3.0": 7, "CC BY-SA 1.0": 1}
-- 硬错误：**0** · 警告：**243**
+- 资产条目：**383**（本地 148 · 仅外链 235）
+- 格式：{"svg": 30, "jpeg": 59, "webp": 59}
+- 状态：{"completed": 30, "recorded": 337, "pending_review": 16}
+- 分类：{"scientific": 30, "editorial": 350, "hero": 3}
+- 许可：{"CC BY-SA 4.0": 109, "CC BY-SA 3.0": 118, "Public domain": 94, "CC BY 4.0": 3, "CC BY 2.0": 13, "CC BY-SA 2.0": 21, "CC0": 15, "CC BY-SA 2.5": 2, "CC BY 3.0": 7, "CC BY-SA 1.0": 1}
+- 硬错误：**0** · 警告：**251**
 
 ## 1. 覆盖率
 
@@ -27,7 +27,7 @@
 ## 3. 警告（按类型汇总，最多列 30 条）
 
 - external-only image × 235
-- pending review × 8
+- pending review × 16
 
 <details><summary>逐条警告</summary>
 
@@ -61,6 +61,6 @@
 - atlas-image-appellation-saumur: external-only image (not self-hosted)
 - atlas-image-appellation-anjou: external-only image (not self-hosted)
 - atlas-image-appellation-morgon: external-only image (not self-hosted)
-- …共 243 条
+- …共 251 条
 
 </details>

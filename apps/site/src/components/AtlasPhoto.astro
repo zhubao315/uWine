@@ -28,6 +28,7 @@ const { name, typeLabel, image, parentHref, parentLabel } = Astro.props;
       src={image.thumb_url}
       alt={`${name}${typeLabel}实景照片`}
       loading="lazy"
+      decoding="async"
       class="aspect-[3/2] max-h-[420px] w-full rounded-lg border border-sun/70 object-cover"
     />
     <figcaption class="mt-2 text-xs text-ink/78">

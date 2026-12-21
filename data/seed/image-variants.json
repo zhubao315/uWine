@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "version": 1,
+    "generated_by": "scripts/image_variants.py",
+    "generated_at": "2026-12-21",
+    "note": "预生成 WebP 变体：GitHub Pages 为静态托管，构建期不转换图片。原图保留为回退。"
+  },
+  "variants": {
+    "/images/hero/saint-emilion.jpg": [
+      {
+        "file": "/images/hero/saint-emilion-480w.webp",
+        "format": "webp",
+        "width": 480,
+        "height": 256,
+        "bytes": 34650
+      },
+      {
+        "file": "/images/hero/saint-emilion-960w.webp",
+        "format": "webp",
+        "width": 960,
+        "height": 513,
+        "bytes": 133288
+      }
+    ],
+    "/images/grapes/albarino-cluster.jpg": [
+      {
+        "file": "/images/grapes/albarino-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 749,
+        "bytes": 34224
+      }
+    ],
+    "/images/grapes/assyrtiko-cluster.jpg": [
+      {
+        "file": "/images/grapes/assyrtiko-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 523,
+        "bytes": 28672
+      }
+    ],
+    "/images/grapes/cabernet-franc-cluster.jpg": [
+      {
+        "file": "/images/grapes/cabernet-franc-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 1068,
+        "bytes": 55112
+      }
+    ],
+    "/images/grapes/cabernet-franc-leaf.jpg": [
+      {
+        "file": "/images/grapes/cabernet-franc-leaf-500w.webp",
+        "format": "webp",
+        "width": 500,
+        "height": 771,
+        "bytes": 8198
+      }
+    ],
+    "/images/grapes/cabernet-sauvignon-cluster.jpg": [
+      {
+        "file": "/images/grapes/cabernet-sauvignon-cluster-348w.webp",
+        "format": "webp",
+        "width": 348,
+        "height": 572,
+        "bytes": 21214
+      }
+    ],
+    "/images/grapes/cabernet-sauvignon-leaf.jpg": [
+      {
+        "file": "/images/grapes/cabernet-sauvignon-leaf-594w.webp",
+        "format": "webp",
+        "width": 594,
+        "height": 582,
+        "bytes": 61544
+      }
+    ],
+    "/images/grapes/carmenere-cluster.jpg": [
+      {
+        "file": "/images/grapes/carmenere-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 719,
+        "bytes": 59116
+      }
+    ],
+    "/images/grapes/carmenere-leaf.jpg": [
+      {
+        "file": "/images/grapes/carmenere-leaf-330w.webp",
+        "format": "webp",
+        "width": 330,
+        "height": 573,
+        "bytes": 19932
+      }
+    ],
+    "/images/grapes/catarratto-cluster.jpg": [
+      {
+        "file": "/images/grapes/catarratto-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 1041,
+        "bytes": 60508
+      }
+    ],
+    "/images/grapes/chardonnay-cluster.jpg": [
+      {
+        "file": "/images/grapes/chardonnay-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 465,
+        "bytes": 42962
+      }
+    ],
+    "/images/grapes/chardonnay-leaf.jpg": [
+      {
+        "file": "/images/grapes/chardonnay-leaf-233w.webp",
+        "format": "webp",
+        "width": 233,
+        "height": 296,
+        "bytes": 11020
+      }
+    ],
+    "/images/grapes/chenin-blanc-cluster.jpg": [
+      {
+        "file": "/images/grapes/chenin-blanc-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 525,
+        "bytes": 75888
+      }
+    ],
+    "/images/grapes/frappato-cluster.jpg": [
+      {
+        "file": "/images/grapes/frappato-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 979,
+        "bytes": 25506
+      }
+    ],
+    "/images/grapes/frappato-leaf.jpg": [
+      {
+        "file": "/images/grapes/frappato-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 990,
+        "bytes": 39750
+      }
+    ],
+    "/images/grapes/gewurztraminer-cluster.jpg": [
+      {
+        "file": "/images/grapes/gewurztraminer-cluster-640w.webp",
+        "format": "webp",
+        "width": 640,
+        "height": 953,
+        "bytes": 20876
+      }
+    ],
+    "/images/grapes/gewurztraminer-leaf.jpg": [
+      {
+        "file": "/images/grapes/gewurztraminer-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 1081,
+        "bytes": 14652
+      }
+    ],
+    "/images/grapes/graciano-cluster.jpg": [
+      {
+        "file": "/images/grapes/graciano-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 996,
+        "bytes": 29362
+      }
+    ],
+    "/images/grapes/graciano-leaf.jpg": [
+      {
+        "file": "/images/grapes/graciano-leaf-500w.webp",
+        "format": "webp",
+        "width": 500,
+        "height": 801,
+        "bytes": 68354
+      }
+    ],
+    "/images/grapes/grenache-cluster.jpg": [
+      {
+        "file": "/images/grapes/grenache-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 1008,
+        "bytes": 34460
+      }
+    ],
+    "/images/grapes/grenache-leaf.jpg": [
+      {
+        "file": "/images/grapes/grenache-leaf-500w.webp",
+        "format": "webp",
+        "width": 500,
+        "height": 773,
+        "bytes": 43696
+      }
+    ],
+    "/images/grapes/grillo-cluster.jpg": [],
+    "/images/grapes/grillo-leaf.jpg": [
+      {
+        "file": "/images/grapes/grillo-leaf-500w.webp",
+        "format": "webp",
+        "width": 500,
+        "height": 886,
+        "bytes": 14630
+      }
+    ],
+    "/images/grapes/gruner-veltliner-cluster.jpg": [
+      {
+        "file": "/images/grapes/gruner-veltliner-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 1050,
+        "bytes": 47384
+      }
+    ],
+    "/images/grapes/gruner-veltliner-leaf.jpg": [
+      {
+        "file": "/images/grapes/gruner-veltliner-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 990,
+        "bytes": 30694
+      }
+    ],
+    "/images/grapes/malbec-cluster.jpg": [
+      {
+        "file": "/images/grapes/malbec-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 464,
+        "bytes": 32054
+      }
+    ],
+    "/images/grapes/malbec-leaf.jpg": [
+      {
+        "file": "/images/grapes/malbec-leaf-500w.webp",
+        "format": "webp",
+        "width": 500,
+        "height": 836,
+        "bytes": 13560
+      }
+    ],
+    "/images/grapes/mencia-cluster.jpg": [
+      {
+        "file": "/images/grapes/mencia-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 525,
+        "bytes": 92332
+      }
+    ],
+    "/images/grapes/merlot-cluster.jpg": [
+      {
+        "file": "/images/grapes/merlot-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 780,
+        "bytes": 67486
+      }
+    ],
+    "/images/grapes/merlot-leaf.jpg": [
+      {
+        "file": "/images/grapes/merlot-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 350,
+        "bytes": 72046
+      }
+    ],
+    "/images/grapes/muscat-of-alexandria-cluster.jpg": [
+      {
+        "file": "/images/grapes/muscat-of-alexandria-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 993,
+        "bytes": 34662
+      }
+    ],
+    "/images/grapes/nebbiolo-cluster.jpg": [
+      {
+        "file": "/images/grapes/nebbiolo-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 933,
+        "bytes": 86562
+      }
+    ],
+    "/images/grapes/nebbiolo-leaf.jpg": [
+      {
+        "file": "/images/grapes/nebbiolo-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 467,
+        "bytes": 45326
+      }
+    ],
+    "/images/grapes/nerello-mascalese-cluster.jpg": [
+      {
+        "file": "/images/grapes/nerello-mascalese-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 944,
+        "bytes": 36244
+      }
+    ],
+    "/images/grapes/nerello-mascalese-leaf.jpg": [
+      {
+        "file": "/images/grapes/nerello-mascalese-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 990,
+        "bytes": 39750
+      }
+    ],
+    "/images/grapes/nero-davola-cluster.jpg": [
+      {
+        "file": "/images/grapes/nero-davola-cluster-420w.webp",
+        "format": "webp",
+        "width": 420,
+        "height": 401,
+        "bytes": 13118
+      }
+    ],
+    "/images/grapes/nero-davola-leaf.jpg": [
+      {
+        "file": "/images/grapes/nero-davola-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 990,
+        "bytes": 39750
+      }
+    ],
+    "/images/grapes/perricone-leaf.jpg": [
+      {
+        "file": "/images/grapes/perricone-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 990,
+        "bytes": 39750
+      }
+    ],
+    "/images/grapes/pinot-gris-cluster.jpg": [
+      {
+        "file": "/images/grapes/pinot-gris-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 933,
+        "bytes": 44496
+      }
+    ],
+    "/images/grapes/pinot-gris-leaf.jpg": [
+      {
+        "file": "/images/grapes/pinot-gris-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 825,
+        "bytes": 36510
+      }
+    ],
+    "/images/grapes/pinot-noir-cluster.jpg": [
+      {
+        "file": "/images/grapes/pinot-noir-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 525,
+        "bytes": 74156
+      }
+    ],
+    "/images/grapes/pinot-noir-leaf.jpg": [
+      {
+        "file": "/images/grapes/pinot-noir-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 467,
+        "bytes": 106822
+      }
+    ],
+    "/images/grapes/riesling-cluster.jpg": [
+      {
+        "file": "/images/grapes/riesling-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 467,
+        "bytes": 21996
+      }
+    ],
+    "/images/grapes/riesling-leaf.jpg": [
+      {
+        "file": "/images/grapes/riesling-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 467,
+        "bytes": 45522
+      }
+    ],
+    "/images/grapes/sangiovese-cluster.jpg": [
+      {
+        "file": "/images/grapes/sangiovese-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 769,
+        "bytes": 46484
+      }
+    ],
+    "/images/grapes/sangiovese-leaf.jpg": [
+      {
+        "file": "/images/grapes/sangiovese-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 990,
+        "bytes": 38796
+      }
+    ],
+    "/images/grapes/sauvignon-blanc-cluster.jpg": [
+      {
+        "file": "/images/grapes/sauvignon-blanc-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 933,
+        "bytes": 39328
+      }
+    ],
+    "/images/grapes/sauvignon-blanc-leaf.jpg": [
+      {
+        "file": "/images/grapes/sauvignon-blanc-leaf-500w.webp",
+        "format": "webp",
+        "width": 500,
+        "height": 635,
+        "bytes": 7862
+      }
+    ],
+    "/images/grapes/scheurebe-cluster.jpg": [
+      {
+        "file": "/images/grapes/scheurebe-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 1050,
+        "bytes": 80158
+      }
+    ],
+    "/images/grapes/scheurebe-leaf.jpg": [
+      {
+        "file": "/images/grapes/scheurebe-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 990,
+        "bytes": 30694
+      }
+    ],
+    "/images/grapes/semillon-cluster.jpg": [
+      {
+        "file": "/images/grapes/semillon-cluster-640w.webp",
+        "format": "webp",
+        "width": 640,
+        "height": 887,
+        "bytes": 30384
+      }
+    ],
+    "/images/grapes/semillon-leaf.jpg": [
+      {
+        "file": "/images/grapes/semillon-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 467,
+        "bytes": 37814
+      }
+    ],
+    "/images/grapes/syrah-cluster.jpg": [
+      {
+        "file": "/images/grapes/syrah-cluster-394w.webp",
+        "format": "webp",
+        "width": 394,
+        "height": 640,
+        "bytes": 14958
+      }
+    ],
+    "/images/grapes/syrah-leaf.jpg": [
+      {
+        "file": "/images/grapes/syrah-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 937,
+        "bytes": 105322
+      }
+    ],
+    "/images/grapes/tempranillo-cluster.jpg": [
+      {
+        "file": "/images/grapes/tempranillo-cluster-640w.webp",
+        "format": "webp",
+        "width": 640,
+        "height": 890,
+        "bytes": 23328
+      }
+    ],
+    "/images/grapes/tempranillo-leaf.jpg": [
+      {
+        "file": "/images/grapes/tempranillo-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 990,
+        "bytes": 32988
+      }
+    ],
+    "/images/grapes/verdejo-cluster.jpg": [
+      {
+        "file": "/images/grapes/verdejo-cluster-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 937,
+        "bytes": 52346
+      }
+    ],
+    "/images/grapes/viognier-cluster.jpg": [
+      {
+        "file": "/images/grapes/viognier-cluster-640w.webp",
+        "format": "webp",
+        "width": 640,
+        "height": 690,
+        "bytes": 25948
+      }
+    ],
+    "/images/grapes/viognier-leaf.jpg": [
+      {
+        "file": "/images/grapes/viognier-leaf-700w.webp",
+        "format": "webp",
+        "width": 700,
+        "height": 990,
+        "bytes": 38796
+      }
+    ]
+  },
+  "fallback_only": {
+    "/images/grapes/grillo-cluster.jpg": "WebP 压缩后不小于原 JPG，保留原图回退"
+  }
+}

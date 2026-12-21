@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import GrapeExplorer from '../../../components/GrapeExplorer';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
-import { getGrapes, getGrapeImages, getRegions, type GrapeVariety, type RegionEntity, type GrapeImages } from '../../../lib/data';
+import { getGrapes, getGrapeImages, getRegions, getImageVariants, type GrapeVariety, type RegionEntity, type GrapeImages } from '../../../lib/data';
 
 const grapes = getGrapes();
 const images = getGrapeImages();
@@ -28,12 +28,27 @@ const regionsLite = regions.map((r) => ({ id: r.id, name: r.name }) as RegionEnt
 
 // Card images: only the cluster thumbnail matters here (local_url preferred,
 // thumb_url as fallback). License/credit/page_url live on the detail pages.
+const imageVariants = getImageVariants();
+const bestVariant = (url?: string) => {
+  const list = url ? imageVariants.variants[url] : undefined;
+  return list?.length ? [...list].sort((a, b) => b.width - a.width)[0] : undefined;
+};
 const imagesLite: GrapeImages = Object.fromEntries(
   Object.entries(images).map(([id, parts]) => {
-    const pick = (e?: (typeof parts)['cluster']) =>
-      e
-        ? { thumb_url: e.thumb_url, local_url: e.local_url, license: e.license, credit: e.credit, status: e.status }
-        : undefined;
+    const pick = (e?: (typeof parts)['cluster']) => {
+      if (!e) return undefined;
+      const v = bestVariant(e.local_url);
+      return {
+        thumb_url: e.thumb_url,
+        local_url: e.local_url,
+        license: e.license,
+        credit: e.credit,
+        status: e.status,
+        webp_url: v?.file,
+        width: v?.width,
+        height: v?.height,
+      };
+    };
     return [id, { cluster: pick(parts.cluster), leaf: pick(parts.leaf) }];
   }),
 );

@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import ModuleGlyph from '../components/ModuleGlyph.astro';
+import ResponsiveImage from '../components/images/ResponsiveImage.astro';
 import type { GlyphKind } from '../lib/visuals';
 import {
   getHomePicks,
@@ -39,7 +40,6 @@ const atlasLine = `${countryCount} 国 · ${regionCount} 大区 · ${appellation
 // origin; license/credit still point to source.
 const heroImg = getImages()['appellation-saint-emilion'];
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
-const HERO_SRC = `${base}images/hero/saint-emilion.jpg`;
 const href = (p: string) => `${base}${p}`;
 
 const tasks: Array<{ en: string; title: string; desc: string; path: string; cta: string; icon: GlyphKind }> = [
@@ -72,15 +72,16 @@ const domains = [
   <section class="hero-shell relative overflow-hidden rounded-2xl px-6 py-14 sm:px-12 sm:py-16">
     {heroImg && (
       <>
-        <img
-          src={HERO_SRC}
+        <ResponsiveImage
+          src="/images/hero/saint-emilion.jpg"
           alt=""
-          aria-hidden="true"
+          ariaHidden
+          sizes="100vw"
           class="absolute inset-0 h-full w-full object-cover opacity-45"
           loading="eager"
           fetchpriority="high"
-          width="960"
-          height="513"
+          width={960}
+          height={513}
         />
         <div
           class="absolute inset-0"
