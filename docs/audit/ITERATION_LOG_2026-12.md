@@ -691,3 +691,32 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：术语无分类筛选 UI；英文别名仅用于匹配，未展示为独立列；术语与 12 变量条目之间未建立交叉引用。
 
 **下一轮**：R34 Radar 页面体验。
+
+---
+
+## R34 — Radar 页面体验：可筛选情报浏览器 + 时间线/实体/来源分组（2026-12-21）✅
+
+**依据**：提示词 02（Radar 页面体验）；计划第 13 轮。验收：重要情报、地区/酒庄/市场分组、筛选、时间线；移动端/键盘测试。
+
+**完成**：
+- **纯逻辑层**（新增 `apps/site/src/lib/radar.ts`）：`filterRadarItems`（查询词跨标题/摘要/来源/中英实体名 AND 匹配，实体/来源/重点筛选）、`groupRadarItems`（时间线按发布日倒序；关联实体；来源）、`entityOptions` / `sourceOptions` / `radarStats` / `isFocusItem` / `itemDay`。
+  - **不发明重要性评分**：S1–S4 等级与核验状态原样展示；唯一启发式「重点线索」= 有条目匹配到站内实体 **且** 有中文简述，并在 UI 中明示「只是可定位性提示，不代表重要性、品质或可信度评级」。
+- **Radar 浏览器岛**（新增 `apps/site/src/components/RadarExplorer.tsx`，`client:load` 接入 `/radar/`）：搜索框、关联实体下拉、来源下拉、重点线索开关、三种分组按钮（`aria-pressed`）、清除筛选、实时计数（`role="status" aria-live="polite"`）、分组区块、空状态与重置。
+  - 条目卡片保留标题、中文简述、来源媒体、发布日期、S1–S4/状态徽章、来源类型与权威等级（来自来源注册表）、实体 chips（国家走 `/atlas/country/`，其余 `/atlas/<id>/`）。
+  - **市场分组诚实处理**：现有数据没有市场维度，因此不提供该分组，页面明示「不拿来源媒体冒充市场」。
+- **Radar 首页精简**：原服务端按日列表由岛替代（`RadarExplorer` 默认时间线仍按日分组），质量快照、信号分级表、合成信号演示区保持不变；两处既有 UI 契约测试改为检查新组件（国家链接规则与来源徽章语义仍被守卫）。
+
+**修改文件**：`apps/site/src/lib/radar.ts`（新）、`apps/site/src/components/RadarExplorer.tsx`（新）、`apps/site/src/pages/radar/index.astro`、`apps/site/tests/radar.test.ts`（新）、`tests/test_radar_r34.py`（新）、`tests/test_radar_entities.py`、`tests/test_radar_quality.py`、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：`/radar/` 可在同一份数据上搜索、按实体/来源过滤、只看可定位线索，并在时间线 / 关联实体 / 来源之间切换；移动端单列、控件可键盘操作。
+
+**测试**：
+- Python **617/617** OK（607 + 10）· 站内 Node **113/113** OK（101 + 12）· `pipelines.cli radar-quality --check` OK。
+- `astro check` 0 错误 0 警告（12 hints）· 构建 **569 页** · 内链 **28,571** 0 断链。
+- Playwright 明/暗 × 2 视口（1440/390）共 4 组合 × 11 项 = **44/44 通过**：岛挂载、默认时间线、键盘（聚焦 + Enter）切换分组、实体分组渲染、实体筛选收窄（37 → 7）、无结果空状态、清除筛选恢复 37 条、重点线索筛选后徽章与条目一致、实体 chip 站内链接、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：不使用虚构的重要性分数或市场分类；等级/状态/权威等级全部原样透传；无网络请求、无本地存储写入；重点线索定义显式披露。
+
+**遗留问题**：无服务端筛选（静态站，筛选状态不进入 URL）；无收藏/已读状态；情报条目无酒庄级实体（当前实体只有国家/产区）。
+
+**下一轮**：R35 性能与 JS 预算。

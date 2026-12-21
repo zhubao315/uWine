@@ -4,20 +4,32 @@ import SignalCard from '../../components/SignalCard.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StatusPill from '../../components/StatusPill.astro';
 import SourceBadge from '../../components/SourceBadge.astro';
-import { getSignals, getIntel, getRadarQuality } from '../../lib/data';
+import RadarExplorer from '../../components/RadarExplorer';
+import { getSignals, getIntel, getRadarQuality, getIntelSourceMeta } from '../../lib/data';
+import type { RadarItemLite } from '../../lib/radar';
 
 const signals = getSignals();
 const intel = getIntel();
 const quality = getRadarQuality();
-// Timeline grouping: recent collected items grouped by published date (desc).
-const dayMap = new Map<string, typeof intel.items>();
-for (const it of intel.items.slice(0, 30)) {
-  const day = (it.published_at ?? '').slice(0, 10) || '日期未提供';
-  const bucket = dayMap.get(day) ?? [];
-  bucket.push(it);
-  dayMap.set(day, bucket);
-}
-const dayGroups = [...dayMap.entries()].sort((a, b) => b[0].localeCompare(a[0]));
+const sourceMeta = getIntelSourceMeta();
+// The explorer owns every grouping/filter mode; it receives only stored fields
+// (no importance score is computed here or there).
+const radarItems: RadarItemLite[] = intel.items.map((it) => ({
+  item_id: it.item_id,
+  title: it.title,
+  title_zh: it.title_zh,
+  publisher: it.publisher,
+  published_at: it.published_at,
+  captured_at: it.captured_at,
+  summary: it.summary_zh || it.summary_excerpt || '',
+  source_id: it.source_id,
+  source_label: sourceMeta[it.source_id]?.name ?? it.publisher,
+  source_type_label: sourceMeta[it.source_id]?.type_label,
+  authority_level: sourceMeta[it.source_id]?.authority_level,
+  tier: it.tier,
+  status: it.status,
+  entities: it.entities ?? [],
+}));
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
 ---
@@ -76,44 +88,9 @@ const href = (p: string) => `${base}${p}`;
         <p class="mt-2 text-xs text-danger">{failed} 个来源今日采集失败，条目可能不完整。</p>
       );
     })()}
-    {dayGroups.map(([day, dayItems]) => (
-      <section class="mt-6" aria-label={`${day} 的采集条目`}>
-        <h3 class="font-display text-lg font-bold text-vine-dark">{day}<span class="ml-2 font-sans text-sm font-normal text-ink/75">{dayItems.length} 条 · 采集线索（点标题看中文简述与原文出处）</span></h3>
-        <ol class="relative ml-1 mt-3 space-y-3 border-l-2 border-sun/80 pl-5">
-          {dayItems.map((it) => (
-            <li class="relative">
-              <span class="absolute -left-[26px] top-6 h-2.5 w-2.5 rounded-full bg-vine-dark ring-2 ring-ivory" aria-hidden="true"></span>
-              <article class="rounded-lg border border-sun bg-white/70 p-4">
-                <div class="flex flex-wrap items-start justify-between gap-2">
-                  <h4 class="font-bold text-ink">
-                    <a class="underline-offset-4 hover:text-vine-dark hover:underline" href={href(`radar/news/${it.item_id}/`)}>{it.title_zh || it.title}</a>
-                  </h4>
-                  <span class="shrink-0"><StatusPill status={it.status} tier={it.tier} labelled /></span>
-                </div>
-                {it.title_zh && it.title_zh !== it.title && <p class="mt-0.5 text-xs text-ink/72">原文：{it.title}</p>}
-                <p class="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-ink/75">
-                  <span>{it.publisher} · {(it.published_at ?? '').slice(0, 10) || '发布时间未提供'}</span>
-                  <SourceBadge sourceId={it.source_id} />
-                </p>
-                {(it.summary_zh || it.summary_excerpt) && <p class="mt-2 text-sm text-ink/80">{it.summary_zh || it.summary_excerpt}</p>}
-                {(it.entities?.length ?? 0) > 0 && (
-                  <p class="mt-2 flex flex-wrap gap-1">
-                    {(it.entities ?? []).map((e) => (
-                      <a class="rounded-full bg-vine/10 px-2 py-0.5 text-xs font-semibold text-vine-dark hover:bg-vine hover:text-ivory" href={href(e.id.startsWith('country-') ? `atlas/country/${e.id}/` : `atlas/${e.id}/`)}>{e.name_zh}</a>
-                    ))}
-                  </p>
-                )}
-              </article>
-            </li>
-          ))}
-        </ol>
-      </section>
-    ))}
-    {intel.items.length === 0 && (
-      <p class="mt-4 rounded border border-sun bg-white/70 p-5 text-sm text-ink/75">
-        今日暂无采集条目。
-      </p>
-    )}
+    <div class="mt-4">
+      <RadarExplorer items={radarItems} base={base} client:load />
+    </div>
   </section>
 
   <section class="mt-8" aria-labelledby="tiers-heading">

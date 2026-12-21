@@ -59,9 +59,12 @@ class RadarEntityLinkTests(unittest.TestCase):
             self.assertTrue(eid.strip(), "empty entity ID found")
 
     def test_radar_source_links_countries(self):
-        """Radar page sources must use atlas/country/ links for country entities."""
-        radar_src = (REPO / "apps" / "site" / "src" / "pages" / "radar" / "index.astro").read_text(encoding="utf-8")
-        self.assertIn("atlas/country/", radar_src, "radar index missing country link pattern")
+        """Radar entity chips must use atlas/country/ links for country entities."""
+        site = REPO / "apps" / "site" / "src"
+        radar_src = (site / "pages" / "radar" / "index.astro").read_text(encoding="utf-8")
+        explorer_src = (site / "components" / "RadarExplorer.tsx").read_text(encoding="utf-8")
+        self.assertIn("RadarExplorer", radar_src, "radar index missing explorer mount")
+        self.assertIn("atlas/country/", explorer_src, "radar explorer missing country link pattern")
 
     def test_radar_no_plain_span_entities(self):
         """Radar page sources must not render entities as plain spans."""
