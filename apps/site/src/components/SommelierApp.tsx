@@ -8,6 +8,7 @@ import type {
 import { buildRecommendationExplanation } from '../lib/sommelier-explain';
 import { SommelierGlyph, capabilityGlyph } from './sommelier/SommelierGlyph';
 import { ServingGauge } from './sommelier/ServingGauge';
+import { CellarEmptyState, CellarLabel, CellarStatsStrip } from './cellar/CellarVisuals';
 
 /**
  * AI 诗酒师 (AI Sommelier) — uWine's core product UI.
@@ -1904,15 +1905,9 @@ export default function SommelierApp({ base }: Props) {
                   注意：浏览器存储不可用或空间不足，记录仅保存在当前页面内存中，刷新后会丢失。
                 </p>
               )}
-              <div className="mt-3 flex flex-wrap gap-2 text-xs">
-                {(['收藏', '待开', '已喝'] as CellarStatus[]).map((s) => (
-                  <span key={s} className="rounded bg-parchment px-2 py-0.5 text-ink/80">
-                    {s}：{cellar.filter((e) => e.status === s).length}
-                  </span>
-                ))}
-              </div>
+              <CellarStatsStrip entries={cellar} />
 
-              <form onSubmit={saveCellar} className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <form id="cellar-form" onSubmit={saveCellar} className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 <label className="text-sm">
                   <span className="mb-1 block font-semibold text-ink">酒名 / 酒款 *</span>
                   <input
@@ -1984,22 +1979,17 @@ export default function SommelierApp({ base }: Props) {
               {!storageLoaded ? (
                 <p className="mt-2 text-sm text-ink/78">正在读取本机记录…</p>
               ) : cellar.length === 0 ? (
-                <p className="mt-2 text-sm text-ink/78">酒窖还是空的。也可以在「推荐」里把候选加入酒窖。</p>
+                <div className="mt-3">
+                  <CellarEmptyState
+                    onRecord={() => document.getElementById('cellar-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+                    onRecommend={() => setMode('recommend')}
+                  />
+                </div>
               ) : (
                 <ul className="mt-3 grid gap-3">
                   {cellar.map((entry) => (
                     <li key={entry.id} className="rounded-lg border border-sun/70 bg-white/85 p-4">
-                      <div className="flex flex-wrap items-baseline justify-between gap-2">
-                        <h4 className="font-display text-base font-bold text-vine-dark">
-                          {entry.name}
-                          {entry.vintage && <span className="ml-2 font-sans text-sm font-normal text-ink/80">{entry.vintage}</span>}
-                        </h4>
-                        <span className="rounded bg-parchment px-2 py-0.5 text-xs font-semibold text-ink">
-                          {entry.status}
-                        </span>
-                      </div>
-                      {entry.detail && <p className="mt-1 text-sm text-ink/80">{entry.detail}</p>}
-                      {entry.note && <p className="mt-1 text-sm text-ink/80">{entry.note}</p>}
+                      <CellarLabel entry={entry} />
                       <div className="mt-2 flex items-center gap-3">
                         <span className="text-xs text-ink/78">加入于 {entry.addedAt || '—'}</span>
                         <button

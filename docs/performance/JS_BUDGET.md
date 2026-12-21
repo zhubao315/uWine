@@ -10,15 +10,15 @@
 
 | 指标 | 实测 KB | 预算 KB | 结果 | 说明 |
 |---|---:|---:|---|---|
-| JS 总量 | 1466.7 | 1600 | ✅ |  |
-| CSS 总量 | 37.1 | 48 | ✅ |  |
+| JS 总量 | 1485.1 | 1600 | ✅ |  |
+| CSS 总量 | 39.1 | 48 | ✅ |  |
 | 最大单块（maplibre-gl） | 1100.7 | 1150 | ✅ | MapLibre 懒加载，不进入首屏 |
 | 岛/块 client | 210.5 | 230 | ✅ |  |
-| 岛/块 SommelierApp | 62.7 | 70 | ✅ |  |
-| 岛/块 TastingLab | 31.8 | 40 | ✅ |  |
-| 岛/块 RadarExplorer | 7.7 | 12 | ✅ |  |
+| 岛/块 SommelierApp | 72.1 | 80 | ✅ |  |
+| 岛/块 TastingLab | 36.0 | 40 | ✅ |  |
+| 岛/块 RadarExplorer | 10.7 | 12 | ✅ |  |
 | 岛/块 AtlasMap | 15.1 | 20 | ✅ |  |
-| 岛/块 GrapeExplorer | 10.3 | 15 | ✅ |  |
+| 岛/块 GrapeExplorer | 12.1 | 15 | ✅ |  |
 | 岛/块 VariableExplorer | 4.0 | 8 | ✅ |  |
 | 岛/块 SiteSearch | 4.8 | 8 | ✅ |  |
 | 岛/块 UserProfileSetup | 10.2 | 15 | ✅ |  |
@@ -41,13 +41,13 @@
 |---|---:|
 | `maplibre-gl` | 1100.7 |
 | `client` | 210.5 |
-| `SommelierApp` | 62.7 |
-| `TastingLab` | 31.8 |
+| `SommelierApp` | 72.1 |
+| `TastingLab` | 36.0 |
 | `AtlasMap` | 15.1 |
-| `GrapeExplorer` | 10.3 |
+| `GrapeExplorer` | 12.1 |
+| `RadarExplorer` | 10.7 |
 | `UserProfileSetup` | 10.2 |
 | `index` | 8.0 |
-| `RadarExplorer` | 7.7 |
 | `SiteSearch` | 4.8 |
 | `VariableExplorer` | 4.0 |
 | `jsx-runtime` | 0.7 |

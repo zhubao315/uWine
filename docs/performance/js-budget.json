@@ -1,13 +1,13 @@
 {
   "version": 1,
   "updated": "2026-12-21",
-  "note": "真实构建产物预算（KB = 1024 字节）。超过预算或重岛出现在非所属页面时 CI 失败；调整预算必须同时更新本文件与 docs/performance/JS_BUDGET.md。",
+  "note": "真实构建产物预算（KB = 1024 字节）。超过预算或重岛出现在非所属页面时 CI 失败；调整预算必须同时更新本文件与 docs/performance/JS_BUDGET.md。 2026-12-21：SommelierApp 上限 70→80 KB，因 R51 侍酒温度刻度/能力图形与 R53 酒窖视觉实测增至 72.1 KB，属有意调整而非静默放宽。",
   "total_js_kb": 1600,
   "css_kb": 48,
   "largest_chunk_kb": 1150,
   "per_chunk_kb": {
     "client": 230,
-    "SommelierApp": 70,
+    "SommelierApp": 80,
     "TastingLab": 40,
     "RadarExplorer": 12,
     "AtlasMap": 20,

@@ -29,6 +29,22 @@ const planned = [
 
   <section class="mt-8" aria-labelledby="available-heading">
     <h2 id="available-heading" class="font-display text-xl font-bold text-ink">现在可用（本机）</h2>
+    <figure class="mt-3 flex items-center gap-4 rounded-lg border border-sun bg-parchment/40 p-4">
+      <svg width="96" height="72" viewBox="0 0 96 72" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 text-ink/72">
+        <rect x="6" y="6" width="84" height="60" rx="2" />
+        <path d="M6 26h84M6 46h84" opacity=".55" />
+        {[0, 1, 2, 3].map((col) => (
+          <g>
+            <path d={`M${18 + col * 18} 13h3v3c0 2 2 2.5 2 4.5V24a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 14 24v-3.5c0-2 2-2.5 2-4.5v-3h2`} fill={col === 1 ? 'rgb(var(--c-vine) / 0.22)' : 'none'} opacity={col === 1 ? 1 : 0.55} stroke-dasharray={col === 1 ? undefined : '3 3'} />
+            <path d={`M${18 + col * 18} 33h3v3c0 2 2 2.5 2 4.5V44a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 14 44v-3.5c0-2 2-2.5 2-4.5v-3h2`} fill={col === 2 ? 'rgb(var(--c-sun) / 0.35)' : 'none'} opacity={col === 2 ? 1 : 0.55} stroke-dasharray={col === 2 ? undefined : '3 3'} />
+            <path d={`M${18 + col * 18} 53h3v3c0 2 2 2.5 2 4.5v3a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 14 63.5v-3c0-2 2-2.5 2-4.5v-3h2`} opacity=".45" stroke-dasharray="3 3" />
+          </g>
+        ))}
+      </svg>
+      <figcaption class="text-sm text-ink/80">
+        本机酒窖：记录只保存在当前浏览器。瓶型插图为示意，不展示真实酒标或酒款照片。
+      </figcaption>
+    </figure>
     <div class="mt-4 grid gap-4 md:grid-cols-2">
       {available.map((item) => (
         <article class="flex flex-col rounded-lg border border-sun/70 bg-white/70 p-5">

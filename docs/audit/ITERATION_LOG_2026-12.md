@@ -1245,3 +1245,35 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：无多记录叠加对比雷达；香气轮只到家族级（无细分香型，因来源未支持）；tsconfig 打开 `allowImportingTsExtensions` 属于全站编译选项变更，已由 astro check 全量验证。
 
 **下一轮**：R53 我的酒窖视觉。
+
+---
+
+## R53 — 我的酒窖视觉：示意瓶型标签卡、空状态与真实统计（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 12 轮（我的酒窖）。验收：酒窖视觉克制、只用真实本地数据、旧数据兼容。
+
+**完成**：
+- **酒窖视觉逻辑**（新增 `lib/cellar-visual.ts`）：`cellarStats`（总数、按状态、有年份/有产区品种计数、年份年代分布）、`vintageDecade`（只有明确四位年份才解析，NV/空/自由文本一律 null，不做 `parseInt`）、`statusStyle`（收藏/待开/已喝/已送礼四种状态色，未知状态中性回退）、`monogram`（名称首字符）。不根据自由文本猜测酒色或类型。
+- **酒窖组件**（新增 `components/cellar/CellarVisuals.tsx`）：
+  - `CellarLabel`：原创瓶型线稿（按状态着色）+ 文字标签卡（名称/年份/状态/产区/备注），明确标注「不是真实酒标照片，也不识别酒款真伪」。
+  - `CellarEmptyState`：酒架线稿空状态 + 「记一瓶」/「去推荐页加入」两个真实操作。
+  - `CellarStatsStrip`：总数、状态计数、仅在存在四位年份时显示年代柱状图。
+- **AI 侍酒师酒窖页接入**：空状态、标签卡、统计条；存储键 `uwine:sommelier:cellar:v1` 不变，旧记录结构不变。
+- **我的酒窖页**：新增本机酒架示意图与「瓶型插图为示意，不展示真实酒标或酒款照片」说明。
+- **JS 预算有意调整**：SommelierApp 实测 72.1 KB（R51 图形/刻度 + R53 酒窖视觉），上限 70→80 KB，并在预算文件与原报告中写明原因，不静默放宽。
+
+**修改文件**：`apps/site/src/lib/cellar-visual.ts`（新）、`apps/site/src/components/cellar/CellarVisuals.tsx`（新）、`apps/site/src/components/SommelierApp.tsx`、`apps/site/src/pages/me/index.astro`、`apps/site/tests/cellar-visual.test.ts`（新）、`tests/test_cellar_visual_r53.py`（新）、`docs/performance/js-budget.json`、`docs/performance/JS_BUDGET.md`、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：`/sommelier/` 酒窖标签页有空状态插画、示意瓶型标签卡与真实统计；`/me/` 有本机酒架示意。
+
+**测试**：
+- Python **811/811** OK（801 + 10）· 站内 Node **159/159** OK（148 + 11）。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,854** 0 断链 · JS 预算 1485.1 KB / CSS 39.1 KB 通过。
+- 酒窖视觉测试（10 项）：严格年份解析、状态样式覆盖、示意图非真实酒标、只用已填字段、不猜测酒色、存储键保留、/me/ 说明、无网络调用、Node 覆盖、构建产物。
+- Playwright 明/暗 × 1440/390 共 4 组合 × 11 项 = **44/44 通过**：空状态与 0 统计、录入 1 瓶出现标签卡/首字/示意声明/2020s 柱、第二瓶 1998 出现 1990s+2020s、删除后回到空状态、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：不使用真实酒标图片或 AI 标签；瓶型只按状态着色；统计只算已填字段；年份不强制转换。
+
+**遗留问题**：无多瓶合并/编辑；酒窖无导出（品鉴实验室有）；`cellar-manager.ts` 的 V2 富字段仍未接入 UI。
+
+**下一轮**：R54 12 Variables 原创图解。
