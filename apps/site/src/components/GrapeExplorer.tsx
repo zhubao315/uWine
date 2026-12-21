@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import AtlasMap from './AtlasMap';
-import type { GrapeImages, GrapeVariety, RegionEntity } from '../lib/data';
+import type { GrapeImageEntry, GrapeImages, GrapeVariety, RegionEntity } from '../lib/data';
 
 const TIER_LABELS: Record<number, string> = {
   1: 'Tier 1 · 国际贵族品种',
@@ -24,6 +24,21 @@ function hasStructure(g: GrapeVariety): boolean {
 
 function hasAroma(g: GrapeVariety): boolean {
   return (g.flavor?.aroma ?? []).some((a) => a.trim().length > 0);
+}
+
+/** A pending-review image cannot be confirmed as this variety: never show it. */
+function usableImage(entry?: GrapeImageEntry): boolean {
+  return Boolean(entry && entry.status !== 'pending_review');
+}
+
+type ImageState = 'cluster' | 'leaf' | 'pending' | 'none';
+
+function imageStateOf(id: string, images: GrapeImages): ImageState {
+  const entry = images[id];
+  if (usableImage(entry?.cluster)) return 'cluster';
+  if (usableImage(entry?.leaf)) return 'leaf';
+  if (entry?.cluster?.status === 'pending_review' || entry?.leaf?.status === 'pending_review') return 'pending';
+  return 'none';
 }
 
 function bodyGroup(g: GrapeVariety): string {
@@ -53,6 +68,7 @@ export default function GrapeExplorer({
   const [structure, setStructure] = useState('all');
   const [ripening, setRipening] = useState('all');
   const [regionId, setRegionId] = useState('all');
+  const [imageState, setImageState] = useState('all');
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [mapGrapeId, setMapGrapeId] = useState<string | null>(null);
 
@@ -87,6 +103,12 @@ export default function GrapeExplorer({
         if (ripening === 'mid' && r.includes('早') && r.includes('晚')) return false;
       }
       if (regionId !== 'all' && !(g.typical_regions ?? []).includes(regionId)) return false;
+      if (imageState === 'pending') {
+        // "Pending" means at least one image needs review, even when another
+        // image of the same variety is already usable.
+        const e = images[g.id];
+        if (e?.cluster?.status !== 'pending_review' && e?.leaf?.status !== 'pending_review') return false;
+      } else if (imageState !== 'all' && imageStateOf(g.id, images) !== imageState) return false;
       if (q) {
         const regionNames = (g.typical_regions ?? [])
           .map((rid) => regions.find((x) => x.id === rid)?.name?.zh ?? '')
@@ -98,7 +120,7 @@ export default function GrapeExplorer({
       }
       return true;
     });
-  }, [grapes, regions, query, color, tier, climate, body, structure, ripening, regionId]);
+  }, [grapes, regions, images, query, color, tier, climate, body, structure, ripening, regionId, imageState]);
 
   const compareGrapes = grapes.filter((g) => compareIds.includes(g.id));
   const mapGrape = grapes.find((g) => g.id === mapGrapeId) ?? null;
@@ -187,6 +209,16 @@ export default function GrapeExplorer({
           </select>
         </label>
         <label className="text-sm">
+          <span className="mb-1 block font-semibold text-ink">图片档案</span>
+          <select className={selectCls} value={imageState} onChange={(e) => setImageState(e.target.value)}>
+            <option value="all">全部图片状态</option>
+            <option value="cluster">有果串图</option>
+            <option value="leaf">仅有叶片图</option>
+            <option value="pending">图片待复核</option>
+            <option value="none">尚无已核图片</option>
+          </select>
+        </label>
+        <label className="text-sm">
           <span className="mb-1 block font-semibold text-ink">产区</span>
           <select className={selectCls} value={regionId} onChange={(e) => setRegionId(e.target.value)}>
             <option value="all">全部产区</option>
@@ -201,12 +233,27 @@ export default function GrapeExplorer({
       {/* Cards */}
       <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {filtered.map((g) => {
-          const img = images[g.id]?.cluster;
+          const state = imageStateOf(g.id, images);
+          const imgKind: 'cluster' | 'leaf' | null =
+            usableImage(images[g.id]?.cluster) ? 'cluster' : usableImage(images[g.id]?.leaf) ? 'leaf' : null;
+          const img = imgKind ? images[g.id]?.[imgKind] : undefined;
           const inCompare = compareIds.includes(g.id);
           return (
             <article key={g.id} className="overflow-hidden rounded-lg border border-sun bg-white/70">
-              {img && (
-                <img src={img.local_url ? `${base}${img.local_url.replace(/^\//, '')}` : img.thumb_url} alt={`${g.zh}葡萄`} loading="lazy" className="h-36 w-full object-cover" />
+              {img ? (
+                <img src={img.local_url ? `${base}${img.local_url.replace(/^\//, '')}` : img.thumb_url} alt={`${g.zh}${imgKind === 'leaf' ? '叶片' : '果串'}`} loading="lazy" className="h-36 w-full object-cover" />
+              ) : (
+                <div className="flex h-36 flex-col items-center justify-center gap-1 border-b border-dashed border-sun bg-parchment/40 px-3 text-center" aria-label={`${g.zh}尚无已核图片`}>
+                  <svg width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" className="text-ink/72">
+                    <path d="M24 20c-5-4-12-4-16 0 4 4 11 4 16 0Z" />
+                    <path d="M24 20c5-4 12-4 16 0-4 4-11 4-16 0Z" />
+                    <path d="M24 20v16M24 26l-5 4M24 31l5 4" opacity=".6" />
+                  </svg>
+                  <span className="text-[11px] font-semibold text-ink/75">
+                    {state === 'pending' ? '图片待复核' : '尚无已核图片'}
+                  </span>
+                  <span className="text-[10px] text-ink/72">不用通用图代替</span>
+                </div>
               )}
               <div className="p-4">
                 <div className="flex items-center justify-between gap-2">

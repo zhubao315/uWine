@@ -35,8 +35,8 @@ class TestRealImageAudit(unittest.TestCase):
     def test_coverage_is_reported_honestly(self):
         cov = self.result["coverage"]
         self.assertEqual(cov["grapes_total"], 108)
-        self.assertEqual(cov["grapes_with_cluster"], 22)
-        self.assertEqual(cov["grapes_with_leaf"], 13)
+        self.assertEqual(cov["grapes_with_cluster"], 32)
+        self.assertEqual(cov["grapes_with_leaf"], 18)
         self.assertEqual(cov["articles_with_completed_diagram"], 24)
         self.assertEqual((cov["regions_with_image"], cov["regions_total"]), (235, 280))
         self.assertEqual((cov["wineries_with_image"], cov["wineries_total"]), (0, 59))

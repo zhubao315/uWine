@@ -391,10 +391,18 @@ def audit(data: dict[str, Any] | None = None) -> dict[str, Any]:
     grapes = data["grapes"]
     usable = {"cluster": set(), "leaf": set()}
     for asset in assets:
-        if asset["id"].startswith("grape-") and asset.get("status") in {"completed", "recorded"}:
-            _, gid, kind = asset["id"].split("-", 2)
-            if kind in usable:
-                usable[kind].add(gid)
+        if asset.get("status") not in {"completed", "recorded"}:
+            continue
+        # Grape ids contain hyphens, so the kind must come from the id suffix
+        # and the variety from the registered entity id (never by splitting).
+        for entity in asset.get("entity_ids") or []:
+            if not entity.startswith("grape:"):
+                continue
+            gid = entity.split(":", 1)[1]
+            if asset["id"].endswith("-cluster"):
+                usable["cluster"].add(gid)
+            elif asset["id"].endswith("-leaf"):
+                usable["leaf"].add(gid)
     articles_with_diagram = {
         a["id"]
         for a in data["knowledge"]
