@@ -40,17 +40,39 @@ const chapters = [
   { no: '02.12', zh: '典型风土案例', en: 'Terroir Case Studies', desc: '勃艮第、波尔多、香槟、摩泽尔等 9 个产区深度解析' },
 ];
 
-const caseStudies = [
-  { region: '勃艮第', en: 'Burgundy', focus: '地块、土壤与气候', key: 'Climats 制度与微地块表达' },
-  { region: '波尔多', en: 'Bordeaux', focus: '河流、砾石与混酿', key: '左岸砾石 vs 右岸黏土' },
-  { region: '香槟', en: 'Champagne', focus: '凉爽气候与白垩土', key: '北方纬度与白垩土排水' },
-  { region: '摩泽尔', en: 'Mosel', focus: '陡坡、板岩与雷司令', key: '蓝色板岩蓄热与陡峭坡度' },
-  { region: '托斯卡纳', en: 'Tuscany', focus: '丘陵与地中海气候', key: 'Sangiovese 与混合栽培' },
-  { region: '纳帕谷', en: 'Napa Valley', focus: '山谷、山坡与微气候', key: '雾层调节与海拔梯度' },
-  { region: '门多萨', en: 'Mendoza', focus: '高海拔、干旱与灌溉', key: '安第斯雪水灌溉与 UV 辐射' },
-  { region: '马尔堡', en: 'Marlborough', focus: '海洋影响与长日照', key: '凉爽海洋性气候与长生长季' },
-  { region: '宁夏贺兰山东麓', en: 'Ningxia', focus: '大陆性气候、灌溉与埋土越冬', key: '贺兰山阻挡与冬季埋土' },
-];
+// Everything below is derived from the 12 VT articles — no hand-typed claims.
+const ordered = [...articles].sort((a, b) => a.chapter.localeCompare(b.chapter));
+const totalPrinciples = ordered.reduce((n, a) => n + (a.scientific_principles?.length ?? 0), 0);
+const totalRefs = ordered.reduce((n, a) => n + (a.references?.length ?? 0), 0);
+const dataPoints = ordered.flatMap((a) => a.data_points ?? []);
+const provenanceCounts = {
+  cited: dataPoints.filter((d) => d.provenance === 'cited').length,
+  institution: dataPoints.filter((d) => d.provenance === 'institution').length,
+  unverified: dataPoints.filter((d) => d.provenance === 'unverified').length,
+};
+const TAIL_HEADINGS = new Set(['常见误区与科学纠正', '关联知识', '参考资料']);
+// Mirrors slugify() in pages/knowledge/[id].astro so case links hit real anchors.
+function slugify(text: string): string {
+  return text.trim().toLowerCase()
+    .replace(/[（）()「」【】·、，,。.:：/\\|\x60*"']/g, '')
+    .replace(/\s+/g, '-')
+    .slice(0, 60);
+}
+function sectionHeadings(body?: string): { title: string; slug: string }[] {
+  return (body ?? '').split('\n')
+    .filter((l) => l.startsWith('## '))
+    .map((l) => l.slice(3).trim())
+    .filter((t) => !TAIL_HEADINGS.has(t))
+    .map((title) => ({ title, slug: slugify(title) }));
+}
+const caseArticle = ordered.find((a) => a.id === 'VT-012');
+const caseSections = caseArticle ? sectionHeadings(caseArticle.body) : [];
+const caseRegions = caseSections.filter((s) => !s.title.startsWith('跨产区比较'));
+const caseSynthesis = caseSections.find((s) => s.title.startsWith('跨产区比较'));
+function splitHeading(title: string): { name: string; angle: string } {
+  const i = title.indexOf('：');
+  return i >= 0 ? { name: title.slice(0, i), angle: title.slice(i + 1) } : { name: title, angle: '' };
+}
 ---
 
 <BaseLayout 
@@ -67,6 +89,10 @@ const caseStudies = [
     <h1 class="font-display text-4xl font-bold text-ink">葡萄栽培与风土</h1>
     <p class="mt-3 max-w-2xl text-lg leading-relaxed text-ink/75">
       气候、土壤、地形和人的选择，共同决定葡萄能表达什么。
+    </p>
+    <p class="mt-3 text-sm text-ink/78">
+      12 章全部开放 · {totalPrinciples} 条科学原理 · {totalRefs} 条参考资料 · 数据点来源台账：
+      已定位文献 {provenanceCounts.cited} · 机构级 {provenanceCounts.institution} · 未定位文献 {provenanceCounts.unverified}（未定位项按标注保留，不当作定论）。
     </p>
     {terroirVar && (
       <p class="mt-4 text-sm text-ink/78">
@@ -118,24 +144,62 @@ const caseStudies = [
     </div>
   </section>
 
-  <!-- Case Studies Preview -->
+  <!-- Mechanism principles: every chapter's scientific_principles, verbatim -->
+  <section class="mt-12" aria-labelledby="principles-heading">
+    <h2 id="principles-heading" class="font-display text-2xl font-bold text-ink">机制原理速览（{totalPrinciples} 条）</h2>
+    <p class="mt-2 max-w-3xl text-sm text-ink/78">
+      直接取自 12 章正文的「科学原理」字段，不另造结论；展开章节可查看该章全部原理并跳转原文。
+    </p>
+    <div class="mt-4 space-y-2">
+      {ordered.map((a, i) => (
+        <details class="rounded-lg border border-sun/70 bg-white/70 p-4" open={i === 0}>
+          <summary class="cursor-pointer text-sm font-semibold text-ink">
+            <span class="font-mono text-vine-dark">{a.chapter}</span> · {a.title_zh}
+            <span class="ml-1 text-xs font-normal text-ink/75">（{a.scientific_principles?.length ?? 0} 条原理）</span>
+          </summary>
+          <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-ink/85">
+            {(a.scientific_principles ?? []).map((p) => <li>{p}</li>)}
+          </ul>
+          <p class="mt-2 text-xs">
+            <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href(`knowledge/${a.id.toLowerCase()}`)}>阅读 {a.id} 全文 →</a>
+          </p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <!-- Case Studies Preview — derived from VT-012 headings -->
   <section class="mt-12" aria-labelledby="cases-heading">
-    <h2 id="cases-heading" class="font-display text-2xl font-bold text-ink">典型风土案例研究</h2>
+    <h2 id="cases-heading" class="font-display text-2xl font-bold text-ink">典型风土案例（{caseRegions.length} 个产区 + 综合洞察）</h2>
     <p class="mt-2 max-w-3xl text-ink/75">
-      通过 9 个世界著名产区，将抽象的科学原理与真实的风土表达关联起来。
-      每个案例深入解析地理、气候、土壤、品种和生产者的综合影响。
+      以下案例标题与结构直接来自
+      <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/vt-012/')}>VT-012 典型风土案例研究</a>，
+      点击卡片进入对应小节；每个案例展开地理、气候、土壤、品种与生产者的综合机制。
     </p>
 
     <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {caseStudies.map((cs) => (
-        <article class="rounded-lg border border-sun/70 bg-white/70 p-5">
-          <h3 class="font-display text-lg font-bold text-vine-dark">{cs.region}</h3>
-          <p class="text-xs text-ink/78">{cs.en}</p>
-          <p class="mt-2 text-sm font-semibold text-ink">{cs.focus}</p>
-          <p class="mt-2 text-xs text-ink/75">{cs.key}</p>
-        </article>
-      ))}
+      {caseRegions.map((sec) => {
+        const { name, angle } = splitHeading(sec.title);
+        return (
+          <a
+            href={href(`knowledge/vt-012/#${sec.slug}`)}
+            class="group rounded-lg border border-sun/70 bg-white/70 p-5 transition hover:border-vine-dark hover:shadow-md"
+          >
+            <h3 class="font-display text-lg font-bold text-vine-dark group-hover:underline">{name}</h3>
+            {angle && <p class="mt-2 text-sm text-ink/80">{angle}</p>}
+            <p class="mt-3 text-xs font-semibold text-vine-dark">VT-012 · 查看案例小节 →</p>
+          </a>
+        );
+      })}
     </div>
+    {caseSynthesis && (
+      <a
+        href={href(`knowledge/vt-012/#${caseSynthesis.slug}`)}
+        class="mt-4 block rounded-lg border border-sun bg-parchment/60 p-4 text-sm font-semibold text-vine-dark hover:border-vine-dark"
+      >
+        {caseSynthesis.title} →
+      </a>
+    )}
   </section>
 
   <!-- Related Knowledge -->

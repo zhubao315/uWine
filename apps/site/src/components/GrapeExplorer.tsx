@@ -11,11 +11,24 @@ const TIER_LABELS: Record<number, string> = {
 const COLOR_META: Record<string, { label: string; cls: string }> = {
   red: { label: '红', cls: 'bg-vine text-ivory' },
   white: { label: '白', cls: 'bg-sun text-ink' },
-  pink: { label: '粉', cls: 'bg-rose-200 text-[#5B2433]' },
+  pink: { label: '粉', cls: 'bg-terracotta/20 text-ink' },
 };
+
+const STRUCTURE_KEYS = ['acidity', 'tannin', 'body'] as const;
+
+/** True when any structure level is explicitly recorded; missing is a gap,
+ *  not a neutral level — the card says 「来源未载」 instead of inventing one. */
+function hasStructure(g: GrapeVariety): boolean {
+  return STRUCTURE_KEYS.some((k) => Boolean(g.flavor?.[k]));
+}
+
+function hasAroma(g: GrapeVariety): boolean {
+  return (g.flavor?.aroma ?? []).some((a) => a.trim().length > 0);
+}
 
 function bodyGroup(g: GrapeVariety): string {
   const b = g.flavor?.body ?? '';
+  if (!b) return 'unknown';
   if (b.includes('重')) return 'full';
   if (b.includes('轻')) return 'light';
   return 'medium';
@@ -37,6 +50,7 @@ export default function GrapeExplorer({
   const [tier, setTier] = useState('all');
   const [climate, setClimate] = useState('all');
   const [body, setBody] = useState('all');
+  const [structure, setStructure] = useState('all');
   const [ripening, setRipening] = useState('all');
   const [regionId, setRegionId] = useState('all');
   const [compareIds, setCompareIds] = useState<string[]>([]);
@@ -64,6 +78,8 @@ export default function GrapeExplorer({
       if (tier !== 'all' && String(g.tier ?? '') !== tier) return false;
       if (climate !== 'all' && g.climate_pref !== climate) return false;
       if (body !== 'all' && bodyGroup(g) !== body) return false;
+      if (structure === 'recorded' && !hasStructure(g)) return false;
+      if (structure === 'gap' && hasStructure(g)) return false;
       if (ripening !== 'all') {
         const r = g.phenology?.ripening ?? '';
         if (ripening === 'early' && !r.includes('早')) return false;
@@ -82,7 +98,7 @@ export default function GrapeExplorer({
       }
       return true;
     });
-  }, [grapes, regions, query, color, tier, climate, body, ripening, regionId]);
+  }, [grapes, regions, query, color, tier, climate, body, structure, ripening, regionId]);
 
   const compareGrapes = grapes.filter((g) => compareIds.includes(g.id));
   const mapGrape = grapes.find((g) => g.id === mapGrapeId) ?? null;
@@ -150,6 +166,15 @@ export default function GrapeExplorer({
             <option value="light">轻盈</option>
             <option value="medium">中等</option>
             <option value="full">饱满</option>
+            <option value="unknown">来源未载</option>
+          </select>
+        </label>
+        <label className="text-sm">
+          <span className="mb-1 block font-semibold text-ink">结构档案</span>
+          <select className={selectCls} value={structure} onChange={(e) => setStructure(e.target.value)}>
+            <option value="all">全部档案</option>
+            <option value="recorded">已载结构等级</option>
+            <option value="gap">结构来源未载</option>
           </select>
         </label>
         <label className="text-sm">
@@ -170,7 +195,7 @@ export default function GrapeExplorer({
             ))}
           </select>
         </label>
-        <span className="ml-auto text-sm text-ink/78">显示 {filtered.length} / {grapes.length}</span>
+        <span className="ml-auto text-sm text-ink/78">显示 {filtered.length} / {grapes.length}（结构已载 {grapes.filter(hasStructure).length}）</span>
       </div>
 
       {/* Cards */}
@@ -195,8 +220,14 @@ export default function GrapeExplorer({
                 </h3>
                 <p className="text-sm text-ink/75">{g.en}</p>
                 <p className="mt-2 text-sm text-ink/75">
-                  酸度 {g.flavor?.acidity ?? '—'} · 单宁 {g.flavor?.tannin ?? '—'} · 酒体 {g.flavor?.body ?? '—'}
+                  酸度 {g.flavor?.acidity ?? '来源未载'} · 单宁 {g.flavor?.tannin ?? '来源未载'} · 酒体 {g.flavor?.body ?? '来源未载'}
                 </p>
+                {(!hasStructure(g) || !hasAroma(g)) && (
+                  <p className="mt-1 flex flex-wrap gap-1.5 text-[11px] text-ink/72">
+                    {!hasStructure(g) && <span className="rounded bg-sun/30 px-1.5 py-0.5 font-semibold">缺口：结构等级未载</span>}
+                    {!hasAroma(g) && <span className="rounded bg-sun/30 px-1.5 py-0.5 font-semibold">缺口：香气描述未载</span>}
+                  </p>
+                )}
                 <div className="mt-3 flex flex-wrap gap-2 text-xs">
                   <a
                     className="rounded border border-vine-dark px-2 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory"
@@ -247,10 +278,10 @@ export default function GrapeExplorer({
                   [
                     ['分级', (g: GrapeVariety) => (g.tier ? TIER_LABELS[g.tier] : '—')],
                     ['果皮/果实', (g: GrapeVariety) => g.traits?.berry ?? '—'],
-                    ['酸度', (g: GrapeVariety) => g.flavor?.acidity ?? '—'],
-                    ['单宁（触感）', (g: GrapeVariety) => g.flavor?.tannin ?? '—'],
-                    ['酒体', (g: GrapeVariety) => g.flavor?.body ?? '—'],
-                    ['典型香气', (g: GrapeVariety) => (g.flavor?.aroma ?? []).join('、') || '—'],
+                    ['酸度', (g: GrapeVariety) => g.flavor?.acidity ?? '来源未载'],
+                    ['单宁（触感）', (g: GrapeVariety) => g.flavor?.tannin ?? '来源未载'],
+                    ['酒体', (g: GrapeVariety) => g.flavor?.body ?? '来源未载'],
+                    ['典型香气', (g: GrapeVariety) => (g.flavor?.aroma ?? []).join('、') || '来源未载'],
                     ['适饮温度', (g: GrapeVariety) => g.serving_temp ?? '—'],
                     ['陈年潜力(0-10)', (g: GrapeVariety) => (g.sensory?.aging ?? '—').toString()],
                   ] as const

@@ -445,3 +445,32 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **修改文件**：`pipelines/radar_quality.py`（新）、`pipelines/intelligence.py`、`pipelines/cli.py`、`apps/site/src/components/StatusPill.astro`、`apps/site/src/components/SourceBadge.astro`（新）、`apps/site/src/lib/data.ts`、`apps/site/src/pages/radar/index.astro`、`apps/site/src/pages/radar/news/[id].astro`、`apps/site/src/pages/radar/history/[date].astro`、`data/intelligence/quality-report.json`（新）、`data/intelligence/{latest,daily/*,daily-digest,graded-latest,trend-report,verification-report}.json`、`docs/radar/quality-report.md`（新）、`docs/radar/SYSTEM_ARCHITECTURE.md`、`tests/test_radar_quality.py`（新）。
 
 **验证**：`pipelines.cli validate` OK · Python 测试 **466/466** OK · `pipelines.cli radar-quality --check` 4 门 pass · `astro check` 0 错误（8 hints）· 构建 **565 页**（清理移除过期 Radar 详情页后如实下降）· 内链 **26,252** 条 0 断链 · 站内单测 10/10 · 搜索索引 561 条 · Playwright 明/暗 × 3 视口（1440/390/360）× 4 页面 = 24 组合：横向溢出 0、JS 错误 0、`href="#"` 0；构建产物抽检首页 31 条卡片全部显示「信号 S1 / 状态 待核验」与来源徽章，详情页含权威等级 C 与两轴说明。
+
+---
+
+## R26 — 内容深度：品种档案缺口透明化 + 栽培/酿造机制与案例派生（2026-12-21）✅
+
+**依据**：提示词 05/06/07（内容深度）；计划第 5 轮。
+
+**完成**：
+- **品种覆盖引擎**（新增 `pipelines/grape_coverage.py`）：
+  - 从 `data/seed/grapes-*.json` 按站点 `getGrapes()` 合并顺序统计，支持 `--write` 生成 `docs/knowledge/GRAPE_PROFILE_COVERAGE.md`、`--check` 校验报告与实测一致。
+  - 实测：**108** 个品种（红 51 / 白 54 / 粉 3，颜色字段 108/108）；结构等级至少一项 **69/108**（酸度 62 · 单宁 55 · 酒体 52，缺口 39）；香气描述 **74/108**（缺口 34）；物候期 36 · 深层感官数值 36 · 配餐 43 · 适饮温度 38 · VIVC 记录 72；Tier 1/2/3 分别 7/14/15，未强行定级 72。
+  - 歧义来源保持缺口：Kerner 的相对 Riesling 比较级、Dolcetto「中等或明显偏低」、Marsanne 的条件表述均不写入结构等级；Airén 等空香气保持「来源未载」。
+- **品种探索器与页面诚实化**：
+  - `GrapeExplorer.tsx`：移除硬编码玫瑰色芯片，统一令牌 `bg-terracotta/20 text-ink`；卡片/对比矩阵缺口显示「来源未载」；新增结构档案筛选（已载/来源未载）、酒体「来源未载」选项；卡片显示「缺口：结构等级未载 / 香气描述未载」徽章与实时结构已载计数。
+  - `grapes/index.astro`：H1 改为「{live} 个品种档案」，新增「档案覆盖与数据缺口（诚实口径）」4 张实时覆盖卡；VIVC 计数改为由数据派生；移除「24 个核心」旧口径。
+  - `grapes/[id].astro`：标题区补果皮颜色与档案缺口摘要；结构等级来源未载明确标注「来源未载（缺口）」；深层感官雷达仅在存在数值记录时绘制（记录维度 + 数值标注），无感官数据时显示虚线缺口占位；香气与适饮温度缺口均显式说明，不生成占位值。
+- **栽培与酿造模块页由文章数据派生**（不再手写案例卡）：
+  - 两个模块页从 12 章文章的 `scientific_principles` 派生「机制原理速览（72 条）」可展开列表（含原文跳转，每条原理逐字取自数据）；页头显示原理/参考资料/数据点 provenance 计数。
+  - `viticulture/index.astro`：删除硬编码 9 产区案例数组；典型风土案例从 `VT-012` 正文小节标题派生（9 产区 + 综合洞察），锚点 `slugify()` 与 `[id].astro` 完全一致，实建验证可达。
+  - `winemaking/index.astro`：新增 6 条风格路径（有序步骤）、15 项关键技术（why/how/effect/risk 与适用标签，机制卡）以及 9 产区 + 综合洞察案例（取自 `WM-012`），修复遗留非法类 `bg-vine/15` → `bg-vine/10`。
+- **内容标准**：`docs/knowledge/CONTENT_STANDARDS.md` 增补品种档案缺口口径、结构等级只收录明确陈述、验收清单两条（缺口显式标注、模块页只从既有文章字段派生）与 `test_content_depth.py` 质量口径。
+
+**修改文件**：`pipelines/grape_coverage.py`（新）、`docs/knowledge/GRAPE_PROFILE_COVERAGE.md`（新）、`apps/site/src/components/GrapeExplorer.tsx`、`apps/site/src/pages/knowledge/grapes/index.astro`、`apps/site/src/pages/knowledge/grapes/[id].astro`、`apps/site/src/pages/knowledge/viticulture/index.astro`、`apps/site/src/pages/knowledge/winemaking/index.astro`、`docs/knowledge/CONTENT_STANDARDS.md`、`tests/test_content_depth.py`（新，16 项）。同期自动化 Radar 采集快照单独提交 `7c2ba9b`（37 条、4 源、质量门 4/4 pass）。
+
+**验证**：
+- `python3 pipelines/grape_coverage.py --check` OK · `pipelines.cli validate` OK · `pipelines.cli radar-quality --check` 4/4 pass · Python 测试 **482/482** OK。
+- `astro check` 0 错误（8 hints）· `SITE_BASE=/uWine npm run build` 构建 **569 页** · 内链 **26,590** 条 0 断链 · 站内单测 10/10。
+- 构建产物：`/knowledge/grapes/` 渲染覆盖卡；`/knowledge/grapes/dolcetto/` 显示结构/香气缺口与雷达虚线占位；`/knowledge/grapes/cabernet-sauvignon/` 保留完整雷达与记录维度；栽培/酿造模块页分别渲染 72 条原理、9+1 案例与 6 路径/15 技术，20 个案例锚点在 VT-012/WM-012 原文页全部命中。
+- Playwright 明/暗 × 2 视口（1440/390）× 4 页面（品种库、Dolcetto 详情、栽培、酿造）= 16 组合：横向溢出 0、JS 错误 0、`href="#"` 0、预期内容标记全部命中。

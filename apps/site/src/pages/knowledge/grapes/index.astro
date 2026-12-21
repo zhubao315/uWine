@@ -44,12 +44,28 @@ const tiers = [
   { n: 2, title: 'Tier 2 · 产区旗舰品种', desc: '与特定产区深度绑定：内比奥罗、桑娇维塞、丹魄、歌海娜、白诗南、绿维特利纳、马尔贝克等。' },
   { n: 3, title: 'Tier 3 · 珍稀本土瑰宝', desc: '地方性强、风土表达鲜明：阿斯提克、内雷洛、门西亚等；种植面积小但教学与探索价值高。' },
 ];
+const untiered = grapes.filter((g) => !g.tier).length;
+const colorCounts = {
+  red: grapes.filter((g) => g.color === 'red').length,
+  white: grapes.filter((g) => g.color === 'white').length,
+  pink: grapes.filter((g) => g.color === 'pink').length,
+};
+const structureCount = grapes.filter((g) => ['acidity', 'tannin', 'body'].some((k) => Boolean((g.flavor as Record<string, string | undefined> | undefined)?.[k]))).length;
+const aromaCount = grapes.filter((g) => (g.flavor?.aroma ?? []).some((a) => a.trim().length > 0)).length;
+const deepCount = grapes.filter((g) => Object.values(g.sensory ?? {}).some((v) => typeof v === 'number')).length;
+const vivcCount = grapes.filter((g) => Boolean(g.vivc?.number)).length;
+const coverageRows = [
+  { label: '果皮颜色', value: `${grapes.length} / ${grapes.length}`, note: `红 ${colorCounts.red} · 白 ${colorCounts.white} · 粉 ${colorCounts.pink}（粉皮按 VIVC 果色记录标注）` },
+  { label: '结构等级（酸度/单宁/酒体）', value: `${structureCount} / ${grapes.length}`, note: '只收录来源明确陈述的等级；比较级或条件句保持缺口，侍酒引擎按中性默认处理' },
+  { label: '香气描述', value: `${aromaCount} / ${grapes.length}`, note: '空数组即「来源未载」，不生成占位香气' },
+  { label: '深层感官数值 0–10', value: `${deepCount} / ${grapes.length}`, note: '仅深档案品种具备；定性标尺，非实验室测量' },
+];
 ---
 
-<BaseLayout title="葡萄品种库" description="24 个核心葡萄品种的可检索图谱：颜色/分级/气候/酒体/成熟期多维筛选、亲本谱系、横向对比、全球分布地图与 MW 级深度档案。">
+<BaseLayout title="葡萄品种库" description={`${grapes.length} 个葡萄品种的可检索图谱：颜色/结构档案/分级/气候/酒体/成熟期多维筛选、亲本谱系、横向对比、全球分布地图与深度档案（缺口显式标注）。`}>
   <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: '知识', href: href('knowledge/') }, { label: '葡萄品种' }]} />
 
-  <h1 class="mt-4 font-display text-3xl font-bold text-ink">葡萄品种库 <span class="text-lg font-sans font-normal text-ink/78">Grape Varieties · {grapes.length} 个核心品种</span></h1>
+  <h1 class="mt-4 font-display text-3xl font-bold text-ink">葡萄品种库 <span class="text-lg font-sans font-normal text-ink/78">Grape Varieties · {grapes.length} 个品种档案</span></h1>
   <p class="mt-3 max-w-3xl text-ink/80">
     这不是卡片墙，而是一套可检索、可对比的品种图谱：同义名已归一（如 Syrah/Shiraz、Pinot Gris/Pinot Grigio），
     每条关联典型产区（可点击进入 Atlas）、12 变量框架与酿造工艺；图片来自维基共享授权图库并逐图标注作者与许可证。
@@ -64,6 +80,25 @@ const tiers = [
         <p class="mt-1 text-xs text-ink/75">本站收录 {grapes.filter((g) => g.tier === t.n).length} 个</p>
       </article>
     ))}
+  </section>
+  <p class="mt-2 text-xs text-ink/75">
+    其余 {untiered} 个品种未强行纳入 Tier 分级（基础档案，不制造等级差）；分级只用于阅读导航，不代表品质高下。
+  </p>
+
+  <section class="mt-8 rounded-lg border border-sun bg-parchment/60 p-5" aria-labelledby="coverage-heading">
+    <h2 id="coverage-heading" class="font-display text-lg font-bold text-ink">档案覆盖与数据缺口（诚实口径）</h2>
+    <p class="mt-1 max-w-3xl text-sm text-ink/80">
+      颜色与结构是品种档案的必查字段；有公开来源明确定级的写入，来源未载的保留为「缺口」，不以经验推测补齐，也不把缺口当作「中等」。
+    </p>
+    <dl class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      {coverageRows.map((r) => (
+        <div class="rounded-lg bg-white/70 p-3">
+          <dt class="text-xs font-semibold text-ink/75">{r.label}</dt>
+          <dd class="mt-0.5 font-display text-xl font-bold text-vine-dark">{r.value}</dd>
+          <dd class="mt-1 text-xs text-ink/75">{r.note}</dd>
+        </div>
+      ))}
+    </dl>
   </section>
 
   <section class="mt-8" aria-label="品种浏览器">
@@ -91,7 +126,8 @@ const tiers = [
     </div>
     <p class="mt-3 text-xs text-ink/75">
       完整系谱规模（Pinot 家族、Traminer 家族等）见知识图谱扩展计划；本页只画已核主线。
-      品种档案状态：待与 OIV 品种描述符 / VIVC 目录逐条复核（见各品种页）。
+      品种档案共 {grapes.length} 条，全部带核验状态与来源日期（逐条见品种页）；VIVC 一手源记录 {vivcCount} 条，
+      未匹配到 VIVC 的条目在各自页面显式披露，不伪造编号。
     </p>
   </section>
 </BaseLayout>
