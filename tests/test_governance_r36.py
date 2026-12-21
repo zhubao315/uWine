@@ -60,23 +60,23 @@ class TestGovernanceCollect(unittest.TestCase):
 
     def test_instances_are_schema_validated(self):
         checked = self.result["instances"]["checked"]
-        self.assertEqual(checked["sources"], 15)
+        self.assertEqual(checked["sources"], 19)
         self.assertEqual(checked["knowledge"], 24)
         self.assertGreater(checked["content"], 0)
         self.assertGreater(checked["intel"], 0)
 
     def test_source_registry_has_license_and_use(self):
         rows = self.result["sources"]["rows"]
-        self.assertEqual(len(rows), 15)
+        self.assertEqual(len(rows), 19)
         for row in rows:
             self.assertIn(row["license"], {"open", "restricted", "licensed", "pending"}, row["source_id"])
             self.assertTrue(row["allowed_use"].strip(), row["source_id"])
 
     def test_layering_stats_are_real(self):
         stats = self.result["layering"]["stats"]
-        self.assertEqual(stats["entities_with_centroid"], 388)
-        self.assertEqual(stats["entity_verified"] + stats["entity_pending"], 388)
-        self.assertEqual(stats["manual_approx_centroid"] + (388 - stats["manual_approx_centroid"]), 388)
+        self.assertEqual(stats["entities_with_centroid"], 392)
+        self.assertEqual(stats["entity_verified"] + stats["entity_pending"], 392)
+        self.assertEqual(stats["manual_approx_centroid"] + (392 - stats["manual_approx_centroid"]), 392)
         self.assertEqual(
             stats.get("datapoint_cited", 0) + stats.get("datapoint_institution", 0) + stats.get("datapoint_unverified", 0),
             96,

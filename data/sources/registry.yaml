@@ -272,3 +272,67 @@ sources:
       酒庄官方自述（面积、品种、土壤、历史、酒款、可持续认证）。只用于酒庄档案的
       fact/summary/link；官方图片受版权保护，未复制进仓库。官方自述与独立核验分开
       标注，坐标为 Peralillo 镇中心近似值。
+
+  - source_id: src-allegrini-official
+    name: Allegrini（官方站）
+    domain: allegrini.it
+    type: commercial_service
+    authority_level: B
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      阿莱格里尼酒庄官方自述；用于酒庄档案 fact/summary/link。 官方自述与独立核验分开标注；图片版权归官方，未复制。
+
+  - source_id: src-biondisanti-official
+    name: Biondi Santi（官方站）
+    domain: biondisanti.it
+    type: commercial_service
+    authority_level: B
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      比昂迪-桑蒂酒庄官方自述；用于酒庄档案 fact/summary/link。 官方自述与独立核验分开标注；图片版权归官方，未复制。
+
+  - source_id: src-poggione-official
+    name: Tenuta Il Poggione（官方站）
+    domain: poggione.it
+    type: commercial_service
+    authority_level: B
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      波焦内酒庄官方自述；用于酒庄档案 fact/summary/link。 官方自述与独立核验分开标注；图片版权归官方，未复制。
+
+  - source_id: src-bruno-rocca-official
+    name: Bruno Rocca（官方站）
+    domain: brunorocca.it
+    type: commercial_service
+    authority_level: B
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      布鲁诺·罗卡酒庄官方自述；用于酒庄档案 fact/summary/link。 官方自述与独立核验分开标注；图片版权归官方，未复制。

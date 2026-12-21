@@ -11,15 +11,6 @@
       "url": "https://www.jancisrobinson.com/articles/londoners-get-spicy"
     },
     {
-      "item_id": "intel-35dbe83655fef01c",
-      "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
-      "title_zh": "Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目",
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 56,
-      "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/"
-    },
-    {
       "item_id": "intel-d5b6bd9cb19e9a01",
       "title": "Rediscovering Ukraine's wine history",
       "title_zh": "重拾乌克兰的葡萄酒历史",
@@ -36,6 +27,15 @@
       "grade": "C",
       "score": 55,
       "url": "https://www.jancisrobinson.com/articles/protecting-prosek-dalmatias-sweet-wine"
+    },
+    {
+      "item_id": "intel-35dbe83655fef01c",
+      "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
+      "title_zh": "Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目",
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 52,
+      "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/"
     },
     {
       "item_id": "intel-bc0591474a6d9754",
@@ -95,16 +95,16 @@
   "stats": {
     "total_items": 37,
     "grade_distribution": {
-      "C": 4,
-      "D": 33
+      "C": 3,
+      "D": 34
     },
     "unique_entities": 13,
     "top_sources": [
-      "Jancis Robinson",
-      "京报网",
-      "Vinetur",
+      "Decanter",
       "中国日报网",
-      "Sohu"
+      "凤凰网",
+      "Sohu",
+      "新浪财经"
     ]
   }
 }

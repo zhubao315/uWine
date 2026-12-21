@@ -64,70 +64,6 @@
     }
   },
   {
-    "item_id": "intel-35dbe83655fef01c",
-    "content_hash": "35dbe83655fef01c40265c79be2f5650fe2e1f71501cb933d6b3eae34cd29d86",
-    "source_id": "src-decanter",
-    "publisher": "Decanter",
-    "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
-    "summary_excerpt": "The Galician winery is the latest project in the increasingly diverse collection of Tempos Vega Sicilia, the group headlined by the Ribera del Duero powerhouse.",
-    "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/",
-    "canonical_url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa",
-    "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2026-12-18T10:39:19Z",
-    "captured_at": "2026-12-19T05:50:35Z",
-    "language": "en",
-    "entities": [
-      {
-        "id": "region-ribera-del-duero",
-        "name_zh": "杜罗河岸",
-        "name_en": "Ribera del Duero",
-        "matched": "Ribera del Duero"
-      }
-    ],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "summary_zh": "【内容摘要】据Decanter报道：Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目\n这家加利西亚酒庄是 Tempos Vega Sicilia 旗下日益多元化的酒庄组合中的最新项目，该集团由里贝拉·德·杜罗产区的龙头企业领衔。\n（发布时间 2026-12-18 · 涉及 杜罗河岸）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：杜罗河岸。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
-    "title_zh": "Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目",
-    "excerpt_zh": "这家加利西亚酒庄是 Tempos Vega Sicilia 旗下日益多元化的酒庄组合中的最新项目，该集团由里贝拉·德·杜罗产区的龙头企业领衔。",
-    "verification": {
-      "confidence": 90,
-      "status": "verified",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "www.decanter.com",
-          "trusted": true,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": true,
-          "flags": [
-            "suspicious_pattern:(?!^)[A-Z]{5,}"
-          ]
-        },
-        "summary": {
-          "quality": "good",
-          "flags": []
-        },
-        "entity": {
-          "consistent": true
-        }
-      }
-    },
-    "grading": {
-      "grade": "C",
-      "recommendation_score": 56,
-      "breakdown": {
-        "source": 95,
-        "entity": 15,
-        "content": 35,
-        "recency": 60
-      }
-    }
-  },
-  {
     "item_id": "intel-d5b6bd9cb19e9a01",
     "content_hash": "d5b6bd9cb19e9a0192ce9030aed6f39fe2ff16dfa2b55cba8ad2d6cb7c3c7cc7",
     "source_id": "src-jancis-robinson",
@@ -252,6 +188,70 @@
         "source": 98,
         "entity": 28,
         "content": 30,
+        "recency": 40
+      }
+    }
+  },
+  {
+    "item_id": "intel-35dbe83655fef01c",
+    "content_hash": "35dbe83655fef01c40265c79be2f5650fe2e1f71501cb933d6b3eae34cd29d86",
+    "source_id": "src-decanter",
+    "publisher": "Decanter",
+    "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
+    "summary_excerpt": "The Galician winery is the latest project in the increasingly diverse collection of Tempos Vega Sicilia, the group headlined by the Ribera del Duero powerhouse.",
+    "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/",
+    "canonical_url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa",
+    "event_at": null,
+    "event_at_confidence": null,
+    "published_at": "2026-12-18T10:39:19Z",
+    "captured_at": "2026-12-19T05:50:35Z",
+    "language": "en",
+    "entities": [
+      {
+        "id": "region-ribera-del-duero",
+        "name_zh": "杜罗河岸",
+        "name_en": "Ribera del Duero",
+        "matched": "Ribera del Duero"
+      }
+    ],
+    "status": "pending",
+    "tier": "S1",
+    "sample": false,
+    "summary_zh": "【内容摘要】据Decanter报道：Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目\n这家加利西亚酒庄是 Tempos Vega Sicilia 旗下日益多元化的酒庄组合中的最新项目，该集团由里贝拉·德·杜罗产区的龙头企业领衔。\n（发布时间 2026-12-18 · 涉及 杜罗河岸）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：杜罗河岸。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
+    "title_zh": "Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目",
+    "excerpt_zh": "这家加利西亚酒庄是 Tempos Vega Sicilia 旗下日益多元化的酒庄组合中的最新项目，该集团由里贝拉·德·杜罗产区的龙头企业领衔。",
+    "verification": {
+      "confidence": 90,
+      "status": "verified",
+      "checks": {
+        "url": {
+          "valid": true,
+          "domain": "www.decanter.com",
+          "trusted": true,
+          "scheme": "https"
+        },
+        "title": {
+          "suspicious": true,
+          "flags": [
+            "suspicious_pattern:(?!^)[A-Z]{5,}"
+          ]
+        },
+        "summary": {
+          "quality": "good",
+          "flags": []
+        },
+        "entity": {
+          "consistent": true
+        }
+      }
+    },
+    "grading": {
+      "grade": "D",
+      "recommendation_score": 52,
+      "breakdown": {
+        "source": 95,
+        "entity": 15,
+        "content": 35,
         "recency": 40
       }
     }
@@ -692,70 +692,6 @@
     }
   },
   {
-    "item_id": "intel-0e74e18f3eb19387",
-    "content_hash": "0e74e18f3eb193874b870b8ff6ecb62d0d81d938ec5fc6c1813edf9d0db02387",
-    "source_id": "src-google-news-ningxia",
-    "publisher": "京报网",
-    "title": "宁夏中部弧形山地首次发现岩画群 - 京报网",
-    "summary_excerpt": "宁夏中部弧形山地首次发现岩画群 京报网",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Xa0xNZm5QLTBhSXRzY2pIU2JNLWtvTWpVWFBrMXRDRmRsU3VYdWZOcEFmRkZMckJNbDZRbzRjeUh3YUZIcUdIclNCQ25zSlI2ZHpmN3prUExfQjllT1FNY0ZFdWVzSFBLSUttUUVfUUZxdw?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Xa0xNZm5QLTBhSXRzY2pIU2JNLWtvTWpVWFBrMXRDRmRsU3VYdWZOcEFmRkZMckJNbDZRbzRjeUh3YUZIcUdIclNCQ25zSlI2ZHpmN3prUExfQjllT1FNY0ZFdWVzSFBLSUttUUVfUUZxdw?oc=5",
-    "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2026-12-20T09:09:00Z",
-    "captured_at": "2026-12-21T01:05:01Z",
-    "language": "zh",
-    "entities": [
-      {
-        "id": "region-ningxia-helan",
-        "name_zh": "贺兰山东麓（宁夏）",
-        "name_en": "Helan Mountain East Foothills (Ningxia)",
-        "matched": "宁夏"
-      }
-    ],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "title_zh": "宁夏中部弧形山地首次发现岩画群 - 京报网",
-    "excerpt_zh": "宁夏中部弧形山地首次发现岩画群 京报网",
-    "summary_zh": "【内容摘要】据京报网报道：宁夏中部弧形山地首次发现岩画群 - 京报网\n宁夏中部弧形山地首次发现岩画群 京报网\n（发布时间 2026-12-20 · 涉及 贺兰山东麓（宁夏））\n\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
-    "verification": {
-      "confidence": 75,
-      "status": "needs_review",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "news.google.com",
-          "trusted": false,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": false,
-          "flags": []
-        },
-        "summary": {
-          "quality": "needs_review",
-          "flags": [
-            "summary_too_short"
-          ]
-        },
-        "entity": {
-          "consistent": true
-        }
-      }
-    },
-    "grading": {
-      "grade": "D",
-      "recommendation_score": 49,
-      "breakdown": {
-        "source": 70,
-        "entity": 15,
-        "content": 15,
-        "recency": 90
-      }
-    }
-  },
-  {
     "item_id": "intel-5b00f3ba1efaeb2a",
     "content_hash": "5b00f3ba1efaeb2a4cdfc25b8143599f2f5250e27baf9d85e98558170548e55d",
     "source_id": "src-decanter",
@@ -867,70 +803,6 @@
         "source": 98,
         "entity": 0,
         "content": 30,
-        "recency": 40
-      }
-    }
-  },
-  {
-    "item_id": "intel-f1b35574548f56ff",
-    "content_hash": "f1b35574548f56ff2de361a82b588e1c27bde8e1d0f0552ff56819b94ee80d27",
-    "source_id": "src-decanter",
-    "publisher": "Decanter",
-    "title": "Chablis 2025: Score tables",
-    "summary_excerpt": "A first taste of the new Chablis vintage...",
-    "url": "https://www.decanter.com/wine/chablis/chablis-2025-score-tables/",
-    "canonical_url": "https://www.decanter.com/wine/chablis/chablis-2025-score-tables",
-    "published_at": "2026-12-14T10:58:47Z",
-    "captured_at": "2026-12-17T06:55:40Z",
-    "language": "en",
-    "entities": [
-      {
-        "id": "region-chablis",
-        "name_zh": "夏布利",
-        "name_en": "Chablis",
-        "matched": "Chablis"
-      }
-    ],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "summary_zh": "【内容摘要】据Decanter报道：夏布利 2025：评分表\n品尝新酿夏布利葡萄酒的第一口……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。",
-    "title_zh": "夏布利 2025：评分表",
-    "excerpt_zh": "品尝新酿夏布利葡萄酒的第一口……",
-    "verification": {
-      "confidence": 80,
-      "status": "verified",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "www.decanter.com",
-          "trusted": true,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": true,
-          "flags": [
-            "suspicious_pattern:(?!^)[A-Z]{5,}"
-          ]
-        },
-        "summary": {
-          "quality": "needs_review",
-          "flags": [
-            "possibly_truncated"
-          ]
-        },
-        "entity": {
-          "consistent": true
-        }
-      }
-    },
-    "grading": {
-      "grade": "D",
-      "recommendation_score": 48,
-      "breakdown": {
-        "source": 95,
-        "entity": 15,
-        "content": 15,
         "recency": 40
       }
     }
@@ -1224,6 +1096,70 @@
         "entity": 0,
         "content": 25,
         "recency": 40
+      }
+    }
+  },
+  {
+    "item_id": "intel-0e74e18f3eb19387",
+    "content_hash": "0e74e18f3eb193874b870b8ff6ecb62d0d81d938ec5fc6c1813edf9d0db02387",
+    "source_id": "src-google-news-ningxia",
+    "publisher": "京报网",
+    "title": "宁夏中部弧形山地首次发现岩画群 - 京报网",
+    "summary_excerpt": "宁夏中部弧形山地首次发现岩画群 京报网",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Xa0xNZm5QLTBhSXRzY2pIU2JNLWtvTWpVWFBrMXRDRmRsU3VYdWZOcEFmRkZMckJNbDZRbzRjeUh3YUZIcUdIclNCQ25zSlI2ZHpmN3prUExfQjllT1FNY0ZFdWVzSFBLSUttUUVfUUZxdw?oc=5",
+    "canonical_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Xa0xNZm5QLTBhSXRzY2pIU2JNLWtvTWpVWFBrMXRDRmRsU3VYdWZOcEFmRkZMckJNbDZRbzRjeUh3YUZIcUdIclNCQ25zSlI2ZHpmN3prUExfQjllT1FNY0ZFdWVzSFBLSUttUUVfUUZxdw?oc=5",
+    "event_at": null,
+    "event_at_confidence": null,
+    "published_at": "2026-12-20T09:09:00Z",
+    "captured_at": "2026-12-21T01:05:01Z",
+    "language": "zh",
+    "entities": [
+      {
+        "id": "region-ningxia-helan",
+        "name_zh": "贺兰山东麓（宁夏）",
+        "name_en": "Helan Mountain East Foothills (Ningxia)",
+        "matched": "宁夏"
+      }
+    ],
+    "status": "pending",
+    "tier": "S1",
+    "sample": false,
+    "title_zh": "宁夏中部弧形山地首次发现岩画群 - 京报网",
+    "excerpt_zh": "宁夏中部弧形山地首次发现岩画群 京报网",
+    "summary_zh": "【内容摘要】据京报网报道：宁夏中部弧形山地首次发现岩画群 - 京报网\n宁夏中部弧形山地首次发现岩画群 京报网\n（发布时间 2026-12-20 · 涉及 贺兰山东麓（宁夏））\n\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
+    "verification": {
+      "confidence": 75,
+      "status": "needs_review",
+      "checks": {
+        "url": {
+          "valid": true,
+          "domain": "news.google.com",
+          "trusted": false,
+          "scheme": "https"
+        },
+        "title": {
+          "suspicious": false,
+          "flags": []
+        },
+        "summary": {
+          "quality": "needs_review",
+          "flags": [
+            "summary_too_short"
+          ]
+        },
+        "entity": {
+          "consistent": true
+        }
+      }
+    },
+    "grading": {
+      "grade": "D",
+      "recommendation_score": 46,
+      "breakdown": {
+        "source": 70,
+        "entity": 15,
+        "content": 15,
+        "recency": 75
       }
     }
   },
@@ -1712,6 +1648,70 @@
     }
   },
   {
+    "item_id": "intel-f1b35574548f56ff",
+    "content_hash": "f1b35574548f56ff2de361a82b588e1c27bde8e1d0f0552ff56819b94ee80d27",
+    "source_id": "src-decanter",
+    "publisher": "Decanter",
+    "title": "Chablis 2025: Score tables",
+    "summary_excerpt": "A first taste of the new Chablis vintage...",
+    "url": "https://www.decanter.com/wine/chablis/chablis-2025-score-tables/",
+    "canonical_url": "https://www.decanter.com/wine/chablis/chablis-2025-score-tables",
+    "published_at": "2026-12-14T10:58:47Z",
+    "captured_at": "2026-12-17T06:55:40Z",
+    "language": "en",
+    "entities": [
+      {
+        "id": "region-chablis",
+        "name_zh": "夏布利",
+        "name_en": "Chablis",
+        "matched": "Chablis"
+      }
+    ],
+    "status": "pending",
+    "tier": "S1",
+    "sample": false,
+    "summary_zh": "【内容摘要】据Decanter报道：夏布利 2025：评分表\n品尝新酿夏布利葡萄酒的第一口……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。",
+    "title_zh": "夏布利 2025：评分表",
+    "excerpt_zh": "品尝新酿夏布利葡萄酒的第一口……",
+    "verification": {
+      "confidence": 80,
+      "status": "verified",
+      "checks": {
+        "url": {
+          "valid": true,
+          "domain": "www.decanter.com",
+          "trusted": true,
+          "scheme": "https"
+        },
+        "title": {
+          "suspicious": true,
+          "flags": [
+            "suspicious_pattern:(?!^)[A-Z]{5,}"
+          ]
+        },
+        "summary": {
+          "quality": "needs_review",
+          "flags": [
+            "possibly_truncated"
+          ]
+        },
+        "entity": {
+          "consistent": true
+        }
+      }
+    },
+    "grading": {
+      "grade": "D",
+      "recommendation_score": 44,
+      "breakdown": {
+        "source": 95,
+        "entity": 15,
+        "content": 15,
+        "recency": 20
+      }
+    }
+  },
+  {
     "item_id": "intel-5775708c9ab2fe4d",
     "content_hash": "5775708c9ab2fe4dce288e7c73b91a8f575b1c154e0013fc6591f37384c2d3e6",
     "source_id": "src-decanter",
@@ -1831,68 +1831,6 @@
         "entity": 28,
         "content": 15,
         "recency": 40
-      }
-    }
-  },
-  {
-    "item_id": "intel-50b31b114d6716ef",
-    "content_hash": "50b31b114d6716efcbef5fc001051e2386444b39f099be87450a798b0ee86f7f",
-    "source_id": "src-google-news-china-wine",
-    "publisher": "新浪财经",
-    "title": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
-    "summary_excerpt": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzk5NVFnV0JvbEJJamxEVXVNanRoc21FOTVYU01MMlFhQUYwVzRleTVyUFI3c2dtZ1RtQ3FPT19ENWxOZGpVa0t5eWZzOXBPQUtBcHdMcGVnX3hoNTNJSGxRRllYZG41R2kyN2h0UFdvS1IyNTRYR0ZieC1YbTM2aWFhT1pIMmc?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzk5NVFnV0JvbEJJamxEVXVNanRoc21FOTVYU01MMlFhQUYwVzRleTVyUFI3c2dtZ1RtQ3FPT19ENWxOZGpVa0t5eWZzOXBPQUtBcHdMcGVnX3hoNTNJSGxRRllYZG41R2kyN2h0UFdvS1IyNTRYR0ZieC1YbTM2aWFhT1pIMmc?oc=5",
-    "event_at": null,
-    "event_at_confidence": null,
-    "published_at": "2026-12-18T10:03:35Z",
-    "captured_at": "2026-12-19T05:50:35Z",
-    "language": "zh",
-    "entities": [
-      {
-        "id": "country-china",
-        "name_zh": "中国",
-        "name_en": "China",
-        "matched": "中国"
-      }
-    ],
-    "status": "pending",
-    "tier": "S1",
-    "sample": false,
-    "title_zh": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
-    "excerpt_zh": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 新浪财经",
-    "summary_zh": "【内容摘要】据新浪财经报道：甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经\n甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 新浪财经\n（发布时间 2026-12-18 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：中国葡萄酒行业新闻源。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。",
-    "verification": {
-      "confidence": 85,
-      "status": "verified",
-      "checks": {
-        "url": {
-          "valid": true,
-          "domain": "news.google.com",
-          "trusted": false,
-          "scheme": "https"
-        },
-        "title": {
-          "suspicious": false,
-          "flags": []
-        },
-        "summary": {
-          "quality": "good",
-          "flags": []
-        },
-        "entity": {
-          "consistent": true
-        }
-      }
-    },
-    "grading": {
-      "grade": "D",
-      "recommendation_score": 41,
-      "breakdown": {
-        "source": 65,
-        "entity": 13,
-        "content": 15,
-        "recency": 60
       }
     }
   },
@@ -2200,6 +2138,68 @@
         "source": 65,
         "entity": 13,
         "content": 20,
+        "recency": 40
+      }
+    }
+  },
+  {
+    "item_id": "intel-50b31b114d6716ef",
+    "content_hash": "50b31b114d6716efcbef5fc001051e2386444b39f099be87450a798b0ee86f7f",
+    "source_id": "src-google-news-china-wine",
+    "publisher": "新浪财经",
+    "title": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
+    "summary_excerpt": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzk5NVFnV0JvbEJJamxEVXVNanRoc21FOTVYU01MMlFhQUYwVzRleTVyUFI3c2dtZ1RtQ3FPT19ENWxOZGpVa0t5eWZzOXBPQUtBcHdMcGVnX3hoNTNJSGxRRllYZG41R2kyN2h0UFdvS1IyNTRYR0ZieC1YbTM2aWFhT1pIMmc?oc=5",
+    "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzk5NVFnV0JvbEJJamxEVXVNanRoc21FOTVYU01MMlFhQUYwVzRleTVyUFI3c2dtZ1RtQ3FPT19ENWxOZGpVa0t5eWZzOXBPQUtBcHdMcGVnX3hoNTNJSGxRRllYZG41R2kyN2h0UFdvS1IyNTRYR0ZieC1YbTM2aWFhT1pIMmc?oc=5",
+    "event_at": null,
+    "event_at_confidence": null,
+    "published_at": "2026-12-18T10:03:35Z",
+    "captured_at": "2026-12-19T05:50:35Z",
+    "language": "zh",
+    "entities": [
+      {
+        "id": "country-china",
+        "name_zh": "中国",
+        "name_en": "China",
+        "matched": "中国"
+      }
+    ],
+    "status": "pending",
+    "tier": "S1",
+    "sample": false,
+    "title_zh": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经",
+    "excerpt_zh": "甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 新浪财经",
+    "summary_zh": "【内容摘要】据新浪财经报道：甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 - 新浪财经\n甘肃农垦莫高股份三款葡萄酒斩获2026中国优质葡萄酒挑战赛银奖 新浪财经\n（发布时间 2026-12-18 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：中国葡萄酒行业新闻源。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。",
+    "verification": {
+      "confidence": 85,
+      "status": "verified",
+      "checks": {
+        "url": {
+          "valid": true,
+          "domain": "news.google.com",
+          "trusted": false,
+          "scheme": "https"
+        },
+        "title": {
+          "suspicious": false,
+          "flags": []
+        },
+        "summary": {
+          "quality": "good",
+          "flags": []
+        },
+        "entity": {
+          "consistent": true
+        }
+      }
+    },
+    "grading": {
+      "grade": "D",
+      "recommendation_score": 37,
+      "breakdown": {
+        "source": 65,
+        "entity": 13,
+        "content": 15,
         "recency": 40
       }
     }

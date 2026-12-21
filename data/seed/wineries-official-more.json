@@ -1,0 +1,566 @@
+{
+  "description": "官方站补充名庄（阿莱格里尼、比昂迪-桑蒂、波焦内、布鲁诺·罗卡）。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-allegrini",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "阿莱格里尼酒庄",
+        "en": "Allegrini",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-amarone-valpolicella"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-allegrini-official"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          10.87,
+          45.52
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 官方站未给坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Allegrini 家族；现由 Francesco、Giovanni、Matteo、Silvia 领导（官网）"
+        },
+        "estates": {
+          "所有者": "Allegrini 家族；现由 Francesco、Giovanni、Matteo、Silvia 领导（官网）",
+          "面积": "官方页未列明",
+          "品种": "官方页未列明",
+          "产量": "官方页未列明",
+          "二级/其它": "官方页未列明"
+        },
+        "masterclass": {
+          "source": "酒庄官方站（2026-12-21 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "appellation-amarone-valpolicella",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "官方未给坐标"
+            }
+          ],
+          "history_points": [
+            "Giovanni Allegrini 被视为瓦坡里切拉复兴的关键人物（官网自述）。",
+            "1979 年在 La Grola 山顶种植 Corvina。"
+          ],
+          "grapes_note": "官方页未列明完整品种。",
+          "styles_note": "官方自述；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [
+          {
+            "name_zh": "La Poja",
+            "name_en": "La Poja",
+            "winemaking": "100% Corvina Veronese，IGT"
+          },
+          {
+            "name_zh": "Fieramonte",
+            "name_en": "Fieramonte",
+            "winemaking": "Amarone della Valpolicella Classico DOCG"
+          },
+          {
+            "name_zh": "La Grola",
+            "name_en": "La Grola",
+            "winemaking": "瓦坡里切拉红葡萄酒"
+          }
+        ],
+        "wines_source": "酒庄官方站（2026-12-21 访问）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "官方自述，待独立来源复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              10.892,
+              45.52
+            ],
+            [
+              10.8891,
+              45.5285
+            ],
+            [
+              10.881,
+              45.5347
+            ],
+            [
+              10.87,
+              45.537
+            ],
+            [
+              10.859,
+              45.5347
+            ],
+            [
+              10.8509,
+              45.5285
+            ],
+            [
+              10.848,
+              45.52
+            ],
+            [
+              10.8509,
+              45.5115
+            ],
+            [
+              10.859,
+              45.5053
+            ],
+            [
+              10.87,
+              45.503
+            ],
+            [
+              10.881,
+              45.5053
+            ],
+            [
+              10.8891,
+              45.5115
+            ],
+            [
+              10.892,
+              45.52
+            ]
+          ]
+        }
+      },
+      "notes": "官方站自述档案；整体待独立核验，未取得字段如实留空。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-biondisanti",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "比昂迪-桑蒂酒庄",
+        "en": "Biondi Santi",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-brunello-montalcino"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-biondisanti-official"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          11.4217,
+          43.0352
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 官方站未给坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "官网未列现所有者"
+        },
+        "estates": {
+          "所有者": "官网未列现所有者",
+          "面积": "官方页未列明",
+          "品种": "官方页未列明",
+          "产量": "官方页未列明",
+          "二级/其它": "官方页未列明"
+        },
+        "masterclass": {
+          "source": "酒庄官方站（2026-12-21 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "appellation-brunello-montalcino",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "官方未给坐标"
+            }
+          ],
+          "history_points": [
+            "官网自述为「布鲁奈罗的创造者」。",
+            "酒庄位于蒙塔希诺 Villa Greppo。"
+          ],
+          "grapes_note": "官方页未列明完整品种。",
+          "styles_note": "官方自述；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [
+          {
+            "name_zh": "布鲁奈罗珍藏",
+            "name_en": "Brunello di Montalcino Riserva",
+            "winemaking": "官网列出的酒款"
+          },
+          {
+            "name_zh": "布鲁奈罗",
+            "name_en": "Brunello di Montalcino",
+            "winemaking": "官网列出的酒款"
+          },
+          {
+            "name_zh": "蒙塔希诺红",
+            "name_en": "Rosso di Montalcino",
+            "winemaking": "官网列出的酒款"
+          }
+        ],
+        "wines_source": "酒庄官方站（2026-12-21 访问）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "官方自述，待独立来源复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              11.4437,
+              43.0352
+            ],
+            [
+              11.4408,
+              43.0437
+            ],
+            [
+              11.4327,
+              43.0499
+            ],
+            [
+              11.4217,
+              43.0522
+            ],
+            [
+              11.4107,
+              43.0499
+            ],
+            [
+              11.4026,
+              43.0437
+            ],
+            [
+              11.3997,
+              43.0352
+            ],
+            [
+              11.4026,
+              43.0267
+            ],
+            [
+              11.4107,
+              43.0205
+            ],
+            [
+              11.4217,
+              43.0182
+            ],
+            [
+              11.4327,
+              43.0205
+            ],
+            [
+              11.4408,
+              43.0267
+            ],
+            [
+              11.4437,
+              43.0352
+            ]
+          ]
+        }
+      },
+      "notes": "官方站自述档案；整体待独立核验，未取得字段如实留空。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-poggione",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "波焦内酒庄",
+        "en": "Tenuta Il Poggione",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-brunello-montalcino"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-poggione-official"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          11.4217,
+          43.0352
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 官方站未给坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "官网未列所有者"
+        },
+        "estates": {
+          "所有者": "官网未列所有者",
+          "面积": "官方页未列明",
+          "品种": "官方页未列明",
+          "产量": "官方页未列明",
+          "二级/其它": "官方页未列明"
+        },
+        "masterclass": {
+          "source": "酒庄官方站（2026-12-21 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "appellation-brunello-montalcino",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "官方未给坐标"
+            }
+          ],
+          "history_points": [
+            "位于蒙塔希诺 Sant’Angelo in Colle。"
+          ],
+          "grapes_note": "官方页未列明完整品种。",
+          "styles_note": "官方自述；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [],
+        "wines_source": "酒庄官方站（2026-12-21 访问）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "官方自述，待独立来源复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              11.4437,
+              43.0352
+            ],
+            [
+              11.4408,
+              43.0437
+            ],
+            [
+              11.4327,
+              43.0499
+            ],
+            [
+              11.4217,
+              43.0522
+            ],
+            [
+              11.4107,
+              43.0499
+            ],
+            [
+              11.4026,
+              43.0437
+            ],
+            [
+              11.3997,
+              43.0352
+            ],
+            [
+              11.4026,
+              43.0267
+            ],
+            [
+              11.4107,
+              43.0205
+            ],
+            [
+              11.4217,
+              43.0182
+            ],
+            [
+              11.4327,
+              43.0205
+            ],
+            [
+              11.4408,
+              43.0267
+            ],
+            [
+              11.4437,
+              43.0352
+            ]
+          ]
+        }
+      },
+      "notes": "官方站自述档案；整体待独立核验，未取得字段如实留空。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-brunorocca",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "布鲁诺·罗卡酒庄",
+        "en": "Bruno Rocca",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-barbaresco"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-bruno-rocca-official"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          8.09,
+          44.72
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 官方站未给坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Rocca 家族（官网）"
+        },
+        "estates": {
+          "所有者": "Rocca 家族（官网）",
+          "面积": "官方页未列明",
+          "品种": "官方页未列明",
+          "产量": "官方页未列明",
+          "二级/其它": "官方页未列明"
+        },
+        "masterclass": {
+          "source": "酒庄官方站（2026-12-21 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "appellation-barbaresco",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "官方未给坐标"
+            }
+          ],
+          "history_points": [
+            "官网称「自 1834 年在巴巴莱斯科务农」。",
+            "地址：Strada Rabajà 60, Barbaresco。"
+          ],
+          "grapes_note": "官方页未列明完整品种。",
+          "styles_note": "官方自述；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [
+          {
+            "name_zh": "巴巴莱斯科",
+            "name_en": "Barbaresco",
+            "winemaking": "官网为巴巴莱斯科与朗格葡萄酒"
+          }
+        ],
+        "wines_source": "酒庄官方站（2026-12-21 访问）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "官方自述，待独立来源复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              8.112,
+              44.72
+            ],
+            [
+              8.1091,
+              44.7285
+            ],
+            [
+              8.101,
+              44.7347
+            ],
+            [
+              8.09,
+              44.737
+            ],
+            [
+              8.079,
+              44.7347
+            ],
+            [
+              8.0709,
+              44.7285
+            ],
+            [
+              8.068,
+              44.72
+            ],
+            [
+              8.0709,
+              44.7115
+            ],
+            [
+              8.079,
+              44.7053
+            ],
+            [
+              8.09,
+              44.703
+            ],
+            [
+              8.101,
+              44.7053
+            ],
+            [
+              8.1091,
+              44.7115
+            ],
+            [
+              8.112,
+              44.72
+            ]
+          ]
+        }
+      },
+      "notes": "官方站自述档案；整体待独立核验，未取得字段如实留空。"
+    }
+  ]
+}

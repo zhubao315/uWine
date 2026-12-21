@@ -4,8 +4,8 @@
 > Schema 版本登记见 `docs/governance/schema-registry.json`；本报告同时充当数据字典。
 
 - 结果：✅ 通过
-- Schema 登记：13 个 · 实例校验：{'sources': 15, 'content': 16, 'knowledge': 24, 'intel': 37}
-- 来源登记：15 个；种子/资料数据引用其中 4 个
+- Schema 登记：13 个 · 实例校验：{'sources': 19, 'content': 16, 'knowledge': 24, 'intel': 37}
+- 来源登记：19 个；种子/资料数据引用其中 8 个
 - 功能矩阵：8 个模块 · 51 项功能 · 44 项 verified
 
 ## 1. Schema 版本登记
@@ -291,6 +291,10 @@
 | `src-synthetic-sample` | Synthetic sample source (local only) | unknown | C | open | fact |
 | `src-user-docs` | User-provided industry documents (importer/brand materials) | commercial_service | C | restricted | fact, summary |
 | `src-los-vascos-official` | 巴斯克酒庄（DBR Lafite 官方站） | commercial_service | B | restricted | fact, summary, link |
+| `src-allegrini-official` | Allegrini（官方站） | commercial_service | B | restricted | fact, summary, link |
+| `src-biondisanti-official` | Biondi Santi（官方站） | commercial_service | B | restricted | fact, summary, link |
+| `src-poggione-official` | Tenuta Il Poggione（官方站） | commercial_service | B | restricted | fact, summary, link |
+| `src-bruno-rocca-official` | Bruno Rocca（官方站） | commercial_service | B | restricted | fact, summary, link |
 
 许可状态取值：open / restricted / licensed / pending；允许用途取值：fact / summary / link / price_observation。
 
@@ -301,10 +305,10 @@
 | `datapoint_cited` | 74 |
 | `datapoint_institution` | 16 |
 | `datapoint_unverified` | 6 |
-| `entities_with_centroid` | 388 |
-| `entity_pending` | 168 |
+| `entities_with_centroid` | 392 |
+| `entity_pending` | 172 |
 | `entity_verified` | 220 |
-| `manual_approx_centroid` | 171 |
+| `manual_approx_centroid` | 175 |
 | `verified_but_approx_centroid` | 55 |
 
 - `verified` 实体必须有 `source_ids`；坐标必须声明 `centroid_source`，`manual-approx` 前缀即近似坐标（Atlas 页对含 caveat 字段降级展示）。

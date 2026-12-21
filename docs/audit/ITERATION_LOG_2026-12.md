@@ -1743,3 +1743,22 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **进度**：普里奥拉特 1。仍差：杜罗河岸 2、巴巴莱斯科 2、纳埃 1；蒙塔希诺、瓦坡里切拉为 0。
 - **计数**：酒庄 107→108，Atlas 实体 387→388，关系边 464→465，图片资产 401→402（版权台账 193→194），页面 617→618。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 618 页构建 · 图片审计 402 条 0 硬错误 · 版权台账 194 条 0 许可不一致 · 无障碍 618 页 0 问题。
+
+---
+
+## 维护（R61 后）— 第七批：官方站来源 4 家（2026-12-21）
+
+维基条目耗尽后改用可达的官方站（7 个域名探测，4 个入选）：
+
+| 酒庄 | 母产区 | 要点（官方自述） |
+|---|---|---|
+| 阿莱格里尼 Allegrini | appellation-amarone-valpolicella | 家族经营；Francesco/Giovanni/Matteo/Silvia；La Poja（100% Corvina）、Fieramonte Amarone、La Grola；1979 年 La Grola 种植 Corvina |
+| 比昂迪-桑蒂 Biondi Santi | appellation-brunello-montalcino | Villa Greppo；自称「布鲁奈罗的创造者」；Brunello Riserva/Brunello/Rosso |
+| 波焦内 Tenuta Il Poggione | appellation-brunello-montalcino | Sant’Angelo in Colle, Montalcino |
+| 布鲁诺·罗卡 Bruno Rocca | appellation-barbaresco | 「自 1834 年在巴巴莱斯科务农」；Strada Rabajà 60 |
+
+- **新增来源**：`src-allegrini-official`、`src-biondisanti-official`、`src-poggione-official`、`src-bruno-rocca-official`（commercial_service，B 级，restricted，fact/summary/link）。
+- **深度与诚实**：官方站多为导航文本，只记录明确陈述的字段；面积、品种、产量等未取得字段留空，坐标为母产区中心近似并明确标注。官方自述不等于独立核验，整体状态「待核验」。
+- **进度**：巴巴莱斯科 3 达标；蒙塔希诺 2；瓦坡里切拉 1。仍差：杜罗河岸 2、纳埃 1、普里奥拉特 1、蒙塔希诺 1、瓦坡里切拉 2。
+- **计数**：酒庄 108→112，Atlas 实体 388→392，关系边 465→469，来源 15→19，页面 618→622（图片资产仍 402，版权台账 194）。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 622 页构建 · 图片审计 402 条 0 硬错误 · 无障碍 622 页 0 问题。
