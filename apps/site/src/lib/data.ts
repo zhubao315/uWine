@@ -559,6 +559,9 @@ export interface GrapeImageEntry {
   license: string;
   credit: string;
   file_title?: string;
+  /** recorded = usable; pending_review = cannot confirm the variety, do not show. */
+  status?: 'recorded' | 'pending_review';
+  review_note?: string;
 }
 
 export type GrapeImages = Record<string, { cluster?: GrapeImageEntry; leaf?: GrapeImageEntry }>;

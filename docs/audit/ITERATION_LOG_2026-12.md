@@ -917,3 +917,35 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：见最终报告第 6 节（模型对话/OCR/云同步/支付未交付、OIV 缺口、商标未 clearance、真机与读屏 QA 缺失、npm 传递依赖 critical、商业假设未验证、成熟度为自评）。
 
 **下一轮**：无（20 轮计划结束）。
+
+---
+
+## R42 — 图片资产审计与视觉规范：统一清单、版权/准确性问题修正、CI 门禁（2026-12-21）✅
+
+**依据**：新一批 20 轮（R42–R61）之第 1 轮；用户《全站配图体系与视觉内容深度优化方案》总控提示词。验收：全站图片资产审计 + 视觉规范建立。
+
+**完成**：
+- **图片资产审计引擎**（新增 `scripts/image_audit.py`，纯标准库）：统一汇总 `public/images/**` 本地文件（SHA-256、字节数、JPEG/PNG/WebP/SVG 尺寸）、知识文章图解登记、品种图片登记、产区/酒庄外链图片与图解规划目录，生成 `docs/visual/image-manifest.json`（327 条派生清单）与 `docs/visual/IMAGE_AUDIT.md`（覆盖率、硬错误、警告汇总）；`--check` 在硬错误或生成物过期时失败。
+- **真实审计结果（不是估计）**：327 条资产（本地 83：59 JPG + 24 SVG；仅外链 244）· 无硬错误 · 243 条警告。
+  - 覆盖率：品种果串 22/108、叶片 13/108；知识文章图解 24/24；产区图片 235/280；酒庄 0/59。
+  - 许可分布全部来自既有登记：CC BY-SA 4.0 99 · CC BY-SA 3.0 109 · Public domain 63 · CC0 14 · 其他 CC 许可若干。
+- **修正两个真实数据问题**：
+  1. `images-registry.json` 中 VT-004 / VT-005 的 `file_path` 指向不存在的文件 → 改为实际文件 `terroir-four-dimension.svg` / `climate-hierarchy.svg`。
+  2. 8 张品种「叶片图」字节完全相同却被登记给不同品种（同一份欧盟公报 PDF：Frappato/Nerello Mascalese/Nero d'Avola/Perricone、Grüner Veltliner/Scheurebe、Sangiovese/Viognier）→ 标记 `status: pending_review` 并写明原因；品种页停止展示待复核图片，显示「已暂停展示并列入复核清单，不以其它品种图片替代」。
+- **视觉规范**（新增 `docs/visual/IMAGE_SYSTEM.md`）：三层视觉（真实摄影 / 科学图解 / 数据可视化）、六种资产类型、比例与源尺寸、目录策略（保留既有目录不迁移）、来源登记单一事实源、版权与署名、品种准确性硬门槛、无障碍 alt、审核状态、85 分发布门槛与硬门槛、当前审计快照、R42–R61 执行顺序。
+
+**修改文件**：`scripts/image_audit.py`（新）、`docs/visual/IMAGE_SYSTEM.md`（新）、`docs/visual/image-manifest.json`（新，派生）、`docs/visual/IMAGE_AUDIT.md`（新，派生）、`data/seed/images-registry.json`、`data/seed/grape-images.json`、`apps/site/src/lib/data.ts`、`apps/site/src/pages/knowledge/grapes/[id].astro`、`.github/workflows/ci.yml`、`tests/test_images_r42.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：品种页不再显示无法确认品种的重复叶片图，并给出暂停展示说明；正常品种图不受影响。
+
+**测试**：
+- Python **715/715** OK（698 + 17）· `pipelines.cli validate` OK · `image_audit.py --check` OK。
+- `astro check` 0 错误 0 警告（12 hints）· 构建 **569 页** · 内链 **28,675** 0 断链。
+- 图片测试（17 项）：无硬错误、真实计数 327/83/24+59、覆盖率如实、本地文件全部登记且有尺寸、已发布资产必须有 alt/来源/许可/署名、8 张待复核图不展示且页面过滤、9 张计划图解无文件、清单与报告最新、SVG/PNG 头解析、同哈希不同实体报错、缺权利字段报错、规范文档关键条款、CI 步骤、脚本无下载/生成行为。
+- Playwright 明 1440 / 暗 390：桑娇维塞页叶片图被隐藏且显示说明、赤霞珠页果串+叶片正常显示、无横向溢出、无 JS 错误（10/10）。
+
+**内容质量检查**：审计基于真实文件与登记表；没有下载、生成或替换任何图片；重复图问题公开标记并停止展示，而不是掩盖；覆盖率缺口如实写入规范与报告。
+
+**遗留问题**：品种图片覆盖率低（果串 22/108、叶片 13/108）；59 家酒庄无图片；244 张图片仅外链未自托管；9 张计划图解尚未制作。
+
+**下一轮**：R43 首页视觉升级。

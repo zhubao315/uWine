@@ -107,7 +107,7 @@ const jsonLd = definedTermSchema({
   <section class="mt-8" aria-labelledby="profile-heading">
     <h2 id="profile-heading" class="font-display text-2xl font-bold">1 · 品种档案与图鉴</h2>
     <div class="mt-4 grid gap-4 md:grid-cols-3">
-      {grapeImages?.cluster && (
+      {grapeImages?.cluster && grapeImages.cluster.status !== 'pending_review' && (
         <figure>
           <img src={grapeImages.cluster.local_url ? href(grapeImages.cluster.local_url.replace(/^\//, '')) : href(grapeImages.cluster.thumb_url)} alt={`${g.zh}果串`} loading="lazy" width="700" height="467" class="h-48 w-full rounded-lg border border-sun object-cover" />
           <figcaption class="mt-1 text-xs text-ink/78">
@@ -115,7 +115,7 @@ const jsonLd = definedTermSchema({
           </figcaption>
         </figure>
       )}
-      {grapeImages?.leaf && (
+      {grapeImages?.leaf && grapeImages.leaf.status !== 'pending_review' && (
         <figure>
           <img src={grapeImages.leaf.local_url ? href(grapeImages.leaf.local_url.replace(/^\//, '')) : href(grapeImages.leaf.thumb_url)} alt={`${g.zh}叶片`} loading="lazy" width="700" height="467" class="h-48 w-full rounded-lg border border-sun object-cover" />
           <figcaption class="mt-1 text-xs text-ink/78">
@@ -132,8 +132,16 @@ const jsonLd = definedTermSchema({
         </figure>
       )}
     </div>
-    {(!grapeImages?.cluster && !grapeImages?.leaf) && (
-      <p class="mt-2 text-sm text-ink/78">本品种尚无已核授权果串/叶片图（采集管线持续补齐中），不以生成图冒充。</p>
+    {(grapeImages?.cluster?.status === 'pending_review' || grapeImages?.leaf?.status === 'pending_review') && (
+      <p class="mt-2 text-xs text-ink/75">
+        部分品种图片（果串/叶片）因无法确认对应品种已暂停展示并列入复核清单；不以其它品种图片替代。
+      </p>
+    )}
+    {((!grapeImages?.cluster || grapeImages.cluster.status === 'pending_review') &&
+      (!grapeImages?.leaf || grapeImages.leaf.status === 'pending_review')) && (
+      <p class="mt-2 text-sm text-ink/78">
+        本品种暂无可用且已核的果串/叶片图（采集管线持续补齐中）。因无法确认对应品种而暂停展示的图片列入复核清单，不以其它品种图片替代，也不以生成图冒充。
+      </p>
     )}
     <dl class="mt-4 grid gap-x-8 gap-y-2 rounded-lg bg-parchment p-5 text-sm sm:grid-cols-2">
       <div><dt class="inline font-semibold">起源：</dt><dd class="inline text-ink/85">{g.origin ?? '待核'}</dd></div>
