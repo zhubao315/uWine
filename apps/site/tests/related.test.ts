@@ -50,6 +50,12 @@ describe('grape relations', () => {
     assert.equal(articles?.items[0].href, '/uWine/knowledge/vt-001/');
   });
 
+  it('links wineries located in typical regions with an indirect label', () => {
+    const wineryGroup = groups.find((g) => g.kind === 'winery');
+    assert.deepEqual(wineryGroup?.items.map((i) => i.label), ['嘉雅']);
+    assert.equal(wineryGroup?.items[0].detail, '位于典型产区');
+  });
+
   it('does not attach unrelated intel', () => {
     const intel = groups.find((g) => g.kind === 'intel');
     assert.equal(intel, undefined);
@@ -85,6 +91,8 @@ describe('winery relations', () => {
     const byKind = Object.fromEntries(groups.map((g) => [g.kind, g.items]));
     assert.deepEqual(byKind.region.map((i) => i.label), ['皮埃蒙特']);
     assert.deepEqual(byKind.article.map((i) => i.label), ['嘉雅酒庄']);
+    assert.deepEqual(byKind.grape.map((i) => i.label), ['内比奥罗']);
+    assert.equal(byKind.grape[0].detail, '母产区典型品种');
   });
 });
 

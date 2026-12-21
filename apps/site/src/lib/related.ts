@@ -93,6 +93,11 @@ export function buildRelatedEntities(
       const r = regionById.get(rid);
       if (r) push({ kind: 'region', label: r.name.zh, href: regionHref(r, data.base), detail: r.entity_type === 'appellation' ? '法定产区' : '产区' });
     }
+    // Wineries located in the grape's typical regions. Indirect by nature,
+    // so the detail says exactly that instead of implying a vineyard claim.
+    for (const w of data.wineries.filter((x) => (x.parent_ids ?? []).some((rid) => regionIds.includes(rid)))) {
+      push({ kind: 'winery', label: w.name.zh, href: `${data.base}atlas/${w.id}/`, detail: '位于典型产区' });
+    }
     for (const a of articleRefs('grape', id)) {
       push({ kind: 'article', label: a.title_zh, href: `${data.base}knowledge/${a.id.toLowerCase()}/`, detail: a.chapter });
     }
@@ -117,6 +122,9 @@ export function buildRelatedEntities(
     for (const rid of winery?.parent_ids ?? []) {
       const r = regionById.get(rid);
       if (r) push({ kind: 'region', label: r.name.zh, href: regionHref(r, data.base), detail: r.entity_type === 'appellation' ? '法定产区' : '产区' });
+    }
+    for (const g of data.grapes.filter((x) => (x.typical_regions ?? []).some((rid) => (winery?.parent_ids ?? []).includes(rid)))) {
+      push({ kind: 'grape', label: g.zh, href: `${data.base}knowledge/grapes/${g.id}/`, detail: '母产区典型品种' });
     }
     for (const a of articleRefs('winery', id)) {
       push({ kind: 'article', label: a.title_zh, href: `${data.base}knowledge/${a.id.toLowerCase()}/`, detail: a.chapter });

@@ -236,7 +236,7 @@ function relatedLink(rel: { type: string; id: string }): { href: string; label: 
   if (rel.type === 'article') {
     const target = allArticles.find((a) => a.id === rel.id);
     return {
-      href: href(`knowledge/${rel.id.toLowerCase()}`),
+      href: href(`knowledge/${rel.id.toLowerCase()}/`),
       label: target ? `${target.chapter} ${target.title_zh}` : rel.id,
     };
   }
@@ -575,7 +575,7 @@ const navOutline = outline.filter((h) => !NAV_SKIP.has(h));
     <nav class="rule-top mt-12 flex items-stretch justify-between gap-6" aria-label="章节导航">
       <div class="min-w-0 flex-1">
         {prev && (
-          <a href={href(`knowledge/${prev.id.toLowerCase()}`)} class="btn-quiet h-full w-full flex-col !items-start !px-4 !py-3 text-left">
+          <a href={href(`knowledge/${prev.id.toLowerCase()}/`)} class="btn-quiet h-full w-full flex-col !items-start !px-4 !py-3 text-left">
             <span class="text-xs font-normal text-ink/72">上一章</span>
             <span class="mt-0.5 line-clamp-2 font-semibold">{prev.title_zh}</span>
           </a>
@@ -583,7 +583,7 @@ const navOutline = outline.filter((h) => !NAV_SKIP.has(h));
       </div>
       <div class="min-w-0 flex-1">
         {next && (
-          <a href={href(`knowledge/${next.id.toLowerCase()}`)} class="btn-primary h-full w-full flex-col !items-end !px-4 !py-3 text-right">
+          <a href={href(`knowledge/${next.id.toLowerCase()}/`)} class="btn-primary h-full w-full flex-col !items-end !px-4 !py-3 text-right">
             <span class="text-xs font-normal opacity-70">下一章</span>
             <span class="mt-0.5 line-clamp-2">{next.title_zh}</span>
           </a>
