@@ -7,8 +7,17 @@
       "title_zh": "伦敦人爱上辣味",
       "publisher": "Jancis Robinson",
       "grade": "C",
-      "score": 60,
+      "score": 57,
       "url": "https://www.jancisrobinson.com/articles/londoners-get-spicy"
+    },
+    {
+      "item_id": "intel-35dbe83655fef01c",
+      "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
+      "title_zh": "Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目",
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 56,
+      "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/"
     },
     {
       "item_id": "intel-d5b6bd9cb19e9a01",
@@ -16,29 +25,86 @@
       "title_zh": "重拾乌克兰的葡萄酒历史",
       "publisher": "Jancis Robinson",
       "grade": "C",
-      "score": 58,
+      "score": 55,
       "url": "https://www.jancisrobinson.com/articles/rediscovering-ukraines-wine-history"
     },
     {
-      "item_id": "intel-0e74e18f3eb19387",
-      "title": "宁夏中部弧形山地首次发现岩画群 - 京报网",
-      "title_zh": "宁夏中部弧形山地首次发现岩画群 - 京报网",
-      "publisher": "京报网",
+      "item_id": "intel-1236827c57b9618b",
+      "title": "Protecting Prošek – Dalmatia's sweet wine",
+      "title_zh": "保护普罗舍克——达尔马提亚的甜葡萄酒",
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 55,
+      "url": "https://www.jancisrobinson.com/articles/protecting-prosek-dalmatias-sweet-wine"
+    },
+    {
+      "item_id": "intel-bc0591474a6d9754",
+      "title": "Q&A with Sarah Knowles MW: DWWA 2027 Regional Chair for Northern Italy",
+      "title_zh": "与莎拉·诺尔斯 MW 的问答：2027 年 DWWA 意大利北部地区主席",
+      "publisher": "Decanter",
       "grade": "D",
-      "score": 49,
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Xa0xNZm5QLTBhSXRzY2pIU2JNLWtvTWpVWFBrMXRDRmRsU3VYdWZOcEFmRkZMckJNbDZRbzRjeUh3YUZIcUdIclNCQ25zSlI2ZHpmN3prUExfQjllT1FNY0ZFdWVzSFBLSUttUUVfUUZxdw?oc=5"
+      "score": 52,
+      "url": "https://www.decanter.com/decanter-awards/dwwa-judges/q-and-a-with-sarah-knowles-mw-dwwa-2027-regional-chair-for-northern-italy/"
+    },
+    {
+      "item_id": "intel-2d03f6cdee5d9a09",
+      "title": "Artelium Kitchen, Hassocks, East Sussex",
+      "title_zh": "东萨塞克斯郡哈索克斯 Artelium 厨房",
+      "publisher": "Jancis Robinson",
+      "grade": "D",
+      "score": 51,
+      "url": "https://www.jancisrobinson.com/articles/artelium-kitchen-hassocks-east-sussex"
+    },
+    {
+      "item_id": "intel-94a7c50b84454bd1",
+      "title": "Riesling to brighten the dark days",
+      "title_zh": "雷司令点亮阴霾的日子",
+      "publisher": "Jancis Robinson",
+      "grade": "D",
+      "score": 51,
+      "url": "https://www.jancisrobinson.com/articles/riesling-brighten-dark-days"
+    },
+    {
+      "item_id": "intel-f8898673fcae6626",
+      "title": "Decanter Flavours Spain & Portugal",
+      "title_zh": "《醇鉴》西班牙与葡萄牙风味",
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 51,
+      "url": "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027/"
+    },
+    {
+      "item_id": "intel-f321390fed0c5f80",
+      "title": "Wines for the 2026 festivities – sweet and/or strong",
+      "title_zh": "适合 2026 年庆祝活动的葡萄酒——甜度和/或酒精度较高的葡萄酒",
+      "publisher": "Jancis Robinson",
+      "grade": "D",
+      "score": 50,
+      "url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-sweet-andor-strong"
+    },
+    {
+      "item_id": "intel-31486fcf45afa2d2",
+      "title": "Panel tasting results: 'Rewarding' 2018 and 2019 Vintage Champagnes",
+      "title_zh": "品鉴小组品鉴结果：“令人愉悦”的2018和2019年份香槟",
+      "publisher": "Decanter",
+      "grade": "D",
+      "score": 50,
+      "url": "https://www.decanter.com/wine/champagne/panel-tasting-results-rewarding-2018-and-2019-vintage-champagnes/"
     }
   ],
   "stats": {
-    "total_items": 3,
+    "total_items": 37,
     "grade_distribution": {
-      "C": 2,
-      "D": 1
+      "C": 4,
+      "D": 33
     },
-    "unique_entities": 2,
+    "unique_entities": 13,
     "top_sources": [
       "Jancis Robinson",
-      "京报网"
+      "京报网",
+      "Vinetur",
+      "中国日报网",
+      "Sohu"
     ]
   }
 }

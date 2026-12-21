@@ -1,6 +1,6 @@
 {
   "schema": "uwine.radar-quality.v1",
-  "generated_at": "2026-12-21T01:05:19Z",
+  "generated_at": "2026-12-21T08:55:49Z",
   "based_on": {
     "latest_generated_at": "2026-12-21T01:05:01Z",
     "window_days": 7,
@@ -117,6 +117,15 @@
       "authority_level": "B",
       "domain": "jancisrobinson.com",
       "items": 11
+    },
+    "src-los-vascos-official": {
+      "source_id": "src-los-vascos-official",
+      "name": "巴斯克酒庄（DBR Lafite 官方站）",
+      "type": "commercial_service",
+      "type_label": "商业服务",
+      "authority_level": "B",
+      "domain": "dbrlafite.cn",
+      "items": 0
     },
     "src-ningxia-official": {
       "source_id": "src-ningxia-official",
