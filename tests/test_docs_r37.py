@@ -40,11 +40,11 @@ class TestDocumentationConsistency(unittest.TestCase):
         metrics = docs_check.compute_metrics(DIST if DIST.exists() else None)
         self.assertEqual(metrics["葡萄品种 Grapes"], 108)
         self.assertEqual(metrics["产区/法定产区/国家 Regions"], 280)
-        self.assertEqual(metrics["酒庄 Wineries"], 81)
+        self.assertEqual(metrics["酒庄 Wineries"], 89)
         self.assertEqual(metrics["12 变量 Variables"], 12)
         self.assertEqual(metrics["术语 Glossary terms"], 51)
         if DIST.exists():
-            self.assertEqual(metrics["静态页面 Static pages"], 591)
+            self.assertEqual(metrics["静态页面 Static pages"], 599)
 
     def test_readmes_no_longer_claim_six_pages(self):
         for path in (README, README_ZH):

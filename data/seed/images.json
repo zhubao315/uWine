@@ -1707,5 +1707,19 @@
     "license": "CC BY-SA 2.0",
     "credit": "Mark Pegrum",
     "source_page": "https://en.wikipedia.org/wiki/Vasse_Felix"
+  },
+  "winery-concha-y-toro": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Adega_Concha_Y_Toro_-_Santiago_-_Chile_-_panoramio_%281%29.jpg/1280px-Adega_Concha_Y_Toro_-_Santiago_-_Chile_-_panoramio_%281%29.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Adega_Concha_Y_Toro_-_Santiago_-_Chile_-_panoramio_(1).jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Paulo JC Nogueira",
+    "source_page": "https://en.wikipedia.org/wiki/Concha_y_Toro"
+  },
+  "winery-vega-sicilia": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bodegas_Vega_Sicilia_%282%29.jpg/1280px-Bodegas_Vega_Sicilia_%282%29.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Bodegas_Vega_Sicilia_(2).jpg",
+    "license": "CC BY 2.0",
+    "credit": "moctavio from Miami, USA",
+    "source_page": "https://en.wikipedia.org/wiki/Vega_Sicilia"
   }
 }

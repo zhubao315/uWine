@@ -1620,3 +1620,25 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **图片**：Commons 授权图片 2 张（Yalumba Winery，Stephen Michael Barnett，CC BY 2.0；Vasse Felix Winery，Mark Pegrum，CC BY-SA 2.0）；其余 7 家明确占位。
 - **计数**：酒庄 72→81，Atlas 实体 352→361，关系边 429→438，图片资产 390→392（版权台账 182→184），页面 582→591。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 591 页构建 · 30,453 条内链 0 断链 · 图片审计 392 条 0 硬错误 · 版权台账 184 条 0 许可不一致 · 无障碍 591 页 0 问题。
+
+---
+
+## 维护（R61 后）— 新增：智利 / 德国 / 西班牙名庄 8 家（2026-12-21）
+
+按用户「智利 德国 西班牙 继续」要求补充三国名庄。为保证逐家质量，本轮每国只收有真实维基条目、可核对事实的代表性酒庄：
+
+| 酒庄 | 国家/产区（母实体） | 要点 |
+|---|---|---|
+| 干露酒庄 Concha y Toro | 智利 · region-maipo | 1883 年创立；拉美最大生产/出口商、全球前十；Casillero del Diablo、Don Melchor |
+| 安杜拉加酒庄 Viña Undurraga | 智利 · region-maipo | 1885 年；塔拉甘特；1,700 公顷；出口 75% |
+| 卢森博士酒庄 Weingut Dr. Loosen | 德国 · region-mosel | Ernst Loosen；摩泽尔；雷司令；年逾 130,000 瓶 |
+| 约翰内斯堡城堡酒庄 Schloss Johannisberg | 德国 · region-rheingau | 修道院起源；50 公顷雷司令；晚收/冰酒；自称最古老雷司令园 |
+| 顿霍夫酒庄 Weingut Hermann Dönnhoff | 德国 · region-nahe | 家族自 1750 年；20 公顷（80% 雷司令）；约 10,000 箱 |
+| 贝加西西里亚 Vega Sicilia | 西班牙 · region-ribera-del-duero | 1864 年；Álvarez 家族 1982 年起；Único |
+| 洛佩斯·德·埃雷迪亚 Bodegas López de Heredia | 西班牙 · region-rioja | 1877 年；约 420 英亩；传统美国橡木；Viña Tondonia 等 |
+| 瑞格尔侯爵 Marqués de Riscal | 西班牙 · region-rioja | 1858 年；Elciego；2006 年葡萄酒之城（Gehry 酒店） |
+
+- **数据** `data/seed/wineries-chile-germany-spain.json`：坐标 Wikidata P625（4 家）；Undurraga、Dr. Loosen、Vega Sicilia 无坐标 → 明确标母产区中心近似。Concha y Toro 的 Wikidata 坐标位于莫莱大区，与条目所称圣地亚哥总部不一致，已如实写在 centroid_source。事实取自 en.wikipedia 条目（2026-12-21 访问），整体「待核验」，不收价格/评分/拍卖纪录。
+- **图片**：Commons 授权图片 2 张（Concha y Toro，Paulo JC Nogueira，CC BY-SA 3.0；Vega Sicilia，moctavio，CC BY 2.0）；其余 6 家明确占位。
+- **计数**：酒庄 81→89，Atlas 实体 361→369，关系边 438→446，图片资产 392→394（版权台账 184→186），页面 591→599。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 599 页构建 · 图片审计 394 条 0 硬错误 · 版权台账 186 条 0 许可不一致 · 无障碍 599 页 0 问题。

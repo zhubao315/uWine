@@ -4,7 +4,7 @@
     "generated_by": "scripts/image_rights.py --write",
     "generated_at": "2026-12-21",
     "source": "Wikimedia Commons API (extmetadata)",
-    "entries": 184,
+    "entries": 186,
     "note": "逐图核对记录许可与 Commons 元数据；不下载图片，不改动原图。"
   },
   "entries": {
@@ -63,6 +63,17 @@
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AAbruzzo_in_Italy.svg"
     },
+    "File:Adega Concha Y Toro - Santiago - Chile - panoramio (1).jpg": {
+      "recorded_in": "images.json:winery-concha-y-toro",
+      "recorded_license": "CC BY-SA 3.0",
+      "recorded_credit": "Paulo JC Nogueira",
+      "commons_license": "CC BY-SA 3.0",
+      "artist": "Paulo JC Nogueira",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AAdega_Concha_Y_Toro_-_Santiago_-_Chile_-_panoramio_%281%29.jpg"
+    },
     "File:Alto Douro Vinhateiro visto de um comboio.jpg": {
       "recorded_in": "images.json:region-douro",
       "recorded_license": "CC BY-SA 3.0",
@@ -117,6 +128,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3ABlack_Rock_Lake_%E1%83%90.jpg"
+    },
+    "File:Bodegas Vega Sicilia (2).jpg": {
+      "recorded_in": "images.json:winery-vega-sicilia",
+      "recorded_license": "CC BY 2.0",
+      "recorded_credit": "moctavio from Miami, USA",
+      "commons_license": "CC BY 2.0",
+      "artist": "moctavio from Miami, USA",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ABodegas_Vega_Sicilia_%282%29.jpg"
     },
     "File:Bolgheri Castello 001.JPG": {
       "recorded_in": "images.json:appellation-bolgheri",

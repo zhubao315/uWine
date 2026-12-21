@@ -2,7 +2,7 @@
   "meta": {
     "generated_by": "scripts/image_audit.py",
     "note": "派生清单：来源、许可与署名以 data/seed 中的原始登记为准；本文件不得手工编辑。",
-    "assets": 392
+    "assets": 394
   },
   "assets": [
     {
@@ -5869,6 +5869,38 @@
       "author": "Mark Pegrum",
       "license": "CC BY-SA 2.0",
       "credit": "Mark Pegrum",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-concha-y-toro",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Adega_Concha_Y_Toro_-_Santiago_-_Chile_-_panoramio_%281%29.jpg/1280px-Adega_Concha_Y_Toro_-_Santiago_-_Chile_-_panoramio_%281%29.jpg",
+      "title": "winery 图片：winery-concha-y-toro",
+      "alt": "干露酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-concha-y-toro"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Adega_Concha_Y_Toro_-_Santiago_-_Chile_-_panoramio_(1).jpg",
+      "author": "Paulo JC Nogueira",
+      "license": "CC BY-SA 3.0",
+      "credit": "Paulo JC Nogueira",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-vega-sicilia",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bodegas_Vega_Sicilia_%282%29.jpg/1280px-Bodegas_Vega_Sicilia_%282%29.jpg",
+      "title": "winery 图片：winery-vega-sicilia",
+      "alt": "贝加西西里亚酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-vega-sicilia"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Bodegas_Vega_Sicilia_(2).jpg",
+      "author": "moctavio from Miami, USA",
+      "license": "CC BY 2.0",
+      "credit": "moctavio from Miami, USA",
       "usage": "editorial",
       "status": "recorded"
     },

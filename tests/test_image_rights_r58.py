@@ -28,7 +28,7 @@ class TestRightsLedger(unittest.TestCase):
 
     def test_ledger_covers_every_commons_image(self):
         registered = rights.registered_sources()
-        self.assertEqual(len(registered), 184)
+        self.assertEqual(len(registered), 186)
         self.assertEqual(set(self.ledger["entries"]), set(registered))
 
     def test_offline_check_passes(self):

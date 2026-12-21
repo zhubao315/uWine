@@ -1,0 +1,1159 @@
+{
+  "description": "智利、德国、西班牙名庄补充档案（干露、安杜拉加、卢森博士、约翰内斯堡城堡、顿霍夫、贝加西西里亚、洛佩斯·德·埃雷迪亚、瑞格尔侯爵）。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-concha-y-toro",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "干露酒庄",
+        "en": "Concha y Toro",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-maipo"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -71.27197,
+          -35.06339
+        ],
+        "centroid_source": "Wikidata P625；条目称总部在圣地亚哥，但该坐标位于莫莱大区，可能为酒厂/庄园而非总部",
+        "size_class": "L",
+        "terroir": {
+          "human": "Concha y Toro 公司（上市公司，具体股权以官方为准）"
+        },
+        "estates": {
+          "所有者": "Concha y Toro 公司（上市公司，具体股权以官方为准）",
+          "面积": "2016 年超过 10,000 公顷（智利、阿根廷、美国）",
+          "品种": "赤霞珠、长相思、赛美蓉、梅洛、佳美娜等（自波尔多引入）",
+          "产量": "2014 年逾 3,300 万箱，销往 135 国",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1883 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "销量（2014）",
+              "value": ">3,300 万箱",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "葡萄园（2016）",
+              "value": ">10,000 公顷",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1883 年由前财政部长 Melchor de Santiago Concha y Toro 与妻子 Emiliana Subercaseaux 创立。",
+            "1933 年首次出口至鹿特丹。",
+            "为拉美最大生产与出口商、全球前十。"
+          ],
+          "grapes_note": "赤霞珠、长相思、赛美蓉、梅洛、佳美娜等（自波尔多引入）",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "红魔鬼",
+            "name_en": "Casillero del Diablo",
+            "winemaking": "国际知名品牌"
+          },
+          {
+            "name_zh": "魔爵",
+            "name_en": "Don Melchor",
+            "winemaking": "国际知名品牌"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata P625；条目称总部在圣地亚哥，但该坐标位于莫莱大区，可能为酒厂/庄园而非总部",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -71.25,
+              -35.0634
+            ],
+            [
+              -71.2529,
+              -35.0549
+            ],
+            [
+              -71.261,
+              -35.0487
+            ],
+            [
+              -71.272,
+              -35.0464
+            ],
+            [
+              -71.283,
+              -35.0487
+            ],
+            [
+              -71.291,
+              -35.0549
+            ],
+            [
+              -71.294,
+              -35.0634
+            ],
+            [
+              -71.291,
+              -35.0719
+            ],
+            [
+              -71.283,
+              -35.0781
+            ],
+            [
+              -71.272,
+              -35.0804
+            ],
+            [
+              -71.261,
+              -35.0781
+            ],
+            [
+              -71.2529,
+              -35.0719
+            ],
+            [
+              -71.25,
+              -35.0634
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（无坐标者标母产区近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-undurraga",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "安杜拉加酒庄",
+        "en": "Viña Undurraga",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-maipo"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -70.65,
+          -33.4375
+        ],
+        "centroid_source": "manual-approx (母产区中心点; Wikidata Q20022218 无坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Undurraga 家族企业"
+        },
+        "estates": {
+          "所有者": "Undurraga 家族企业",
+          "面积": "1,700 公顷（分布于 Maipo、Rapel、Leyda、Maule）",
+          "品种": "条目未逐项列出",
+          "产量": "2016 年预计销售 150 万箱，出口占 75%",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1885 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "葡萄园",
+              "value": "1,700 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "出口占比",
+              "value": "75%",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1885 年创立，是智利最古老酒庄之一。",
+            "位于塔拉甘特（Talagante），距圣地亚哥 34 公里。",
+            "2012 年获智利葡萄酒协会「年度葡萄园」，2013 年获 SWA 侍酒师奖「年度生产商」。"
+          ],
+          "grapes_note": "条目未逐项列出",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "manual-approx (母产区中心点; Wikidata Q20022218 无坐标)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -70.628,
+              -33.4375
+            ],
+            [
+              -70.6309,
+              -33.429
+            ],
+            [
+              -70.639,
+              -33.4228
+            ],
+            [
+              -70.65,
+              -33.4205
+            ],
+            [
+              -70.661,
+              -33.4228
+            ],
+            [
+              -70.6691,
+              -33.429
+            ],
+            [
+              -70.672,
+              -33.4375
+            ],
+            [
+              -70.6691,
+              -33.446
+            ],
+            [
+              -70.661,
+              -33.4522
+            ],
+            [
+              -70.65,
+              -33.4545
+            ],
+            [
+              -70.639,
+              -33.4522
+            ],
+            [
+              -70.6309,
+              -33.446
+            ],
+            [
+              -70.628,
+              -33.4375
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（无坐标者标母产区近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-dr-loosen",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "卢森博士酒庄",
+        "en": "Weingut Dr. Loosen",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-mosel"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          6.6414,
+          49.7567
+        ],
+        "centroid_source": "manual-approx (母产区中心点; Wikidata Q5395073 无坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Ernst Loosen"
+        },
+        "estates": {
+          "所有者": "Ernst Loosen",
+          "面积": "条目未给面积",
+          "品种": "雷司令为主",
+          "产量": "每年逾 130,000 瓶",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "所有者",
+              "value": "Ernst Loosen",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "年产量",
+              "value": ">130,000 瓶",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "摩泽尔",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "位于贝恩卡斯特（Bernkastel）近郊，摩泽尔产区。",
+            "1989 年获德国《Feinschmecker》「年度雷司令」。",
+            "2001 年 Gault-Millau 德国年度酿酒师；2005 年 Decanter 年度人物。"
+          ],
+          "grapes_note": "雷司令为主",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "manual-approx (母产区中心点; Wikidata Q5395073 无坐标)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              6.6634,
+              49.7567
+            ],
+            [
+              6.6605,
+              49.7652
+            ],
+            [
+              6.6524,
+              49.7714
+            ],
+            [
+              6.6414,
+              49.7737
+            ],
+            [
+              6.6304,
+              49.7714
+            ],
+            [
+              6.6223,
+              49.7652
+            ],
+            [
+              6.6194,
+              49.7567
+            ],
+            [
+              6.6223,
+              49.7482
+            ],
+            [
+              6.6304,
+              49.742
+            ],
+            [
+              6.6414,
+              49.7397
+            ],
+            [
+              6.6524,
+              49.742
+            ],
+            [
+              6.6605,
+              49.7482
+            ],
+            [
+              6.6634,
+              49.7567
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（无坐标者标母产区近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-schloss-johannisberg",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "约翰内斯堡城堡酒庄",
+        "en": "Schloss Johannisberg",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rheingau"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          7.98379,
+          49.9997
+        ],
+        "centroid_source": "wikidata:P625 (Q520128)",
+        "size_class": "L",
+        "terroir": {
+          "human": "历史上曾属富尔达亲王修道院长与 Metternich 家族；现所有权以官方为准"
+        },
+        "estates": {
+          "所有者": "历史上曾属富尔达亲王修道院长与 Metternich 家族；现所有权以官方为准",
+          "面积": "50 公顷",
+          "品种": "雷司令为主",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "葡萄园",
+              "value": "50 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "代表风格",
+              "value": "Spätlese · Eiswein",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "雷司令历史",
+              "value": "自称 900 余年",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "原为 Benedictine 修道院；18 世纪初在富尔达亲王修道院长治下改建为巴洛克宫殿与酒庄。",
+            "Metternich 家族经营酿酒的时期超过 150 年。",
+            "自称世界最古老的雷司令葡萄园，酿造史 900 余年。"
+          ],
+          "grapes_note": "雷司令为主",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "晚收",
+            "name_en": "Spätlese",
+            "winemaking": "雷司令晚收风格"
+          },
+          {
+            "name_zh": "冰酒",
+            "name_en": "Eiswein",
+            "winemaking": "雷司令冰酒风格"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q520128)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              8.0058,
+              49.9997
+            ],
+            [
+              8.0028,
+              50.0082
+            ],
+            [
+              7.9948,
+              50.0144
+            ],
+            [
+              7.9838,
+              50.0167
+            ],
+            [
+              7.9728,
+              50.0144
+            ],
+            [
+              7.9647,
+              50.0082
+            ],
+            [
+              7.9618,
+              49.9997
+            ],
+            [
+              7.9647,
+              49.9912
+            ],
+            [
+              7.9728,
+              49.985
+            ],
+            [
+              7.9838,
+              49.9827
+            ],
+            [
+              7.9948,
+              49.985
+            ],
+            [
+              8.0028,
+              49.9912
+            ],
+            [
+              8.0058,
+              49.9997
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（无坐标者标母产区近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-donnhoff",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "顿霍夫酒庄",
+        "en": "Weingut Hermann Dönnhoff",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-nahe"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          7.75604,
+          49.79183
+        ],
+        "centroid_source": "wikidata:P625 (Q5320368)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Dönnhoff 家族（1971 年起 Helmut Dönnhoff 主持）"
+        },
+        "estates": {
+          "所有者": "Dönnhoff 家族（1971 年起 Helmut Dönnhoff 主持）",
+          "面积": "20 公顷",
+          "品种": "80% 雷司令、20% 白皮诺与灰皮诺",
+          "产量": "约 10,000 箱/年",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "葡萄园",
+              "value": "20 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "雷司令",
+              "value": "80%",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产量",
+              "value": "约 10,000 箱/年",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "家族自 1750 年在纳埃产区酿酒。",
+            "位于 Oberhausen。",
+            "Helmut Dönnhoff 1999 年获 Gault-Millau 德国年度酿酒师。"
+          ],
+          "grapes_note": "80% 雷司令、20% 白皮诺与灰皮诺",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q5320368)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              7.778,
+              49.7918
+            ],
+            [
+              7.7751,
+              49.8003
+            ],
+            [
+              7.767,
+              49.8066
+            ],
+            [
+              7.756,
+              49.8088
+            ],
+            [
+              7.745,
+              49.8066
+            ],
+            [
+              7.737,
+              49.8003
+            ],
+            [
+              7.734,
+              49.7918
+            ],
+            [
+              7.737,
+              49.7833
+            ],
+            [
+              7.745,
+              49.7771
+            ],
+            [
+              7.756,
+              49.7748
+            ],
+            [
+              7.767,
+              49.7771
+            ],
+            [
+              7.7751,
+              49.7833
+            ],
+            [
+              7.778,
+              49.7918
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（无坐标者标母产区近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-vega-sicilia",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "贝加西西里亚酒庄",
+        "en": "Vega Sicilia",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-ribera-del-duero"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -3.6833,
+          41.6833
+        ],
+        "centroid_source": "manual-approx (母产区中心点; Wikidata Q1856180 无坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Álvarez 家族（1982 年起；Primum Familiae Vini 成员）"
+        },
+        "estates": {
+          "所有者": "Álvarez 家族（1982 年起；Primum Familiae Vini 成员）",
+          "面积": "条目未给面积",
+          "品种": "赤霞珠、梅洛等波尔多品种，以及丹魄等本地品种",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1864 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "杜罗河岸",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "所有者",
+              "value": "Álvarez 家族（1982 起）",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1864 年由 Don Eloy Lecanda y Chaves 创立，并从波尔多引入品种。",
+            "位于巴利亚多利德省，杜罗河岸 DO（1982 年获 DO）。",
+            "1982 年起由 Álvarez 家族拥有。"
+          ],
+          "grapes_note": "赤霞珠、梅洛等波尔多品种，以及丹魄等本地品种",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "Único",
+            "name_en": "Único",
+            "winemaking": "旗舰红葡萄酒"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "manual-approx (母产区中心点; Wikidata Q1856180 无坐标)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -3.6613,
+              41.6833
+            ],
+            [
+              -3.6642,
+              41.6918
+            ],
+            [
+              -3.6723,
+              41.698
+            ],
+            [
+              -3.6833,
+              41.7003
+            ],
+            [
+              -3.6943,
+              41.698
+            ],
+            [
+              -3.7024,
+              41.6918
+            ],
+            [
+              -3.7053,
+              41.6833
+            ],
+            [
+              -3.7024,
+              41.6748
+            ],
+            [
+              -3.6943,
+              41.6686
+            ],
+            [
+              -3.6833,
+              41.6663
+            ],
+            [
+              -3.6723,
+              41.6686
+            ],
+            [
+              -3.6642,
+              41.6748
+            ],
+            [
+              -3.6613,
+              41.6833
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（无坐标者标母产区近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-lopez-de-heredia",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "洛佩斯·德·埃雷迪亚酒庄",
+        "en": "Bodegas López de Heredia",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rioja"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -2.8476,
+          42.58473
+        ],
+        "centroid_source": "wikidata:P625 (Q4936456)",
+        "size_class": "L",
+        "terroir": {
+          "human": "López de Heredia 家族"
+        },
+        "estates": {
+          "所有者": "López de Heredia 家族",
+          "面积": "约 420 英亩",
+          "品种": "丹魄等（里奥哈传统品种）",
+          "产量": "约 25,000 箱/年",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1877 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "葡萄园",
+              "value": "约 420 英亩",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产量",
+              "value": "约 25,000 箱/年",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1877 年创立。",
+            "以传统美国橡木大桶与长期陈酿著称。",
+            "2006 年由 Zaha Hadid 设计展示厅入口（醒酒器造型）。"
+          ],
+          "grapes_note": "丹魄等（里奥哈传统品种）",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "Viña Tondonia",
+            "name_en": "Viña Tondonia",
+            "winemaking": "红、白、桃红"
+          },
+          {
+            "name_zh": "Viña Bosconia",
+            "name_en": "Viña Bosconia",
+            "winemaking": "红葡萄酒"
+          },
+          {
+            "name_zh": "Viña Cubillo",
+            "name_en": "Viña Cubillo",
+            "winemaking": "仅 Crianza 级红葡萄酒"
+          },
+          {
+            "name_zh": "Viña Gravonia",
+            "name_en": "Viña Gravonia",
+            "winemaking": "仅 Crianza 级白葡萄酒"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q4936456)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -2.8256,
+              42.5847
+            ],
+            [
+              -2.8285,
+              42.5932
+            ],
+            [
+              -2.8366,
+              42.5995
+            ],
+            [
+              -2.8476,
+              42.6017
+            ],
+            [
+              -2.8586,
+              42.5995
+            ],
+            [
+              -2.8667,
+              42.5932
+            ],
+            [
+              -2.8696,
+              42.5847
+            ],
+            [
+              -2.8667,
+              42.5762
+            ],
+            [
+              -2.8586,
+              42.57
+            ],
+            [
+              -2.8476,
+              42.5677
+            ],
+            [
+              -2.8366,
+              42.57
+            ],
+            [
+              -2.8285,
+              42.5762
+            ],
+            [
+              -2.8256,
+              42.5847
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（无坐标者标母产区近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-marques-de-riscal",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "瑞格尔侯爵酒庄",
+        "en": "Marqués de Riscal",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rioja"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -2.60876,
+          42.59016
+        ],
+        "centroid_source": "wikidata:P625 (Q21114581)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Herederos del Marqués de Riscal, S.A."
+        },
+        "estates": {
+          "所有者": "Herederos del Marqués de Riscal, S.A.",
+          "面积": "条目未给面积",
+          "品种": "里奥哈传统品种；另有 Rueda 白葡萄",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1858 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "里奥哈阿拉维萨 Elciego",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "Rueda",
+              "value": "1972 年起",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1858 年由第六代瑞格尔侯爵 Camilo Hurtado de Amézaga 创立于 Elciego（里奥哈阿拉维萨）。",
+            "1895 年成为首个在波尔多国际葡萄酒博览会获荣誉证书的非法国葡萄酒。",
+            "1972 年进入 Rueda 生产白葡萄酒（1980 年获 DO）。",
+            "2006 年建成「葡萄酒之城」，含 Frank Gehry 设计的酒店。"
+          ],
+          "grapes_note": "里奥哈传统品种；另有 Rueda 白葡萄",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q21114581)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -2.5868,
+              42.5902
+            ],
+            [
+              -2.5897,
+              42.5987
+            ],
+            [
+              -2.5978,
+              42.6049
+            ],
+            [
+              -2.6088,
+              42.6072
+            ],
+            [
+              -2.6198,
+              42.6049
+            ],
+            [
+              -2.6278,
+              42.5987
+            ],
+            [
+              -2.6308,
+              42.5902
+            ],
+            [
+              -2.6278,
+              42.5817
+            ],
+            [
+              -2.6198,
+              42.5754
+            ],
+            [
+              -2.6088,
+              42.5732
+            ],
+            [
+              -2.5978,
+              42.5754
+            ],
+            [
+              -2.5897,
+              42.5817
+            ],
+            [
+              -2.5868,
+              42.5902
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（无坐标者标母产区近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    }
+  ]
+}
