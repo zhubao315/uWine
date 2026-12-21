@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:47:57Z",
+  "generated_at": "2026-12-21T01:05:01Z",
   "window_days": 7,
   "sources": [
     {
@@ -8,31 +8,35 @@
       "fetched": 50,
       "kept": 0,
       "error": null,
-      "filtered": 0
+      "filtered": 33,
+      "dropped_date": 33
     },
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 30,
+      "fetched": 29,
       "kept": 0,
       "error": null,
-      "filtered": 30
+      "filtered": 29,
+      "dropped_date": 0
     },
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 2,
-      "kept": 0,
+      "fetched": 4,
+      "kept": 1,
       "error": null,
-      "filtered": 2
+      "filtered": 3,
+      "dropped_date": 0
     },
     {
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 0,
+      "kept": 2,
       "error": null,
-      "filtered": 0
+      "filtered": 14,
+      "dropped_date": 14
     },
     {
       "source_id": "src-oiv",
@@ -40,18 +44,100 @@
       "fetched": 10,
       "kept": 0,
       "error": null,
-      "filtered": 0
+      "filtered": 10,
+      "dropped_date": 10
     },
     {
       "source_id": "src-winefolly",
       "ok": true,
       "fetched": 100,
-      "kept": 12,
+      "kept": 0,
       "error": null,
-      "filtered": 0
+      "filtered": 100,
+      "dropped_date": 100
     }
   ],
   "items": [
+    {
+      "item_id": "intel-0e74e18f3eb19387",
+      "content_hash": "0e74e18f3eb193874b870b8ff6ecb62d0d81d938ec5fc6c1813edf9d0db02387",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "京报网",
+      "title": "宁夏中部弧形山地首次发现岩画群 - 京报网",
+      "summary_excerpt": "宁夏中部弧形山地首次发现岩画群 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Xa0xNZm5QLTBhSXRzY2pIU2JNLWtvTWpVWFBrMXRDRmRsU3VYdWZOcEFmRkZMckJNbDZRbzRjeUh3YUZIcUdIclNCQ25zSlI2ZHpmN3prUExfQjllT1FNY0ZFdWVzSFBLSUttUUVfUUZxdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Xa0xNZm5QLTBhSXRzY2pIU2JNLWtvTWpVWFBrMXRDRmRsU3VYdWZOcEFmRkZMckJNbDZRbzRjeUh3YUZIcUdIclNCQ25zSlI2ZHpmN3prUExfQjllT1FNY0ZFdWVzSFBLSUttUUVfUUZxdw?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-20T09:09:00Z",
+      "captured_at": "2026-12-21T01:05:01Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "宁夏"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "宁夏中部弧形山地首次发现岩画群 - 京报网",
+      "excerpt_zh": "宁夏中部弧形山地首次发现岩画群 京报网",
+      "summary_zh": "【内容摘要】据京报网报道：宁夏中部弧形山地首次发现岩画群 - 京报网\n宁夏中部弧形山地首次发现岩画群 京报网\n（发布时间 2026-12-20 · 涉及 贺兰山东麓（宁夏））\n\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-fe4f8a33144cb81c",
+      "content_hash": "fe4f8a33144cb81ccb6e7f0a40d6d9daf2e08ce6776a32dcc91094e1c842e291",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Londoners get spicy",
+      "summary_excerpt": "Nick meets an exceptional restaurant publicist, with a penchant for Chinese restaurateurs who are changing tastes in London.",
+      "url": "https://www.jancisrobinson.com/articles/londoners-get-spicy",
+      "canonical_url": "https://www.jancisrobinson.com/articles/londoners-get-spicy",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-20T08:45:00Z",
+      "captured_at": "2026-12-21T01:05:01Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "Chinese"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "伦敦人爱上辣味",
+      "excerpt_zh": "尼克结识了一位出色的餐厅公关，她特别青睐那些正在改变伦敦口味的华人餐饮从业者。",
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：伦敦人爱上辣味\n尼克结识了一位出色的餐厅公关，她特别青睐那些正在改变伦敦口味的华人餐饮从业者。\n（发布时间 2026-12-20 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-d5b6bd9cb19e9a01",
+      "content_hash": "d5b6bd9cb19e9a0192ce9030aed6f39fe2ff16dfa2b55cba8ad2d6cb7c3c7cc7",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Rediscovering Ukraine's wine history",
+      "summary_excerpt": "Drinklusive mentee Natalia Pasichnyk interviews Anna Yanchenko, author of 29 Centuries: Rediscovered history of wine in Ukraine.",
+      "url": "https://www.jancisrobinson.com/articles/rediscovering-ukraines-wine-history",
+      "canonical_url": "https://www.jancisrobinson.com/articles/rediscovering-ukraines-wine-history",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-20T08:40:00Z",
+      "captured_at": "2026-12-21T01:05:01Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "重拾乌克兰的葡萄酒历史",
+      "excerpt_zh": "Drinklusive 学员 Natalia Pasichnyk 采访了《29个世纪：乌克兰葡萄酒的再发现史》的作者 Anna Yanchenko。",
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：重拾乌克兰的葡萄酒历史\nDrinklusive 学员 Natalia Pasichnyk 采访了《29个世纪：乌克兰葡萄酒的再发现史》的作者 Anna Yanchenko。\n（发布时间 2026-12-20）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。"
+    },
     {
       "item_id": "intel-f321390fed0c5f80",
       "content_hash": "f321390fed0c5f806773d228e6c9df67e0a969519eddc8b6d7cec9f11c14d60f",
@@ -909,26 +995,6 @@
       "summary_zh": "【内容摘要】据Decanter报道：2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的均衡风味\n值得庆祝的年份……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。",
       "title_zh": "2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的均衡风味",
       "excerpt_zh": "值得庆祝的年份……"
-    },
-    {
-      "item_id": "intel-289b953dc2b4d670",
-      "content_hash": "289b953dc2b4d670a39c237fffa8e56e3bb374b9a9fdc0dc3f0d7691e003bd86",
-      "source_id": "src-jancis-robinson",
-      "publisher": "Jancis Robinson",
-      "title": "The fortunes of fizz and food in Finland",
-      "summary_excerpt": "Nick enjoys a delicious long weekend in Helsinki – and returns with a bread recipe.",
-      "url": "https://www.jancisrobinson.com/articles/fortunes-fizz-and-food-finland",
-      "canonical_url": "https://www.jancisrobinson.com/articles/fortunes-fizz-and-food-finland",
-      "published_at": "2026-12-13T08:45:00Z",
-      "captured_at": "2026-12-17T06:55:40Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：芬兰的汽水和美食的命运\nNick 在赫尔辛基度过了愉快的长周末，并带回了一款面包食谱。\n（发布时间 2026-12-13）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：4 天内发布，仍具参考价值。",
-      "title_zh": "芬兰的汽水和美食的命运",
-      "excerpt_zh": "Nick 在赫尔辛基度过了愉快的长周末，并带回了一款面包食谱。"
     }
   ]
 }
