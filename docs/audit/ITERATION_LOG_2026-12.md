@@ -805,3 +805,33 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：Python 测试数为静态计数（测试中与 discovery 对账）；页面数只在有构建产物时可校验；README 的 v0.0.1 版本号未变。
 
 **下一轮**：R38 CI 与安全加固。
+
+---
+
+## R38 — 工程加固：CI 权限/超时/并发、依赖审计、密钥扫描、Dependabot（2026-12-21）✅
+
+**依据**：提示词 17（工程加固）；计划第 17 轮。验收：CI 全绿、依赖审计。
+
+**完成**：
+- **工作流加固**（CI / Link check / Pages / Radar collect 四个工作流）：
+  - 每个 job 增加 `timeout-minutes`（10–20 分钟），Link check 补 `concurrency`；
+  - 只读工作流 checkout 设置 `persist-credentials: false`；
+  - Pages 部署权限从工作流级收窄到 deploy job（`pages: write` + `id-token: write`）；
+  - Node 版本统一为 24、Python 统一 3.11（此前 link-check/pages 用 Node 22）；
+  - Radar 采集用 `gh workflow run pages.yml` 替代第三方 `benc-uk/workflow-dispatch` action；移除不再需要的 `pull-requests: write`；头部注释改为如实描述「直接提交 main」。
+- **依赖治理**：新增 `.github/dependabot.yml`（github-actions / npm / pip 每周）；新增 `requirements-dev.txt`（PyYAML、jsonschema 范围固定），CI 与 Radar 改用 `pip install -r requirements-dev.txt`。
+- **依赖审计**（`docs/security/DEPENDENCY_AUDIT.md`）：`npm audit --registry=https://registry.npmjs.org` 实测 **9 个漏洞**（2 low / 3 moderate / 3 high / 1 critical），全部在 Astro 构建链的传递依赖（zod / zod-to-ts），修复需 `astro@7.5.2` 破坏性大版本升级。本轮明确**不做强制升级**，由 Dependabot 跟踪，下一次大版本升级单独评估；本地镜像不实现 audit 接口、未执行 `pip-audit` 的事实如实记录。
+- **密钥扫描**（新增 `scripts/security_scan.py`）：扫描工作树中的 GitHub/OpenAI/AWS/Google/Slack 令牌、私钥块与通用 secret 赋值，命中值掩码输出，`--check` 命中即失败；CI 在测试前执行。
+
+**修改文件**：`.github/workflows/ci.yml`、`.github/workflows/link-check.yml`、`.github/workflows/pages.yml`、`.github/workflows/radar-collect.yml`、`.github/dependabot.yml`（新）、`requirements-dev.txt`（新）、`scripts/security_scan.py`（新）、`docs/security/DEPENDENCY_AUDIT.md`（新）、`tests/test_ci_hardening_r38.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**测试**：
+- Python **675/675** OK（657 + 18）· `pipelines.cli validate` OK · 治理/关系报告 `--check` OK · `security_scan.py --check`（600 个文件）0 命中 · 文档状态块检查 OK。
+- 加固测试（18 项）：工作流权限/并发/超时齐全、无 `pull_request_target`、仅使用 GitHub 官方 actions、Node/Python 版本一致、只读 checkout 不持久凭据、无 `npm install` 且 `run:` 中无 `github.event` 插值、Pages 部署权限作用域、Radar 使用 gh CLI、CI 包含安全与生成物检查、Dependabot 三生态、requirements 范围、审计文档关键事实、密钥扫描器对植入令牌的检测/掩码/退出码。
+- 未跑 Playwright：本轮无 UI 变更。
+
+**内容质量检查**：依赖漏洞如实记录而非隐藏；未声称已修复；未声称 Python 依赖已审计；所有命令与结果可复现。
+
+**遗留问题**：npm 传递依赖仍有 1 critical（构建期）；未执行 pip-audit；actions 仍按主版本标签引用（由 Dependabot 更新）；Radar 机器人仍直接推 main。
+
+**下一轮**：R39 商业化路线与功能矩阵。

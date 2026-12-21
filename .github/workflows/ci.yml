@@ -15,15 +15,20 @@ jobs:
   pipeline:
     name: Pipeline validation and tests
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - name: Install validation dependencies
-        run: python -m pip install pyyaml jsonschema
+        run: python -m pip install -r requirements-dev.txt
       - name: Validate data and governance
         run: python -m pipelines.cli validate
+      - name: Secret scan
+        run: python scripts/security_scan.py --check
       - name: Data governance (schemas, licenses, fact/inference layering)
         run: python scripts/governance_check.py --check
       - name: Run tests
@@ -34,11 +39,14 @@ jobs:
   site:
     name: Site typecheck and build
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     defaults:
       run:
         working-directory: apps/site
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
