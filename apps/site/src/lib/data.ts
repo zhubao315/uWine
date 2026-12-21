@@ -517,6 +517,8 @@ export interface RegionImage {
   license: string;
   credit: string;
   source_page?: string;
+  /** Explicit subject when the photo is not the estate itself (e.g. a bottle). */
+  alt?: string;
 }
 
 export function getImages(): Record<string, RegionImage> {
@@ -784,8 +786,9 @@ export function getWineries(): RegionEntity[] {
   const zhubao = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-zhubao.json', { entities: [] }).entities;
   const vascos = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-vascos.json', { entities: [] }).entities;
   const premiers = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-premiers.json', { entities: [] }).entities;
+  const italy = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-italy.json', { entities: [] }).entities;
   const merged = new Map<string, RegionEntity>();
-  for (const w of [...base, ...more, ...tenga, ...jumilla, ...zhubao, ...vascos, ...premiers]) merged.set(w.id, w);
+  for (const w of [...base, ...more, ...tenga, ...jumilla, ...zhubao, ...vascos, ...premiers, ...italy]) merged.set(w.id, w);
   return [...merged.values()];
 }
 

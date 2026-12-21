@@ -73,7 +73,7 @@ class TestRealBuild(unittest.TestCase):
         self.assertEqual(self.result["issues"], [])
 
     def test_all_pages_scanned(self):
-        self.assertEqual(self.result["pages"], 575)
+        self.assertEqual(self.result["pages"], 582)
 
     def test_report_is_current(self):
         self.assertEqual(a11y.main(["--dist", str(DIST), "--check"]), 0)
@@ -92,7 +92,9 @@ class TestSourceContracts(unittest.TestCase):
 
     def test_atlas_photo_alt_names_the_entity(self):
         source = ATLAS_PHOTO.read_text(encoding="utf-8")
-        self.assertIn("alt={`${name}${typeLabel}实景照片`}", source)
+        # Registered photos may carry an explicit subject (e.g. a bottle);
+        # otherwise the alt names the entity and the real-photo nature.
+        self.assertIn("alt={image.alt ?? `${name}${typeLabel}实景照片`}", source)
 
     def test_grape_page_alt_names_part(self):
         source = GRAPE_PAGE.read_text(encoding="utf-8")

@@ -4,7 +4,7 @@
     "generated_by": "scripts/image_rights.py --write",
     "generated_at": "2026-12-21",
     "source": "Wikimedia Commons API (extmetadata)",
-    "entries": 180,
+    "entries": 182,
     "note": "逐图核对记录许可与 Commons 元数据；不下载图片，不改动原图。"
   },
   "entries": {
@@ -161,6 +161,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3ABudwood%2C_scions_and_cuttings_-_%28embracing_over_1000_varieties%29_from_record_performance_fruit_trees_-_supplied_by_the_California_Nursery_Co._%3B_George_C._Roeding%2C_president._%28IA_CAT31312034%29.pdf"
+    },
+    "File:Ca' del Bosco.jpg": {
+      "recorded_in": "images.json:winery-ca-del-bosco",
+      "recorded_license": "CC BY-SA 4.0",
+      "recorded_credit": "Monica CadelBosco",
+      "commons_license": "CC BY-SA 4.0",
+      "artist": "Monica CadelBosco",
+      "artist_user": "Monica_CadelBosco",
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ACa%27_del_Bosco.jpg"
     },
     "File:Cab sauvignon leaf.JPG": {
       "recorded_in": "grape-images.json:cabernet-sauvignon:leaf",
@@ -1195,6 +1206,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AQsarnaba%2Cgrapes.jpg"
+    },
+    "File:Radici Taurasi Riserva.jpg": {
+      "recorded_in": "images.json:winery-mastroberardino",
+      "recorded_license": "CC BY-SA 3.0",
+      "recorded_credit": "Tomas er",
+      "commons_license": "CC BY-SA 3.0",
+      "artist": "Tomas er",
+      "artist_user": "Tomas_er",
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ARadici_Taurasi_Riserva.jpg"
     },
     "File:Red_Mountain_Cabernet_Sauvignon_grapes_from_Hedge_Vineyards.jpg": {
       "recorded_in": "grape-images.json:cabernet-sauvignon:cluster",

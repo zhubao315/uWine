@@ -1678,5 +1678,20 @@
     "license": "CC BY-SA 4.0",
     "credit": "Henry Salomé",
     "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Haut-Brion"
+  },
+  "winery-ca-del-bosco": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ca%27_del_Bosco.jpg/1280px-Ca%27_del_Bosco.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Ca%27_del_Bosco.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Monica CadelBosco",
+    "source_page": "https://en.wikipedia.org/wiki/Ca%27_del_Bosco"
+  },
+  "winery-mastroberardino": {
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Radici_Taurasi_Riserva.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Radici_Taurasi_Riserva.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Tomas er",
+    "source_page": "https://en.wikipedia.org/wiki/Mastroberardino",
+    "alt": "马斯特罗贝拉尔迪诺 Radici Taurasi Riserva 酒瓶照片（非酒庄建筑）"
   }
 }

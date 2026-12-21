@@ -9,7 +9,7 @@
 |---|---:|
 | 品种 `grape` | 108 |
 | 产区 `region` | 280 |
-| 酒庄 `winery` | 65 |
+| 酒庄 `winery` | 72 |
 | 知识 `article` | 24 |
 | 变量 `variable` | 12 |
 | 资料库 `library` | 16 |
@@ -21,16 +21,16 @@
 | 知识 → 相关实体 `article-related` | 100 |
 | 品种 → 典型产区 `grape-typical-region` | 226 |
 | 情报 → 匹配实体 `intel-mentions` | 31 |
-| 酒庄 → 母产区 `winery-located-in` | 65 |
-| **合计（去重）** | **422** |
+| 酒庄 → 母产区 `winery-located-in` | 72 |
+| **合计（去重）** | **429** |
 
 ## 2. 五模块交叉矩阵（无向互惠计数）
 
 | | 品种 | 产区 | 酒庄 | 知识 | 情报 |
 |---|---:|---:|---:|---:|---:|
 | 品种 | — | 226 | 0 | 0 | 0 |
-| 产区 | 226 | — | 65 | 0 | 31 |
-| 酒庄 | 0 | 65 | — | 0 | 0 |
+| 产区 | 226 | — | 72 | 0 | 31 |
+| 酒庄 | 0 | 72 | — | 0 | 0 |
 | 知识 | 0 | 0 | 0 | — | 0 |
 | 情报 | 0 | 31 | 0 | 0 | — |
 
@@ -40,21 +40,21 @@
 |---|---:|---:|
 | `grape_with_region` | 108 | 108 |
 | `region_with_grape` | 148 | 280 |
-| `region_with_winery` | 26 | 280 |
+| `region_with_winery` | 33 | 280 |
 | `region_with_intel` | 17 | 280 |
 | `intel_with_region` | 28 | 52 |
 
 | 模块 | 孤儿节点（无任何入/出边） |
 |---|---:|
 | 品种 `grape` | 0 |
-| 产区 `region` | 116 |
+| 产区 `region` | 114 |
 | 酒庄 `winery` | 0 |
 | 知识 `article` | 0 |
 | 情报 `intel` | 24 |
 
 有孤儿的模块（最多列 10 个）：
 
-- 产区：appellation-aconcagua-costa、appellation-alexander-valley、appellation-altamira、appellation-alto-maipo、appellation-anjou、appellation-apalta、appellation-awatere-valley、appellation-bolgheri、appellation-calatayud、appellation-campo-de-borja …
+- 产区：appellation-aconcagua-costa、appellation-alexander-valley、appellation-altamira、appellation-alto-maipo、appellation-anjou、appellation-apalta、appellation-awatere-valley、appellation-calatayud、appellation-campo-de-borja、appellation-carneros …
 - 情报：intel-0a0aa0a1b00369b8、intel-289b953dc2b4d670、intel-2d03f6cdee5d9a09、intel-35823706c4e2f664、intel-39030d803893f168、intel-3f0084b112093d6c、intel-4e68814e4a5e5342、intel-5775708c9ab2fe4d、intel-5a67763354ab92dc、intel-5b00f3ba1efaeb2a …
 
 ## 4. 悬空引用
@@ -80,5 +80,5 @@
 
 - 情报实体引用：31 / 31 可解析到产区内节点，未解析 0 条（见第 4 节）。
 - 知识文章的 related_entities 目标类型分布：{"article": 75, "module": 1, "variable": 24}。当前知识内容以方法论为主，尚无品种/产区/酒庄的策展引用；关系页只在数据存在时显示。
-- 品种↔产区、酒庄↔产区为同一对数据的双向渲染，互惠对数分别为 226 与 65。
+- 品种↔产区、酒庄↔产区为同一对数据的双向渲染，互惠对数分别为 226 与 72。
 - 不含：正文提及自动匹配、价格/评分/奖项关系、用户行为数据。

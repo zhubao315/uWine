@@ -29,7 +29,7 @@ const { name, typeLabel, image, parentHref, parentLabel, officialHref, officialL
   <figure class="mt-8" data-atlas-photo="registered">
     <img
       src={image.thumb_url}
-      alt={`${name}${typeLabel}实景照片`}
+      alt={image.alt ?? `${name}${typeLabel}实景照片`}
       loading="lazy"
       decoding="async"
       class="aspect-[3/2] max-h-[420px] w-full rounded-lg border border-sun/70 object-cover"

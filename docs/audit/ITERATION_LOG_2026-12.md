@@ -1576,3 +1576,24 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
   - 拉菲（PA，CC BY-SA 4.0）· 拉度（Benjamin Zingg，CC BY-SA 2.5）· 玛歌（BillBl，CC BY 2.0）· 木桐（Jack ma，CC BY-SA 3.0）· 侯伯王（Henry Salomé，CC BY-SA 4.0）。
 - **计数变化**：酒庄 60→65，Atlas 实体 340→345，关系边 417→422，图片资产 383→388（版权台账 175→180），页面 570→575。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 575 页构建 · 29,589 条内链 0 断链 · 图片审计 388 条 0 硬错误 · 版权台账 180 条 0 许可不一致 · 无障碍 575 页 0 问题。
+
+---
+
+## 维护（R61 后）— 新增：意大利名庄 7 家（2026-12-21）
+
+按用户要求补充意大利名庄（「ABBBA」未对应到具体酒庄，按意大利名庄整体处理）。只收录有真实维基条目、可核对事实的酒庄：
+
+| 酒庄 | 产区（母实体） | 要点 |
+|---|---|---|
+| 安东尼世家 Marchesi Antinori | region-tuscany | 1385 年起家族史；Tignanello 47 公顷（1982 起 85% 桑娇维塞）、Solaia 10 公顷（1978 首发）、Badia a Passignano 325 公顷、Guado al Tasso 900 公顷、Castello della Sala 500 公顷 |
+| 圣圭多庄园 Tenuta San Guido | appellation-bolgheri | 1948 年 Sassicaia；75 公顷，85% 赤霞珠 / 15% 品丽珠；约 180,000 瓶；Guidalberto、Le Difese |
+| 嘉雅酒庄 Gaja | appellation-barbaresco | 1859 年创立；Angelo Gaja；皮埃蒙特约 100 公顷、蒙塔奇诺 27 公顷、Bolgheri 100 公顷；单一园与 Darmagi、Gaia & Rey |
+| 贾科莫·孔特诺 Giacomo Conterno | appellation-barolo | 传统派；Cascina Francia 16 公顷、Arione 9 公顷（2015）；Monfortino 仅杰出年份；年产 1,800–2,100 箱 |
+| 马斯特罗贝拉尔迪诺 Mastroberardino | region-campania | 1878 年创立；Taurasi DOCG、Aglianico 单一品种；60 公顷；庞贝 Villa dei Misteri 项目 |
+| 卡德尔博斯科 Ca' del Bosco | region-franciacorta | 1969 年 Erbusco 创立；>230 英亩；Franciacorta 传统法 |
+| 法拉利特伦托 Ferrari Trento | region-trentino | 传统法起泡；Giulio Ferrari 创立，1952 年 Lunelli 接手；Trentodoc |
+
+- **数据** `data/seed/wineries-italy.json`：坐标为 Wikidata P625（5 家）；Ca' del Bosco、Ferrari Trento 的 Wikidata 条目无坐标，明确标为母产区中心近似。事实取自 en.wikipedia 条目（2026-12-21 访问），面积/产量待官方复核，整体状态「待核验」。不收价格、评分或拍卖纪录。
+- **图片**：Commons 上只有 Ca' del Bosco 酒庄实景（Monica CadelBosco，CC BY-SA 4.0）与 Mastroberardino 的 Radici Taurasi Riserva 酒瓶（Tomas er，CC BY-SA 3.0）；其余 5 家显示明确占位。`RegionImage` 新增可选 `alt`，酒瓶图不被描述成酒庄建筑。
+- **计数**：酒庄 65→72，Atlas 实体 345→352，关系边 422→429，图片资产 388→390（版权台账 180→182），页面 575→582。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 582 页构建 · 29,965 条内链 0 断链 · 图片审计 390 条 0 硬错误 · 版权台账 182 条 0 许可不一致 · 无障碍 582 页 0 问题。

@@ -28,7 +28,7 @@ class TestRealImageAudit(unittest.TestCase):
 
     def test_real_counts(self):
         stats = self.result["stats"]
-        self.assertEqual(stats["assets"], 388)
+        self.assertEqual(stats["assets"], 390)
         self.assertEqual(stats["local_assets"], 148)
         self.assertEqual(stats["formats"], {"svg": 30, "jpeg": 59, "webp": 59})
 
@@ -39,7 +39,7 @@ class TestRealImageAudit(unittest.TestCase):
         self.assertEqual(cov["grapes_with_leaf"], 18)
         self.assertEqual(cov["articles_with_completed_diagram"], 24)
         self.assertEqual((cov["regions_with_image"], cov["regions_total"]), (235, 280))
-        self.assertEqual((cov["wineries_with_image"], cov["wineries_total"]), (5, 65))
+        self.assertEqual((cov["wineries_with_image"], cov["wineries_total"]), (7, 72))
 
     def test_every_local_file_is_registered_and_sized(self):
         local = [a for a in self.result["assets"] if a.get("file")]
@@ -78,7 +78,7 @@ class TestRealImageAudit(unittest.TestCase):
 
     def test_manifest_shape(self):
         data = json.loads(MANIFEST.read_text(encoding="utf-8"))
-        self.assertEqual(data["meta"]["assets"], 388)
+        self.assertEqual(data["meta"]["assets"], 390)
         ids = [a["id"] for a in data["assets"]]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertTrue(all("id" in a and "title" in a for a in data["assets"]))
