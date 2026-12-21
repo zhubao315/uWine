@@ -30,6 +30,8 @@ import {
   type TastingOption,
   type TastingRecord,
 } from '../lib/tasting-lab';
+import { buildSensoryRadar } from '../lib/tasting-visuals';
+import { SensoryRadarChart } from './tasting/SensoryRadar';
 
 /** Personal preference summary derived purely from the user's own records —
  *  NOT an objective quality judgment (per product principle). */
@@ -104,6 +106,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
   const [notice, setNotice] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [showReport, setShowReport] = useState(false);
+  const [radarId, setRadarId] = useState('');
   const fileRef = useRef<HTMLInputElement | null>(null);
 
   function toggleCompare(id: string) {
@@ -126,6 +129,8 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
   );
 
   const profile = useMemo(() => buildPreferenceProfile(records), [records]);
+  const radarRecord = records.find((r) => r.id === radarId) ?? records[0] ?? null;
+  const radar = useMemo(() => buildSensoryRadar(radarRecord), [radarRecord]);
   const report = useMemo(() => generateTastingReport(records, variables), [records, variables]);
 
   function persist(next: TastingRecord[]) {
@@ -591,6 +596,51 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
           })}
         </ul>
       )}
+
+      <section className="mt-8 rounded-lg border border-sun bg-white/60 p-4" aria-label="感官对照图">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="font-display text-xl font-bold text-ink">感官对照图（单条记录）</h2>
+          {records.length > 0 && radarRecord && (
+            <label className="text-xs text-ink/75">
+              选择记录{' '}
+              <select
+                className="rounded border border-sun bg-white/90 px-2 py-1 text-sm text-ink"
+                value={radarRecord.id}
+                onChange={(e) => setRadarId(e.target.value)}
+              >
+                {records.map((r) => {
+                  const v = variables.find((x) => x.id === r.variableId);
+                  return (
+                    <option key={r.id} value={r.id}>
+                      {r.createdAt} · {v ? v.zh : r.variableId}{r.wineIdentity ? ` · ${r.wineIdentity}` : ''}
+                    </option>
+                  );
+                })}
+              </select>
+            </label>
+          )}
+        </div>
+        {radarRecord ? (
+          <div className="mt-3 grid gap-4 md:grid-cols-[340px_1fr] md:items-start">
+            <SensoryRadarChart radar={radar} />
+            <div>
+              <ul className="space-y-1 text-sm">
+                {radar.axes.map((a) => (
+                  <li key={a.key} className="flex justify-between gap-2 border-b border-sun/40 py-1">
+                    <span className="text-ink/80">{a.label}</span>
+                    <span className={a.value === null ? 'text-ink/72' : 'font-semibold text-vine-dark'}>{a.display}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-2 text-xs text-ink/75">{radar.disclosure}</p>
+            </div>
+          </div>
+        ) : (
+          <p className="mt-2 text-sm text-ink/80">
+            还没有记录：保存一条含结构化品鉴字段的记录后，这里会画出你自己的感官对照图（未填维度不会补零）。
+          </p>
+        )}
+      </section>
 
       {compareIds.length === 2 && (() => {
         const a = records.find((r) => r.id === compareIds[0]);

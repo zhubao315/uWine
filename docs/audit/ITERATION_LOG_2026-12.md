@@ -1217,3 +1217,31 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：无香气轮与餐酒搭配矩阵的图形化（现有文本与解释已可读）；杯型仅文字对照，无实物图。
 
 **下一轮**：R52 品鉴实验室感官图表。
+
+---
+
+## R52 — 品鉴实验室感官图表：真实记录雷达图 + 静态品鉴参考图（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 11 轮（品鉴实验室）。验收：感官图表只用真实数据、移动端可用、不丢失用户数据。
+
+**完成**：
+- **感官图逻辑**（新增 `apps/site/src/lib/tasting-visuals.ts`）：`buildSensoryRadar(record)` 把一条个人记录的五维（甜度/酸度/单宁/酒体/余味长度）映射为有序等级；**未填维度保持 `null`，绝不补零**；连续已填维度合并为 runs（缺口处断线），附固定披露「不是品质评分」。另提供香气轮扇区（8 类，来自表单词表）、颜色色块（7 级）、五条结构刻度、五步品鉴流程。
+- **记录雷达组件**（新增 `apps/site/src/components/tasting/SensoryRadar.tsx`）：SVG 五轴雷达，网格环 + 轴标签 + 已填实心点 + 每个连续 run 一条折线；未填轴为虚线并标「未填」。`role="img"` 的 aria-label 逐维播报并说明已填 N/5。接入品鉴实验室，带记录选择器（默认最新记录），只读取本人 localStorage 记录。
+- **静态品鉴参考**（新增 `TastingVisualReference.astro`，`/discovery/` 服务端渲染）：香气轮（8 扇区）、颜色对照（屏幕示意声明）、五条结构刻度（低→高与完整词表）、五步品鉴流程。全部与记录表单共用同一词表。
+- **工程**：`tsconfig.json` 启用 `allowImportingTsExtensions` + `noEmit`，使可在 Node 测试中直接加载带运行时依赖的 TS 库（`tasting-visuals.ts` 显式导入 `tasting-lab.ts`）。
+
+**修改文件**：`apps/site/src/lib/tasting-visuals.ts`（新）、`apps/site/src/components/tasting/SensoryRadar.tsx`（新）、`apps/site/src/components/TastingVisualReference.astro`（新）、`apps/site/src/components/TastingLab.tsx`、`apps/site/src/pages/discovery/index.astro`、`apps/site/tsconfig.json`、`apps/site/tests/tasting-visuals.test.ts`（新）、`tests/test_tasting_visuals_r52.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：`/discovery/` 记录区新增「感官对照图（单条记录）」选择器 + 雷达图 + 逐维数值；下方新增「品鉴视觉参考」（香气轮、颜色对照、结构刻度、品鉴流程）。
+
+**测试**：
+- Python **801/801** OK（791 + 10）· 站内 Node **148/148** OK（139 + 9）。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,854** 0 断链 · 图片审计 324 条 0 硬错误。
+- 品鉴视觉测试（10 项）：缺失维度为 null 而非 0、runs 在缺口断开、雷达不画全轴多边形、实验室使用选中记录、参考图数据驱动且不手写词表、页面接入、无网络调用、Node 覆盖、构建产物四张参考图与雷达区。
+- Playwright 明/暗 × 1440/390 共 4 组合 × 14 项 = **56/56 通过**：香气轮/7 色块/5 刻度/5 流程、导入两条真实记录后选择器 2 项、部分记录显示 2/5 且无连线（2 个点）、完整记录显示 5/5 且 1 条闭合折线（5 个点）、未填维度明确标注、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：雷达只画用户已填字段；静态图表词表与表单一致；颜色块声明为屏幕示意；没有示例假数据填充用户图表。
+
+**遗留问题**：无多记录叠加对比雷达；香气轮只到家族级（无细分香型，因来源未支持）；tsconfig 打开 `allowImportingTsExtensions` 属于全站编译选项变更，已由 astro check 全量验证。
+
+**下一轮**：R53 我的酒窖视觉。

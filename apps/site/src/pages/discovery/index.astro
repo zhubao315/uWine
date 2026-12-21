@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TastingLab from '../../components/TastingLab';
+import TastingVisualReference from '../../components/TastingVisualReference.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getVariables } from '../../lib/data';
 
@@ -20,6 +21,8 @@ const href = (p: string) => `${base}${p}`;
   <section class="mt-8" aria-label="品鉴记录工具">
     <TastingLab variables={variables} client:load />
   </section>
+
+  <TastingVisualReference />
 
   <section class="mt-12" aria-labelledby="experiments-heading">
     <h2 id="experiments-heading" class="font-display text-xl font-bold">12 个对照实验清单</h2>
