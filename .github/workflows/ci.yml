@@ -39,6 +39,8 @@ jobs:
         run: python scripts/image_rights.py --check
       - name: Image WebP variants
         run: python scripts/image_variants.py --check
+      - name: Image acceptance report
+        run: python scripts/image_acceptance.py --check
       - name: Data governance (schemas, licenses, fact/inference layering)
         run: python scripts/governance_check.py --check
       - name: Run tests
