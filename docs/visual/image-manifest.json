@@ -2,7 +2,7 @@
   "meta": {
     "generated_by": "scripts/image_audit.py",
     "note": "派生清单：来源、许可与署名以 data/seed 中的原始登记为准；本文件不得手工编辑。",
-    "assets": 399
+    "assets": 401
   },
   "assets": [
     {
@@ -5981,6 +5981,38 @@
       "author": "PA",
       "license": "CC BY-SA 4.0",
       "credit": "PA",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-jj-prum",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Joh._Jos._Pr%C3%BCm.jpg/1280px-Joh._Jos._Pr%C3%BCm.jpg",
+      "title": "winery 图片：winery-jj-prum",
+      "alt": "普朗酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-jj-prum"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Joh._Jos._Pr%C3%BCm.jpg",
+      "author": "JodocusP",
+      "license": "CC BY-SA 4.0",
+      "credit": "JodocusP",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-schloss-vollrads",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2010-05-16_Schloss_Vollrads.jpg/1280px-2010-05-16_Schloss_Vollrads.jpg",
+      "title": "winery 图片：winery-schloss-vollrads",
+      "alt": "福尔拉茨城堡酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-schloss-vollrads"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:2010-05-16_Schloss_Vollrads.jpg",
+      "author": "Wo st 01",
+      "license": "CC BY-SA 3.0 de",
+      "credit": "Wo st 01",
       "usage": "editorial",
       "status": "recorded"
     },

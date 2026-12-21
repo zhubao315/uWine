@@ -4,7 +4,7 @@
     "generated_by": "scripts/image_rights.py --write",
     "generated_at": "2026-12-21",
     "source": "Wikimedia Commons API (extmetadata)",
-    "entries": 191,
+    "entries": 193,
     "note": "逐图核对记录许可与 Commons 元数据；不下载图片，不改动原图。"
   },
   "entries": {
@@ -18,6 +18,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3A1_Saint-%C3%89milion_aerial_pano_2016.jpg"
+    },
+    "File:2010-05-16 Schloss Vollrads.jpg": {
+      "recorded_in": "images.json:winery-schloss-vollrads",
+      "recorded_license": "CC BY-SA 3.0 de",
+      "recorded_credit": "Wo st 01",
+      "commons_license": "CC BY-SA 3.0 de",
+      "artist": "Wo st 01 \n(There are 682 Pictures in my Category)\n\nSee also Toolserver",
+      "artist_user": "Wo_st_01",
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3A2010-05-16_Schloss_Vollrads.jpg"
     },
     "File:55936-Lijiang (27941831943).jpg": {
       "recorded_in": "images.json:region-yunnan-shangrila",
@@ -821,6 +832,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AJardin_de_Ch%C3%A2teau_de_Mouton-Rothschild%2C_Pauillac._2012.jpg"
+    },
+    "File:Joh. Jos. Prüm.jpg": {
+      "recorded_in": "images.json:winery-jj-prum",
+      "recorded_license": "CC BY-SA 4.0",
+      "recorded_credit": "JodocusP",
+      "commons_license": "CC BY-SA 4.0",
+      "artist": "JodocusP",
+      "artist_user": "JodocusP",
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AJoh._Jos._Pr%C3%BCm.jpg"
     },
     "File:KingValleyPowerLookout.JPG": {
       "recorded_in": "images.json:appellation-king-valley",

@@ -1,0 +1,551 @@
+{
+  "description": "摩泽尔、莱茵高与杜罗河岸补充名庄（普朗、福尔拉茨、埃伯巴赫修道院、平古斯）。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-jj-prum",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "普朗酒庄",
+        "en": "Weingut Joh. Jos. Prüm",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-mosel"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          7.04541,
+          49.9414
+        ],
+        "centroid_source": "wikidata:P625 (Q16892923)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Prüm 家族（以官方为准）"
+        },
+        "estates": {
+          "所有者": "Prüm 家族（以官方为准）",
+          "面积": "条目未载",
+          "品种": "雷司令（摩泽尔惯例；条目未列明）",
+          "产量": "条目未载",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "摩泽尔 Bernkastel-Wehlen",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "位于贝恩卡斯特-韦伦（Bernkastel-Wehlen），摩泽尔产区。",
+            "德国葡萄酒生产商。"
+          ],
+          "grapes_note": "雷司令（摩泽尔惯例；条目未列明）",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；未取得的字段留空待补，不猜测。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q16892923)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "维基条目为条目级来源，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              7.0674,
+              49.9414
+            ],
+            [
+              7.0645,
+              49.9499
+            ],
+            [
+              7.0564,
+              49.9561
+            ],
+            [
+              7.0454,
+              49.9584
+            ],
+            [
+              7.0344,
+              49.9561
+            ],
+            [
+              7.0264,
+              49.9499
+            ],
+            [
+              7.0234,
+              49.9414
+            ],
+            [
+              7.0264,
+              49.9329
+            ],
+            [
+              7.0344,
+              49.9267
+            ],
+            [
+              7.0454,
+              49.9244
+            ],
+            [
+              7.0564,
+              49.9267
+            ],
+            [
+              7.0645,
+              49.9329
+            ],
+            [
+              7.0674,
+              49.9414
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目；整体待官方复核，未取得字段如实留空。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-schloss-vollrads",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "福尔拉茨城堡酒庄",
+        "en": "Schloss Vollrads",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rheingau"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          7.99606,
+          50.01304
+        ],
+        "centroid_source": "wikidata:P625 (Q881859)",
+        "size_class": "L",
+        "terroir": {
+          "human": "条目未给现所有者（历史为 Greiffenclau 家族；该说法未在本轮来源中出现）"
+        },
+        "estates": {
+          "所有者": "条目未给现所有者（历史为 Greiffenclau 家族；该说法未在本轮来源中出现）",
+          "面积": "条目未载",
+          "品种": "雷司令（莱茵高主产；条目未列明）",
+          "产量": "条目未载",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "莱茵高",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "酿酒历史",
+              "value": ">800 年",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "莱茵高产区的城堡与葡萄酒庄园。",
+            "酿酒历史超过 800 年。"
+          ],
+          "grapes_note": "雷司令（莱茵高主产；条目未列明）",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；未取得的字段留空待补，不猜测。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q881859)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "维基条目为条目级来源，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              8.0181,
+              50.013
+            ],
+            [
+              8.0151,
+              50.0215
+            ],
+            [
+              8.0071,
+              50.0278
+            ],
+            [
+              7.9961,
+              50.03
+            ],
+            [
+              7.9851,
+              50.0278
+            ],
+            [
+              7.977,
+              50.0215
+            ],
+            [
+              7.9741,
+              50.013
+            ],
+            [
+              7.977,
+              50.0045
+            ],
+            [
+              7.9851,
+              49.9983
+            ],
+            [
+              7.9961,
+              49.996
+            ],
+            [
+              8.0071,
+              49.9983
+            ],
+            [
+              8.0151,
+              50.0045
+            ],
+            [
+              8.0181,
+              50.013
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目；整体待官方复核，未取得字段如实留空。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-eberbach-abbey",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "埃伯巴赫修道院",
+        "en": "Eberbach Abbey (Kloster Eberbach)",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-rheingau"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          8.04631,
+          50.04315
+        ],
+        "centroid_source": "wikidata:P625 (Q697766)",
+        "size_class": "L",
+        "terroir": {
+          "human": "历史上为西多会修道院；现为黑森州立庄园与博物馆（以官方为准）"
+        },
+        "estates": {
+          "所有者": "历史上为西多会修道院；现为黑森州立庄园与博物馆（以官方为准）",
+          "面积": "条目未载",
+          "品种": "条目未载",
+          "产量": "条目未载",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "类型",
+              "value": "前西多会修道院",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "莱茵高 Eltville",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "文化地位",
+              "value": "黑森州重要建筑遗产",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "前西多会修道院，位于莱茵高埃尔特维尔（Eltville）。",
+            "以其罗曼式与早期哥特式建筑被视为黑森州最重要的建筑遗产之一。",
+            "1985/86 年电影《玫瑰之名》内部场景在此拍摄。",
+            "莱茵高音乐节主要场地之一。"
+          ],
+          "grapes_note": "条目未载",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；未取得的字段留空待补，不猜测。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q697766)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "维基条目为条目级来源，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              8.0683,
+              50.0431
+            ],
+            [
+              8.0654,
+              50.0516
+            ],
+            [
+              8.0573,
+              50.0579
+            ],
+            [
+              8.0463,
+              50.0602
+            ],
+            [
+              8.0353,
+              50.0579
+            ],
+            [
+              8.0273,
+              50.0516
+            ],
+            [
+              8.0243,
+              50.0431
+            ],
+            [
+              8.0273,
+              50.0346
+            ],
+            [
+              8.0353,
+              50.0284
+            ],
+            [
+              8.0463,
+              50.0261
+            ],
+            [
+              8.0573,
+              50.0284
+            ],
+            [
+              8.0654,
+              50.0346
+            ],
+            [
+              8.0683,
+              50.0431
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目；整体待官方复核，未取得字段如实留空。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-pingus",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "平古斯酒庄",
+        "en": "Dominio de Pingus",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-ribera-del-duero"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -3.6833,
+          41.6833
+        ],
+        "centroid_source": "manual-approx (母产区中心点; Wikidata Q5291012 无坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "条目未给所有者（创始人 Peter Sisseck，未在本轮来源中确认）"
+        },
+        "estates": {
+          "所有者": "条目未给所有者（创始人 Peter Sisseck，未在本轮来源中确认）",
+          "面积": "条目未载",
+          "品种": "条目未载",
+          "产量": "条目未载",
+          "二级/其它": "Flor de Pingus（二级酒）"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "杜罗河岸",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "旗舰",
+              "value": "Pingus",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "二级酒",
+              "value": "Flor de Pingus",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "位于巴利亚多利德省 Quintanilla de Onésimo，葡萄园在杜罗河岸 La Horra 一带。",
+            "旗舰酒款为 Pingus，另有二级酒 Flor de Pingus 与一款特别 cuvée。"
+          ],
+          "grapes_note": "条目未载",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；未取得的字段留空待补，不猜测。"
+        },
+        "wines": [
+          {
+            "name_zh": "Pingus",
+            "name_en": "Pingus",
+            "winemaking": "旗舰酒"
+          },
+          {
+            "name_zh": "Flor de Pingus",
+            "name_en": "Flor de Pingus",
+            "winemaking": "二级酒"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "manual-approx (母产区中心点; Wikidata Q5291012 无坐标)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "维基条目为条目级来源，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -3.6613,
+              41.6833
+            ],
+            [
+              -3.6642,
+              41.6918
+            ],
+            [
+              -3.6723,
+              41.698
+            ],
+            [
+              -3.6833,
+              41.7003
+            ],
+            [
+              -3.6943,
+              41.698
+            ],
+            [
+              -3.7024,
+              41.6918
+            ],
+            [
+              -3.7053,
+              41.6833
+            ],
+            [
+              -3.7024,
+              41.6748
+            ],
+            [
+              -3.6943,
+              41.6686
+            ],
+            [
+              -3.6833,
+              41.6663
+            ],
+            [
+              -3.6723,
+              41.6686
+            ],
+            [
+              -3.6642,
+              41.6748
+            ],
+            [
+              -3.6613,
+              41.6833
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目；整体待官方复核，未取得字段如实留空。"
+    }
+  ]
+}

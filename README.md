@@ -17,12 +17,12 @@ uWine is an open-source wine intelligence platform: a professional knowledge bas
 | 站点 Node 测试 Site Node tests | 176 |
 | 葡萄品种 Grapes | 108 |
 | 产区/法定产区/国家 Regions | 280 |
-| 酒庄 Wineries | 97 |
+| 酒庄 Wineries | 101 |
 | Schema 登记 Registered schemas | 13 |
 | 12 变量 Variables | 12 |
 | 术语 Glossary terms | 51 |
 | 侍酒师候选 Sommelier candidates | 247 |
-| 静态页面 Static pages | 607 |
+| 静态页面 Static pages | 611 |
 <!-- STATUS:END -->
 
 ---

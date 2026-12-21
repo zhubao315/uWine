@@ -1756,5 +1756,19 @@
     "license": "CC BY-SA 4.0",
     "credit": "PA",
     "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Beychevelle"
+  },
+  "winery-jj-prum": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Joh._Jos._Pr%C3%BCm.jpg/1280px-Joh._Jos._Pr%C3%BCm.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Joh._Jos._Pr%C3%BCm.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "JodocusP",
+    "source_page": "https://en.wikipedia.org/wiki/Weingut_Joh._Jos._Pr%C3%BCm"
+  },
+  "winery-schloss-vollrads": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2010-05-16_Schloss_Vollrads.jpg/1280px-2010-05-16_Schloss_Vollrads.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:2010-05-16_Schloss_Vollrads.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "credit": "Wo st 01",
+    "source_page": "https://en.wikipedia.org/wiki/Schloss_Vollrads"
   }
 }
