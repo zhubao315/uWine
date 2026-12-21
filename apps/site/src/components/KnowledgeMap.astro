@@ -1,0 +1,170 @@
+---
+/**
+ * Knowledge panorama (R44): an original SVG map of the wine knowledge tree.
+ *
+ * Four paths from a single root, exactly mirroring the brief's structure:
+ * 自然条件 / 人类生产 / 葡萄酒世界 / 饮用体验. Every leaf is a real in-site
+ * link (checked by scripts/check_links.py); the SVG never points off-site.
+ * Text is Chinese with English in <title> and branch subtitles, so the map
+ * stays legible when scaled down on mobile.
+ */
+const base = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : import.meta.env.BASE_URL + '/';
+
+interface Leaf {
+  zh: string;
+  en: string;
+  href: string;
+}
+interface Branch {
+  zh: string;
+  en: string;
+  x: number;
+  tone: string;
+  leaves: Leaf[];
+}
+
+const branches: Branch[] = [
+  {
+    zh: '自然条件',
+    en: 'Nature',
+    x: 100,
+    tone: 'text-vine-dark',
+    leaves: [
+      { zh: '气候', en: 'Climate', href: 'knowledge/viticulture/' },
+      { zh: '土壤', en: 'Soil', href: 'knowledge/viticulture/' },
+      { zh: '地形', en: 'Topography', href: 'knowledge/viticulture/' },
+      { zh: '葡萄品种', en: 'Grape varieties', href: 'knowledge/grapes/' },
+    ],
+  },
+  {
+    zh: '人类生产',
+    en: 'Production',
+    x: 287,
+    tone: 'text-terracotta-dark',
+    leaves: [
+      { zh: '栽培', en: 'Viticulture', href: 'knowledge/viticulture/' },
+      { zh: '采收', en: 'Harvest', href: 'knowledge/viticulture/' },
+      { zh: '发酵', en: 'Fermentation', href: 'knowledge/winemaking/' },
+      { zh: '陈酿', en: 'Aging', href: 'knowledge/winemaking/' },
+    ],
+  },
+  {
+    zh: '葡萄酒世界',
+    en: 'Wine world',
+    x: 474,
+    tone: 'text-sun-dark',
+    leaves: [
+      { zh: '国家', en: 'Countries', href: 'atlas/' },
+      { zh: '产区', en: 'Regions', href: 'atlas/' },
+      { zh: '酒庄', en: 'Wineries', href: 'atlas/' },
+      { zh: '葡萄酒历史', en: 'History', href: 'knowledge/history/' },
+    ],
+  },
+  {
+    zh: '饮用体验',
+    en: 'Experience',
+    x: 661,
+    tone: 'text-slate',
+    leaves: [
+      { zh: '品鉴', en: 'Tasting', href: 'discovery/' },
+      { zh: '侍酒', en: 'Service', href: 'sommelier/' },
+      { zh: '餐酒搭配', en: 'Pairing', href: 'sommelier/' },
+      { zh: '12 变量', en: '12 Variables', href: 'framework/' },
+    ],
+  },
+];
+
+const leafTop = 172;
+const leafHeight = 30;
+const leafGap = 42;
+const spineEnd = leafTop + (4 - 1) * leafGap + leafHeight / 2;
+---
+
+<figure class="mt-6 rounded-xl border border-sun bg-parchment/40 p-4 sm:p-6">
+  <div class="overflow-x-auto">
+    <svg
+      viewBox="0 0 760 470"
+      class="kmap h-auto w-full min-w-[640px]"
+      role="img"
+      aria-labelledby="kmap-title kmap-desc"
+    >
+      <title id="kmap-title">葡萄酒知识全景图</title>
+      <desc id="kmap-desc">
+        从「葡萄酒」出发的四条知识路径：自然条件（气候、土壤、地形、葡萄品种）、人类生产（栽培、采收、发酵、陈酿）、
+        葡萄酒世界（国家、产区、酒庄、历史）、饮用体验（品鉴、侍酒、餐酒搭配、12 变量）。每个节点都链接到站内真实页面。
+      </desc>
+
+      <!-- Root -->
+      <g>
+        <rect x="306" y="14" width="148" height="42" rx="21" fill="rgb(var(--c-vine-dark))" />
+        <text x="380" y="35" text-anchor="middle" font-size="15" font-weight="700" fill="rgb(var(--c-ivory))" class="font-display">
+          葡萄酒
+        </text>
+        <text x="380" y="49" text-anchor="middle" font-size="9.5" fill="rgb(var(--c-ivory))" opacity=".8">
+          Wine · Knowledge Map
+        </text>
+      </g>
+
+      <!-- Root connectors -->
+      <path
+        d="M380 56 V78 M100 78 H661 M100 78 V104 M287 78 V104 M474 78 V104 M661 78 V104"
+        stroke="rgb(var(--c-sun))"
+        stroke-width="1.4"
+        fill="none"
+      />
+
+      {branches.map((b) => (
+        <g class={b.tone}>
+          <!-- Branch header -->
+          <rect x={b.x - 78} y="104" width="156" height="38" rx="8" fill="rgb(var(--c-surface))" stroke="currentColor" stroke-width="1.6" />
+          <text x={b.x} y="121" text-anchor="middle" font-size="13.5" font-weight="700" fill="currentColor">{b.zh}</text>
+          <text x={b.x} y="135" text-anchor="middle" font-size="9" fill="currentColor" opacity=".75">{b.en}</text>
+
+          <!-- Spine and leaves -->
+          <path d={`M${b.x} 142 V${spineEnd}`} stroke="currentColor" stroke-width="1.2" opacity=".55" fill="none" />
+          {b.leaves.map((leaf, i) => {
+            const y = leafTop + i * leafGap;
+            return (
+              <a href={`${base}${leaf.href}`} class="kmap-link">
+                <title>{leaf.zh} · {leaf.en} → {leaf.href}</title>
+                <circle cx={b.x} cy={y + leafHeight / 2} r="2.4" fill="currentColor" />
+                <rect x={b.x - 72} y={y} width="144" height={leafHeight} rx="6" fill="rgb(var(--c-surface))" stroke="rgb(var(--c-sun))" stroke-width="1" />
+                <text x={b.x} y={y + 19} text-anchor="middle" font-size="12.5" fill="rgb(var(--c-ink))">{leaf.zh}</text>
+              </a>
+            );
+          })}
+        </g>
+      ))}
+
+      <!-- Legend / honesty note -->
+      <g>
+        <line x1="100" y1="424" x2="120" y2="424" stroke="rgb(var(--c-sun))" stroke-width="1.4" />
+        <text x="126" y="428" font-size="10.5" fill="rgb(var(--c-ink))" opacity=".8">
+          节点均链接站内真实页面（英文名见悬停标题）；本图为知识结构图，不是数据统计图。
+        </text>
+        <text x="100" y="447" font-size="10.5" fill="rgb(var(--c-ink))" opacity=".8">
+          方法论层：12 Variables Framework 贯穿四条路径（坐标 → 变量 → 判断），详见「12 变量」入口。
+        </text>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="mt-3 text-sm text-ink/80">
+    原创 SVG 图解：从自然条件到饮用体验的葡萄酒知识全景。每个叶子节点都是站内入口，十大学科文章与 12 变量方法论在对应模块内展开。
+  </figcaption>
+</figure>
+
+<style>
+  .kmap-link {
+    outline: none;
+  }
+  .kmap-link:focus-visible rect {
+    stroke: rgb(var(--c-focus));
+    stroke-width: 3;
+  }
+  .kmap-link:hover rect {
+    stroke: rgb(var(--c-vine-dark));
+    stroke-width: 2;
+  }
+</style>

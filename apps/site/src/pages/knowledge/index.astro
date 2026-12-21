@@ -16,6 +16,7 @@ import {
 } from '../../lib/data';
 import { glossaryAnchor } from '../../lib/glossary';
 import { buildKnowledgeClusters } from '../../lib/clusters';
+import KnowledgeMap from '../../components/KnowledgeMap.astro';
 
 const variables = getVariables();
 const glossary = getGlossary();
@@ -179,6 +180,14 @@ const learningPaths = [
       {liveCount} 个知识域已开放 · {partialCount} 个知识域工具/入口已开放、系统文章规划中 · 共 {allArticles.length} 篇专业知识文章 · {library.length} 条资料库条目
     </p>
   </header>
+
+  <section class="mt-10" aria-labelledby="panorama-heading">
+    <div class="flex flex-wrap items-end justify-between gap-2">
+      <h2 id="panorama-heading" class="font-display text-2xl font-bold text-ink">葡萄酒知识全景图</h2>
+      <p class="text-xs text-ink/75">原创 SVG · 4 条路径 · 16 个站内入口</p>
+    </div>
+    <KnowledgeMap />
+  </section>
 
   <section class="mt-10" aria-labelledby="domains-heading">
     <div class="flex flex-wrap items-end justify-between gap-2">
