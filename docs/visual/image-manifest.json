@@ -2,7 +2,7 @@
   "meta": {
     "generated_by": "scripts/image_audit.py",
     "note": "派生清单：来源、许可与署名以 data/seed 中的原始登记为准；本文件不得手工编辑。",
-    "assets": 394
+    "assets": 398
   },
   "assets": [
     {
@@ -5901,6 +5901,70 @@
       "author": "moctavio from Miami, USA",
       "license": "CC BY 2.0",
       "credit": "moctavio from Miami, USA",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-palmer",
+      "external_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chateau_Palmer.jpg",
+      "title": "winery 图片：winery-palmer",
+      "alt": "宝马酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-palmer"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Chateau_Palmer.jpg",
+      "author": "Ken Case",
+      "license": "Public domain",
+      "credit": "Ken Case",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-rauzan-segla",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ch%C3%A2teau_Rauzan-S%C3%A9gla.jpg/1280px-Ch%C3%A2teau_Rauzan-S%C3%A9gla.jpg",
+      "title": "winery 图片：winery-rauzan-segla",
+      "alt": "鲁臣世家 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-rauzan-segla"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Rauzan-S%C3%A9gla.jpg",
+      "author": "Benjamin Zingg, Switzerland",
+      "license": "CC BY-SA 2.5",
+      "credit": "Benjamin Zingg, Switzerland",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-la-mission-haut-brion",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ch%C3%A2teau_La_Mission_Haut-Brion.jpg/1280px-Ch%C3%A2teau_La_Mission_Haut-Brion.jpg",
+      "title": "winery 图片：winery-la-mission-haut-brion",
+      "alt": "美讯酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-la-mission-haut-brion"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_La_Mission_Haut-Brion.jpg",
+      "author": "Benjamin Zingg, Switzerland",
+      "license": "CC BY-SA 2.5",
+      "credit": "Benjamin Zingg, Switzerland",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-ducru-beaucaillou",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Chateau_Ducru_Beaucaillou%2C_Saint_Julien_vineyards.jpg/1280px-Chateau_Ducru_Beaucaillou%2C_Saint_Julien_vineyards.jpg",
+      "title": "winery 图片：winery-ducru-beaucaillou",
+      "alt": "宝嘉龙酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-ducru-beaucaillou"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Chateau_Ducru_Beaucaillou,_Saint_Julien_vineyards.jpg",
+      "author": "Megan Mallen",
+      "license": "CC BY 2.0",
+      "credit": "Megan Mallen",
       "usage": "editorial",
       "status": "recorded"
     },

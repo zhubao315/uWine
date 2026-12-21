@@ -4,7 +4,7 @@
     "generated_by": "scripts/image_rights.py --write",
     "generated_at": "2026-12-21",
     "source": "Wikimedia Commons API (extmetadata)",
-    "entries": 186,
+    "entries": 190,
     "note": "逐图核对记录许可与 Commons 元数据；不下载图片，不改动原图。"
   },
   "entries": {
@@ -338,6 +338,17 @@
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AChardonnay.jpg"
     },
+    "File:Chateau Ducru Beaucaillou, Saint Julien vineyards.jpg": {
+      "recorded_in": "images.json:winery-ducru-beaucaillou",
+      "recorded_license": "CC BY 2.0",
+      "recorded_credit": "Megan Mallen",
+      "commons_license": "CC BY 2.0",
+      "artist": "Megan Mallen",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AChateau_Ducru_Beaucaillou%2C_Saint_Julien_vineyards.jpg"
+    },
     "File:Chateau Le Pin.JPG": {
       "recorded_in": "images.json:appellation-pomerol",
       "recorded_license": "CC BY-SA 3.0",
@@ -349,6 +360,17 @@
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AChateau_Le_Pin.JPG"
     },
+    "File:Chateau Palmer.jpg": {
+      "recorded_in": "images.json:winery-palmer",
+      "recorded_license": "Public domain",
+      "recorded_credit": "Ken Case",
+      "commons_license": "Public domain",
+      "artist": "Ken Case",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AChateau_Palmer.jpg"
+    },
     "File:ChinaTaiyuanQingxu.png": {
       "recorded_in": "images.json:appellation-qingxu",
       "recorded_license": "CC BY-SA 3.0",
@@ -359,6 +381,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AChinaTaiyuanQingxu.png"
+    },
+    "File:Château La Mission Haut-Brion.jpg": {
+      "recorded_in": "images.json:winery-la-mission-haut-brion",
+      "recorded_license": "CC BY-SA 2.5",
+      "recorded_credit": "Benjamin Zingg, Switzerland",
+      "commons_license": "CC BY-SA 2.5",
+      "artist": "Benjamin Zingg, Switzerland",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_La_Mission_Haut-Brion.jpg"
     },
     "File:Château La Tour.jpg": {
       "recorded_in": "images.json:winery-latour",
@@ -381,6 +414,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_Lafite-Rothschild.jpg"
+    },
+    "File:Château Rauzan-Ségla.jpg": {
+      "recorded_in": "images.json:winery-rauzan-segla",
+      "recorded_license": "CC BY-SA 2.5",
+      "recorded_credit": "Benjamin Zingg, Switzerland",
+      "commons_license": "CC BY-SA 2.5",
+      "artist": "Benjamin Zingg, Switzerland",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_Rauzan-S%C3%A9gla.jpg"
     },
     "File:Close_up_of_Nebbiolo_cluster_in_Italy.jpg": {
       "recorded_in": "grape-images.json:nebbiolo:cluster",

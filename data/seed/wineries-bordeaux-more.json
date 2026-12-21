@@ -1,0 +1,744 @@
+{
+  "description": "波尔多重点产区补充名庄（宝马、鲁臣世家、美讯、雄狮、宝嘉龙）。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-palmer",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "宝马酒庄",
+        "en": "Château Palmer",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-margaux"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.6694,
+          45.0369
+        ],
+        "centroid_source": "wikidata:P625 (Q388174)",
+        "size_class": "L",
+        "terroir": {
+          "human": "条目摘要未给现所有者"
+        },
+        "estates": {
+          "所有者": "条目摘要未给现所有者",
+          "面积": "历史峰值 163 公顷（含 82 公顷葡萄园，条目所载）",
+          "品种": "条目未逐项列出",
+          "产量": "条目未给产量",
+          "二级/其它": "1998 年起生产二级酒（名称见条目）"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "分级",
+              "value": "1855 三级庄",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "玛歌",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "历史规模",
+              "value": "163 公顷（含 82 公顷葡萄园）",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1855 年三级庄，玛歌产区；被广泛视为最突出的两家三级庄之一。",
+            "1814 年英国军官 Charles Palmer 购得 estate。"
+          ],
+          "grapes_note": "条目未逐项列出",
+          "styles_note": "波尔多名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "宝马正牌",
+            "name_en": "Château Palmer",
+            "winemaking": "酒庄同名红葡萄酒"
+          },
+          {
+            "name_zh": "宝马副牌",
+            "name_en": "Alter Ego de Palmer",
+            "winemaking": "1998 年起的二级酒（条目所述年份）"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q388174 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种等来自维基条目，待官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.6474,
+              45.0369
+            ],
+            [
+              -0.6503,
+              45.0454
+            ],
+            [
+              -0.6584,
+              45.0516
+            ],
+            [
+              -0.6694,
+              45.0539
+            ],
+            [
+              -0.6804,
+              45.0516
+            ],
+            [
+              -0.6885,
+              45.0454
+            ],
+            [
+              -0.6914,
+              45.0369
+            ],
+            [
+              -0.6885,
+              45.0284
+            ],
+            [
+              -0.6804,
+              45.0222
+            ],
+            [
+              -0.6694,
+              45.0199
+            ],
+            [
+              -0.6584,
+              45.0222
+            ],
+            [
+              -0.6503,
+              45.0284
+            ],
+            [
+              -0.6474,
+              45.0369
+            ]
+          ]
+        }
+      },
+      "notes": "波尔多重点产区名庄档案：事实取自 en.wikipedia 条目，坐标 Wikidata P625；整体待官方复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-rauzan-segla",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "鲁臣世家",
+        "en": "Château Rauzan-Ségla",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-margaux"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.67526,
+          45.03556
+        ],
+        "centroid_source": "wikidata:P625 (Q1090652)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Chanel（香奈儿）"
+        },
+        "estates": {
+          "所有者": "Chanel（香奈儿）",
+          "面积": "51 公顷",
+          "品种": "61% 赤霞珠、35% 梅洛、2% 品丽珠、2% 小维多",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "分级",
+              "value": "1855 二级庄",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "葡萄园",
+              "value": "51 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "所有者",
+              "value": "Chanel",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1855 年二级庄，玛歌产区。",
+            "源自 17 世纪 Rauzan 家族的大庄园。",
+            "1903 年 Cruse 家族购入；1957–1989 年属利物浦航运家族；后由 Chanel 持有。"
+          ],
+          "grapes_note": "61% 赤霞珠、35% 梅洛、2% 品丽珠、2% 小维多",
+          "styles_note": "波尔多名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "鲁臣世家正牌",
+            "name_en": "Château Rauzan-Ségla",
+            "winemaking": "酒庄同名红葡萄酒"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q1090652 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种等来自维基条目，待官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.6533,
+              45.0356
+            ],
+            [
+              -0.6562,
+              45.0441
+            ],
+            [
+              -0.6643,
+              45.0503
+            ],
+            [
+              -0.6753,
+              45.0526
+            ],
+            [
+              -0.6863,
+              45.0503
+            ],
+            [
+              -0.6943,
+              45.0441
+            ],
+            [
+              -0.6973,
+              45.0356
+            ],
+            [
+              -0.6943,
+              45.0271
+            ],
+            [
+              -0.6863,
+              45.0208
+            ],
+            [
+              -0.6753,
+              45.0186
+            ],
+            [
+              -0.6643,
+              45.0208
+            ],
+            [
+              -0.6562,
+              45.0271
+            ],
+            [
+              -0.6533,
+              45.0356
+            ]
+          ]
+        }
+      },
+      "notes": "波尔多重点产区名庄档案：事实取自 en.wikipedia 条目，坐标 Wikidata P625；整体待官方复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-la-mission-haut-brion",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "美讯酒庄",
+        "en": "Château La Mission Haut-Brion",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-pessac-leognan"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.60532,
+          44.81548
+        ],
+        "centroid_source": "wikidata:P625 (Q2971874)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Domaine Clarence Dillon（1983 年起，与侯伯王同主）"
+        },
+        "estates": {
+          "所有者": "Domaine Clarence Dillon（1983 年起，与侯伯王同主）",
+          "面积": "条目未给面积",
+          "品种": "条目未逐项列出",
+          "产量": "条目未给产量",
+          "二级/其它": "La Chapelle de la Mission（1991 年份起）；另有干白（2010 年合并后）"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "佩萨克-雷奥良",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "所有者",
+              "value": "Domaine Clarence Dillon",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "二级酒",
+              "value": "1991 年起",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "佩萨克-雷奥良产区；1953 年格拉夫分级列级。",
+            "侯伯王的姊妹酒庄。",
+            "1983 年由 Domaine Clarence Dillon 购入。",
+            "2009 年 Liv-ex 分级视其为潜在一级庄。"
+          ],
+          "grapes_note": "条目未逐项列出",
+          "styles_note": "波尔多名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "美讯正牌",
+            "name_en": "Château La Mission Haut-Brion",
+            "winemaking": "酒庄同名红葡萄酒"
+          },
+          {
+            "name_zh": "小美讯",
+            "name_en": "La Chapelle de la Mission",
+            "winemaking": "1991 年起的二级酒"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q2971874 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种等来自维基条目，待官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.5833,
+              44.8155
+            ],
+            [
+              -0.5863,
+              44.824
+            ],
+            [
+              -0.5943,
+              44.8302
+            ],
+            [
+              -0.6053,
+              44.8325
+            ],
+            [
+              -0.6163,
+              44.8302
+            ],
+            [
+              -0.6244,
+              44.824
+            ],
+            [
+              -0.6273,
+              44.8155
+            ],
+            [
+              -0.6244,
+              44.807
+            ],
+            [
+              -0.6163,
+              44.8008
+            ],
+            [
+              -0.6053,
+              44.7985
+            ],
+            [
+              -0.5943,
+              44.8008
+            ],
+            [
+              -0.5863,
+              44.807
+            ],
+            [
+              -0.5833,
+              44.8155
+            ]
+          ]
+        }
+      },
+      "notes": "波尔多重点产区名庄档案：事实取自 en.wikipedia 条目，坐标 Wikidata P625；整体待官方复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-leoville-las-cases",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "雄狮酒庄",
+        "en": "Château Léoville-Las Cases",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-saint-julien"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.74103,
+          45.16294
+        ],
+        "centroid_source": "wikidata:P625 (Q1090555)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Delon 家族（20 世纪中叶起）"
+        },
+        "estates": {
+          "所有者": "Delon 家族（20 世纪中叶起）",
+          "面积": "97 公顷",
+          "品种": "65% 赤霞珠、19% 梅洛、13% 品丽珠、3% 小维多",
+          "产量": "条目未给产量",
+          "二级/其它": "Le Petit Lion de Marquis de Las Cases（2007 年起）"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "分级",
+              "value": "1855 二级庄",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "葡萄园",
+              "value": "97 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "二级酒",
+              "value": "2007 年起",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1855 年二级庄，圣朱利安。",
+            "Grand Clos 位于圣朱利安北界。",
+            "Delon 家族同时拥有 Potensac、Nénin。"
+          ],
+          "grapes_note": "65% 赤霞珠、19% 梅洛、13% 品丽珠、3% 小维多",
+          "styles_note": "波尔多名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "雄狮正牌",
+            "name_en": "Château Léoville-Las Cases",
+            "winemaking": "酒庄同名红葡萄酒"
+          },
+          {
+            "name_zh": "小雄狮",
+            "name_en": "Le Petit Lion de Marquis de Las Cases",
+            "winemaking": "2007 年起的二级酒"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q1090555 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种等来自维基条目，待官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.719,
+              45.1629
+            ],
+            [
+              -0.722,
+              45.1714
+            ],
+            [
+              -0.73,
+              45.1777
+            ],
+            [
+              -0.741,
+              45.1799
+            ],
+            [
+              -0.752,
+              45.1777
+            ],
+            [
+              -0.7601,
+              45.1714
+            ],
+            [
+              -0.763,
+              45.1629
+            ],
+            [
+              -0.7601,
+              45.1544
+            ],
+            [
+              -0.752,
+              45.1482
+            ],
+            [
+              -0.741,
+              45.1459
+            ],
+            [
+              -0.73,
+              45.1482
+            ],
+            [
+              -0.722,
+              45.1544
+            ],
+            [
+              -0.719,
+              45.1629
+            ]
+          ]
+        }
+      },
+      "notes": "波尔多重点产区名庄档案：事实取自 en.wikipedia 条目，坐标 Wikidata P625；整体待官方复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-ducru-beaucaillou",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "宝嘉龙酒庄",
+        "en": "Château Ducru-Beaucaillou",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-saint-julien"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.73331,
+          45.15081
+        ],
+        "centroid_source": "wikidata:P625 (Q1090428)",
+        "size_class": "L",
+        "terroir": {
+          "human": "条目摘要未给现所有者"
+        },
+        "estates": {
+          "所有者": "条目摘要未给现所有者",
+          "面积": "50 公顷",
+          "品种": "70% 赤霞珠、30% 梅洛",
+          "产量": "条目未给产量",
+          "二级/其它": "La Croix de Beaucaillou（1995 年起）；Le Petit Ducru（三级酒）"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "分级",
+              "value": "1855 二级庄",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "葡萄园",
+              "value": "50 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "二级酒",
+              "value": "1995 年起",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1855 年二级庄，圣朱利安。",
+            "葡萄园为排水良好的砾石土，“beaucaillou” 意为「美丽的石头」。"
+          ],
+          "grapes_note": "70% 赤霞珠、30% 梅洛",
+          "styles_note": "波尔多名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "宝嘉龙正牌",
+            "name_en": "Château Ducru-Beaucaillou",
+            "winemaking": "酒庄同名红葡萄酒"
+          },
+          {
+            "name_zh": "十字宝嘉龙",
+            "name_en": "La Croix de Beaucaillou",
+            "winemaking": "1995 年起的二级酒"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q1090428 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种等来自维基条目，待官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.7113,
+              45.1508
+            ],
+            [
+              -0.7143,
+              45.1593
+            ],
+            [
+              -0.7223,
+              45.1655
+            ],
+            [
+              -0.7333,
+              45.1678
+            ],
+            [
+              -0.7443,
+              45.1655
+            ],
+            [
+              -0.7524,
+              45.1593
+            ],
+            [
+              -0.7553,
+              45.1508
+            ],
+            [
+              -0.7524,
+              45.1423
+            ],
+            [
+              -0.7443,
+              45.1361
+            ],
+            [
+              -0.7333,
+              45.1338
+            ],
+            [
+              -0.7223,
+              45.1361
+            ],
+            [
+              -0.7143,
+              45.1423
+            ],
+            [
+              -0.7113,
+              45.1508
+            ]
+          ]
+        }
+      },
+      "notes": "波尔多重点产区名庄档案：事实取自 en.wikipedia 条目，坐标 Wikidata P625；整体待官方复核。"
+    }
+  ]
+}

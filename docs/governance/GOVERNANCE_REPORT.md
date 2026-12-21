@@ -301,8 +301,8 @@
 | `datapoint_cited` | 74 |
 | `datapoint_institution` | 16 |
 | `datapoint_unverified` | 6 |
-| `entities_with_centroid` | 369 |
-| `entity_pending` | 149 |
+| `entities_with_centroid` | 374 |
+| `entity_pending` | 154 |
 | `entity_verified` | 220 |
 | `manual_approx_centroid` | 165 |
 | `verified_but_approx_centroid` | 55 |

@@ -1721,5 +1721,33 @@
     "license": "CC BY 2.0",
     "credit": "moctavio from Miami, USA",
     "source_page": "https://en.wikipedia.org/wiki/Vega_Sicilia"
+  },
+  "winery-palmer": {
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chateau_Palmer.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Chateau_Palmer.jpg",
+    "license": "Public domain",
+    "credit": "Ken Case",
+    "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Palmer"
+  },
+  "winery-rauzan-segla": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ch%C3%A2teau_Rauzan-S%C3%A9gla.jpg/1280px-Ch%C3%A2teau_Rauzan-S%C3%A9gla.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Rauzan-S%C3%A9gla.jpg",
+    "license": "CC BY-SA 2.5",
+    "credit": "Benjamin Zingg, Switzerland",
+    "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Rauzan-S%C3%A9gla"
+  },
+  "winery-la-mission-haut-brion": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ch%C3%A2teau_La_Mission_Haut-Brion.jpg/1280px-Ch%C3%A2teau_La_Mission_Haut-Brion.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_La_Mission_Haut-Brion.jpg",
+    "license": "CC BY-SA 2.5",
+    "credit": "Benjamin Zingg, Switzerland",
+    "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_La_Mission_Haut-Brion"
+  },
+  "winery-ducru-beaucaillou": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Chateau_Ducru_Beaucaillou%2C_Saint_Julien_vineyards.jpg/1280px-Chateau_Ducru_Beaucaillou%2C_Saint_Julien_vineyards.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Chateau_Ducru_Beaucaillou,_Saint_Julien_vineyards.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Megan Mallen",
+    "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ducru-Beaucaillou"
   }
 }

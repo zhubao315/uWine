@@ -1642,3 +1642,23 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **图片**：Commons 授权图片 2 张（Concha y Toro，Paulo JC Nogueira，CC BY-SA 3.0；Vega Sicilia，moctavio，CC BY 2.0）；其余 6 家明确占位。
 - **计数**：酒庄 81→89，Atlas 实体 361→369，关系边 438→446，图片资产 392→394（版权台账 184→186），页面 591→599。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 599 页构建 · 图片审计 394 条 0 硬错误 · 版权台账 186 条 0 许可不一致 · 无障碍 599 页 0 问题。
+
+---
+
+## 维护（R61 后）— 新增：波尔多重点产区名庄 5 家（2026-12-21）
+
+按用户「补全所有产区 3–5 家顶级酒庄」的清单分批执行，本轮先做玛歌 / 佩萨克-雷奥良 / 圣朱利安：
+
+| 酒庄 | 母产区 | 要点 |
+|---|---|---|
+| 宝马酒庄 Château Palmer | appellation-margaux | 1855 三级庄；1814 年 Charles Palmer 购入；1998 年起二级酒 |
+| 鲁臣世家 Château Rauzan-Ségla | appellation-margaux | 1855 二级庄；51 公顷（61% 赤霞珠 / 35% 梅洛）；Chanel 持有 |
+| 美讯酒庄 Château La Mission Haut-Brion | appellation-pessac-leognan | 格拉夫 1953 列级；1983 年起 Domaine Clarence Dillon；1991 年起 La Chapelle 二级酒 |
+| 雄狮酒庄 Château Léoville-Las Cases | appellation-saint-julien | 1855 二级庄；97 公顷（65% 赤霞珠）；Delon 家族；2007 年起小雄狮 |
+| 宝嘉龙 Château Ducru-Beaucaillou | appellation-saint-julien | 1855 二级庄；50 公顷砾石；70% 赤霞珠 / 30% 梅洛；1995 年起 La Croix |
+
+- **数据** `data/seed/wineries-bordeaux-more.json`：坐标 Wikidata P625（5 家全部真实坐标），事实取自 en.wikipedia 条目（2026-12-21 访问），整体「待核验」，不收价格/评分/拍卖纪录。
+- **图片**：4 张 Commons 授权图（Palmer 公共领域 Ken Case；Rauzan-Ségla 与 La Mission，Benjamin Zingg，CC BY-SA 2.5；Ducru 葡萄园，Megan Mallen，CC BY 2.0）；雄狮无图 → 明确占位。
+- **计数**：酒庄 89→94，Atlas 实体 369→374，关系边 446→451，图片资产 394→398（版权台账 186→190），页面 599→604。
+- **进度**：玛歌 3/3 完成；佩萨克-雷奥良 2、圣朱利安 2，下一轮各补 1 家即达标。其余 17 个重点产区依次进行。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 604 页构建 · 图片审计 398 条 0 硬错误 · 版权台账 190 条 0 许可不一致 · 无障碍 604 页 0 问题。
