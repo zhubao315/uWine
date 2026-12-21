@@ -1715,3 +1715,18 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **深度说明**：两处巴罗洛条目是人物条目（酿酒师），只记录条目中明确陈述的酒庄信息；面积、品种等未取得字段留空，不猜测。
 - **计数**：酒庄 101→105，Atlas 实体 381→385，关系边 458→462，页面 611→615（无新增图片，图片资产仍 401，版权台账 193）。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 615 页构建 · 图片审计 401 条 0 硬错误 · 无障碍 615 页 0 问题。
+
+---
+
+## 维护（R61 后）— 第五批：科里奥尔、塔拉帕卡（2026-12-21）
+
+| 酒庄 | 母产区 | 要点 |
+|---|---|---|
+| 科里奥尔酒庄 Coriole Vineyards | region-mclaren-vale | 麦克拉伦谷酒庄；条目未给更多细节 |
+| 塔拉帕卡酒庄 Viña Tarapacá | region-maipo | 1874 年 Francisco de Rojas y Salamanca 创立于 Isla de Maipo；2008 年起属 VSPT Wine Group |
+
+- **排除的错误候选**：`Hardys` 是消歧义页；`Pesquera` 是消歧义页；`Santa Rita (winery)`、`Viña Santa Carolina`、`Bodegas Emilio Moro`、`Protos (winery)`、`Bruno Rocca`、`La Spinetta` 均无对应条目。均未登记。
+- **进度**：麦克拉伦谷 3、麦波 3 达标。仍差：杜罗河岸 2、巴巴莱斯科 2、纳埃 1；蒙塔希诺、瓦坡里切拉、普里奥拉特为 0。
+- **深度说明**：两家条目较短且无坐标，坐标用母产区中心近似并明确标注；面积、品种等未取得字段留空。
+- **计数**：酒庄 105→107，Atlas 实体 385→387，关系边 462→464，页面 615→617（无新增图片）。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 617 页构建 · 图片审计 401 条 0 硬错误 · 无障碍 617 页 0 问题。
