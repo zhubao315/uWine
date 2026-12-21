@@ -1365,3 +1365,36 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：WebP 变体需要 Pillow 在作者机生成（CI 只校验）；外部 Atlas 图片仍未自托管；未生成 AVIF（无编码器）。
 
 **下一轮**：R57 全站 alt 与无障碍。
+
+---
+
+## R57 — 全站图片 alt 与无障碍：569 页机器审计 + CI 门禁（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 16 轮（无障碍）。验收：真实构建产物逐页审计、负向测试、无回归。
+
+**完成**：
+- **图片无障碍审计器**（新增 `scripts/a11y_image_audit.py`，标准库 HTMLParser）：逐页检查
+  - `<img>` 必须有 alt；空 alt 仅允许显式装饰（`aria-hidden` 或 `role=presentation/none`）；
+  - alt 不得为通用词（image/图片/示意图…）、文件名或单字；
+  - `aria-hidden` 的图片不得再带非空 alt；
+  - LCP 图（`fetchpriority=high`）不得 `loading=lazy`；
+  - `role="img"` 的 SVG 必须有非空 `aria-label` 或可解析的 `aria-labelledby`，否则必须 `aria-hidden`；
+  - `<input type="image">` 必须有 alt；
+  - 包裹 `<img>` 的链接必须有可访问名称（aria-label / title / 文本 / 有 alt 的图片）。
+- **真实结果**：569 个页面全部扫描，**0 个问题**（所有图片都有替代文本或明确的装饰标记）。本轮没有需要修理的缺陷，交付的是可重复的机器门禁与负向测试，而不是“优化了 100 张图”的虚报。
+- **报告**（`docs/visual/ALT_AUDIT.md`）：规则与问题清单（当前为空），`--check` 校验报告是否过期。
+- **CI**：构建后执行 `python3 ../../scripts/a11y_image_audit.py --dist dist --check`。
+
+**修改文件**：`scripts/a11y_image_audit.py`（新）、`docs/visual/ALT_AUDIT.md`（新）、`.github/workflows/ci.yml`、`tests/test_a11y_images_r57.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**测试**：
+- Python **861/861** OK（845 + 16）· 图片审计 383 条 0 硬错误。
+- 无障碍测试（16 项）：审计器对缺失 alt、空 alt、通用/文件名/单字 alt、隐藏图带 alt、懒加载 LCP、SVG 命名、input image、空链接名称的负向检测；真实构建 0 问题、569 页、报告最新、规则文档；`ResponsiveImage` 的 alt 为必填；Atlas/品种页 alt 含实体与部位；CI 顺序；脚本无网络。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,855** 0 断链。
+- 未跑 Playwright：本轮无 UI 变更，审计对象就是真实构建产物。
+
+**内容质量检查**：不虚报修复数量；0 问题的结论来自 569 页真实扫描；负向测试证明审计器不是“永远通过”。
+
+**遗留问题**：未做读屏软件人工测试（环境无读屏）；颜色对比度另由既有对比度测试覆盖，不在本审计范围。
+
+**下一轮**：R58 版权与来源治理。

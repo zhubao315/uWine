@@ -66,6 +66,8 @@ jobs:
         run: npm run build
       - name: JS/CSS budget and lazy-load rules
         run: python3 ../../scripts/js_budget.py --dist dist --check
+      - name: Image accessibility (alt / SVG names)
+        run: python3 ../../scripts/a11y_image_audit.py --dist dist --check
       - name: Documentation links and status block
         run: python3 ../../scripts/docs_check.py --dist dist --check
       - name: Check internal links
