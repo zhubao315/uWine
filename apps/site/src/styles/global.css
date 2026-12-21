@@ -167,6 +167,9 @@ summary {
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+    /* Infinite spinners/pulses become a single near-instant frame instead of
+       continuous motion. */
+    animation-iteration-count: 1 !important;
   }
 }
 

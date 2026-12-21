@@ -50,5 +50,7 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
+      - name: JS/CSS budget and lazy-load rules
+        run: python3 ../../scripts/js_budget.py --dist dist --check
       - name: Check internal links
         run: python3 ../../scripts/check_links.py dist

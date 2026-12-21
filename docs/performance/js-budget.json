@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updated": "2026-12-21",
+  "note": "真实构建产物预算（KB = 1024 字节）。超过预算或重岛出现在非所属页面时 CI 失败；调整预算必须同时更新本文件与 docs/performance/JS_BUDGET.md。",
+  "total_js_kb": 1600,
+  "css_kb": 48,
+  "largest_chunk_kb": 1150,
+  "per_chunk_kb": {
+    "client": 230,
+    "SommelierApp": 70,
+    "TastingLab": 40,
+    "RadarExplorer": 12,
+    "AtlasMap": 20,
+    "GrapeExplorer": 15,
+    "VariableExplorer": 8,
+    "SiteSearch": 8,
+    "UserProfileSetup": 15
+  }
+}

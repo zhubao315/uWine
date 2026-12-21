@@ -720,3 +720,32 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：无服务端筛选（静态站，筛选状态不进入 URL）；无收藏/已读状态；情报条目无酒庄级实体（当前实体只有国家/产区）。
 
 **下一轮**：R35 性能与 JS 预算。
+
+---
+
+## R35 — 性能与 JS 预算：真实构建体积门禁 + 按需加载规则 + reduced-motion 加固（2026-12-21）✅
+
+**依据**：提示词 07（性能与 JS 预算）；计划第 14 轮。验收：首页/地图/CSS 体积检查、按需加载、reduced-motion 回归；构建体积记录、无回归。
+
+**完成**：
+- **体积预算脚本**（新增 `scripts/js_budget.py`）：直接测量 `apps/site/dist` 的真实产物，输出 JSON / Markdown，支持 `--write`、`--check`（预算 + 按需加载）、`--check-report`（额外校验报告是否过期）。
+  - 预算定义在 `docs/performance/js-budget.json`：JS 总量 1600 KB、CSS 48 KB、最大单块 1150 KB、React 共享块 230 KB，以及各岛上限（SommelierApp 70 / TastingLab 40 / RadarExplorer 12 / AtlasMap 20 / GrapeExplorer 15 / VariableExplorer 8 / SiteSearch 8 / UserProfileSetup 15）。
+  - 当前实测（2026-12-21）：JS 总量 **1466.7 KB**（13 块）、CSS **37.1 KB**、最大单块 maplibre-gl **1100.7 KB**、React 共享块 210.5 KB、SommelierApp 62.7 KB、TastingLab 31.8 KB、RadarExplorer 7.7 KB。
+- **按需加载规则（机器强制）**：重岛只允许出现在所属页面（TastingLab 仅 `/discovery/`、SommelierApp/UserProfileSetup 仅 `/sommelier/`、RadarExplorer 仅 `/radar/`、GrapeExplorer 仅品种库、VariableExplorer 仅框架页）；`maplibre-gl` 任何页面都不得直接引用——AtlasMap 通过动态 `import('maplibre-gl')` 在视口到达后才加载，569 个页面实测 0 违规。
+- **CI 门禁**：`.github/workflows/ci.yml` 在构建后新增 `python3 ../../scripts/js_budget.py --dist dist --check`，超预算或重岛错页即失败。
+- **Reduced motion 加固**（`global.css`）：在原有 0.01ms 过渡/动画基础上增加 `animation-iteration-count: 1 !important`，让无限循环的 spinner/pulse 在减少动态偏好下只播放一帧。
+- **体积报告**（`docs/performance/JS_BUDGET.md`）：记录预算、实测、按需加载归属表与逐块体积，可随时 `--check-report` 验证与产物同步。
+
+**修改文件**：`scripts/js_budget.py`（新）、`docs/performance/js-budget.json`（新）、`docs/performance/JS_BUDGET.md`（新）、`.github/workflows/ci.yml`、`apps/site/src/styles/global.css`、`tests/test_performance_r35.py`（新）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**测试**：
+- Python **627/627** OK（617 + 10）· 站内 Node **113/113** OK · `pipelines.cli validate` OK · `js_budget.py --check` OK。
+- `astro check` 0 错误 0 警告（12 hints）· 构建 **569 页** · 内链 **28,571** 0 断链。
+- 预算测试（10 项）：临时产物上的体积计算、重岛错页违规检测、超预算标记、报告确定性、当前构建全部达标、MapLibre 动态 import、reduced-motion 迭代次数、CI 步骤顺序。
+- Playwright reduced-motion 冒烟（明 1440 首页 / 暗 390 Radar / 明 390 品鉴实验室）：过渡时长均 ≤ 0.001s、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：预算基于真实构建产物而非估计；不通过删除内容或懒加载首屏关键交互来“达标”；重岛归属与动态 import 均有机器规则。
+
+**遗留问题**：MapLibre 单块仍占 JS 总量约 75%（地图引擎本身）；未设置 CI 体积趋势历史（仅当前基线）；未做 Lighthouse/真实设备测量。
+
+**下一轮**：R36 数据治理。
