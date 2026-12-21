@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
+import ModuleGlyph from '../components/ModuleGlyph.astro';
+import type { GlyphKind } from '../lib/visuals';
 import {
   getHomePicks,
   getVariables,
@@ -40,20 +42,20 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 const HERO_SRC = `${base}images/hero/saint-emilion.jpg`;
 const href = (p: string) => `${base}${p}`;
 
-const tasks = [
-  { en: 'KNOWLEDGE', title: '学葡萄酒', desc: `品种、栽培与风土、酿造、历史与资料库；12 变量作为底层方法。`, path: 'knowledge/', cta: '开始学习' },
-  { en: 'EXPLORE', title: '探索产区', desc: atlasLine, path: 'atlas/', cta: '打开产区地图' },
-  { en: 'INTELLIGENCE', title: '行业情报', desc: 'Wine Radar 每日采集线索、S1–S4 分级与历史归档。', path: 'radar/', cta: '看今日情报' },
-  { en: 'SOMMELIER', title: 'AI 侍酒师', desc: '按酒体、单宁、酸度与餐食结构匹配，解释理由与边界。', path: 'sommelier/', cta: '问侍酒师' },
-  { en: 'TASTING', title: '品鉴实验室', desc: '12 变量对照实验与结构化品鉴记录，只保存在本机浏览器。', path: 'discovery/', cta: '做一次对照实验' },
-  { en: 'MY WINE', title: '我的酒窖', desc: '本机藏酒记录与品鉴档案；账户与云同步标记为规划中。', path: 'me/', cta: '查看本机功能' },
+const tasks: Array<{ en: string; title: string; desc: string; path: string; cta: string; icon: GlyphKind }> = [
+  { en: 'KNOWLEDGE', title: '学葡萄酒', desc: `品种、栽培与风土、酿造、历史与资料库；12 变量作为底层方法。`, path: 'knowledge/', cta: '开始学习', icon: 'knowledge' },
+  { en: 'EXPLORE', title: '探索产区', desc: atlasLine, path: 'atlas/', cta: '打开产区地图', icon: 'explore' },
+  { en: 'INTELLIGENCE', title: '行业情报', desc: 'Wine Radar 每日采集线索、S1–S4 分级与历史归档。', path: 'radar/', cta: '看今日情报', icon: 'intelligence' },
+  { en: 'SOMMELIER', title: 'AI 侍酒师', desc: '按酒体、单宁、酸度与餐食结构匹配，解释理由与边界。', path: 'sommelier/', cta: '问侍酒师', icon: 'sommelier' },
+  { en: 'TASTING', title: '品鉴实验室', desc: '12 变量对照实验与结构化品鉴记录，只保存在本机浏览器。', path: 'discovery/', cta: '做一次对照实验', icon: 'tasting' },
+  { en: 'MY WINE', title: '我的酒窖', desc: '本机藏酒记录与品鉴档案；账户与云同步标记为规划中。', path: 'me/', cta: '查看本机功能', icon: 'cellar' },
 ];
 
-const loop = [
-  { no: '01', en: 'KNOWLEDGE', title: '专业知识', desc: `${grapeCount} 个品种档案、${viticultureCount + winemakingCount} 篇栽培与酿造章节、${libraryCount} 条资料库条目，以及 12 变量框架。`, path: 'knowledge/', link: '进入知识体系' },
-  { no: '02', en: 'INTELLIGENCE', title: '行业情报', desc: 'Source → Evidence → Event → Signal；发布时间与采集时间分离，S1 线索不等于已核验事实。', path: 'radar/', link: '查看 Radar' },
-  { no: '03', en: 'DISCOVERY', title: '发现与 AI', desc: '规则透明、可解释的 AI 侍酒师与本地品鉴实验室，让知识转成自己的判断。', path: 'sommelier/', link: '试用侍酒师' },
-  { no: '04', en: 'NETWORK', title: '产业连接', desc: '酒庄、产区与产业合作的公开入口；付费与商业合作不改变客观评价。', path: 'business/', link: '了解产业合作' },
+const loop: Array<{ no: string; en: string; title: string; desc: string; path: string; link: string; icon: GlyphKind }> = [
+  { no: '01', en: 'KNOWLEDGE', title: '专业知识', desc: `${grapeCount} 个品种档案、${viticultureCount + winemakingCount} 篇栽培与酿造章节、${libraryCount} 条资料库条目，以及 12 变量框架。`, path: 'knowledge/', link: '进入知识体系', icon: 'knowledge' },
+  { no: '02', en: 'INTELLIGENCE', title: '行业情报', desc: 'Source → Evidence → Event → Signal；发布时间与采集时间分离，S1 线索不等于已核验事实。', path: 'radar/', link: '查看 Radar', icon: 'intelligence' },
+  { no: '03', en: 'DISCOVERY', title: '发现与 AI', desc: '规则透明、可解释的 AI 侍酒师与本地品鉴实验室，让知识转成自己的判断。', path: 'sommelier/', link: '试用侍酒师', icon: 'sommelier' },
+  { no: '04', en: 'NETWORK', title: '产业连接', desc: '酒庄、产区与产业合作的公开入口；付费与商业合作不改变客观评价。', path: 'business/', link: '了解产业合作', icon: 'network' },
 ];
 
 const domains = [
@@ -127,7 +129,10 @@ const domains = [
     <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {tasks.map((t) => (
         <a href={href(t.path)} class="card card-hover group flex flex-col">
-          <p class="eyebrow">{t.en}</p>
+          <span class="flex items-center justify-between">
+            <p class="eyebrow">{t.en}</p>
+            <ModuleGlyph kind={t.icon} size={34} class="shrink-0 text-sun-dark transition-colors group-hover:text-vine-dark" />
+          </span>
           <h3 class="mt-2 font-display text-xl font-bold text-ink group-hover:text-vine-dark">{t.title}</h3>
           <p class="mt-2 flex-1 text-sm leading-relaxed text-ink/75">{t.desc}</p>
           <p class="mt-4 text-sm font-semibold text-vine-dark">{t.cta} <span aria-hidden="true">→</span></p>
@@ -144,6 +149,7 @@ const domains = [
           <p class="flex items-baseline gap-2">
             <span class="font-display text-2xl font-bold text-sun-dark">{step.no}</span>
             <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink/75">{step.en}</span>
+            <span class="ml-auto"><ModuleGlyph kind={step.icon} size={26} class="text-vine-dark" /></span>
           </p>
           <h3 class="mt-2 font-display text-lg font-bold text-ink group-hover:text-vine-dark">{step.title}</h3>
           <p class="mt-2 text-sm leading-relaxed text-ink/75">{step.desc}</p>

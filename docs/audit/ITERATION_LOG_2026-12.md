@@ -949,3 +949,32 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：品种图片覆盖率低（果串 22/108、叶片 13/108）；59 家酒庄无图片；244 张图片仅外链未自托管；9 张计划图解尚未制作。
 
 **下一轮**：R43 首页视觉升级。
+
+---
+
+## R43 — 首页视觉升级：统一模块图形语言（7 种原创 SVG）（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 2 轮（首页）。验收：首页视觉统一、无虚构图片。
+
+**完成**：
+- **模块图形系统**（新增 `apps/site/src/components/ModuleGlyph.astro` + `apps/site/src/lib/visuals.ts`）：一套统一线稿（48×48、1.5 描边、`currentColor`、无外链无位图）覆盖 7 种语义：
+  - 知识（书页 + 叶片）、探索（等高线 + 定位）、情报（雷达弧线 + 扫描）、侍酒师（醒酒器 + 香气点）、品鉴（香气轮辐条）、酒窖（三层酒架）、产业网络（节点连线）。
+  - 全部 `aria-hidden="true" focusable="false"`：卡片文本已是唯一信息源，图形不重复朗读。
+- **首页接入**：六个任务入口卡片各配一枚图形；KNOWLEDGE → INTELLIGENCE → DISCOVERY → NETWORK 四步卡片各配一枚；颜色只用设计令牌（`sun-dark` / `vine-dark`），暗色模式自动切换。
+- 未新增任何照片：现有 Hero 仍是已授权的圣埃美隆航拍，保持 `alt=""` 装饰性 + `fetchpriority="high"` + 可见署名；不用无法核实来源的图片填补栏目。
+- TypeScript 类型放在 `lib/visuals.ts` 而不是从 `.astro` 导出（Astro frontmatter 的 `export type` 会让 Vite 构建失败——本轮实际踩到并修复）。
+
+**修改文件**：`apps/site/src/components/ModuleGlyph.astro`（新）、`apps/site/src/lib/visuals.ts`（新）、`apps/site/src/pages/index.astro`、`tests/test_home_visuals_r43.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：首页六个任务入口与四步闭环卡片带统一风格图标，模块辨识度提升；无布局改动。
+
+**测试**：
+- Python **723/723** OK（715 + 8）· `astro check` 0 错误 0 警告（12 hints）· 构建 **569 页** · 内链 **28,675** 0 断链 · 图片审计 327 条 0 硬错误。
+- 首页视觉测试（8 项）：7 种图形齐备、每 kind 一个分支、装饰性 aria、纯线稿（无 img/image/http/硬编码色值）、首页 10 处使用且覆盖全部 7 种、Hero 保持装饰性与真实署名、无虚构视觉声明、构建产物含 10 个 `data-module-glyph`。
+- Playwright 明/暗 × 1440/390：10 枚图形、7 种不同样式、全部 aria-hidden、横向溢出 0、JS 错误 0（20/20）。
+
+**内容质量检查**：图形是原创线稿，不冒充摄影；不新增无来源图片；颜色全部来自设计令牌。
+
+**遗留问题**：图形仅用于首页；其他栏目尚未复用（后续轮次统一）；无位图级别的品牌插画。
+
+**下一轮**：R44 知识体系全景图。
