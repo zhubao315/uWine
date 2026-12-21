@@ -110,8 +110,6 @@ const domains = [
       </div>
       <p class="hero-fg-soft mt-5 text-sm">
         {grapeCount} 个品种档案 · {regionCount + appellationCount} 个产区/法定产区 · {wineryCount} 家酒庄 · {variables.length} 个变量
-        <span class="mx-2 opacity-60" aria-hidden="true">|</span>
-        无需账号；品鉴与酒窖记录只存本机浏览器
       </p>
     </div>
   </section>
@@ -126,7 +124,7 @@ const domains = [
   )}
 
   <section class="mt-14" aria-labelledby="tasks-heading">
-    <SectionHeading id="tasks-heading" title="你想先做什么？" meta="按任务进入，而不是按模块找入口" />
+    <SectionHeading id="tasks-heading" title="你想先做什么？" />
     <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {tasks.map((t) => (
         <a href={href(t.path)} class="card card-hover group flex flex-col">
@@ -143,7 +141,7 @@ const domains = [
   </section>
 
   <section class="mt-16" aria-labelledby="loop-heading">
-    <SectionHeading id="loop-heading" title="uWine 如何把知识变成判断" meta="KNOWLEDGE → INTELLIGENCE → DISCOVERY → NETWORK" />
+    <SectionHeading id="loop-heading" title="uWine 如何把知识变成判断" />
     <div class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
       {loop.map((step) => (
         <a href={href(step.path)} class="group rounded-lg border border-sun/60 bg-white/60 p-5 transition-colors hover:border-vine-dark">
@@ -192,9 +190,6 @@ const domains = [
     <SectionHeading id="radar-heading" title="Wine Radar · 每日精选">
       <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('radar/')}>全部每日情报与信号系统 →</a>
     </SectionHeading>
-    <p class="mt-2 max-w-3xl text-sm text-ink/75">
-      以下均为采集线索（S1），不等于已核验事实；点开条目可看原始来源、发布时间与采集时间。合成样例不进入首页。
-    </p>
     <div class="mt-5 grid gap-4 md:grid-cols-3">
       {(Object.keys(perspectiveMeta) as IntelPerspective[]).map((persp) => (
         <div class="rounded-lg border border-sun/60 bg-white/70 p-5">
@@ -218,7 +213,7 @@ const domains = [
   </section>
 
   <section class="mt-16" aria-labelledby="sommelier-heading">
-    <SectionHeading id="sommelier-heading" title="AI 侍酒师 · 懂酒，更懂生活" meta="推荐是核心，诗意是差异化体验">
+    <SectionHeading id="sommelier-heading" title="AI 侍酒师 · 懂酒，更懂生活">
       <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('sommelier/')}>进入 AI 侍酒师 →</a>
     </SectionHeading>
     <div class="mt-5 grid gap-4 md:grid-cols-3">
@@ -233,10 +228,6 @@ const domains = [
         </a>
       ))}
     </div>
-    <p class="mt-4 rounded-lg border border-sun/60 bg-sun/20 p-4 text-sm text-ink">
-      状态说明：当前为<strong>本地规则引擎</strong>（可解释、无需 API Key、不编造库存/价格/评分）；
-      云端大模型对话、酒单 OCR 识别与账户同步均为<strong>规划中</strong>，页面不会伪装成已交付。
-    </p>
   </section>
 
   <section class="mt-16" aria-labelledby="method-heading">
