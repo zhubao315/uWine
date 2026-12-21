@@ -503,3 +503,35 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - `python3 -m unittest discover -s tests` **501/501** OK · `pipelines.cli validate` OK · `astro check` 0 错误（8 hints）· `SITE_BASE=/uWine npm run build` 构建 **569 页** · `scripts/check_links.py` **27,008** 内链 0 断链 · `npm test` **17/17** OK。
 - 构建产物：339 个实体详情页均含 `data-atlas-profile` 且恰为 7 个 `data-atlas-field`；`/atlas/` 覆盖度表 339 实体实时聚合（地理坐标 157 已核验、其余 182 待复核；气候/土壤含待核按原文口径计数）；无 `undefined`/`NaN`、无 `href="#"`。
 - Playwright 明/暗 × 2 视口（1440/390）× 6 页面（Atlas 首页/勃艮第/基安蒂经典/Delampa 酒庄/意大利/葡萄牙）= 24 组合：横向溢出 0、JS 错误 0、七字段完整、地图画布加载且高度 520/380；断网 chunk 场景自动回退 254 产区 + 59 酒庄链接全部合法；离线重试提示生效，联网重试 reload 后地图恢复；地图 chunk 挂起时看门狗 12.5 秒触发回退。
+
+---
+
+## R28 — AI 侍酒师：六大能力入口诚实分层 + 推荐解释四字段（2026-12-21）✅
+
+**依据**：提示词 07（AI 侍酒师）；计划第 7 轮。验收：六大能力入口明确区分已交付规则引擎与规划中模型对话；推荐解释字段（数据来源/规则/置信度/缺口）；30+ 用例测试。
+
+**完成**：
+- **六大能力入口单一事实源**（`pipelines/sommelier/advisor.py` 新增 `SOMMELIER_CAPABILITIES`，随 `build_advice_payload()` 导出到 `sommelier-advice.json`）：
+  - 5 项**已交付**（`status: delivered`）：智能选酒推荐（rules，`recommend`）、餐酒搭配实验室（rules，`pairing`）、侍酒与品鉴（rules，`service` + `tasting`）、诗酒表达（rules，`poetry`）、酒窖/酒标/学院（local，`cellar` + `label` + `academy`）；并集覆盖全部 8 个现有模式。
+  - 1 项**规划中**（`status: planned`，`规划中 · 模型对话`）：自然语言对话与酒标识别（`model-dialogue`，engine `model`，`modes: []`，`当前不可用`）；明确边界「模型服务配置」「API 密钥管理」「OCR / 视觉识别」「云同步」尚未配置，不模拟对话或识别结果。
+- **推荐解释引擎**（`pipelines/sommelier/recommendation.py` 新增 `EXPLANATION_META`、`build_recommendation_explanation()`；`recommend_wines()` 为每条结果附加 `explanation` 字段，加法式扩展不破坏既有返回结构）：
+  - **数据来源**：区分 `grape`（`data/seed/grapes.json / grapes-*.json`）与 `appellation`（`data/seed/appellations-*.json` / `attributes.styles`），附参与字段清单与「不含具体酒款、年份、价格、评分或奖项」口径声明。
+  - **规则**：五维逐一输出偏好、候选实际值、权重、得分、状态（`matched / partial / mismatch / neutral-unselected / neutral-missing`，中文标签由导出元数据提供）与解释文本；未选偏好按中性 0.50、候选缺字段按中性 0.50 并计入缺口。
+  - **置信度**：确定公式 `0.6 × (有数据维度 / 5) + 0.4 × (已选偏好 / 5)`，阈值 ≥0.80 高 / ≥0.65 中 / 其余低；显式披露「只表示匹配依据充分度，不是酒款品质评分，也不是统计概率」。
+  - **缺口**：逐维缺失/未选偏好列表 + 3 条全局口径缺口（无具体酒款、未接入大语言模型/无外部数据、匹配度非品质/性价比）。
+- **TS 同构镜像**（新增 `apps/site/src/lib/sommelier-explain.ts`）：`buildRecommendationExplanation(wine, prefs, meta, weights?)` 只实现确定性打分与文本格式化，标签/权重/阈值/口径全部读取导出的 `recommendation_explanation` 元数据，不手写第二份状态；`lib/data.ts` 扩展 `SommelierCapability` 与 `SommelierAdvice` 类型及默认值。
+- **Web UI 诚实呈现**：
+  - `SommelierApp.tsx`：顶部新增「六大能力入口 · 快捷切换」网格（直接读取 `advice.capabilities`）；5 个已交付卡片可点击切换至对应模式，规划中卡片为不可点击虚线 `div`（`aria-label="规划中能力：…"`，显示「规划中 · 模型对话」「当前不可用：仅保留规划说明，不模拟对话或识别结果」）；每条推荐新增默认展开的「推荐解释：数据来源 / 规则 / 置信度 / 缺口」四字段面板，实时调用 `buildRecommendationExplanation()`。
+  - `/sommelier/` 服务端页面：新增「六大能力入口：已交付规则引擎 vs 规划中模型对话」两栏列表（5 项已交付 / 1 项规划中），能力边界列表补四字段说明，下一步规划文案统一为「规划中 · 模型对话」。
+- **文档与矩阵**：
+  - `docs/sommelier/AI_SOMMELIER_PLAN.md` 升级至 2.0 / 2026-12-21：候选数修正为 247（108 品种 + 139 产区）、六大能力入口矩阵（交付 vs 规划）、四字段推荐解释与置信度公式、诚实边界表。
+  - `docs/product/feature-status.yaml`：`last_updated` → 2026-12-21；`recommendation-engine` 候选口径修正为 247；新增 `recommendation-explanation`、`six-capability-entries`（completed/verified）；更新 `ai-sommelier-integration`、`label-interpretation`、`real-llm-chat` 的诚实边界。修复 `scripts/generate_feature_status.py` 的 `Feature` 接口缺少 YAML 既有字段 `resolution_note?: string` 导致生成文件类型报错的问题（`astro check` 回到 0 错误），重新生成 `feature-status.generated.ts`。
+- **测试**：新增 `tests/test_sommelier_r28.py`（45 项：元数据权重/阈值/状态标签、四字段结构、品种与产区来源、稀疏候选 `appellation-rutherglen` 缺字段缺口、未选偏好、partial/mismatch 得分、甜度 0.3/0.7/1.0 与配餐 0.8、自定义权重回显、全部 247 候选规则/缺口守恒、`recommend_wines` 附带解释与独立调用一致、六大能力交付/规划分层与 8 模式覆盖、载荷与镜像一致、页面/文档/特性矩阵契约、禁用字符串与 WCAG 下限）；新增 `apps/site/tests/sommelier-explain.test.ts`（11 项 Node 测试，与 Python 夹具同值）。
+
+**修改文件**：`pipelines/sommelier/advisor.py`、`pipelines/sommelier/recommendation.py`、`data/seed/sommelier-advice.json`、`apps/site/public/data/sommelier-advice.json`、`apps/site/src/lib/data.ts`、`apps/site/src/lib/sommelier-explain.ts`（新）、`apps/site/src/components/SommelierApp.tsx`、`apps/site/src/pages/sommelier/index.astro`、`docs/sommelier/AI_SOMMELIER_PLAN.md`、`docs/product/feature-status.yaml`、`scripts/generate_feature_status.py`、`apps/site/src/lib/feature-status.generated.ts`、`tests/test_sommelier_r28.py`（新）、`apps/site/tests/sommelier-explain.test.ts`（新）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**验证**：
+- `python3 -m pipelines.cli validate` OK · Python 测试 **546/546** OK（501 + 45）· 站内 Node 测试 **28/28** OK（17 + 11）。
+- `astro check` 0 错误（8 hints）· `SITE_BASE=/uWine npm run build` 构建 **569 页** · `scripts/check_links.py` **27,008** 内链 0 断链。
+- 构建产物：`/sommelier/index.html` 含六大能力入口章节（5 已交付 / 1 规划中）、推荐解释四字段与「未接入大语言模型」诚实说明；`id="capabilities-heading"` 全页唯一。
+- Playwright 明/暗 × 2 视口（1440/390）共 4 组合：5 个已交付能力按钮 + 1 个规划中不可点击卡片、规划中卡片无按钮、`aria-label` 命中；点击「餐酒搭配实验室」切换 `#panel-pairing` 且 `aria-selected=true`；应用「牛排晚餐」并点击「获取推荐」后，默认展开的推荐解释显示数据来源/规则/置信度/缺口且命中品种来源与规则文本；横向溢出 0、JS 错误 0。

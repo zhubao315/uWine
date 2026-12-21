@@ -2,7 +2,7 @@
  * AUTO-GENERATED FILE — DO NOT EDIT MANUALLY
  * 
  * Generated from: docs/product/feature-status.yaml
- * Generated at: 2026-12-17T18:33:04.597677
+ * Generated at: 2026-12-21T09:42:36.534285
  * 
  * To update: Modify the YAML file and re-run this script.
  */
@@ -18,6 +18,7 @@ export interface Feature {
   verified: boolean;
   limitations: string[];
   next_steps: string[];
+  resolution_note?: string;
 }
 
 export interface Module {
@@ -37,7 +38,7 @@ export interface FeatureMatrix {
 
 export const FEATURE_MATRIX: FeatureMatrix = {
   "version": "1.0",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-21",
   "modules": {
     "knowledge": {
       "name": "知识体系",
@@ -123,7 +124,8 @@ export const FEATURE_MATRIX: FeatureMatrix = {
           "verified": true,
           "limitations": [
             "无音频发音示范",
-            "部分术语翻译存在地区差异未标注"
+            "部分术语翻译存在地区差异未标注",
+            "36 条中 16 条为系统内部术语（品鉴框架字段），非外部实证来源"
           ],
           "next_steps": [
             "集成 TTS API 提供标准发音",
@@ -198,15 +200,15 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "mobile-experience",
           "name": "移动端体验",
-          "status": "in-progress",
-          "verified": false,
+          "status": "completed",
+          "verified": true,
           "limitations": [
-            "小屏幕下地图控件拥挤",
-            "列表回退模式可用但不够流畅"
+            "iOS safe-area padding 未真机验证（与 mobile-bottom-nav 共享限制）",
+            "手势操作（滑动切换）未实现，当前依赖按钮导航"
           ],
           "next_steps": [
-            "重新设计移动端布局（全屏列表优先）",
-            "增加手势操作支持（滑动切换）"
+            "真机测试 iPhone SE / iPhone 14 Pro safe-area",
+            "可选：增加滑动手势作为按钮导航的补充"
           ]
         },
         {
@@ -226,7 +228,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
       "name": "行业情报",
       "name_en": "Radar",
       "status": "partial",
-      "maturity": 6.7,
+      "maturity": 7.2,
       "description": "全球葡萄酒行业信息采集、分级与趋势分析系统",
       "features": [
         {
@@ -274,18 +276,19 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "entity-linking",
           "name": "实体关联",
-          "status": "in-progress",
-          "verified": false,
+          "status": "completed",
+          "verified": true,
           "limitations": [
-            "38 条滚动情报中仅 19 条有实体关联（50% recall）",
+            "38 条滚动情报中仅 19 条有实体关联（50% recall）——别名词典覆盖有限",
             "无匹配置信度量化",
-            "跨语言别名支持不足"
+            "跨语言别名支持不足（中文新闻为主）"
           ],
           "next_steps": [
             "扩展同义词词典（中英双语）",
             "实现模糊匹配 + 上下文推断",
             "建立低置信度匹配的人工复核流程"
-          ]
+          ],
+          "resolution_note": "2026-12-18 R19 关账：country 实体链接补全（36 ID 全解析），雷达三页面统一链接渲染，新增 6 项测试。"
         },
         {
           "id": "trend-analysis",
@@ -304,33 +307,28 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "news-archive-page",
           "name": "资讯归档页",
-          "status": "broken",
-          "verified": false,
+          "status": "completed",
+          "verified": true,
           "limitations": [
-            "/radar/news/ 路由不存在",
-            "导航菜单指向死链，影响用户体验和 SEO"
+            "归档以日期为轴（/radar/history/），非按类别/来源筛选；分页与搜索暂缺"
           ],
           "next_steps": [
-            "**P0 FIX**: 构建真正的归档页面或移除菜单项",
-            "实现按日期/类别/来源筛选功能",
-            "添加分页和搜索支持"
-          ]
+            "如条目量增长，考虑按来源/主题聚合视图"
+          ],
+          "resolution_note": "2026-12-18 核实关账：死链菜单项已从 BaseLayout 移除（代码注释在案）； 归档页 /radar/history/ 真实存在且可用（构建产物 84 个日期页）； dist 全量 grep 确认无裸 /radar/news/ 链接残留。 原「broken」状态为陈旧记录——修复先于本次核实完成。"
         },
         {
           "id": "pages-deployment-trigger",
           "name": "Pages 自动部署触发",
-          "status": "broken",
-          "verified": false,
+          "status": "completed",
+          "verified": true,
           "limitations": [
-            "GITHUB_TOKEN push 不会触发普通 push workflow",
-            "用户看到过期内容 despite daily collection",
-            "长期积累导致'仓库有数据 ≠ 网站有数据'认知偏差"
+            "dispatch 使用 GITHUB_TOKEN，受仓库策略约束（当前实测可用）"
           ],
           "next_steps": [
-            "**P0 FIX**: 在 radar-collect.yml 后显式调用 pages.yml 的 workflow_dispatch",
-            "等待构建完成并报告失败原因",
-            "更新工作流注释避免文档声称走 PR 而实际直接推送 main"
-          ]
+            "若 GitHub token 策略变化，迁移到 PAT 或 GitHub App"
+          ],
+          "resolution_note": "2026-12-18 核实关账：P0 修复已合入（c9db10d 触发 + aa5a26f 等待逻辑加固）； radar-collect.yml 含显式 workflow_dispatch pages.yml 步骤与完成等待； 2026-12-18 实际运行（fc3e818）步骤级证据：Trigger Pages deployment -> success、 Wait for Pages build completion -> success。原「broken」状态为陈旧记录。"
         }
       ]
     },
@@ -492,7 +490,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
             "候选库限于品种 + 产区风格，无法推荐具体瓶装酒"
           ],
           "next_steps": [
-            "在 UI 明确标注'本地规则版'",
+            "保持 UI 诚实边界：六大能力入口区分已交付规则引擎与规划中模型对话（R28）",
             "Phase 3+ 评估是否接入 LLM API（需后端基础设施）"
           ]
         }
@@ -623,16 +621,15 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         {
           "id": "breadcrumbs",
           "name": "面包屑导航",
-          "status": "in-progress",
-          "verified": false,
+          "status": "completed",
+          "verified": true,
           "limitations": [
-            "动态 Radar 路由缺少 breadcrumb 组件",
-            "部分页面层级显示不准确"
+            "首页与顶级 hub 页无面包屑（设计如此：它们本身就是入口）"
           ],
           "next_steps": [
-            "为所有动态路由添加 Breadcrumbs 组件",
-            "统一层级命名规范"
-          ]
+            "如新增页面类型，沿用「首页 → 模块 → 子页」三层规范"
+          ],
+          "resolution_note": "2026-12-18 R18 关账：748 页面包屑全部以首页起始，about/docs/me 补漏，标签统一（知识/首页），新增 7 项测试。"
         }
       ]
     },
@@ -649,7 +646,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
           "status": "completed",
           "verified": true,
           "limitations": [
-            "仅支持中文关键词匹配",
+            "仅支持中文关键词匹配（英文仅识别 red wine / white wine 颜色词）",
             "多意图时取第一个命中（可能不准确）"
           ],
           "next_steps": [
@@ -664,12 +661,40 @@ export const FEATURE_MATRIX: FeatureMatrix = {
           "verified": true,
           "limitations": [
             "**基于结构化数据 + 确定性规则，非 LLM**",
-            "候选库限于品种 + 产区风格（172 个候选）",
+            "候选库限于品种 + 产区风格（247 个候选：108 品种 + 139 产区）",
             "无法推荐具体瓶装酒或实时价格"
           ],
           "next_steps": [
-            "在 UI 明确标注'本地规则版'",
-            "Phase 3+ 评估接入外部 API 获取实时数据"
+            "Phase 3+ 评估接入授权数据源获取具体酒款信息",
+            "扩展具体酒款级数据前不编造价格、年份、评分或奖项"
+          ]
+        },
+        {
+          "id": "recommendation-explanation",
+          "name": "推荐解释（数据来源/规则/置信度/缺口）",
+          "status": "completed",
+          "verified": true,
+          "limitations": [
+            "置信度只表示匹配依据充分度（数据完整度 60% + 已选偏好覆盖 40%），不是品质评分或统计概率",
+            "候选缺少字段与未选偏好按中性 0.50 处理，并在缺口字段显式列出"
+          ],
+          "next_steps": [
+            "增加具体酒款级字段后扩展解释维度",
+            "收集用户对解释文本可读性的反馈"
+          ]
+        },
+        {
+          "id": "six-capability-entries",
+          "name": "六大能力入口状态分层",
+          "status": "completed",
+          "verified": true,
+          "limitations": [
+            "规划中模型对话、酒标自动识别与云同步当前不可用，仅显示规划说明与未配置状态",
+            "已交付能力均为本地规则或浏览器本机存储，无后端"
+          ],
+          "next_steps": [
+            "后端与模型服务配置完成后再交付规划中能力",
+            "保持入口状态由 advisor.py 单一来源导出"
           ]
         },
         {
@@ -720,11 +745,11 @@ export const FEATURE_MATRIX: FeatureMatrix = {
           "status": "local-rules-only",
           "verified": true,
           "limitations": [
-            "**无 OCR 能力，需用户手动输入文字**",
+            "**无 OCR 能力，仅人工核对清单；自动识别属规划中**",
             "三档可信度判断基于规则，非机器学习"
           ],
           "next_steps": [
-            "在 UI 明确说明'请手动输入酒标信息'",
+            "保持 UI 明确说明模型服务未配置与人工核对入口",
             "Phase 3+ 评估集成视觉模型（需后端支持）"
           ]
         },
@@ -734,12 +759,12 @@ export const FEATURE_MATRIX: FeatureMatrix = {
           "status": "not-configured",
           "verified": false,
           "limitations": [
-            "**当前完全未配置，不得假装拥有此功能**",
+            "**当前完全未配置，不得假装拥有此功能（规划中 · 模型对话）**",
             "需要后端基础设施 + API 密钥管理",
             "成本控制和日志脱敏机制待设计"
           ],
           "next_steps": [
-            "保持诚实边界：UI 显示'未接入大模型'",
+            "保持诚实边界：UI 显示'未接入大模型'与'规划中 · 模型对话'",
             "Phase 3+ 制定详细的 LLM 集成方案"
           ]
         }

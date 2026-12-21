@@ -1,5 +1,6 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
+import type { RecommendationExplanationMeta } from './sommelier-explain';
 
 /**
  * Single source of truth: repo-level data/ (see ../../../data).
@@ -869,6 +870,21 @@ export interface SommelierLabelField {
   caution: string;
 }
 
+/** R28: one of the six AI Sommelier capability entries (exported by advisor.py). */
+export interface SommelierCapability {
+  id: string;
+  label: string;
+  summary: string;
+  status: 'delivered' | 'planned';
+  status_label: string;
+  engine: 'rules' | 'local' | 'model' | string;
+  engine_label: string;
+  availability: string;
+  modes: string[];
+  features: string[];
+  limits: string[];
+}
+
 export interface SommelierAdvice {
   version: number;
   generated_from: string;
@@ -886,6 +902,8 @@ export interface SommelierAdvice {
   pairing_principles: Record<string, SommelierPairingPrinciple>;
   tasting_framework: Record<string, SommelierTastingSection>;
   label_checklist: SommelierLabelField[];
+  capabilities: SommelierCapability[];
+  recommendation_explanation: RecommendationExplanationMeta;
 }
 
 const EMPTY_SOMMELIER_ADVICE: SommelierAdvice = {
@@ -900,6 +918,25 @@ const EMPTY_SOMMELIER_ADVICE: SommelierAdvice = {
   pairing_principles: {},
   tasting_framework: {},
   label_checklist: [],
+  capabilities: [],
+  recommendation_explanation: {
+    dimensions: [],
+    confidence: {
+      formula: '',
+      thresholds: { high: 0.8, medium: 0.65 },
+      labels: {},
+      disclosure: '',
+    },
+    data_sources: {
+      grape: { label: '', path: '', fields: [] },
+      appellation: { label: '', path: '', fields: [] },
+    },
+    status_labels: {},
+    value_labels: {},
+    food_labels: {},
+    source_caveat: '',
+    global_gaps: [],
+  },
 };
 
 export function getSommelierAdvice(): SommelierAdvice {

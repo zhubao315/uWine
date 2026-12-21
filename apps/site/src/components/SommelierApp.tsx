@@ -5,6 +5,7 @@ import type {
   SommelierCandidate,
   SommelierPairingPrinciple,
 } from '../lib/data';
+import { buildRecommendationExplanation } from '../lib/sommelier-explain';
 
 /**
  * AI 诗酒师 (AI Sommelier) — uWine's core product UI.
@@ -970,6 +971,73 @@ export default function SommelierApp({ base }: Props) {
 
   return (
     <div>
+      {/* R28: six capability entries — delivered local rules vs planned model dialogue */}
+      <section className="mb-6" aria-label="六大能力入口快捷切换">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 className="font-display text-xl font-bold text-ink">六大能力入口 · 快捷切换</h2>
+          <p className="text-xs text-ink/80">
+            已交付：本地规则引擎 / 本机存储（离线可用） · 规划中：模型对话（模型服务未配置）
+          </p>
+        </div>
+        <div className="mt-3 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+          {advice.capabilities.map((cap) => {
+            const delivered = cap.status === 'delivered';
+            const target = cap.modes[0] as Mode | undefined;
+            const content = (
+              <>
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <span className="font-display text-base font-bold text-vine-dark">{cap.label}</span>
+                  <span
+                    className={
+                      delivered
+                        ? 'rounded bg-vine/10 px-2 py-0.5 text-[11px] font-semibold text-vine-dark'
+                        : 'rounded bg-parchment px-2 py-0.5 text-[11px] font-semibold text-ink'
+                    }
+                  >
+                    {cap.status_label}
+                  </span>
+                </div>
+                <p className="mt-1 text-xs text-ink/80">{cap.summary}</p>
+                <p className="mt-2 text-[11px] text-ink/78">
+                  引擎：{cap.engine_label} · {cap.availability}
+                </p>
+                <ul className="mt-2 list-disc space-y-0.5 pl-4 text-xs text-ink/80">
+                  {cap.features.map((f) => <li key={f}>{f}</li>)}
+                </ul>
+                <p className="mt-2 text-[11px] text-ink/78">边界：{cap.limits.join(' ')}</p>
+              </>
+            );
+            if (delivered && target) {
+              return (
+                <button
+                  key={cap.id}
+                  type="button"
+                  onClick={() => setMode(target)}
+                  className="rounded-lg border border-sun/70 bg-white/70 p-4 text-left transition hover:border-vine-dark hover:bg-white"
+                >
+                  {content}
+                  <span className="mt-2 block text-xs font-semibold text-vine-dark">
+                    进入：{cap.modes.map((m) => MODES.find((x) => x.id === m)?.label ?? m).join(' / ')} →
+                  </span>
+                </button>
+              );
+            }
+            return (
+              <div
+                key={cap.id}
+                className="rounded-lg border border-dashed border-sun bg-parchment/60 p-4"
+                aria-label={`规划中能力：${cap.label}`}
+              >
+                {content}
+                <p className="mt-2 text-xs font-semibold text-ink">
+                  当前不可用：仅保留规划说明，不模拟对话或识别结果。
+                </p>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
       {/* Ask box — deterministic local routing, disclosed as not an LLM */}
       <section className="rounded-lg border border-vine-dark/30 bg-vine/10 p-5" aria-labelledby="ask-heading">
         <h2 id="ask-heading" className="font-display text-xl font-bold text-ink">问问 AI 诗酒师</h2>
@@ -1178,6 +1246,7 @@ export default function SommelierApp({ base }: Props) {
               <p className="mt-3 text-xs text-ink/78">
                 打分维度：酒体 30% · 单宁 20% · 酸度 15% · 甜度 10% · 食物搭配 25%；
                 未选择的维度按中性（0.5）处理，不臆测。匹配度只表示与你的偏好一致，不代表酒款品质或价格。
+                每条推荐附「推荐解释」四字段：数据来源 / 规则 / 置信度 / 缺口。
               </p>
               {recNotice && (
                 <p className="mt-2 text-sm font-semibold text-vine-dark" role="status">
@@ -1209,6 +1278,16 @@ export default function SommelierApp({ base }: Props) {
                       const w = rec.wine;
                       const sv = advice ? servingView(advice, w.id) : null;
                       const poemForWine = advice?.poetry[w.id];
+                      const explanation = buildRecommendationExplanation(
+                        w,
+                        {
+                          body: prefs.body,
+                          tannin: prefs.tannin,
+                          acidity: prefs.acidity,
+                          food_pairing: prefs.food,
+                        },
+                        advice.recommendation_explanation,
+                      );
                       return (
                         <li key={w.id} className="rounded-lg border border-sun/70 bg-white/85 p-4">
                           <div className="flex items-baseline justify-between gap-2">
@@ -1250,6 +1329,66 @@ export default function SommelierApp({ base }: Props) {
                               </details>
                             </div>
                           )}
+
+                          <details className="mt-3 rounded border border-sun/70 bg-white/70 p-3 text-xs" open>
+                            <summary className="cursor-pointer text-sm font-semibold text-vine-dark">
+                              推荐解释：数据来源 / 规则 / 置信度 / 缺口
+                            </summary>
+                            <dl className="mt-2 grid gap-2">
+                              <div>
+                                <dt className="font-semibold text-vine-dark">数据来源</dt>
+                                <dd className="text-ink/80">
+                                  {explanation.data_source.label}（{explanation.data_source.path}）
+                                  <br />
+                                  参与字段：{explanation.data_source.fields.join('、')}
+                                  <br />
+                                  {explanation.data_source.caveat}
+                                </dd>
+                              </div>
+                              <div>
+                                <dt className="font-semibold text-vine-dark">规则</dt>
+                                <dd>
+                                  <ul className="mt-1 space-y-1 text-ink/80">
+                                    {explanation.rules.map((rule) => (
+                                      <li key={rule.dimension}>
+                                        <span className="rounded bg-parchment px-1.5 py-0.5 text-[11px] font-semibold text-ink">
+                                          {advice.recommendation_explanation.status_labels[rule.status] ?? rule.status}
+                                        </span>{' '}
+                                        {rule.text}
+                                      </li>
+                                    ))}
+                                  </ul>
+                                </dd>
+                              </div>
+                              <div>
+                                <dt className="font-semibold text-vine-dark">置信度</dt>
+                                <dd className="text-ink/80">
+                                  {explanation.confidence.label} · {explanation.confidence.basis}
+                                  <br />
+                                  公式：{advice.recommendation_explanation.confidence.formula}；阈值：≥
+                                  {' '}{advice.recommendation_explanation.confidence.thresholds.high.toFixed(2)} 高 / ≥
+                                  {' '}{advice.recommendation_explanation.confidence.thresholds.medium.toFixed(2)} 中
+                                  <br />
+                                  {explanation.confidence.disclosure}
+                                </dd>
+                              </div>
+                              <div>
+                                <dt className="font-semibold text-vine-dark">缺口</dt>
+                                <dd className="text-ink/80">
+                                  {explanation.gaps.length > 0 ? (
+                                    <ul className="mt-1 list-disc space-y-0.5 pl-4">
+                                      {explanation.gaps.map((gap) => <li key={gap}>{gap}</li>)}
+                                    </ul>
+                                  ) : (
+                                    <p className="mt-1">本次所选维度均有候选数据，无数据缺口。</p>
+                                  )}
+                                  <ul className="mt-1 list-disc space-y-0.5 pl-4 text-ink/78">
+                                    {explanation.global_gaps.map((gap) => <li key={gap}>{gap}</li>)}
+                                  </ul>
+                                </dd>
+                              </div>
+                            </dl>
+                          </details>
 
                           <div className="mt-2 flex flex-wrap gap-3">
                             <details className="text-sm">

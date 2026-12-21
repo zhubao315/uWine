@@ -1,5 +1,5 @@
 version: '1.0'
-last_updated: '2026-12-18'
+last_updated: '2026-12-21'
 modules:
   knowledge:
     name: 知识体系
@@ -331,7 +331,7 @@ modules:
       - 用户可能期待真正的 AI 对话能力
       - 候选库限于品种 + 产区风格，无法推荐具体瓶装酒
       next_steps:
-      - 在 UI 明确标注'本地规则版'
+      - 保持 UI 诚实边界：六大能力入口区分已交付规则引擎与规划中模型对话（R28）
       - Phase 3+ 评估是否接入 LLM API（需后端基础设施）
   network:
     name: 产业合作
@@ -434,7 +434,7 @@ cross_cutting:
       status: completed
       verified: true
       limitations:
-      - 仅支持中文关键词匹配
+      - 仅支持中文关键词匹配（英文仅识别 red wine / white wine 颜色词）
       - 多意图时取第一个命中（可能不准确）
       next_steps:
       - 扩展英文关键词支持
@@ -445,11 +445,31 @@ cross_cutting:
       verified: true
       limitations:
       - '**基于结构化数据 + 确定性规则，非 LLM**'
-      - 候选库限于品种 + 产区风格（172 个候选）
+      - 候选库限于品种 + 产区风格（247 个候选：108 品种 + 139 产区）
       - 无法推荐具体瓶装酒或实时价格
       next_steps:
-      - 在 UI 明确标注'本地规则版'
-      - Phase 3+ 评估接入外部 API 获取实时数据
+      - Phase 3+ 评估接入授权数据源获取具体酒款信息
+      - 扩展具体酒款级数据前不编造价格、年份、评分或奖项
+    - id: recommendation-explanation
+      name: 推荐解释（数据来源/规则/置信度/缺口）
+      status: completed
+      verified: true
+      limitations:
+      - 置信度只表示匹配依据充分度（数据完整度 60% + 已选偏好覆盖 40%），不是品质评分或统计概率
+      - 候选缺少字段与未选偏好按中性 0.50 处理，并在缺口字段显式列出
+      next_steps:
+      - 增加具体酒款级字段后扩展解释维度
+      - 收集用户对解释文本可读性的反馈
+    - id: six-capability-entries
+      name: 六大能力入口状态分层
+      status: completed
+      verified: true
+      limitations:
+      - 规划中模型对话、酒标自动识别与云同步当前不可用，仅显示规划说明与未配置状态
+      - 已交付能力均为本地规则或浏览器本机存储，无后端
+      next_steps:
+      - 后端与模型服务配置完成后再交付规划中能力
+      - 保持入口状态由 advisor.py 单一来源导出
     - id: food-pairing-advice
       name: 餐酒搭配建议
       status: completed
@@ -485,19 +505,19 @@ cross_cutting:
       status: local-rules-only
       verified: true
       limitations:
-      - '**无 OCR 能力，需用户手动输入文字**'
+      - '**无 OCR 能力，仅人工核对清单；自动识别属规划中**'
       - 三档可信度判断基于规则，非机器学习
       next_steps:
-      - 在 UI 明确说明'请手动输入酒标信息'
+      - 保持 UI 明确说明模型服务未配置与人工核对入口
       - Phase 3+ 评估集成视觉模型（需后端支持）
     - id: real-llm-chat
       name: 真实 LLM 对话
       status: not-configured
       verified: false
       limitations:
-      - '**当前完全未配置，不得假装拥有此功能**'
+      - '**当前完全未配置，不得假装拥有此功能（规划中 · 模型对话）**'
       - 需要后端基础设施 + API 密钥管理
       - 成本控制和日志脱敏机制待设计
       next_steps:
-      - 保持诚实边界：UI 显示'未接入大模型'
+      - 保持诚实边界：UI 显示'未接入大模型'与'规划中 · 模型对话'
       - Phase 3+ 制定详细的 LLM 集成方案

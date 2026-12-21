@@ -24,6 +24,8 @@ from __future__ import annotations
 
 from typing import Any, Callable
 
+from pipelines.sommelier.recommendation import EXPLANATION_META
+
 # ---------------------------------------------------------------------------
 # Small helpers
 # ---------------------------------------------------------------------------
@@ -660,6 +662,97 @@ def classify_intent(text: str) -> dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
+# Six capability entries (R28)
+#
+# The AI Sommelier surface has six top-level capability entries. Five are
+# delivered locally (deterministic rules or browser-local storage); one is the
+# planned model-service lane (LLM dialogue / label OCR / cloud sync) and is
+# explicitly not configured. The UI renders these entries from the exported
+# payload so labels and status can never drift from the Python source.
+# ---------------------------------------------------------------------------
+
+SOMMELIER_CAPABILITIES: list[dict[str, Any]] = [
+    {
+        "id": "recommend",
+        "label": "智能选酒推荐",
+        "summary": "按颜色、酒体、单宁、酸度与食物结构匹配品种/产区风格，并展开四字段推荐解释。",
+        "status": "delivered",
+        "status_label": "已交付 · 本地规则引擎",
+        "engine": "rules",
+        "engine_label": "本地确定性规则引擎",
+        "availability": "离线可用",
+        "modes": ["recommend"],
+        "features": ["五维结构打分（权重公开）", "推荐解释：数据来源 / 规则 / 置信度 / 缺口", "同分多样性展开"],
+        "limits": ["候选为品种/产区风格级数据，不含具体酒款、年份、价格、评分或奖项。"],
+    },
+    {
+        "id": "pairing",
+        "label": "餐酒搭配实验室",
+        "summary": "从菜的结构类型出发，用酸度、单宁、酒体、甜度的化学与口感机制匹配并说明冲突。",
+        "status": "delivered",
+        "status_label": "已交付 · 本地规则引擎",
+        "engine": "rules",
+        "engine_label": "本地确定性规则引擎",
+        "availability": "离线可用",
+        "modes": ["pairing"],
+        "features": ["12 类食物结构", "匹配 / 冲突机制说明", "候选结构适配排序"],
+        "limits": ["不覆盖具体菜谱的调味、烹饪方式与个人耐受差异。"],
+    },
+    {
+        "id": "service-tasting",
+        "label": "侍酒与品鉴",
+        "summary": "风格级温度、杯型、醒酒与开瓶后建议；四段 21 字段品鉴框架与本机品鉴笔记。",
+        "status": "delivered",
+        "status_label": "已交付 · 本地规则引擎",
+        "engine": "rules",
+        "engine_label": "本地确定性规则引擎",
+        "availability": "离线可用",
+        "modes": ["service", "tasting"],
+        "features": ["侍酒建议带理由与边界", "醒酒时间不按年份机械推算", "品鉴笔记仅存本机"],
+        "limits": ["风格级建议，不判断具体瓶中状态；品鉴记录不上传、不云同步。"],
+    },
+    {
+        "id": "poetry",
+        "label": "诗酒表达",
+        "summary": "只从候选真实结构与香气属性取词，并明确标注风格化表达、不是品鉴结论。",
+        "status": "delivered",
+        "status_label": "已交付 · 本地规则引擎",
+        "engine": "rules",
+        "engine_label": "本地确定性规则引擎",
+        "availability": "离线可用",
+        "modes": ["poetry"],
+        "features": ["属性取词与依据列出", "禁用空泛套话", "非品鉴结论声明"],
+        "limits": ["模板化生成，不宣称原创诗句或对具体酒款的品鉴判断。"],
+    },
+    {
+        "id": "cellar-label-academy",
+        "label": "酒窖、酒标与学院",
+        "summary": "本机酒窖与品鉴记录（localStorage）；酒标人工核对清单与三档可信度；学习路径与边界。",
+        "status": "delivered",
+        "status_label": "已交付 · 本机能力",
+        "engine": "local",
+        "engine_label": "本机浏览器能力（无后端）",
+        "availability": "本机可用",
+        "modes": ["cellar", "label", "academy"],
+        "features": ["酒窖/品鉴本机存储", "酒标人工核对清单（无 OCR）", "14 个学习模块路径"],
+        "limits": ["无账户与云同步；酒标照片自动识别未配置模型服务，不假装识别成功。"],
+    },
+    {
+        "id": "model-dialogue",
+        "label": "自然语言对话与酒标识别",
+        "summary": "规划中的大语言模型自由对话、酒标照片 OCR / 视觉识别与云同步。",
+        "status": "planned",
+        "status_label": "规划中 · 模型对话",
+        "engine": "model",
+        "engine_label": "规划中模型服务（当前未配置）",
+        "availability": "当前不可用",
+        "modes": [],
+        "features": ["大语言模型多轮对话", "酒标照片 OCR / 视觉识别", "账户与云端同步"],
+        "limits": ["无后端与模型服务配置；密钥管理、成本控制与隐私设计待完成。", "当前仅提供本地关键词路由跳转与人工酒标清单，不提供假的对话或识别结果。"],
+    },
+]
+
+# ---------------------------------------------------------------------------
 # Payload builder
 # ---------------------------------------------------------------------------
 
@@ -696,4 +789,6 @@ def build_advice_payload(candidates: list[dict[str, Any]]) -> dict[str, Any]:
         "pairing_principles": PAIRING_PRINCIPLES,
         "tasting_framework": TASTING_FRAMEWORK,
         "label_checklist": LABEL_CHECKLIST,
+        "capabilities": SOMMELIER_CAPABILITIES,
+        "recommendation_explanation": EXPLANATION_META,
     }

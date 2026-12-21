@@ -77,6 +77,7 @@ export interface Feature {
   verified: boolean;
   limitations: string[];
   next_steps: string[];
+  resolution_note?: string;
 }
 
 export interface Module {
