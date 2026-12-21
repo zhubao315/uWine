@@ -6,6 +6,8 @@ import type {
   SommelierPairingPrinciple,
 } from '../lib/data';
 import { buildRecommendationExplanation } from '../lib/sommelier-explain';
+import { SommelierGlyph, capabilityGlyph } from './sommelier/SommelierGlyph';
+import { ServingGauge } from './sommelier/ServingGauge';
 
 /**
  * AI 诗酒师 (AI Sommelier) — uWine's core product UI.
@@ -488,6 +490,8 @@ function loadCellar(): CellarEntry[] {
 
 interface ServingView {
   tempLabel: string;
+  tempMin: number;
+  tempMax: number;
   tempNote: string;
   glassName: string;
   glassWhy: string;
@@ -503,6 +507,8 @@ function servingView(advice: SommelierAdvice, id: string): ServingView | null {
   const decantParts = (advice.serving_text.decant[code.d] ?? '').split('|');
   return {
     tempLabel: `${code.t[0]}–${code.t[1]}°C`,
+    tempMin: code.t[0],
+    tempMax: code.t[1],
     tempNote: advice.serving_text.temp_note[code.tc] ?? '',
     glassName: glassParts[0] ?? '',
     glassWhy: glassParts[1] ?? '',
@@ -986,7 +992,10 @@ export default function SommelierApp({ base }: Props) {
             const content = (
               <>
                 <div className="flex flex-wrap items-start justify-between gap-2">
-                  <span className="font-display text-base font-bold text-vine-dark">{cap.label}</span>
+                  <span className="flex items-center gap-2">
+                    <SommelierGlyph kind={capabilityGlyph(cap.id)} size={24} />
+                    <span className="font-display text-base font-bold text-vine-dark">{cap.label}</span>
+                  </span>
                   <span
                     className={
                       delivered
@@ -1315,6 +1324,7 @@ export default function SommelierApp({ base }: Props) {
                             <div className="mt-3 rounded border border-sun/70 bg-parchment/70 px-3 py-2 text-sm text-ink/85">
                               <span className="font-semibold text-ink">侍酒（风格级）：</span>
                               {sv.tempLabel} · {sv.glassName} · {sv.decantLabel}
+                              <ServingGauge min={sv.tempMin} max={sv.tempMax} glass={sv.glassName} decant={sv.decantLabel} compact />
                               <details className="mt-1 text-xs">
                                 <summary className="cursor-pointer font-medium text-vine-dark hover:underline">
                                   查看侍酒细节与边界
@@ -1646,6 +1656,9 @@ export default function SommelierApp({ base }: Props) {
                   <div className="rounded border border-sun/70 bg-white/85 p-4">
                     <p className="text-xs font-semibold uppercase tracking-wide text-ink/78">侍酒温度</p>
                     <p className="mt-1 font-display text-2xl font-bold text-vine-dark">{service.tempLabel}</p>
+                    <div className="mt-2">
+                      <ServingGauge min={service.tempMin} max={service.tempMax} glass={service.glassName} decant="" />
+                    </div>
                     <p className="mt-1 text-sm text-ink/80">{service.tempNote}</p>
                   </div>
                   <div className="rounded border border-sun/70 bg-white/85 p-4">

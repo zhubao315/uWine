@@ -15,6 +15,21 @@ const appellationCount = candidates.length - grapeCount;
 const capabilities = advice.capabilities ?? [];
 const deliveredCapabilities = capabilities.filter((c) => c.status === 'delivered');
 const plannedCapabilities = capabilities.filter((c) => c.status !== 'delivered');
+
+// Serving visuals come from the same exported payload the engine uses.
+const servingCodes = Object.values(advice.serving);
+const tempMin = servingCodes.length ? Math.min(...servingCodes.map((c) => c.t[0])) : 0;
+const tempMax = servingCodes.length ? Math.max(...servingCodes.map((c) => c.t[1])) : 0;
+const splitText = (text: string) => {
+  const [name, ...rest] = text.split('|');
+  return { name, why: rest.join('|') };
+};
+const glassRows = Object.entries(advice.serving_text.glass).map(([code, text]) => ({ code, ...splitText(text) }));
+const decantRows = Object.entries(advice.serving_text.decant).map(([code, text]) => ({ code, ...splitText(text) }));
+const SCALE_MIN = 4;
+const SCALE_MAX = 22;
+const scaleX = (t: number) => ((t - SCALE_MIN) / (SCALE_MAX - SCALE_MIN)) * 720;
+const tempTicks = [4, 8, 12, 16, 20, 22].map((t) => ({ t, x: scaleX(t) }));
 ---
 
 <BaseLayout
@@ -118,6 +133,58 @@ const plannedCapabilities = capabilities.filter((c) => c.status !== 'delivered')
           ))}
         </ul>
       </div>
+    </div>
+  </section>
+
+  <section class="mt-10" aria-labelledby="visual-reference-heading">
+    <h2 id="visual-reference-heading" class="font-display text-2xl font-bold text-ink">侍酒视觉参考</h2>
+    <p class="mt-1 max-w-3xl text-sm text-ink/75">
+      杯型、醒酒路径与温度刻度都来自生成侍酒师建议的同一份数据（sommelier-advice.json）；温度是多款风格的汇总区间，不是某一瓶酒的测量值。
+    </p>
+
+    <div class="mt-4 rounded-lg border border-sun bg-parchment/50 p-4">
+      <h3 class="font-display text-lg font-bold text-ink">侍酒温度刻度 <span class="font-sans text-sm font-normal text-ink/75">{tempMin}–{tempMax}°C（全部候选汇总）</span></h3>
+      <svg viewBox="0 0 760 78" class="mt-2 h-auto w-full" role="img" aria-label={`侍酒温度刻度：4 到 22 摄氏度，全部候选的风格级建议区间为 ${tempMin} 到 ${tempMax} 摄氏度`}>
+        <rect x="20" y="26" width="720" height="14" rx="7" fill="rgb(var(--c-sun) / 0.25)" />
+        <rect x={20 + scaleX(tempMin)} y="26" width={Math.max(6, scaleX(tempMax) - scaleX(tempMin))} height="14" rx="7" fill="rgb(var(--c-vine))" />
+        {tempTicks.map((tick) => (
+          <g>
+            <line x1={20 + tick.x} y1="40" x2={20 + tick.x} y2="46" stroke="rgb(var(--c-ink) / 0.55)" />
+            <text x={20 + tick.x} y="60" text-anchor="middle" font-size="10" fill="rgb(var(--c-ink) / 0.72)">{tick.t}°</text>
+          </g>
+        ))}
+        <text x="20" y="18" font-size="10" fill="rgb(var(--c-ink) / 0.72)">低温 · 起泡/白/甜</text>
+        <text x="740" y="18" text-anchor="end" font-size="10" fill="rgb(var(--c-ink) / 0.72)">高温 · 饱满红</text>
+      </svg>
+      <p class="text-xs text-ink/72">刻度只表示温度高低与汇总区间；每款酒的具体建议在推荐结果与侍酒工具中显示。</p>
+    </div>
+
+    <div class="mt-4 grid gap-4 md:grid-cols-2">
+      <article class="rounded-lg border border-sun bg-white/70 p-4">
+        <h3 class="font-display text-lg font-bold text-ink">杯型对照（{glassRows.length}）</h3>
+        <ul class="mt-2 space-y-2 text-sm">
+          {glassRows.map((g) => (
+            <li class="border-l-2 border-sun pl-3">
+              <span class="font-semibold text-ink">{g.name}</span>
+              <span class="block text-xs text-ink/78">{g.why}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-2 text-xs text-ink/72">杯型是风格级建议；没有实物图片时不放示意图冒充真实杯具。</p>
+      </article>
+
+      <article class="rounded-lg border border-sun bg-white/70 p-4">
+        <h3 class="font-display text-lg font-bold text-ink">醒酒 / 换瓶路径（{decantRows.length}）</h3>
+        <ul class="mt-2 space-y-2 text-sm">
+          {decantRows.map((d) => (
+            <li class="border-l-2 border-sun pl-3">
+              <span class="font-semibold text-ink">{d.name}</span>
+              <span class="block text-xs text-ink/78">{d.why}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-2 text-xs text-ink/72">醒酒时间不按年份机械推算；开瓶后先闻香再决定。</p>
+      </article>
     </div>
   </section>
 

@@ -1189,3 +1189,31 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：无产区动态地图（缺底图/地理许可资产）；无价格趋势（无可比价格序列）；来源类型分布仅 2 类（专业媒体、发现源）。
 
 **下一轮**：R51 AI 侍酒师视觉系统。
+
+---
+
+## R51 — AI 侍酒师视觉系统：能力图形、侍酒温度刻度与杯型/醒酒参考（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 10 轮（AI 侍酒师）。验收：产品视觉识别、科学准确、未交付能力不伪装。
+
+**完成**：
+- **能力图形系统**（新增 `components/sommelier/SommelierGlyph.tsx`）：6 种原创线稿对应六大能力入口（推荐/配餐/侍酒品鉴/诗酒/酒窖酒标学院/模型对话），由 capability id 映射；全部 `aria-hidden`、`currentColor`、无位图、无外链。
+- **侍酒温度刻度**（新增 `components/sommelier/ServingGauge.tsx`）：把引擎导出的风格级温度区间画在固定 4–22°C 刻度上（色带 + 刻度 + 杯型/醒酒标签），`role="img"` + 完整 `aria-label`，并明示「风格级区间 · 非瓶酒实测」。接入推荐结果卡与「侍酒与品鉴」工具的温度卡。
+- **侍酒视觉参考**（`/sommelier/` 服务端页面）：温度汇总刻度（由全部候选区间实时计算 min–max）、杯型对照 8 种、醒酒/换瓶路径 5 种，全部来自同一份 `sommelier-advice.json`；不手写杯名，不伪造杯具或酒瓶照片。
+- **诚实边界不变**：模型对话仍是「规划中 · 未配置」，不模拟识别或对话；温度/杯型/醒酒均为风格级建议。
+
+**修改文件**：`apps/site/src/components/sommelier/SommelierGlyph.tsx`（新）、`apps/site/src/components/sommelier/ServingGauge.tsx`（新）、`apps/site/src/components/SommelierApp.tsx`、`apps/site/src/pages/sommelier/index.astro`、`tests/test_sommelier_visual_r51.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：能力卡片带统一图形；推荐结果与侍酒工具显示温度刻度；侍酒师页新增「侍酒视觉参考」（温度刻度、8 杯型、5 条醒酒路径）。
+
+**测试**：
+- Python **791/791** OK（783 + 8）· 站内 Node **139/139** OK。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,854** 0 断链 · 图片审计 324 条 0 硬错误。
+- 侍酒师视觉测试（8 项）：能力图形覆盖、装饰性与纯线稿、刻度可访问且只表达区间、App 接入与温度字段、页面数据派生不写死杯名、杯型/醒酒计数与载荷一致、无网络调用、构建产物 13 条杯型+醒酒条目。
+- Playwright 明/暗 × 1440/390 共 4 组合 × 11 项 = **44/44 通过**：温度刻度（4–22）、8 杯型、5 醒酒路径、0 张假酒瓶图、6 个能力图形且 aria-hidden、推荐后温度刻度带真实宽度与 aria-label（如 16–18°C 波尔多杯）、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：温度/杯型/醒酒文案全部来自引擎导出，不新增事实；无瓶型/人物/AI 生成图；规划中能力保持不可用状态。
+
+**遗留问题**：无香气轮与餐酒搭配矩阵的图形化（现有文本与解释已可读）；杯型仅文字对照，无实物图。
+
+**下一轮**：R52 品鉴实验室感官图表。
