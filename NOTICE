@@ -1,5 +1,15 @@
 # NOTICE — licensing and data terms
 
+| Asset | Terms | Where |
+|---|---|---|
+| Source code (`apps/site/`, `pipelines/`, `tests/`, `scripts/`) | **MIT** | `LICENSE` |
+| 12 Variables methodology + original explanatory text | **CC BY-NC 4.0** | below, §2 |
+| Third-party data, images and sources | per source license | below, §4 |
+
+The MIT license in `LICENSE` covers **source code only**. Content, data and
+methodology are licensed separately as described here. No license in this
+repository grants commercial reuse of the methodology or of third-party data.
+
 ## 1. Code
 
 Source code in `apps/site/`, `pipelines/`, `tests/` and `scripts/` is MIT licensed (see `LICENSE`).
