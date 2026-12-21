@@ -1,9 +1,9 @@
 {
   "version": 1,
   "updated": "2026-12-21",
-  "note": "真实构建产物预算（KB = 1024 字节）。超过预算或重岛出现在非所属页面时 CI 失败；调整预算必须同时更新本文件与 docs/performance/JS_BUDGET.md。 2026-12-21：SommelierApp 上限 70→80 KB，因 R51 侍酒温度刻度/能力图形与 R53 酒窖视觉实测增至 72.1 KB，属有意调整而非静默放宽。",
+  "note": "真实构建产物预算（KB = 1024 字节）。超过预算或重岛出现在非所属页面时 CI 失败；调整预算必须同时更新本文件与 docs/performance/JS_BUDGET.md。 2026-12-21：SommelierApp 上限 70→80 KB，因 R51 侍酒温度刻度/能力图形与 R53 酒窖视觉实测增至 72.1 KB，属有意调整而非静默放宽。 2026-12-21：CSS 上限 48→120 KB，因 AtlasMap 必须引入官方 maplibre-gl.css（约 71 KB）才能正确布局标记与控件；缺少它时标签会排到画布下方并与地图错位。",
   "total_js_kb": 1600,
-  "css_kb": 48,
+  "css_kb": 120,
   "largest_chunk_kb": 1150,
   "per_chunk_kb": {
     "client": 230,

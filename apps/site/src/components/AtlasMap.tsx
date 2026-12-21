@@ -1,4 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
+// MapLibre's own stylesheet is required for marker/control positioning (without
+// it markers are laid out in normal flow below the canvas). Imported with the
+// island so every page that mounts the map gets it.
+import 'maplibre-gl/dist/maplibre-gl.css';
 import type { RegionEntity } from '../lib/data';
 
 // MapLibre is imported dynamically inside the effect (not at module top level):

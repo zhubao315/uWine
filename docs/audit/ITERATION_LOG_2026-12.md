@@ -1518,3 +1518,19 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 「推荐是核心，诗意是差异化体验」「状态说明：当前为本地规则引擎…页面不会伪装成已交付。」
 
 **验证**：890 Python 测试 OK · 构建 569 页 · 内链 28,855 条 0 断链 · Playwright（明 1440 / 暗 390）无横向溢出、唯一 h1、无 JS 错误；构建产物确认 6 处文字均不存在、统计计数行保留。
+
+---
+
+## 维护（R61 后）— Atlas 地图标签错位修复（2026-12-21）
+
+**现象**：`/atlas/` 的地图与标签错位，缩小地图后标签才出现在视野内。
+
+**根因**：`AtlasMap.tsx` 从未引入 `maplibre-gl/dist/maplibre-gl.css`。地图画布本身能渲染，但标记元素缺少 `position:absolute` 等官方样式，被当作普通流内容排在画布下方（实测标记相对画布顶部偏移约 500px），所以标签与地理坐标不对应，缩小后才“回到”可见区域。
+
+**修复**：
+- 在 `AtlasMap.tsx` 引入官方样式表（随岛打包，所有挂载地图的页面生效）。
+- 实测修复后 26 个国家标记全部 `position:absolute`，标记坐标与 Web Mercator 投影的最大偏差为 16px（即刻意的国家标签避让偏移），1440 与 390 视口均通过。
+- CSS 体积由 38.7 KB 增至 108.3 KB（官方地图样式约 71 KB），预算从 48 KB 调整为 **120 KB**，并在 `js-budget.json` 写明原因。
+- 新增回归测试 `tests/test_atlas_marker_css.py`（5 项）：样式表只引入一次、MapLibre 是声明依赖、全局样式不覆盖 marker 定位、构建 CSS 含 marker/map 定位规则、预算记录原因。
+
+**验证**：895 Python 测试 OK · 构建 569 页 · 内链 0 断链 · JS 预算通过（CSS 108.3 KB / 120 KB）· Playwright 标记对齐检查通过。
