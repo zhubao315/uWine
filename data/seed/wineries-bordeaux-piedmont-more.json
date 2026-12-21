@@ -1,0 +1,440 @@
+{
+  "description": "波尔多与皮埃蒙特补充名庄（龙船、骑士庄园、布鲁诺·贾科萨）。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-beychevelle",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "龙船酒庄",
+        "en": "Château Beychevelle",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-saint-julien"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.73497,
+          45.14504
+        ],
+        "centroid_source": "wikidata:P625 (Q1090342)",
+        "size_class": "L",
+        "terroir": {
+          "human": "条目摘要未给现所有者"
+        },
+        "estates": {
+          "所有者": "条目摘要未给现所有者",
+          "面积": "条目未载（本轮来源受限）",
+          "品种": "条目未载（本轮来源受限）",
+          "产量": "条目未载",
+          "二级/其它": "Amiral de Beychevelle"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "分级",
+              "value": "1855 四级庄",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "圣朱利安",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1855 年四级庄，圣朱利安产区。",
+            "条目称酒庄生产二级酒 Amiral de Beychevelle。"
+          ],
+          "grapes_note": "条目未载（本轮来源受限）",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；标「来源受限」的字段待后续补充，不猜测。"
+        },
+        "wines": [
+          {
+            "name_zh": "龙船正牌",
+            "name_en": "Château Beychevelle",
+            "winemaking": "酒庄同名红葡萄酒"
+          },
+          {
+            "name_zh": "龙船将军",
+            "name_en": "Amiral de Beychevelle",
+            "winemaking": "二级酒"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q1090342)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "本轮 Wikipedia API 触发限流，部分字段未取得；已取得的字段标注来源，其余留空待补"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.713,
+              45.145
+            ],
+            [
+              -0.7159,
+              45.1535
+            ],
+            [
+              -0.724,
+              45.1598
+            ],
+            [
+              -0.735,
+              45.162
+            ],
+            [
+              -0.746,
+              45.1598
+            ],
+            [
+              -0.754,
+              45.1535
+            ],
+            [
+              -0.757,
+              45.145
+            ],
+            [
+              -0.754,
+              45.1365
+            ],
+            [
+              -0.746,
+              45.1303
+            ],
+            [
+              -0.735,
+              45.128
+            ],
+            [
+              -0.724,
+              45.1303
+            ],
+            [
+              -0.7159,
+              45.1365
+            ],
+            [
+              -0.713,
+              45.145
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目；本轮部分条目因 API 限流未能取得完整正文，字段如实留空。整体待官方复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-domaine-de-chevalier",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "骑士庄园",
+        "en": "Domaine de Chevalier",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-pessac-leognan"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.62262,
+          44.72081
+        ],
+        "centroid_source": "wikidata:P625 (Q3034427)",
+        "size_class": "L",
+        "terroir": {
+          "human": "条目摘要未给现所有者"
+        },
+        "estates": {
+          "所有者": "条目摘要未给现所有者",
+          "面积": "条目未载（本轮来源受限）",
+          "品种": "条目未载（本轮来源受限）",
+          "产量": "条目未载",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "佩萨克-雷奥良",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "分级",
+              "value": "格拉夫列级（红/白）",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "佩萨克-雷奥良产区，位于莱奥尼昂（Léognan） commune。",
+            "1953 与 1959 年格拉夫分级中红、白葡萄酒均列级。"
+          ],
+          "grapes_note": "条目未载（本轮来源受限）",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；标「来源受限」的字段待后续补充，不猜测。"
+        },
+        "wines": [
+          {
+            "name_zh": "骑士庄园红",
+            "name_en": "Domaine de Chevalier Rouge",
+            "winemaking": "红葡萄酒"
+          },
+          {
+            "name_zh": "骑士庄园白",
+            "name_en": "Domaine de Chevalier Blanc",
+            "winemaking": "白葡萄酒"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q3034427)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "本轮 Wikipedia API 触发限流，部分字段未取得；已取得的字段标注来源，其余留空待补"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.6006,
+              44.7208
+            ],
+            [
+              -0.6036,
+              44.7293
+            ],
+            [
+              -0.6116,
+              44.7355
+            ],
+            [
+              -0.6226,
+              44.7378
+            ],
+            [
+              -0.6336,
+              44.7355
+            ],
+            [
+              -0.6417,
+              44.7293
+            ],
+            [
+              -0.6446,
+              44.7208
+            ],
+            [
+              -0.6417,
+              44.7123
+            ],
+            [
+              -0.6336,
+              44.7061
+            ],
+            [
+              -0.6226,
+              44.7038
+            ],
+            [
+              -0.6116,
+              44.7061
+            ],
+            [
+              -0.6036,
+              44.7123
+            ],
+            [
+              -0.6006,
+              44.7208
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目；本轮部分条目因 API 限流未能取得完整正文，字段如实留空。整体待官方复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-bruno-giacosa",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "布鲁诺·贾科萨酒庄",
+        "en": "Bruno Giacosa",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-barbaresco"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          8.09,
+          44.72
+        ],
+        "centroid_source": "manual-approx (母产区中心点; Wikidata Q4979230 无坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Giacosa 家族（创始人 Bruno Giacosa 于 2018 年去世）"
+        },
+        "estates": {
+          "所有者": "Giacosa 家族（创始人 Bruno Giacosa 于 2018 年去世）",
+          "面积": "20 公顷",
+          "品种": "内比奥罗为主，另有 Arneis、巴贝拉、多姿桃等",
+          "产量": "约 400,000 瓶/年",
+          "二级/其它": "自有园以 Azienda Agricola Falletto 装瓶；收购或租赁果实以 Casa Vinicola 装瓶"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+          "stats": [
+            {
+              "label": "葡萄园",
+              "value": "20 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产量",
+              "value": "约 400,000 瓶/年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "巴巴莱斯科/巴罗洛",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "位于皮埃蒙特 Neive，朗格地区。",
+            "在内比奥罗酿造上被视为传统派。",
+            "自有葡萄园与收购/租赁葡萄分别以不同标签装瓶。"
+          ],
+          "grapes_note": "内比奥罗为主，另有 Arneis、巴贝拉、多姿桃等",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；标「来源受限」的字段待后续补充，不猜测。"
+        },
+        "wines": [
+          {
+            "name_zh": "Falletto 系列",
+            "name_en": "Azienda Agricola Falletto",
+            "winemaking": "自有园装瓶"
+          },
+          {
+            "name_zh": "Casa Vinicola 系列",
+            "name_en": "Casa Vinicola",
+            "winemaking": "收购/租赁果实装瓶"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625，无坐标者标母产区中心近似。",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "manual-approx (母产区中心点; Wikidata Q4979230 无坐标)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "本轮 Wikipedia API 触发限流，部分字段未取得；已取得的字段标注来源，其余留空待补"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              8.112,
+              44.72
+            ],
+            [
+              8.1091,
+              44.7285
+            ],
+            [
+              8.101,
+              44.7347
+            ],
+            [
+              8.09,
+              44.737
+            ],
+            [
+              8.079,
+              44.7347
+            ],
+            [
+              8.0709,
+              44.7285
+            ],
+            [
+              8.068,
+              44.72
+            ],
+            [
+              8.0709,
+              44.7115
+            ],
+            [
+              8.079,
+              44.7053
+            ],
+            [
+              8.09,
+              44.703
+            ],
+            [
+              8.101,
+              44.7053
+            ],
+            [
+              8.1091,
+              44.7115
+            ],
+            [
+              8.112,
+              44.72
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目；本轮部分条目因 API 限流未能取得完整正文，字段如实留空。整体待官方复核。"
+    }
+  ]
+}

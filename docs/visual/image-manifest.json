@@ -2,7 +2,7 @@
   "meta": {
     "generated_by": "scripts/image_audit.py",
     "note": "派生清单：来源、许可与署名以 data/seed 中的原始登记为准；本文件不得手工编辑。",
-    "assets": 398
+    "assets": 399
   },
   "assets": [
     {
@@ -5965,6 +5965,22 @@
       "author": "Megan Mallen",
       "license": "CC BY 2.0",
       "credit": "Megan Mallen",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-beychevelle",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Beychevelle.jpg/1280px-Beychevelle.jpg",
+      "title": "winery 图片：winery-beychevelle",
+      "alt": "龙船酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-beychevelle"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Beychevelle.jpg",
+      "author": "PA",
+      "license": "CC BY-SA 4.0",
+      "credit": "PA",
       "usage": "editorial",
       "status": "recorded"
     },

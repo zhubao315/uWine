@@ -4,7 +4,7 @@
     "generated_by": "scripts/image_rights.py --write",
     "generated_at": "2026-12-21",
     "source": "Wikimedia Commons API (extmetadata)",
-    "entries": 190,
+    "entries": 191,
     "note": "逐图核对记录许可与 Commons 元数据；不下载图片，不改动原图。"
   },
   "entries": {
@@ -117,6 +117,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3ABarbera_d%27Asti%2C_DOCG_label.jpg"
+    },
+    "File:Beychevelle.jpg": {
+      "recorded_in": "images.json:winery-beychevelle",
+      "recorded_license": "CC BY-SA 4.0",
+      "recorded_credit": "PA",
+      "commons_license": "CC BY-SA 4.0",
+      "artist": "PA",
+      "artist_user": "PA",
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ABeychevelle.jpg"
     },
     "File:Black Rock Lake ა.jpg": {
       "recorded_in": "images.json:region-kakheti",

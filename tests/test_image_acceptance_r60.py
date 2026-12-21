@@ -28,12 +28,12 @@ class TestAcceptance(unittest.TestCase):
     def test_numbers_come_from_real_audits(self):
         stats = self.result["audit"]["stats"]
         cov = self.result["audit"]["coverage"]
-        self.assertEqual(stats["assets"], 398)
+        self.assertEqual(stats["assets"], 399)
         self.assertEqual(stats["local_assets"], 148)
         self.assertEqual(cov["grapes_with_cluster"], 32)
         self.assertEqual(cov["grapes_with_leaf"], 18)
         self.assertEqual(cov["articles_with_completed_diagram"], 24)
-        self.assertEqual(self.result["rights"]["entries"], 190)
+        self.assertEqual(self.result["rights"]["entries"], 191)
         self.assertEqual(self.result["rights"]["mismatches"], 0)
         self.assertEqual(self.result["variants"]["count"], 59)
 

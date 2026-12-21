@@ -1662,3 +1662,22 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **计数**：酒庄 89→94，Atlas 实体 369→374，关系边 446→451，图片资产 394→398（版权台账 186→190），页面 599→604。
 - **进度**：玛歌 3/3 完成；佩萨克-雷奥良 2、圣朱利安 2，下一轮各补 1 家即达标。其余 17 个重点产区依次进行。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 604 页构建 · 图片审计 398 条 0 硬错误 · 版权台账 190 条 0 许可不一致 · 无障碍 604 页 0 问题。
+
+---
+
+## 维护（R61 后）— 第二批名庄：龙船、骑士庄园、布鲁诺·贾科萨（2026-12-21）
+
+继续按 20 区清单执行：
+
+| 酒庄 | 母产区 | 要点 |
+|---|---|---|
+| 龙船酒庄 Château Beychevelle | appellation-saint-julien | 1855 四级庄；二级酒 Amiral de Beychevelle |
+| 骑士庄园 Domaine de Chevalier | appellation-pessac-leognan | 格拉夫 1953/1959 红白均列级；位于 Léognan |
+| 布鲁诺·贾科萨 Bruno Giacosa | appellation-barbaresco | Neive；传统派内比奥罗；20 公顷；约 400,000 瓶/年；Falletto / Casa Vinicola 双线 |
+
+- **进度**：玛歌 3/3、佩萨克-雷奥良 3/3、圣朱利安 3/3 达标；巴巴莱斯科 2（Gaja、Giacosa）；巴罗洛 2（Conterno、Rinaldi）；其余产区待续。
+- **来源限制**：Wikipedia API 在连续查询后触发 429 限流，龙船与骑士庄园的完整正文未能取得；已取得的字段保留来源，未取得的面积/品种等**明确留空待补**，不以常识填充。贾科萨条目完整取得。
+- **数据** `data/seed/wineries-bordeaux-piedmont-more.json`：坐标 Wikidata P625（2 家）；Giacosa 无坐标 → 巴巴莱斯科中心近似。整体「待核验」，不收价格/评分/拍卖纪录。
+- **图片**：龙船 1 张 Commons 图（PA，CC BY-SA 4.0）；骑士庄园与贾科萨无可用图 → 明确占位。
+- **计数**：酒庄 94→97，Atlas 实体 374→377，关系边 451→454，图片资产 398→399（版权台账 190→191），页面 604→607。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 607 页构建 · 图片审计 399 条 0 硬错误 · 版权台账 191 条 0 许可不一致 · 无障碍 607 页 0 问题。
