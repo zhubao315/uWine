@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import IndustryEcosystem from '../../components/visuals/IndustryEcosystem.astro';
 import { FEATURE_MATRIX } from '../../lib/feature-status.generated';
 
 const MODULE_STATUS_LABEL: Record<string, string> = {
@@ -48,6 +49,8 @@ const href = (p: string) => `${base}${p}`;
     核心价值是降低信息不对称：帮酒庄理解市场、帮商家改善采购、帮爱好者理解酒款。
     商业付费、广告与合作关系必须披露，且不得改变知识事实、评分口径与信号可信度。
   </p>
+
+  <IndustryEcosystem />
 
   <section class="mt-8 grid gap-4 md:grid-cols-2" aria-label="合作方式">
     <article class="rounded-lg border border-sun/70 bg-white/70 p-6">

@@ -1,0 +1,95 @@
+---
+/**
+ * Data flow (R55): collection → verification → signals → reports/archive →
+ * site build. Module names are the real directories in this repository.
+ */
+const rowA = [
+  { zh: '来源登记', mono: 'sources/registry.yaml' },
+  { zh: '采集', mono: 'collectors/' },
+  { zh: '清洗归一', mono: 'normalizers/' },
+  { zh: '实体识别', mono: 'entity_resolution/' },
+  { zh: '核验', mono: 'verification/' },
+];
+const rowB = [
+  { zh: '信号规则', mono: 'signals/rules.py' },
+  { zh: '周报', mono: 'reports/weekly.py' },
+  { zh: '情报归档', mono: 'data/intelligence/' },
+];
+const rowC = [
+  { zh: '种子 / 策展', mono: 'data/seed · data/curated' },
+  { zh: '站点构建', mono: 'apps/site → dist' },
+  { zh: '搜索索引', mono: 'search-index.json' },
+];
+const w = 130;
+const h = 46;
+---
+
+<figure class="mt-6" data-data-flow>
+  <div class="overflow-x-auto">
+    <svg viewBox="0 0 760 356" class="h-auto w-full min-w-[620px]" role="img" aria-labelledby="flow-title flow-desc">
+      <title id="flow-title">uWine 数据流</title>
+      <desc id="flow-desc">
+        第一行：来源登记、采集、清洗归一、实体识别、核验。第二行：核验结果进入信号规则，再到周报与情报归档。
+        第三行：种子/策展数据与情报归档共同进入站点构建，产出搜索索引与静态页面。自动采集只产生候选，不是已核验事实。
+      </desc>
+
+      <text x="23" y="34" font-size="12" font-weight="700" fill="rgb(var(--c-ink))">A · 采集与核验 Collection</text>
+      {rowA.map((item, i) => {
+        const x = 23 + i * (w + 16);
+        return (
+          <g>
+            <rect x={x} y="52" width={w} height={h} rx="7" fill="rgb(var(--c-surface))" stroke="rgb(var(--c-vine))" stroke-width="1.3" />
+            <text x={x + 10} y="72" font-size="11.5" font-weight="700" fill="rgb(var(--c-ink))">{item.zh}</text>
+            <text x={x + 10} y="87" font-size="8.2" font-family="ui-monospace, monospace" fill="rgb(var(--c-ink))" fill-opacity=".62">{item.mono}</text>
+            {i < rowA.length - 1 && <path d={`M${x + w} 75 h11`} stroke="rgb(var(--c-sun-dark))" stroke-width="1.5" marker-end="url(#flow-arrow)" />}
+          </g>
+        );
+      })}
+
+      <text x="169" y="140" font-size="12" font-weight="700" fill="rgb(var(--c-ink))">B · 解释与归档 Sense-making</text>
+      {rowB.map((item, i) => {
+        const x = 169 + i * (w + 16);
+        return (
+          <g>
+            <rect x={x} y="150" width={w} height={h} rx="7" fill="rgb(var(--c-parchment))" stroke="rgb(var(--c-sun))" stroke-width="1.3" />
+            <text x={x + 10} y="170" font-size="11.5" font-weight="700" fill="rgb(var(--c-ink))">{item.zh}</text>
+            <text x={x + 10} y="185" font-size="8.2" font-family="ui-monospace, monospace" fill="rgb(var(--c-ink))" fill-opacity=".62">{item.mono}</text>
+            {i < rowB.length - 1 && <path d={`M${x + w} 173 h11`} stroke="rgb(var(--c-sun-dark))" stroke-width="1.5" marker-end="url(#flow-arrow)" />}
+          </g>
+        );
+      })}
+
+      <text x="169" y="238" font-size="12" font-weight="700" fill="rgb(var(--c-ink))">C · 发布 Publishing</text>
+      {rowC.map((item, i) => {
+        const x = 169 + i * (w + 16);
+        return (
+          <g>
+            <rect x={x} y="248" width={w} height={h} rx="7" fill="rgb(var(--c-surface))" stroke="rgb(var(--c-vine))" stroke-width="1.3" />
+            <text x={x + 10} y="268" font-size="11.5" font-weight="700" fill="rgb(var(--c-ink))">{item.zh}</text>
+            <text x={x + 10} y="283" font-size="8.2" font-family="ui-monospace, monospace" fill="rgb(var(--c-ink))" fill-opacity=".62">{item.mono}</text>
+            {i < rowC.length - 1 && <path d={`M${x + w} 271 h11`} stroke="rgb(var(--c-sun-dark))" stroke-width="1.5" marker-end="url(#flow-arrow)" />}
+          </g>
+        );
+      })}
+
+      <defs>
+        <marker id="flow-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+          <path d="M0,0 L7,3.5 L0,7 Z" fill="rgb(var(--c-sun-dark))" />
+        </marker>
+      </defs>
+
+      <path d="M672 98 V130 H591" stroke="rgb(var(--c-sun-dark))" stroke-width="1.5" fill="none" marker-end="url(#flow-arrow)" />
+      <path d="M234 196 V224 H380 V244" stroke="rgb(var(--c-sun-dark))" stroke-width="1.5" fill="none" marker-end="url(#flow-arrow)" />
+
+      <text x="23" y="330" font-size="9.5" fill="rgb(var(--c-ink))" fill-opacity=".68">
+        自动采集只产生候选：S1 线索 ≠ 已核验事实；合成样例与个人本机数据不进入公开索引。
+      </text>
+      <text x="23" y="346" font-size="9" fill="rgb(var(--c-ink))" fill-opacity=".55">
+        实线箭头 = 数据流向；模块名均为仓库真实路径。无外部模型 API 依赖。
+      </text>
+    </svg>
+  </div>
+  <figcaption class="mt-2 text-sm text-ink/80">
+    从来源登记到静态页面与搜索索引的处理链路；候选、核验状态与发布门禁相互独立。
+  </figcaption>
+</figure>

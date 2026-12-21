@@ -1,0 +1,80 @@
+---
+/**
+ * Wine industry ecosystem (R55): conceptual value chain with horizontal
+ * support. It names no company, size or market share; the caption says so.
+ */
+const chain = [
+  { zh: '葡萄种植', en: 'Grape growing' },
+  { zh: '葡萄酒生产', en: 'Winemaking' },
+  { zh: '酒庄与品牌', en: 'Estates & brands' },
+  { zh: '贸易与分销', en: 'Trade & distribution' },
+  { zh: '餐厅与零售', en: 'On-trade & retail' },
+  { zh: '消费者', en: 'Consumers' },
+];
+const support = ['专业教育', '行业研究', '产区组织', '技术服务'];
+const boxH = 44;
+const gap = 14;
+const top = 50;
+---
+
+<figure class="mt-6" data-industry-ecosystem>
+  <div class="overflow-x-auto">
+    <svg viewBox="0 0 760 420" class="h-auto w-full min-w-[620px]" role="img" aria-labelledby="ecosystem-title ecosystem-desc">
+      <title id="ecosystem-title">葡萄酒产业生态图</title>
+      <desc id="ecosystem-desc">
+        纵向价值链：葡萄种植、葡萄酒生产、酒庄与品牌、贸易与分销、餐厅与零售、消费者；专业教育、行业研究、产区组织与技术服务作为横向支持贯穿全链。
+        仅为产业关系示意，不代表任何公司、规模或市场份额。
+      </desc>
+
+      <text x="50" y="30" font-size="13" font-weight="700" fill="rgb(var(--c-ink))">产业价值链 Value chain</text>
+      <text x="410" y="30" font-size="13" font-weight="700" fill="rgb(var(--c-ink))">横向支持 Enabling functions</text>
+
+      {chain.map((stage, i) => {
+        const y = top + i * (boxH + gap);
+        return (
+          <g>
+            <rect x="50" y={y} width="300" height={boxH} rx="8" fill="rgb(var(--c-surface))" stroke="rgb(var(--c-vine))" stroke-width="1.4" />
+            <circle cx="70" cy={y + boxH / 2} r="11" fill="rgb(var(--c-vine-dark))" />
+            <text x="70" y={y + boxH / 2 + 4} text-anchor="middle" font-size="10" font-weight="700" fill="rgb(var(--c-ivory))">{i + 1}</text>
+            <text x="90" y={y + 19} font-size="13" font-weight="700" fill="rgb(var(--c-ink))">{stage.zh}</text>
+            <text x="90" y={y + 33} font-size="9.5" fill="rgb(var(--c-ink))" fill-opacity=".65">{stage.en}</text>
+            {i < chain.length - 1 && (
+              <path d={`M200 ${y + boxH} v${gap - 3}`} stroke="rgb(var(--c-sun-dark))" stroke-width="1.6" marker-end="url(#eco-arrow)" />
+            )}
+          </g>
+        );
+      })}
+
+      <defs>
+        <marker id="eco-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+          <path d="M0,0 L7,3.5 L0,7 Z" fill="rgb(var(--c-sun-dark))" />
+        </marker>
+      </defs>
+
+      <rect x="410" y="50" width="300" height="334" rx="10" fill="rgb(var(--c-parchment))" stroke="rgb(var(--c-sun))" stroke-width="1.4" stroke-dasharray="5 4" />
+      {support.map((item, i) => {
+        const y = 78 + i * 74;
+        return (
+          <g>
+            <rect x="432" y={y} width="256" height="52" rx="7" fill="rgb(var(--c-surface))" stroke="rgb(var(--c-sun))" />
+            <text x="446" y={y + 21} font-size="12" font-weight="700" fill="rgb(var(--c-ink))">{item}</text>
+            <text x="446" y={y + 36} font-size="9" fill="rgb(var(--c-ink))" fill-opacity=".62">
+              {item === '专业教育' ? 'Education' : item === '行业研究' ? 'Research' : item === '产区组织' ? 'Appellation bodies' : 'Technical services'}
+            </text>
+            {i < support.length - 1 && <path d={`M560 ${y + 52} v10`} stroke="rgb(var(--c-sun))" stroke-width="1.2" />}
+          </g>
+        );
+      })}
+
+      {[120, 228, 336].map((y) => (
+        <path d={`M350 ${y} H410`} stroke="rgb(var(--c-sun))" stroke-width="1.2" stroke-dasharray="3 3" />
+      ))}
+      <text x="380" y="404" text-anchor="middle" font-size="9.5" fill="rgb(var(--c-ink))" fill-opacity=".62">
+        虚线 = 支持关系；实线箭头 = 价值流向。仅为概念示意，不含任何公司、规模或份额数据。
+      </text>
+    </svg>
+  </div>
+  <figcaption class="mt-2 text-sm text-ink/80">
+    葡萄酒从种植到消费者的价值链，以及贯穿全链的教育、研究、产区组织与技术服务。此图不展示 uWine 的客户、合作伙伴或收入。
+  </figcaption>
+</figure>

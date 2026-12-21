@@ -1307,3 +1307,31 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：编码尚未在品鉴实验室与 AI 侍酒师中复用（当前只在框架页与变量浏览器）；无 12 变量交互式关系探索（原书无关系数据）。
 
 **下一轮**：R55 产业合作与文档图解。
+
+---
+
+## R55 — 产业合作与文档图解：产业生态图、系统架构图、数据流图（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 14 轮（产业合作 / 文档）。验收：原创图解、信息不只在图里、无虚构合作方或数据。
+
+**完成**：
+- **葡萄酒产业生态图**（新增 `components/visuals/IndustryEcosystem.astro`，接入 `/business/`）：纵向价值链 葡萄种植 → 生产 → 酒庄与品牌 → 贸易与分销 → 餐厅与零售 → 消费者；横向支持 专业教育 / 行业研究 / 产区组织 / 技术服务（虚线支持关系）。明确「不含任何公司、规模或份额数据」，不展示客户、合作伙伴或收入。
+- **系统架构图**（新增 `SystemArchitecture.astro`，接入 `/docs/`）：三列真实模块（数据与内容：pipelines、data/seed·curated、schemas、来源登记；站点构建：Astro 页面、React 岛、Tailwind 令牌、懒加载 MapLibre；质量门：测试、astro check、内链/体积预算、治理/文档）+ 发布框（GitHub Actions → Pages `/uWine/`）+ 浏览器本地数据框 +「无后端」框（没有账户/云同步/支付/API；模型对话与 OCR 标为规划中）。
+- **数据流图**（新增 `DataFlow.astro`，接入 `/docs/`）：A 采集与核验（来源登记、采集、清洗归一、实体识别、核验）→ B 解释与归档（信号规则、周报、情报归档）→ C 发布（种子/策展、站点构建、搜索索引）；模块名全部为仓库真实路径，底部重申 S1 线索 ≠ 已核验事实、合成样例与个人数据不入公开索引。
+- 三张图均为原创 SVG：`role="img"` + `<title>/<desc>`，只用设计令牌色值，无位图、无外链、无虚构 Logo。
+
+**修改文件**：`apps/site/src/components/visuals/IndustryEcosystem.astro`（新）、`SystemArchitecture.astro`（新）、`DataFlow.astro`（新）、`apps/site/src/pages/business/index.astro`、`apps/site/src/pages/docs/index.astro`、`tests/test_docs_visual_r55.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：`/business/` 新增产业生态图；`/docs/` 新增「系统图解」区块（架构 + 数据流）。
+
+**测试**：
+- Python **833/833** OK（823 + 10）。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,855** 0 断链 · 图片审计 324 条 0 硬错误。
+- 文档视觉测试（10 项）：三图存在、无障碍 figure、无位图/外链/硬编码色值、生态链顺序与支持项、无虚构商业数字或品牌、架构含真实目录与「无后端」且无虚构微服务、数据流模块路径真实存在、页面接入、构建产物。
+- Playwright 明/暗 × 1440/390 × 3 图 = **56/56 通过**：图形可见、可访问名称、中英文本 ≥20 条、全部文字在 viewBox 内、页面横向溢出 0、JS 错误 0。
+
+**内容质量检查**：不画虚构公司、市场规模、客户 Logo；架构只画真实模块；数据流不暗示模型 API 已接入。
+
+**遗留问题**：图为企业链概念示意，不含真实公司案例；架构图为当前静态站现状，未来后端落地需重画。
+
+**下一轮**：R56 图片性能（响应式/格式/懒加载）。

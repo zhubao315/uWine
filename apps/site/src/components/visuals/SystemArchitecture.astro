@@ -1,0 +1,103 @@
+---
+/**
+ * System architecture (R55): what actually exists in this repository.
+ * No backend is drawn because none is deployed; local user data is shown as a
+ * separate browser-only box.
+ */
+const columns = [
+  {
+    x: 30,
+    title: '数据与内容 Data & content',
+    items: [
+      { t: 'Python 管线', s: 'pipelines/' },
+      { t: '种子与策展数据', s: 'data/seed · data/curated' },
+      { t: 'Schema 契约', s: 'schemas/' },
+      { t: '来源登记', s: 'data/sources/registry.yaml' },
+    ],
+  },
+  {
+    x: 280,
+    title: '站点构建 Site build',
+    items: [
+      { t: 'Astro 页面', s: 'apps/site/src/pages' },
+      { t: 'React 岛', s: 'components/（按需加载）' },
+      { t: 'Tailwind 设计令牌', s: 'styles/global.css' },
+      { t: 'MapLibre', s: '动态 import（懒加载）' },
+    ],
+  },
+  {
+    x: 530,
+    title: '质量门 Quality gates',
+    items: [
+      { t: '单元 / 契约测试', s: 'Python + Node' },
+      { t: '类型检查', s: 'astro check' },
+      { t: '内链 / 体积预算', s: 'check_links · js_budget' },
+      { t: '治理 / 文档', s: 'governance · docs_check' },
+    ],
+  },
+];
+const box = { w: 200, h: 50, gap: 14, top: 70 };
+---
+
+<figure class="mt-6" data-system-architecture>
+  <div class="overflow-x-auto">
+    <svg viewBox="0 0 760 440" class="h-auto w-full min-w-[620px]" role="img" aria-labelledby="arch-title arch-desc">
+      <title id="arch-title">uWine 系统架构</title>
+      <desc id="arch-desc">
+        三列：数据与内容（Python 管线、种子与策展数据、Schema 契约、来源登记）；站点构建（Astro 页面、React 岛、Tailwind 令牌、懒加载 MapLibre）；
+        质量门（测试、类型检查、内链与体积预算、治理与文档）。构建通过后由 GitHub Actions 发布到 GitHub Pages 的子路径 /uWine/。
+        当前没有后端；品鉴与酒窖数据只存在浏览器 localStorage。
+      </desc>
+
+      {columns.map((col) => (
+        <g>
+          <text x={col.x} y="42" font-size="12.5" font-weight="700" fill="rgb(var(--c-ink))">{col.title}</text>
+          {col.items.map((item, i) => {
+            const y = box.top + i * (box.h + box.gap);
+            return (
+              <g>
+                <rect x={col.x} y={y} width={box.w} height={box.h} rx="7" fill="rgb(var(--c-surface))" stroke="rgb(var(--c-vine))" stroke-width="1.3" />
+                <text x={col.x + 12} y={y + 20} font-size="12" font-weight="700" fill="rgb(var(--c-ink))">{item.t}</text>
+                <text x={col.x + 12} y={y + 35} font-size="8.8" font-family="ui-monospace, monospace" fill="rgb(var(--c-ink))" fill-opacity=".62">{item.s}</text>
+              </g>
+            );
+          })}
+        </g>
+      ))}
+
+      <defs>
+        <marker id="arch-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+          <path d="M0,0 L7,3.5 L0,7 Z" fill="rgb(var(--c-sun-dark))" />
+        </marker>
+      </defs>
+
+      <path d="M230 180 H280" stroke="rgb(var(--c-sun-dark))" stroke-width="1.6" marker-end="url(#arch-arrow)" />
+      <path d="M480 180 H530" stroke="rgb(var(--c-sun-dark))" stroke-width="1.6" marker-end="url(#arch-arrow)" />
+      <path d="M380 312 V356" stroke="rgb(var(--c-sun-dark))" stroke-width="1.6" marker-end="url(#arch-arrow)" />
+      <path d="M630 312 V388 H486" stroke="rgb(var(--c-sun-dark))" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arch-arrow)" />
+
+      <rect x="280" y="360" width="200" height="56" rx="8" fill="rgb(var(--c-vine-dark))" />
+      <text x="380" y="382" text-anchor="middle" font-size="12" font-weight="700" fill="rgb(var(--c-ivory))">GitHub Actions → Pages</text>
+      <text x="380" y="398" text-anchor="middle" font-size="9" fill="rgb(var(--c-ivory))" fill-opacity=".8">静态发布 · 子路径 /uWine/</text>
+
+      <rect x="530" y="360" width="200" height="56" rx="8" fill="rgb(var(--c-parchment))" stroke="rgb(var(--c-sun))" stroke-dasharray="5 4" />
+      <text x="542" y="382" font-size="11" font-weight="700" fill="rgb(var(--c-ink))">本机用户数据</text>
+      <text x="542" y="396" font-size="9" fill="rgb(var(--c-ink))" fill-opacity=".7">localStorage · 仅品鉴 / 酒窖</text>
+      <text x="542" y="408" font-size="8.5" fill="rgb(var(--c-ink))" fill-opacity=".6">不上传、不云同步</text>
+
+      <g>
+        <rect x="30" y="360" width="220" height="56" rx="8" fill="none" stroke="rgb(var(--c-ink))" stroke-opacity=".35" stroke-dasharray="4 3" />
+        <text x="42" y="382" font-size="11" font-weight="700" fill="rgb(var(--c-ink))">无后端 No backend</text>
+        <text x="42" y="396" font-size="9" fill="rgb(var(--c-ink))" fill-opacity=".7">当前没有账户、云同步、支付或 API 服务</text>
+        <text x="42" y="408" font-size="8.5" fill="rgb(var(--c-ink))" fill-opacity=".6">模型对话 / OCR 标为规划中</text>
+      </g>
+
+      <text x="380" y="432" text-anchor="middle" font-size="9" fill="rgb(var(--c-ink))" fill-opacity=".6">
+        实线 = 构建/发布流向；虚线 = 校验与浏览器本地数据。图中只含真实存在的模块。
+      </text>
+    </svg>
+  </div>
+  <figcaption class="mt-2 text-sm text-ink/80">
+    静态站点 + Python 数据管线：构建通过全部质量门后发布到 GitHub Pages；个人数据只留在浏览器。
+  </figcaption>
+</figure>
