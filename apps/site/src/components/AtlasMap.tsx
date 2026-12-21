@@ -11,15 +11,28 @@ function esc(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
+function normalizeBase(base: string): string {
+  return base.endsWith('/') ? base : base + '/';
+}
+
+/** Build a route that works under the GitHub Pages sub-path (/uWine/). */
+function entityUrl(base: string, e: RegionEntity): string {
+  const root = normalizeBase(base);
+  return e.entity_type === 'country'
+    ? `${root}atlas/country/${encodeURIComponent(e.id)}/`
+    : `${root}atlas/${encodeURIComponent(e.id)}/`;
+}
+
 /** Compact popup for the index page: name + link only. Rich data (grapes,
  * terroir) is NOT shipped to the island — it lives in the page's own tables
  * below the map. Detail pages get the full popup via `rich`. */
-function popupHtml(r: RegionEntity, rich: boolean): string {
+function popupHtml(r: RegionEntity, rich: boolean, base: string): string {
   const a = r.attributes ?? {};
+  const url = entityUrl(base, r);
   if (!rich) {
     return [
       `<strong>${esc(r.name.zh)}</strong>`,
-      `<br/><a href="${esc(r.id)}/" style="color:#243C32;font-weight:600">查看详情 →</a>`,
+      `<br/><a href="${esc(url)}" style="color:#243C32;font-weight:600">查看详情 →</a>`,
     ].join('');
   }
   const grapes = (a.grapes ?? []).map((g) => g.zh).join('、');
@@ -30,16 +43,17 @@ function popupHtml(r: RegionEntity, rich: boolean): string {
     climate ? `<br/><span style="color:#444">${esc(climate)}</span>` : '',
     `<br/><small>状态：${esc(r.verification_status)} · 中心点来源：${esc(a.centroid_source ?? '—')}</small>`,
     `<br/><small style="color:#243C32">面状范围为示意轮廓，非官方/法定边界</small>`,
-    `<br/><a href="${esc(r.id)}/" style="color:#243C32;font-weight:600">查看${esc(r.name.zh)}详情 →</a>`,
+    `<br/><a href="${esc(url)}" style="color:#243C32;font-weight:600">查看${esc(r.name.zh)}详情 →</a>`,
   ].join('');
 }
 
-function wineryPopupHtml(w: RegionEntity): string {
+function wineryPopupHtml(w: RegionEntity, base: string): string {
   const grapes = (w.attributes?.grapes ?? []).map((g) => g.zh).join('、');
   return [
     `<strong>${esc(w.name.zh)}</strong> <span style="color:#666">${esc(w.name.en ?? '')}</span>`,
     grapes ? `<br/>产区常见品种：${esc(grapes)}` : '',
     `<br/><small>状态：${esc(w.verification_status)} · 县级近似位置，待酒庄官方资料核验</small>`,
+    `<br/><a href="${esc(entityUrl(base, w))}" style="color:#243C32;font-weight:600">查看${esc(w.name.zh)}详情 →</a>`,
   ].join('');
 }
 
@@ -124,6 +138,7 @@ export default function AtlasMap({
   countries = [],
   focusId,
   richPopups = false,
+  base = '/',
 }: {
   regions: RegionEntity[];
   wineries?: RegionEntity[];
@@ -132,7 +147,11 @@ export default function AtlasMap({
   /** Detail pages pass true: popups carry grapes/terroir. Index page keeps
    * popups minimal so it does not need that data in the island payload. */
   richPopups?: boolean;
+  /** Site base path (e.g. /uWine/) so popups and the no-map fallback keep
+   * working when the island renders on a nested detail route. */
+  base?: string;
 }) {
+  const root = normalizeBase(base);
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<import('maplibre-gl').Map | null>(null);
   const markersRef = useRef<MarkerRec[]>([]);
@@ -142,6 +161,8 @@ export default function AtlasMap({
   // the placeholder below then offers the plain list instead of a dead box.
   const [engineState, setEngineState] = useState<'idle' | 'loading' | 'ready' | 'error'>('idle');
   const [liteMode, setLiteMode] = useState(false);
+  // Shown when the user hits retry while the browser is still offline.
+  const [retryNote, setRetryNote] = useState('');
 
   function applyVisibility(map: import('maplibre-gl').Map) {
     const zoom = map.getZoom();
@@ -174,8 +195,28 @@ export default function AtlasMap({
 
     let cancelled = false;
     let map: import('maplibre-gl').Map | null = null;
+    let loadTimer: number | undefined;
+    const fail = () => {
+      if (cancelled) return;
+      // Stop any in-flight import/constructor continuation. The retry button
+      // reloads the page because the browser keeps a rejected dynamic import
+      // cached for the lifetime of the document (re-import would fail at once).
+      cancelled = true;
+      if (loadTimer !== undefined) window.clearTimeout(loadTimer);
+      loadTimer = undefined;
+      if (map) {
+        try { map.remove(); } catch { /* already gone */ }
+        map = null;
+      }
+      mapRef.current = null;
+      markersRef.current = [];
+      setEngineState('error');
+    };
     markersRef.current = [];
     setEngineState('loading');
+    // If the engine import / worker / WebGL never reaches `load`, show the
+    // lightweight list instead of leaving an endless spinner.
+    loadTimer = window.setTimeout(fail, 12000);
 
     // Dynamic import: engine + worker download only now (viewport reached,
     // user did not choose lite mode). On slow networks the placeholder is
@@ -191,7 +232,7 @@ export default function AtlasMap({
         maplibregl = ml;
         workerUrl = worker.default ?? '';
       } catch {
-        if (!cancelled) setEngineState('error');
+        fail();
         return;
       }
       if (cancelled || !containerRef.current) return;
@@ -222,12 +263,11 @@ export default function AtlasMap({
           attributionControl: { compact: true },
         });
       } catch {
-        if (!cancelled) setEngineState('error');
+        fail();
         return;
       }
       if (cancelled) { map.remove(); return; }
       mapRef.current = map;
-      setEngineState('ready');
       map.addControl(new maplibregl.NavigationControl(), 'top-right');
 
       const features = regions
@@ -251,12 +291,14 @@ export default function AtlasMap({
         if (!center || !map) return;
         new maplibregl.Popup({ offset: 14, maxWidth: '320px' })
           .setLngLat(center)
-          .setHTML(popupHtml(region, richPopups))
+          .setHTML(popupHtml(region, richPopups, root))
           .addTo(map);
       }
 
       map.on('load', () => {
         if (!map || cancelled) return;
+        if (loadTimer !== undefined) window.clearTimeout(loadTimer);
+        loadTimer = undefined;
         map.addSource('uwine-regions', {
           type: 'geojson',
           data: { type: 'FeatureCollection', features },
@@ -308,7 +350,7 @@ export default function AtlasMap({
               .setHTML(
                 `<strong>${esc(country.name.zh)}</strong> <span style="color:#666">${esc(country.name.en ?? '')}</span>` +
                   `<br/><small>放大后展开该国大产区；下方档案按国家分组。</small>` +
-                  `<br/><a href="#country-${esc(country.id)}" style="color:#243C32;font-weight:600">查看${esc(country.name.zh)}产区档案 ↓</a>`,
+                  `<br/><a href="${esc(root)}atlas/#country-${esc(country.id)}" style="color:#243C32;font-weight:600">查看${esc(country.name.zh)}产区档案 ↓</a>`,
               )
               .addTo(map);
             map.flyTo({ center: c, zoom: 3.6 });
@@ -369,7 +411,7 @@ export default function AtlasMap({
             if (!map) return;
             new maplibregl.Popup({ offset: 14, maxWidth: '300px' })
               .setLngLat(c)
-              .setHTML(wineryPopupHtml(winery))
+              .setHTML(wineryPopupHtml(winery, root))
               .addTo(map);
           });
           wrap.append(dot, label);
@@ -408,61 +450,121 @@ export default function AtlasMap({
           const c = focused?.attributes?.centroid;
           if (c) map.flyTo({ center: c, zoom: 5.5, duration: 0 });
         }
+        setEngineState('ready');
       });
     })();
 
     return () => {
       cancelled = true;
+      if (loadTimer !== undefined) window.clearTimeout(loadTimer);
       markersRef.current = [];
       mapRef.current = null;
       if (map) map.remove();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [regions, wineries, countries, focusId, richPopups, liteMode]);
+  }, [regions, wineries, countries, focusId, richPopups, liteMode, base]);
 
   // Lightweight fallback: pure list, zero JS engine. Shown when the user opts
-  // out (slow connection / data saving) or when the engine failed to load.
+  // out (slow connection / data saving) or when the engine failed to load
+  // (offline, blocked chunk, no WebGL, or the 12s load watchdog fired).
   if (liteMode || engineState === 'error') {
-    const groups = new Map<string, RegionEntity[]>();
+    const allById = new Map<string, RegionEntity>([...countries, ...regions].map((e) => [e.id, e]));
+    const groups = new Map<string, { id: string; label: string; items: RegionEntity[] }>();
     for (const r of regions) {
       const key = r.parent_ids[0] ?? 'other';
-      if (!groups.has(key)) groups.set(key, []);
-      groups.get(key)!.push(r);
+      if (!groups.has(key)) {
+        groups.set(key, { id: key, label: allById.get(key)?.name.zh ?? '其他产区', items: [] });
+      }
+      groups.get(key)!.items.push(r);
     }
+    const orderedGroups = [...groups.values()].sort((a, b) =>
+      a.label.localeCompare(b.label, 'zh-Hans-CN'),
+    );
+    const statusLabel = (s: string) => (s === 'verified' ? '已核验' : '待复核');
     return (
       <div>
         {engineState === 'error' && (
           <p className="mb-3 rounded-lg border border-danger/40 bg-danger/5 p-3 text-sm text-ink" role="alert">
-            地图引擎加载失败（网络问题或浏览器不支持 WebGL）。你仍可通过下方列表浏览全部产区。
+            地图引擎加载失败（离线、网络问题或浏览器不支持 WebGL）。已自动切换为轻量列表，全部产区与酒庄仍可点击浏览。
           </p>
         )}
-        <ul className="grid gap-2 sm:grid-cols-2" aria-label="产区列表（轻量模式）">
-          {[...groups.entries()].flatMap(([, items]) =>
-            items.map((r) => (
-              <li key={r.id}>
-                <a
-                  href={`${r.id}/`}
-                  className="block rounded-lg border border-sun bg-white/70 p-3 hover:border-vine-dark"
-                >
-                  <span className="font-display font-bold text-ink">{r.name.zh}</span>{' '}
-                  <span className="text-xs text-ink/75">{r.name.en}</span>
-                  <span className="mt-1 block text-xs text-ink/72">
-                    {r.entity_type === 'appellation' ? '法定产区' : '大区'} · 状态：{r.verification_status}
-                  </span>
-                </a>
-              </li>
-            )),
-          )}
-        </ul>
-        {engineState === 'error' && (
-          <button
-            type="button"
-            onClick={() => { setEngineState('idle'); setLiteMode(false); }}
-            className="mt-3 rounded-full border border-vine-dark/40 bg-white/80 px-4 py-1.5 text-xs font-semibold text-vine-dark hover:bg-vine/10"
-          >
-            重试加载地图
-          </button>
+        {liteMode && engineState !== 'error' && (
+          <p className="mb-3 text-xs text-ink/78" role="status">
+            已启用轻量模式：不下载地图引擎，直接用列表浏览。
+          </p>
         )}
+        <ul className="grid gap-3 sm:grid-cols-2" aria-label="产区列表（轻量模式）">
+          {orderedGroups.map((g) => (
+            <li key={g.id}>
+              <p className="text-xs font-semibold text-vine-dark">
+                {g.label}（{g.items.length}）
+              </p>
+              <ul className="mt-1.5 space-y-1.5">
+                {g.items.map((r) => (
+                  <li key={r.id}>
+                    <a
+                      href={entityUrl(root, r)}
+                      className="block rounded-lg border border-sun bg-white/70 p-2.5 hover:border-vine-dark"
+                    >
+                      <span className="font-display font-bold text-ink">{r.name.zh}</span>{' '}
+                      <span className="text-xs text-ink/75">{r.name.en}</span>
+                      <span className="mt-0.5 block text-xs text-ink/72">
+                        {r.entity_type === 'appellation' ? '法定产区' : '大区'} · {statusLabel(r.verification_status)}
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+        {wineries.length > 0 && (
+          <section className="mt-4" aria-label="酒庄列表（轻量模式）">
+            <h3 className="text-xs font-semibold text-vine-dark">酒庄样板（{wineries.length}）</h3>
+            <ul className="mt-2 flex flex-wrap gap-2">
+              {wineries.map((w) => (
+                <li key={w.id}>
+                  <a
+                    href={entityUrl(root, w)}
+                    className="inline-block rounded-full border border-sun bg-white/70 px-3 py-1 text-xs font-semibold text-ink hover:border-vine-dark hover:text-vine-dark"
+                  >
+                    {w.name.zh}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        <div className="mt-3 flex flex-wrap gap-2">
+          {engineState === 'error' ? (
+            <button
+              type="button"
+              onClick={() => {
+                if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+                  setRetryNote('当前仍处于离线状态，请联网后再重试。');
+                  return;
+                }
+                window.location.reload();
+              }}
+              className="rounded-full border border-vine-dark/40 bg-white/80 px-4 py-1.5 text-xs font-semibold text-vine-dark hover:bg-vine/10"
+            >
+              重试加载地图
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={() => setLiteMode(false)}
+              className="rounded-full border border-vine-dark/40 bg-white/80 px-4 py-1.5 text-xs font-semibold text-vine-dark hover:bg-vine/10"
+            >
+              加载地图引擎
+            </button>
+          )}
+          {retryNote && (
+            <span role="status" className="text-xs text-ink/78">
+              {retryNote}
+            </span>
+          )}
+        </div>
       </div>
     );
   }
@@ -501,7 +603,7 @@ export default function AtlasMap({
       <div className="relative">
         <div
           ref={containerRef}
-          className="h-[520px] w-full overflow-hidden rounded-lg border border-sun shadow-sm sm:h-[520px] [&_button:focus-visible]:outline [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-vine-dark"
+          className="h-[380px] w-full overflow-hidden rounded-lg border border-sun shadow-sm sm:h-[520px] [&_button:focus-visible]:outline [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-vine-dark"
           role="group"
           aria-label="世界葡萄酒产区示意图：分级显示国家、大区、子产区与酒庄。标签为按钮，可用 Tab 键遍历、Enter 查看详情；也可直接滚动缩放展开层级。"
         />
@@ -511,12 +613,12 @@ export default function AtlasMap({
             role="status"
             aria-live="polite"
           >
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3E6350" strokeWidth="2" strokeLinecap="round" className="animate-spin" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="animate-spin text-vine-dark motion-reduce:animate-none" aria-hidden="true">
               <path d="M21 12a9 9 0 1 1-6.2-8.56" />
             </svg>
             <p className="px-6 text-center text-sm text-ink/85">
               {engineState === 'loading'
-                ? '正在加载地图引擎（约 450 KB）… 下方列表不受影响，可直接浏览产区。'
+                ? '正在加载地图引擎（约 450 KB）… 也可切换轻量列表直接浏览。'
                 : '准备中…'}
             </p>
             <button

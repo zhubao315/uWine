@@ -3,7 +3,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StatusPill from '../../components/StatusPill.astro';
+import AtlasProfileSummary from '../../components/AtlasProfileSummary.astro';
 import { getRegions, getWineries, getImages, getGrapes, getSourceNames, type RegionEntity } from '../../lib/data';
+import {
+  buildAtlasProfile,
+  atlasTerroirRows,
+  ATLAS_STATUS_CHIP,
+  ATLAS_STATUS_LABELS,
+} from '../../lib/atlas';
 
 export function getStaticPaths() {
   const all = [...getRegions(), ...getWineries()];
@@ -41,13 +48,18 @@ const neighbors = a.centroid
 
 const children = allRegions.filter((e) => (e.parent_ids ?? []).includes(entity.id));
 const childWineries = allWineries.filter((w) => (w.parent_ids ?? []).includes(entity.id));
-const parentRegion =
+const parentEntity =
   entity.entity_type === 'winery'
-    ? allRegions.find((r) => r.id === entity.parent_ids?.[0])
+    ? byId.get(entity.parent_ids?.[0] ?? '') ?? allRegions.find((r) => r.id === entity.parent_ids?.[0])
     : entity;
-const mapRegions = parentRegion ? [parentRegion] : [];
-const mapWineries =
-  entity.entity_type === 'winery' ? [entity] : childWineries;
+// Winery parented to a country uses the /atlas/country/ route and the country
+// prop; regions/appellations use the region prop. Keeps every map popup and
+// fallback link on the correct route.
+const mapRegions = parentEntity && parentEntity.entity_type !== 'country' ? [parentEntity] : [];
+const mapCountries = parentEntity && parentEntity.entity_type === 'country' ? [parentEntity] : [];
+const mapWineries = entity.entity_type === 'winery' ? [entity] : childWineries;
+const linkedGrapes = getGrapes().filter((g) => (g.typical_regions ?? []).includes(entity.id));
+const terroirRows = atlasTerroirRows(entity);
 
 // Evidence strings come in two shapes: a human-readable source
 // ("Rioja wine region | Q1569384 | https://…") or an internal pipeline path
@@ -66,6 +78,13 @@ const typeLabel =
   entity.entity_type === 'region' ? '产区' : entity.entity_type === 'appellation' ? '法定产区' : '酒庄';
 const parentChain = (entity.parent_ids ?? []).map((pid) => byId.get(pid)).filter(Boolean) as RegionEntity[];
 const image = getImages()[entity.id];
+const profile = buildAtlasProfile(entity, {
+  sourceNames,
+  childWineries: entity.entity_type === 'winery' ? undefined : childWineries,
+  linkedGrapes: linkedGrapes.length,
+  parentLabel: parentChain.length ? parentChain[parentChain.length - 1].name.zh : undefined,
+});
+const profileHeading = entity.entity_type === 'winery' ? '酒庄档案字段' : `${typeLabel}档案字段`;
 ---
 
 <BaseLayout
@@ -75,7 +94,7 @@ const image = getImages()[entity.id];
   <Breadcrumbs items={[
     { label: '首页', href: href('') },
     { label: 'Wine Atlas', href: href('atlas/') },
-    ...parentChain.map((p) => ({ label: p.name.zh, href: p.entity_type === 'country' ? href(`atlas/#country-${p.id}`) : href(`atlas/${p.id}/`) })),
+    ...parentChain.map((p) => ({ label: p.name.zh, href: href(p.entity_type === 'country' ? `atlas/country/${p.id}/` : `atlas/${p.id}/`) })),
     { label: entity.name.zh },
   ]} />
 
@@ -101,6 +120,8 @@ const image = getImages()[entity.id];
     </p>
   </header>
 
+  <AtlasProfileSummary profile={profile} heading={profileHeading} />
+
   {image && (
     <figure class="mt-8">
       <img
@@ -119,7 +140,21 @@ const image = getImages()[entity.id];
   )}
 
   <section class="mt-8" aria-label={`${entity.name.zh}地图`}>
-    <AtlasMap regions={mapRegions} wineries={mapWineries} focusId={entity.id} richPopups client:idle />
+    <AtlasMap
+      regions={mapRegions}
+      wineries={mapWineries}
+      countries={mapCountries}
+      focusId={entity.id}
+      richPopups
+      base={base}
+      client:idle
+    />
+    <noscript>
+      <p class="mt-2 rounded-lg border border-sun bg-parchment p-3 text-sm text-ink/85">
+        地图交互需要 JavaScript；本页下方仍可查看档案字段、风土与来源，也可
+        <a class="font-semibold text-vine-dark underline" href={href('atlas/')}>返回世界产区地图</a>。
+      </p>
+    </noscript>
   </section>
 
   {(a.styles?.length ?? 0) > 0 && (
@@ -131,36 +166,44 @@ const image = getImages()[entity.id];
     </section>
   )}
 
-  {a.terroir && (
+  {(entity.entity_type !== 'winery' || a.terroir) && (
     <section class="mt-10" aria-labelledby="terroir-heading">
       <h2 id="terroir-heading" class="font-display text-2xl font-bold">风土四维（气候 / 土壤 / 地形 / 人文）</h2>
       <div class="mt-4 grid gap-4 md:grid-cols-2">
-        {([['climate', '气候'], ['soil', '土壤'], ['terrain', '地形'], ['human', '人文']] as const).map(([k, label]) => a.terroir?.[k] && (
-          <article class="rounded-lg border border-sun/70 bg-white/70 p-5">
-            <h3 class="font-bold text-vine-dark">{label}</h3>
-            <p class="mt-1 text-ink/85">{a.terroir[k]}</p>
+        {terroirRows.map((row) => (
+          <article
+            class={`rounded-lg border p-5 ${
+              row.status === 'gap' ? 'border-dashed border-sun bg-white/40' : 'border-sun/70 bg-white/70'
+            }`}
+            data-terroir-field={row.key}
+          >
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-bold text-vine-dark">{row.label}</h3>
+              <span class={ATLAS_STATUS_CHIP[row.status]}>{ATLAS_STATUS_LABELS[row.status]}</span>
+            </div>
+            <p class={`mt-1 ${row.status === 'gap' ? 'text-ink/72' : 'text-ink/85'}`}>{row.text}</p>
           </article>
+        ))}
+      </div>
+      <p class="mt-2 text-xs text-ink/75">
+        风土四维逐项标注状态：来源未载的维度显示为「缺口」，原文带待核口径的显示为「含待核」，均不视为已证实结论。
+      </p>
+    </section>
+  )}
+
+  {linkedGrapes.length > 0 && (
+    <section class="mt-10" aria-labelledby="linked-grapes-heading">
+      <h2 id="linked-grapes-heading" class="font-display text-2xl font-bold">知识库关联品种</h2>
+      <p class="mt-1 text-sm text-ink/80">以下品种档案把本产区列为典型产区——点击进入品种深度档案（栽培/酿造/感官/搭配）。</p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        {linkedGrapes.map((g) => (
+          <a class={`rounded-full px-3 py-1 text-sm font-semibold hover:opacity-80 ${g.color === 'red' ? 'bg-vine text-ivory' : g.color === 'pink' ? 'bg-terracotta/20 text-ink' : 'bg-sun text-ink'}`} href={href(`knowledge/grapes/${g.id}/`)}>
+            {g.zh} · {g.en}
+          </a>
         ))}
       </div>
     </section>
   )}
-
-  {(() => {
-    const linked = getGrapes().filter((g) => (g.typical_regions ?? []).includes(entity.id));
-    return linked.length > 0 && (
-      <section class="mt-10" aria-labelledby="linked-grapes-heading">
-        <h2 id="linked-grapes-heading" class="font-display text-2xl font-bold">知识库关联品种</h2>
-        <p class="mt-1 text-sm text-ink/80">以下品种档案把本产区列为典型产区——点击进入品种深度档案（栽培/酿造/感官/搭配）。</p>
-        <div class="mt-3 flex flex-wrap gap-2">
-          {linked.map((g) => (
-            <a class={`rounded-full px-3 py-1 text-sm font-semibold hover:opacity-80 ${g.color === 'red' ? 'bg-vine text-ivory' : g.color === 'pink' ? 'bg-rose-200 text-[#5B2433]' : 'bg-sun text-ink'}`} href={href(`knowledge/grapes/${g.id}/`)}>
-              {g.zh} · {g.en}
-            </a>
-          ))}
-        </div>
-      </section>
-    );
-  })()}
 
   {(a.grapes?.length ?? 0) > 0 && (
     <section class="mt-10" aria-labelledby="grapes-heading">

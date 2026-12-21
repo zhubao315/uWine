@@ -1,0 +1,44 @@
+---
+import {
+  ATLAS_STATUS_CHIP,
+  ATLAS_STATUS_LABELS,
+  type AtlasProfile,
+} from '../lib/atlas';
+
+interface Props {
+  profile: AtlasProfile;
+  heading?: string;
+  sourceLine?: string;
+}
+
+const { profile, heading = '产区档案字段', sourceLine } = Astro.props;
+---
+
+<section
+  class="mt-8 rounded-lg border border-sun/70 bg-white/60 p-5"
+  aria-labelledby="atlas-profile-heading"
+  data-atlas-profile
+>
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <h2 id="atlas-profile-heading" class="font-display text-xl font-bold">{heading}</h2>
+    <p class="text-xs text-ink/78">
+      已载 {profile.summary.recorded} · 含待核 {profile.summary.pending} · 缺口 {profile.summary.gap}
+    </p>
+  </div>
+  <p class="mt-1 text-xs text-ink/75">
+    统一档案模板：地理 / 气候 / 土壤 / 品种 / 酒庄 / 来源 / 精度。缺口表示现有资料源未载，不做推断补齐；含待核表示原文自带待核口径。
+  </p>
+  <dl class="mt-4 grid gap-3 sm:grid-cols-2">
+    {profile.fields.map((field) => (
+      <div class="rounded-lg border border-sun/60 bg-ivory/70 p-3" data-atlas-field={field.key}>
+        <dt class="flex flex-wrap items-center justify-between gap-2 text-sm font-semibold text-ink">
+          <span>{field.label}</span>
+          <span class={ATLAS_STATUS_CHIP[field.status]}>{ATLAS_STATUS_LABELS[field.status]}</span>
+        </dt>
+        <dd class="mt-1 text-sm text-ink/85">{field.text}</dd>
+        {field.note && <dd class="mt-1 text-xs text-ink/72">{field.note}</dd>}
+      </div>
+    ))}
+  </dl>
+  {sourceLine && <p class="mt-3 text-xs text-ink/75">{sourceLine}</p>}
+</section>

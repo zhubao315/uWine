@@ -1,11 +1,17 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
-import { getRegions, type RegionEntity } from '../../lib/data';
+import { getRegions, getWineries, getSourceNames, type RegionEntity } from '../../lib/data';
+import { buildAtlasCoverage, ATLAS_STATUS_LABELS } from '../../lib/atlas';
 
 const all = getRegions();
+const allWineries = getWineries();
 const countries = all.filter((e) => e.entity_type === 'country');
 const regions = all.filter((e) => e.entity_type === 'region' || e.entity_type === 'appellation');
+const sourceNames = getSourceNames();
+const coverage = buildAtlasCoverage(all, allWineries, sourceNames);
+const regionCount = regions.filter((r) => r.entity_type === 'region').length;
+const appellationCount = regions.filter((r) => r.entity_type === 'appellation').length;
 
 // Map island payload discipline: AtlasMap only reads id / name / entity_type /
 // parent_ids / verification_status / attributes.{centroid, centroid_source,
@@ -32,12 +38,14 @@ function mapLite(e: RegionEntity, withExtent = false): RegionEntity {
       centroid: a.centroid,
       centroid_source: a.centroid_source,
       size_class: a.size_class,
+      ...(e.entity_type === 'winery' && a.grapes ? { grapes: a.grapes } : {}),
       ...(withExtent && a.schematic_extent ? { schematic_extent: a.schematic_extent } : {}),
     },
   };
 }
 const regionsLite = regions.map((r) => mapLite(r));
 const countriesLite = countries.map((c) => mapLite(c));
+const wineriesLite = allWineries.map((w) => mapLite(w));
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
@@ -93,6 +101,38 @@ const grouped = countries
     </li>
   </ul>
 
+  <section class="mt-6 rounded-lg border border-sun/70 bg-white/70 p-5" aria-labelledby="coverage-heading" id="atlas-coverage">
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <h2 id="coverage-heading" class="font-display text-xl font-bold">产区和酒庄档案字段完整度</h2>
+      <p class="text-xs text-ink/78">实时统计 {coverage.total} 个实体：{regionCount} 产区 · {appellationCount} 法定产区 · {countries.length} 国家 · {allWineries.length} 酒庄</p>
+    </div>
+    <p class="mt-1 text-xs text-ink/75">
+      统一模板七字段：地理 / 气候 / 土壤 / 品种 / 酒庄 / 来源 / 精度。每个实体详情页逐字段标注状态；缺口不推断，含待核不当作已证实。
+    </p>
+    <div class="mt-4 overflow-x-auto">
+      <table class="w-full min-w-[560px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b-2 border-vine-dark text-vine-dark">
+            <th class="py-2 pr-4">字段</th>
+            <th class="py-2 pr-4">{ATLAS_STATUS_LABELS.recorded}</th>
+            <th class="py-2 pr-4">{ATLAS_STATUS_LABELS.pending}</th>
+            <th class="py-2">{ATLAS_STATUS_LABELS.gap}</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-sun/60">
+          {coverage.rows.map((row) => (
+            <tr>
+              <td class="py-2 pr-4 font-semibold">{row.label}</td>
+              <td class="py-2 pr-4">{row.recorded} <span class="text-xs text-ink/72">/ {row.total}</span></td>
+              <td class="py-2 pr-4">{row.pending > 0 ? row.pending : '—'}</td>
+              <td class="py-2">{row.gap > 0 ? row.gap : '—'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
   <section class="mt-8 rounded-lg bg-parchment p-6" aria-labelledby="scale-heading">
     <h2 id="scale-heading" class="font-display text-xl font-bold">产区规模：三级口径（不是只有一个数字）</h2>
     <p class="mt-2 max-w-3xl text-sm text-ink/80">
@@ -121,8 +161,13 @@ const grouped = countries
   </section>
 
   <section class="mt-4" aria-label="产区地图">
-    <AtlasMap regions={regionsLite} countries={countriesLite} client:idle />
+    <AtlasMap regions={regionsLite} countries={countriesLite} wineries={wineriesLite} base={base} client:idle />
     <p class="mt-1 text-xs text-ink/78">点击国家标签展开该国产区；金色点为酒庄样板层（放大至产区级别可见）。</p>
+    <noscript>
+      <p class="mt-2 rounded-lg border border-sun bg-parchment p-3 text-sm text-ink/85">
+        地图交互需要 JavaScript；可直接使用下方「按国家浏览产区」卡片进入全部产区档案。
+      </p>
+    </noscript>
   </section>
 
   <section class="mt-10" aria-labelledby="countries-heading">

@@ -474,3 +474,32 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - `astro check` 0 错误（8 hints）· `SITE_BASE=/uWine npm run build` 构建 **569 页** · 内链 **26,590** 条 0 断链 · 站内单测 10/10。
 - 构建产物：`/knowledge/grapes/` 渲染覆盖卡；`/knowledge/grapes/dolcetto/` 显示结构/香气缺口与雷达虚线占位；`/knowledge/grapes/cabernet-sauvignon/` 保留完整雷达与记录维度；栽培/酿造模块页分别渲染 72 条原理、9+1 案例与 6 路径/15 技术，20 个案例锚点在 VT-012/WM-012 原文页全部命中。
 - Playwright 明/暗 × 2 视口（1440/390）× 4 页面（品种库、Dolcetto 详情、栽培、酿造）= 16 组合：横向溢出 0、JS 错误 0、`href="#"` 0、预期内容标记全部命中。
+
+---
+
+## R27 — Atlas 产区档案七字段 + 地图回退与移动端（2026-12-21）✅
+
+**依据**：提示词 04/06（Atlas 产区档案）；计划第 6 轮。
+
+**完成**：
+- **Atlas 单一事实源**（新增 `apps/site/src/lib/atlas.ts` + `components/AtlasProfileSummary.astro`）：
+  - 统一七字段模板 `geo / climate / soil / grapes / wineries / sources / precision`（地理坐标、气候、土壤、主要品种、酒庄、数据来源、精度与核验），三态 `已载 / 含待核 / 缺口`。
+  - 缺口判定 `来源未载（缺口）`；`CAVEAT_RE` 识别原文限定语（待核/待补/待查/待官方/未列明/未载/未注明/资料未给/不详/非官方/示意 等），遇到即降为「含待核」，不得当已证实。
+  - 酒庄字段仅经可解析父级计数；国家页不编造国家级风土，品种由下属大区/法定产区聚合并标注「非国家级完整品种清单」，酒庄按下属范围列出或显示「酒庄收录：暂无（缺口）」；国家页无地图，四维风土按概览字段列示缺口。
+  - 精度字段合并坐标核验状态、示意轮廓（非官方边界）与档案核验状态。
+- **覆盖度总表**：`buildAtlasCoverage()` 实时统计全部 339 实体（122 产区 · 132 法定产区 · 26 国家 · 59 酒庄）七字段完整度，渲染在 `/atlas/` 首页；`tests/test_atlas.py` 与 Node 单测双向核对总数与原始坐标核验数（157 verified）。
+- **详情页改造**：`atlas/[id].astro` 渲染七字段摘要（`AtlasProfileSummary`）与四维风土卡片（含缺口虚线样式、待核徽章），旧粉红芯片改 `bg-terracotta/20 text-ink`；`atlas/country/[id].astro` 重写为递归下属大区/法定产区聚合 + 黄页式酒庄范围列表 + 缺口文案；删除未用 `countryWineries`。
+- **地图健壮性与移动端**（`AtlasMap.tsx`、`atlas/index.astro`、`atlas/[id].astro`）：
+  - 新增 `base` 属性与 `normalizeBase()`/`entityUrl()`，所有弹窗与轻量列表链接带站点子路径，修复旧回退列表 `${r.id}/` 相对链接缺 `/atlas/` 前缀问题。
+  - 加载失败（动态 import 失败/WebGL 不可用）与 12 秒看门狗超时统一进入轻量列表回退：按国家分组列出 254 条产区/法定产区（已核验/待复核标注）与 59 家酒庄样板，全部可点击；重试按钮离线时提示恢复联网，联网后整页重载（规避浏览器对已失败动态 import 的文档级缓存）；同时保留手动「轻量模式」入口与「加载地图引擎」返回。
+  - 移动端地图高度改为 `h-[380px] sm:h-[520px]`；spinner 尊重 `motion-reduce`；新增 `<noscript>` 提示。
+  - 首页地图岛屿传入 `wineries={wineriesLite}` 与 `base`，支持酒庄图层与覆盖度表。
+- **测试**：新增 `tests/test_atlas.py`（19 项：种子计数 339/122/132/26/59、坐标与风土覆盖、4 条 terroir-ext 回填、国家无国家级风土、酒庄父级解析与 pending、来源契约、地图 base/回退/看门狗、构建后 339 页七字段与无 `undefined/NaN`、无内部 `src-` 编号泄漏）；新增 `apps/site/tests/atlas.test.ts`（7 项 Node 测试：七字段导出、文本分类、勃艮第完整档、巴罗洛/基安蒂含待核、Delampa 缺口、法国/意大利国家级聚合、覆盖度与原始核验坐标一致）；来源字段不再在可见文本输出 `src-wikidata` 编号（由 `test_knowledge.py` 全站守卫捕获并修复）。
+- **文档**：`docs/knowledge/CONTENT_STANDARDS.md` 第 5 节补 Atlas 七字段与缺口/国家聚合/地图回退口径，第 9/10 节补 `test_atlas.py` 与 R27 实测计数。
+
+**修改文件**：`apps/site/src/lib/atlas.ts`（新）、`apps/site/src/components/AtlasProfileSummary.astro`（新）、`apps/site/src/components/AtlasMap.tsx`、`apps/site/src/pages/atlas/index.astro`、`apps/site/src/pages/atlas/[id].astro`、`apps/site/src/pages/atlas/country/[id].astro`、`apps/site/tests/atlas.test.ts`（新）、`tests/test_atlas.py`（新）、`docs/knowledge/CONTENT_STANDARDS.md`、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**验证**：
+- `python3 -m unittest discover -s tests` **501/501** OK · `pipelines.cli validate` OK · `astro check` 0 错误（8 hints）· `SITE_BASE=/uWine npm run build` 构建 **569 页** · `scripts/check_links.py` **27,008** 内链 0 断链 · `npm test` **17/17** OK。
+- 构建产物：339 个实体详情页均含 `data-atlas-profile` 且恰为 7 个 `data-atlas-field`；`/atlas/` 覆盖度表 339 实体实时聚合（地理坐标 157 已核验、其余 182 待复核；气候/土壤含待核按原文口径计数）；无 `undefined`/`NaN`、无 `href="#"`。
+- Playwright 明/暗 × 2 视口（1440/390）× 6 页面（Atlas 首页/勃艮第/基安蒂经典/Delampa 酒庄/意大利/葡萄牙）= 24 组合：横向溢出 0、JS 错误 0、七字段完整、地图画布加载且高度 520/380；断网 chunk 场景自动回退 254 产区 + 59 酒庄链接全部合法；离线重试提示生效，联网重试 reload 后地图恢复；地图 chunk 挂起时看门狗 12.5 秒触发回退。

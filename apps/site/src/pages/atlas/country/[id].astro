@@ -2,48 +2,73 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import StatusPill from '../../../components/StatusPill.astro';
+import AtlasProfileSummary from '../../../components/AtlasProfileSummary.astro';
 import { getSourceNames, getRegions, getWineries, getImages, type RegionEntity } from '../../../lib/data';
+import {
+  buildAtlasProfile,
+  atlasTerroirRows,
+  ATLAS_STATUS_CHIP,
+  ATLAS_STATUS_LABELS,
+} from '../../../lib/atlas';
 
 export function getStaticPaths() {
   const all = getRegions();
   const countries = all.filter((e) => e.entity_type === 'country');
-  
-  return countries.map((country) => {
-    const regions = all.filter(
-      (r) => 
-        (r.entity_type === 'region' || r.entity_type === 'appellation') &&
-        r.parent_ids.includes(country.id)
-    );
-    
-    return {
-      params: { id: country.id },
-      props: { country, regions },
-    };
-  });
+  return countries.map((country) => ({ params: { id: country.id }, props: { country } }));
 }
 
 interface Props {
   country: RegionEntity;
-  regions: RegionEntity[];
 }
 
-const { country, regions } = Astro.props;
+const { country } = Astro.props;
+const allRegions = getRegions();
+const allWineries = getWineries();
 const images = getImages();
-// R7: wineries parented to the country (not a sub-region) were orphans —
-// no page listed them. Country pages now carry a 酒庄 section like region pages.
-const countryWineries = getWineries().filter(
-  (w) => (w.parent_ids ?? []).includes(country.id) && !(w.parent_ids ?? []).some((p) => p !== country.id && regions.some((r) => r.id === p))
+const byId = new Map(allRegions.map((e) => [e.id, e]));
+const sourceNames = getSourceNames();
+
+const directRegions = allRegions.filter((r) => (r.parent_ids ?? []).includes(country.id));
+const mainRegions = directRegions.filter((r) => r.entity_type === 'region');
+const mainIds = new Set(mainRegions.map((r) => r.id));
+// Appellations are parented to their region, so a country page must reach
+// them through its main regions (previously appellation count was 0 everywhere).
+const appellations = allRegions.filter(
+  (r) => r.entity_type === 'appellation' && (r.parent_ids ?? []).some((p) => mainIds.has(p)),
 );
+const scopeIds = new Set([country.id, ...mainRegions.map((r) => r.id), ...appellations.map((r) => r.id)]);
+const scopeWineries = allWineries
+  .filter((w) => (w.parent_ids ?? []).some((p) => scopeIds.has(p)))
+  .map((w) => {
+    const parentId = (w.parent_ids ?? []).find((p) => scopeIds.has(p));
+    return { winery: w, parent: parentId ? byId.get(parentId) : undefined };
+  })
+  .sort((x, y) => x.winery.name.zh.localeCompare(y.winery.name.zh, 'zh-Hans-CN'));
+
+const countryGrapes: string[] = [];
+{
+  const seen = new Set<string>();
+  for (const r of [...mainRegions, ...appellations]) {
+    for (const g of r.attributes?.grapes ?? []) {
+      if (!g.zh || seen.has(g.zh)) continue;
+      seen.add(g.zh);
+      countryGrapes.push(g.zh);
+    }
+  }
+}
+
 const a = country.attributes ?? {};
 const mc = a.masterclass;
+const terroirRows = atlasTerroirRows(country);
+const profile = buildAtlasProfile(country, {
+  sourceNames,
+  childWineries: scopeWineries.map((row) => row.winery),
+  descendantRegions: [...mainRegions, ...appellations],
+});
+const sourceLine = `数据来源：${(country.source_ids ?? []).map((id) => sourceNames[id] ?? id).join('、') || '—'}${country.updated_at ? ` · 更新 ${country.updated_at.slice(0, 10)}` : ''}`;
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
-
-// Group regions by type
-const mainRegions = regions.filter((r) => r.entity_type === 'region');
-const appellations = regions.filter((r) => r.entity_type === 'appellation');
-const sourceNames = getSourceNames();
 ---
 
 <BaseLayout
@@ -62,39 +87,46 @@ const sourceNames = getSourceNames();
   </h1>
 
   <p class="mt-3 max-w-3xl text-ink/80">
-    {country.attributes?.terroir?.climate || '气候数据待补充'}。
+    {country.attributes?.terroir?.climate
+      ? `国家层面气候口径：${country.attributes.terroir.climate}。`
+      : '国家层面气候/土壤摘要来源未载（缺口），风土明细以下属产区档案为准。'}
     本站收录该国 <strong>{mainRegions.length} 个大产区</strong>与 <strong>{appellations.length} 个法定产区</strong>，逐条保留来源。
   </p>
 
-  {country.attributes?.terroir && (
-    <section class="mt-6 rounded-lg bg-parchment p-5" aria-labelledby="terroir-heading">
-      <h2 id="terroir-heading" class="font-display text-xl font-bold">风土概览</h2>
-      <dl class="mt-3 grid gap-3 text-sm sm:grid-cols-2">
-        {country.attributes.terroir.climate && (
-          <div class="rounded bg-ivory p-3">
-            <dt class="font-semibold text-vine-dark">气候</dt>
-            <dd class="mt-1 text-ink/80">{country.attributes.terroir.climate}</dd>
+  <AtlasProfileSummary profile={profile} heading="国家档案字段" sourceLine={sourceLine} />
+
+  <section class="mt-6 rounded-lg bg-parchment p-5" aria-labelledby="terroir-heading">
+    <h2 id="terroir-heading" class="font-display text-xl font-bold">风土概览（国家层面口径）</h2>
+    <dl class="mt-3 grid gap-3 text-sm sm:grid-cols-2">
+      {terroirRows.map((row) => (
+        <div
+          class={`rounded p-3 ${row.status === 'gap' ? 'border border-dashed border-sun bg-white/40' : 'bg-ivory'}`}
+          data-terroir-field={row.key}
+        >
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <dt class="font-semibold text-vine-dark">{row.label}</dt>
+            <span class={ATLAS_STATUS_CHIP[row.status]}>{ATLAS_STATUS_LABELS[row.status]}</span>
           </div>
-        )}
-        {country.attributes.terroir.soil && (
-          <div class="rounded bg-ivory p-3">
-            <dt class="font-semibold text-vine-dark">土壤</dt>
-            <dd class="mt-1 text-ink/80">{country.attributes.terroir.soil}</dd>
-          </div>
-        )}
-        {country.attributes.terroir.terrain && (
-          <div class="rounded bg-ivory p-3">
-            <dt class="font-semibold text-vine-dark">地形</dt>
-            <dd class="mt-1 text-ink/80">{country.attributes.terroir.terrain}</dd>
-          </div>
-        )}
-        {country.attributes.terroir.human && (
-          <div class="rounded bg-ivory p-3">
-            <dt class="font-semibold text-vine-dark">人文</dt>
-            <dd class="mt-1 text-ink/80">{country.attributes.terroir.human}</dd>
-          </div>
-        )}
-      </dl>
+          <dd class={`mt-1 ${row.status === 'gap' ? 'text-ink/72' : 'text-ink/80'}`}>{row.text}</dd>
+        </div>
+      ))}
+    </dl>
+    <p class="mt-2 text-xs text-ink/75">
+      国家层面仅作概览；具体气候 / 土壤 / 地形 / 人文以下属产区档案的逐条来源为准，缺口不做推断。
+    </p>
+  </section>
+
+  {countryGrapes.length > 0 && (
+    <section class="mt-6 rounded-lg border border-sun/70 bg-white/70 p-5" aria-labelledby="country-grapes-heading">
+      <h2 id="country-grapes-heading" class="font-display text-xl font-bold">下属产区品种聚合（{countryGrapes.length}）</h2>
+      <div class="mt-3 flex flex-wrap gap-2">
+        {countryGrapes.map((name) => (
+          <span class="rounded bg-vine/10 px-2.5 py-1 text-xs font-semibold text-ink">{name}</span>
+        ))}
+      </div>
+      <p class="mt-2 text-xs text-ink/72">
+        由 {mainRegions.length + appellations.length} 个下属产区档案聚合，非国家级完整品种清单；单产区口径见下方卡片。
+      </p>
     </section>
   )}
 
@@ -251,19 +283,30 @@ const sourceNames = getSourceNames();
     </section>
   )}
 
-  {countryWineries.length > 0 && (
+  {scopeWineries.length > 0 ? (
     <section class="mt-8" aria-labelledby="country-wineries-heading">
-      <h2 id="country-wineries-heading" class="font-display text-xl font-bold">酒庄（{countryWineries.length}）</h2>
-      <p class="mt-1 text-sm text-ink/75">直接以国家为父级的酒庄样板（未归属单一子产区）；核验状态逐条标注。</p>
+      <h2 id="country-wineries-heading" class="font-display text-xl font-bold">酒庄（含下属产区，{scopeWineries.length}）</h2>
+      <p class="mt-1 text-sm text-ink/75">
+        含直接挂靠国家与下属产区/法定产区的酒庄样板；位置为县级或近似中心，核验状态与来源逐条见酒庄档案。
+      </p>
       <div class="mt-3 grid gap-3 sm:grid-cols-2">
-        {countryWineries.map((w) => (
+        {scopeWineries.map(({ winery: w, parent }) => (
           <a class="rounded-lg border border-sun/70 bg-white/70 p-4 hover:border-vine-dark" href={href(`atlas/${w.id}/`)}>
             <span class="font-display text-lg font-bold text-ink">{w.name.zh}</span>
             <span class="ml-2 text-sm text-ink/75">{w.name.en}</span>
+            {parent && (
+              <span class="mt-1 block text-xs text-ink/72">
+                所属：{parent.name.zh}（{parent.entity_type === 'appellation' ? '法定产区' : parent.entity_type === 'country' ? '国家' : '大区'}）
+              </span>
+            )}
           </a>
         ))}
       </div>
     </section>
+  ) : (
+    <p class="mt-8 rounded-lg border border-dashed border-sun bg-white/40 p-4 text-sm text-ink/75">
+      酒庄收录：<strong>暂无（缺口）</strong>——不代表该国没有酒庄，样板层持续补充中。
+    </p>
   )}
 
   <p class="mt-10 text-sm text-ink/75">
