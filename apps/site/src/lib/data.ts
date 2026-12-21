@@ -796,8 +796,9 @@ export function getWineries(): RegionEntity[] {
   const mmm = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-mclaren-maipo-more.json', { entities: [] }).entities;
   const prio = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-priorat-more.json', { entities: [] }).entities;
   const offMore = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-official-more.json', { entities: [] }).entities;
+  const offThird = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-official-third.json', { entities: [] }).entities;
   const merged = new Map<string, RegionEntity>();
-  for (const w of [...base, ...more, ...tenga, ...jumilla, ...zhubao, ...vascos, ...premiers, ...italy, ...australia, ...cgs, ...bdxMore, ...bpm, ...mrr, ...mbm, ...mmm, ...prio, ...offMore]) merged.set(w.id, w);
+  for (const w of [...base, ...more, ...tenga, ...jumilla, ...zhubao, ...vascos, ...premiers, ...italy, ...australia, ...cgs, ...bdxMore, ...bpm, ...mrr, ...mbm, ...mmm, ...prio, ...offMore, ...offThird]) merged.set(w.id, w);
   return [...merged.values()];
 }
 

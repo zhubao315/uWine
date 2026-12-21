@@ -1,6 +1,6 @@
 {
   "schema": "uwine.radar-quality.v1",
-  "generated_at": "2026-12-21T12:16:05Z",
+  "generated_at": "2026-12-21T12:27:40Z",
   "based_on": {
     "latest_generated_at": "2026-12-21T01:05:01Z",
     "window_days": 7,
@@ -82,6 +82,15 @@
       "domain": "allegrini.it",
       "items": 0
     },
+    "src-banfi-official": {
+      "source_id": "src-banfi-official",
+      "name": "Banfi（官方站）",
+      "type": "commercial_service",
+      "type_label": "商业服务",
+      "authority_level": "B",
+      "domain": "banfi.it",
+      "items": 0
+    },
     "src-biondisanti-official": {
       "source_id": "src-biondisanti-official",
       "name": "Biondi Santi（官方站）",
@@ -98,6 +107,15 @@
       "type_label": "商业服务",
       "authority_level": "B",
       "domain": "brunorocca.it",
+      "items": 0
+    },
+    "src-ceretto-official": {
+      "source_id": "src-ceretto-official",
+      "name": "Ceretto（官方站）",
+      "type": "commercial_service",
+      "type_label": "商业服务",
+      "authority_level": "B",
+      "domain": "ceretto.com",
       "items": 0
     },
     "src-decanter": {
@@ -152,6 +170,15 @@
       "type_label": "商业服务",
       "authority_level": "B",
       "domain": "dbrlafite.cn",
+      "items": 0
+    },
+    "src-masi-official": {
+      "source_id": "src-masi-official",
+      "name": "Masi（官方站）",
+      "type": "commercial_service",
+      "type_label": "商业服务",
+      "authority_level": "B",
+      "domain": "masi.it",
       "items": 0
     },
     "src-ningxia-official": {
