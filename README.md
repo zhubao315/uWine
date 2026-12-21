@@ -96,4 +96,15 @@ No API keys, tokens, or private vault files are required or committed.
 
 [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [SECURITY.md](SECURITY.md) · [NOTICE](NOTICE)
 
+### Licensing
+
+- **Source code**: MIT (`LICENSE`).
+- **12 Variables methodology and original explanatory content**: CC BY-NC 4.0
+  (attribution, non-commercial). Commercial reuse requires separate authorization.
+- **Third-party data, images and sources**: governed by each source's license
+  (`data/sources/registry.yaml`, `docs/data-governance/copyright.md`).
+
+GitHub's license detection reads `LICENSE` (MIT). The content license lives in
+[NOTICE](NOTICE); it is not a second open-source grant.
+
 > **Naming**: `uWine` is a working project name. Trademark/domain clearance (CN/EU/US; classes 9, 35, 41, 42 and 33 for alcohol) is required before public brand launch. See [ROADMAP.md](ROADMAP.md#naming-and-ip-precheck).
