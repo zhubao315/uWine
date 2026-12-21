@@ -2,8 +2,11 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { getHistory, getRegions } from '../../../lib/data';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import HistoryOverview from '../../../components/HistoryOverview.astro';
+import { buildHistoryOverview, eraRangeLabel } from '../../../lib/history';
 
 const events = getHistory();
+const overview = buildHistoryOverview(events);
 const regions = getRegions();
 const regionById = new Map(regions.map((r) => [r.id, r]));
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
@@ -30,14 +33,24 @@ const evidenceStyle: Record<string, string> = {
     <a href="#china" class="rounded-full border border-vine-dark px-3 py-1 font-semibold text-vine-dark hover:bg-vine hover:text-ivory">中国线</a>
   </p>
 
+  <HistoryOverview eras={overview.eras} total={overview.total} byScope={overview.byScope} />
+
   {([
     { scope: 'world', title: '世界葡萄酒史', id: 'world' },
     { scope: 'china', title: '中国葡萄酒史', id: 'china' },
   ]).map((sec) => (
     <section class="mt-12" id={sec.id} aria-labelledby={`hist-${sec.id}`}>
       <h2 id={`hist-${sec.id}`} class="font-display text-2xl font-bold">{sec.title}</h2>
-      <ol class="relative mt-6 space-y-6 border-l-2 border-sun pl-6">
-        {events.filter((e) => e.scope === sec.scope).map((e) => (
+      {overview.eras.filter((era) => (sec.scope === 'china' ? era.china : era.world).length > 0).map((era) => {
+        const lane = sec.scope === 'china' ? era.china : era.world;
+        return (
+          <div class="mt-6" id={`era-${sec.scope}-${era.id}`}>
+            <h3 class="flex flex-wrap items-baseline gap-2 font-display text-lg font-bold text-ink">
+              {era.label}
+              <span class="font-sans text-xs font-normal text-ink/72">{eraRangeLabel(era)} · {lane.length} 条</span>
+            </h3>
+      <ol class="relative mt-4 space-y-6 border-l-2 border-sun pl-6">
+        {lane.map((e) => (
           <li class="relative">
             <span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-vine-dark bg-ivory" aria-hidden="true"></span>
             <p class="font-display text-lg font-bold text-vine-dark">{e.year_label}</p>
@@ -54,6 +67,9 @@ const evidenceStyle: Record<string, string> = {
           </li>
         ))}
       </ol>
+          </div>
+        );
+      })}
     </section>
   ))}
 
