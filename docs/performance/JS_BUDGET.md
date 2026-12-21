@@ -3,25 +3,25 @@
 > 由 `scripts/js_budget.py` 对真实构建产物（`apps/site/dist`）测量生成；CI 构建后执行 `--check`（预算 + 按需加载规则），`--check-report` 额外校验本报告是否过期。
 > 预算单位 KB（1024 字节）。超预算或重岛出现在错误页面即失败，不做静默豁免。
 
-- 测量页面数：582 · JS 块数：13
+- 测量页面数：582 · JS 块数：15
 - 基线日期：2026-12-21
 
 ## 1. 预算与实测
 
 | 指标 | 实测 KB | 预算 KB | 结果 | 说明 |
 |---|---:|---:|---|---|
-| JS 总量 | 1485.8 | 1600 | ✅ |  |
-| CSS 总量 | 108.3 | 120 | ✅ |  |
-| 最大单块（maplibre-gl） | 1100.7 | 1150 | ✅ | MapLibre 懒加载，不进入首屏 |
-| 岛/块 client | 210.5 | 230 | ✅ |  |
-| 岛/块 SommelierApp | 72.1 | 80 | ✅ |  |
-| 岛/块 TastingLab | 36.0 | 40 | ✅ |  |
+| JS 总量 | 1479.5 | 1600 | ✅ |  |
+| CSS 总量 | 106.8 | 120 | ✅ |  |
+| 最大单块（maplibre-gl） | 1098.9 | 1150 | ✅ | MapLibre 懒加载，不进入首屏 |
+| 岛/块 client | 207.1 | 230 | ✅ |  |
+| 岛/块 SommelierApp | 71.6 | 80 | ✅ |  |
+| 岛/块 TastingLab | 35.7 | 40 | ✅ |  |
 | 岛/块 RadarExplorer | 10.7 | 12 | ✅ |  |
-| 岛/块 AtlasMap | 15.2 | 20 | ✅ |  |
-| 岛/块 GrapeExplorer | 12.4 | 15 | ✅ |  |
+| 岛/块 AtlasMap | 15.7 | 20 | ✅ |  |
+| 岛/块 GrapeExplorer | 12.3 | 15 | ✅ |  |
 | 岛/块 VariableExplorer | 4.3 | 8 | ✅ |  |
-| 岛/块 SiteSearch | 4.8 | 8 | ✅ |  |
-| 岛/块 UserProfileSetup | 10.2 | 15 | ✅ |  |
+| 岛/块 SiteSearch | 4.7 | 8 | ✅ |  |
+| 岛/块 UserProfileSetup | 10.1 | 15 | ✅ |  |
 
 ## 2. 按需加载规则
 
@@ -39,16 +39,17 @@
 
 | 块 | KB |
 |---|---:|
-| `maplibre-gl` | 1100.7 |
-| `client` | 210.5 |
-| `SommelierApp` | 72.1 |
-| `TastingLab` | 36.0 |
-| `AtlasMap` | 15.2 |
-| `GrapeExplorer` | 12.4 |
+| `maplibre-gl` | 1098.9 |
+| `client` | 207.1 |
+| `SommelierApp` | 71.6 |
+| `TastingLab` | 35.7 |
+| `AtlasMap` | 15.7 |
+| `GrapeExplorer` | 12.3 |
 | `RadarExplorer` | 10.7 |
-| `UserProfileSetup` | 10.2 |
-| `index` | 8.0 |
-| `SiteSearch` | 4.8 |
+| `UserProfileSetup` | 10.1 |
+| `react` | 7.7 |
+| `SiteSearch` | 4.7 |
 | `VariableExplorer` | 4.3 |
-| `jsx-runtime` | 0.7 |
+| `jsx-runtime` | 0.4 |
 | `maplibre-gl-worker` | 0.1 |
+| `rolldown-runtime` | 0.1 |
