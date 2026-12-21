@@ -4,7 +4,9 @@ import AtlasMap from '../../components/AtlasMap';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StatusPill from '../../components/StatusPill.astro';
 import AtlasProfileSummary from '../../components/AtlasProfileSummary.astro';
-import { getRegions, getWineries, getImages, getGrapes, getSourceNames, type RegionEntity } from '../../lib/data';
+import RelatedEntities from '../../components/RelatedEntities.astro';
+import { getRegions, getWineries, getImages, getGrapes, getSourceNames, getKnowledgeArticles, getIntelItemsAll, type RegionEntity } from '../../lib/data';
+import { buildRelatedEntities } from '../../lib/related';
 import {
   buildAtlasProfile,
   atlasTerroirRows,
@@ -399,6 +401,22 @@ const profileHeading = entity.entity_type === 'winery' ? '酒庄档案字段' : 
       </div>
     </details>
   )}
+
+  <RelatedEntities
+    headingId="related-entities-heading"
+    groups={buildRelatedEntities(
+      entity.entity_type === 'winery' ? 'winery' : 'region',
+      entity.id,
+      {
+        grapes: getGrapes(),
+        regions: allRegions.map((r) => ({ id: r.id, name: r.name, entity_type: r.entity_type })),
+        wineries: allWineries.map((w) => ({ id: w.id, name: w.name, parent_ids: w.parent_ids })),
+        articles: getKnowledgeArticles().map((a) => ({ id: a.id, title_zh: a.title_zh, chapter: a.chapter, related_entities: a.related_entities })),
+        intel: getIntelItemsAll().map((it) => ({ item_id: it.item_id, title: it.title, title_zh: it.title_zh, published_at: it.published_at, entities: it.entities })),
+        base,
+      },
+    )}
+  />
 
   <p class="mt-10 text-sm">
     <a class="font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('atlas/')}>← 返回世界产区地图</a>

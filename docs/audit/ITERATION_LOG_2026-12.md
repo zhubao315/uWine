@@ -597,3 +597,34 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：GitHub Pages 项目站点的 robots.txt 位于 `/uWine/robots.txt`（爬虫只读域名根），Sitemap 仍应通过 Search Console 主动提交；无 hreflang（单语站点）；Sitemap 无 `lastmod`（无可靠逐页日期）。
 
 **下一轮**：R31 全球搜索与跨模块关联。
+
+---
+
+## R31 — 全球搜索与跨模块关联：中英文/别名命中、排序、空状态、相关实体组件（2026-12-21）✅
+
+**依据**：提示词 09（全球搜索与跨模块关联）；计划第 10 轮。验收：中英文/别名/术语命中；相关实体推荐组件；搜索空状态；搜索测试、索引计数。
+
+**完成**：
+- **搜索匹配单一事实源**（新增 `apps/site/src/lib/search.ts`）：`normalizeSearchText`（NFKC → NFKD → 去组合变音符号 → 小写 → 折叠空白，因此 `Grüner`/`Gruner`/`ＧＲＵＮＥＲ` 等价，中文不受影响）、`tokenizeQuery`、`scoreEntry`、`matchEntries`、`groupByType`、`emptyStateSuggestions`。
+  - 多词查询改为**任意顺序 AND**（`nebbiolo barolo` 命中同时含两词的条目），不再要求整串连续匹配。
+  - 确定性排序：标题精确 > 标题前缀 > 标题包含 > 仅正文/别名命中，同分保持索引顺序。
+- **索引与查询共用同一规则**：`search-index.json.ts` 的 `hay` 全部改为 `normalizeSearchText(...)`，索引与客户端不可能漂移；修复知识条目 URL 缺尾斜杠（`/knowledge/vt-001` → `/knowledge/vt-001/`）；变量补 `chapter_name`；品种的典型产区同时写入中英文名，使 `barolo nebbiolo` 这类跨语言组合可命中。
+- **搜索 UI**（`SiteSearch.astro`）直接 `import` 共享匹配器：结果上限 `MAX_RESULTS=24`，新增结果计数行（`共 N 条：品种 3 · 产区 5`，`role="status"`）；无结果时展示**来自真实索引**的建议 chips（每种类型取首个真实条目标题，点击即查询），不再写死可能失效的关键词；`?q=` 深链保持可用。
+- **跨模块相关实体组件**（新增 `apps/site/src/lib/related.ts` + `apps/site/src/components/RelatedEntities.astro`）：只按精确 id 从既有档案数据计算 品种/产区/酒庄/知识/情报 五类关联（品种↔典型产区、酒庄↔母产区、知识 `related_entities`、情报 `entities`），每组限 6 条并去重；无数据时不渲染整节，绝不编造关系。接入产区/法定产区/酒庄详情页与品种深度档案页。
+- **索引计数**（构建产物，564 条）：法定产区 132 · 产区 122 · 葡萄品种 108 · 酒庄 59 · 新闻 52 · 国家 26 · 知识 24 · 资料库 16 · 页面 12 · 变量 12 · 工具 1。
+
+**修改文件**：`apps/site/src/lib/search.ts`（新）、`apps/site/src/lib/related.ts`（新）、`apps/site/src/components/RelatedEntities.astro`（新）、`apps/site/src/components/SiteSearch.astro`、`apps/site/src/pages/search-index.json.ts`、`apps/site/src/pages/atlas/[id].astro`、`apps/site/src/pages/knowledge/grapes/[id].astro`、`apps/site/tests/search.test.ts`（新）、`apps/site/tests/related.test.ts`（新）、`tests/test_search_r31.py`（新）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：搜索框支持英文/中文/别名/多词查询，结果带类型徽章与计数；无结果时给出可点击的真实条目建议；产区与品种页底部新增「跨模块相关」分组卡片（品种/产区/酒庄/知识/情报）。
+
+**测试**：
+- `pipelines.cli validate` OK · Python **583/583** OK（569 + 14）· 站内 Node **88/88** OK（68 + 20）。
+- `astro check` 0 错误 0 警告（10 hints）· `SITE_BASE=/uWine SITE_URL=https://zhubao315.github.io npm run build` **569 页** · 内链 **28,133** 0 断链。
+- 索引完整性：564 条索引 URL 全部解析到真实页面（0 缺失）；`hay` 全为规范化小写。
+- Playwright 明/暗 × 2 视口（1440/390）共 4 组合 × 12 项 = **48/48 通过**：`gruner` 命中 Grüner Veltliner（变音符号无关）、中文「雷司令」命中、多词查询命中、无结果建议 chips 可点击并执行真实查询、计数行播报、波尔多产区页跨模块分组 ≥2 且所有链接均为站内、内比奥罗品种页有跨模块节、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：索引与建议全部来自真实种子/策展数据，无硬编码虚构关键词；跨模块关系仅精确 id 匹配，不推测、不广告；空分组不渲染，组件明示「非人工推荐、非广告」。
+
+**遗留问题**：情报索引上限 300 条（历史归档不全量入搜索）；无搜索词统计/最近浏览；相关实体每组上限 6 条，未提供“查看全部”。
+
+**下一轮**：R32 交叉关系图谱与关系报告。

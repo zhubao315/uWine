@@ -46,6 +46,8 @@ const base = import.meta.env.BASE_URL.endsWith('/')
     <button type="button" data-search-close aria-label="关闭搜索" class="shrink-0 rounded-full px-2 py-1 text-sm text-ink/78 hover:text-ink">Esc</button>
   </div>
   <p data-search-empty class="hidden px-4 py-6 text-center text-sm text-ink/78">没有匹配的结果。试试产区名（如「波尔多」）、酒庄名或变量名（如「风土」）。</p>
+  <div data-search-suggestions class="hidden px-4 pb-3"></div>
+  <p data-search-count class="hidden px-4 pt-2 text-[11px] text-ink/72" role="status"></p>
   <div data-search-error class="hidden px-4 py-6 text-center text-sm text-ink/75" role="alert">
     <p>搜索索引加载失败。</p>
     <button type="button" data-search-retry class="mt-2 rounded border border-vine-dark px-3 py-1 text-sm font-semibold text-vine-dark hover:bg-vine hover:text-ivory">重试</button>
@@ -55,6 +57,8 @@ const base = import.meta.env.BASE_URL.endsWith('/')
 </dialog>
 
 <script>
+  import { MAX_RESULTS, emptyStateSuggestions, groupByType, matchEntries, type SearchEntry } from '../lib/search';
+
   const openBtn = document.querySelector<HTMLButtonElement>('[data-search-open]');
   const dialog = document.querySelector<HTMLDialogElement>('[data-search-dialog]');
   const input = document.querySelector<HTMLInputElement>('[data-search-input]');
@@ -63,6 +67,8 @@ const base = import.meta.env.BASE_URL.endsWith('/')
   const closeBtn = document.querySelector<HTMLButtonElement>('[data-search-close]');
   const errorEl = document.querySelector<HTMLElement>('[data-search-error]');
   const retryBtn = document.querySelector<HTMLButtonElement>('[data-search-retry]');
+  const countEl = document.querySelector<HTMLElement>('[data-search-count]');
+  const suggestionsEl = document.querySelector<HTMLElement>('[data-search-suggestions]');
   if (!openBtn || !dialog || !input || !list || !empty || !errorEl) throw new Error('search elements missing');
   // Non-null aliases: TS does not preserve narrowing inside closures.
   const dialogEl = dialog;
@@ -71,16 +77,16 @@ const base = import.meta.env.BASE_URL.endsWith('/')
   const emptyEl = empty;
   const errorBoxEl = errorEl;
 
-  type Entry = { title: string; sub: string; type: string; url: string; hay: string };
-  let index: Entry[] | null = null;
-  let shown: Entry[] = [];
+  let index: SearchEntry[] | null = null;
+  let shown: SearchEntry[] = [];
+  let totalMatches = 0;
   let active = 0;
 
   async function loadIndex(force = false) {
     if (index && !force) return index;
     const res = await fetch(dialogEl.dataset.indexUrl ?? 'search-index.json');
     if (!res.ok) throw new Error(`search index HTTP ${res.status}`);
-    index = (await res.json()) as Entry[];
+    index = (await res.json()) as SearchEntry[];
     return index;
   }
 
@@ -100,10 +106,47 @@ const base = import.meta.env.BASE_URL.endsWith('/')
     paintActive();
   }
 
+  function renderSuggestions() {
+    if (!suggestionsEl) return;
+    suggestionsEl.replaceChildren();
+    if (shown.length > 0 || !index) {
+      suggestionsEl.classList.add('hidden');
+      return;
+    }
+    const chips = emptyStateSuggestions(index, 6);
+    const label = document.createElement('p');
+    label.className = 'mb-1 text-[11px] text-ink/72';
+    label.textContent = '试试这些真实条目：';
+    suggestionsEl.append(label);
+    for (const chip of chips) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'mr-1.5 mb-1.5 rounded-full border border-sun px-2.5 py-0.5 text-xs text-ink/80 hover:border-vine-dark hover:text-vine-dark';
+      b.textContent = chip;
+      b.addEventListener('click', () => {
+        inputEl.value = chip;
+        void runQuery();
+        inputEl.focus();
+      });
+      suggestionsEl.append(b);
+    }
+    suggestionsEl.classList.remove('hidden');
+  }
+
   function render() {
     listEl.replaceChildren();
     emptyEl.classList.toggle('hidden', shown.length > 0);
-    shown.slice(0, 24).forEach((e, i) => {
+    if (countEl) {
+      if (shown.length > 0) {
+        const groups = groupByType(shown).map((g) => `${g.type} ${g.count}`).join(' · ');
+        countEl.textContent = `共 ${totalMatches} 条${totalMatches > shown.length ? `，显示前 ${shown.length} 条` : ''}：${groups}`;
+        countEl.classList.remove('hidden');
+      } else {
+        countEl.classList.add('hidden');
+      }
+    }
+    renderSuggestions();
+    shown.forEach((e, i) => {
       const li = document.createElement('li');
       const a = document.createElement('a');
       a.href = e.url;
@@ -142,12 +185,12 @@ const base = import.meta.env.BASE_URL.endsWith('/')
   });
 
   async function runQuery() {
-    const q = inputEl.value.trim().toLowerCase();
-    let all: Entry[];
+    let all: SearchEntry[];
     try {
       all = await loadIndex();
     } catch {
       shown = [];
+      totalMatches = 0;
       listEl.replaceChildren();
       emptyEl.classList.add('hidden');
       errorBoxEl.classList.remove('hidden');
@@ -155,7 +198,9 @@ const base = import.meta.env.BASE_URL.endsWith('/')
       return;
     }
     errorBoxEl.classList.add('hidden');
-    shown = q ? all.filter((e) => e.hay.includes(q)) : all.slice(0, 12);
+    const matches = matchEntries(all, inputEl.value);
+    totalMatches = matches.length;
+    shown = matches.slice(0, MAX_RESULTS);
     active = 0;
     render();
   }
@@ -184,7 +229,7 @@ const base = import.meta.env.BASE_URL.endsWith('/')
       if (!shown.length) return;
       setActive(
         ev.key === 'ArrowDown'
-          ? Math.min(active + 1, Math.min(shown.length, 24) - 1)
+          ? Math.min(active + 1, shown.length - 1)
           : Math.max(active - 1, 0),
       );
     } else if (ev.key === 'Enter') {

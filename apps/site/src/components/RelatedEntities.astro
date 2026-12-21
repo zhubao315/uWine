@@ -1,0 +1,38 @@
+---
+import type { RelatedGroup } from '../lib/related';
+
+interface Props {
+  groups: RelatedGroup[];
+  heading?: string;
+  /** Unique id for aria-labelledby (pages can render the component once). */
+  headingId?: string;
+}
+
+const { groups, heading = '跨模块相关', headingId = 'related-entities-heading' } = Astro.props;
+---
+
+{groups.length > 0 && (
+  <section class="mt-10" aria-labelledby={headingId}>
+    <h2 id={headingId} class="font-display text-2xl font-bold">{heading}</h2>
+    <p class="mt-1 text-sm text-ink/75">
+      以下条目由既有档案数据交叉计算（非人工推荐、非广告），每条都指向站内真实页面。
+    </p>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2">
+      {groups.map((g) => (
+        <div class="rounded-lg border border-sun bg-white/70 p-4">
+          <h3 class="text-sm font-bold text-vine-dark">
+            {g.label}<span class="ml-1 font-normal text-ink/72">（{g.items.length}）</span>
+          </h3>
+          <ul class="mt-2 space-y-1 text-sm">
+            {g.items.map((it) => (
+              <li>
+                <a class="text-vine-dark underline-offset-2 hover:underline" href={it.href}>{it.label}</a>
+                {it.detail && <span class="text-ink/72"> · {it.detail}</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+)}

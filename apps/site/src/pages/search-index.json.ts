@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { normalizeSearchText } from '../lib/search';
 import { getRegions, getWineries, getVariables, getIntelItemsAll, getGrapes, getKnowledgeArticles, getLibraryItems } from '../lib/data';
 
 // Static search index: built once at build time from the same data getters the
@@ -32,7 +33,7 @@ export const GET: APIRoute = () => {
       sub,
       type: '页面',
       url: `${base}${path}`,
-      hay: [...terms, title, sub].join(' ').toLowerCase(),
+      hay: normalizeSearchText([...terms, title, sub].join(' ')),
     });
   }
 
@@ -50,7 +51,7 @@ export const GET: APIRoute = () => {
       sub: e.name.en ?? e.id,
       type,
       url,
-      hay: [
+      hay: normalizeSearchText([
         e.name.zh,
         e.name.en ?? '',
         ...(e.name.aliases ?? []),
@@ -58,7 +59,7 @@ export const GET: APIRoute = () => {
         terroir.climate ?? '',
         terroir.soil ?? '',
         e.id,
-      ].join(' ').toLowerCase(),
+      ].join(' ')),
     });
   }
   for (const w of getWineries()) {
@@ -67,7 +68,7 @@ export const GET: APIRoute = () => {
       sub: w.name.en ?? w.id,
       type: '酒庄',
       url: `${base}atlas/${w.id}/`,
-      hay: [w.name.zh, w.name.en ?? '', ...(w.name.aliases ?? []), w.id].join(' ').toLowerCase(),
+      hay: normalizeSearchText([w.name.zh, w.name.en ?? '', ...(w.name.aliases ?? []), w.id].join(' ')),
     });
   }
   for (const v of getVariables()) {
@@ -76,7 +77,7 @@ export const GET: APIRoute = () => {
       sub: `${v.en} · 第 ${v.chapter} 章`,
       type: '变量',
       url: `${base}framework/#v-${v.id}`,
-      hay: [v.zh, v.en, v.concept, v.id].join(' ').toLowerCase(),
+      hay: normalizeSearchText([v.zh, v.en, v.concept, v.chapter_name ?? '', v.id].join(' ')),
     });
   }
   for (const it of getIntelItemsAll().slice(0, 300)) {
@@ -85,21 +86,24 @@ export const GET: APIRoute = () => {
       sub: `${it.publisher} · ${(it.published_at ?? '').slice(0, 10)}`,
       type: '新闻',
       url: `${base}radar/news/${it.item_id}/`,
-      hay: [it.title_zh ?? '', it.title, it.summary_zh ?? '', it.publisher, it.item_id].join(' ').toLowerCase(),
+      hay: normalizeSearchText([it.title_zh ?? '', it.title, it.summary_zh ?? '', it.publisher, it.item_id].join(' ')),
     });
   }
   for (const g of getGrapes()) {
     // Hay includes origin + aroma + region names so style/origin queries (e.g. 乌拉圭,
     // 黑醋栗, 汝拉) surface the variety — all from existing curated seed data.
     const regionNames = (g.typical_regions ?? [])
-      .map((rid) => getRegions().find((r) => r.id === rid)?.name?.zh ?? '')
+      .map((rid) => {
+        const r = getRegions().find((x) => x.id === rid);
+        return r ? `${r.name.zh} ${r.name.en ?? ''}` : '';
+      })
       .join(' ');
     entries.push({
       title: g.zh,
       sub: g.en,
       type: '葡萄品种',
       url: `${base}knowledge/grapes/${g.id}/`,
-      hay: [
+      hay: normalizeSearchText([
         g.zh,
         g.en,
         ...(g.synonyms ?? []),
@@ -107,7 +111,7 @@ export const GET: APIRoute = () => {
         ...(g.flavor?.aroma ?? []),
         regionNames,
         g.id,
-      ].join(' ').toLowerCase(),
+      ].join(' ')),
     });
   }
   // Knowledge chapters. Body text is deliberately NOT indexed — it would make
@@ -117,15 +121,15 @@ export const GET: APIRoute = () => {
       title: a.title_zh,
       sub: `${a.chapter} · ${a.category === 'viticulture' ? '葡萄栽培与风土' : '酿造工艺'}`,
       type: '知识',
-      url: `${base}knowledge/${a.id.toLowerCase()}`,
-      hay: [
+      url: `${base}knowledge/${a.id.toLowerCase()}/`,
+      hay: normalizeSearchText([
         a.title_zh,
         a.title_en ?? '',
         a.summary ?? '',
         ...(a.key_concepts ?? []).flatMap((c) => [c.term_zh, c.term_en ?? '']),
         a.id,
         a.chapter,
-      ].join(' ').toLowerCase(),
+      ].join(' ')),
     });
   }
   // Curated library lane (2026-12 intake). Title/summary/topics only — body text
@@ -136,13 +140,13 @@ export const GET: APIRoute = () => {
       sub: `${c.category === 'skills' ? '技能' : c.category === 'regions' ? '产区' : c.category === 'study' ? '学习资源' : '参考书目'}${c.quality_grade ? ` · 等级 ${c.quality_grade}` : ''}`,
       type: '资料库',
       url: `${base}knowledge/library/${c.id}/`,
-      hay: [
+      hay: normalizeSearchText([
         c.title,
         c.summary ?? '',
         ...(c.related_topics ?? []),
         c.id,
         c.slug,
-      ].join(' ').toLowerCase(),
+      ].join(' ')),
     });
   }
   // Interactive tools worth surfacing in search.
@@ -151,10 +155,10 @@ export const GET: APIRoute = () => {
     sub: '推荐 · 餐酒搭配 · 侍酒 · 品鉴 · 诗酒 · 酒窖',
     type: '工具',
     url: `${base}sommelier/`,
-    hay: [
+    hay: normalizeSearchText([
       'ai 诗酒师', 'ai 侍酒师', 'sommelier', '推荐', '配餐', '餐酒搭配', '选酒',
       '酒体', '单宁', '酸度', '侍酒', '醒酒', '品鉴', '诗酒', '酒窖', '酒标', '懂酒，更懂生活',
-    ].join(' ').toLowerCase(),
+    ].join(' ')),
   });
   // NOTE: synthetic demo signals are deliberately excluded from search
   // (sample/production isolation; see docs/governance/content-quality.md).

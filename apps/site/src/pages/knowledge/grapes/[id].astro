@@ -3,7 +3,9 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { canonicalUrl, contentUrl, definedTermSchema, normalizeBase, normalizeSiteUrl } from '../../../lib/seo';
 import AtlasMap from '../../../components/AtlasMap';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
-import { getGrapes, getGrapeImages, getRegions, getImages, getVariables } from '../../../lib/data';
+import RelatedEntities from '../../../components/RelatedEntities.astro';
+import { getGrapes, getGrapeImages, getRegions, getImages, getVariables, getWineries, getKnowledgeArticles, getIntelItemsAll } from '../../../lib/data';
+import { buildRelatedEntities } from '../../../lib/related';
 import type { GrapeVariety } from '../../../lib/data';
 
 export function getStaticPaths() {
@@ -371,5 +373,16 @@ const jsonLd = definedTermSchema({
       </div>
     )}
   </section>
+  <RelatedEntities
+    headingId="related-entities-heading"
+    groups={buildRelatedEntities('grape', g.id, {
+      grapes: allGrapes.map((x) => ({ id: x.id, zh: x.zh, en: x.en, typical_regions: x.typical_regions })),
+      regions: allRegions.map((r) => ({ id: r.id, name: r.name, entity_type: r.entity_type })),
+      wineries: getWineries().map((w) => ({ id: w.id, name: w.name, parent_ids: w.parent_ids })),
+      articles: getKnowledgeArticles().map((a) => ({ id: a.id, title_zh: a.title_zh, chapter: a.chapter, related_entities: a.related_entities })),
+      intel: getIntelItemsAll().map((it) => ({ item_id: it.item_id, title: it.title, title_zh: it.title_zh, published_at: it.published_at, entities: it.entities })),
+      base,
+    })}
+  />
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 </BaseLayout>
