@@ -28,9 +28,9 @@ class TestRealImageAudit(unittest.TestCase):
 
     def test_real_counts(self):
         stats = self.result["stats"]
-        self.assertEqual(stats["assets"], 327)
-        self.assertEqual(stats["local_assets"], 83)
-        self.assertEqual(stats["formats"], {"svg": 24, "jpeg": 59})
+        self.assertEqual(stats["assets"], 321)
+        self.assertEqual(stats["local_assets"], 86)
+        self.assertEqual(stats["formats"], {"svg": 27, "jpeg": 59})
 
     def test_coverage_is_reported_honestly(self):
         cov = self.result["coverage"]
@@ -43,7 +43,7 @@ class TestRealImageAudit(unittest.TestCase):
 
     def test_every_local_file_is_registered_and_sized(self):
         local = [a for a in self.result["assets"] if a.get("file")]
-        self.assertEqual(len(local), 83)
+        self.assertEqual(len(local), 86)
         for asset in local:
             self.assertTrue((ROOT / "apps" / "site" / "public" / asset["file"]).is_file(), asset["id"])
             if asset["format"] == "jpeg":
@@ -66,18 +66,18 @@ class TestRealImageAudit(unittest.TestCase):
         page = GRAPE_PAGE.read_text(encoding="utf-8")
         self.assertIn("status !== 'pending_review'", page)
 
-    def test_planned_diagrams_are_explicit_gaps(self):
+    def test_no_planned_diagrams_remain_unbuilt(self):
+        # R46 completed the last three planned figures; the catalog now has a
+        # real file for every entry.
         planned = [a for a in self.result["assets"] if a["status"] == "planned"]
-        self.assertEqual(len(planned), 9)
-        for asset in planned:
-            self.assertIsNone(asset.get("file"))
+        self.assertEqual(planned, [])
 
     def test_manifest_and_report_are_current(self):
         self.assertEqual(ia.main(["--check"]), 0)
 
     def test_manifest_shape(self):
         data = json.loads(MANIFEST.read_text(encoding="utf-8"))
-        self.assertEqual(data["meta"]["assets"], 327)
+        self.assertEqual(data["meta"]["assets"], 321)
         ids = [a["id"] for a in data["assets"]]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertTrue(all("id" in a and "title" in a for a in data["assets"]))

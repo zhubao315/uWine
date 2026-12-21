@@ -47,7 +47,10 @@
       "id": "VT-008",
       "title_zh": "葡萄成熟过程与糖酸变化图",
       "type": "diagram",
-      "status": "planned"
+      "status": "completed",
+      "src": "/images/knowledge/ripening-sugar-acid.svg",
+      "alt": "成熟期示意曲线：转色后糖分上升、酸度下降，酚类成熟滞后，并标出采收窗口。",
+      "caption": "只表达方向与相对时序，不是实测数据；糖够了不等于酚类成熟。"
     },
     {
       "id": "DIAG-RIPENESS-4D",

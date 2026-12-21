@@ -50,6 +50,16 @@
       "status": "completed",
       "src": "/images/knowledge/viticultural-calendar.svg",
       "alt": "葡萄园水分管理机制图"
+    },
+    {
+      "id": "DIAG-ANNUAL-GROWTH-CYCLE",
+      "title_zh": "葡萄藤年度生长周期",
+      "title_en": "Annual Growth Cycle of Grapevine",
+      "type": "diagram",
+      "src": "/images/knowledge/annual-growth-cycle.svg",
+      "alt": "环形图展示葡萄藤一年八个物候阶段：休眠、萌芽、展叶与新梢、开花、坐果、转色、成熟、采收与落叶，外圈标注大致月份。",
+      "caption": "北半球示意；南半球物候整体约偏移六个月。月份因品种、纬度与海拔而异，具体农事以产地观测为准。",
+      "status": "completed"
     }
   ],
   "data_points": [

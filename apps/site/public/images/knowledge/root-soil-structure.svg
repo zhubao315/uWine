@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">葡萄根系与土壤结构（Root–Soil Structure）</title>
+  <desc id="desc">剖面示意：表土、心土、母质层与岩石层中葡萄根系的分层分布，标注水分下渗、养分交换与主要吸收区。示意图，不是实测采样。</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F0E7"/>
+      <stop offset="100%" stop-color="#EFE8D8"/>
+    </linearGradient>
+    <linearGradient id="topsoil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B4F35"/>
+      <stop offset="100%" stop-color="#5A4230"/>
+    </linearGradient>
+    <linearGradient id="subsoil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A7350"/>
+      <stop offset="100%" stop-color="#8A6444"/>
+    </linearGradient>
+    <linearGradient id="parent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C2A87E"/>
+      <stop offset="100%" stop-color="#B39A72"/>
+    </linearGradient>
+    <pattern id="gravel" width="26" height="22" patternUnits="userSpaceOnUse">
+      <ellipse cx="6" cy="6" rx="3.2" ry="2.2" fill="#8C7A5E" opacity="0.7"/>
+      <ellipse cx="18" cy="14" rx="4.4" ry="2.8" fill="#7A6A52" opacity="0.6"/>
+      <ellipse cx="12" cy="20" rx="2.4" ry="1.6" fill="#9C8A6C" opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky)"/>
+
+  <text x="400" y="34" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="22" font-weight="bold" fill="#263A34">葡萄根系与土壤结构 <tspan font-size="14" font-weight="normal" fill="#3E6350">Root–Soil Structure</tspan></text>
+  <text x="400" y="54" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="11" fill="#5C5142">剖面示意：用于理解层次与吸收区，不是某地块的实测采样或土壤分类结论</text>
+
+  <!-- ground surface -->
+  <rect x="80" y="120" width="560" height="440" fill="url(#parent)"/>
+  <rect x="80" y="120" width="560" height="90" fill="url(#topsoil)"/>
+  <rect x="80" y="210" width="560" height="130" fill="url(#subsoil)"/>
+  <rect x="80" y="340" width="560" height="150" fill="url(#parent)"/>
+  <rect x="80" y="340" width="560" height="150" fill="url(#gravel)" opacity="0.55"/>
+  <rect x="80" y="490" width="560" height="70" fill="#8D8577"/>
+  <path d="M 80 490 Q 180 478 280 492 T 480 490 T 640 492 L 640 560 L 80 560 Z" fill="#7D7568" opacity="0.9"/>
+  <line x1="80" y1="120" x2="640" y2="120" stroke="#3E6350" stroke-width="2"/>
+
+  <!-- grass -->
+  <g stroke="#4F8066" stroke-width="1.6" fill="none" opacity="0.85">
+    <path d="M 100 120 q -3 -12 0 -20 M 110 120 q 4 -10 1 -18 M 124 120 q -4 -9 0 -16 M 600 120 q -3 -12 0 -20 M 612 120 q 4 -10 1 -18 M 626 120 q -4 -9 0 -16"/>
+  </g>
+
+  <!-- horizon labels -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif">
+    <line x1="640" y1="165" x2="660" y2="165" stroke="#5C5142"/>
+    <text x="666" y="162" font-size="12.5" font-weight="bold" fill="#263A34">表土 <tspan font-size="9.5" font-weight="normal" fill="#3E6350">Topsoil · 0–30 cm</tspan></text>
+    <text x="666" y="176" font-size="9.5" fill="#5C5142">腐殖质、养分与细根最密集</text>
+
+    <line x1="640" y1="275" x2="660" y2="275" stroke="#5C5142"/>
+    <text x="666" y="272" font-size="12.5" font-weight="bold" fill="#263A34">心土 <tspan font-size="9.5" font-weight="normal" fill="#3E6350">Subsoil · 30–90 cm</tspan></text>
+    <text x="666" y="286" font-size="9.5" fill="#5C5142">黏土/铁铝氧化物；储水与深层根</text>
+
+    <line x1="640" y1="415" x2="660" y2="415" stroke="#5C5142"/>
+    <text x="666" y="412" font-size="12.5" font-weight="bold" fill="#263A34">母质与砾石 <tspan font-size="9.5" font-weight="normal" fill="#3E6350">Parent material</tspan></text>
+    <text x="666" y="426" font-size="9.5" fill="#5C5142">岩石风化碎屑；排水与矿物来源</text>
+
+    <line x1="640" y1="525" x2="660" y2="525" stroke="#5C5142"/>
+    <text x="666" y="522" font-size="12.5" font-weight="bold" fill="#263A34">基岩 <tspan font-size="9.5" font-weight="normal" fill="#3E6350">Bedrock</tspan></text>
+    <text x="666" y="536" font-size="9.5" fill="#5C5142">根系难以穿透</text>
+  </g>
+
+  <!-- vine trunk and canopy -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 300 120 L 300 78 Q 300 70 306 66" stroke="#6B4F35" stroke-width="9"/>
+    <path d="M 300 82 Q 268 66 250 58 M 300 82 Q 336 64 356 58" stroke="#6B4F35" stroke-width="4"/>
+    <path d="M 250 58 q -14 -10 -26 -6 q 10 12 26 6 Z" fill="#4F8066" stroke="#3E6350" stroke-width="1.2"/>
+    <path d="M 356 58 q 14 -10 26 -6 q -10 12 -26 6 Z" fill="#4F8066" stroke="#3E6350" stroke-width="1.2"/>
+  </g>
+
+  <!-- roots -->
+  <g fill="none" stroke="#E3C9A6" stroke-linecap="round">
+    <path d="M 300 120 L 300 200" stroke-width="7"/>
+    <path d="M 300 200 Q 290 260 296 330" stroke-width="5"/>
+    <path d="M 300 200 Q 318 250 314 320" stroke-width="4"/>
+    <path d="M 296 330 Q 280 380 286 440" stroke-width="3"/>
+    <path d="M 314 320 Q 330 370 326 430" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#F2E3CB" stroke-width="1.4" opacity="0.95">
+    <path d="M 300 140 q -20 10 -34 8 M 300 150 q 24 8 38 6 M 298 170 q -26 14 -42 10 M 302 180 q 26 10 44 8"/>
+    <path d="M 296 230 q -24 12 -40 8 M 300 245 q 26 12 42 8 M 294 270 q -22 10 -36 8 M 300 285 q 24 10 40 8"/>
+    <path d="M 292 360 q -20 12 -34 10 M 300 375 q 22 12 36 10 M 288 405 q -18 10 -30 8 M 296 420 q 20 10 34 8"/>
+  </g>
+  <g fill="#F2E3CB">
+    <circle cx="266" cy="148" r="1.8"/><circle cx="338" cy="156" r="1.8"/><circle cx="258" cy="180" r="1.8"/>
+    <circle cx="342" cy="253" r="1.8"/><circle cx="272" cy="278" r="1.8"/><circle cx="340" cy="293" r="1.8"/>
+    <circle cx="258" cy="370" r="1.7"/><circle cx="336" cy="385" r="1.7"/><circle cx="258" cy="413" r="1.7"/>
+  </g>
+
+  <!-- water infiltration -->
+  <g stroke="#4F86A8" stroke-width="1.6" fill="none" opacity="0.8">
+    <path d="M 420 126 q -4 16 0 30 q 4 16 0 30 M 436 126 q -4 16 0 30 q 4 16 0 30"/>
+    <path d="M 452 300 q -4 16 0 30 q 4 16 0 30"/>
+  </g>
+  <g font-family="'Noto Sans SC', Arial, sans-serif" font-size="9.5" fill="#2F5670">
+    <text x="410" y="112">水分下渗 Infiltration</text>
+    <text x="446" y="382">排水 Drainage</text>
+  </g>
+
+  <!-- absorption zone bracket -->
+  <g>
+    <line x1="108" y1="122" x2="108" y2="330" stroke="#B69B64" stroke-width="2"/>
+    <line x1="104" y1="122" x2="112" y2="122" stroke="#B69B64" stroke-width="2"/>
+    <line x1="104" y1="330" x2="112" y2="330" stroke="#B69B64" stroke-width="2"/>
+    <text x="118" y="220" font-family="'Noto Sans SC', Arial, sans-serif" font-size="11" font-weight="bold" fill="#745D34" transform="rotate(-90 118 220)">主要吸收区 Main uptake zone</text>
+  </g>
+
+  <!-- nutrient exchange callout -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif">
+    <circle cx="380" cy="250" r="11" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.4"/>
+    <text x="380" y="254" text-anchor="middle" font-size="11" fill="#263A34">N</text>
+    <line x1="391" y1="250" x2="470" y2="238" stroke="#3E6350" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="476" y="236" font-size="10" fill="#263A34">养分与水分交换（N/P/K 等）</text>
+    <text x="476" y="249" font-size="9.5" fill="#5C5142">根系–土壤界面，示意</text>
+  </g>
+
+  <text x="40" y="584" font-family="'Noto Sans SC', Arial, sans-serif" font-size="10" fill="#5C5142">uWine 原创图解 · 根系分布与土层厚度为示意，不代表任何具体地块 · CC BY-SA 4.0</text>
+</svg>

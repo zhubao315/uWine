@@ -32,13 +32,15 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "葡萄藤年度生长周期图，展示从休眠到采收的八个物候阶段",
       "related_articles": [
         "VT-001",
         "VT-010"
       ],
-      "created_at": "2026-12-17"
+      "created_at": "2026-12-17",
+      "file_path": "/images/knowledge/annual-growth-cycle.svg",
+      "completed_at": "2026-12-21"
     },
     {
       "id": "VT-003",
@@ -51,12 +53,14 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "葡萄园土壤剖面图，显示表土、心土、母质层和根系分布",
       "related_articles": [
         "VT-005"
       ],
-      "created_at": "2026-12-17"
+      "created_at": "2026-12-17",
+      "file_path": "/images/knowledge/soil-profile-root-distribution.svg",
+      "completed_at": "2026-12-21"
     },
     {
       "id": "VT-004",
@@ -109,12 +113,14 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "四种葡萄藤架式系统对比图：Guyot、Cordon、Gobelet、Pergola",
       "related_articles": [
         "VT-002"
       ],
-      "created_at": "2026-12-17"
+      "created_at": "2026-12-17",
+      "file_path": "/images/knowledge/trellis-systems-comparison.svg",
+      "completed_at": "2026-12-21"
     },
     {
       "id": "VT-007",
@@ -127,12 +133,14 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "地形影响示意图，展示坡度、坡向对日照和冷空气流动的影响",
       "related_articles": [
         "VT-004"
       ],
-      "created_at": "2026-12-17"
+      "created_at": "2026-12-17",
+      "file_path": "/images/knowledge/topography-microclimate.svg",
+      "completed_at": "2026-12-21"
     },
     {
       "id": "VT-008",
@@ -145,12 +153,14 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "葡萄成熟过程图，显示糖分上升、酸度下降和酚类物质积累的时序变化",
       "related_articles": [
         "VT-002"
       ],
-      "created_at": "2026-12-17"
+      "created_at": "2026-12-17",
+      "file_path": "/images/knowledge/ripening-sugar-acid.svg",
+      "completed_at": "2026-12-21"
     },
     {
       "id": "VT-009",
@@ -163,12 +173,14 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "葡萄园水分管理示意图，展示灌溉、土壤水和植物蒸腾的循环",
       "related_articles": [
         "VT-005"
       ],
-      "created_at": "2026-12-17"
+      "created_at": "2026-12-17",
+      "file_path": "/images/knowledge/viticultural-calendar.svg",
+      "completed_at": "2026-12-21"
     },
     {
       "id": "VT-010",
@@ -181,12 +193,14 @@
       "source": "原创 SVG + OpenStreetMap 数据",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "世界地图标注四个典型产区：勃艮第、摩泽尔、门多萨、宁夏",
       "related_articles": [
         "VT-012"
       ],
-      "created_at": "2026-12-17"
+      "created_at": "2026-12-17",
+      "file_path": "/images/knowledge/regional-case-comparison.svg",
+      "completed_at": "2026-12-21"
     },
     {
       "id": "VT-011",
@@ -199,12 +213,14 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "葡萄根系在三种土壤类型中的分布对比图",
       "related_articles": [
         "VT-003"
       ],
-      "created_at": "2026-12-17"
+      "created_at": "2026-12-17",
+      "file_path": "/images/knowledge/root-soil-structure.svg",
+      "completed_at": "2026-12-21"
     },
     {
       "id": "VT-012",
@@ -217,12 +233,14 @@
       "source": "原创 SVG",
       "author": "uWine Knowledge Team",
       "license": "CC BY-SA 4.0",
-      "status": "planned",
+      "status": "completed",
       "alt_text": "气候变化影响示意图，展示产区向高纬度和高海拔迁移的趋势",
       "related_articles": [
         "VT-004"
       ],
-      "created_at": "2026-12-17"
+      "created_at": "2026-12-17",
+      "file_path": "/images/knowledge/climate-change-adaptation.svg",
+      "completed_at": "2026-12-21"
     }
   ],
   "statistics": {

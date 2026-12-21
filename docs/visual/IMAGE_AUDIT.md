@@ -3,11 +3,11 @@
 > 由 `scripts/image_audit.py` 从真实文件与既有登记表生成；硬错误会让 CI 失败，警告逐条列出。
 > 统一清单：`docs/visual/image-manifest.json`（派生文件，不手工编辑）。
 
-- 资产条目：**327**（本地 83 · 仅外链 244）
-- 格式：{"svg": 24, "jpeg": 59}
-- 状态：{"completed": 24, "recorded": 286, "pending_review": 8, "planned": 9}
-- 分类：{"scientific": 33, "editorial": 293, "hero": 1}
-- 许可：{"CC BY-SA 4.0": 99, "CC BY-SA 3.0": 109, "Public domain": 63, "CC BY 4.0": 2, "CC BY 2.0": 10, "CC BY-SA 2.0": 20, "CC0": 14, "CC BY-SA 2.5": 2, "CC BY 3.0": 7, "CC BY-SA 1.0": 1}
+- 资产条目：**321**（本地 86 · 仅外链 235）
+- 格式：{"svg": 27, "jpeg": 59}
+- 状态：{"completed": 27, "recorded": 286, "pending_review": 8}
+- 分类：{"scientific": 27, "editorial": 293, "hero": 1}
+- 许可：{"CC BY-SA 4.0": 93, "CC BY-SA 3.0": 109, "Public domain": 63, "CC BY 4.0": 2, "CC BY 2.0": 10, "CC BY-SA 2.0": 20, "CC0": 14, "CC BY-SA 2.5": 2, "CC BY 3.0": 7, "CC BY-SA 1.0": 1}
 - 硬错误：**0** · 警告：**243**
 
 ## 1. 覆盖率

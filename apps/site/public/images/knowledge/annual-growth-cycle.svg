@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">葡萄藤年度生长周期（Annual Growth Cycle）</title>
+  <desc id="desc">以环形象限展示葡萄藤一年的八个物候阶段：休眠、萌芽、展叶新梢、开花、坐果、转色、成熟、采收与落叶，并标注大致月份。北半球示意，南半球偏移约六个月。</desc>
+
+  <rect width="800" height="600" fill="#FFF8EC"/>
+
+  <text x="400" y="36" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="22" font-weight="bold" fill="#263A34">葡萄藤年度生长周期 <tspan font-size="14" font-weight="normal" fill="#3E6350">Annual Growth Cycle</tspan></text>
+  <text x="400" y="56" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="11" fill="#5C5142">北半球示意 · 南半球物候整体约偏移 6 个月 · 月份因品种/纬度/海拔而异</text>
+
+  <!-- wheel -->
+  <circle cx="400" cy="320" r="178" fill="none" stroke="#D9C9A6" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <circle cx="400" cy="320" r="150" fill="none" stroke="#3E6350" stroke-width="18" opacity="0.10"/>
+  <circle cx="400" cy="320" r="64" fill="#F4F0E7" stroke="#3E6350" stroke-width="1.5"/>
+  <text x="400" y="314" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="15" font-weight="bold" fill="#263A34">一年周期</text>
+  <text x="400" y="334" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="11" fill="#3E6350">Annual cycle</text>
+  <text x="400" y="352" text-anchor="middle" font-family="'Noto Sans SC', Arial, sans-serif" font-size="10" fill="#5C5142">季节由月份大致表示</text>
+
+  <!-- 8 stages, clockwise from dormancy (winter, top) -->
+  <!-- angle helpers: cx=400 cy=320 r=150; positions computed manually -->
+  <g font-family="'Noto Sans SC', Arial, sans-serif">
+    <!-- 1 dormancy: angle 270 (top) -->
+    <g>
+      <line x1="400" y1="170" x2="400" y2="128" stroke="#B69B64" stroke-width="1"/>
+      <circle cx="400" cy="170" r="7" fill="#3E6350" stroke="#FFF8EC" stroke-width="2"/>
+      <text x="400" y="112" text-anchor="middle" font-size="13" font-weight="bold" fill="#263A34">休眠 <tspan font-size="9" fill="#3E6350">Dormancy</tspan></text>
+      <text x="400" y="124" text-anchor="middle" font-size="9.5" fill="#7A6A4F">12–2 月 · 修剪窗口</text>
+    </g>
+    <!-- 2 budbreak: 315deg -->
+    <g>
+      <line x1="506" y1="214" x2="540" y2="184" stroke="#B69B64" stroke-width="1"/>
+      <circle cx="506" cy="214" r="7" fill="#3E6350" stroke="#FFF8EC" stroke-width="2"/>
+      <text x="548" y="178" text-anchor="start" font-size="13" font-weight="bold" fill="#263A34">萌芽 <tspan font-size="9" fill="#3E6350">Budbreak</tspan></text>
+      <text x="548" y="190" text-anchor="start" font-size="9.5" fill="#7A6A4F">3–4 月 · 霜冻风险最高</text>
+    </g>
+    <!-- 3 shoot/leaf: 0deg right -->
+    <g>
+      <line x1="550" y1="320" x2="588" y2="320" stroke="#B69B64" stroke-width="1"/>
+      <circle cx="550" cy="320" r="7" fill="#3E6350" stroke="#FFF8EC" stroke-width="2"/>
+      <text x="596" y="314" text-anchor="start" font-size="13" font-weight="bold" fill="#263A34">展叶与新梢 <tspan font-size="9" fill="#3E6350">Shoot growth</tspan></text>
+      <text x="596" y="326" text-anchor="start" font-size="9.5" fill="#7A6A4F">4–5 月 · 冠层管理</text>
+    </g>
+    <!-- 4 flowering: 45deg -->
+    <g>
+      <line x1="506" y1="426" x2="540" y2="456" stroke="#B69B64" stroke-width="1"/>
+      <circle cx="506" cy="426" r="7" fill="#3E6350" stroke="#FFF8EC" stroke-width="2"/>
+      <text x="548" y="452" text-anchor="start" font-size="13" font-weight="bold" fill="#263A34">开花 <tspan font-size="9" fill="#3E6350">Flowering</tspan></text>
+      <text x="548" y="464" text-anchor="start" font-size="9.5" fill="#7A6A4F">5–6 月 · 坐果率关键</text>
+    </g>
+    <!-- 5 fruit set: 90 bottom -->
+    <g>
+      <line x1="400" y1="470" x2="400" y2="508" stroke="#B69B64" stroke-width="1"/>
+      <circle cx="400" cy="470" r="7" fill="#3E6350" stroke="#FFF8EC" stroke-width="2"/>
+      <text x="400" y="530" text-anchor="middle" font-size="13" font-weight="bold" fill="#263A34">坐果 <tspan font-size="9" fill="#3E6350">Fruit set</tspan></text>
+      <text x="400" y="542" text-anchor="middle" font-size="9.5" fill="#7A6A4F">6–7 月 · 疏果决策</text>
+    </g>
+    <!-- 6 veraison: 135deg -->
+    <g>
+      <line x1="294" y1="426" x2="260" y2="456" stroke="#B69B64" stroke-width="1"/>
+      <circle cx="294" cy="426" r="7" fill="#A85C48" stroke="#FFF8EC" stroke-width="2"/>
+      <text x="252" y="452" text-anchor="end" font-size="13" font-weight="bold" fill="#263A34">转色 <tspan font-size="9" fill="#3E6350">Veraison</tspan></text>
+      <text x="252" y="464" text-anchor="end" font-size="9.5" fill="#7A6A4F">7–8 月 · 糖分积累开始</text>
+    </g>
+    <!-- 7 ripening: 180deg left -->
+    <g>
+      <line x1="250" y1="320" x2="212" y2="320" stroke="#B69B64" stroke-width="1"/>
+      <circle cx="250" cy="320" r="7" fill="#A85C48" stroke="#FFF8EC" stroke-width="2"/>
+      <text x="204" y="314" text-anchor="end" font-size="13" font-weight="bold" fill="#263A34">成熟 <tspan font-size="9" fill="#3E6350">Ripening</tspan></text>
+      <text x="204" y="326" text-anchor="end" font-size="9.5" fill="#7A6A4F">8–9 月 · 糖/酸/酚类</text>
+    </g>
+    <!-- 8 harvest/leaf fall: 225deg -->
+    <g>
+      <line x1="294" y1="214" x2="260" y2="184" stroke="#B69B64" stroke-width="1"/>
+      <circle cx="294" cy="214" r="7" fill="#A85C48" stroke="#FFF8EC" stroke-width="2"/>
+      <text x="252" y="178" text-anchor="end" font-size="13" font-weight="bold" fill="#263A34">采收与落叶 <tspan font-size="9" fill="#3E6350">Harvest &amp; leaf fall</tspan></text>
+      <text x="252" y="190" text-anchor="end" font-size="9.5" fill="#7A6A4F">9–11 月 · 成熟度判断</text>
+    </g>
+  </g>
+
+  <!-- direction arrow -->
+  <path d="M 560 250 A 165 165 0 0 1 585 360" fill="none" stroke="#B69B64" stroke-width="2" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#B69B64"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="584" font-family="'Noto Sans SC', Arial, sans-serif" font-size="10" fill="#5C5142">uWine 原创图解 · 物候阶段为通用描述，具体时间以产地与品种观测为准 · CC BY-SA 4.0</text>
+</svg>

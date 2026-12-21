@@ -55,7 +55,10 @@
       "id": "VT-011",
       "title_zh": "葡萄根系与土壤结构关系图",
       "type": "diagram",
-      "status": "planned"
+      "status": "completed",
+      "src": "/images/knowledge/root-soil-structure.svg",
+      "alt": "土壤剖面示意图：表土、心土、母质与基岩层中的葡萄根系分布，标注水分下渗、排水、养分交换与主要吸收区。",
+      "caption": "根系主要分布在表土与心土上部；图示为一般结构关系，不代表任何具体地块的采样结果。"
     }
   ],
   "data_points": [

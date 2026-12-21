@@ -2,7 +2,7 @@
   "meta": {
     "generated_by": "scripts/image_audit.py",
     "note": "派生清单：来源、许可与署名以 data/seed 中的原始登记为准；本文件不得手工编辑。",
-    "assets": 327
+    "assets": 321
   },
   "assets": [
     {
@@ -48,7 +48,10 @@
       "width": 900,
       "height": 520,
       "bytes": 6742,
-      "sha256": "2827924112907a3941815685eec770903f7c05ea754102f2900b62029b298f08"
+      "sha256": "2827924112907a3941815685eec770903f7c05ea754102f2900b62029b298f08",
+      "catalog_ids": [
+        "VT-006"
+      ]
     },
     {
       "id": "knowledge-VT-003-VT-009",
@@ -69,7 +72,34 @@
       "width": 920,
       "height": 580,
       "bytes": 8029,
-      "sha256": "9ba7b06e56a7fe9769cbaca4121cfba4be340450579cd737a90a072bb0e1b7c3"
+      "sha256": "9ba7b06e56a7fe9769cbaca4121cfba4be340450579cd737a90a072bb0e1b7c3",
+      "catalog_ids": [
+        "VT-009"
+      ]
+    },
+    {
+      "id": "knowledge-VT-003-DIAG-ANNUAL-GROWTH-CYCLE",
+      "file": "images/knowledge/annual-growth-cycle.svg",
+      "title": "葡萄藤年度生长周期",
+      "alt": "环形图展示葡萄藤一年八个物候阶段：休眠、萌芽、展叶与新梢、开花、坐果、转色、成熟、采收与落叶，外圈标注大致月份。",
+      "category": "scientific",
+      "entity_ids": [
+        "article:VT-003"
+      ],
+      "source": "原创 SVG（uWine Knowledge Team）",
+      "author": "uWine Knowledge Team",
+      "license": "CC BY-SA 4.0",
+      "credit": "uWine Knowledge Team",
+      "usage": "editorial",
+      "status": "completed",
+      "format": "svg",
+      "width": 800,
+      "height": 600,
+      "bytes": 6624,
+      "sha256": "f3af537471668c6a4595336be473d8555cc8413192d482e712979ebd35042c10",
+      "catalog_ids": [
+        "VT-002"
+      ]
     },
     {
       "id": "knowledge-VT-004-DIAG-CLIMATE-HIERARCHY",
@@ -114,7 +144,34 @@
       "width": 820,
       "height": 620,
       "bytes": 6249,
-      "sha256": "a716a965b64a85843dbba465bdf2886dcfb5be1ce85e554b7d2e800ad410bae2"
+      "sha256": "a716a965b64a85843dbba465bdf2886dcfb5be1ce85e554b7d2e800ad410bae2",
+      "catalog_ids": [
+        "VT-003"
+      ]
+    },
+    {
+      "id": "knowledge-VT-005-VT-011",
+      "file": "images/knowledge/root-soil-structure.svg",
+      "title": "葡萄根系与土壤结构关系图",
+      "alt": "土壤剖面示意图：表土、心土、母质与基岩层中的葡萄根系分布，标注水分下渗、排水、养分交换与主要吸收区。",
+      "category": "scientific",
+      "entity_ids": [
+        "article:VT-005"
+      ],
+      "source": "原创 SVG（uWine Knowledge Team）",
+      "author": "uWine Knowledge Team",
+      "license": "CC BY-SA 4.0",
+      "credit": "uWine Knowledge Team",
+      "usage": "editorial",
+      "status": "completed",
+      "format": "svg",
+      "width": 800,
+      "height": 600,
+      "bytes": 7789,
+      "sha256": "0d8e2179758fbcd8fa0cdb4543dbdaa478e57f268b9174a71224e6df10f2a70c",
+      "catalog_ids": [
+        "VT-011"
+      ]
     },
     {
       "id": "knowledge-VT-006-VT-007",
@@ -135,7 +192,10 @@
       "width": 860,
       "height": 580,
       "bytes": 6731,
-      "sha256": "7a5094f0e8f9a864a3aef55ef16ae4bb7e93fd44349be1a5647c5586e26f751f"
+      "sha256": "7a5094f0e8f9a864a3aef55ef16ae4bb7e93fd44349be1a5647c5586e26f751f",
+      "catalog_ids": [
+        "VT-007"
+      ]
     },
     {
       "id": "knowledge-VT-007-VT-007-D1",
@@ -201,6 +261,30 @@
       "sha256": "3bcfcae6a448a4745e4b228c37edacb1be51901329e864508daad620c0bd1b4c"
     },
     {
+      "id": "knowledge-VT-010-VT-008",
+      "file": "images/knowledge/ripening-sugar-acid.svg",
+      "title": "葡萄成熟过程与糖酸变化图",
+      "alt": "成熟期示意曲线：转色后糖分上升、酸度下降，酚类成熟滞后，并标出采收窗口。",
+      "category": "scientific",
+      "entity_ids": [
+        "article:VT-010"
+      ],
+      "source": "原创 SVG（uWine Knowledge Team）",
+      "author": "uWine Knowledge Team",
+      "license": "CC BY-SA 4.0",
+      "credit": "uWine Knowledge Team",
+      "usage": "editorial",
+      "status": "completed",
+      "format": "svg",
+      "width": 800,
+      "height": 600,
+      "bytes": 6886,
+      "sha256": "3dee933cf1a504cd7a6895abcb8b09e9e6d5756305f26733f497d20a086ab19c",
+      "catalog_ids": [
+        "VT-008"
+      ]
+    },
+    {
       "id": "knowledge-VT-010-DIAG-RIPENESS-4D",
       "file": "images/knowledge/ripeness-four-dimensions.svg",
       "title": "成熟四维模型：四条曲线不同步",
@@ -240,7 +324,10 @@
       "width": 920,
       "height": 580,
       "bytes": 8182,
-      "sha256": "e44800311c1a16f92e545089eda8fdf3bce4ef2cc165509a394cde155d5c1b1a"
+      "sha256": "e44800311c1a16f92e545089eda8fdf3bce4ef2cc165509a394cde155d5c1b1a",
+      "catalog_ids": [
+        "VT-012"
+      ]
     },
     {
       "id": "knowledge-VT-012-DIAG-TERROIR-FOUR-DIM",
@@ -516,7 +603,10 @@
       "width": 920,
       "height": 580,
       "bytes": 7718,
-      "sha256": "bf086c740b2b46eaf9186af37fcca7a484c15c6806b2195bfdc40fdf9bec3da9"
+      "sha256": "bf086c740b2b46eaf9186af37fcca7a484c15c6806b2195bfdc40fdf9bec3da9",
+      "catalog_ids": [
+        "VT-010"
+      ]
     },
     {
       "id": "grape-cabernet-sauvignon-cluster",
@@ -5574,169 +5664,6 @@
       "credit": "Senning Luk",
       "usage": "editorial",
       "status": "recorded"
-    },
-    {
-      "id": "catalog-VT-002",
-      "title": "葡萄藤年度生长周期",
-      "alt": "葡萄藤年度生长周期图，展示从休眠到采收的八个物候阶段",
-      "category": "scientific",
-      "entity_ids": [
-        "article:VT-001",
-        "article:VT-010"
-      ],
-      "source": "原创 SVG",
-      "author": "uWine Knowledge Team",
-      "license": "CC BY-SA 4.0",
-      "credit": "uWine Knowledge Team",
-      "usage": "editorial",
-      "status": "planned",
-      "catalog_ids": [
-        "VT-002"
-      ]
-    },
-    {
-      "id": "catalog-VT-003",
-      "title": "葡萄园土壤剖面图",
-      "alt": "葡萄园土壤剖面图，显示表土、心土、母质层和根系分布",
-      "category": "scientific",
-      "entity_ids": [
-        "article:VT-005"
-      ],
-      "source": "原创 SVG",
-      "author": "uWine Knowledge Team",
-      "license": "CC BY-SA 4.0",
-      "credit": "uWine Knowledge Team",
-      "usage": "editorial",
-      "status": "planned",
-      "catalog_ids": [
-        "VT-003"
-      ]
-    },
-    {
-      "id": "catalog-VT-006",
-      "title": "葡萄藤架式和整枝方式对比图",
-      "alt": "四种葡萄藤架式系统对比图：Guyot、Cordon、Gobelet、Pergola",
-      "category": "scientific",
-      "entity_ids": [
-        "article:VT-002"
-      ],
-      "source": "原创 SVG",
-      "author": "uWine Knowledge Team",
-      "license": "CC BY-SA 4.0",
-      "credit": "uWine Knowledge Team",
-      "usage": "editorial",
-      "status": "planned",
-      "catalog_ids": [
-        "VT-006"
-      ]
-    },
-    {
-      "id": "catalog-VT-007",
-      "title": "海拔、坡度和坡向影响图",
-      "alt": "地形影响示意图，展示坡度、坡向对日照和冷空气流动的影响",
-      "category": "scientific",
-      "entity_ids": [
-        "article:VT-004"
-      ],
-      "source": "原创 SVG",
-      "author": "uWine Knowledge Team",
-      "license": "CC BY-SA 4.0",
-      "credit": "uWine Knowledge Team",
-      "usage": "editorial",
-      "status": "planned",
-      "catalog_ids": [
-        "VT-007"
-      ]
-    },
-    {
-      "id": "catalog-VT-008",
-      "title": "葡萄成熟过程与糖酸变化图",
-      "alt": "葡萄成熟过程图，显示糖分上升、酸度下降和酚类物质积累的时序变化",
-      "category": "scientific",
-      "entity_ids": [
-        "article:VT-002"
-      ],
-      "source": "原创 SVG",
-      "author": "uWine Knowledge Team",
-      "license": "CC BY-SA 4.0",
-      "credit": "uWine Knowledge Team",
-      "usage": "editorial",
-      "status": "planned",
-      "catalog_ids": [
-        "VT-008"
-      ]
-    },
-    {
-      "id": "catalog-VT-009",
-      "title": "葡萄园水分管理机制图",
-      "alt": "葡萄园水分管理示意图，展示灌溉、土壤水和植物蒸腾的循环",
-      "category": "scientific",
-      "entity_ids": [
-        "article:VT-005"
-      ],
-      "source": "原创 SVG",
-      "author": "uWine Knowledge Team",
-      "license": "CC BY-SA 4.0",
-      "credit": "uWine Knowledge Team",
-      "usage": "editorial",
-      "status": "planned",
-      "catalog_ids": [
-        "VT-009"
-      ]
-    },
-    {
-      "id": "catalog-VT-010",
-      "title": "典型产区风土比较地图",
-      "alt": "世界地图标注四个典型产区：勃艮第、摩泽尔、门多萨、宁夏",
-      "category": "scientific",
-      "entity_ids": [
-        "article:VT-012"
-      ],
-      "source": "原创 SVG + OpenStreetMap 数据",
-      "author": "uWine Knowledge Team",
-      "license": "CC BY-SA 4.0",
-      "credit": "uWine Knowledge Team",
-      "usage": "editorial",
-      "status": "planned",
-      "catalog_ids": [
-        "VT-010"
-      ]
-    },
-    {
-      "id": "catalog-VT-011",
-      "title": "葡萄根系与土壤结构关系图",
-      "alt": "葡萄根系在三种土壤类型中的分布对比图",
-      "category": "scientific",
-      "entity_ids": [
-        "article:VT-003"
-      ],
-      "source": "原创 SVG",
-      "author": "uWine Knowledge Team",
-      "license": "CC BY-SA 4.0",
-      "credit": "uWine Knowledge Team",
-      "usage": "editorial",
-      "status": "planned",
-      "catalog_ids": [
-        "VT-011"
-      ]
-    },
-    {
-      "id": "catalog-VT-012",
-      "title": "气候变化对葡萄种植区影响图",
-      "alt": "气候变化影响示意图，展示产区向高纬度和高海拔迁移的趋势",
-      "category": "scientific",
-      "entity_ids": [
-        "article:VT-004"
-      ],
-      "source": "原创 SVG",
-      "author": "uWine Knowledge Team",
-      "license": "CC BY-SA 4.0",
-      "credit": "uWine Knowledge Team",
-      "usage": "editorial",
-      "status": "planned",
-      "catalog_ids": [
-        "VT-012"
-      ]
     }
   ]
 }

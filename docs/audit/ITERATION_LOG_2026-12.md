@@ -1041,3 +1041,33 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：品种图片覆盖率仍低（果串 32/108、叶片 18/108）；8 张待复核图需人工看图解决；59 家酒庄仍无图片。
 
 **下一轮**：R46 栽培与风土科学图解。
+
+---
+
+## R46 — 栽培与风土科学图解：生长周期轮、根系-土壤剖面、成熟曲线 + 模块图解画廊（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 5 轮（栽培与风土）。验收：每章有主图/解释图、原创科学图解、不编造数据。
+
+**完成**：
+- **3 张原创 SVG 科学图解**（`public/images/knowledge/`，800×600，含 `<title>/<desc>`、中英双语标注）：
+  1. `annual-growth-cycle.svg`：八阶段物候环（休眠→萌芽→展叶新梢→开花→坐果→转色→成熟→采收落叶），标注大致月份与农事含义；明示北半球示意、南半球约偏移六个月。
+  2. `root-soil-structure.svg`：表土/心土/母质砾石/基岩剖面，根系分层、水分下渗与排水、养分交换、主要吸收区；明示「不是某地块的实测采样」。
+  3. `ripening-sugar-acid.svg`：转色后糖分↑、酸度↓、酚类成熟滞后与采收窗口带；明示「示意曲线、非实测数据」，不给出任何数值阈值。
+- **登记到真实文章**：VT-003 增加年度生长周期图；VT-005 的计划图 VT-011 填充根系-土壤图；VT-010 的计划图 VT-008 填充成熟曲线。三张都有 alt 与图注。
+- **图解目录补全**：`images-registry.json` 的 12 条目录全部指向真实文件（此前 9 条无文件）；计划缺口由 9 降为 **0**。
+- **模块图解画廊**（`/knowledge/viticulture/`）：从 12 篇文章的 completed 图解实时派生（本轮 15 张），显示缩略图、标题、章节与文章链接；懒加载、固定宽高、alt 完整。
+
+**修改文件**：`apps/site/public/images/knowledge/annual-growth-cycle.svg`（新）、`root-soil-structure.svg`（新）、`ripening-sugar-acid.svg`（新）、`data/seed/knowledge/VT-003.json`、`VT-005.json`、`VT-010.json`、`data/seed/images-registry.json`、`apps/site/src/pages/knowledge/viticulture/index.astro`、`docs/visual/image-manifest.json`、`docs/visual/IMAGE_AUDIT.md`、`docs/visual/IMAGE_SYSTEM.md`、`tests/test_images_r42.py`、`tests/test_viticulture_diagrams_r46.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：`/knowledge/viticulture/` 新增「科学图解（15）」画廊；VT-003/VT-005/VT-010 文章页显示新图解。
+
+**测试**：
+- Python **748/748** OK（739 + 9）· `astro check` 0 错误 0 警告（12 hints）· 构建 **569 页** · 内链 **28,707** 0 断链 · 图片审计 **321** 条 0 硬错误。
+- 图解测试（9 项）：3 个文件 XML 合法且 800×600、title/desc/双语、非实测声明、文章登记完成、目录 12/12 有文件、派生清单包含新资产、画廊从数据派生、图片懒加载+尺寸+alt、构建产物 15 张且全部存在。
+- Playwright 明/暗 × 1440/390 共 4 组合 × 11 项 = **44/44 通过**：画廊 15 张、滚动后全部解码、alt 完整、三张新图在对应文章页出现且可解码、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：三张图均为原创 SVG 并标注示意性质；成熟曲线不含任何实测数值；土壤图不冒充采样；目录缺口如实归零而非删除条目。
+
+**遗留问题**：既有 24 张 SVG 的配色/字体尚未全部统一到新令牌（R59 一致性 QA 处理）；图解为静态 SVG，无缩放交互。
+
+**下一轮**：R47 酿造工艺流程图。
