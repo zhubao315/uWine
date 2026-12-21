@@ -1778,3 +1778,19 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **进度**：蒙塔希诺 3 达标；巴巴莱斯科 4；瓦坡里切拉 2。仍差：杜罗河岸 2、纳埃 1、普里奥拉特 1、瓦坡里切拉 1。
 - **计数**：酒庄 112→115，Atlas 实体 392→395，关系边 469→472，来源 19→22，页面 622→625（图片资产仍 402，版权台账 194）。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 625 页构建 · 图片审计 402 条 0 硬错误 · 无障碍 625 页 0 问题。
+
+---
+
+## 维护（R61 后）— 第九批：埃米利奥·莫罗、泽纳托、马斯·多伊克斯（2026-12-21）
+
+| 酒庄 | 母产区 | 要点（官方自述） |
+|---|---|---|
+| 埃米利奥·莫罗 Emilio Moro | region-ribera-del-duero | 家族酿酒逾 100 年；覆盖杜罗河岸与 El Bierzo；提及 Godello |
+| 泽纳托 Zenato | appellation-amarone-valpolicella | Lugana、瓦坡里切拉经典区、Bolgheri；Lugana、Amarone、Ripassa |
+| 马斯·多伊克斯 Mas Doix | region-priorat | Poboleda；1902 年起照料 llicorella 板岩上的歌海娜/佳丽酿；Les Crestes、Salanques、Poboleda、Doix、Salix |
+
+- **新增来源**：emiliomoro.com、zenato.it、masdoix.com（B 级，restricted，fact/summary/link）。
+- **进度**：杜罗河岸 3、瓦坡里切拉 3 达标；普里奥拉特 2。
+- **未加入**：Álvaro Palacios 官网正文为空；Emrich-Schönleber、Schäfer-Fröhlich 首页只有新闻/奖项，没有可核实的档案事实 → 不登记薄档案。
+- **计数**：酒庄 115→118，Atlas 实体 395→398，关系边 472→475，来源 22→25，页面 625→628（图片资产仍 402，版权台账 194）。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 628 页构建 · 图片审计 402 条 0 硬错误 · 无障碍 628 页 0 问题。

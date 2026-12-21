@@ -1,6 +1,6 @@
 {
   "schema": "uwine.radar-quality.v1",
-  "generated_at": "2026-12-21T12:27:40Z",
+  "generated_at": "2026-12-21T12:36:37Z",
   "based_on": {
     "latest_generated_at": "2026-12-21T01:05:01Z",
     "window_days": 7,
@@ -136,6 +136,15 @@
       "domain": "decanter.com",
       "items": 0
     },
+    "src-emilio-moro-official": {
+      "source_id": "src-emilio-moro-official",
+      "name": "Emilio Moro（官方站）",
+      "type": "commercial_service",
+      "type_label": "商业服务",
+      "authority_level": "B",
+      "domain": "emiliomoro.com",
+      "items": 0
+    },
     "src-google-news-china-wine": {
       "source_id": "src-google-news-china-wine",
       "name": "Google News — 中国葡萄酒 (discovery)",
@@ -170,6 +179,15 @@
       "type_label": "商业服务",
       "authority_level": "B",
       "domain": "dbrlafite.cn",
+      "items": 0
+    },
+    "src-mas-doix-official": {
+      "source_id": "src-mas-doix-official",
+      "name": "Mas Doix（官方站）",
+      "type": "commercial_service",
+      "type_label": "商业服务",
+      "authority_level": "B",
+      "domain": "masdoix.com",
       "items": 0
     },
     "src-masi-official": {
@@ -269,6 +287,15 @@
       "type_label": "专业媒体",
       "authority_level": "B",
       "domain": "winefolly.com",
+      "items": 0
+    },
+    "src-zenato-official": {
+      "source_id": "src-zenato-official",
+      "name": "Zenato（官方站）",
+      "type": "commercial_service",
+      "type_label": "商业服务",
+      "authority_level": "B",
+      "domain": "zenato.it",
       "items": 0
     }
   },

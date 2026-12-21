@@ -1,0 +1,446 @@
+{
+  "description": "官方站补充名庄（埃米利奥·莫罗、泽纳托、马斯·多伊克斯）。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-emilio-moro",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "埃米利奥·莫罗酒庄",
+        "en": "Emilio Moro",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-ribera-del-duero"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-emilio-moro-official"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -3.6833,
+          41.6833
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 官方站未给坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Emilio Moro 家族"
+        },
+        "estates": {
+          "所有者": "Emilio Moro 家族",
+          "面积": "官方页未列明",
+          "品种": "官方页未列明",
+          "产量": "官方页未列明",
+          "二级/其它": "官方页未列明"
+        },
+        "masterclass": {
+          "source": "酒庄官方站（2026-12-21 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "region-ribera-del-duero",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "官方未给坐标"
+            }
+          ],
+          "history_points": [
+            "家族从事葡萄酒酿造已逾 100 年（官网）。",
+            "酒庄覆盖杜罗河岸与 El Bierzo 两块产地。"
+          ],
+          "grapes_note": "官方页未列明完整品种。",
+          "styles_note": "官方自述；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [
+          {
+            "name_zh": "Godello",
+            "name_en": "Godello",
+            "winemaking": "官网提及的品种之一（白葡萄）"
+          }
+        ],
+        "wines_source": "酒庄官方站（2026-12-21 访问）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "官方自述，待独立来源复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -3.6613,
+              41.6833
+            ],
+            [
+              -3.6642,
+              41.6918
+            ],
+            [
+              -3.6723,
+              41.698
+            ],
+            [
+              -3.6833,
+              41.7003
+            ],
+            [
+              -3.6943,
+              41.698
+            ],
+            [
+              -3.7024,
+              41.6918
+            ],
+            [
+              -3.7053,
+              41.6833
+            ],
+            [
+              -3.7024,
+              41.6748
+            ],
+            [
+              -3.6943,
+              41.6686
+            ],
+            [
+              -3.6833,
+              41.6663
+            ],
+            [
+              -3.6723,
+              41.6686
+            ],
+            [
+              -3.6642,
+              41.6748
+            ],
+            [
+              -3.6613,
+              41.6833
+            ]
+          ]
+        }
+      },
+      "notes": "官方站自述档案；整体待独立核验，未取得字段如实留空。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-zenato",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "泽纳托酒庄",
+        "en": "Zenato",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-amarone-valpolicella"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-zenato-official"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          10.87,
+          45.52
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 官方站未给坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Zenato 家族"
+        },
+        "estates": {
+          "所有者": "Zenato 家族",
+          "面积": "官方页未列明",
+          "品种": "官方页未列明",
+          "产量": "官方页未列明",
+          "二级/其它": "官方页未列明"
+        },
+        "masterclass": {
+          "source": "酒庄官方站（2026-12-21 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "appellation-amarone-valpolicella",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "官方未给坐标"
+            }
+          ],
+          "history_points": [
+            "从加尔达湖畔的 Lugana 扩展到瓦坡里切拉经典区，再到 Bolgheri（官网）。",
+            "家族经营，强调把土地转化为体验。"
+          ],
+          "grapes_note": "官方页未列明完整品种。",
+          "styles_note": "官方自述；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [
+          {
+            "name_zh": "Lugana",
+            "name_en": "Lugana",
+            "winemaking": "官网称为标志性白葡萄酒"
+          },
+          {
+            "name_zh": "Amarone",
+            "name_en": "Amarone",
+            "winemaking": "官网称为标志性红葡萄酒之一"
+          },
+          {
+            "name_zh": "Ripassa",
+            "name_en": "Ripassa",
+            "winemaking": "官网称为标志性红葡萄酒之一"
+          }
+        ],
+        "wines_source": "酒庄官方站（2026-12-21 访问）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "官方自述，待独立来源复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              10.892,
+              45.52
+            ],
+            [
+              10.8891,
+              45.5285
+            ],
+            [
+              10.881,
+              45.5347
+            ],
+            [
+              10.87,
+              45.537
+            ],
+            [
+              10.859,
+              45.5347
+            ],
+            [
+              10.8509,
+              45.5285
+            ],
+            [
+              10.848,
+              45.52
+            ],
+            [
+              10.8509,
+              45.5115
+            ],
+            [
+              10.859,
+              45.5053
+            ],
+            [
+              10.87,
+              45.503
+            ],
+            [
+              10.881,
+              45.5053
+            ],
+            [
+              10.8891,
+              45.5115
+            ],
+            [
+              10.892,
+              45.52
+            ]
+          ]
+        }
+      },
+      "notes": "官方站自述档案；整体待独立核验，未取得字段如实留空。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-mas-doix",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "马斯·多伊克斯酒庄",
+        "en": "Mas Doix",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-priorat"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-mas-doix-official"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          0.8167,
+          41.1333
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 官方站未给坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Doix 家族（官网）"
+        },
+        "estates": {
+          "所有者": "Doix 家族（官网）",
+          "面积": "官方页未列明",
+          "品种": "官方页未列明",
+          "产量": "官方页未列明",
+          "二级/其它": "官方页未列明"
+        },
+        "masterclass": {
+          "source": "酒庄官方站（2026-12-21 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "region-priorat",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "官方未给坐标"
+            }
+          ],
+          "history_points": [
+            "位于普里奥拉特 Poboleda（官网）。",
+            "自 1902 年起照料种在 llicorella 板岩上的歌海娜与佳丽酿老藤（官网）。"
+          ],
+          "grapes_note": "官方页未列明完整品种。",
+          "styles_note": "官方自述；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [
+          {
+            "name_zh": "Les Crestes",
+            "name_en": "Les Crestes",
+            "winemaking": "官网列出的酒款"
+          },
+          {
+            "name_zh": "Salanques",
+            "name_en": "Salanques",
+            "winemaking": "官网列出的酒款"
+          },
+          {
+            "name_zh": "Poboleda",
+            "name_en": "Poboleda",
+            "winemaking": "官网列出的酒款"
+          },
+          {
+            "name_zh": "Doix",
+            "name_en": "Doix",
+            "winemaking": "官网列出的酒款"
+          },
+          {
+            "name_zh": "Salix",
+            "name_en": "Salix",
+            "winemaking": "官网列出的酒款"
+          }
+        ],
+        "wines_source": "酒庄官方站（2026-12-21 访问）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "官方自述，待独立来源复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              0.8387,
+              41.1333
+            ],
+            [
+              0.8358,
+              41.1418
+            ],
+            [
+              0.8277,
+              41.148
+            ],
+            [
+              0.8167,
+              41.1503
+            ],
+            [
+              0.8057,
+              41.148
+            ],
+            [
+              0.7976,
+              41.1418
+            ],
+            [
+              0.7947,
+              41.1333
+            ],
+            [
+              0.7976,
+              41.1248
+            ],
+            [
+              0.8057,
+              41.1186
+            ],
+            [
+              0.8167,
+              41.1163
+            ],
+            [
+              0.8277,
+              41.1186
+            ],
+            [
+              0.8358,
+              41.1248
+            ],
+            [
+              0.8387,
+              41.1333
+            ]
+          ]
+        }
+      },
+      "notes": "官方站自述档案；整体待独立核验，未取得字段如实留空。"
+    }
+  ]
+}

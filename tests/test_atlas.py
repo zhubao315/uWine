@@ -87,8 +87,8 @@ class AtlasSeedTests(unittest.TestCase):
         types = {}
         for e in self.regions + self.wineries:
             types[e["entity_type"]] = types.get(e["entity_type"], 0) + 1
-        self.assertEqual(types, {"region": 122, "appellation": 132, "country": 26, "winery": 115})
-        self.assertEqual(len(self.by_id), 395, "entity ids must be unique across seed files")
+        self.assertEqual(types, {"region": 122, "appellation": 132, "country": 26, "winery": 118})
+        self.assertEqual(len(self.by_id), 398, "entity ids must be unique across seed files")
 
     def test_every_entity_has_a_centroid(self):
         for e in self.regions + self.wineries:
@@ -269,7 +269,7 @@ class RenderedAtlasTests(unittest.TestCase):
                 detail_pages.append(self.dist / "atlas" / e["id"] / "index.html")
         for w in self.wineries:
             detail_pages.append(self.dist / "atlas" / w["id"] / "index.html")
-        self.assertEqual(len(detail_pages), 395)
+        self.assertEqual(len(detail_pages), 398)
         for page in detail_pages:
             self.assertTrue(page.exists(), f"missing built page {page}")
             text = page.read_text(encoding="utf-8")
@@ -283,7 +283,7 @@ class RenderedAtlasTests(unittest.TestCase):
     def test_index_has_live_coverage_and_wired_map_island(self):
         page = self.html("atlas/index.html")
         plain = visible_text(page)
-        self.assertIn("395 个实体：122 产区 · 132 法定产区 · 26 国家 · 115 酒庄", plain)
+        self.assertIn("398 个实体：122 产区 · 132 法定产区 · 26 国家 · 118 酒庄", plain)
         self.assertIn("产区和酒庄档案字段完整度", plain)
         self.assertIn("地图交互需要 JavaScript", page)
         island = re.search(r'<astro-island[^>]*props="([^"]*)"', page)
@@ -291,7 +291,7 @@ class RenderedAtlasTests(unittest.TestCase):
         props = json.loads(html.unescape(island.group(1)))
         self.assertEqual(len(props["regions"][1]), 254)
         self.assertEqual(len(props["countries"][1]), 26)
-        self.assertEqual(len(props["wineries"][1]), 115)
+        self.assertEqual(len(props["wineries"][1]), 118)
         self.assertTrue(props["base"][1].endswith("/"), "base prop must be an absolute site base")
 
     def test_region_and_appellation_pages_show_statuses_and_gaps(self):

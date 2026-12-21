@@ -384,3 +384,51 @@ sources:
     last_error: null
     notes: >-
       酒庄官方自述；用于档案 fact/summary/link。官方自述与独立核验分开标注；图片版权归官方，未复制。
+
+  - source_id: src-emilio-moro-official
+    name: Emilio Moro（官方站）
+    domain: emiliomoro.com
+    type: commercial_service
+    authority_level: B
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      酒庄官方自述；用于档案 fact/summary/link。官方自述与独立核验分开标注；图片版权归官方，未复制。
+
+  - source_id: src-zenato-official
+    name: Zenato（官方站）
+    domain: zenato.it
+    type: commercial_service
+    authority_level: B
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      酒庄官方自述；用于档案 fact/summary/link。官方自述与独立核验分开标注；图片版权归官方，未复制。
+
+  - source_id: src-mas-doix-official
+    name: Mas Doix（官方站）
+    domain: masdoix.com
+    type: commercial_service
+    authority_level: B
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      酒庄官方自述；用于档案 fact/summary/link。官方自述与独立核验分开标注；图片版权归官方，未复制。
