@@ -74,9 +74,9 @@ class TestGovernanceCollect(unittest.TestCase):
 
     def test_layering_stats_are_real(self):
         stats = self.result["layering"]["stats"]
-        self.assertEqual(stats["entities_with_centroid"], 352)
-        self.assertEqual(stats["entity_verified"] + stats["entity_pending"], 352)
-        self.assertEqual(stats["manual_approx_centroid"] + (352 - stats["manual_approx_centroid"]), 352)
+        self.assertEqual(stats["entities_with_centroid"], 361)
+        self.assertEqual(stats["entity_verified"] + stats["entity_pending"], 361)
+        self.assertEqual(stats["manual_approx_centroid"] + (361 - stats["manual_approx_centroid"]), 361)
         self.assertEqual(
             stats.get("datapoint_cited", 0) + stats.get("datapoint_institution", 0) + stats.get("datapoint_unverified", 0),
             96,

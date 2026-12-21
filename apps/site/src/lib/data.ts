@@ -787,8 +787,9 @@ export function getWineries(): RegionEntity[] {
   const vascos = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-vascos.json', { entities: [] }).entities;
   const premiers = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-premiers.json', { entities: [] }).entities;
   const italy = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-italy.json', { entities: [] }).entities;
+  const australia = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-australia.json', { entities: [] }).entities;
   const merged = new Map<string, RegionEntity>();
-  for (const w of [...base, ...more, ...tenga, ...jumilla, ...zhubao, ...vascos, ...premiers, ...italy]) merged.set(w.id, w);
+  for (const w of [...base, ...more, ...tenga, ...jumilla, ...zhubao, ...vascos, ...premiers, ...italy, ...australia]) merged.set(w.id, w);
   return [...merged.values()];
 }
 

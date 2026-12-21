@@ -4,7 +4,7 @@
     "generated_by": "scripts/image_rights.py --write",
     "generated_at": "2026-12-21",
     "source": "Wikimedia Commons API (extmetadata)",
-    "entries": 182,
+    "entries": 184,
     "note": "逐图核对记录许可与 Commons 元数据；不下载图片，不改动原图。"
   },
   "entries": {
@@ -1625,6 +1625,17 @@
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AVanilla_culture_in_Puerto_Rico_%28IA_CAT31289489%29.pdf"
     },
+    "File:Vasse Felix Winery.jpg": {
+      "recorded_in": "images.json:winery-vasse-felix",
+      "recorded_license": "CC BY-SA 2.0",
+      "recorded_credit": "Mark Pegrum",
+      "commons_license": "CC BY-SA 2.0",
+      "artist": "Mark Pegrum",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AVasse_Felix_Winery.jpg"
+    },
     "File:Vignoble vu depuis Kaisersberg.jpg": {
       "recorded_in": "images.json:region-alsace",
       "recorded_license": "CC BY-SA 3.0",
@@ -1943,6 +1954,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AWinery_Valle_Colchagua_Chile_-_panoramio_%282%29.jpg"
+    },
+    "File:Yalumba Winery.jpg": {
+      "recorded_in": "images.json:winery-yalumba",
+      "recorded_license": "CC BY 2.0",
+      "recorded_credit": "Stephen Michael Barnett",
+      "commons_license": "CC BY 2.0",
+      "artist": "Stephen Michael Barnett",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AYalumba_Winery.jpg"
     },
     "File:Yantai2017.jpg": {
       "recorded_in": "images.json:appellation-yantai",

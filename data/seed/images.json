@@ -1693,5 +1693,19 @@
     "credit": "Tomas er",
     "source_page": "https://en.wikipedia.org/wiki/Mastroberardino",
     "alt": "马斯特罗贝拉尔迪诺 Radici Taurasi Riserva 酒瓶照片（非酒庄建筑）"
+  },
+  "winery-yalumba": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Yalumba_Winery.jpg/1280px-Yalumba_Winery.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Yalumba_Winery.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Stephen Michael Barnett",
+    "source_page": "https://en.wikipedia.org/wiki/Yalumba"
+  },
+  "winery-vasse-felix": {
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Vasse_Felix_Winery.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Vasse_Felix_Winery.jpg",
+    "license": "CC BY-SA 2.0",
+    "credit": "Mark Pegrum",
+    "source_page": "https://en.wikipedia.org/wiki/Vasse_Felix"
   }
 }

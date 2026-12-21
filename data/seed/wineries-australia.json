@@ -1,0 +1,1333 @@
+{
+  "description": "澳大利亚名庄补充档案（奔富、亨施克、御兰堡、达伦堡、露纹、瓦斯·菲利克斯、卡伦、曼特尔角、禾富）。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-penfolds",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "奔富",
+        "en": "Penfolds",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-barossa"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          138.95,
+          -34.5333
+        ],
+        "centroid_source": "manual-approx (巴罗萨产区中心点; Wikidata Q1339512 无坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Treasury Wine Estates（1990 年代后多次易主：SA Brewing → Southcorp → Foster's 2005 → TWE 2011）"
+        },
+        "estates": {
+          "所有者": "Treasury Wine Estates（1990 年代后多次易主：SA Brewing → Southcorp → Foster's 2005 → TWE 2011）",
+          "面积": "Magill Estate 5.34 公顷（设拉子）；另有多处葡萄园",
+          "品种": "设拉子、赤霞珠等（南澳多产区）",
+          "产量": "条目未给总产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1844 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "Magill Estate",
+              "value": "5.34 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "母公司",
+              "value": "Treasury Wine Estates",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1844 年由 Christopher Rawson Penfold 与 Mary Penfold 在阿德莱德创立。",
+            "Mary 在丈夫 1870 年去世后主持酒庄，1884 年退休时拥有南澳约三分之一的酒库。",
+            "Max Schubert 在 1950 年代开发 Grange。",
+            "现运营 Magill Estate 与 Nuriootpa（巴罗萨）两处酒厂。"
+          ],
+          "grapes_note": "设拉子、赤霞珠等（南澳多产区）",
+          "styles_note": "澳大利亚名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "Grange",
+            "name_en": "Grange",
+            "winemaking": "马克斯·舒伯特开发的旗舰设拉子混酿"
+          },
+          {
+            "name_zh": "Bin 389",
+            "name_en": "Bin 389",
+            "winemaking": "1960 年代推出的系列之一"
+          },
+          {
+            "name_zh": "Bin 707",
+            "name_en": "Bin 707",
+            "winemaking": "1960 年代推出的系列之一"
+          },
+          {
+            "name_zh": "Bin 28",
+            "name_en": "Bin 28",
+            "winemaking": "1960 年代推出的系列之一"
+          },
+          {
+            "name_zh": "Bin 128",
+            "name_en": "Bin 128",
+            "winemaking": "1960 年代推出的系列之一"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "manual-approx (巴罗萨产区中心点; Wikidata Q1339512 无坐标)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              138.972,
+              -34.5333
+            ],
+            [
+              138.9691,
+              -34.5248
+            ],
+            [
+              138.961,
+              -34.5186
+            ],
+            [
+              138.95,
+              -34.5163
+            ],
+            [
+              138.939,
+              -34.5186
+            ],
+            [
+              138.9309,
+              -34.5248
+            ],
+            [
+              138.928,
+              -34.5333
+            ],
+            [
+              138.9309,
+              -34.5418
+            ],
+            [
+              138.939,
+              -34.548
+            ],
+            [
+              138.95,
+              -34.5503
+            ],
+            [
+              138.961,
+              -34.548
+            ],
+            [
+              138.9691,
+              -34.5418
+            ],
+            [
+              138.972,
+              -34.5333
+            ]
+          ]
+        }
+      },
+      "notes": "澳大利亚名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（Penfolds 无坐标，标巴罗萨中心近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-henschke",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "亨施克酒庄",
+        "en": "Henschke",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-barossa"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          139.150833,
+          -34.520832
+        ],
+        "centroid_source": "wikidata:P625 (Q5731343)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Henschke 家族（1979 年起 Stephen 与 Prue Henschke 主持）"
+        },
+        "estates": {
+          "所有者": "Henschke 家族（1979 年起 Stephen 与 Prue Henschke 主持）",
+          "面积": "条目未给面积",
+          "品种": "设拉子为主，另有赤霞珠、黑皮诺、梅洛、歌海娜、慕合怀特、品丽珠、赛美蓉、霞多丽等",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "伊甸谷 Keyneton",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "Hill of Grace 首发",
+              "value": "1958 年份",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "Langton's 分级",
+              "value": "Exceptional（Hill of Grace）",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "位于伊甸谷 Keyneton；家族酒庄，条目称已有 158 年历史。",
+            "1868 年首个年份约 300 加仑。",
+            "1950 年代从加强酒转向餐酒。",
+            "2009 年加入 Australia's First Families of Wine。"
+          ],
+          "grapes_note": "设拉子为主，另有赤霞珠、黑皮诺、梅洛、歌海娜、慕合怀特、品丽珠、赛美蓉、霞多丽等",
+          "styles_note": "澳大利亚名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "神恩山",
+            "name_en": "Hill of Grace",
+            "winemaking": "设拉子，1958 年首发，Langton's 评为 Exceptional"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q5731343)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              139.1728,
+              -34.5208
+            ],
+            [
+              139.1699,
+              -34.5123
+            ],
+            [
+              139.1618,
+              -34.5061
+            ],
+            [
+              139.1508,
+              -34.5038
+            ],
+            [
+              139.1398,
+              -34.5061
+            ],
+            [
+              139.1318,
+              -34.5123
+            ],
+            [
+              139.1288,
+              -34.5208
+            ],
+            [
+              139.1318,
+              -34.5293
+            ],
+            [
+              139.1398,
+              -34.5356
+            ],
+            [
+              139.1508,
+              -34.5378
+            ],
+            [
+              139.1618,
+              -34.5356
+            ],
+            [
+              139.1699,
+              -34.5293
+            ],
+            [
+              139.1728,
+              -34.5208
+            ]
+          ]
+        }
+      },
+      "notes": "澳大利亚名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（Penfolds 无坐标，标巴罗萨中心近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-yalumba",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "御兰堡",
+        "en": "Yalumba",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-barossa"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          139.055414,
+          -34.513223
+        ],
+        "centroid_source": "wikidata:P625 (Q8047526)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Yalumba 家族企业（First Families of Wine 成员）"
+        },
+        "estates": {
+          "所有者": "Yalumba 家族企业（First Families of Wine 成员）",
+          "面积": "条目未给面积",
+          "品种": "条目未逐项列出",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1847 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "巴罗萨谷 Angaston",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "规模（2022）",
+              "value": "产量第 12 · 收入第 9",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1847 年由英国酿酒师 Samuel Smith 在安格斯顿附近创立。",
+            "直到 1960 年代以加强酒闻名。",
+            "2022 年按产量为澳洲第 12 大、按收入第 9 大葡萄酒公司。"
+          ],
+          "grapes_note": "条目未逐项列出",
+          "styles_note": "澳大利亚名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q8047526)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              139.0774,
+              -34.5132
+            ],
+            [
+              139.0745,
+              -34.5047
+            ],
+            [
+              139.0664,
+              -34.4985
+            ],
+            [
+              139.0554,
+              -34.4962
+            ],
+            [
+              139.0444,
+              -34.4985
+            ],
+            [
+              139.0364,
+              -34.5047
+            ],
+            [
+              139.0334,
+              -34.5132
+            ],
+            [
+              139.0364,
+              -34.5217
+            ],
+            [
+              139.0444,
+              -34.5279
+            ],
+            [
+              139.0554,
+              -34.5302
+            ],
+            [
+              139.0664,
+              -34.5279
+            ],
+            [
+              139.0745,
+              -34.5217
+            ],
+            [
+              139.0774,
+              -34.5132
+            ]
+          ]
+        }
+      },
+      "notes": "澳大利亚名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（Penfolds 无坐标，标巴罗萨中心近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-darenberg",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "达伦堡酒庄",
+        "en": "d'Arenberg",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-mclaren-vale"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          138.547528,
+          -35.198083
+        ],
+        "centroid_source": "wikidata:P625 (Q5203108)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Osborn 家族第四代（Chester Osborn 主持）"
+        },
+        "estates": {
+          "所有者": "Osborn 家族第四代（Chester Osborn 主持）",
+          "面积": "全部葡萄园位于麦克拉伦谷",
+          "品种": "以罗讷河谷品种著称",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1912 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "麦克拉伦谷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "Cube",
+              "value": "2017 年落成",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1912 年创立。",
+            "以奇特酒名与罗讷品种著称，使用筐式压榨，多数红酒不过滤不下胶。",
+            "d'Arenberg Cube 于 2017 年落成。"
+          ],
+          "grapes_note": "以罗讷河谷品种著称",
+          "styles_note": "澳大利亚名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "Dead Arm 设拉子",
+            "name_en": "The Dead Arm Shiraz",
+            "winemaking": "来自感染 Eutypa lata 的老藤设拉子"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q5203108)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              138.5695,
+              -35.1981
+            ],
+            [
+              138.5666,
+              -35.1896
+            ],
+            [
+              138.5585,
+              -35.1834
+            ],
+            [
+              138.5475,
+              -35.1811
+            ],
+            [
+              138.5365,
+              -35.1834
+            ],
+            [
+              138.5285,
+              -35.1896
+            ],
+            [
+              138.5255,
+              -35.1981
+            ],
+            [
+              138.5285,
+              -35.2066
+            ],
+            [
+              138.5365,
+              -35.2128
+            ],
+            [
+              138.5475,
+              -35.2151
+            ],
+            [
+              138.5585,
+              -35.2128
+            ],
+            [
+              138.5666,
+              -35.2066
+            ],
+            [
+              138.5695,
+              -35.1981
+            ]
+          ]
+        }
+      },
+      "notes": "澳大利亚名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（Penfolds 无坐标，标巴罗萨中心近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-leeuwin-estate",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "露纹酒庄",
+        "en": "Leeuwin Estate",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-margaret-river"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          115.065833,
+          -34.013056
+        ],
+        "centroid_source": "wikidata:P625 (Q6516550)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Horgan 家族（Denis 与 Tricia 创立；子 Justin、女 Simone 任联合 CEO）"
+        },
+        "estates": {
+          "所有者": "Horgan 家族（Denis 与 Tricia 创立；子 Justin、女 Simone 任联合 CEO）",
+          "面积": "121 英亩葡萄园",
+          "品种": "霞多丽、赤霞珠、设拉子、黑皮诺等",
+          "产量": "约 60,000 箱/年",
+          "二级/其它": "Prelude、Siblings 系列"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+          "stats": [
+            {
+              "label": "建立",
+              "value": "1973 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "葡萄园",
+              "value": "121 英亩",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产量",
+              "value": "约 60,000 箱/年",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1973 年由 Denis 与 Tricia Horgan 建立。",
+            "Robert Mondavi 在 1972 年提供建议。",
+            "1978 年首酿，首任酿酒师 Bob Cartwright 任职 28 个年份。",
+            "1980 年首个 Art Series 霞多丽年份；1982 年 Decanter 推荐为世界最佳霞多丽之一。",
+            "2002 年起全面使用螺旋盖。"
+          ],
+          "grapes_note": "霞多丽、赤霞珠、设拉子、黑皮诺等",
+          "styles_note": "澳大利亚名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "Art Series 霞多丽",
+            "name_en": "Art Series Chardonnay",
+            "winemaking": "Langton's Exceptional；James Halliday 称为澳洲霞多丽典范"
+          },
+          {
+            "name_zh": "Art Series 赤霞珠",
+            "name_en": "Art Series Cabernet Sauvignon",
+            "winemaking": "Langton's Distinguished"
+          },
+          {
+            "name_zh": "Art Series 设拉子",
+            "name_en": "Art Series Shiraz",
+            "winemaking": "每年更换艺术家酒标"
+          },
+          {
+            "name_zh": "Art Series 雷司令",
+            "name_en": "Art Series Riesling",
+            "winemaking": "每年更换艺术家酒标"
+          },
+          {
+            "name_zh": "Art Series 长相思",
+            "name_en": "Art Series Sauvignon Blanc",
+            "winemaking": "每年更换艺术家酒标"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q6516550)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              115.0878,
+              -34.0131
+            ],
+            [
+              115.0849,
+              -34.0046
+            ],
+            [
+              115.0768,
+              -33.9983
+            ],
+            [
+              115.0658,
+              -33.9961
+            ],
+            [
+              115.0548,
+              -33.9983
+            ],
+            [
+              115.0468,
+              -34.0046
+            ],
+            [
+              115.0438,
+              -34.0131
+            ],
+            [
+              115.0468,
+              -34.0216
+            ],
+            [
+              115.0548,
+              -34.0278
+            ],
+            [
+              115.0658,
+              -34.0301
+            ],
+            [
+              115.0768,
+              -34.0278
+            ],
+            [
+              115.0849,
+              -34.0216
+            ],
+            [
+              115.0878,
+              -34.0131
+            ]
+          ]
+        }
+      },
+      "notes": "澳大利亚名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（Penfolds 无坐标，标巴罗萨中心近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-vasse-felix",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "瓦斯·菲利克斯酒庄",
+        "en": "Vasse Felix",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-margaret-river"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          115.0375,
+          -33.8225
+        ],
+        "centroid_source": "wikidata:P625 (Q7916923)",
+        "size_class": "L",
+        "terroir": {
+          "human": "条目未在摘要中给出所有者"
+        },
+        "estates": {
+          "所有者": "条目未在摘要中给出所有者",
+          "面积": "条目未给面积",
+          "品种": "条目未逐项列出",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1967 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "地位",
+              "value": "玛格丽特河第一家酒庄",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "创始人",
+              "value": "Dr Tom Cullity",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1967 年由 Dr Tom Cullity 在 Wilyabrup 创立，是玛格丽特河第一个葡萄园与酒庄。",
+            "1970 年代已在珀斯皇家展获奖。",
+            "在 Cowaramup 设有餐厅。"
+          ],
+          "grapes_note": "条目未逐项列出",
+          "styles_note": "澳大利亚名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q7916923)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              115.0595,
+              -33.8225
+            ],
+            [
+              115.0566,
+              -33.814
+            ],
+            [
+              115.0485,
+              -33.8078
+            ],
+            [
+              115.0375,
+              -33.8055
+            ],
+            [
+              115.0265,
+              -33.8078
+            ],
+            [
+              115.0184,
+              -33.814
+            ],
+            [
+              115.0155,
+              -33.8225
+            ],
+            [
+              115.0184,
+              -33.831
+            ],
+            [
+              115.0265,
+              -33.8372
+            ],
+            [
+              115.0375,
+              -33.8395
+            ],
+            [
+              115.0485,
+              -33.8372
+            ],
+            [
+              115.0566,
+              -33.831
+            ],
+            [
+              115.0595,
+              -33.8225
+            ]
+          ]
+        }
+      },
+      "notes": "澳大利亚名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（Penfolds 无坐标，标巴罗萨中心近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-cullen-wines",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "卡伦酒庄",
+        "en": "Cullen Wines",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-margaret-river"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          115.0375,
+          -33.819167
+        ],
+        "centroid_source": "wikidata:P625 (Q5193002)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Cullen 家族；Vanya Cullen 现任董事总经理兼首席酿酒师"
+        },
+        "estates": {
+          "所有者": "Cullen 家族；Vanya Cullen 现任董事总经理兼首席酿酒师",
+          "面积": "45 公顷葡萄园",
+          "品种": "赤霞珠、梅洛、品丽珠、霞多丽、雷司令、琼瑶浆等",
+          "产量": "约 20,000 箱/年",
+          "二级/其它": "Mangan East Block、Margaret River Red/White 等"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+          "stats": [
+            {
+              "label": "葡萄园",
+              "value": "45 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产量",
+              "value": "约 20,000 箱/年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "碳中和开始",
+              "value": "2006 年",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1971 年在自有土地种下 17 英亩葡萄（初名 Wilyabrup Wines）。",
+            "1998 年采用有机、2003 年起生物动力法。",
+            "2006 年起成为澳洲首家碳中和酒庄。",
+            "1989 年 Vanya Cullen 接任酿酒师。"
+          ],
+          "grapes_note": "赤霞珠、梅洛、品丽珠、霞多丽、雷司令、琼瑶浆等",
+          "styles_note": "澳大利亚名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "黛安娜·玛德琳",
+            "name_en": "Diana Madeline Cabernet Merlot",
+            "winemaking": "约 60% 赤霞珠、30% 梅洛、10% 品丽珠；Langton's Exceptional"
+          },
+          {
+            "name_zh": "凯文·约翰霞多丽",
+            "name_en": "Kevin John Chardonnay",
+            "winemaking": "2006 年份起生产"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q5193002)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              115.0595,
+              -33.8192
+            ],
+            [
+              115.0566,
+              -33.8107
+            ],
+            [
+              115.0485,
+              -33.8044
+            ],
+            [
+              115.0375,
+              -33.8022
+            ],
+            [
+              115.0265,
+              -33.8044
+            ],
+            [
+              115.0184,
+              -33.8107
+            ],
+            [
+              115.0155,
+              -33.8192
+            ],
+            [
+              115.0184,
+              -33.8277
+            ],
+            [
+              115.0265,
+              -33.8339
+            ],
+            [
+              115.0375,
+              -33.8362
+            ],
+            [
+              115.0485,
+              -33.8339
+            ],
+            [
+              115.0566,
+              -33.8277
+            ],
+            [
+              115.0595,
+              -33.8192
+            ]
+          ]
+        }
+      },
+      "notes": "澳大利亚名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（Penfolds 无坐标，标巴罗萨中心近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-cape-mentelle",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "曼特尔角酒庄",
+        "en": "Cape Mentelle Vineyards",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-margaret-river"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          115.037778,
+          -33.9675
+        ],
+        "centroid_source": "wikidata:P625 (Q16851797)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Endeavour Group（2000 年起前身曾由 Veuve Clicquot 全资）"
+        },
+        "estates": {
+          "所有者": "Endeavour Group（2000 年起前身曾由 Veuve Clicquot 全资）",
+          "面积": "首个 Wallcliffe 葡萄园 16 公顷",
+          "品种": "赤霞珠等",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+          "stats": [
+            {
+              "label": "建立",
+              "value": "1970 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "创始五家",
+              "value": "之一",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "Jimmy Watson",
+              "value": "1983、1984",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1970 年由 David Hohnen 与兄弟 Mark、Giles 创立，是玛格丽特河「创始五家」之一。",
+            "1983、1984 年凭赤霞珠两获 Jimmy Watson 纪念奖。",
+            "1990 年 Veuve Clicquot 购入 50%，2000 年全资。",
+            "2010 年成为当地首家获 Entwine 可持续认证的酒庄。"
+          ],
+          "grapes_note": "赤霞珠等",
+          "styles_note": "澳大利亚名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "赤霞珠",
+            "name_en": "Cabernet Sauvignon",
+            "winemaking": "1983/84 年 Jimmy Watson 纪念奖"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q16851797)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              115.0598,
+              -33.9675
+            ],
+            [
+              115.0568,
+              -33.959
+            ],
+            [
+              115.0488,
+              -33.9528
+            ],
+            [
+              115.0378,
+              -33.9505
+            ],
+            [
+              115.0268,
+              -33.9528
+            ],
+            [
+              115.0187,
+              -33.959
+            ],
+            [
+              115.0158,
+              -33.9675
+            ],
+            [
+              115.0187,
+              -33.976
+            ],
+            [
+              115.0268,
+              -33.9822
+            ],
+            [
+              115.0378,
+              -33.9845
+            ],
+            [
+              115.0488,
+              -33.9822
+            ],
+            [
+              115.0568,
+              -33.976
+            ],
+            [
+              115.0598,
+              -33.9675
+            ]
+          ]
+        }
+      },
+      "notes": "澳大利亚名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（Penfolds 无坐标，标巴罗萨中心近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-wolf-blass",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "禾富",
+        "en": "Wolf Blass",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-barossa"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          139.033,
+          -34.44
+        ],
+        "centroid_source": "wikidata:P625 (Q2588605)",
+        "size_class": "L",
+        "terroir": {
+          "human": "1991 年并入 Mildara，1997 年由 Foster's 收购（后续归属以官方为准）"
+        },
+        "estates": {
+          "所有者": "1991 年并入 Mildara，1997 年由 Foster's 收购（后续归属以官方为准）",
+          "面积": "条目未给面积",
+          "品种": "条目未逐项列出",
+          "产量": "条目未给产量",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1966 年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "产区",
+              "value": "巴罗萨谷 Nuriootpa",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "创始人",
+              "value": "Wolfgang Blass",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1966 年由德国移民 Wolfgang Blass 在 Nuriootpa 创立（1961 年抵澳）。",
+            "1991 年被 Mildara 收购，形成 Mildara Blass；1997 年被 Foster's 收购。"
+          ],
+          "grapes_note": "条目未逐项列出",
+          "styles_note": "澳大利亚名庄档案；价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625（Penfolds 除外，见 centroid_source）。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "wikidata:P625 (Q2588605)",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、产量与品种来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标（或母产区中心）生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              139.055,
+              -34.44
+            ],
+            [
+              139.0521,
+              -34.4315
+            ],
+            [
+              139.044,
+              -34.4253
+            ],
+            [
+              139.033,
+              -34.423
+            ],
+            [
+              139.022,
+              -34.4253
+            ],
+            [
+              139.0139,
+              -34.4315
+            ],
+            [
+              139.011,
+              -34.44
+            ],
+            [
+              139.0139,
+              -34.4485
+            ],
+            [
+              139.022,
+              -34.4547
+            ],
+            [
+              139.033,
+              -34.457
+            ],
+            [
+              139.044,
+              -34.4547
+            ],
+            [
+              139.0521,
+              -34.4485
+            ],
+            [
+              139.055,
+              -34.44
+            ]
+          ]
+        }
+      },
+      "notes": "澳大利亚名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata（Penfolds 无坐标，标巴罗萨中心近似）；整体待官方复核。图片来自 Wikimedia Commons（见 images.json）。"
+    }
+  ]
+}

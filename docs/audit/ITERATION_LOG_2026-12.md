@@ -1597,3 +1597,26 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **图片**：Commons 上只有 Ca' del Bosco 酒庄实景（Monica CadelBosco，CC BY-SA 4.0）与 Mastroberardino 的 Radici Taurasi Riserva 酒瓶（Tomas er，CC BY-SA 3.0）；其余 5 家显示明确占位。`RegionImage` 新增可选 `alt`，酒瓶图不被描述成酒庄建筑。
 - **计数**：酒庄 65→72，Atlas 实体 345→352，关系边 422→429，图片资产 388→390（版权台账 180→182），页面 575→582。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 582 页构建 · 29,965 条内链 0 断链 · 图片审计 390 条 0 硬错误 · 版权台账 182 条 0 许可不一致 · 无障碍 582 页 0 问题。
+
+---
+
+## 维护（R61 后）— 新增：澳大利亚名庄 9 家（2026-12-21）
+
+按用户「澳大利亚的」要求补充澳洲名庄，只收录有真实维基条目、可核对事实的酒庄：
+
+| 酒庄 | 产区（母实体） | 要点 |
+|---|---|---|
+| 奔富 Penfolds | region-barossa | 1844 年阿德莱德创立；Grange；Magill Estate 5.34 公顷；现属 Treasury Wine Estates |
+| 亨施克 Henschke | region-barossa | 伊甸谷 Keyneton；Hill of Grace（1958 首发，Langton’s Exceptional） |
+| 御兰堡 Yalumba | region-barossa | 1847 年 Samuel Smith 创立；Angaston；First Families of Wine |
+| 达伦堡 d’Arenberg | region-mclaren-vale | 1912 年创立；Osborn 家族；The Dead Arm；Cube（2017） |
+| 露纹 Leeuwin Estate | region-margaret-river | 1973 年 Horgan 家族；Art Series 霞多丽；约 60,000 箱；121 英亩 |
+| 瓦斯·菲利克斯 Vasse Felix | region-margaret-river | 1967 年 Dr Tom Cullity；玛格丽特河第一家酒庄 |
+| 卡伦 Cullen Wines | region-margaret-river | 1971 年；45 公顷；约 20,000 箱；2006 起碳中和 |
+| 曼特尔角 Cape Mentelle | region-margaret-river | 1970 年创立（创始五家）；Jimmy Watson 1983/84；Endeavour Group |
+| 禾富 Wolf Blass | region-barossa | 1966 年 Wolfgang Blass 创立；1991 Mildara / 1997 Foster’s |
+
+- **数据** `data/seed/wineries-australia.json`：坐标 Wikidata P625（8 家）；Penfolds 的 Wikidata 无坐标，明确标为巴罗萨产区中心近似。事实取自 en.wikipedia 条目（2026-12-21 访问），整体「待核验」，不收价格/评分/拍卖纪录。
+- **图片**：Commons 授权图片 2 张（Yalumba Winery，Stephen Michael Barnett，CC BY 2.0；Vasse Felix Winery，Mark Pegrum，CC BY-SA 2.0）；其余 7 家明确占位。
+- **计数**：酒庄 72→81，Atlas 实体 352→361，关系边 429→438，图片资产 390→392（版权台账 182→184），页面 582→591。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 591 页构建 · 30,453 条内链 0 断链 · 图片审计 392 条 0 硬错误 · 版权台账 184 条 0 许可不一致 · 无障碍 591 页 0 问题。

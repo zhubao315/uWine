@@ -2,7 +2,7 @@
   "meta": {
     "generated_by": "scripts/image_audit.py",
     "note": "派生清单：来源、许可与署名以 data/seed 中的原始登记为准；本文件不得手工编辑。",
-    "assets": 390
+    "assets": 392
   },
   "assets": [
     {
@@ -5837,6 +5837,38 @@
       "author": "Tomas er",
       "license": "CC BY-SA 3.0",
       "credit": "Tomas er",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-yalumba",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Yalumba_Winery.jpg/1280px-Yalumba_Winery.jpg",
+      "title": "winery 图片：winery-yalumba",
+      "alt": "御兰堡 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-yalumba"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Yalumba_Winery.jpg",
+      "author": "Stephen Michael Barnett",
+      "license": "CC BY 2.0",
+      "credit": "Stephen Michael Barnett",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-vasse-felix",
+      "external_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Vasse_Felix_Winery.jpg",
+      "title": "winery 图片：winery-vasse-felix",
+      "alt": "瓦斯·菲利克斯酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-vasse-felix"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Vasse_Felix_Winery.jpg",
+      "author": "Mark Pegrum",
+      "license": "CC BY-SA 2.0",
+      "credit": "Mark Pegrum",
       "usage": "editorial",
       "status": "recorded"
     },
