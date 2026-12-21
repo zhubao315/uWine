@@ -201,6 +201,12 @@ export function getVariableFrameworkMeta(): VariableFrameworkMeta {
   return data.meta ?? {};
 }
 
+/** ISO 3166-1 alpha-2 codes keyed by country entity id (flag visuals only). */
+export function getCountryCodes(): Record<string, string> {
+  const data = readJson<{ codes: Record<string, string> }>('data/curated/country-codes.json', { codes: {} });
+  return data.codes ?? {};
+}
+
 export interface GlossaryTerm {
   id: string;
   zh: string;

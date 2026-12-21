@@ -1534,3 +1534,15 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - 新增回归测试 `tests/test_atlas_marker_css.py`（5 项）：样式表只引入一次、MapLibre 是声明依赖、全局样式不覆盖 marker 定位、构建 CSS 含 marker/map 定位规则、预算记录原因。
 
 **验证**：895 Python 测试 OK · 构建 569 页 · 内链 0 断链 · JS 预算通过（CSS 108.3 KB / 120 KB）· Playwright 标记对齐检查通过。
+
+---
+
+## 维护（R61 后）— Atlas「按国家浏览产区」加国旗（2026-12-21）
+
+按用户要求，在 `/atlas/` 的国家卡片与 `/atlas/country/<id>/` 标题上显示国旗。
+
+- 新增 `data/curated/country-codes.json`：26 个国家的 ISO 3166-1 alpha-2 代码（英国 GB、新西兰 NZ、南非 ZA、格鲁吉亚 GE），明确「只用于国旗视觉，不是政治边界声明」。
+- 新增 `lib/country-flag.ts`：由 ISO 代码生成 regional-indicator 国旗表情；系统不支持国旗 emoji 时自然退化为 `FR` 等字母，不加载任何外部图片，无版权问题。
+- 国旗 `aria-hidden="true"`：国家名称已是文本，不重复朗读。
+- 测试：Node 6 项（转换、非法输入、26 国覆盖、唯一性、特殊代码）、Python 8 项（代码表、页面接入、无外部旗帜图床、构建产物 26 面旗与法国页 FR）；Playwright 明 1440 / 暗 390 各 6 项通过。
+- 903 Python 测试 OK · 176 Node 测试 OK · 构建 569 页 · 内链 0 断链。

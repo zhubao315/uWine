@@ -3,7 +3,8 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import StatusPill from '../../../components/StatusPill.astro';
 import AtlasProfileSummary from '../../../components/AtlasProfileSummary.astro';
-import { getSourceNames, getRegions, getWineries, getImages, type RegionEntity } from '../../../lib/data';
+import { getSourceNames, getRegions, getWineries, getImages, getCountryCodes, type RegionEntity } from '../../../lib/data';
+import { countryFlag } from '../../../lib/country-flag';
 import {
   buildAtlasProfile,
   atlasTerroirRows,
@@ -22,6 +23,7 @@ interface Props {
 }
 
 const { country } = Astro.props;
+const countryCodes = getCountryCodes();
 const allRegions = getRegions();
 const allWineries = getWineries();
 const images = getImages();
@@ -81,8 +83,11 @@ const href = (p: string) => `${base}${p}`;
     { label: country.name.zh },
   ]} />
 
-  <h1 class="mt-2 font-display text-3xl font-bold text-ink">
-    {country.name.zh} 
+  <h1 class="mt-2 flex flex-wrap items-center gap-2 font-display text-3xl font-bold text-ink">
+    <span class="text-3xl leading-none" aria-hidden="true" data-country-flag={countryFlag(countryCodes, country.id).iso2}>
+      {countryFlag(countryCodes, country.id).emoji}
+    </span>
+    {country.name.zh}
     <span class="text-lg font-sans font-normal text-ink/78">{country.name.en}</span>
   </h1>
 

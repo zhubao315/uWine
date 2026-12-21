@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "version": 1,
+    "updated": "2026-12-21",
+    "source": "ISO 3166-1 alpha-2",
+    "note": "国家代码只用于生成国旗表情与文字回退；不是政治边界声明。英国使用 GB，新西兰使用 NZ，南非使用 ZA。"
+  },
+  "codes": {
+    "country-argentina": "AR",
+    "country-australia": "AU",
+    "country-austria": "AT",
+    "country-brazil": "BR",
+    "country-bulgaria": "BG",
+    "country-canada": "CA",
+    "country-chile": "CL",
+    "country-china": "CN",
+    "country-croatia": "HR",
+    "country-france": "FR",
+    "country-georgia": "GE",
+    "country-germany": "DE",
+    "country-greece": "GR",
+    "country-hungary": "HU",
+    "country-italy": "IT",
+    "country-japan": "JP",
+    "country-lebanon": "LB",
+    "country-newzealand": "NZ",
+    "country-portugal": "PT",
+    "country-romania": "RO",
+    "country-slovenia": "SI",
+    "country-southafrica": "ZA",
+    "country-spain": "ES",
+    "country-uk": "GB",
+    "country-uruguay": "UY",
+    "country-us": "US"
+  }
+}

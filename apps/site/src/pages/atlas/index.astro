@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasMap from '../../components/AtlasMap';
-import { getRegions, getWineries, getSourceNames, getImages, type RegionEntity } from '../../lib/data';
+import { getRegions, getWineries, getSourceNames, getImages, getCountryCodes, type RegionEntity } from '../../lib/data';
 import { buildAtlasCoverage, ATLAS_STATUS_LABELS } from '../../lib/atlas';
 import { atlasPhotoCoverage } from '../../lib/atlas-visual';
+import { countryFlag } from '../../lib/country-flag';
 
 const all = getRegions();
 const allWineries = getWineries();
@@ -12,6 +13,7 @@ const regions = all.filter((e) => e.entity_type === 'region' || e.entity_type ==
 const sourceNames = getSourceNames();
 const coverage = buildAtlasCoverage(all, allWineries, sourceNames);
 const photoCoverage = atlasPhotoCoverage([...all, ...allWineries], getImages());
+const countryCodes = getCountryCodes();
 const regionCount = regions.filter((r) => r.entity_type === 'region').length;
 const appellationCount = regions.filter((r) => r.entity_type === 'appellation').length;
 
@@ -201,7 +203,10 @@ const grouped = countries
           class="rounded-lg border border-sun/70 bg-white/70 p-5 transition hover:border-vine-dark hover:shadow-md"
           id={`country-${g.country.id}`}
         >
-          <h3 class="font-display text-lg font-bold text-vine-dark">
+          <h3 class="flex items-center gap-2 font-display text-lg font-bold text-vine-dark">
+            <span class="text-2xl leading-none" aria-hidden="true" data-country-flag={countryFlag(countryCodes, g.country.id).iso2}>
+              {countryFlag(countryCodes, g.country.id).emoji}
+            </span>
             {g.country.name.zh}
           </h3>
           <p class="mt-1 text-sm text-ink/78">{g.country.name.en}</p>
