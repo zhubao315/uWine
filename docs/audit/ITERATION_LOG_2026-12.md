@@ -835,3 +835,33 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：npm 传递依赖仍有 1 critical（构建期）；未执行 pip-audit；actions 仍按主版本标签引用（由 Dependabot 更新）；Radar 机器人仍直接推 main。
 
 **下一轮**：R39 商业化路线与功能矩阵。
+
+---
+
+## R39 — 商业化路线与功能矩阵：假设版路线图 + 真实矩阵展示（2026-12-21）✅
+
+**依据**：提示词 10（酒业与商业）；计划第 18 轮。验收：商业模型/定价/目标客户/路线图/功能矩阵诚实标注、文档测试。
+
+**完成**：
+- **商业路线图**（新增 `docs/product/COMMERCIAL_ROADMAP.md`）：定位与非目标、五类目标客户与 JTBD、免费/付费边界、与站内一致的四个测试价格假设（Pass ¥19–29/月、Pro ¥49–99/月、Merchant ¥199–499/月/门店起、Estate ¥2,000–5,000/年）、收入顺序、五阶段路线图与定性门槛、功能矩阵映射、风险与合规边界。明确「未验证/未测量」：转化率、留存、CAC、LTV、毛利在没有数据前不填数字。
+- **功能矩阵诚实化**：
+  - `scripts/generate_feature_status.py` 增加 `--check`，并把生成头的时间戳改为矩阵 `last_updated`（原 `datetime.now()` 使产物不可复现）；CI 在测试前执行 `--check`。
+  - `scripts/governance_check.py` 新增功能矩阵审计：模块/功能状态枚举、成熟度 0–10、必填字段、功能 id 全局唯一、`verified=true` 只允许 completed/local-rules-only、planned 不得 verified 且必须有 next_steps、broken/deprecated 必须有 limitations。治理报告新增「功能矩阵诚实标注」章节（8 模块 / 51 项 / 44 项 verified）。
+  - 站内「产业合作」页新增「产品与功能矩阵（真实状态）」表，直接读取生成的 `FEATURE_MATRIX`，按模块显示状态、成熟度、已交付/规划中/其它计数（合计 44/51），并声明成熟度为内部自评、不是市场验证。
+- **定价一致性**：路线图与产业合作页使用同一组测试价格；测试逐项比对两处价格集合完全一致，防止漂移。
+
+**修改文件**：`docs/product/COMMERCIAL_ROADMAP.md`（新）、`apps/site/src/pages/business/index.astro`、`scripts/generate_feature_status.py`、`apps/site/src/lib/feature-status.generated.ts`、`scripts/governance_check.py`、`docs/governance/GOVERNANCE_REPORT.md`、`.github/workflows/ci.yml`、`tests/test_commercial_r39.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：`/business/` 新增功能矩阵表（8 个模块、真实计数），测试价格仍标注「假设，未验证」。
+
+**测试**：
+- Python **687/687** OK（675 + 12）· `pipelines.cli validate` OK · `governance_check.py --check` OK · `generate_feature_status.py --check` OK。
+- `astro check` 0 错误 0 警告（12 hints）· 构建 **569 页** · 内链 **28,571** 0 断链。
+- 商业/矩阵测试（12 项）：路线图章节完整、两处价格集合一致、未验证标注、无虚构 ARR/MRR/估值/转化率、商业页读取生成矩阵且不手写已交付数字、矩阵审计通过、verified 规则、planned 规则、生成物最新、CI 检查、治理报告章节。
+- Playwright 明/暗 × 2 视口（1440/390）共 4 组合 × 8 项 = **32/32 通过**：矩阵表 8 行、合计 44/51、状态文案诚实、成熟度声明、测试价格标注、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：所有价格均标为假设且与页面一致；无虚构收入、融资或用户数据；功能矩阵数字来自单一事实源；未交付能力只写规划中。
+
+**遗留问题**：Phase 0 访谈尚无公开结论；单位经济全部未测量；矩阵成熟度为自评分。
+
+**下一轮**：R40 主题集群、内链与 404。

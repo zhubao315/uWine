@@ -219,6 +219,71 @@ def source_audit() -> dict[str, Any]:
     return {"rows": rows, "referenced": len(referenced), "registered": len(ids), "errors": errors}
 
 
+def feature_matrix_audit() -> dict[str, Any]:
+    """Audit docs/product/feature-status.yaml for honest, well-formed claims."""
+    import yaml
+
+    path = ROOT / "docs" / "product" / "feature-status.yaml"
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    module_statuses = {"live", "partial", "placeholder", "planned", "deprecated"}
+    feature_statuses = {
+        "completed", "in-progress", "broken", "planned", "deprecated",
+        "not-planned", "local-rules-only", "not-configured",
+    }
+    errors: list[str] = []
+    ids: list[str] = []
+    status_counts: Counter[str] = Counter()
+    verified = 0
+    modules = dict(data.get("modules") or {})
+    # Cross-cutting groups only carry features; the generator wraps them with
+    # the same module defaults, so audit the wrapped shape.
+    for group, block in (data.get("cross_cutting") or {}).items():
+        modules[f"cross_{group}"] = {
+            "status": "live",
+            "maturity": 7.0,
+            "features": block.get("features", []),
+        }
+    for module_id, module in modules.items():
+        if module.get("status") not in module_statuses:
+            errors.append(f"feature matrix {module_id}: unknown module status {module.get('status')!r}")
+        maturity = module.get("maturity")
+        if not isinstance(maturity, (int, float)) or not 0 <= maturity <= 10:
+            errors.append(f"feature matrix {module_id}: maturity out of range {maturity!r}")
+        for feature in module.get("features") or []:
+            fid = feature.get("id")
+            ids.append(fid)
+            status = feature.get("status")
+            status_counts[status] += 1
+            for key in ("id", "name", "status", "verified", "limitations", "next_steps"):
+                if key not in feature:
+                    errors.append(f"feature matrix {fid}: missing {key}")
+            if status not in feature_statuses:
+                errors.append(f"feature matrix {fid}: unknown status {status!r}")
+            if not isinstance(feature.get("verified"), bool):
+                errors.append(f"feature matrix {fid}: verified must be boolean")
+            if feature.get("verified") and status not in {"completed", "local-rules-only"}:
+                errors.append(f"feature matrix {fid}: verified=true but status={status!r}")
+            if status == "planned":
+                if feature.get("verified"):
+                    errors.append(f"feature matrix {fid}: planned feature must not be verified")
+                if not feature.get("next_steps"):
+                    errors.append(f"feature matrix {fid}: planned feature needs next_steps")
+            if status in {"broken", "deprecated"} and not feature.get("limitations"):
+                errors.append(f"feature matrix {fid}: {status} feature needs limitations")
+            if feature.get("verified"):
+                verified += 1
+    dupes = sorted({x for x in ids if ids.count(x) > 1})
+    if dupes:
+        errors.append(f"feature matrix: duplicate feature ids {dupes}")
+    return {
+        "modules": len(modules),
+        "features": len(ids),
+        "verified": verified,
+        "status_counts": dict(sorted(status_counts.items())),
+        "errors": errors,
+    }
+
+
 def layering_audit() -> dict[str, Any]:
     errors: list[str] = []
     stats: Counter[str] = Counter()
@@ -303,12 +368,14 @@ def collect() -> dict[str, Any]:
     instances = instance_audit()
     sources = source_audit()
     layering = layering_audit()
-    errors = schemas["errors"] + instances["errors"] + sources["errors"] + layering["errors"]
+    features = feature_matrix_audit()
+    errors = schemas["errors"] + instances["errors"] + sources["errors"] + layering["errors"] + features["errors"]
     return {
         "schemas": schemas,
         "instances": instances,
         "sources": sources,
         "layering": layering,
+        "features": features,
         "dictionary": data_dictionary(schemas),
         "errors": errors,
         "passed": not errors,
@@ -325,6 +392,7 @@ def render_report(result: dict[str, Any]) -> str:
         f"- 结果：{'✅ 通过' if result['passed'] else '❌ 存在 ' + str(len(result['errors'])) + ' 项问题'}",
         f"- Schema 登记：{len(result['schemas']['rows'])} 个 · 实例校验：{result['instances']['checked']}",
         f"- 来源登记：{result['sources']['registered']} 个；种子/资料数据引用其中 {result['sources']['referenced']} 个",
+        f"- 功能矩阵：{result['features']['modules']} 个模块 · {result['features']['features']} 项功能 · {result['features']['verified']} 项 verified",
         "",
         "## 1. Schema 版本登记",
         "",
@@ -369,7 +437,25 @@ def render_report(result: dict[str, Any]) -> str:
         "- 许可状态与核验状态正交：许可受限不等于已核验，核验通过也不改变使用许可。",
         "- 私有联系方式（邮箱 / 电话 / 微信）不得进入公开数据；命中即失败。",
         "",
-        "## 5. 问题清单",
+        "## 5. 功能矩阵诚实标注",
+        "",
+        "| 指标 | 数量 |",
+        "|---|---:|",
+        f"| 模块 | {result['features']['modules']} |",
+        f"| 功能 | {result['features']['features']} |",
+        f"| verified=true | {result['features']['verified']} |",
+        "",
+        "| 状态 | 数量 |",
+        "|---|---:|",
+    ]
+    for status, count in result["features"]["status_counts"].items():
+        lines.append(f"| `{status}` | {count} |")
+    lines += [
+        "",
+        "- 规则：`verified=true` 只允许出现在 `completed` / `local-rules-only`；`planned` 必须 `verified=false` 且有 next_steps；`broken`/`deprecated` 必须写 limitations。",
+        "- 生成物 `feature-status.generated.ts` 由 `scripts/generate_feature_status.py --check` 在 CI 验证是否为最新。",
+        "",
+        "## 6. 问题清单",
         "",
     ]
     if result["errors"]:

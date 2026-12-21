@@ -13,9 +13,11 @@ Output:
     apps/site/src/lib/feature-status.generated.ts
 """
 
+import argparse
+import sys
+
 import yaml
 from pathlib import Path
-from datetime import datetime
 
 
 def load_feature_matrix():
@@ -58,12 +60,12 @@ def generate_typescript(matrix):
  * AUTO-GENERATED FILE — DO NOT EDIT MANUALLY
  * 
  * Generated from: docs/product/feature-status.yaml
- * Generated at: {timestamp}
+ * Matrix last updated: {timestamp}
  * 
  * To update: Modify the YAML file and re-run this script.
  */
 
-""".format(timestamp=datetime.now().isoformat())
+""".format(timestamp=matrix.get('last_updated', 'unknown'))
     
     # Add type definitions
     ts_content += """export type FeatureStatus = 'completed' | 'in-progress' | 'broken' | 'planned' | 'deprecated' | 'not-planned' | 'local-rules-only' | 'not-configured';
@@ -171,8 +173,12 @@ export function isOperational(featureId: string): boolean {
     return ts_content
 
 
-def main():
+def main(argv=None):
     """Main execution flow."""
+    parser = argparse.ArgumentParser(description="Generate or verify feature-status.generated.ts")
+    parser.add_argument("--check", action="store_true", help="exit 1 when the committed TypeScript is stale")
+    args = parser.parse_args(argv)
+
     print("🔄 Generating feature status TypeScript constants...")
     
     # Load YAML
@@ -182,8 +188,15 @@ def main():
     # Generate TypeScript
     ts_content = generate_typescript(matrix)
     
-    # Write output
     output_path = Path("apps/site/src/lib/feature-status.generated.ts")
+    if args.check:
+        existing = output_path.read_text(encoding="utf-8") if output_path.exists() else ""
+        if existing != ts_content:
+            print(f"STALE: {output_path} — run without --check", file=sys.stderr)
+            return 1
+        print(f"OK: {output_path} is current")
+        return 0
+
     output_path.parent.mkdir(parents=True, exist_ok=True)
     
     with open(output_path, 'w', encoding='utf-8') as f:
@@ -193,7 +206,8 @@ def main():
     print(f"   Size: {len(ts_content)} bytes")
     print(f"   Modules: {len(matrix['modules'])}")
     print(f"   Total features: {sum(len(m['features']) for m in matrix['modules'].values())}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

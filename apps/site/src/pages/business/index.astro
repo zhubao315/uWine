@@ -1,6 +1,39 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { FEATURE_MATRIX } from '../../lib/feature-status.generated';
+
+const MODULE_STATUS_LABEL: Record<string, string> = {
+  live: '已上线',
+  partial: '部分开放',
+  placeholder: '占位',
+  planned: '规划中',
+  deprecated: '已废弃',
+};
+// Counts are derived from the single source of truth; this page never
+// hardcodes "delivered N features".
+const modules = Object.entries(FEATURE_MATRIX.modules).map(([id, m]) => {
+  let delivered = 0;
+  let planned = 0;
+  let other = 0;
+  for (const f of m.features) {
+    if (f.status === 'completed' || f.status === 'local-rules-only') delivered += 1;
+    else if (f.status === 'planned') planned += 1;
+    else other += 1;
+  }
+  return {
+    id,
+    name: m.name,
+    nameEn: m.name_en,
+    status: m.status,
+    statusLabel: MODULE_STATUS_LABEL[m.status] ?? m.status,
+    maturity: m.maturity,
+    delivered,
+    planned,
+    other,
+    total: m.features.length,
+  };
+});
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
@@ -33,6 +66,44 @@ const href = (p: string) => `${base}${p}`;
         <li><strong>培训内容</strong>：以 12 变量框架为店员培训结构（认证为后续试点）。</li>
       </ul>
     </article>
+  </section>
+
+  <section class="mt-10" aria-labelledby="matrix-heading">
+    <h2 id="matrix-heading" class="font-display text-xl font-bold">产品与功能矩阵（真实状态）</h2>
+    <p class="mt-1 text-sm text-ink/75">
+      从 <code class="rounded bg-parchment px-1">docs/product/feature-status.yaml</code> 生成，不在此页手写数字。
+      「已交付」= completed 或 local-rules-only；成熟度是团队内部自评，不是市场验证或收入证明。
+    </p>
+    <div class="mt-3 overflow-x-auto">
+      <table class="w-full min-w-[640px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b-2 border-vine-dark text-vine-dark">
+            <th class="py-2 pr-4">模块</th>
+            <th class="py-2 pr-4">状态</th>
+            <th class="py-2 pr-4">成熟度</th>
+            <th class="py-2 pr-4">已交付</th>
+            <th class="py-2 pr-4">规划中</th>
+            <th class="py-2">其它</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-sun/60">
+          {modules.map((m) => (
+            <tr>
+              <td class="py-2 pr-4 font-semibold text-ink">{m.name}<span class="block text-xs font-normal text-ink/72">{m.nameEn}</span></td>
+              <td class="py-2 pr-4">{m.statusLabel}</td>
+              <td class="py-2 pr-4">{m.maturity} / 10</td>
+              <td class="py-2 pr-4">{m.delivered} / {m.total}</td>
+              <td class="py-2 pr-4">{m.planned}</td>
+              <td class="py-2">{m.other}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-2 text-xs text-ink/75">
+      未交付项（如真实模型对话、云同步、在线支付）只标注为规划中；本页不承诺上线时间或价格。完整商业假设见仓库
+      <code class="rounded bg-parchment px-1">docs/product/COMMERCIAL_ROADMAP.md</code>。
+    </p>
   </section>
 
   <section class="mt-10" aria-labelledby="pricing-heading">

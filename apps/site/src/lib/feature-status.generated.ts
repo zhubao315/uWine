@@ -2,7 +2,7 @@
  * AUTO-GENERATED FILE — DO NOT EDIT MANUALLY
  * 
  * Generated from: docs/product/feature-status.yaml
- * Generated at: 2026-12-21T10:07:31.421875
+ * Matrix last updated: 2026-12-21
  * 
  * To update: Modify the YAML file and re-run this script.
  */

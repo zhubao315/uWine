@@ -6,6 +6,7 @@
 - 结果：✅ 通过
 - Schema 登记：13 个 · 实例校验：{'sources': 14, 'content': 16, 'knowledge': 24, 'intel': 37}
 - 来源登记：14 个；种子/资料数据引用其中 2 个
+- 功能矩阵：8 个模块 · 51 项功能 · 44 项 verified
 
 ## 1. Schema 版本登记
 
@@ -310,6 +311,26 @@
 - 许可状态与核验状态正交：许可受限不等于已核验，核验通过也不改变使用许可。
 - 私有联系方式（邮箱 / 电话 / 微信）不得进入公开数据；命中即失败。
 
-## 5. 问题清单
+## 5. 功能矩阵诚实标注
+
+| 指标 | 数量 |
+|---|---:|
+| 模块 | 8 |
+| 功能 | 51 |
+| verified=true | 44 |
+
+| 状态 | 数量 |
+|---|---:|
+| `completed` | 41 |
+| `in-progress` | 2 |
+| `local-rules-only` | 3 |
+| `not-configured` | 1 |
+| `not-planned` | 2 |
+| `planned` | 2 |
+
+- 规则：`verified=true` 只允许出现在 `completed` / `local-rules-only`；`planned` 必须 `verified=false` 且有 next_steps；`broken`/`deprecated` 必须写 limitations。
+- 生成物 `feature-status.generated.ts` 由 `scripts/generate_feature_status.py --check` 在 CI 验证是否为最新。
+
+## 6. 问题清单
 
 无。所有 Schema、实例、来源许可与分层规则均通过。
