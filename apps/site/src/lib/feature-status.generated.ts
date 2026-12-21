@@ -2,7 +2,7 @@
  * AUTO-GENERATED FILE — DO NOT EDIT MANUALLY
  * 
  * Generated from: docs/product/feature-status.yaml
- * Generated at: 2026-12-21T09:42:36.534285
+ * Generated at: 2026-12-21T10:07:31.421875
  * 
  * To update: Modify the YAML file and re-run this script.
  */
@@ -447,7 +447,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
           "verified": true,
           "limitations": [
             "无 CSV 格式选项（不适合 spreadsheet 用户）",
-            "导入时无法预览冲突解决策略"
+            "导入时无法预览冲突解决策略（合并模式：重复 id 直接跳过）"
           ],
           "next_steps": [
             "添加 CSV 转换器",
@@ -455,14 +455,55 @@ export const FEATURE_MATRIX: FeatureMatrix = {
           ]
         },
         {
+          "id": "structured-tasting",
+          "name": "结构化品鉴（视觉/香气/口感/余味）",
+          "status": "completed",
+          "verified": true,
+          "limitations": [
+            "仅记录个人感知，不做香气识别或评分推断",
+            "未填字段显示「未填」，无自动补全"
+          ],
+          "next_steps": [
+            "香气家族词库可扩展为可检索的风味轮"
+          ]
+        },
+        {
+          "id": "tasting-report",
+          "name": "个人品鉴报告",
+          "status": "completed",
+          "verified": true,
+          "limitations": [
+            "仅 Markdown 文本导出，无图表",
+            "报告只汇总本机记录，不含任何客观评分"
+          ],
+          "next_steps": [
+            "增加报告模板选择"
+          ]
+        },
+        {
+          "id": "preference-profile",
+          "name": "个人偏好画像（样本阈值）",
+          "status": "completed",
+          "verified": true,
+          "limitations": [
+            "少于 5 条记录时拒绝生成，只显示样本不足提示",
+            "仅统计已填结构化字段，不代表客观品质"
+          ],
+          "next_steps": [
+            "允许用户自选阈值并保留默认小样本保护"
+          ]
+        },
+        {
           "id": "comparison-view",
           "name": "对比视图",
-          "status": "planned",
-          "verified": false,
-          "limitations": [],
+          "status": "completed",
+          "verified": true,
+          "limitations": [
+            "仅支持两条记录并排比较",
+            "无差异高亮"
+          ],
           "next_steps": [
-            "构建 TastingComparison 组件",
-            "支持两条记录并排显示 + 差异高亮"
+            "支持差异高亮与多条记录"
           ]
         },
         {

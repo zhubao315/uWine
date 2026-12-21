@@ -1,17 +1,35 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Variable } from '../lib/data';
-
-interface TastingRecord {
-  id: string;
-  createdAt: string;
-  variableId: string;
-  scenario: string;
-  wineIdentity: string;
-  conditions: string;
-  observations: string;
-  conclusion: string;
-  experimentKind: '设计中' | '已做(个人记录)';
-}
+import {
+  AROMA_FAMILIES,
+  AROMA_INTENSITY,
+  FINISH_LENGTH,
+  IMPORT_EMPTY_ERROR,
+  PALATE_ACIDITY,
+  PALATE_BODY,
+  PALATE_SWEETNESS,
+  PALATE_TANNIN,
+  PREFERENCE_PROFILE_MIN_RECORDS,
+  SECTION_LABELS,
+  TASTING_SCHEMA_VERSION,
+  TASTING_STORAGE_KEY,
+  VISUAL_CLARITY,
+  VISUAL_COLOR,
+  VISUAL_INTENSITY,
+  buildPreferenceProfile,
+  emptyStructuredTasting,
+  generateTastingReport,
+  hasStructuredContent,
+  newRecordId,
+  parseImportText,
+  parseStoredRecords,
+  sanitizeStructuredTasting,
+  serializeRecords,
+  structuredSummary,
+  type StructuredTasting,
+  type TastingOption,
+  type TastingRecord,
+} from '../lib/tasting-lab';
 
 /** Personal preference summary derived purely from the user's own records —
  *  NOT an objective quality judgment (per product principle). */
@@ -32,21 +50,6 @@ function preferenceSummary(records: TastingRecord[], variables: { id: string; zh
   return { total: records.length, done, designing: records.length - done, top };
 }
 
-const STORAGE_KEY = 'uwine-tasting-records-v1';
-const SCHEMA_VERSION = 2;
-
-interface ExportEnvelope {
-  schemaVersion: number;
-  exportedAt: string;
-  records: TastingRecord[];
-}
-
-function newRecordId(): string {
-  const c = (globalThis as { crypto?: Crypto }).crypto;
-  if (c && typeof c.randomUUID === 'function') return `rec-${c.randomUUID()}`;
-  return `rec-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
-}
-
 function storageAvailable(): boolean {
   try {
     const probe = '__uwine_probe__';
@@ -58,74 +61,31 @@ function storageAvailable(): boolean {
   }
 }
 
-/** Accept v2 envelope or legacy v1 bare array; drop malformed entries. */
-function loadRecords(validVariableIds: Set<string>): TastingRecord[] {
+function readStoredRaw(): string | null {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return [];
-    const parsed: unknown = JSON.parse(raw);
-    const list = Array.isArray(parsed)
-      ? parsed
-      : (parsed as ExportEnvelope)?.records;
-    if (!Array.isArray(list)) return [];
-    return list.filter(
-      (r): r is TastingRecord =>
-        typeof r === 'object' && r !== null &&
-        typeof (r as TastingRecord).id === 'string' &&
-        validVariableIds.has((r as TastingRecord).variableId),
-    );
+    return localStorage.getItem(TASTING_STORAGE_KEY);
   } catch {
-    return [];
+    return null;
   }
 }
 
-function validateImport(
-  parsed: unknown,
-  validVariableIds: Set<string>,
-  existingIds: Set<string>,
-): { accepted: TastingRecord[]; skipped: number; error?: string } {
-  const list = Array.isArray(parsed)
-    ? parsed
-    : (parsed as ExportEnvelope)?.records;
-  if (!Array.isArray(list)) {
-    return { accepted: [], skipped: 0, error: '文件格式不正确：应为 uWine 导出的 JSON（顶层 records 数组）。' };
-  }
-  const accepted: TastingRecord[] = [];
-  const seen = new Set(existingIds);
-  let skipped = 0;
-  for (const item of list) {
-    if (typeof item !== 'object' || item === null) { skipped += 1; continue; }
-    const r = item as Partial<TastingRecord>;
-    const variableId = typeof r.variableId === 'string' ? r.variableId : '';
-    const createdAt = typeof r.createdAt === 'string' ? r.createdAt : '';
-    const observations = typeof r.observations === 'string' ? r.observations : '';
-    const scenario = typeof r.scenario === 'string' ? r.scenario : '';
-    if (!validVariableIds.has(variableId) || !/^\d{4}-\d{2}-\d{2}/.test(createdAt) || (!scenario.trim() && !observations.trim())) {
-      skipped += 1;
-      continue;
-    }
-    const id = typeof r.id === 'string' && r.id.trim() ? r.id : newRecordId();
-    if (seen.has(id)) { skipped += 1; continue; }
-    seen.add(id);
-    accepted.push({
-      id,
-      createdAt: createdAt.slice(0, 10),
-      variableId,
-      scenario: scenario.trim(),
-      wineIdentity: typeof r.wineIdentity === 'string' ? r.wineIdentity.trim() : '',
-      conditions: typeof r.conditions === 'string' ? r.conditions.trim() : '',
-      observations: observations.trim(),
-      conclusion: typeof r.conclusion === 'string' ? r.conclusion.trim() : '',
-      experimentKind: r.experimentKind === '已做(个人记录)' ? '已做(个人记录)' : '设计中',
-    });
-  }
-  return { accepted, skipped };
+function downloadBlob(filename: string, text: string, mime: string) {
+  const blob = new Blob([text], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(url);
 }
 
 /**
  * Personal tasting lab (Discovery, local-first):
  * records stay in the browser's localStorage — no account, no upload.
  * Entries are personal perception records, never objective quality verdicts.
+ * R29 adds structured tasting (visual / aroma / palate / finish), report
+ * generation, a small-sample guard on the preference profile, and v3 JSON
+ * import/export that stays compatible with legacy v1/v2 data.
  */
 export default function TastingLab({ variables }: { variables: Variable[] }) {
   const validIds = useMemo(() => new Set(variables.map((v) => v.id)), [variables]);
@@ -137,11 +97,13 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
   const [observations, setObservations] = useState('');
   const [conclusion, setConclusion] = useState('');
   const [source, setSource] = useState<'设计中' | '已做(个人记录)'>('设计中');
+  const [structured, setStructured] = useState<StructuredTasting>(emptyStructuredTasting);
   const [editingId, setEditingId] = useState<string | null>(null);
   const [filterId, setFilterId] = useState<string>('all');
   const [storageOk, setStorageOk] = useState(true);
   const [notice, setNotice] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]);
+  const [showReport, setShowReport] = useState(false);
   const fileRef = useRef<HTMLInputElement | null>(null);
 
   function toggleCompare(id: string) {
@@ -150,7 +112,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
 
   useEffect(() => {
     setStorageOk(storageAvailable());
-    setRecords(loadRecords(validIds));
+    setRecords(parseStoredRecords(readStoredRaw(), validIds));
   }, [validIds]);
 
   const selected = useMemo(
@@ -163,15 +125,13 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
     [records, filterId],
   );
 
+  const profile = useMemo(() => buildPreferenceProfile(records), [records]);
+  const report = useMemo(() => generateTastingReport(records, variables), [records, variables]);
+
   function persist(next: TastingRecord[]) {
     setRecords(next);
     try {
-      const payload: ExportEnvelope = {
-        schemaVersion: SCHEMA_VERSION,
-        exportedAt: new Date().toISOString(),
-        records: next,
-      };
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+      localStorage.setItem(TASTING_STORAGE_KEY, serializeRecords(next));
       setStorageOk(true);
     } catch {
       // Quota exceeded / blocked: keep in-memory only and say so loudly.
@@ -186,21 +146,58 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
     setObservations('');
     setConclusion('');
     setSource('设计中');
+    setStructured(emptyStructuredTasting());
     setEditingId(null);
+  }
+
+  function patchVisual(patch: Partial<StructuredTasting['visual']>) {
+    setStructured((prev) => ({ ...prev, visual: { ...prev.visual, ...patch } }));
+  }
+  function patchAroma(patch: Partial<StructuredTasting['aroma']>) {
+    setStructured((prev) => ({ ...prev, aroma: { ...prev.aroma, ...patch } }));
+  }
+  function patchPalate(patch: Partial<StructuredTasting['palate']>) {
+    setStructured((prev) => ({ ...prev, palate: { ...prev.palate, ...patch } }));
+  }
+  function patchFinish(patch: Partial<StructuredTasting['finish']>) {
+    setStructured((prev) => ({ ...prev, finish: { ...prev.finish, ...patch } }));
+  }
+  function toggleAromaFamily(value: string) {
+    setStructured((prev) => {
+      const next = new Set(prev.aroma.families);
+      if (next.has(value)) next.delete(value);
+      else next.add(value);
+      return {
+        ...prev,
+        aroma: {
+          ...prev.aroma,
+          families: AROMA_FAMILIES.map((o) => o.value).filter((v) => next.has(v)),
+        },
+      };
+    });
   }
 
   function save(e: React.FormEvent) {
     e.preventDefault();
-    if (!scenario.trim() && !observations.trim()) {
-      setNotice('请至少填写场景或个人观察。');
+    const hasContent = Boolean(scenario.trim() || observations.trim()) || hasStructuredContent(structured);
+    if (!hasContent) {
+      setNotice(IMPORT_EMPTY_ERROR);
       return;
     }
+    const structuredPayload = hasStructuredContent(structured) ? structured : undefined;
     const wasEditing = Boolean(editingId);
     if (wasEditing) {
       persist(records.map((r) => (r.id === editingId ? {
-        ...r, variableId, scenario: scenario.trim(), wineIdentity: wineIdentity.trim(),
-        conditions: conditions.trim(), observations: observations.trim(),
-        conclusion: conclusion.trim(), experimentKind: source,
+        id: r.id,
+        createdAt: r.createdAt,
+        variableId,
+        scenario: scenario.trim(),
+        wineIdentity: wineIdentity.trim(),
+        conditions: conditions.trim(),
+        observations: observations.trim(),
+        conclusion: conclusion.trim(),
+        experimentKind: source,
+        ...(structuredPayload ? { structured: structuredPayload } : {}),
       } : r)));
       setEditingId(null);
     } else {
@@ -214,6 +211,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
         observations: observations.trim(),
         conclusion: conclusion.trim(),
         experimentKind: source,
+        ...(structuredPayload ? { structured: structuredPayload } : {}),
       };
       persist([rec, ...records]);
     }
@@ -233,6 +231,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
     setObservations(r.observations);
     setConclusion(r.conclusion);
     setSource(r.experimentKind);
+    setStructured(sanitizeStructuredTasting(r.structured) ?? emptyStructuredTasting());
     document.getElementById('tasting-lab-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
@@ -247,30 +246,23 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
       setNotice('还没有可导出的记录：先保存一条，内容会以 JSON 下载备份。');
       return;
     }
-    const payload: ExportEnvelope = {
-      schemaVersion: SCHEMA_VERSION,
-      exportedAt: new Date().toISOString(),
-      records,
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'uwine-tasting-records.json';
-    a.click();
-    URL.revokeObjectURL(url);
-    setNotice(`已导出 ${records.length} 条记录。换设备时用「导入 JSON」恢复。`);
+    downloadBlob('uwine-tasting-records.json', serializeRecords(records), 'application/json');
+    setNotice(`已导出 ${records.length} 条记录（schema v${TASTING_SCHEMA_VERSION}，兼容 v1/v2 旧文件）。换设备时用「导入 JSON」恢复。`);
   }
 
   async function importJson(file: File) {
-    let parsed: unknown;
+    let text: string;
     try {
-      parsed = JSON.parse(await file.text());
+      text = await file.text();
     } catch {
-      setNotice('导入失败：文件不是合法的 JSON。');
+      setNotice('导入失败：无法读取文件内容。');
       return;
     }
-    const { accepted, skipped, error } = validateImport(parsed, validIds, new Set(records.map((r) => r.id)));
+    const { accepted, skipped, error } = parseImportText(
+      text,
+      validIds,
+      new Set(records.map((r) => r.id)),
+    );
     if (error) {
       setNotice(`导入失败：${error}`);
       return;
@@ -281,11 +273,25 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
     }
     persist([...accepted, ...records]);
     setFilterId('all');
-    setNotice(`导入成功：新增 ${accepted.length} 条${skipped ? `，跳过 ${skipped} 条不合法/重复记录` : ''}。`);
+    setNotice(`导入成功：新增 ${accepted.length} 条${skipped ? `，跳过 ${skipped} 条不合法/重复记录` : ''}（兼容旧版 v1/v2 记录，保存为 schema v${TASTING_SCHEMA_VERSION}）。`);
+  }
+
+  function downloadReport() {
+    const fresh = generateTastingReport(records, variables);
+    downloadBlob('uwine-tasting-report.md', fresh.markdown, 'text/markdown;charset=utf-8');
+    setNotice(`已导出个人品鉴报告（Markdown，${records.length} 条记录）。`);
   }
 
   const inputCls =
     'w-full rounded border border-sun bg-white/90 px-3 py-2 text-sm text-ink placeholder:text-ink/75 focus:border-vine-dark focus:outline-none';
+  const selectOptions = (options: TastingOption[]) => (
+    <>
+      <option value="">未填</option>
+      {options.map((o) => (
+        <option key={o.value} value={o.value}>{o.label}</option>
+      ))}
+    </>
+  );
 
   return (
     <div>
@@ -300,7 +306,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
           </p>
         )}
         <p className="mt-1 text-xs text-ink/75">
-          数据格式 v{SCHEMA_VERSION}；清除浏览器站点数据、隐私模式或换设备都可能丢失本地记录，建议定期导出 JSON 备份。
+          数据格式 v{TASTING_SCHEMA_VERSION}；兼容旧版 v1 裸数组 / v2 信封导入。清除浏览器站点数据、隐私模式或换设备都可能丢失本地记录，建议定期导出 JSON 备份。
         </p>
         {notice && <p className="mt-2 text-sm font-semibold text-vine-dark" role="status">{notice}</p>}
         <div className="mt-4 grid gap-4 md:grid-cols-2">
@@ -342,6 +348,122 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
               placeholder={selected ? `参考：${selected.experiment}；如三温度 8/14/22℃` : ''}
             />
           </label>
+
+          <fieldset className="rounded border border-sun bg-parchment/40 p-4 md:col-span-2">
+            <legend className="px-1 font-display text-base font-bold text-ink">
+              结构化品鉴（视觉 / 香气 / 口感 / 余味）
+            </legend>
+            <p className="text-xs text-ink/78">
+              所有字段都可留空；未填显示为「未填」，不做自动推断。感官描述是你自己的感知，不是客观评分。
+            </p>
+            <div className="mt-3 grid gap-4 md:grid-cols-2">
+              <div className="rounded border border-sun/70 bg-white/70 p-3">
+                <h3 className="text-sm font-semibold text-vine-dark">{SECTION_LABELS.visual}</h3>
+                <div className="mt-2 grid gap-2 sm:grid-cols-3">
+                  <label className="text-xs text-ink/80">
+                    澄清度
+                    <select className={`${inputCls} mt-1`} value={structured.visual.clarity} onChange={(e) => patchVisual({ clarity: e.target.value })}>
+                      {selectOptions(VISUAL_CLARITY)}
+                    </select>
+                  </label>
+                  <label className="text-xs text-ink/80">
+                    浓度
+                    <select className={`${inputCls} mt-1`} value={structured.visual.intensity} onChange={(e) => patchVisual({ intensity: e.target.value })}>
+                      {selectOptions(VISUAL_INTENSITY)}
+                    </select>
+                  </label>
+                  <label className="text-xs text-ink/80">
+                    颜色
+                    <select className={`${inputCls} mt-1`} value={structured.visual.color} onChange={(e) => patchVisual({ color: e.target.value })}>
+                      {selectOptions(VISUAL_COLOR)}
+                    </select>
+                  </label>
+                </div>
+                <label className="mt-2 block text-xs text-ink/80">
+                  视觉备注
+                  <input className={`${inputCls} mt-1`} value={structured.visual.notes} onChange={(e) => patchVisual({ notes: e.target.value })} placeholder="如：边缘带石榴红色调（可选）" />
+                </label>
+              </div>
+
+              <div className="rounded border border-sun/70 bg-white/70 p-3">
+                <h3 className="text-sm font-semibold text-vine-dark">{SECTION_LABELS.aroma}</h3>
+                <label className="mt-2 block text-xs text-ink/80">
+                  香气强度
+                  <select className={`${inputCls} mt-1`} value={structured.aroma.intensity} onChange={(e) => patchAroma({ intensity: e.target.value })}>
+                    {selectOptions(AROMA_INTENSITY)}
+                  </select>
+                </label>
+                <fieldset className="mt-2">
+                  <legend className="text-xs text-ink/80">香气家族（可多选）</legend>
+                  <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1">
+                    {AROMA_FAMILIES.map((o) => (
+                      <label key={o.value} className="flex items-center gap-1 text-xs text-ink/85">
+                        <input
+                          type="checkbox"
+                          checked={structured.aroma.families.includes(o.value)}
+                          onChange={() => toggleAromaFamily(o.value)}
+                        />
+                        {o.label}
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+                <label className="mt-2 block text-xs text-ink/80">
+                  香气备注
+                  <input className={`${inputCls} mt-1`} value={structured.aroma.notes} onChange={(e) => patchAroma({ notes: e.target.value })} placeholder="如：黑醋栗、雪松（可选）" />
+                </label>
+              </div>
+
+              <div className="rounded border border-sun/70 bg-white/70 p-3">
+                <h3 className="text-sm font-semibold text-vine-dark">{SECTION_LABELS.palate}</h3>
+                <div className="mt-2 grid gap-2 sm:grid-cols-2">
+                  <label className="text-xs text-ink/80">
+                    甜度
+                    <select className={`${inputCls} mt-1`} value={structured.palate.sweetness} onChange={(e) => patchPalate({ sweetness: e.target.value })}>
+                      {selectOptions(PALATE_SWEETNESS)}
+                    </select>
+                  </label>
+                  <label className="text-xs text-ink/80">
+                    酸度
+                    <select className={`${inputCls} mt-1`} value={structured.palate.acidity} onChange={(e) => patchPalate({ acidity: e.target.value })}>
+                      {selectOptions(PALATE_ACIDITY)}
+                    </select>
+                  </label>
+                  <label className="text-xs text-ink/80">
+                    单宁
+                    <select className={`${inputCls} mt-1`} value={structured.palate.tannin} onChange={(e) => patchPalate({ tannin: e.target.value })}>
+                      {selectOptions(PALATE_TANNIN)}
+                    </select>
+                  </label>
+                  <label className="text-xs text-ink/80">
+                    酒体
+                    <select className={`${inputCls} mt-1`} value={structured.palate.body} onChange={(e) => patchPalate({ body: e.target.value })}>
+                      {selectOptions(PALATE_BODY)}
+                    </select>
+                  </label>
+                </div>
+                <label className="mt-2 block text-xs text-ink/80">
+                  口感备注
+                  <input className={`${inputCls} mt-1`} value={structured.palate.notes} onChange={(e) => patchPalate({ notes: e.target.value })} placeholder="如：单宁细腻、酸度活跃（可选）" />
+                </label>
+              </div>
+
+              <div className="rounded border border-sun/70 bg-white/70 p-3">
+                <h3 className="text-sm font-semibold text-vine-dark">{SECTION_LABELS.finish}</h3>
+                <label className="mt-2 block text-xs text-ink/80">
+                  余味长度
+                  <select className={`${inputCls} mt-1`} value={structured.finish.length} onChange={(e) => patchFinish({ length: e.target.value })}>
+                    {selectOptions(FINISH_LENGTH)}
+                  </select>
+                </label>
+                <label className="mt-2 block text-xs text-ink/80">
+                  余味备注
+                  <input className={`${inputCls} mt-1`} value={structured.finish.notes} onChange={(e) => patchFinish({ notes: e.target.value })} placeholder="如：收尾干净、回甘（可选）" />
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
           <label className="text-sm md:col-span-2">
             <span className="mb-1 block font-semibold text-ink">个人观察</span>
             <textarea className={inputCls} rows={3} value={observations} onChange={(e) => setObservations(e.target.value)} placeholder="香气、酸度、单宁触感、酒体等个人感知（用你自己的词）" />
@@ -416,7 +538,7 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
       </div>
       {records.length === 0 ? (
         <p className="mt-3 rounded border border-sun bg-white/60 p-4 text-sm text-ink/80">
-          还没有记录。选一个变量，先写一条实验设计——比如同一瓶酒三温度对照，条件和预期先写下，做完再改成「已做」。
+          还没有记录。选一个变量，先写一条实验设计——比如同一瓶酒三温度对照，条件和预期先写下，做完再改成「已做」。结构化品鉴字段可留空，也可按视觉 / 香气 / 口感 / 余味记录个人感知。
         </p>
       ) : visible.length === 0 ? (
         <p className="mt-3 rounded border border-sun bg-white/60 p-4 text-sm text-ink/80">该变量下暂无记录。</p>
@@ -424,6 +546,8 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
         <ul className="mt-3 grid gap-3">
           {visible.map((r) => {
             const v = variables.find((x) => x.id === r.variableId);
+            const sections = structuredSummary(r.structured);
+            const filledSections = sections.filter((s) => s.filled).length;
             return (
               <li key={r.id} className="rounded-lg border border-sun bg-white/70 p-4 text-sm">
                 <div className="flex flex-wrap items-start justify-between gap-2">
@@ -447,6 +571,21 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
                 {r.conditions && <p className="mt-1"><span className="font-semibold">条件：</span>{r.conditions}</p>}
                 {r.observations && <p className="mt-1"><span className="font-semibold">观察：</span>{r.observations}</p>}
                 {r.conclusion && <p className="mt-1"><span className="font-semibold">结论：</span>{r.conclusion}</p>}
+                {filledSections > 0 ? (
+                  <div className="mt-2 rounded border border-sun/70 bg-parchment/50 p-2 text-xs text-ink/80">
+                    <p className="font-semibold text-ink/85">结构化品鉴（{filledSections}/4 段已填）</p>
+                    <ul className="mt-1 space-y-0.5">
+                      {sections.map((s) => (
+                        <li key={s.key}>
+                          <span className="font-semibold">{s.label}：</span>
+                          {s.text}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : (
+                  <p className="mt-2 text-xs text-ink/75">结构化品鉴：未填（仅文字记录）。</p>
+                )}
               </li>
             );
           })}
@@ -468,6 +607,11 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
           ['条件', a.conditions || '—', b.conditions || '—'],
           ['观察', a.observations || '—', b.observations || '—'],
           ['结论', a.conclusion || '—', b.conclusion || '—'],
+          [
+            '结构化品鉴',
+            structuredSummary(a.structured).map((s) => `${s.label}：${s.text}`).join(' · '),
+            structuredSummary(b.structured).map((s) => `${s.label}：${s.text}`).join(' · '),
+          ],
         ];
         return (
           <section className="mt-4 rounded-lg border border-vine-dark/30 bg-parchment p-4" aria-label="品鉴比较">
@@ -475,22 +619,87 @@ export default function TastingLab({ variables }: { variables: Variable[] }) {
               <h3 className="font-display text-base font-bold text-ink">品鉴比较（个人记录对照，非客观评分）</h3>
               <button type="button" onClick={() => setCompareIds([])} className="text-xs text-ink/72 underline hover:text-ink">清除比较</button>
             </div>
-            <table className="mt-2 w-full border-collapse text-sm">
-              <thead><tr className="border-b border-sun text-left text-xs text-ink/78"><th className="py-1 pr-3">维度</th><th className="py-1 pr-3">记录 A</th><th className="py-1">记录 B</th></tr></thead>
-              <tbody>
-                {rows.map(([k, x, y]) => (
-                  <tr key={k} className="border-b border-sun/40 align-top"><td className="py-1.5 pr-3 font-semibold text-ink/75">{k}</td><td className="py-1.5 pr-3">{x}</td><td className="py-1.5">{y}</td></tr>
-                ))}
-              </tbody>
-            </table>
+            <div className="mt-2 overflow-x-auto">
+              <table className="w-full min-w-[560px] border-collapse text-sm">
+                <thead><tr className="border-b border-sun text-left text-xs text-ink/78"><th className="py-1 pr-3">维度</th><th className="py-1 pr-3">记录 A</th><th className="py-1">记录 B</th></tr></thead>
+                <tbody>
+                  {rows.map(([k, x, y]) => (
+                    <tr key={k} className="border-b border-sun/40 align-top"><td className="py-1.5 pr-3 font-semibold text-ink/75">{k}</td><td className="py-1.5 pr-3">{x}</td><td className="py-1.5">{y}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </section>
         );
       })()}
 
+      <section className="mt-4 rounded-lg border border-sun bg-white/60 p-4 text-sm" aria-label="个人品鉴报告">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 className="font-display text-base font-bold text-ink">个人品鉴报告</h3>
+            <p className="mt-1 text-xs text-ink/75">
+              由本机记录自动汇总为 Markdown 报告（含分段填写覆盖与逐条明细）；仅代表个人感知记录，不构成客观品质评分。
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={() => setShowReport((v) => !v)}
+              className="rounded border border-vine-dark px-3 py-1 text-sm font-semibold text-vine-dark hover:bg-vine hover:text-ivory"
+              aria-expanded={showReport}
+            >
+              {showReport ? '收起报告' : '生成个人品鉴报告'}
+            </button>
+            {showReport && (
+              <button
+                type="button"
+                onClick={downloadReport}
+                className="rounded border border-vine-dark px-3 py-1 text-sm font-semibold text-vine-dark hover:bg-vine hover:text-ivory"
+              >
+                下载报告 (Markdown)
+              </button>
+            )}
+          </div>
+        </div>
+        {showReport && (
+          <div className="mt-3" role="region" aria-label="品鉴报告内容">
+            <p className="text-xs text-ink/78">
+              共 {report.totalRecords} 条记录 · 已做 {report.doneRecords} · 设计中 {report.designingRecords} · 结构化四段完整 {report.structuredComplete} 条
+            </p>
+            <p className="mt-1 text-xs text-ink/78">
+              分段填写：视觉 {report.sectionCoverage.visual} · 香气 {report.sectionCoverage.aroma} · 口感 {report.sectionCoverage.palate} · 余味 {report.sectionCoverage.finish}
+            </p>
+            <pre className="mt-2 max-h-96 overflow-auto whitespace-pre-wrap break-words rounded border border-sun/70 bg-parchment/60 p-3 text-xs text-ink/85">
+              {report.markdown}
+            </pre>
+          </div>
+        )}
+      </section>
+
+      <section className="mt-4 rounded-lg border border-sun bg-white/60 p-4 text-sm" aria-label="个人偏好画像">
+        <h3 className="font-display text-base font-bold text-ink">个人偏好画像（样本阈值 {PREFERENCE_PROFILE_MIN_RECORDS} 条）</h3>
+        <p className={`mt-1 text-xs ${profile.sufficient ? 'text-ink/80' : 'font-semibold text-vine-dark'}`} role="status">
+          {profile.notice}
+        </p>
+        {profile.sufficient && (
+          <ul className="mt-2 grid gap-1 text-xs text-ink/80 sm:grid-cols-2">
+            {profile.dimensions.map((d) => (
+              <li key={d.key}>
+                <span className="font-semibold text-ink/85">{d.label}：</span>
+                {d.filled > 0
+                  ? d.counts.map((c) => `${c.label} ${c.count}`).join('、')
+                  : '未填（不推断）'}
+              </li>
+            ))}
+          </ul>
+        )}
+        <p className="mt-2 text-xs text-ink/75">{profile.disclosure}</p>
+      </section>
+
       {records.length >= 2 && (() => {
         const s = preferenceSummary(records, variables);
         return (
-          <section className="mt-4 rounded-lg border border-sun bg-white/60 p-4 text-sm" aria-label="个人偏好摘要">
+          <section className="mt-4 rounded-lg border border-sun bg-white/60 p-4 text-sm" aria-label="个人记录摘要">
             <h3 className="font-display text-base font-bold text-ink">个人记录摘要</h3>
             <p className="mt-1 text-ink/75">共 {s.total} 条记录 · 已做 {s.done} · 设计中 {s.designing}（仅统计你自己的记录，不构成客观品质评价）</p>
             {s.top.length > 0 && (

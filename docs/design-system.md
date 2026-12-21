@@ -18,7 +18,7 @@
 | `StatusPill.astro` | 状态徽章唯一来源：verified/pending/disputed/retracted + tier（S1–S4）。**任何页面不得自造状态样式**；Radar 列表与详情页已统一 | ✅ |
 | `SiteSearch.astro` | 外部文本只经 DOM `textContent` 构建（禁 innerHTML）；ARIA combobox/listbox；加载失败显式错误 + 重试 | ✅ R36 |
 | `MobileNav.astro` | 5 项：首页/情报/产区/知识/品鉴；active 态；安全区 padding；fixed 底栏 | ✅ R36/R39 |
-| `TastingLab.tsx` | 本地存储唯一写入口；存储不可用必须显式告警；导入全校验；导出 v2 信封兼容 v1 | ✅ R38 |
+| `TastingLab.tsx` | 本地存储唯一写入口；存储不可用必须显式告警；导入全校验；导出 v3 信封兼容 v1/v2；结构化品鉴（视觉/香气/口感/余味）未填标「未填」不推断；偏好画像低于 5 条拒绝生成 | ✅ R29 |
 | `AtlasMap.tsx` / `VariableExplorer.tsx` / `GrapeExplorer.tsx` | React 岛；色值只允许引用 Token（已收编，grep 无硬编码旧色） | ✅ |
 | SiteHeader/SiteFooter 拆分、RegionCard 等卡片组件化 | 未建 —— 排期债务，见 `docs/brand/design-tokens.md` §5 | ⏳ |
 
