@@ -749,3 +749,32 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：MapLibre 单块仍占 JS 总量约 75%（地图引擎本身）；未设置 CI 体积趋势历史（仅当前基线）；未做 Lighthouse/真实设备测量。
 
 **下一轮**：R36 数据治理。
+
+---
+
+## R36 — 数据治理：Schema 版本登记、数据字典、来源与许可、事实-推断分层（2026-12-21）✅
+
+**依据**：提示词 12（数据治理）；计划第 15 轮。验收：Schema 校验与治理测试。
+
+**完成**：
+- **Schema 版本登记**（新增 `docs/governance/schema-registry.json`）：13 个 Schema 全部登记 id / 路径 / 语义版本 / 状态 / 消费者；治理脚本强制「磁盘上每个 schema 都已登记」「版本为 semver」「id 与路径唯一」「JSON Schema 元校验通过」。
+- **数据字典**：`GOVERNANCE_REPORT.md` 第 2 节由 Schema 自动生成（顶层字段、类型、是否必填、说明），不手工维护。
+- **知识文章 Schema 校正**（`schemas/knowledge-article.json` 1.0.0 → 1.1.0）：按真实种子修正图示 id 模式与必填项（id/title_zh/status）、补充 `status/src/alt/caption`、参考资料类型枚举补 `assessment_report`/`regulatory`、关联实体类型补 `module`/`library` 等真实取值、数据点补 `provenance` 枚举。24 篇知识文章现在全部通过校验（此前 24/24 不匹配）。
+- **治理审计脚本**（新增 `scripts/governance_check.py`，`--write` / `--check` / JSON）：
+  - 实例校验：14 个来源、16 条资料库内容、24 篇知识文章、37 条最新情报。
+  - 来源与许可：每个来源必须有已知 `license_status`（open/restricted/licensed/pending）与非空 `allowed_use`（fact/summary/link/price_observation）；种子/资料引用的 source_id 必须已登记（当前 0 未登记）。
+  - 事实-推断分层：枚举封闭（核验状态/许可状态/审核状态/质量等级/provenance）；`verified` 实体必须有 `source_ids`；339 个实体坐标全部声明 `centroid_source`（158 个 manual-approx，55 个「已核验但坐标为近似」如实计数而非隐藏）；96 个知识数据点全部声明 provenance（74 cited / 16 institution / 6 unverified）；公开数据不得含邮箱/电话/微信（当前 0）。
+- **CI 门禁**：`.github/workflows/ci.yml` 在测试前执行 `python3 scripts/governance_check.py --check`。
+
+**修改文件**：`scripts/governance_check.py`（新）、`docs/governance/schema-registry.json`（新）、`docs/governance/GOVERNANCE_REPORT.md`（新）、`schemas/knowledge-article.json`、`.github/workflows/ci.yml`、`tests/test_governance_r36.py`（新）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**测试**：
+- Python **644/644** OK（627 + 17）· `pipelines.cli validate` OK · `governance_check.py --check` OK。
+- 治理测试（17 项）：Schema 登记一致性/版本格式/知识 Schema 全量通过、实例计数、来源许可、分层统计守恒（339 实体、96 数据点）、无联系方式泄漏、数据字典必填标记、报告与数据同步、错误检测与 CI 顺序。
+- 未跑站点 Playwright：本轮无 UI 变更（仅 Schema/治理/CI）。
+
+**内容质量检查**：Schema 校正只对齐真实数据、不放宽文章 id 等关键约束；许可与核验状态明确正交；近似坐标与未定位文献均计数公开，不以「已核验」掩盖。
+
+**遗留问题**：`source_ids` 目前只有 2 个来源被种子/资料直接引用（其余来源用于情报采集）；实体坐标 46% 为人工近似（无官方边界数据）；知识数据点 6 条 unverified 仅靠 UI 标签提示。
+
+**下一轮**：R37 仓库工程与文档。

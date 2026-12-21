@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-21",
+  "note": "uWine Schema 登记表：版本、状态、消费者与验证入口。新增/修改 schema 必须同步此表并运行 scripts/governance_check.py --check。",
+  "schemas": [
+    { "id": "source", "path": "schemas/source.schema.json", "version": "1.0.0", "status": "stable", "consumer": "data/sources/registry.yaml（pipelines.cli validate）" },
+    { "id": "signal", "path": "schemas/signal.schema.json", "version": "1.0.0", "status": "stable", "consumer": "data/examples/signal-example.json（pipelines.cli validate）" },
+    { "id": "evidence", "path": "schemas/evidence.schema.json", "version": "1.0.0", "status": "stable", "consumer": "data/examples/evidence-example.json（pipelines.cli validate）" },
+    { "id": "price-observation", "path": "schemas/price-observation.schema.json", "version": "1.0.0", "status": "stable", "consumer": "data/examples/price-observation-example.json（pipelines.cli validate）" },
+    { "id": "intelligence-item", "path": "schemas/intelligence-item.schema.json", "version": "1.0.0", "status": "stable", "consumer": "data/intelligence/latest.json + daily（pipelines.cli validate）" },
+    { "id": "content", "path": "schemas/content.schema.json", "version": "1.0.0", "status": "stable", "consumer": "data/content/*.json（pipelines.cli validate）" },
+    { "id": "knowledge-article", "path": "schemas/knowledge-article.json", "version": "1.1.0", "status": "stable", "consumer": "data/seed/knowledge/*.json（scripts/governance_check.py）" },
+    { "id": "relations-registry", "path": "schemas/relations.registry.json", "version": "1.0.0", "status": "stable", "consumer": "关系类型词汇表" },
+    { "id": "entity-base", "path": "schemas/entities/entity-base.schema.json", "version": "1.0.0", "status": "stable", "consumer": "实体 schema 公共约定（$defs）" },
+    { "id": "entity-intel", "path": "schemas/entities/intel.schema.json", "version": "1.0.0", "status": "stable", "consumer": "情报实体" },
+    { "id": "entity-knowledge", "path": "schemas/entities/knowledge.schema.json", "version": "1.0.0", "status": "stable", "consumer": "知识实体" },
+    { "id": "entity-market", "path": "schemas/entities/market.schema.json", "version": "1.0.0", "status": "stable", "consumer": "市场实体" },
+    { "id": "entity-wine-graph", "path": "schemas/entities/wine-graph.schema.json", "version": "1.0.0", "status": "stable", "consumer": "酒类图谱实体" }
+  ]
+}

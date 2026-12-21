@@ -3,7 +3,17 @@
   "title": "Knowledge Article",
   "description": "uWine 专业知识文章数据结构",
   "type": "object",
-  "required": ["id", "category", "title_zh", "title_en", "summary", "body", "references", "review_status", "updated_at"],
+  "required": [
+    "id",
+    "category",
+    "title_zh",
+    "title_en",
+    "summary",
+    "body",
+    "references",
+    "review_status",
+    "updated_at"
+  ],
   "properties": {
     "id": {
       "type": "string",
@@ -12,7 +22,14 @@
     },
     "category": {
       "type": "string",
-      "enum": ["viticulture", "winemaking", "grape_varieties", "history", "regions", "tasting"],
+      "enum": [
+        "viticulture",
+        "winemaking",
+        "grape_varieties",
+        "history",
+        "regions",
+        "tasting"
+      ],
       "description": "所属知识域"
     },
     "subcategory": {
@@ -51,34 +68,93 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["term_zh", "term_en", "definition"],
+        "required": [
+          "term_zh",
+          "term_en",
+          "definition"
+        ],
         "properties": {
-          "term_zh": { "type": "string" },
-          "term_en": { "type": "string" },
-          "definition": { "type": "string" }
+          "term_zh": {
+            "type": "string"
+          },
+          "term_en": {
+            "type": "string"
+          },
+          "definition": {
+            "type": "string"
+          }
         }
       },
       "description": "核心术语与定义"
     },
     "scientific_principles": {
       "type": "array",
-      "items": { "type": "string" },
+      "items": {
+        "type": "string"
+      },
       "description": "科学原理要点"
     },
     "diagrams": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "title_zh", "type", "source"],
+        "required": [
+          "id",
+          "title_zh",
+          "status"
+        ],
         "properties": {
-          "id": { "type": "string", "pattern": "^(VT|WM)-[0-9]{3}$" },
-          "title_zh": { "type": "string" },
-          "title_en": { "type": "string" },
-          "type": { "type": "string", "enum": ["diagram", "photo", "map", "chart"] },
-          "url": { "type": "string" },
-          "source": { "type": "string" },
-          "license": { "type": "string" },
-          "alt_text": { "type": "string" }
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]+$",
+            "description": "图示 id（自由命名，如 DIAG-FERMENTATION-PATH 或 VT-001-D1）"
+          },
+          "title_zh": {
+            "type": "string"
+          },
+          "title_en": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "diagram",
+              "photo",
+              "map",
+              "chart"
+            ]
+          },
+          "url": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "alt_text": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "completed",
+              "planned",
+              "pending"
+            ],
+            "description": "图示状态；planned/pending 不得当作已交付图片"
+          },
+          "src": {
+            "type": "string",
+            "description": "图片相对路径（仅 completed 且存在时）"
+          },
+          "alt": {
+            "type": "string"
+          },
+          "caption": {
+            "type": "string"
+          }
         }
       },
       "description": "配图与图表"
@@ -87,12 +163,27 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["region", "description"],
+        "required": [
+          "region",
+          "description"
+        ],
         "properties": {
-          "region": { "type": "string" },
-          "region_id": { "type": "string", "description": "关联 Atlas 实体 ID" },
-          "description": { "type": "string" },
-          "key_points": { "type": "array", "items": { "type": "string" } }
+          "region": {
+            "type": "string"
+          },
+          "region_id": {
+            "type": "string",
+            "description": "关联 Atlas 实体 ID"
+          },
+          "description": {
+            "type": "string"
+          },
+          "key_points": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
         }
       },
       "description": "典型案例（产区/酒庄）"
@@ -101,14 +192,45 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["metric", "value", "unit", "source"],
+        "required": [
+          "metric",
+          "value",
+          "unit",
+          "source"
+        ],
         "properties": {
-          "metric": { "type": "string" },
-          "value": { "type": ["number", "string"] },
-          "unit": { "type": "string" },
-          "conditions": { "type": "string", "description": "测量条件" },
-          "source": { "type": "string" },
-          "date": { "type": "string", "format": "date" }
+          "metric": {
+            "type": "string"
+          },
+          "value": {
+            "type": [
+              "number",
+              "string"
+            ]
+          },
+          "unit": {
+            "type": "string"
+          },
+          "conditions": {
+            "type": "string",
+            "description": "测量条件"
+          },
+          "source": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "provenance": {
+            "type": "string",
+            "enum": [
+              "cited",
+              "institution",
+              "unverified"
+            ],
+            "description": "事实-推断分层：cited=可在参考资料定位；institution=机构存在但未定位文献；unverified=未找到可核查文献"
+          }
         }
       },
       "description": "关键数据指标（带来源）"
@@ -117,10 +239,17 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["misconception", "correction"],
+        "required": [
+          "misconception",
+          "correction"
+        ],
         "properties": {
-          "misconception": { "type": "string" },
-          "correction": { "type": "string" }
+          "misconception": {
+            "type": "string"
+          },
+          "correction": {
+            "type": "string"
+          }
         }
       },
       "description": "常见误区与纠正"
@@ -129,11 +258,29 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["type", "id"],
+        "required": [
+          "type",
+          "id"
+        ],
         "properties": {
-          "type": { "type": "string", "enum": ["grape", "region", "winery", "variable", "article"] },
-          "id": { "type": "string" },
-          "relation": { "type": "string", "description": "关联类型（如 suitable_for, affects）" }
+          "type": {
+            "type": "string",
+            "enum": [
+              "article",
+              "grape",
+              "module",
+              "region",
+              "variable",
+              "winery"
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string",
+            "description": "关联类型（如 suitable_for, affects）"
+          }
         }
       },
       "description": "关联实体（品种、产区、变量等）"
@@ -150,14 +297,40 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["source", "title"],
+        "required": [
+          "source",
+          "title"
+        ],
         "properties": {
-          "source": { "type": "string", "description": "机构/作者" },
-          "title": { "type": "string" },
-          "url": { "type": "string" },
-          "date": { "type": "string" },
-          "accessed": { "type": "string", "format": "date" },
-          "type": { "type": "string", "enum": ["institution", "research_paper", "book", "official_document", "educational"] }
+          "source": {
+            "type": "string",
+            "description": "机构/作者"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "accessed": {
+            "type": "string",
+            "format": "date"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "assessment_report",
+              "book",
+              "educational",
+              "institution",
+              "official_document",
+              "regulatory",
+              "research_paper"
+            ]
+          }
         }
       },
       "minItems": 1,
@@ -165,7 +338,12 @@
     },
     "review_status": {
       "type": "string",
-      "enum": ["basic", "research", "case_study", "pending_verification"],
+      "enum": [
+        "basic",
+        "research",
+        "case_study",
+        "pending_verification"
+      ],
       "description": "审核状态：basic=基础知识, research=专业研究, case_study=案例分析, pending_verification=待核验"
     },
     "license": {
