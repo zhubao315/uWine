@@ -2,7 +2,7 @@
   "meta": {
     "generated_by": "scripts/image_audit.py",
     "note": "派生清单：来源、许可与署名以 data/seed 中的原始登记为准；本文件不得手工编辑。",
-    "assets": 383
+    "assets": 388
   },
   "assets": [
     {
@@ -5725,6 +5725,86 @@
       "author": "Senning Luk",
       "license": "CC BY-SA 2.0",
       "credit": "Senning Luk",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-lafite-rothschild",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ch%C3%A2teau_Lafite-Rothschild.jpg/1280px-Ch%C3%A2teau_Lafite-Rothschild.jpg",
+      "title": "winery 图片：winery-lafite-rothschild",
+      "alt": "拉菲酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-lafite-rothschild"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Lafite-Rothschild.jpg",
+      "author": "PA",
+      "license": "CC BY-SA 4.0",
+      "credit": "PA",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-latour",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ch%C3%A2teau_La_Tour.jpg/1280px-Ch%C3%A2teau_La_Tour.jpg",
+      "title": "winery 图片：winery-latour",
+      "alt": "拉度酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-latour"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_La_Tour.jpg",
+      "author": "Benjamin Zingg, Switzerland",
+      "license": "CC BY-SA 2.5",
+      "credit": "Benjamin Zingg, Switzerland",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-margaux",
+      "external_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Margaux_exterior.jpg",
+      "title": "winery 图片：winery-margaux",
+      "alt": "玛歌酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-margaux"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Margaux_exterior.jpg",
+      "author": "BillBl",
+      "license": "CC BY 2.0",
+      "credit": "BillBl",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-mouton-rothschild",
+      "external_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Jardin_de_Ch%C3%A2teau_de_Mouton-Rothschild%2C_Pauillac._2012.jpg",
+      "title": "winery 图片：winery-mouton-rothschild",
+      "alt": "木桐酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-mouton-rothschild"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Jardin_de_Ch%C3%A2teau_de_Mouton-Rothschild,_Pauillac._2012.jpg",
+      "author": "Jack ma",
+      "license": "CC BY-SA 3.0",
+      "credit": "Jack ma",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-haut-brion",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Pessac_Ch%C3%A2teau_Haut-Brion.jpg/1280px-Pessac_Ch%C3%A2teau_Haut-Brion.jpg",
+      "title": "winery 图片：winery-haut-brion",
+      "alt": "侯伯王酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-haut-brion"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Pessac_Ch%C3%A2teau_Haut-Brion.jpg",
+      "author": "Henry Salomé",
+      "license": "CC BY-SA 4.0",
+      "credit": "Henry Salomé",
       "usage": "editorial",
       "status": "recorded"
     },

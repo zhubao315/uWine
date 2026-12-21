@@ -3,12 +3,12 @@
 > 由 `scripts/image_audit.py` 从真实文件与既有登记表生成；硬错误会让 CI 失败，警告逐条列出。
 > 统一清单：`docs/visual/image-manifest.json`（派生文件，不手工编辑）。
 
-- 资产条目：**383**（本地 148 · 仅外链 235）
+- 资产条目：**388**（本地 148 · 仅外链 240）
 - 格式：{"svg": 30, "jpeg": 59, "webp": 59}
-- 状态：{"completed": 30, "recorded": 337, "pending_review": 16}
-- 分类：{"scientific": 30, "editorial": 350, "hero": 3}
-- 许可：{"CC BY-SA 4.0": 109, "CC BY-SA 3.0": 118, "Public domain": 94, "CC BY 4.0": 3, "CC BY 2.0": 13, "CC BY-SA 2.0": 20, "CC0": 15, "CC BY-SA 2.5": 2, "CC BY 3.0": 8, "CC BY-SA 1.0": 1}
-- 硬错误：**0** · 警告：**251**
+- 状态：{"completed": 30, "recorded": 342, "pending_review": 16}
+- 分类：{"scientific": 30, "editorial": 355, "hero": 3}
+- 许可：{"CC BY-SA 4.0": 111, "CC BY-SA 3.0": 119, "Public domain": 94, "CC BY 4.0": 3, "CC BY 2.0": 14, "CC BY-SA 2.0": 20, "CC0": 15, "CC BY-SA 2.5": 3, "CC BY 3.0": 8, "CC BY-SA 1.0": 1}
+- 硬错误：**0** · 警告：**256**
 
 ## 1. 覆盖率
 
@@ -18,7 +18,7 @@
 | 葡萄品种 · 叶片图 | 18 | 108 |
 | 知识文章 · 至少一张已完成图解 | 24 | 24 |
 | 产区 · 有图片档案 | 235 | 280 |
-| 酒庄 · 有图片档案 | 0 | 60 |
+| 酒庄 · 有图片档案 | 5 | 65 |
 
 ## 2. 硬错误
 
@@ -26,7 +26,7 @@
 
 ## 3. 警告（按类型汇总，最多列 30 条）
 
-- external-only image × 235
+- external-only image × 240
 - pending review × 16
 
 <details><summary>逐条警告</summary>
@@ -61,6 +61,6 @@
 - atlas-image-appellation-saumur: external-only image (not self-hosted)
 - atlas-image-appellation-anjou: external-only image (not self-hosted)
 - atlas-image-appellation-morgon: external-only image (not self-hosted)
-- …共 251 条
+- …共 256 条
 
 </details>

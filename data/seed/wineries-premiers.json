@@ -1,0 +1,763 @@
+{
+  "description": "法国波尔多 1855 年五大一级庄（拉菲、拉图、玛歌、木桐、侯伯王）档案。事实来源为维基百科条目，坐标为 Wikidata，图片为 Commons 授权图片。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-lafite-rothschild",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "拉菲酒庄",
+        "en": "Château Lafite Rothschild",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-pauillac"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.77306,
+          45.225
+        ],
+        "centroid_source": "wikidata:P625 (Q1090558)",
+        "size_class": "L",
+        "terroir": {
+          "human": "罗思柴尔德家族（Domaines Barons de Rothschild (Lafite)），1868 年起"
+        },
+        "estates": {
+          "所有者": "罗思柴尔德家族（Domaines Barons de Rothschild (Lafite)），1868 年起",
+          "面积": "葡萄园约 107 公顷",
+          "品种构成": "约 70% 赤霞珠、25% 梅洛、3% 品丽珠、2% 小维多；正牌常为 80–95% 赤霞珠",
+          "产量": "约 35,000 箱/年，其中一级庄正牌 15,000–25,000 箱（条目所载）",
+          "二级/其它酒款": "卡鸥拉（Carruades de Lafite，约三分之一产量）"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "葡萄园面积",
+              "value": "约 107 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "正牌产量",
+              "value": "15,000–25,000 箱/年",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "二级酒",
+              "value": "Carruades de Lafite",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1680 年前后 Jacques de Ségur 大规模种植。",
+            "1868 年 Baron James Mayer Rothschild 购入。",
+            "1855 年分级即为一级庄（最初四家之一；木桐 1973 年补入）。"
+          ],
+          "grapes_note": "约 70% 赤霞珠、25% 梅洛、3% 品丽珠、2% 小维多；正牌常为 80–95% 赤霞珠",
+          "styles_note": "1855 年梅多克分级一级庄（Premier Grand Cru Classé）；木桐为 1973 年晋升。价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "拉菲古堡（正牌）",
+            "name_en": "Château Lafite Rothschild",
+            "winemaking": "以赤霞珠为主，常 80–95% 赤霞珠、5–20% 梅洛，至多 3% 品丽珠/小维多"
+          },
+          {
+            "name_zh": "拉菲珍宝（小拉菲）",
+            "name_en": "Carruades de Lafite",
+            "winemaking": "二级酒，约占产量三分之一"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q1090558 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种与产量来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标为中心生成的示意范围（约 2 km 半径），不是酒庄边界、葡萄园范围或法定产区边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.7511,
+              45.225
+            ],
+            [
+              -0.754,
+              45.2335
+            ],
+            [
+              -0.7621,
+              45.2397
+            ],
+            [
+              -0.7731,
+              45.242
+            ],
+            [
+              -0.7841,
+              45.2397
+            ],
+            [
+              -0.7921,
+              45.2335
+            ],
+            [
+              -0.7951,
+              45.225
+            ],
+            [
+              -0.7921,
+              45.2165
+            ],
+            [
+              -0.7841,
+              45.2103
+            ],
+            [
+              -0.7731,
+              45.208
+            ],
+            [
+              -0.7621,
+              45.2103
+            ],
+            [
+              -0.754,
+              45.2165
+            ],
+            [
+              -0.7511,
+              45.225
+            ]
+          ]
+        }
+      },
+      "notes": "五大一级庄档案：事实取自 en.wikipedia 条目并保留坐标来源；官方自述未逐条核对，因此整体状态为待核验。图片来自 Wikimedia Commons（逐图许可与作者见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-latour",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "拉度酒庄",
+        "en": "Château Latour",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-pauillac"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.745,
+          45.17667
+        ],
+        "centroid_source": "wikidata:P625 (Q1090583)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Artemis 集团 / 弗朗索瓦·皮诺（François Pinault），1993 年起"
+        },
+        "estates": {
+          "所有者": "Artemis 集团 / 弗朗索瓦·皮诺（François Pinault），1993 年起",
+          "面积": "葡萄园约 78 公顷，其中 l’Enclos 47 公顷",
+          "品种构成": "80% 赤霞珠、18% 梅洛、2% 品丽珠与小维多",
+          "产量": "正牌约 18,000 箱/年；二级酒约 11,000 箱/年（条目所载）",
+          "二级/其它酒款": "Les Forts de Latour（1966 年起）、Pauillac（三级酒，1989 年起）"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "葡萄园",
+              "value": "约 78 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "l’Enclos",
+              "value": "47 公顷（正牌来源）",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "正牌产量",
+              "value": "约 18,000 箱/年",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "塔楼的历史可追溯至中世纪；1855 年评为一级庄。",
+            "1963 年 Ségur 家族出售，1989 年 Allied Lyons，1993 年归 Artemis 集团。"
+          ],
+          "grapes_note": "80% 赤霞珠、18% 梅洛、2% 品丽珠与小维多",
+          "styles_note": "1855 年梅多克分级一级庄（Premier Grand Cru Classé）；木桐为 1973 年晋升。价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "拉图正牌",
+            "name_en": "Château Latour",
+            "winemaking": "约 75% 赤霞珠、20% 梅洛，其余小维多与品丽珠（典型混酿）"
+          },
+          {
+            "name_zh": "小拉图",
+            "name_en": "Les Forts de Latour",
+            "winemaking": "二级酒，约 70% 赤霞珠、30% 梅洛（典型）"
+          },
+          {
+            "name_zh": "Pauillac",
+            "name_en": "Pauillac de Château Latour",
+            "winemaking": "三级酒，1989 年起"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q1090583 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种与产量来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标为中心生成的示意范围（约 2 km 半径），不是酒庄边界、葡萄园范围或法定产区边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.723,
+              45.1767
+            ],
+            [
+              -0.7259,
+              45.1852
+            ],
+            [
+              -0.734,
+              45.1914
+            ],
+            [
+              -0.745,
+              45.1937
+            ],
+            [
+              -0.756,
+              45.1914
+            ],
+            [
+              -0.7641,
+              45.1852
+            ],
+            [
+              -0.767,
+              45.1767
+            ],
+            [
+              -0.7641,
+              45.1682
+            ],
+            [
+              -0.756,
+              45.1619
+            ],
+            [
+              -0.745,
+              45.1597
+            ],
+            [
+              -0.734,
+              45.1619
+            ],
+            [
+              -0.7259,
+              45.1682
+            ],
+            [
+              -0.723,
+              45.1767
+            ]
+          ]
+        }
+      },
+      "notes": "五大一级庄档案：事实取自 en.wikipedia 条目并保留坐标来源；官方自述未逐条核对，因此整体状态为待核验。图片来自 Wikimedia Commons（逐图许可与作者见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-margaux",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "玛歌酒庄",
+        "en": "Château Margaux",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-margaux"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.66871,
+          45.04442
+        ],
+        "centroid_source": "wikidata:P625 (Q1063236)",
+        "size_class": "L",
+        "terroir": {
+          "human": "门泽洛普洛斯（Mentzelopoulos）家族，1976 年起"
+        },
+        "estates": {
+          "所有者": "门泽洛普洛斯（Mentzelopoulos）家族，1976 年起",
+          "面积": "庄园 262 公顷，其中 87 公顷可声明 Margaux AOC；约 80 公顷种植",
+          "品种构成": "约 75% 赤霞珠、20% 梅洛、2% 品丽珠与小维多；12 公顷长相思用于 Pavillon Blanc",
+          "产量": "正牌约 150,000 瓶/年；Pavillon Rouge 约 200,000 瓶/年；Pavillon Blanc 约 35,000 瓶/年（条目所载）",
+          "二级/其它酒款": "Pavillon Rouge（二级红）、Margaux de Château Margaux（三级）、Pavillon Blanc（干白）"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "庄园",
+              "value": "262 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "AOC 葡萄园",
+              "value": "87 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "正牌产量",
+              "value": "约 150,000 瓶/年",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1855 年一级庄。",
+            "1976 年 André Mentzelopoulos 收购；其后代 Corinne Mentzelopoulos 长期主导。"
+          ],
+          "grapes_note": "约 75% 赤霞珠、20% 梅洛、2% 品丽珠与小维多；12 公顷长相思用于 Pavillon Blanc",
+          "styles_note": "1855 年梅多克分级一级庄（Premier Grand Cru Classé）；木桐为 1973 年晋升。价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "玛歌古堡（正牌）",
+            "name_en": "Château Margaux",
+            "winemaking": "红葡萄酒，约 75% 赤霞珠、20% 梅洛"
+          },
+          {
+            "name_zh": "红亭",
+            "name_en": "Pavillon Rouge du Château Margaux",
+            "winemaking": "二级红酒"
+          },
+          {
+            "name_zh": "玛歌白亭",
+            "name_en": "Pavillon Blanc du Château Margaux",
+            "winemaking": "干白，以长相思酿造，按通用波尔多 AOC 销售"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q1063236 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种与产量来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标为中心生成的示意范围（约 2 km 半径），不是酒庄边界、葡萄园范围或法定产区边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.6467,
+              45.0444
+            ],
+            [
+              -0.6497,
+              45.0529
+            ],
+            [
+              -0.6577,
+              45.0591
+            ],
+            [
+              -0.6687,
+              45.0614
+            ],
+            [
+              -0.6797,
+              45.0591
+            ],
+            [
+              -0.6878,
+              45.0529
+            ],
+            [
+              -0.6907,
+              45.0444
+            ],
+            [
+              -0.6878,
+              45.0359
+            ],
+            [
+              -0.6797,
+              45.0297
+            ],
+            [
+              -0.6687,
+              45.0274
+            ],
+            [
+              -0.6577,
+              45.0297
+            ],
+            [
+              -0.6497,
+              45.0359
+            ],
+            [
+              -0.6467,
+              45.0444
+            ]
+          ]
+        }
+      },
+      "notes": "五大一级庄档案：事实取自 en.wikipedia 条目并保留坐标来源；官方自述未逐条核对，因此整体状态为待核验。图片来自 Wikimedia Commons（逐图许可与作者见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-mouton-rothschild",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "木桐酒庄",
+        "en": "Château Mouton Rothschild",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-pauillac"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.7686,
+          45.2153
+        ],
+        "centroid_source": "wikidata:P625 (Q1061469)",
+        "size_class": "L",
+        "terroir": {
+          "human": "罗思柴尔德家族（Baron Philippe de Rothschild SA）"
+        },
+        "estates": {
+          "所有者": "罗思柴尔德家族（Baron Philippe de Rothschild SA）",
+          "面积": "葡萄园约 90 公顷",
+          "品种构成": "81% 赤霞珠、15% 梅洛、3% 品丽珠、1% 小维多",
+          "产量": "条目未给出单一产量数字",
+          "二级/其它酒款": "条目未载二级酒名称"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "葡萄园",
+              "value": "约 90 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "赤霞珠",
+              "value": "81%",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "分级",
+              "value": "1855 一级（1973 年晋升）",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1920 年代起在酒庄内装瓶。",
+            "1855 年未列一级，1973 年晋升，是原分级中唯一的一次调整。",
+            "每年邀请艺术家设计酒标。"
+          ],
+          "grapes_note": "81% 赤霞珠、15% 梅洛、3% 品丽珠、1% 小维多",
+          "styles_note": "1855 年梅多克分级一级庄（Premier Grand Cru Classé）；木桐为 1973 年晋升。价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "木桐古堡（正牌）",
+            "name_en": "Château Mouton Rothschild",
+            "winemaking": "以赤霞珠为主的红葡萄酒；艺术酒标每年更换"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q1061469 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种与产量来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标为中心生成的示意范围（约 2 km 半径），不是酒庄边界、葡萄园范围或法定产区边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.7466,
+              45.2153
+            ],
+            [
+              -0.7495,
+              45.2238
+            ],
+            [
+              -0.7576,
+              45.23
+            ],
+            [
+              -0.7686,
+              45.2323
+            ],
+            [
+              -0.7796,
+              45.23
+            ],
+            [
+              -0.7877,
+              45.2238
+            ],
+            [
+              -0.7906,
+              45.2153
+            ],
+            [
+              -0.7877,
+              45.2068
+            ],
+            [
+              -0.7796,
+              45.2006
+            ],
+            [
+              -0.7686,
+              45.1983
+            ],
+            [
+              -0.7576,
+              45.2006
+            ],
+            [
+              -0.7495,
+              45.2068
+            ],
+            [
+              -0.7466,
+              45.2153
+            ]
+          ]
+        }
+      },
+      "notes": "五大一级庄档案：事实取自 en.wikipedia 条目并保留坐标来源；官方自述未逐条核对，因此整体状态为待核验。图片来自 Wikimedia Commons（逐图许可与作者见 images.json）。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-haut-brion",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "侯伯王酒庄",
+        "en": "Château Haut-Brion",
+        "aliases": []
+      },
+      "parent_ids": [
+        "appellation-pessac-leognan"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -0.61268,
+          44.81425
+        ],
+        "centroid_source": "wikidata:P625 (Q518582)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Dillon 家族（Domaine Clarence Dillon），1935 年起"
+        },
+        "estates": {
+          "所有者": "Dillon 家族（Domaine Clarence Dillon），1935 年起",
+          "面积": "红葡萄 48.35 公顷；白葡萄 2.87 公顷",
+          "品种构成": "红：45.4% 梅洛、43.9% 赤霞珠、9.7% 品丽珠、1% 小维多；白：52.6% 赛美蓉、47.4% 长相思",
+          "产量": "红正牌约 10,000–12,000 箱/年；白正牌约 650–850 箱/年（条目所载）",
+          "二级/其它酒款": "Le Clarence de Haut-Brion（红二级，原 Bahans）、La Clarté de Haut-Brion（白二级）"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "红葡萄园",
+              "value": "48.35 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "白葡萄园",
+              "value": "2.87 公顷",
+              "qualifier": "条目所载，待官方复核"
+            },
+            {
+              "label": "平均树龄",
+              "value": "约 35 年",
+              "qualifier": "条目所载，待官方复核"
+            }
+          ],
+          "history_points": [
+            "1423 年最早的葡萄种植文献。",
+            "1935 年 Clarence Dillon 购入；1983 年并购 La Mission Haut-Brion。",
+            "五大一级庄中唯一位于佩萨克-雷奥良（格拉夫北）的。"
+          ],
+          "grapes_note": "红：45.4% 梅洛、43.9% 赤霞珠、9.7% 品丽珠、1% 小维多；白：52.6% 赛美蓉、47.4% 长相思",
+          "styles_note": "1855 年梅多克分级一级庄（Premier Grand Cru Classé）；木桐为 1973 年晋升。价格、评分与拍卖纪录不在本站收录范围。"
+        },
+        "wines": [
+          {
+            "name_zh": "侯伯王（正牌红）",
+            "name_en": "Château Haut-Brion",
+            "winemaking": "红葡萄酒，梅洛比例较高"
+          },
+          {
+            "name_zh": "克拉伦斯",
+            "name_en": "Le Clarence de Haut-Brion",
+            "winemaking": "红二级酒，2007 年份起用此名"
+          },
+          {
+            "name_zh": "侯伯王白",
+            "name_en": "Château Haut-Brion Blanc",
+            "winemaking": "干白，赛美蓉与长相思"
+          },
+          {
+            "name_zh": "拉嘉丽",
+            "name_en": "La Clarté de Haut-Brion",
+            "winemaking": "白二级酒，2009 年份起用此名"
+          }
+        ],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q518582 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "面积、品种与产量来自维基条目，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标为中心生成的示意范围（约 2 km 半径），不是酒庄边界、葡萄园范围或法定产区边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              -0.5907,
+              44.8143
+            ],
+            [
+              -0.5936,
+              44.8227
+            ],
+            [
+              -0.6017,
+              44.829
+            ],
+            [
+              -0.6127,
+              44.8313
+            ],
+            [
+              -0.6237,
+              44.829
+            ],
+            [
+              -0.6317,
+              44.8227
+            ],
+            [
+              -0.6347,
+              44.8143
+            ],
+            [
+              -0.6317,
+              44.8058
+            ],
+            [
+              -0.6237,
+              44.7995
+            ],
+            [
+              -0.6127,
+              44.7972
+            ],
+            [
+              -0.6017,
+              44.7995
+            ],
+            [
+              -0.5936,
+              44.8058
+            ],
+            [
+              -0.5907,
+              44.8143
+            ]
+          ]
+        }
+      },
+      "notes": "五大一级庄档案：事实取自 en.wikipedia 条目并保留坐标来源；官方自述未逐条核对，因此整体状态为待核验。图片来自 Wikimedia Commons（逐图许可与作者见 images.json）。"
+    }
+  ]
+}

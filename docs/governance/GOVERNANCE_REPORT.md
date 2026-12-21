@@ -5,7 +5,7 @@
 
 - 结果：✅ 通过
 - Schema 登记：13 个 · 实例校验：{'sources': 15, 'content': 16, 'knowledge': 24, 'intel': 37}
-- 来源登记：15 个；种子/资料数据引用其中 3 个
+- 来源登记：15 个；种子/资料数据引用其中 4 个
 - 功能矩阵：8 个模块 · 51 项功能 · 44 项 verified
 
 ## 1. Schema 版本登记
@@ -301,8 +301,8 @@
 | `datapoint_cited` | 74 |
 | `datapoint_institution` | 16 |
 | `datapoint_unverified` | 6 |
-| `entities_with_centroid` | 340 |
-| `entity_pending` | 120 |
+| `entities_with_centroid` | 345 |
+| `entity_pending` | 125 |
 | `entity_verified` | 220 |
 | `manual_approx_centroid` | 159 |
 | `verified_but_approx_centroid` | 55 |

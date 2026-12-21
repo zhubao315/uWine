@@ -87,8 +87,8 @@ class AtlasSeedTests(unittest.TestCase):
         types = {}
         for e in self.regions + self.wineries:
             types[e["entity_type"]] = types.get(e["entity_type"], 0) + 1
-        self.assertEqual(types, {"region": 122, "appellation": 132, "country": 26, "winery": 60})
-        self.assertEqual(len(self.by_id), 340, "entity ids must be unique across seed files")
+        self.assertEqual(types, {"region": 122, "appellation": 132, "country": 26, "winery": 65})
+        self.assertEqual(len(self.by_id), 345, "entity ids must be unique across seed files")
 
     def test_every_entity_has_a_centroid(self):
         for e in self.regions + self.wineries:
@@ -131,10 +131,15 @@ class AtlasSeedTests(unittest.TestCase):
             parents = [p for p in (w.get("parent_ids") or []) if p in self.by_id]
             self.assertTrue(parents, f"{w['id']} has no resolvable parent")
             self.assertEqual(w.get("verification_status"), "pending", w["id"])
-        # Every winery's coordinate is still explicitly unverified.
+        # A winery coordinate may be marked verified only when it comes from a
+        # real coordinate source (never a manual approximation) and names it.
         for w in self.wineries:
-            ver = (w.get("attributes") or {}).get("verification") or {}
-            self.assertNotEqual((ver.get("coordinates") or {}).get("status"), "verified", w["id"])
+            attrs = w.get("attributes") or {}
+            ver = attrs.get("verification") or {}
+            coord = ver.get("coordinates") or {}
+            if coord.get("status") == "verified":
+                self.assertFalse(str(attrs.get("centroid_source", "")).startswith("manual-approx"), w["id"])
+                self.assertTrue(coord.get("source"), w["id"])
 
     def test_coordinate_verification_counts(self):
         verified = 0
@@ -264,7 +269,7 @@ class RenderedAtlasTests(unittest.TestCase):
                 detail_pages.append(self.dist / "atlas" / e["id"] / "index.html")
         for w in self.wineries:
             detail_pages.append(self.dist / "atlas" / w["id"] / "index.html")
-        self.assertEqual(len(detail_pages), 340)
+        self.assertEqual(len(detail_pages), 345)
         for page in detail_pages:
             self.assertTrue(page.exists(), f"missing built page {page}")
             text = page.read_text(encoding="utf-8")
@@ -278,7 +283,7 @@ class RenderedAtlasTests(unittest.TestCase):
     def test_index_has_live_coverage_and_wired_map_island(self):
         page = self.html("atlas/index.html")
         plain = visible_text(page)
-        self.assertIn("340 个实体：122 产区 · 132 法定产区 · 26 国家 · 60 酒庄", plain)
+        self.assertIn("345 个实体：122 产区 · 132 法定产区 · 26 国家 · 65 酒庄", plain)
         self.assertIn("产区和酒庄档案字段完整度", plain)
         self.assertIn("地图交互需要 JavaScript", page)
         island = re.search(r'<astro-island[^>]*props="([^"]*)"', page)
@@ -286,7 +291,7 @@ class RenderedAtlasTests(unittest.TestCase):
         props = json.loads(html.unescape(island.group(1)))
         self.assertEqual(len(props["regions"][1]), 254)
         self.assertEqual(len(props["countries"][1]), 26)
-        self.assertEqual(len(props["wineries"][1]), 60)
+        self.assertEqual(len(props["wineries"][1]), 65)
         self.assertTrue(props["base"][1].endswith("/"), "base prop must be an absolute site base")
 
     def test_region_and_appellation_pages_show_statuses_and_gaps(self):

@@ -4,7 +4,7 @@
     "generated_by": "scripts/image_rights.py --write",
     "generated_at": "2026-12-21",
     "source": "Wikimedia Commons API (extmetadata)",
-    "entries": 175,
+    "entries": 180,
     "note": "逐图核对记录许可与 Commons 元数据；不下载图片，不改动原图。"
   },
   "entries": {
@@ -326,6 +326,28 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AChinaTaiyuanQingxu.png"
+    },
+    "File:Château La Tour.jpg": {
+      "recorded_in": "images.json:winery-latour",
+      "recorded_license": "CC BY-SA 2.5",
+      "recorded_credit": "Benjamin Zingg, Switzerland",
+      "commons_license": "CC BY-SA 2.5",
+      "artist": "Benjamin Zingg, Switzerland",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_La_Tour.jpg"
+    },
+    "File:Château Lafite-Rothschild.jpg": {
+      "recorded_in": "images.json:winery-lafite-rothschild",
+      "recorded_license": "CC BY-SA 4.0",
+      "recorded_credit": "PA",
+      "commons_license": "CC BY-SA 4.0",
+      "artist": "PA",
+      "artist_user": "PA",
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_Lafite-Rothschild.jpg"
     },
     "File:Close_up_of_Nebbiolo_cluster_in_Italy.jpg": {
       "recorded_in": "grape-images.json:nebbiolo:cluster",
@@ -701,6 +723,17 @@
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AJOY_Paradise_Huailai_%2820160627103109%29.jpg"
     },
+    "File:Jardin de Château de Mouton-Rothschild, Pauillac. 2012.jpg": {
+      "recorded_in": "images.json:winery-mouton-rothschild",
+      "recorded_license": "CC BY-SA 3.0",
+      "recorded_credit": "Jack ma",
+      "commons_license": "CC BY-SA 3.0",
+      "artist": "Jack ma",
+      "artist_user": "Jack_ma",
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AJardin_de_Ch%C3%A2teau_de_Mouton-Rothschild%2C_Pauillac._2012.jpg"
+    },
     "File:KingValleyPowerLookout.JPG": {
       "recorded_in": "images.json:appellation-king-valley",
       "recorded_license": "CC BY-SA 3.0",
@@ -788,6 +821,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AMargaux_Eglise.jpg"
+    },
+    "File:Margaux exterior.jpg": {
+      "recorded_in": "images.json:winery-margaux",
+      "recorded_license": "CC BY 2.0",
+      "recorded_credit": "BillBl",
+      "commons_license": "CC BY 2.0",
+      "artist": "BillBl",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AMargaux_exterior.jpg"
     },
     "File:McLaren Vale.jpg": {
       "recorded_in": "images.json:region-mclaren-vale",
@@ -1030,6 +1074,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3APenglaiPavilion.jpg"
+    },
+    "File:Pessac Château Haut-Brion.jpg": {
+      "recorded_in": "images.json:winery-haut-brion",
+      "recorded_license": "CC BY-SA 4.0",
+      "recorded_credit": "Henry Salomé",
+      "commons_license": "CC BY-SA 4.0",
+      "artist": "Henry Salomé",
+      "artist_user": "Henrysalome",
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3APessac_Ch%C3%A2teau_Haut-Brion.jpg"
     },
     "File:Pic-St-Loup--Hérault-IMG 1877.jpg": {
       "recorded_in": "images.json:appellation-pic-saint-loup",

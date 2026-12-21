@@ -1560,3 +1560,19 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **坐标**：Peralta/Peralillo 镇中心近似（Wikidata Q51095），明确标 manual-approx，酒庄精确位置未公布；示意范围标注 `schematic_not_official_boundary`。
 - **数据口径**：官方自述与独立核验分开；`verification_status: pending`，不把酒庄宣传当作第三方证实；不收录价格/评分/奖项。
 - **计数更新**：酒庄 59→60，Atlas 实体 339→340，关系边 416→417；相关测试与生成报告同步（903 Python 测试 OK · 176 Node 测试 OK · 570 页构建 · 0 断链）。
+
+---
+
+## 维护（R61 后）— 新增：法国五大一级庄（2026-12-21）
+
+按用户要求采集 1855 年五大一级庄并加入 uWine Atlas：拉菲酒庄（Château Lafite Rothschild）、拉度酒庄（Château Latour）、玛歌酒庄（Château Margaux）、木桐酒庄（Château Mouton Rothschild）、侯伯王酒庄（Château Haut-Brion）。
+
+- **数据文件** `data/seed/wineries-premiers.json`（5 个 winery 实体）：
+  - 母产区分别为 `appellation-pauillac`（拉菲/拉度/木桐）、`appellation-margaux`（玛歌）、`appellation-pessac-leognan`（侯伯王）。
+  - 坐标来自 **Wikidata P625**（真实坐标，逐实体标 QID），并生成明确标注的示意范围（`schematic_not_official_boundary`，非边界）。
+  - 档案字段：所有者、葡萄园面积、品种构成、产量、二级/其它酒款、历史要点、酒款列表；全部取自 en.wikipedia 条目（2026-12-21 访问），未收价格、评分或拍卖纪录。
+  - `verification_status: pending`：坐标已核（Wikidata），面积/产量等档案口径待酒庄官方资料复核；官方自述与维基陈述分开标注。
+- **图片**：5 张 Wikimedia Commons 图片（逐图许可与作者已登记进 images.json 与版权台账）：
+  - 拉菲（PA，CC BY-SA 4.0）· 拉度（Benjamin Zingg，CC BY-SA 2.5）· 玛歌（BillBl，CC BY 2.0）· 木桐（Jack ma，CC BY-SA 3.0）· 侯伯王（Henry Salomé，CC BY-SA 4.0）。
+- **计数变化**：酒庄 60→65，Atlas 实体 340→345，关系边 417→422，图片资产 383→388（版权台账 175→180），页面 570→575。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 575 页构建 · 29,589 条内链 0 断链 · 图片审计 388 条 0 硬错误 · 版权台账 180 条 0 许可不一致 · 无障碍 575 页 0 问题。

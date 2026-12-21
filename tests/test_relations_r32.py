@@ -25,7 +25,7 @@ class TestRelationGraph(unittest.TestCase):
         counts = self.report["node_counts"]
         self.assertEqual(counts["grape"], 108)
         self.assertEqual(counts["region"], 280)
-        self.assertEqual(counts["winery"], 60)
+        self.assertEqual(counts["winery"], 65)
         self.assertEqual(counts["article"], 24)
         self.assertEqual(counts["variable"], 12)
         self.assertGreater(counts["intel"], 0)
@@ -44,7 +44,7 @@ class TestRelationGraph(unittest.TestCase):
         counts = self.report["edge_counts"]
         self.assertEqual(sum(counts.values()), self.report["total_edges"])
         self.assertEqual(counts["grape-typical-region"], 226)
-        self.assertEqual(counts["winery-located-in"], 60)
+        self.assertEqual(counts["winery-located-in"], 65)
 
     def test_cross_module_matrix_is_symmetric(self):
         matrix = self.report["cross_module_matrix"]
@@ -79,7 +79,7 @@ class TestRelationGraph(unittest.TestCase):
         text = rr.REPORT_PATH.read_text(encoding="utf-8")
         for phrase in ("不含网络请求", "不做静默丢弃", "正文相似度推断不计入", "已知缺口"):
             self.assertIn(phrase, text)
-        self.assertIn("| **合计（去重）** | **417** |", text)
+        self.assertIn("| **合计（去重）** | **422** |", text)
 
 
 class TestCrossModuleUi(unittest.TestCase):

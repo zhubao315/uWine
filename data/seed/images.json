@@ -1643,5 +1643,40 @@
     "license": "CC BY-SA 2.0",
     "credit": "Senning Luk",
     "source_page": "https://en.wikipedia.org/wiki/Koshu_grape"
+  },
+  "winery-lafite-rothschild": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ch%C3%A2teau_Lafite-Rothschild.jpg/1280px-Ch%C3%A2teau_Lafite-Rothschild.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Lafite-Rothschild.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "PA",
+    "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lafite_Rothschild"
+  },
+  "winery-latour": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ch%C3%A2teau_La_Tour.jpg/1280px-Ch%C3%A2teau_La_Tour.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_La_Tour.jpg",
+    "license": "CC BY-SA 2.5",
+    "credit": "Benjamin Zingg, Switzerland",
+    "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Latour"
+  },
+  "winery-margaux": {
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Margaux_exterior.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Margaux_exterior.jpg",
+    "license": "CC BY 2.0",
+    "credit": "BillBl",
+    "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Margaux"
+  },
+  "winery-mouton-rothschild": {
+    "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Jardin_de_Ch%C3%A2teau_de_Mouton-Rothschild%2C_Pauillac._2012.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Jardin_de_Ch%C3%A2teau_de_Mouton-Rothschild,_Pauillac._2012.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Jack ma",
+    "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Mouton_Rothschild"
+  },
+  "winery-haut-brion": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Pessac_Ch%C3%A2teau_Haut-Brion.jpg/1280px-Pessac_Ch%C3%A2teau_Haut-Brion.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Pessac_Ch%C3%A2teau_Haut-Brion.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Henry Salomé",
+    "source_page": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Haut-Brion"
   }
 }

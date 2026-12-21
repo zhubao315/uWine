@@ -191,8 +191,8 @@ describe('Atlas profile template (R27)', () => {
     assert.equal(coverage.rows.length, 7);
     assert.equal(coverage.total, REGIONS.length + WINERIES.length);
     assert.equal(REGIONS.length, 280);
-    assert.equal(WINERIES.length, 60);
-    assert.equal(coverage.total, 340);
+    assert.equal(WINERIES.length, 65);
+    assert.equal(coverage.total, 345);
     for (const row of coverage.rows) {
       assert.equal(row.recorded + row.pending + row.gap, row.total, `${row.key} totals mismatch`);
       assert.equal(row.total, coverage.total, `${row.key} not counted for every entity`);
