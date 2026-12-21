@@ -1,0 +1,56 @@
+---
+/**
+ * Controlled-experiment diagram (R54): one variable changes, everything else
+ * is held constant, and the conclusion is bounded to this single record.
+ * The example is the first variable of the 改变体验 path, read from data.
+ */
+import VariableGlyph from './VariableGlyph.astro';
+import { experimentSteps, pathGroups, type VariableLike } from '../../lib/variables-visual';
+
+interface Props {
+  variables: VariableLike[];
+}
+
+const { variables } = Astro.props;
+const experience = pathGroups(variables).find((g) => g.part === '改变体验') ?? pathGroups(variables)[0];
+const example = variables.find((v) => v.chapter === experience?.chapters[0]) ?? variables[0];
+const steps = example ? experimentSteps(example) : null;
+const glyph = experience?.variables[0];
+---
+
+{example && steps && glyph && (
+  <section class="mt-8" aria-labelledby="experiment-diagram-heading" data-experiment-diagram>
+    <h2 id="experiment-diagram-heading" class="font-display text-2xl font-bold text-ink">对照实验怎么设计（单变量）</h2>
+    <p class="mt-1 text-sm text-ink/75">
+      以第 {example.chapter} 章为例：一次只改一个变量，其余条件保持一致；结论只对本次条件有效。
+    </p>
+    <div class="mt-4 grid gap-3 md:grid-cols-4">
+      <article class="rounded-lg border border-sun bg-white/70 p-4">
+        <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-vine-dark"><span class="rounded-full bg-vine-dark px-1.5 py-0.5 text-[10px] text-ivory">01</span> 固定对象</p>
+        <p class="mt-1 text-sm font-semibold text-ink">{steps.subject}</p>
+        <p class="mt-1 text-xs text-ink/75">场景：{example.scene ?? '自定'}</p>
+      </article>
+      <article class="rounded-lg border border-sun bg-white/70 p-4">
+        <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-vine-dark"><span class="rounded-full bg-vine-dark px-1.5 py-0.5 text-[10px] text-ivory">02</span> 控制不变</p>
+        <ul class="mt-1 list-disc pl-4 text-xs text-ink/80">
+          {steps.hold.map((h) => <li>{h}</li>)}
+        </ul>
+      </article>
+      <article class="rounded-lg border-2 border-vine-dark bg-vine/10 p-4">
+        <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-vine-dark"><span class="rounded-full bg-vine-dark px-1.5 py-0.5 text-[10px] text-ivory">03</span> 只改一个</p>
+        <p class="mt-1 flex items-center gap-1.5 text-sm font-semibold text-ink">
+          <VariableGlyph shape={glyph.shape} pattern={glyph.pattern} size={18} />
+          {steps.change}
+        </p>
+      </article>
+      <article class="rounded-lg border border-sun bg-white/70 p-4">
+        <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-vine-dark"><span class="rounded-full bg-vine-dark px-1.5 py-0.5 text-[10px] text-ivory">04</span> 记录与边界</p>
+        <p class="mt-1 text-xs text-ink/80">观察：{steps.observe}</p>
+        <p class="mt-1 text-xs text-ink/72">{steps.limit}</p>
+      </article>
+    </div>
+    <p class="mt-2 text-xs text-ink/75">
+      这是方法示意，不是已完成的实验结果；本站没有任何虚构的对照数据。
+    </p>
+  </section>
+)}

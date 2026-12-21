@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { Variable } from '../lib/data';
+import { variableCode } from '../lib/variables-visual';
 
 const CONCEPTS = ['全部', '核心变量', '背景变量', '实验方法', '决策场景'] as const;
 
@@ -68,7 +69,7 @@ export default function VariableExplorer({ variables }: { variables: Variable[] 
                 }`}
               >
                 <span className="block text-xs font-bold uppercase tracking-wider opacity-70">
-                  Ch.{v.chapter} · {v.control}
+                  {variableCode(v).code} · Ch.{v.chapter} · {v.control}
                 </span>
                 <span className="mt-1 block font-display text-lg font-bold">{v.chapter_name ?? v.zh}</span>
                 <span className="block text-xs opacity-80">{v.en}</span>

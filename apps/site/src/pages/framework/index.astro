@@ -2,9 +2,13 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import VariableExplorer from '../../components/VariableExplorer';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { getVariables } from '../../lib/data';
+import { getVariableFrameworkMeta, getVariables } from '../../lib/data';
+import VariableMasterDiagram from '../../components/variables/VariableMasterDiagram.astro';
+import ControlledExperimentDiagram from '../../components/variables/ControlledExperimentDiagram.astro';
+import WineComparisonMatrix from '../../components/variables/WineComparisonMatrix.astro';
 
 const variables = getVariables();
+const frameworkMeta = getVariableFrameworkMeta();
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const href = (p: string) => `${base}${p}`;
 ---
@@ -20,27 +24,8 @@ const href = (p: string) => `${base}${p}`;
 
   <section class="mt-8" aria-labelledby="path-heading">
     <h2 id="path-heading" class="font-display text-xl font-bold">四段阅读路径（原书结构）</h2>
-    <div class="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-      {[
-        { part: '建立坐标', en: 'Establish the Coordinates', chapters: [1, 2, 3] },
-        { part: '理解来处', en: 'Understand the Origin', chapters: [4, 5] },
-        { part: '改变体验', en: 'Shape the Experience', chapters: [6, 7, 8] },
-        { part: '带回生活', en: 'Bring Wine into Life', chapters: [9, 10, 11, 12] },
-      ].map((g) => (
-        <div class="rounded-lg border border-sun bg-white/70 p-4">
-          <h3 class="font-display font-bold text-vine-dark">{g.part}</h3>
-          <p class="text-xs uppercase tracking-wide text-ink/72">{g.en}</p>
-          <ul class="mt-2 space-y-1 text-sm">
-            {g.chapters.map((n) => {
-              const v = variables.find((x) => x.chapter === n);
-              return v ? (
-                <li><a class="text-ink/85 underline-offset-4 hover:text-vine-dark hover:underline" href={`#v-${v.id}`}>{String(n).padStart(2, '0')} {v.chapter_name ?? v.zh}</a></li>
-              ) : null;
-            })}
-          </ul>
-        </div>
-      ))}
-    </div>
+    <VariableMasterDiagram variables={variables} controlLabels={frameworkMeta.control_layers ?? {}} />
+
     <div class="mt-4 rounded-lg bg-parchment p-5 text-sm text-ink/85">
       <h3 class="font-bold text-ink">先分三类知识，再谈变量</h3>
       <ul class="mt-2 list-disc space-y-1 pl-5">
@@ -55,6 +40,10 @@ const href = (p: string) => `${base}${p}`;
   <section class="mt-8" aria-label="变量浏览器">
     <VariableExplorer variables={variables} client:visible />
   </section>
+
+  <ControlledExperimentDiagram variables={variables} />
+
+  <WineComparisonMatrix variables={variables} href={href} />
 
   <section class="mt-12" aria-labelledby="concepts-heading">
     <h2 id="concepts-heading" class="font-display text-2xl font-bold">概念宪法：先分抽屉，再谈变量</h2>

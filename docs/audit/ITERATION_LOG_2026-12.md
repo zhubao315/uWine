@@ -1277,3 +1277,33 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：无多瓶合并/编辑；酒窖无导出（品鉴实验室有）；`cellar-manager.ts` 的 V2 富字段仍未接入 UI。
 
 **下一轮**：R54 12 Variables 原创图解。
+
+---
+
+## R54 — 12 Variables 原创图解：固定视觉编码、四段总图、单变量实验图、对比矩阵（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 13 轮（12 Variables）。验收：原创图解、变量定义不改、编码统一、不发明关系。
+
+**完成**：
+- **固定视觉编码**（新增 `lib/variables-visual.ts`）：每章 `vNN` + 形状（圆/三角/方/菱，按章循环 4）+ 填充（实心/描边/点线，每 4 章换一次）→ 12 个 **shape × pattern 唯一组合**；编码由章节号确定性生成，可被机器验证。
+- **四段总图**（新增 `VariableMasterDiagram.astro`）：按原书阅读路径（建立坐标 → 理解来处 → 改变体验 → 带回生活）分组，每组 3/2/3/4 章，显示图形、vNN、章节名与锚点链接；A/B/C 可控层级实时计数，并如实显示 1 个「未分层」（第 11 章 `control: "—"`）。
+- **关系边界**：原书没有变量间因果权重/相关系数，因此不画关系连线，页面明示「只表达章节顺序、阅读路径与可控层级，不画推断关系」。
+- **单变量对照实验图**（新增 `ControlledExperimentDiagram.astro`）：固定对象 → 控制不变 → 只改一个变量（取「改变体验」组首章，真实 experiment 文本）→ 记录与边界；明示方法示意、非实验结果、无虚构对照数据。
+- **酒款对比矩阵**（新增 `WineComparisonMatrix.astro`）：12 行 × 酒 A/酒 B，全部为「待记录」空白模板；空白不是零分，链接到品鉴实验室。
+- **变量浏览器**：每个变量显示固定 `vNN` 编码；框架页接入三张新图，并把原手写四段路径改为数据驱动总图。
+
+**修改文件**：`apps/site/src/lib/variables-visual.ts`（新）、`apps/site/src/components/variables/VariableGlyph.astro`（新）、`VariableMasterDiagram.astro`（新）、`ControlledExperimentDiagram.astro`（新）、`WineComparisonMatrix.astro`（新）、`apps/site/src/lib/data.ts`、`apps/site/src/pages/framework/index.astro`、`apps/site/src/components/VariableExplorer.tsx`、`apps/site/tests/variables-visual.test.ts`（新）、`tests/test_variables_visual_r54.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：`/framework/` 的四段路径升级为带 12 个固定图形的总图；新增单变量实验图与对比矩阵；变量浏览器显示 vNN。
+
+**测试**：
+- Python **823/823** OK（811 + 12）· 站内 Node **169/169** OK（159 + 10）。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,855** 0 断链 · 图片审计 324 条 0 硬错误。
+- 变量视觉测试（12 项）：编码唯一且确定性、无虚构关系权重、未分层计数、图形数据驱动且不含变量名、总图使用真实分组、实验图有边界、矩阵无样例分数、页面接入与 vNN、无网络调用、Node 覆盖、构建产物 4 组/13 图形/24 空单元格。
+- Playwright 明/暗 × 1440/390 共 4 组合 × 15 项 = **60/60 通过**：4 组、12 图形且 12 个唯一组合、v01–v12、层级计数含未分层、关系声明、锚点跳转目标存在、实验图取第 6 章、矩阵 12 行 24 个空单元格、矩阵链接、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：变量名称/顺序/定义未改；只画原书给出的结构与层级；未分层如实计数；矩阵与实验图不含任何虚构数据。
+
+**遗留问题**：编码尚未在品鉴实验室与 AI 侍酒师中复用（当前只在框架页与变量浏览器）；无 12 变量交互式关系探索（原书无关系数据）。
+
+**下一轮**：R55 产业合作与文档图解。

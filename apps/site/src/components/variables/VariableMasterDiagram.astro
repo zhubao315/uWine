@@ -1,0 +1,67 @@
+---
+/**
+ * 12 Variables master diagram (R54): the four reading-path groups with the
+ * fixed per-chapter glyphs. It is a grouping diagram, not a causal graph.
+ */
+import VariableGlyph from './VariableGlyph.astro';
+import {
+  RELATION_NOTE,
+  controlBreakdown,
+  pathGroups,
+  type VariableLike,
+} from '../../lib/variables-visual';
+
+interface Props {
+  variables: VariableLike[];
+  controlLabels?: Record<string, string>;
+}
+
+const { variables, controlLabels = {} } = Astro.props;
+const groups = pathGroups(variables);
+const layers = controlBreakdown(variables, controlLabels);
+---
+
+<section class="mt-4" aria-labelledby="master-diagram-heading" data-variable-master>
+  <div class="flex flex-wrap items-end justify-between gap-2">
+    <h3 id="master-diagram-heading" class="font-display text-lg font-bold text-ink">12 Variables 总图（四段阅读路径）</h3>
+    <ul class="flex flex-wrap gap-2 text-[11px]" aria-label="A/B/C 可控层级计数">
+      {layers.map((layer) => (
+        <li class="rounded bg-parchment px-2 py-0.5 text-ink/80">
+          <span class="font-bold">{layer.layer}</span> {layer.label}：{layer.count}
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  <p class="mt-1 text-sm text-ink/75">
+    {groups.map((g) => g.part).join(' → ')} · 每章一个固定图形编码（形状 × 填充），编码在知识、侍酒师与品鉴页面复用。
+  </p>
+
+  <div class="mt-3 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+    {groups.map((group, index) => (
+      <article class="rounded-lg border border-sun bg-white/70 p-4" data-path-group={group.part}>
+        <p class="flex items-baseline justify-between gap-2">
+          <span class="font-display text-base font-bold text-vine-dark">{group.part}</span>
+          <span class="text-[11px] font-semibold text-ink/72">{String(index + 1).padStart(2, '0')}</span>
+        </p>
+        <p class="text-[11px] uppercase tracking-wide text-ink/72">{group.en} · {group.rangeLabel}</p>
+        <ul class="mt-2 space-y-1.5">
+          {group.variables.map((v) => (
+            <li>
+              <a
+                href={`#v-${v.id}`}
+                class="flex items-center gap-2 rounded border border-transparent px-1.5 py-1 text-sm text-ink/85 hover:border-sun hover:bg-parchment/60 hover:text-vine-dark"
+              >
+                <VariableGlyph shape={v.shape} pattern={v.pattern} size={20} />
+                <span class="font-mono text-[11px] font-bold text-vine-dark">{v.code}</span>
+                <span class="font-semibold">{v.name}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </article>
+    ))}
+  </div>
+
+  <p class="mt-2 text-xs text-ink/75">{RELATION_NOTE}</p>
+</section>

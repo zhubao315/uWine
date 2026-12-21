@@ -184,6 +184,23 @@ export function getVariables(): Variable[] {
   return [...data.variables].sort((a, b) => a.chapter - b.chapter);
 }
 
+export interface VariableFrameworkMeta {
+  title?: string;
+  author?: string;
+  rule?: string;
+  four_concepts?: string[];
+  control_layers?: Record<string, string>;
+  reading_path?: string[];
+  note_count?: number;
+  chapter_name_rule?: string;
+}
+
+/** Book-level metadata from variables.json (not per-variable fields). */
+export function getVariableFrameworkMeta(): VariableFrameworkMeta {
+  const data = readJson<{ meta?: VariableFrameworkMeta }>('data/curated/variables.json', {});
+  return data.meta ?? {};
+}
+
 export interface GlossaryTerm {
   id: string;
   zh: string;
