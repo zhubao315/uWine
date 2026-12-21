@@ -45,6 +45,7 @@ export function tokenizeQuery(query: string): string[] {
 export function scoreEntry(entry: SearchEntry, tokens: string[]): number {
   if (tokens.length === 0) return 0;
   const title = normalizeSearchText(entry.title);
+  const sub = normalizeSearchText(entry.sub);
   const hay = normalizeSearchText(`${entry.title} ${entry.sub} ${entry.hay}`);
   if (!tokens.every((t) => hay.includes(t))) return -1;
   const joined = tokens.join(' ');
@@ -52,6 +53,10 @@ export function scoreEntry(entry: SearchEntry, tokens: string[]): number {
   if (tokens.every((t) => title.includes(t))) score += 2;
   if (title === joined) score += 4;
   else if (title.startsWith(joined)) score += 2;
+  // The sub line is where English names/aliases live (e.g. 单宁 → "Tannin ·
+  // 术语"), so an English query should outrank a body-only mention.
+  if (sub === joined) score += 3;
+  else if (sub.startsWith(joined)) score += 1;
   return score;
 }
 

@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { normalizeSearchText } from '../lib/search';
-import { getRegions, getWineries, getVariables, getIntelItemsAll, getGrapes, getKnowledgeArticles, getLibraryItems } from '../lib/data';
+import { glossaryAnchor, glossarySearchHay } from '../lib/glossary';
+import { getRegions, getWineries, getVariables, getIntelItemsAll, getGrapes, getKnowledgeArticles, getLibraryItems, getGlossary } from '../lib/data';
 
 // Static search index: built once at build time from the same data getters the
 // pages use — no backend, no fake live results. Countries link to their atlas
@@ -147,6 +148,17 @@ export const GET: APIRoute = () => {
         c.id,
         c.slug,
       ].join(' ')),
+    });
+  }
+  // Bilingual glossary (R33): Chinese name, English name and aliases all hit;
+  // each result deep-links to the term's stable anchor on the knowledge page.
+  for (const t of getGlossary()) {
+    entries.push({
+      title: t.zh,
+      sub: `${t.en} · 术语`,
+      type: '术语',
+      url: `${base}knowledge/#${glossaryAnchor(t.id)}`,
+      hay: `${glossarySearchHay(t)} ${normalizeSearchText(t.category)}`,
     });
   }
   // Interactive tools worth surfacing in search.

@@ -663,3 +663,31 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：118 个产区无任何关系边；24 条情报无匹配实体；知识→品种/产区/酒庄无策展引用（数据缺口）；关系矩阵中知识与其他模块为 0。
 
 **下一轮**：R33 术语与品鉴词表。
+
+---
+
+## R33 — 术语与品鉴词表：中英术语锁、别名匹配、搜索与知识注释联动（2026-12-21）✅
+
+**依据**：提示词 08（术语与品鉴词表）；计划第 12 轮。验收：术语锁扩展、中英别名、搜索/知识注释联动、术语测试。
+
+**完成**：
+- **术语数据化**（新增 `data/curated/glossary.json`，51 条）：原知识索引内联的 36 条《一杯酒的变量》术语锁全部保留（定义逐字不变），每条补齐 `id`、`en`、`aliases`、`category`（结构/品鉴/香气/视觉/侍酒/酿造/产区/方法）；新增 15 条常用品鉴与工艺术语（苹果酸-乳酸发酵、酒泥、橡木桶、氧化、还原、侍酒温度、醒酒器、残糖、混酿、单一品种、垂直品鉴、水平品鉴、法定产区、老藤、收敛感）。定义只描述感官与方法，不含价格、评分或奖项。
+- **匹配单一事实源**（新增 `apps/site/src/lib/glossary.ts`）：规范化（大小写/全半角/变音符号无关）、中文名/英文名/别名三路匹配、拉丁词边界（`oak` 不命中 `cloak`）、按首次出现去重排序、稳定锚点 `glossary-<id>`。`data.ts` 新增 `getGlossary()`。
+- **知识注释联动**：知识文章页从标题、摘要、正文与核心概念自动匹配术语（只提示同名术语，明确声明「不代表逐段注解」），逐条给出中英名、定义与跳转到术语表锚点的链接。
+- **搜索联动**：术语进入全站搜索索引（`type: '术语'`，URL 指向 `knowledge/#glossary-<id>`），中文、英文与别名均可命中；同时改进排序：`sub` 行（英文名/别名所在）精确或前缀命中高于仅正文命中，`tannin` 查询下术语条目排在泛提及文章之前。
+- **知识索引页重构**：术语表由内联数组改为 `getGlossary()` 渲染，新增英文名列、分类徽章、每行稳定锚点（`scroll-mt` 防吸顶遮挡），标题改为「品鉴术语表（中英对照 · 统一口径）」。
+
+**修改文件**：`data/curated/glossary.json`（新）、`apps/site/src/lib/glossary.ts`（新）、`apps/site/src/lib/data.ts`、`apps/site/src/lib/search.ts`、`apps/site/src/pages/knowledge/index.astro`、`apps/site/src/pages/knowledge/[id].astro`、`apps/site/src/pages/search-index.json.ts`、`apps/site/tests/glossary.test.ts`（新）、`apps/site/tests/search.test.ts`、`tests/test_terminology.py`（改为数据驱动）、`tests/test_glossary_r33.py`（新）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：`/knowledge/` 术语表 51 条中英对照、分类徽章、可锚点引用；知识文章页新增「本篇术语 N 条」；全站搜索可用英文名或别名找到术语并跳转到对应锚点。
+
+**测试**：
+- Python **607/607** OK（596 + 11）· 站内 Node **101/101** OK（89 + 12）· `pipelines.cli validate` OK。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,559** 0 断链。
+- Playwright 明/暗 × 2 视口（1440/390）共 4 组合 × 11 项 = **44/44 通过**：术语表锚点存在且含英文名、术语行 ≥45、搜索 `tannin` 与别名 `MLF` 命中、点击结果跳转到 `#glossary-tannin`、文章术语区存在且链接全部指向术语锚点、注释免责声明存在、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：原 36 条定义逐字保留；新增定义基于通用酿酒/品鉴概念，无虚构数据、无评分/价格/奖项；术语匹配明确标注自动匹配边界，不把同名术语当作逐段语义注解。
+
+**遗留问题**：术语无分类筛选 UI；英文别名仅用于匹配，未展示为独立列；术语与 12 变量条目之间未建立交叉引用。
+
+**下一轮**：R34 Radar 页面体验。

@@ -2,7 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { articleSchema, canonicalUrl, normalizeBase, normalizeSiteUrl } from '../../lib/seo';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { getKnowledgeArticles, getVariables, getGrapes, getRegions, getWineries, getLibraryItems, type KnowledgeArticleData } from '../../lib/data';
+import { getKnowledgeArticles, getVariables, getGrapes, getRegions, getWineries, getLibraryItems, getGlossary, type KnowledgeArticleData } from '../../lib/data';
+import { findGlossaryMatches, glossaryAnchor } from '../../lib/glossary';
 
 export function getStaticPaths() {
   return getKnowledgeArticles().map((article) => ({
@@ -291,6 +292,20 @@ const frameworkVars = (article.framework_variables ?? []).flatMap((id) => {
   return v ? [{ id: v.id, chapter: v.chapter, name: v.chapter_name ?? v.zh }] : [];
 });
 
+// Glossary annotation: match the article's own words against the curated
+// terminology lock. This only surfaces same-named terms (no per-sentence
+// annotation and no semantic guessing); each link jumps to the stable anchor.
+const glossaryTerms = findGlossaryMatches(
+  [
+    article.title_zh,
+    article.title_en ?? '',
+    article.summary ?? '',
+    article.body ?? '',
+    ...(article.key_concepts ?? []).flatMap((c) => [c.term_zh, c.definition]),
+  ].join('\n'),
+  getGlossary(),
+);
+
 const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}` : ''}`;
 
 // Article structured data: headline/description/url are real; dateModified is
@@ -539,6 +554,26 @@ const navOutline = outline.filter((h) => !NAV_SKIP.has(h));
             </li>
           ))}
         </ul>
+      </section>
+    )}
+
+    {/* ---- 分：本篇术语（自动匹配，非逐段注解）---- */}
+    {glossaryTerms.length > 0 && (
+      <section class="rule-top mt-12" aria-labelledby="article-terms-heading">
+        <h2 id="article-terms-heading" class="font-display text-lg font-bold text-ink">本篇术语 {glossaryTerms.length} 条</h2>
+        <p class="mt-1 text-sm text-ink/75">从标题、摘要与正文自动匹配术语表（只提示同名术语，不代表逐段注解）；点击查看统一口径定义。</p>
+        <dl class="mt-3 grid gap-3 sm:grid-cols-2">
+          {glossaryTerms.map((t) => (
+            <div class="rounded border border-sun/70 bg-white/60 p-3">
+              <dt class="text-sm font-semibold">
+                <a class="text-vine-dark underline-offset-2 hover:underline" href={href(`knowledge/#${glossaryAnchor(t.id)}`)}>
+                  {t.zh} <span class="font-normal text-ink/72">{t.en}</span>
+                </a>
+              </dt>
+              <dd class="mt-1 text-xs text-ink/80">{t.definition}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
     )}
 

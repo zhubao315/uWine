@@ -184,6 +184,21 @@ export function getVariables(): Variable[] {
   return [...data.variables].sort((a, b) => a.chapter - b.chapter);
 }
 
+export interface GlossaryTerm {
+  id: string;
+  zh: string;
+  en: string;
+  aliases: string[];
+  category: string;
+  definition: string;
+}
+
+/** Bilingual tasting glossary (R33). Definitions are descriptive only. */
+export function getGlossary(): GlossaryTerm[] {
+  const data = readJson<{ terms: GlossaryTerm[] }>('data/curated/glossary.json', { terms: [] });
+  return data.terms;
+}
+
 export interface IntelItem {
   item_id: string;
   source_id: string;

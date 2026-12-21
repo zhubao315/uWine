@@ -1,0 +1,496 @@
+{
+  "meta": {
+    "version": "1.0",
+    "updated": "2026-12-21",
+    "scope": "品鉴术语锁（《一杯酒的变量》统一口径）扩展为可检索的中英术语表；定义只描述感官与方法，不含价格、评分或奖项。",
+    "categories": [
+      "结构",
+      "品鉴",
+      "香气",
+      "视觉",
+      "侍酒",
+      "酿造",
+      "产区",
+      "方法"
+    ]
+  },
+  "terms": [
+    {
+      "id": "tannin",
+      "zh": "单宁",
+      "en": "Tannin",
+      "aliases": [],
+      "category": "结构",
+      "definition": "触感，不是味道；写涩感/收敛感/质感，不写苦味"
+    },
+    {
+      "id": "acidity",
+      "zh": "酸度",
+      "en": "Acidity",
+      "aliases": [],
+      "category": "结构",
+      "definition": "清爽度/骨架；写高/中/低，不作褒贬"
+    },
+    {
+      "id": "body",
+      "zh": "酒体",
+      "en": "Body",
+      "aliases": [],
+      "category": "结构",
+      "definition": "轻/中/重；牛奶比喻可用，不作唯一标准"
+    },
+    {
+      "id": "finish",
+      "zh": "余味",
+      "en": "Finish",
+      "aliases": [
+        "aftertaste"
+      ],
+      "category": "品鉴",
+      "definition": "短/中/长；写时间感"
+    },
+    {
+      "id": "dry",
+      "zh": "干型",
+      "en": "Dry",
+      "aliases": [
+        "brut"
+      ],
+      "category": "品鉴",
+      "definition": "残糖极低、口感不甜的酒；与「半干」「甜型」相对"
+    },
+    {
+      "id": "decanting",
+      "zh": "醒酒",
+      "en": "Decanting",
+      "aliases": [
+        "aeration"
+      ],
+      "category": "侍酒",
+      "definition": "控制氧气剂量；不写「呼吸/唤醒」作原理"
+    },
+    {
+      "id": "glassware",
+      "zh": "杯型",
+      "en": "Glassware",
+      "aliases": [
+        "glass shape"
+      ],
+      "category": "侍酒",
+      "definition": "香气聚集与升温速度"
+    },
+    {
+      "id": "terroir",
+      "zh": "风土",
+      "en": "Terroir",
+      "aliases": [],
+      "category": "产区",
+      "definition": "气候/土壤/地形/人文四变量"
+    },
+    {
+      "id": "vintage",
+      "zh": "年份",
+      "en": "Vintage",
+      "aliases": [],
+      "category": "产区",
+      "definition": "采摘年份，不是装瓶年份"
+    },
+    {
+      "id": "region",
+      "zh": "产区",
+      "en": "Wine region",
+      "aliases": [
+        "appellation"
+      ],
+      "category": "产区",
+      "definition": "地理+法规+风格，不等于品质"
+    },
+    {
+      "id": "variety",
+      "zh": "品种",
+      "en": "Grape variety",
+      "aliases": [
+        "varietal"
+      ],
+      "category": "产区",
+      "definition": "性格基线，不等于命运"
+    },
+    {
+      "id": "blind-tasting",
+      "zh": "盲品",
+      "en": "Blind tasting",
+      "aliases": [
+        "blind"
+      ],
+      "category": "方法",
+      "definition": "排除法+置信度，不是猜谜"
+    },
+    {
+      "id": "food-pairing",
+      "zh": "配餐",
+      "en": "Food pairing",
+      "aliases": [
+        "pairing"
+      ],
+      "category": "方法",
+      "definition": "酸度优先，兼顾单宁/甜度/酒体/酒精"
+    },
+    {
+      "id": "gentle-buzz",
+      "zh": "微醺",
+      "en": "Gentle buzz",
+      "aliases": [],
+      "category": "方法",
+      "definition": "剂量与节奏，不是酒量"
+    },
+    {
+      "id": "aging",
+      "zh": "陈年",
+      "en": "Aging",
+      "aliases": [
+        "ageing"
+      ],
+      "category": "方法",
+      "definition": "时间改变香气与单宁，不写「越老越好」"
+    },
+    {
+      "id": "drinking-window",
+      "zh": "适饮期",
+      "en": "Drinking window",
+      "aliases": [],
+      "category": "侍酒",
+      "definition": "峰值窗口；过了不等于坏掉"
+    },
+    {
+      "id": "minerality",
+      "zh": "矿物感",
+      "en": "Minerality",
+      "aliases": [
+        "mineral"
+      ],
+      "category": "结构",
+      "definition": "酸度+还原味+质地的综合感受，不写「石头味」作事实"
+    },
+    {
+      "id": "elegance",
+      "zh": "优雅",
+      "en": "Elegance",
+      "aliases": [],
+      "category": "结构",
+      "definition": "酒体轻、单宁细、香气清"
+    },
+    {
+      "id": "power",
+      "zh": "力量",
+      "en": "Power",
+      "aliases": [],
+      "category": "结构",
+      "definition": "成熟度+单宁+酒精，不写「浓=好」"
+    },
+    {
+      "id": "balance",
+      "zh": "平衡",
+      "en": "Balance",
+      "aliases": [
+        "balanced"
+      ],
+      "category": "结构",
+      "definition": "酸度/单宁/酒精/果味互相不抢"
+    },
+    {
+      "id": "clarity",
+      "zh": "清澈度",
+      "en": "Clarity",
+      "aliases": [
+        "clearness"
+      ],
+      "category": "视觉",
+      "definition": "酒液透明度；清澈→轻微浑浊→浑浊三级"
+    },
+    {
+      "id": "color-intensity",
+      "zh": "颜色浓度",
+      "en": "Color intensity",
+      "aliases": [
+        "colour intensity"
+      ],
+      "category": "视觉",
+      "definition": "淡/中/深三级，与品种和萃取相关"
+    },
+    {
+      "id": "hue",
+      "zh": "色调",
+      "en": "Hue",
+      "aliases": [
+        "colour"
+      ],
+      "category": "视觉",
+      "definition": "白：柠檬绿→金黄→琥珀；红：宝石红→石榴红→砖红"
+    },
+    {
+      "id": "wine-legs",
+      "zh": "酒液流动性",
+      "en": "Wine legs",
+      "aliases": [
+        "tears",
+        "legs"
+      ],
+      "category": "视觉",
+      "definition": "挂杯/酒腿的流速，关联酒精与残糖"
+    },
+    {
+      "id": "aroma-condition",
+      "zh": "香气状态",
+      "en": "Aroma condition",
+      "aliases": [
+        "condition"
+      ],
+      "category": "香气",
+      "definition": "洁净/发育正常/有缺陷三级判断"
+    },
+    {
+      "id": "aroma-intensity",
+      "zh": "香气强度",
+      "en": "Aroma intensity",
+      "aliases": [
+        "intensity"
+      ],
+      "category": "香气",
+      "definition": "弱/中/显著三级，与品种和工艺相关"
+    },
+    {
+      "id": "primary-aroma",
+      "zh": "一类香气",
+      "en": "Primary aroma",
+      "aliases": [],
+      "category": "香气",
+      "definition": "果/花/植物——品种本身带来的香气"
+    },
+    {
+      "id": "secondary-aroma",
+      "zh": "二类香气",
+      "en": "Secondary aroma",
+      "aliases": [],
+      "category": "香气",
+      "definition": "发酵/工艺——酵母、苹果酸-乳酸发酵、橡木桶等"
+    },
+    {
+      "id": "tertiary-aroma",
+      "zh": "三类香气",
+      "en": "Tertiary aroma",
+      "aliases": [],
+      "category": "香气",
+      "definition": "陈年——瓶中发展出的皮革、蘑菇、蜂蜜等复杂香气"
+    },
+    {
+      "id": "sweetness",
+      "zh": "甜度",
+      "en": "Sweetness",
+      "aliases": [],
+      "category": "结构",
+      "definition": "残糖感：干→中干→半干→甜四级"
+    },
+    {
+      "id": "alcohol",
+      "zh": "酒精度",
+      "en": "Alcohol",
+      "aliases": [
+        "abv"
+      ],
+      "category": "结构",
+      "definition": "低/中/高三级感受，非 ABV 数值"
+    },
+    {
+      "id": "flavor-intensity",
+      "zh": "风味强度",
+      "en": "Flavor intensity",
+      "aliases": [
+        "flavour intensity"
+      ],
+      "category": "结构",
+      "definition": "口感中风味浓度的弱/中/强"
+    },
+    {
+      "id": "complexity",
+      "zh": "复杂度",
+      "en": "Complexity",
+      "aliases": [],
+      "category": "结构",
+      "definition": "香气与口感层次的丰富程度"
+    },
+    {
+      "id": "typicity",
+      "zh": "典型性",
+      "en": "Typicity",
+      "aliases": [
+        "typicality"
+      ],
+      "category": "结构",
+      "definition": "是否符合该品种/产区的经典表达"
+    },
+    {
+      "id": "drinkability",
+      "zh": "适饮状态",
+      "en": "Drinkability",
+      "aliases": [],
+      "category": "侍酒",
+      "definition": "当前是否处于最佳饮用窗口"
+    },
+    {
+      "id": "aging-potential",
+      "zh": "陈年潜力",
+      "en": "Aging potential",
+      "aliases": [
+        "cellaring"
+      ],
+      "category": "侍酒",
+      "definition": "继续瓶中发展的预期时间范围"
+    },
+    {
+      "id": "malolactic-fermentation",
+      "zh": "苹果酸-乳酸发酵",
+      "en": "Malolactic fermentation",
+      "aliases": [
+        "MLF",
+        "苹乳发酵"
+      ],
+      "category": "酿造",
+      "definition": "乳酸菌把苹果酸转为乳酸，降低酸度并让口感更圆润；不是所有酒都做。"
+    },
+    {
+      "id": "lees",
+      "zh": "酒泥",
+      "en": "Lees",
+      "aliases": [
+        "sur lie"
+      ],
+      "category": "酿造",
+      "definition": "发酵后沉积的酵母细胞；带酒泥陈酿或搅泥会影响质地与香气。"
+    },
+    {
+      "id": "oak",
+      "zh": "橡木桶",
+      "en": "Oak",
+      "aliases": [
+        "oak barrel",
+        "barrique"
+      ],
+      "category": "酿造",
+      "definition": "容器兼风味来源：新桶带来香草/烘烤/香料与微氧化，比例与烘烤度决定强弱。"
+    },
+    {
+      "id": "oxidation",
+      "zh": "氧化",
+      "en": "Oxidation",
+      "aliases": [
+        "oxidized"
+      ],
+      "category": "酿造",
+      "definition": "酒液与氧气反应后的变化；适度发展复杂香气，过度则失去果味。"
+    },
+    {
+      "id": "reduction",
+      "zh": "还原",
+      "en": "Reduction",
+      "aliases": [
+        "reductive"
+      ],
+      "category": "酿造",
+      "definition": "缺氧环境产生的硫化物气味（如打火石）；通风或醒酒可缓解。"
+    },
+    {
+      "id": "serving-temperature",
+      "zh": "侍酒温度",
+      "en": "Serving temperature",
+      "aliases": [],
+      "category": "侍酒",
+      "definition": "温度改变香气释放与口感；起泡/白通常更低、红更高，具体随酒款调整。"
+    },
+    {
+      "id": "decanter",
+      "zh": "醒酒器",
+      "en": "Decanter",
+      "aliases": [],
+      "category": "侍酒",
+      "definition": "扩大酒液与空气接触面积，用于分离沉淀或增加氧气。"
+    },
+    {
+      "id": "residual-sugar",
+      "zh": "残糖",
+      "en": "Residual sugar",
+      "aliases": [
+        "RS"
+      ],
+      "category": "品鉴",
+      "definition": "发酵后留下的糖分；甜感还受酸度、温度与酒精影响。"
+    },
+    {
+      "id": "blend",
+      "zh": "混酿",
+      "en": "Blend",
+      "aliases": [
+        "blended"
+      ],
+      "category": "方法",
+      "definition": "两种及以上品种（或年份/产区）的组合；与单一品种相对。"
+    },
+    {
+      "id": "varietal",
+      "zh": "单一品种",
+      "en": "Varietal",
+      "aliases": [
+        "single varietal"
+      ],
+      "category": "方法",
+      "definition": "以某一品种为主体；各国标签对比例要求不同，需看具体产区法规。"
+    },
+    {
+      "id": "vertical-tasting",
+      "zh": "垂直品鉴",
+      "en": "Vertical tasting",
+      "aliases": [],
+      "category": "方法",
+      "definition": "同一酒款不同年份的对比。"
+    },
+    {
+      "id": "horizontal-tasting",
+      "zh": "水平品鉴",
+      "en": "Horizontal tasting",
+      "aliases": [],
+      "category": "方法",
+      "definition": "同一年份或产区、不同酒款的对比。"
+    },
+    {
+      "id": "appellation",
+      "zh": "法定产区",
+      "en": "Appellation",
+      "aliases": [
+        "AOC",
+        "AOP",
+        "PDO"
+      ],
+      "category": "产区",
+      "definition": "受地理与工艺法规约束的产区体系；等级不等于品质排名。"
+    },
+    {
+      "id": "old-vines",
+      "zh": "老藤",
+      "en": "Old vines",
+      "aliases": [
+        "vieilles vignes"
+      ],
+      "category": "产区",
+      "definition": "树龄较长的葡萄藤；无统一法定定义，风格影响因地块而异。"
+    },
+    {
+      "id": "astringency",
+      "zh": "收敛感",
+      "en": "Astringency",
+      "aliases": [
+        "astringent"
+      ],
+      "category": "结构",
+      "definition": "口腔干燥、收缩的触感，由单宁与酸度共同造成，不等于苦味。"
+    }
+  ]
+}

@@ -12,9 +12,12 @@ import {
   getHistory,
   getLibraryItems,
   getIntelItemsAll,
+  getGlossary,
 } from '../../lib/data';
+import { glossaryAnchor } from '../../lib/glossary';
 
 const variables = getVariables();
+const glossary = getGlossary();
 const varById = new Map(variables.map((v) => [v.id, v]));
 const grapes = getGrapes();
 const allArticles = getKnowledgeArticles();
@@ -251,51 +254,23 @@ const learningPaths = [
   </section>
 
   <section class="mt-12" id="tasting" aria-labelledby="terms-heading">
-    <h2 id="terms-heading" class="font-display text-2xl font-bold text-ink">品鉴术语锁（《一杯酒的变量》统一口径表）</h2>
-    <p class="mt-1 text-sm text-ink/75">写作与品鉴记录共用这套写法；比喻不作证据。</p>
+    <h2 id="terms-heading" class="font-display text-2xl font-bold text-ink">品鉴术语表（中英对照 · 《一杯酒的变量》统一口径）</h2>
+    <p class="mt-1 text-sm text-ink/75">
+      写作与品鉴记录共用这套写法；比喻不作证据。共 {glossary.length} 条，支持站内搜索（中文、英文与别名均可命中），每条有稳定锚点可直接引用。
+    </p>
     <div class="mt-3 overflow-x-auto">
       <table class="w-full min-w-[640px] border-collapse text-left text-sm">
         <thead><tr class="border-b-2 border-vine-dark text-vine-dark"><th class="py-2 pr-4">术语</th><th class="py-2">正文写法</th></tr></thead>
         <tbody class="divide-y divide-sun/60">
-          {[
-            ['单宁', '触感，不是味道；写涩感/收敛感/质感，不写苦味'],
-            ['酸度', '清爽度/骨架；写高/中/低，不作褒贬'],
-            ['酒体', '轻/中/重；牛奶比喻可用，不作唯一标准'],
-            ['余味', '短/中/长；写时间感'],
-            ['干型', '残糖极低、口感不甜的酒；与「半干」「甜型」相对'],
-            ['醒酒', '控制氧气剂量；不写「呼吸/唤醒」作原理'],
-            ['杯型', '香气聚集与升温速度'],
-            ['风土', '气候/土壤/地形/人文四变量'],
-            ['年份', '采摘年份，不是装瓶年份'],
-            ['产区', '地理+法规+风格，不等于品质'],
-            ['品种', '性格基线，不等于命运'],
-            ['盲品', '排除法+置信度，不是猜谜'],
-            ['配餐', '酸度优先，兼顾单宁/甜度/酒体/酒精'],
-            ['微醺', '剂量与节奏，不是酒量'],
-            ['陈年', '时间改变香气与单宁，不写「越老越好」'],
-            ['适饮期', '峰值窗口；过了不等于坏掉'],
-            ['矿物感', '酸度+还原味+质地的综合感受，不写「石头味」作事实'],
-            ['优雅', '酒体轻、单宁细、香气清'],
-            ['力量', '成熟度+单宁+酒精，不写「浓=好」'],
-            ['平衡', '酸度/单宁/酒精/果味互相不抢'],
-            ['清澈度', '酒液透明度；清澈→轻微浑浊→浑浊三级'],
-            ['颜色浓度', '淡/中/深三级，与品种和萃取相关'],
-            ['色调', '白：柠檬绿→金黄→琥珀；红：宝石红→石榴红→砖红'],
-            ['酒液流动性', '挂杯/酒腿的流速，关联酒精与残糖'],
-            ['香气状态', '洁净/发育正常/有缺陷三级判断'],
-            ['香气强度', '弱/中/显著三级，与品种和工艺相关'],
-            ['一类香气', '果/花/植物——品种本身带来的香气'],
-            ['二类香气', '发酵/工艺——酵母、苹果酸-乳酸发酵、橡木桶等'],
-            ['三类香气', '陈年——瓶中发展出的皮革、蘑菇、蜂蜜等复杂香气'],
-            ['甜度', '残糖感：干→中干→半干→甜四级'],
-            ['酒精度', '低/中/高三级感受，非 ABV 数值'],
-            ['风味强度', '口感中风味浓度的弱/中/强'],
-            ['复杂度', '香气与口感层次的丰富程度'],
-            ['典型性', '是否符合该品种/产区的经典表达'],
-            ['适饮状态', '当前是否处于最佳饮用窗口'],
-            ['陈年潜力', '继续瓶中发展的预期时间范围'],
-          ].map(([term, def]) => (
-            <tr><td class="py-2 pr-4 font-bold whitespace-nowrap">{term}</td><td class="py-2 text-ink/85">{def}</td></tr>
+          {glossary.map((t) => (
+            <tr id={glossaryAnchor(t.id)} class="scroll-mt-24">
+              <td class="py-2 pr-4 align-top">
+                <span class="font-bold whitespace-nowrap">{t.zh}</span>
+                <span class="block text-xs text-ink/72">{t.en}</span>
+                <span class="mt-0.5 inline-block rounded bg-vine/10 px-1.5 text-[10px] font-semibold text-vine-dark">{t.category}</span>
+              </td>
+              <td class="py-2 text-ink/85">{t.definition}</td>
+            </tr>
           ))}
         </tbody>
       </table>

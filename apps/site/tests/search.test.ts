@@ -59,6 +59,14 @@ describe('scoring and matching', () => {
     assert.ok(exact > hayOnly);
   });
 
+  it('ranks an English sub-line match above a body-only mention', () => {
+    const entries = [
+      entry({ title: '文章甲', sub: '品鉴笔记', hay: 'tannin 单宁 讨论' }),
+      entry({ title: '单宁', sub: 'Tannin · 术语', hay: '单宁 tannin' }),
+    ];
+    assert.equal(matchEntries(entries, 'tannin')[0].title, '单宁');
+  });
+
   it('matches multi-token queries in any order', () => {
     const results = matchEntries(ENTRIES, 'nebbiolo barolo');
     const titles = results.map((r) => r.title);
