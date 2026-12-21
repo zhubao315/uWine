@@ -29,7 +29,7 @@ Blocking item before public brand launch:
 ### P1 · GitHub Public Launch (day 15–30) — delivered in v0.0.1, pending push
 
 - [x] Public repository with bilingual README
-- [x] GitHub Pages site, six core pages
+- [x] GitHub Pages site with the task-oriented six-entry IA (+ Docs/About/404; 569 static pages as of 2026-12-21)
 - [x] CI, Pages, link-check workflows
 - [x] First research report (template with verification caveats)
 

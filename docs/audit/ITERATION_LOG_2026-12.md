@@ -778,3 +778,30 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：`source_ids` 目前只有 2 个来源被种子/资料直接引用（其余来源用于情报采集）；实体坐标 46% 为人工近似（无官方边界数据）；知识数据点 6 条 unverified 仅靠 UI 标签提示。
 
 **下一轮**：R37 仓库工程与文档。
+
+---
+
+## R37 — 仓库工程与文档：README 双语状态块、CHANGELOG、ROADMAP、CONTRIBUTING 对齐现状（2026-12-21）✅
+
+**依据**：提示词 10（仓库工程）；计划第 16 轮。验收：文档链接检查、与实际页数/测试数一致。
+
+**完成**：
+- **文档一致性脚本**（新增 `scripts/docs_check.py`）：一是检查根目录与 `docs/**/*.md` 的全部相对 Markdown 链接（跳过 http/mailto/锚点，忽略代码块）；二是维护 README 中英双语的 `<!-- STATUS:BEGIN -->` 状态块，数值全部来自真实仓库：Python 测试数、站点 Node 测试数、品种 108、产区/法定产区/国家 280、酒庄 59、Schema 13、12 变量、术语 51、侍酒师候选 247，以及有构建产物时的静态页面数 569。`--check` 在断链或状态块过期时失败。
+- **README 双语修正**：删除过时的「6 个核心页」表述，改为任务导向六入口 + Docs/About/404；两版 README 插入同一状态块。
+- **ROADMAP**：P1 的「six core pages」更新为当前任务导向 IA 与 569 个静态页面（2026-12-21）。
+- **CHANGELOG**：Unreleased 新增「2026-12: 20-round product optimization (R22–R41, in progress)」，按轮次概述导航/设计令牌/内容标准/Radar 质量/品种覆盖/Atlas/侍酒师/品鉴实验室/SEO/搜索与关系/术语/Radar 浏览器/性能预算/数据治理。
+- **CONTRIBUTING**：新增生成物同步命令（治理、关系报告、品种覆盖、JS 预算、文档状态块）与 PR 前置检查。
+- **CI**：站点构建后执行 `python3 ../../scripts/docs_check.py --dist dist --check`。
+
+**修改文件**：`scripts/docs_check.py`（新）、`README.md`、`README.zh-CN.md`、`CHANGELOG.md`、`ROADMAP.md`、`CONTRIBUTING.md`、`.github/workflows/ci.yml`、`tests/test_docs_r37.py`（新）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**测试**：
+- Python **657/657** OK（644 + 13）· `pipelines.cli validate` OK · `docs_check.py --dist apps/site/dist --check` OK。
+- 文档测试（13 项）：全库相对链接 0 断链、双语状态块与真实计数一致、静态测试计数与 unittest discovery 相等、Node 测试计数 >0、指标真实（108/280/59/12/51/569）、README 不再声称 6 页、CHANGELOG/ROADMAP/CONTRIBUTING 已更新、CI 在构建后运行文档检查、断链检测/状态块往返/过期检测的机制测试。
+- 未跑 Playwright：本轮无 UI 变更。
+
+**内容质量检查**：状态块由脚本生成而非手写；页数与测试数来自真实产物/源文件；文档链接全量校验；不把规划功能写成已交付。
+
+**遗留问题**：Python 测试数为静态计数（测试中与 discovery 对账）；页面数只在有构建产物时可校验；README 的 v0.0.1 版本号未变。
+
+**下一轮**：R38 CI 与安全加固。

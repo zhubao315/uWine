@@ -7,6 +7,24 @@ follow Semantic Versioning.
 
 ### Added
 
+#### 2026-12: 20-round product optimization (R22–R41, in progress)
+
+- Task-oriented primary navigation (首页 / 学葡萄酒 / 探索产区 / 行业情报 / AI 侍酒师 / 我的酒窖) with Docs/About/Search moved to the footer; 12 Variables stays as the methodology entry.
+- Forest/cream/terracotta/champagne/slate design tokens with light+dark CSS-variable themes and WCAG AA contrast floor (R23).
+- Canonical content standard `docs/knowledge/CONTENT_STANDARDS.md`, honest domain status labels and dynamic library categories (R24).
+- Radar quality engine: URL/title dedupe, date window, summary completeness, status/tier separation (R25).
+- Grape coverage audit + honest gap labels (`来源未载（缺口）`) instead of inferred structure levels (R26).
+- Atlas seven-field profiles for 339 entities with explicit gap/pending states and a resilient map fallback (R27).
+- AI Sommelier: six capability entries separating delivered local rules from the planned model-dialogue lane, plus recommendation explanations (data source / rules / confidence / gaps) (R28).
+- Tasting Lab: structured visual/aroma/palate/finish records, versioned JSON import/export (v3 envelope, v1/v2 compatible), Markdown tasting report and a small-sample guard on the preference profile (R29).
+- Unified SEO metadata: one canonical per page matching the sitemap, complete Open Graph/Twitter tags, Article/BreadcrumbList/DefinedTerm JSON-LD, a real `?q=` search deep link and a generated robots.txt (R30).
+- Global search: diacritic-insensitive matching, multi-token AND ranking, real empty-state suggestions and cross-module related-entity panels (R31).
+- Cross-module relation graph report (`docs/knowledge/RELATION_REPORT.md`) with orphan/dangling accounting (R32).
+- Bilingual glossary lock (51 terms) wired into search and knowledge article annotations (R33).
+- Radar explorer island: search, entity/source filters, timeline/entity/source grouping, keyboard accessible (R34).
+- Measured JS/CSS budgets and lazy-load rules enforced in CI (`docs/performance/JS_BUDGET.md`), reduced-motion hardening (R35).
+- Data governance: schema version registry, generated data dictionary, source/license audit and fact/inference layering checks in CI (`docs/governance/GOVERNANCE_REPORT.md`) (R36).
+
 - Hierarchical map expansion (分级展开): country → macro-region → appellation →
   winery labels/polygons appear by zoom level (auto mode) with manual override
   buttons (自动分级/国家/大区/全部标签). Country markers fly to that country on click.

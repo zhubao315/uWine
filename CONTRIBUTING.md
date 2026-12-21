@@ -16,9 +16,22 @@ python3 -m pipelines.cli validate
 python3 -m unittest discover -s tests -v
 ```
 
+Generated artifacts that must stay in sync (each has `--check`; run `--write` after changing
+the underlying data):
+
+```bash
+python3 scripts/governance_check.py --check
+python3 pipelines/relation_report.py --check
+python3 pipelines/grape_coverage.py --check
+cd apps/site && npm run build && cd ../..
+python3 scripts/js_budget.py --dist apps/site/dist --check
+python3 scripts/docs_check.py --dist apps/site/dist --check
+```
+
 Before opening a PR:
 
 - `npm run build` succeeds (with correct `SITE_BASE` if applicable)
+- `python3 scripts/js_budget.py --dist apps/site/dist --check` and `python3 scripts/docs_check.py --dist apps/site/dist --check` pass
 - `python3 -m pipelines.cli validate` passes
 - `python3 -m unittest discover -s tests -v` passes
 - new data records include `source_id`, `verification_status`, `published_at` / `event_time`
