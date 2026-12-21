@@ -33,7 +33,7 @@ class TestAcceptance(unittest.TestCase):
         self.assertEqual(cov["grapes_with_cluster"], 32)
         self.assertEqual(cov["grapes_with_leaf"], 18)
         self.assertEqual(cov["articles_with_completed_diagram"], 24)
-        self.assertEqual(self.result["rights"]["entries"], 174)
+        self.assertEqual(self.result["rights"]["entries"], 175)
         self.assertEqual(self.result["rights"]["mismatches"], 0)
         self.assertEqual(self.result["variants"]["count"], 59)
 

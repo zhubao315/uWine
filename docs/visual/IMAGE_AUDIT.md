@@ -7,7 +7,7 @@
 - 格式：{"svg": 30, "jpeg": 59, "webp": 59}
 - 状态：{"completed": 30, "recorded": 337, "pending_review": 16}
 - 分类：{"scientific": 30, "editorial": 350, "hero": 3}
-- 许可：{"CC BY-SA 4.0": 109, "CC BY-SA 3.0": 118, "Public domain": 94, "CC BY 4.0": 3, "CC BY 2.0": 13, "CC BY-SA 2.0": 21, "CC0": 15, "CC BY-SA 2.5": 2, "CC BY 3.0": 7, "CC BY-SA 1.0": 1}
+- 许可：{"CC BY-SA 4.0": 109, "CC BY-SA 3.0": 118, "Public domain": 94, "CC BY 4.0": 3, "CC BY 2.0": 13, "CC BY-SA 2.0": 20, "CC0": 15, "CC BY-SA 2.5": 2, "CC BY 3.0": 8, "CC BY-SA 1.0": 1}
 - 硬错误：**0** · 警告：**251**
 
 ## 1. 覆盖率
@@ -18,7 +18,7 @@
 | 葡萄品种 · 叶片图 | 18 | 108 |
 | 知识文章 · 至少一张已完成图解 | 24 | 24 |
 | 产区 · 有图片档案 | 235 | 280 |
-| 酒庄 · 有图片档案 | 0 | 59 |
+| 酒庄 · 有图片档案 | 0 | 60 |
 
 ## 2. 硬错误
 

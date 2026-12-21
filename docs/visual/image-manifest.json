@@ -5506,17 +5506,17 @@
     },
     {
       "id": "atlas-image-region-colchagua",
-      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Yarra_Valley_%281%29.jpg/960px-Yarra_Valley_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Winery_Valle_Colchagua_Chile_-_panoramio_%282%29.jpg/1280px-Winery_Valle_Colchagua_Chile_-_panoramio_%282%29.jpg",
       "title": "region 图片：region-colchagua",
       "alt": "科尔查瓜谷 产区/酒庄图景",
       "category": "editorial",
       "entity_ids": [
         "region:region-colchagua"
       ],
-      "source": "https://commons.wikimedia.org/wiki/File:Yarra_Valley_(1).jpg",
-      "author": "Senning Luk",
-      "license": "CC BY-SA 2.0",
-      "credit": "Senning Luk",
+      "source": "https://commons.wikimedia.org/wiki/File:Winery_Valle_Colchagua_Chile_-_panoramio_(2).jpg",
+      "author": "Hiroki Ogawa",
+      "license": "CC BY 3.0",
+      "credit": "Hiroki Ogawa",
       "usage": "editorial",
       "status": "recorded"
     },

@@ -1,0 +1,209 @@
+{
+  "description": "巴斯克酒庄（Los Vascos）档案：数据来自 DBR Lafite 官方站（dbrlafite.cn）的「品阅」页，坐标为 Peralillo 镇中心近似值（Wikidata Q51095）。官方自述与独立核验分开标注。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-los-vascos",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "巴斯克酒庄",
+        "en": "Los Vascos",
+        "aliases": [
+          "Viña Los Vascos",
+          "巴斯克源自拉菲罗斯柴尔德"
+        ]
+      },
+      "parent_ids": [
+        "region-colchagua"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-los-vascos-official"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          -71.4833,
+          -34.4833
+        ],
+        "centroid_source": "manual-approx (Peralillo 镇中心, Wikidata Q51095 / es.wikipedia; 酒庄精确坐标未公布)",
+        "size_class": "L",
+        "terroir": {
+          "climate": "地中海型；受太平洋降温影响，昼夜温差可达 30°C（官方描述，本站未测量）。",
+          "soil": "火山土：风化花岗岩、黏土与页岩；谷底为花岗岩侵蚀形成的沙与黏土冲积物，另有紧实的火山灰「Tosca」。",
+          "terrain": "卡内腾山（Mount Cañeten）山麓，海拔约 150 米，距海岸约 40 公里，山脊环抱形成中气候。",
+          "human": "18 世纪巴斯克家族开垦；1988 年 DBR Lafite 收购并重整葡萄园与酒窖；获智利可持续发展准则认证，2023 年 12 月加入 B Corp。"
+        },
+        "estates": {
+          "庄园面积": "3,600 公顷",
+          "葡萄园面积": "640 公顷",
+          "海拔": "约 150 米",
+          "距海岸": "约 40 公里",
+          "平均树龄": "部分地块约 15 年；其余 40–50 年；最老约 60 年",
+          "品种构成": "赤霞珠 68% · 佳美娜 9% · 西拉 8% · 霞多丽 5% · 品丽珠 2% · 长相思 2%"
+        },
+        "sustainable": {
+          "certification": "《智利葡萄酒可持续发展准则》认证；2023 年 12 月加入 B Corp（官方自述）。",
+          "practices": [
+            "修剪枝、葡萄梗与果渣堆肥",
+            "BioFiltro 蚯蚓生物过滤处理废水，再用于灌溉",
+            "滴灌与绿色采收"
+          ]
+        },
+        "masterclass": {
+          "source": "巴斯克酒庄官方站 dbrlafite.cn「品阅」页（2026-12-21 访问）；坐标为 Peralillo 镇中心近似值，非酒庄精确位置。",
+          "stats": [
+            {
+              "label": "葡萄园面积",
+              "value": "640 公顷",
+              "qualifier": "庄园共 3,600 公顷"
+            },
+            {
+              "label": "主要品种",
+              "value": "6 种",
+              "qualifier": "赤霞珠占 68%"
+            },
+            {
+              "label": "距海岸",
+              "value": "40 公里",
+              "qualifier": "太平洋降温效应"
+            },
+            {
+              "label": "昼夜温差",
+              "value": "可达 30°C",
+              "qualifier": "官方描述，非本站测量"
+            }
+          ],
+          "soils": [
+            {
+              "zone": "风化花岗岩",
+              "text": "山麓高处（El Mirador、Santa Lucia）由官方描述为特别适宜复杂而持久的葡萄酒。"
+            },
+            {
+              "zone": "黏土与页岩",
+              "text": "官方页列出的两大类土壤。"
+            },
+            {
+              "zone": "谷底冲积物",
+              "text": "附近花岗岩山体侵蚀形成的沙与黏土。"
+            },
+            {
+              "zone": "Tosca",
+              "text": "经河流搬运的坚硬火山灰，随时间变得紧实。"
+            }
+          ],
+          "history_points": [
+            "18 世纪：巴斯克家族在智利中部开垦葡萄。",
+            "1988 年：拉菲罗斯柴尔德男爵酒业（DBR Lafite）收购，是首批在智利收购葡萄园的欧洲家族之一。",
+            "1990 年代初：葡萄园大面积重新栽种，酒窖修复。",
+            "2023 年 12 月：加入 B Corp。"
+          ],
+          "quality_control": "官方自述：红葡萄酒短冷浸渍后在 25°C 浸渍 20–25 天，再依年份在大桶或橡木桶陈酿；白葡萄酒低温（15°C）发酵至少 20 天并搅泥陈年。此为酒庄自述，本站未独立测量。",
+          "grapes_note": "赤霞珠为标志品种；官方页称其在科查瓜谷展现出不同于波尔多的个性，并采用波尔多传统酿造与陈年法。",
+          "styles_note": "官方列出的系列：巴斯克瞰御、巴斯克十世、巴斯克科洛、巴斯克洽谷（有机）、巴斯克源自拉菲罗斯柴尔德。具体酒款与年份以官方目录为准。"
+        },
+        "wines": [
+          {
+            "name_zh": "巴斯克瞰御",
+            "grapes": "以赤霞珠为主（官方未给比例）",
+            "winemaking": "卡内腾地块分罐酿造；4,000 升大橡木桶陈酿；轻柔淋皮与发酵后浸渍。"
+          },
+          {
+            "name_zh": "巴斯克十世",
+            "grapes": "赤霞珠（El Fraile 老藤）与西拉（El Mirador 坡地）混酿",
+            "winemaking": "Tonnellerie des Domaines 橡木桶陈酿 18 个月；官方称适合长期窖藏。"
+          },
+          {
+            "name_zh": "巴斯克科洛（珍藏系列）",
+            "grapes": "赤霞珠 / 佳美娜 / 西拉 / 品丽珠（分款）",
+            "winemaking": "木桶陈酿约 12 个月；赤霞珠来自圣卢西亚山麓，官方称转色到成熟可达 75 天。"
+          },
+          {
+            "name_zh": "巴斯克洽谷（有机系列）",
+            "grapes": "赤霞珠（佩拉利约有机地块）与长相思（圣安东尼奥海岸山谷）",
+            "winemaking": "赤霞珠浸渍 15 天并以水泥桶陈酿；长相思低温发酵保香。"
+          },
+          {
+            "name_zh": "巴斯克源自拉菲罗斯柴尔德",
+            "grapes": "单一品种系列（官方列举含长相思）",
+            "winemaking": "清晨采摘、低温发酵、不锈钢容器陈酿，酒泥陈酿增添质感。"
+          }
+        ],
+        "wines_source": "巴斯克酒庄官方站 dbrlafite.cn「品阅」页（2026-12-21 访问）。未记录价格、评分或奖项；只在官方页明确提及时收录。",
+        "official_url": "https://dbrlafite.cn/domaines/%e5%b7%b4%e6%96%af%e5%85%8b%e9%85%92%e5%ba%84/",
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以 Peralillo 镇中心近似坐标生成的示意范围（约 3 km 半径），不是酒庄边界或葡萄园范围。",
+          "approx_radius_km": 3,
+          "polygon": [
+            [
+              -71.4573,
+              -34.4833
+            ],
+            [
+              -71.4608,
+              -34.4733
+            ],
+            [
+              -71.4703,
+              -34.466
+            ],
+            [
+              -71.4833,
+              -34.4633
+            ],
+            [
+              -71.4963,
+              -34.466
+            ],
+            [
+              -71.5058,
+              -34.4733
+            ],
+            [
+              -71.5093,
+              -34.4833
+            ],
+            [
+              -71.5058,
+              -34.4933
+            ],
+            [
+              -71.4963,
+              -34.5006
+            ],
+            [
+              -71.4833,
+              -34.5033
+            ],
+            [
+              -71.4703,
+              -34.5006
+            ],
+            [
+              -71.4608,
+              -34.4933
+            ],
+            [
+              -71.4573,
+              -34.4833
+            ]
+          ]
+        },
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "Wikidata Q51095 (Peralillo) 近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "官方自述待独立复核"
+          }
+        }
+      },
+      "notes": "官方自述为主：名称、历史、面积、品种与酒款来自 DBR Lafite 官方站；独立来源（es.wikipedia「Viña Los Vascos」、Wikidata Q51095）只确认位于智利佩拉利约/科查瓜谷。官方站图片受版权保护，本站未复制；如需查看请访问官方页面。"
+    }
+  ]
+}

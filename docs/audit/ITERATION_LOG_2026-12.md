@@ -1546,3 +1546,17 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - 国旗 `aria-hidden="true"`：国家名称已是文本，不重复朗读。
 - 测试：Node 6 项（转换、非法输入、26 国覆盖、唯一性、特殊代码）、Python 8 项（代码表、页面接入、无外部旗帜图床、构建产物 26 面旗与法国页 FR）；Playwright 明 1440 / 暗 390 各 6 项通过。
 - 903 Python 测试 OK · 176 Node 测试 OK · 构建 569 页 · 内链 0 断链。
+
+---
+
+## 维护（R61 后）— 新增酒庄：巴斯克酒庄（Los Vascos，智利科尔查瓜）（2026-12-21）
+
+按用户要求，从 DBR Lafite 官方站采集巴斯克酒庄信息并更新到 uWine 的产区与酒庄档案。
+
+- **新酒庄档案** `data/seed/wineries-vascos.json`（`winery-los-vascos`，母产区 `region-colchagua`）：名称/别名、风土四维、庄园面积 3,600 公顷（640 公顷葡萄园）、海拔约 150 米、距海岸 40 公里、六个主要品种、树龄、历史（18 世纪巴斯克家族 → 1988 年 DBR Lafite 收购 → 2023 B Corp）、可持续认证，以及官方列出的 5 个酒款系列与工艺摘要。
+- **来源登记**：新增 `src-los-vascos-official`（dbrlafite.cn，B 级权威，许可 restricted，只允许 fact/summary/link）。
+- **图片**：官方站图片受版权保护，未复制；酒庄页显示明确占位并链接到官方页面。Commons 上没有 Los Vascos 的授权图片。
+- **修正错误图片**：`region-colchagua` 原先登记的是一张 **Yarra Valley（澳大利亚）** 照片，与科尔查瓜无关 → 换成 Commons 上真实的科尔查瓜酒庄照片（Hiroki Ogawa，CC BY 3.0），版权台账同步核对。
+- **坐标**：Peralta/Peralillo 镇中心近似（Wikidata Q51095），明确标 manual-approx，酒庄精确位置未公布；示意范围标注 `schematic_not_official_boundary`。
+- **数据口径**：官方自述与独立核验分开；`verification_status: pending`，不把酒庄宣传当作第三方证实；不收录价格/评分/奖项。
+- **计数更新**：酒庄 59→60，Atlas 实体 339→340，关系边 416→417；相关测试与生成报告同步（903 Python 测试 OK · 176 Node 测试 OK · 570 页构建 · 0 断链）。

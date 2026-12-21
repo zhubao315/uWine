@@ -6,7 +6,7 @@
 # C = social/forum leads only; must be re-verified before publication
 
 version: 2
-updated: 2026-12-16
+updated: 2026-12-21
 
 sources:
   - source_id: src-oiv
@@ -254,3 +254,21 @@ sources:
       introduction 2025-03, BetterWine archive materials). Treated as leads: every
       derived profile stays verification_status=pending with self-reported figures
       labeled; never published as verified until cross-checked against official sources.
+
+  - source_id: src-los-vascos-official
+    name: 巴斯克酒庄（DBR Lafite 官方站）
+    domain: dbrlafite.cn
+    type: commercial_service
+    authority_level: B
+    license_status: restricted
+    allowed_use: [fact, summary, link]
+    collection_method: manual
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      酒庄官方自述（面积、品种、土壤、历史、酒款、可持续认证）。只用于酒庄档案的
+      fact/summary/link；官方图片受版权保护，未复制进仓库。官方自述与独立核验分开
+      标注，坐标为 Peralillo 镇中心近似值。

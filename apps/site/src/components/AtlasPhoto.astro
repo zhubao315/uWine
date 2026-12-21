@@ -17,9 +17,12 @@ interface Props {
   /** Optional parent-region link shown in the placeholder (wineries only). */
   parentHref?: string;
   parentLabel?: string;
+  /** Official page (only when the entity record declares one). */
+  officialHref?: string;
+  officialLabel?: string;
 }
 
-const { name, typeLabel, image, parentHref, parentLabel } = Astro.props;
+const { name, typeLabel, image, parentHref, parentLabel, officialHref, officialLabel = '官方页面 ↗' } = Astro.props;
 ---
 
 {image ? (
@@ -52,6 +55,11 @@ const { name, typeLabel, image, parentHref, parentLabel } = Astro.props;
       {parentHref && parentLabel && (
         <a class="text-xs font-semibold text-vine-dark underline underline-offset-2 hover:text-ink" href={parentHref}>
           查看母产区 {parentLabel} 档案 →
+        </a>
+      )}
+      {officialHref && (
+        <a class="text-xs font-semibold text-vine-dark underline underline-offset-2 hover:text-ink" href={officialHref} target="_blank" rel="noopener noreferrer">
+          {officialLabel}
         </a>
       )}
     </div>

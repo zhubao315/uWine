@@ -140,6 +140,8 @@ export interface RegionEntity {
       profile?: { status: string; note?: string };
     };
     estates?: Record<string, string | number>;
+    /** Official page for this entity (used when no licensed photo exists). */
+    official_url?: string;
     sustainable?: { certification?: string; practices?: string[] };
     masterclass?: {
       source?: string;
@@ -780,8 +782,9 @@ export function getWineries(): RegionEntity[] {
   const tenga = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-germany-tengan.json', { entities: [] }).entities;
   const jumilla = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-jumilla.json', { entities: [] }).entities;
   const zhubao = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-zhubao.json', { entities: [] }).entities;
+  const vascos = readJson<{ entities: RegionEntity[] }>('data/seed/wineries-vascos.json', { entities: [] }).entities;
   const merged = new Map<string, RegionEntity>();
-  for (const w of [...base, ...more, ...tenga, ...jumilla, ...zhubao]) merged.set(w.id, w);
+  for (const w of [...base, ...more, ...tenga, ...jumilla, ...zhubao, ...vascos]) merged.set(w.id, w);
   return [...merged.values()];
 }
 

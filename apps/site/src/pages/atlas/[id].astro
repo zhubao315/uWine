@@ -137,6 +137,8 @@ const profileHeading = entity.entity_type === 'winery' ? '酒庄档案字段' : 
     image={image ?? null}
     parentHref={parentHref}
     parentLabel={parentLabel}
+    officialHref={a.official_url}
+    officialLabel="官方页面与图片 ↗（图片版权归官方，本站不转载）"
   />
 
   <section class="mt-8" aria-label={`${entity.name.zh}地图`}>

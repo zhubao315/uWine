@@ -4,7 +4,7 @@
     "generated_by": "scripts/image_rights.py --write",
     "generated_at": "2026-12-21",
     "source": "Wikimedia Commons API (extmetadata)",
-    "entries": 174,
+    "entries": 175,
     "note": "逐图核对记录许可与 Commons 元数据；不下载图片，不改动原图。"
   },
   "entries": {
@@ -1855,6 +1855,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AWillamette_Valley_Vineyards.jpg"
+    },
+    "File:Winery Valle Colchagua Chile - panoramio (2).jpg": {
+      "recorded_in": "images.json:region-colchagua",
+      "recorded_license": "CC BY 3.0",
+      "recorded_credit": "Hiroki Ogawa",
+      "commons_license": "CC BY 3.0",
+      "artist": "Hiroki Ogawa",
+      "artist_user": null,
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AWinery_Valle_Colchagua_Chile_-_panoramio_%282%29.jpg"
     },
     "File:Yantai2017.jpg": {
       "recorded_in": "images.json:appellation-yantai",
