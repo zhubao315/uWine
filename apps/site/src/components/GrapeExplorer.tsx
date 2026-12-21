@@ -241,15 +241,20 @@ export default function GrapeExplorer({
           return (
             <article key={g.id} className="overflow-hidden rounded-lg border border-sun bg-white/70">
               {img ? (
-                <img
-                  src={img.webp_url ? `${base}${img.webp_url.replace(/^\//, '')}` : img.local_url ? `${base}${img.local_url.replace(/^\//, '')}` : img.thumb_url}
-                  alt={`${g.zh}${imgKind === 'leaf' ? '叶片' : '果串'}`}
-                  loading="lazy"
-                  decoding="async"
-                  width={img.width}
-                  height={img.height}
-                  className="h-36 w-full object-cover"
-                />
+                <figure>
+                  <img
+                    src={img.webp_url ? `${base}${img.webp_url.replace(/^\//, '')}` : img.local_url ? `${base}${img.local_url.replace(/^\//, '')}` : img.thumb_url}
+                    alt={`${g.zh}${imgKind === 'leaf' ? '叶片' : '果串'}`}
+                    loading="lazy"
+                    decoding="async"
+                    width={img.width}
+                    height={img.height}
+                    className="h-36 w-full object-cover"
+                  />
+                  <figcaption className="px-2 pt-1 text-[10px] text-ink/72">
+                    图片：{img.credit} · {img.license}
+                  </figcaption>
+                </figure>
               ) : (
                 <div className="flex h-36 flex-col items-center justify-center gap-1 border-b border-dashed border-sun bg-parchment/40 px-3 text-center" aria-label={`${g.zh}尚无已核图片`}>
                   <svg width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" className="text-ink/72">

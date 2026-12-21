@@ -1398,3 +1398,35 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：未做读屏软件人工测试（环境无读屏）；颜色对比度另由既有对比度测试覆盖，不在本审计范围。
 
 **下一轮**：R58 版权与来源治理。
+
+---
+
+## R58 — 版权与来源治理：Commons 元数据核对台账 + 署名修复 + 许可政策（2026-12-21）✅
+
+**依据**：新一批 20 轮之第 17 轮（版权与来源）。验收：来源、许可、署名完整，可离线复核。
+
+**完成**：
+- **Commons 元数据核对**（新增 `scripts/image_rights.py`）：对 174 张已登记 Commons 图片批量查询官方 `extmetadata`，逐图比较「我们记录的许可」与 Commons 公布的许可、解析作者、检测 NC/ND。结果写入 `data/seed/image-attribution.json`：
+  - **174 条 · 0 处许可不一致**（记录是准确的）；
+  - **1 条作者未提供**（Sancerre）→ 明确记录原因并只署名来源页，不编造作者；
+  - `--check` 完全离线：台账覆盖全部登记图片、许可一致且在白名单内、禁止出现 NC/ND。
+- **署名修复**：15 处占位/无效署名（`Unknown author Unknown author`、`No machine-readable author…`、`User:X`、`Wikimedia Commons contributors`）按 Commons 解析结果改为可读作者（如 Luidger、ScottDavis、T.o.m.~commonswiki）或明确「Unknown author（Wikimedia Commons）」；品种卡片现在逐图显示「图片：作者 · 许可」。
+- **可见署名补全**：首页 Hero 署名从「仅 sm 以上绝对定位」改为所有视口常显的图注；知识文章图解图注补作者「uWine Knowledge Team · CC BY-SA 4.0」；酒庄图库注明「许可未登记，不得转载或再利用」。
+- **许可政策**（新增 `docs/visual/IMAGE_LICENSING.md`）：资产分类与许可、署名格式、Commons 核对、商业使用、已知缺口（根目录尚无 LICENSE、1 张作者缺失、235 张外链未自托管）、更正与下架流程、检查命令；明示不是法律意见。
+- **CI**：新增 `image_rights.py --check` 与 `image_variants.py --check`。
+
+**修改文件**：`scripts/image_rights.py`（新）、`data/seed/image-attribution.json`（新）、`data/seed/images.json`、`data/seed/grape-images.json`、`scripts/image_audit.py`（无逻辑变更，清单重生成）、`docs/visual/image-manifest.json`、`docs/visual/IMAGE_AUDIT.md`、`docs/visual/IMAGE_LICENSING.md`（新）、`docs/visual/ALT_AUDIT.md`、`apps/site/src/pages/index.astro`、`apps/site/src/components/GrapeExplorer.tsx`、`apps/site/src/pages/knowledge/[id].astro`、`apps/site/src/pages/atlas/[id].astro`、`.github/workflows/ci.yml`、`tests/test_image_rights_r58.py`（新）、`README.md`、`README.zh-CN.md`（状态块计数）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：首页封面署名在手机上也可见；品种卡片带逐图署名；知识图解与酒庄图库的版权说明更完整。
+
+**测试**：
+- Python **874/874** OK（861 + 13）· 图片审计 383 条 0 硬错误 · 权利台账离线检查 OK（1 条已记录警告）· 无障碍审计 569 页 0 问题。
+- `astro check` 0 错误 0 警告（10 hints）· 构建 **569 页** · 内链 **28,855** 0 断链。
+- 版权测试（13 项）：台账覆盖 174 张、离线通过、唯一作者缺失、无许可不符/禁用许可、许可归一化、占位署名清除、卡片署名、Hero 常显、图解作者、酒庄图库权利说明、政策文档关键条款、CI 检查、离线检查无网络。
+- Playwright 明/暗 × 1440/390 共 4 组合 × 8 项 = **32/32 通过**：Hero 署名可见且含许可、品种卡片署名可见且含许可、图解作者、酒庄图库权利说明、横向溢出 0、JS 错误 0。
+
+**内容质量检查**：许可以 Commons 官方元数据为准；作者缺失如实记录；不声称完成法律审查；不把外链展示当作再分发授权。
+
+**遗留问题**：仓库根目录仍无 LICENSE（需所有者决定）；1 张图片作者不可考；235 张图片仍为外链；未做法律意见。
+
+**下一轮**：R59 全站视觉一致性 QA。

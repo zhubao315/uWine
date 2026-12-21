@@ -33,6 +33,10 @@ jobs:
         run: python scripts/generate_feature_status.py --check
       - name: Image assets audit (manifest, licenses, duplicates, alt)
         run: python scripts/image_audit.py --check
+      - name: Image rights ledger (offline Commons verification)
+        run: python scripts/image_rights.py --check
+      - name: Image WebP variants
+        run: python scripts/image_variants.py --check
       - name: Data governance (schemas, licenses, fact/inference layering)
         run: python scripts/governance_check.py --check
       - name: Run tests

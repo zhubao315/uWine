@@ -10,7 +10,7 @@
     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Margaux_Eglise.jpg/960px-Margaux_Eglise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page_url": "https://commons.wikimedia.org/wiki/File:Margaux_Eglise.jpg",
     "license": "CC BY-SA 3.0",
-    "credit": "No machine-readable author provided. Luidger assumed (based on copyright claims).",
+    "credit": "Luidger（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Margaux"
   },
   "appellation-saint-estephe": {
@@ -24,7 +24,7 @@
     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/%C3%89glise_de_Saint-Julien-Beychevelle.jpg/960px-%C3%89glise_de_Saint-Julien-Beychevelle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_de_Saint-Julien-Beychevelle.jpg",
     "license": "CC BY-SA 3.0",
-    "credit": "User:Symac",
+    "credit": "Symac（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Saint-Julien-Beychevelle"
   },
   "appellation-pessac-leognan": {
@@ -507,28 +507,28 @@
     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/TTB_Map_Napa_Valley_AVA.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "page_url": "https://commons.wikimedia.org/wiki/File:TTB_Map_Napa_Valley_AVA.png",
     "license": "Public domain",
-    "credit": "Unknown author Unknown author",
+    "credit": "Unknown author（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Oakville_AVA"
   },
   "appellation-rutherford": {
     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/TTB_Map_Napa_Valley_AVA.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "page_url": "https://commons.wikimedia.org/wiki/File:TTB_Map_Napa_Valley_AVA.png",
     "license": "Public domain",
-    "credit": "Unknown author Unknown author",
+    "credit": "Unknown author（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Rutherford_AVA"
   },
   "appellation-howell-mountain": {
     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/TTB_Map_Napa_Valley_AVA.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "page_url": "https://commons.wikimedia.org/wiki/File:TTB_Map_Napa_Valley_AVA.png",
     "license": "Public domain",
-    "credit": "Unknown author Unknown author",
+    "credit": "Unknown author（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Howell_Mountain_AVA"
   },
   "appellation-stags-leap": {
     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/TTB_Map_Napa_Valley_AVA.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "page_url": "https://commons.wikimedia.org/wiki/File:TTB_Map_Napa_Valley_AVA.png",
     "license": "Public domain",
-    "credit": "Unknown author Unknown author",
+    "credit": "Unknown author（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Stags_Leap_District_AVA"
   },
   "appellation-russian-river-valley": {
@@ -661,7 +661,7 @@
     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/NZ-Martinborough.jpg/960px-NZ-Martinborough.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page_url": "https://commons.wikimedia.org/wiki/File:NZ-Martinborough.jpg",
     "license": "CC BY-SA 3.0",
-    "credit": "User:Lanma726",
+    "credit": "Lanma726（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Martinborough"
   },
   "appellation-alto-maipo": {
@@ -885,7 +885,7 @@
     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Sancerre_france.jpg/960px-Sancerre_france.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page_url": "https://commons.wikimedia.org/wiki/File:Sancerre_france.jpg",
     "license": "CC BY-SA 3.0",
-    "credit": "Wikimedia Commons contributors",
+    "credit": "Wikimedia Commons contributors（作者未提供）",
     "source_page": "https://en.wikipedia.org/wiki/Sancerre"
   },
   "region-sauternes": {
@@ -1060,14 +1060,14 @@
     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/McLaren_Vale.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "page_url": "https://commons.wikimedia.org/wiki/File:McLaren_Vale.jpg",
     "license": "Public domain",
-    "credit": "User:Itsonlyme",
+    "credit": "Itsonlyme（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/McLaren_Vale"
   },
   "region-tasmania": {
     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Flag_of_Tasmania.svg/960px-Flag_of_Tasmania.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Tasmania.svg",
     "license": "Public domain",
-    "credit": "Unknown author (Proclaimed by Sir Frederick Weld)",
+    "credit": "Unknown author（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Tasmania"
   },
   "region-maule": {
@@ -1375,7 +1375,7 @@
     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Panoramica_bueu_1.jpg/960px-Panoramica_bueu_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page_url": "https://commons.wikimedia.org/wiki/File:Panoramica_bueu_1.jpg",
     "license": "Public domain",
-    "credit": "No machine-readable author provided. Triart3d assumed (based on copyright claims).",
+    "credit": "Triart3d（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/R%C3%ADas_Baixas"
   },
   "region-douro": {
@@ -1452,7 +1452,7 @@
     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/TTB_Map_Napa_Valley_AVA.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "page_url": "https://commons.wikimedia.org/wiki/File:TTB_Map_Napa_Valley_AVA.png",
     "license": "Public domain",
-    "credit": "Unknown author Unknown author",
+    "credit": "Unknown author（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Napa_Valley_AVA"
   },
   "region-sonoma": {
@@ -1487,7 +1487,7 @@
     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Tanunda.jpg/960px-Tanunda.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page_url": "https://commons.wikimedia.org/wiki/File:Tanunda.jpg",
     "license": "CC BY-SA 3.0",
-    "credit": "No machine-readable author provided. ScottDavis assumed (based on copyright claims).",
+    "credit": "ScottDavis（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Barossa_Valley"
   },
   "region-margaret-river": {
@@ -1529,7 +1529,7 @@
     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/RipponVineyard.jpg/960px-RipponVineyard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "page_url": "https://commons.wikimedia.org/wiki/File:RipponVineyard.jpg",
     "license": "Public domain",
-    "credit": "User: (WT-shared) ED01 at wts wikivoyage",
+    "credit": "(WT-shared) ED01 at wts wikivoyage（Wikimedia Commons）",
     "source_page": "https://en.wikipedia.org/wiki/Central_Otago_wine_region"
   },
   "region-hawkes-bay": {

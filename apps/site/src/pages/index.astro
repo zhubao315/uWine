@@ -114,16 +114,16 @@ const domains = [
         无需账号；品鉴与酒窖记录只存本机浏览器
       </p>
     </div>
-    {heroImg && (
-      <p class="absolute bottom-3 right-4 hidden text-[10px] text-[#F4F0E7]/75 sm:block">
-        封面：圣埃米利昂葡萄园航拍 ·
-        <a class="underline hover:text-[#F4F0E7]" href={heroImg.page_url} target="_blank" rel="noopener noreferrer">
-          {heroImg.license} · {heroImg.credit}
-        </a>
-        （Wikimedia Commons）
-      </p>
-    )}
   </section>
+  {heroImg && (
+    <p class="mt-1 text-right text-[10px] text-ink/75">
+      封面：圣埃米利昂葡萄园航拍 ·
+      <a class="underline hover:text-vine-dark" href={heroImg.page_url} target="_blank" rel="noopener noreferrer">
+        {heroImg.license} · {heroImg.credit}
+      </a>
+      （Wikimedia Commons）
+    </p>
+  )}
 
   <section class="mt-14" aria-labelledby="tasks-heading">
     <SectionHeading id="tasks-heading" title="你想先做什么？" meta="按任务进入，而不是按模块找入口" />
