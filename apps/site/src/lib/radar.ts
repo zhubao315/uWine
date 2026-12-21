@@ -111,6 +111,75 @@ export function sourceOptions(items: RadarItemLite[]): Array<{ id: string; label
   return [...map.values()].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
 
+export interface DailyCount {
+  day: string;
+  count: number;
+}
+
+/** Items per day, chronological, only days that actually have items. */
+export function dailyCounts(items: RadarItemLite[]): DailyCount[] {
+  const map = new Map<string, number>();
+  for (const item of items) {
+    const day = itemDay(item);
+    if (day === '日期未提供') continue;
+    map.set(day, (map.get(day) ?? 0) + 1);
+  }
+  return [...map.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .map(([day, count]) => ({ day, count }));
+}
+
+export interface SourceTypeStyle {
+  shape: string;
+  cls: string;
+}
+
+/**
+ * Shape + colour per registry source type. Shape carries the meaning, so the
+ * badge survives colour-blindness and greyscale printing.
+ */
+export const SOURCE_TYPE_STYLES: Record<string, SourceTypeStyle> = {
+  官方机构: { shape: '●', cls: 'bg-vine-dark text-ivory' },
+  产区机构: { shape: '◉', cls: 'bg-vine/20 text-vine-dark' },
+  赛事机构: { shape: '★', cls: 'bg-parchment text-ink border border-sun' },
+  专业媒体: { shape: '■', cls: 'bg-sun text-ink' },
+  商业服务: { shape: '◆', cls: 'bg-terracotta/20 text-ink' },
+  发现源: { shape: '▲', cls: 'bg-sky/40 text-ink' },
+  其他来源: { shape: '·', cls: 'bg-parchment text-ink border border-sun' },
+};
+
+export function sourceTypeStyle(label?: string): SourceTypeStyle {
+  return (label && SOURCE_TYPE_STYLES[label]) || SOURCE_TYPE_STYLES['其他来源'];
+}
+
+export interface RadarDigest {
+  total: number;
+  days: DailyCount[];
+  span: string;
+  entities: number;
+  sourceTypes: Array<{ label: string; count: number }>;
+}
+
+/** Real counts only: no scores, no trend direction, no forecast. */
+export function radarDigest(items: RadarItemLite[]): RadarDigest {
+  const days = dailyCounts(items);
+  const entityIds = new Set(items.flatMap((i) => i.entities.map((e) => e.id)));
+  const typeMap = new Map<string, number>();
+  for (const item of items) {
+    const label = item.source_type_label ?? '其他来源';
+    typeMap.set(label, (typeMap.get(label) ?? 0) + 1);
+  }
+  return {
+    total: items.length,
+    days,
+    span: days.length ? `${days[0].day} – ${days[days.length - 1].day}` : '无日期',
+    entities: entityIds.size,
+    sourceTypes: [...typeMap.entries()]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([label, count]) => ({ label, count })),
+  };
+}
+
 export function filterRadarItems(items: RadarItemLite[], filters: RadarFilters): RadarItemLite[] {
   const q = normalizeRadarQuery(filters.query ?? '');
   return items.filter((item) => {

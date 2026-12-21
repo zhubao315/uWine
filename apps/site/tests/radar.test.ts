@@ -7,6 +7,9 @@ import {
   isFocusItem,
   itemDay,
   radarStats,
+  dailyCounts,
+  radarDigest,
+  sourceTypeStyle,
   sourceOptions,
   type RadarItemLite,
 } from '../src/lib/radar.ts';
@@ -108,5 +111,44 @@ describe('radar options', () => {
     assert.deepEqual(entityOptions(ITEMS)[0], { id: 'region-bordeaux', label: '波尔多', count: 2 });
     assert.equal(sourceOptions(ITEMS)[0].label, 'Decanter');
     assert.equal(sourceOptions(ITEMS)[0].count, 3);
+  });
+});
+
+describe('radar digest', () => {
+  it('counts items per real day, chronological, skipping undated entries', () => {
+    assert.deepEqual(dailyCounts([...ITEMS, item({ item_id: 'undated', published_at: null, captured_at: undefined })]), [
+      { day: '2026-12-18', count: 1 },
+      { day: '2026-12-19', count: 1 },
+      { day: '2026-12-20', count: 2 },
+    ]);
+  });
+
+  it('summarizes only measured facts (no trend or score field)', () => {
+    const digest = radarDigest(ITEMS);
+    assert.deepEqual(Object.keys(digest).sort(), ['days', 'entities', 'sourceTypes', 'span', 'total']);
+    assert.equal(digest.total, 4);
+    assert.equal(digest.span, '2026-12-18 – 2026-12-20');
+    assert.equal(digest.entities, 3);
+  });
+
+  it('groups source types by registry label', () => {
+    const digest = radarDigest([
+      item({ item_id: 'a', source_type_label: '专业媒体' }),
+      item({ item_id: 'b', source_type_label: '专业媒体' }),
+      item({ item_id: 'c', source_type_label: '官方机构' }),
+    ]);
+    assert.deepEqual(digest.sourceTypes, [
+      { label: '专业媒体', count: 2 },
+      { label: '官方机构', count: 1 },
+    ]);
+  });
+
+  it('maps source types to shapes, with a neutral fallback', () => {
+    assert.equal(sourceTypeStyle('官方机构').shape, '●');
+    assert.equal(sourceTypeStyle('专业媒体').shape, '■');
+    assert.equal(sourceTypeStyle('发现源').shape, '▲');
+    assert.equal(sourceTypeStyle('赛事机构').shape, '★');
+    assert.equal(sourceTypeStyle('未知类型').shape, '·');
+    assert.equal(sourceTypeStyle(undefined).shape, '·');
   });
 });

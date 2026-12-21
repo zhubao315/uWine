@@ -5,8 +5,10 @@ import {
   filterRadarItems,
   groupRadarItems,
   isFocusItem,
+  radarDigest,
   radarStats,
   sourceOptions,
+  sourceTypeStyle,
   type RadarGroupMode,
   type RadarItemLite,
 } from '../lib/radar';
@@ -37,6 +39,8 @@ export default function RadarExplorer({ items, base }: Props) {
   const entities = useMemo(() => entityOptions(items), [items]);
   const sources = useMemo(() => sourceOptions(items), [items]);
   const stats = useMemo(() => radarStats(items), [items]);
+  const digest = useMemo(() => radarDigest(items), [items]);
+  const maxDay = Math.max(1, ...digest.days.map((d) => d.count));
   const filtered = useMemo(
     () => filterRadarItems(items, { query, entityId, sourceId, onlyFocus }),
     [items, query, entityId, sourceId, onlyFocus],
@@ -57,6 +61,41 @@ export default function RadarExplorer({ items, base }: Props) {
 
   return (
     <div data-radar-explorer>
+      <div className="rounded-lg border border-sun bg-white/60 p-4" data-radar-digest>
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 className="font-display text-base font-bold text-ink">采集概览（真实计数）</h3>
+          <p className="text-xs text-ink/75">{digest.total} 条 · {digest.span} · 涉及实体 {digest.entities} 个</p>
+        </div>
+        <div className="mt-2 flex items-end gap-1" role="img" aria-label={`每日采集条数：${digest.days.map((d) => `${d.day} ${d.count} 条`).join('；')}`}>
+          {digest.days.map((d) => (
+            <div key={d.day} className="flex min-w-0 flex-1 flex-col items-center gap-1" title={`${d.day}：${d.count} 条`}>
+              <span className="h-12 flex w-full items-end">
+                <span
+                  className="w-full rounded-t bg-vine/60"
+                  style={{ height: `${Math.max(8, Math.round((d.count / maxDay) * 48))}px` }}
+                  aria-hidden="true"
+                ></span>
+              </span>
+              <span className="text-[9px] leading-none text-ink/72" aria-hidden="true">{d.day.slice(5)}</span>
+            </div>
+          ))}
+        </div>
+        <p className="mt-1 text-[11px] text-ink/72">
+          仅为每日条目数（采集线索），不是趋势判断、热度或重要性评分；无可靠数据时不绘制市场/价格趋势。
+        </p>
+        <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-ink/78" aria-label="来源类型分布">
+          {digest.sourceTypes.map((t) => {
+            const style = sourceTypeStyle(t.label);
+            return (
+              <li key={t.label} className="flex items-center gap-1">
+                <span aria-hidden="true" className={`rounded px-1 font-bold ${style.cls}`}>{style.shape}</span>
+                {t.label} {t.count}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+
       <div className="rounded-lg border border-sun bg-white/60 p-4">
         <div className="grid gap-3 md:grid-cols-4">
           <label className="text-xs font-semibold text-ink/80 md:col-span-2">
@@ -162,7 +201,12 @@ export default function RadarExplorer({ items, base }: Props) {
                       {isFocusItem(item) && <span data-focus-badge className="rounded bg-success px-1.5 py-0.5 text-ivory">重点线索</span>}
                     </span>
                   </div>
-                  <p className="mt-0.5 text-xs text-ink/75">
+                  <p className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-ink/75">
+                    {item.source_type_label && (
+                      <span className={`rounded px-1 font-bold ${sourceTypeStyle(item.source_type_label).cls}`} aria-label={`来源类型：${item.source_type_label}`}>
+                        <span aria-hidden="true">{sourceTypeStyle(item.source_type_label).shape}</span> {item.source_type_label}
+                      </span>
+                    )}
                     {item.publisher} · {item.published_at?.slice(0, 10) || '发布时间未提供'}
                     {' · '}来源 {item.source_label ?? item.publisher}
                     {item.source_type_label ? `（${item.source_type_label}${item.authority_level ? ` · 权威等级 ${item.authority_level}` : ''}）` : ''}
