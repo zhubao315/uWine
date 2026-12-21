@@ -2,7 +2,7 @@
   "meta": {
     "generated_by": "scripts/image_audit.py",
     "note": "派生清单：来源、许可与署名以 data/seed 中的原始登记为准；本文件不得手工编辑。",
-    "assets": 401
+    "assets": 402
   },
   "assets": [
     {
@@ -6013,6 +6013,22 @@
       "author": "Wo st 01",
       "license": "CC BY-SA 3.0 de",
       "credit": "Wo st 01",
+      "usage": "editorial",
+      "status": "recorded"
+    },
+    {
+      "id": "atlas-image-winery-clos-mogador",
+      "external_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Gratallops_-_Clos_Mogador_-_Cep.JPG/1280px-Gratallops_-_Clos_Mogador_-_Cep.JPG",
+      "title": "winery 图片：winery-clos-mogador",
+      "alt": "克洛斯·莫加多酒庄 产区/酒庄图景",
+      "category": "editorial",
+      "entity_ids": [
+        "winery:winery-clos-mogador"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Gratallops_-_Clos_Mogador_-_Cep.JPG",
+      "author": "Lohen11 - Josep Renalias",
+      "license": "CC BY-SA 3.0",
+      "credit": "Lohen11 - Josep Renalias",
       "usage": "editorial",
       "status": "recorded"
     },

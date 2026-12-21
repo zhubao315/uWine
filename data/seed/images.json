@@ -1770,5 +1770,12 @@
     "license": "CC BY-SA 3.0 de",
     "credit": "Wo st 01",
     "source_page": "https://en.wikipedia.org/wiki/Schloss_Vollrads"
+  },
+  "winery-clos-mogador": {
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Gratallops_-_Clos_Mogador_-_Cep.JPG/1280px-Gratallops_-_Clos_Mogador_-_Cep.JPG",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Gratallops_-_Clos_Mogador_-_Cep.JPG",
+    "license": "CC BY-SA 3.0",
+    "credit": "Lohen11 - Josep Renalias",
+    "source_page": "https://en.wikipedia.org/wiki/Clos_Mogador"
   }
 }

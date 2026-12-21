@@ -1,0 +1,142 @@
+{
+  "description": "普里奥拉特补充名庄（克洛斯·莫加多）。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-clos-mogador",
+      "updated_at": "2026-12-21",
+      "name": {
+        "zh": "克洛斯·莫加多酒庄",
+        "en": "Clos Mogador",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-priorat"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia",
+        "src-wikidata"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          0.85646,
+          41.18901
+        ],
+        "centroid_source": "wikidata:P625 (Q11914155)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Barbier-Meyer 家族（René Barbier III 与 Isabelle Meyer 创立）"
+        },
+        "estates": {
+          "所有者": "Barbier-Meyer 家族",
+          "面积": "条目未载",
+          "品种": "条目未载",
+          "产量": "条目未载",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "en.wikipedia.org 条目（2026-12-21 访问）；坐标为 Wikidata P625。",
+          "stats": [
+            {
+              "label": "创立",
+              "value": "1979 年",
+              "qualifier": "条目所载"
+            },
+            {
+              "label": "首个联合年份",
+              "value": "1989 年",
+              "qualifier": "条目所载"
+            },
+            {
+              "label": "产区",
+              "value": "普里奥拉特 DOQ",
+              "qualifier": "Gratallops"
+            }
+          ],
+          "history_points": [
+            "1979 年由 René Barbier III 与妻子 Isabelle Meyer 在 Gratallops 创立。",
+            "属于普里奥拉特新一波「Clos」酒庄；1989 年首个联合年份获得好评。"
+          ],
+          "grapes_note": "条目未逐项列出品种。",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空待补。"
+        },
+        "wines": [],
+        "wines_source": "en.wikipedia.org 条目（2026-12-21 访问）",
+        "verification": {
+          "coordinates": {
+            "status": "verified",
+            "source": "Wikidata Q11914155 P625",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "维基条目为条目级来源，待酒庄官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以酒庄坐标生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              0.8785,
+              41.189
+            ],
+            [
+              0.8755,
+              41.1975
+            ],
+            [
+              0.8675,
+              41.2037
+            ],
+            [
+              0.8565,
+              41.206
+            ],
+            [
+              0.8455,
+              41.2037
+            ],
+            [
+              0.8374,
+              41.1975
+            ],
+            [
+              0.8345,
+              41.189
+            ],
+            [
+              0.8374,
+              41.1805
+            ],
+            [
+              0.8455,
+              41.1743
+            ],
+            [
+              0.8565,
+              41.172
+            ],
+            [
+              0.8675,
+              41.1743
+            ],
+            [
+              0.8755,
+              41.1805
+            ],
+            [
+              0.8785,
+              41.189
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自 en.wikipedia 条目，坐标为 Wikidata；整体待官方复核。图片来自 Wikimedia Commons。"
+    }
+  ]
+}

@@ -1730,3 +1730,16 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **深度说明**：两家条目较短且无坐标，坐标用母产区中心近似并明确标注；面积、品种等未取得字段留空。
 - **计数**：酒庄 105→107，Atlas 实体 385→387，关系边 462→464，页面 615→617（无新增图片）。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 617 页构建 · 图片审计 401 条 0 硬错误 · 无障碍 617 页 0 问题。
+
+---
+
+## 维护（R61 后）— 第六批：克洛斯·莫加多（2026-12-21）
+
+| 酒庄 | 母产区 | 要点 |
+|---|---|---|
+| 克洛斯·莫加多 Clos Mogador | region-priorat | 1979 年 René Barbier III 与 Isabelle Meyer 在 Gratallops 创立；普里奥拉特 DOQ；1989 年首个联合年份获好评；坐标 Wikidata |
+
+- **排除的错误候选**：`Bertani`、`Tommasi`、`Scala Dei` 均为姓氏/消歧义页，不是酒庄；`Produttori del Barbaresco`、`Schlossgut Diel`、`Emrich-Schönleber`、`Schäfer-Fröhlich`、`Tenuta Greppo`、`Il Poggione`、`Castello Banfi`、`Masi Agricola`、`Zenato`、`Mas Doix`、`Pago de Carraovejas` 等均无对应条目。未登记。
+- **进度**：普里奥拉特 1。仍差：杜罗河岸 2、巴巴莱斯科 2、纳埃 1；蒙塔希诺、瓦坡里切拉为 0。
+- **计数**：酒庄 107→108，Atlas 实体 387→388，关系边 464→465，图片资产 401→402（版权台账 193→194），页面 617→618。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 618 页构建 · 图片审计 402 条 0 硬错误 · 版权台账 194 条 0 许可不一致 · 无障碍 618 页 0 问题。

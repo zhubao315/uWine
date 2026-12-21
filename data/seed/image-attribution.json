@@ -4,7 +4,7 @@
     "generated_by": "scripts/image_rights.py --write",
     "generated_at": "2026-12-21",
     "source": "Wikimedia Commons API (extmetadata)",
-    "entries": 193,
+    "entries": 194,
     "note": "逐图核对记录许可与 Commons 元数据；不下载图片，不改动原图。"
   },
   "entries": {
@@ -667,6 +667,17 @@
       "artist_unknown_reason": null,
       "license_match": true,
       "commons_page": "https://commons.wikimedia.org/wiki/File%3AGrappolo_di_Nero_d%27Avola.jpg"
+    },
+    "File:Gratallops - Clos Mogador - Cep.JPG": {
+      "recorded_in": "images.json:winery-clos-mogador",
+      "recorded_license": "CC BY-SA 3.0",
+      "recorded_credit": "Lohen11 - Josep Renalias",
+      "commons_license": "CC BY-SA 3.0",
+      "artist": "Lohen11 - Josep Renalias",
+      "artist_user": "Lohen11",
+      "artist_unknown_reason": null,
+      "license_match": true,
+      "commons_page": "https://commons.wikimedia.org/wiki/File%3AGratallops_-_Clos_Mogador_-_Cep.JPG"
     },
     "File:Grenache_N.jpg": {
       "recorded_in": "grape-images.json:grenache:cluster",
