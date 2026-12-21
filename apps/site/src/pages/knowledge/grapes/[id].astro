@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { canonicalUrl, contentUrl, definedTermSchema, normalizeBase, normalizeSiteUrl } from '../../../lib/seo';
 import AtlasMap from '../../../components/AtlasMap';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import { getGrapes, getGrapeImages, getRegions, getImages, getVariables } from '../../../lib/data';
@@ -60,14 +61,15 @@ if (recordedStructure.length === 0) gapLabels.push('结构等级');
 if (!hasAroma) gapLabels.push('香气描述');
 if (!hasSensory) gapLabels.push('深层感官数值');
 const tierLabels: Record<number, string> = { 1: 'Tier 1 · 国际贵族品种', 2: 'Tier 2 · 产区旗舰品种', 3: 'Tier 3 · 珍稀本土品种' };
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'DefinedTerm',
+const seoCtx = { siteUrl: normalizeSiteUrl(Astro.site), base: normalizeBase(import.meta.env.BASE_URL) };
+const jsonLd = definedTermSchema({
   name: g.zh,
   alternateName: g.en,
   description: `${g.zh}（${g.en}）葡萄品种档案：栽培、酿造、感官、产区与搭配。`,
-  inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'uWine Grape Varieties', url: `${base}knowledge/grapes/` },
-};
+  url: canonicalUrl(Astro.url.pathname, seoCtx),
+  setName: 'uWine Grape Varieties',
+  setUrl: contentUrl('knowledge/grapes/', seoCtx),
+});
 ---
 
 <BaseLayout

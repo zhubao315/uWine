@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { articleSchema, canonicalUrl, normalizeBase, normalizeSiteUrl } from '../../lib/seo';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getKnowledgeArticles, getVariables, getGrapes, getRegions, getWineries, getLibraryItems, type KnowledgeArticleData } from '../../lib/data';
 
@@ -290,7 +291,21 @@ const frameworkVars = (article.framework_variables ?? []).flatMap((id) => {
   return v ? [{ id: v.id, chapter: v.chapter, name: v.chapter_name ?? v.zh }] : [];
 });
 
-const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}` : ''} · uWine Knowledge`;
+const title = `${article.title_zh}${article.title_en ? ` · ${article.title_en}` : ''}`;
+
+// Article structured data: headline/description/url are real; dateModified is
+// emitted only when the source article carries updated_at.
+const seoCtx = { siteUrl: normalizeSiteUrl(Astro.site), base: normalizeBase(import.meta.env.BASE_URL) };
+const articleJsonLd = articleSchema(
+  {
+    headline: article.title_zh,
+    description: article.summary ?? `${article.title_zh}：uWine 葡萄酒知识体系文章。`,
+    url: canonicalUrl(Astro.url.pathname, seoCtx),
+    ...(article.updated_at ? { dateModified: article.updated_at } : {}),
+    section: article.chapter,
+  },
+  seoCtx,
+);
 
 // Which sections are worth surfacing in the outline. Boilerplate that every
 // article shares is not navigation — it is furniture.
@@ -298,7 +313,8 @@ const NAV_SKIP = new Set(['常见误区与科学纠正', '参考资料', '关联
 const navOutline = outline.filter((h) => !NAV_SKIP.has(h));
 ---
 
-<BaseLayout title={title} description={article.summary ?? ''}>
+<BaseLayout title={title} description={article.summary ?? ''} ogType="article">
+  <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
   <div class="read-progress" data-read-progress aria-hidden="true"></div>
 
   <Breadcrumbs items={[

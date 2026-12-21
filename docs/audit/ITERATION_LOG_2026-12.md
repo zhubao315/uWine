@@ -565,3 +565,35 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 **遗留问题**：无 CSV 导入导出；导入为合并模式，无冲突预览；比较视图无差异高亮；画像阈值固定为 5 条（未提供用户自选）。
 
 **下一轮**：R30 SEO/JSON-LD/sitemap。
+
+---
+
+## R30 — 布局与 SEO 统一：标题/描述、canonical、Sitemap、robots、OG、JSON-LD（2026-12-21）✅
+
+**依据**：提示词 11（布局/SEO）；计划第 9 轮。验收：统一标题/描述、canonical、Sitemap、robots、OG、JSON-LD、内部链接；静态页入搜索；SEO 测试通过 + 构建产物检查。
+
+**完成**：
+- **SEO 单一事实源**（新增 `apps/site/src/lib/seo.ts`，纯函数）：`normalizeBase` / `normalizeSiteUrl` / `canonicalUrl` / `contentUrl` / `pageTitle`，以及 `organizationSchema` / `webSiteSchema` / `breadcrumbListSchema` / `articleSchema` / `definedTermSchema`；全部输出绝对 URL，绝不声明 `aggregateRating`、`review`、`Offer`、`availability`、`Event` 等未真实拥有的富结果。
+- **Canonical 统一**：`canonicalUrl` 对目录式路由补尾斜杠（首页 `/uWine` → `/uWine/`），修复首页 canonical 与 Sitemap 不一致；全站 568 个 HTML 页面（不含 404）canonical 唯一且与 Sitemap 568 条一一对应。
+- **标题去重**：`pageTitle()` 保证品牌后缀只出现一次（知识文章、资料库详情/索引不再出现「… · uWine Knowledge · uWine」）；构建产物重复标题 0。
+- **Open Graph / Twitter 补全**：新增 `og:site_name`、`og:locale`、`twitter:title/description/image/image:alt`、明暗两套 `theme-color`；分享图从外链 Wikimedia 缩略图换成本地授权 hero `images/hero/saint-emilion.jpg`（来源与署名仍标在首页），并支持页面级 `image` 覆盖。
+- **JSON-LD 分层**：Organization + WebSite 全站；BreadcrumbList 由 `Breadcrumbs.astro` 自动从真实面包屑生成；知识文章页新增 `Article`（headline/description/url/publisher/isPartOf；`dateModified` 仅在源文章有 `updated_at` 时输出，不编造日期）；葡萄品种页 `DefinedTerm` 的 `inDefinedTermSet.url` 由相对路径修正为绝对 URL。
+- **SearchAction 诚实化**：WebSite 的 `potentialAction` 原来指向 `/knowledge/?q=`，但该页并不消费 `q`。现改为全站搜索入口 `?q=`，并在 `SiteSearch.astro` 真正实现 `?q=` 深链（自动打开搜索框、预填、立即出结果），声明与行为一致。
+- **robots.txt 生成**：新增 `src/pages/robots.txt.ts`，从部署 origin + base 生成 `Sitemap: https://zhubao315.github.io/uWine/sitemap-index.xml`（不再依赖手写占位域名）。
+- **内部链接**：`scripts/check_links.py` 27,008 条内链 0 断链。
+
+**修改文件**：`apps/site/src/lib/seo.ts`（新）、`apps/site/src/layouts/BaseLayout.astro`、`apps/site/src/components/Breadcrumbs.astro`、`apps/site/src/components/SiteSearch.astro`、`apps/site/src/components/KnowledgeArticle.astro`、`apps/site/src/pages/knowledge/[id].astro`、`apps/site/src/pages/knowledge/grapes/[id].astro`、`apps/site/src/pages/knowledge/library/[id].astro`、`apps/site/src/pages/knowledge/library/index.astro`、`apps/site/src/pages/robots.txt.ts`（新）、`apps/site/tests/seo.test.ts`（新）、`tests/test_seo_r30.py`（新）、`docs/audit/ITERATION_LOG_2026-12.md`。
+
+**页面效果**：全站 `<head>` 元数据完整（标题/描述/唯一 canonical/OG/Twitter/主题色/JSON-LD）；`/robots.txt` 可访问并指向 Sitemap；`/?q=关键词` 直接打开站内搜索。
+
+**测试**：
+- `pipelines.cli validate` OK · Python **569/569** OK（558 + 11）· 站内 Node **68/68** OK（55 + 13）。
+- `astro check` 0 错误 0 警告（10 hints）· `SITE_BASE=/uWine SITE_URL=https://zhubao315.github.io npm run build` **569 页** · 内链 **27,008** 0 断链。
+- 构建产物审计：568 个内容页（404 除外）标题全部唯一、canonical 全部唯一且与 Sitemap 完全一致、1,834 个 JSON-LD 块全部可解析；robots.txt 的 Sitemap 行正确。
+- Playwright 明/暗 × 2 视口（1440/390）共 4 组合 × 13 项 = **52/52 通过**：`?q=riesling` 打开搜索并预填、返回雷司令相关结果；首页标题品牌后缀仅一次、canonical 带尾斜杠、OG 图指向本地 hero；知识文章 `og:type=article` 且含 Article + BreadcrumbList、无 rating/review；robots.txt 可访问；横向溢出 0、JS 错误 0。
+
+**内容质量检查**：结构化数据只声明真实实体（无评分、评论、价格、库存、事件）；`dateModified` 缺省即不输出；分享图为已授权本地图片且保留署名；搜索深链与声明行为一致，无「声明了却不工作」的 SEO 承诺。
+
+**遗留问题**：GitHub Pages 项目站点的 robots.txt 位于 `/uWine/robots.txt`（爬虫只读域名根），Sitemap 仍应通过 Search Console 主动提交；无 hreflang（单语站点）；Sitemap 无 `lastmod`（无可靠逐页日期）。
+
+**下一轮**：R31 全球搜索与跨模块关联。

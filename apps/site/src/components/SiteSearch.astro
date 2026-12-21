@@ -199,4 +199,12 @@ const base = import.meta.env.BASE_URL.endsWith('/')
       void open();
     }
   });
+
+  // Deep link promised by the WebSite SearchAction (?q=): open the dialog with
+  // the query prefilled and results rendered, so the declared action is real.
+  const initialQuery = new URLSearchParams(window.location.search).get('q');
+  if (initialQuery?.trim()) {
+    inputEl.value = initialQuery.trim();
+    void open();
+  }
 </script>

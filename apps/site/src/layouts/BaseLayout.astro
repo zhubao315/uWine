@@ -3,16 +3,37 @@ import '../styles/global.css';
 import BrandMark from '../components/BrandMark.astro';
 import MobileNav from '../components/MobileNav.astro';
 import SiteSearch from '../components/SiteSearch.astro';
+import {
+  canonicalUrl,
+  contentUrl,
+  normalizeBase,
+  normalizeSiteUrl,
+  organizationSchema,
+  pageTitle,
+  webSiteSchema,
+} from '../lib/seo';
 
 interface Props {
   title: string;
   description: string;
+  /** Open Graph object type; pages with dated articles may pass 'article'. */
+  ogType?: 'website' | 'article';
+  /** Repo-relative share image; defaults to the licensed local hero. */
+  image?: string;
+  /** Ask crawlers not to index this page (utility pages only). */
+  noindex?: boolean;
 }
 
-const { title, description } = Astro.props;
-const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const { title, description, ogType = 'website', image, noindex = false } = Astro.props;
+const base = normalizeBase(import.meta.env.BASE_URL);
 const href = (p: string) => `${base}${p}`;
-const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://uwine.example').toString();
+const seoCtx = { siteUrl: normalizeSiteUrl(Astro.site), base };
+const canonical = canonicalUrl(Astro.url.pathname, seoCtx);
+const fullTitle = pageTitle(title);
+const shareImage = contentUrl(image ?? 'images/hero/saint-emilion.jpg', seoCtx);
+const shareImageAlt = image
+  ? 'uWine 分享图'
+  : '圣埃美隆产区航拍（Wikimedia Commons，CC BY-SA 4.0）';
 
 const pathNow = Astro.url.pathname;
 const isActive = (p: string) => (p === '' ? pathNow === base : pathNow.startsWith(`${base}${p}`));
@@ -20,31 +41,9 @@ const isActive = (p: string) => (p === '' ? pathNow === base : pathNow.startsWit
 // Site-wide structured data (Prompt 11 / GEO). Only entities that genuinely
 // exist are declared: no fake products, reviews, ratings, or events.
 // Organization + WebSite apply to every page; page-level schemas (DefinedTerm,
-// BreadcrumbList) are emitted by the individual pages that have the data.
-const siteUrl = (Astro.site ?? new URL('https://uwine.example')).toString().replace(/\/$/, '');
-const orgSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'uWine',
-  url: `${siteUrl}${base}`,
-  description: '葡萄酒知识与产业情报平台：12 Variables 方法论、世界产区图谱、Wine Radar 行业情报。',
-  foundingLocation: { '@type': 'Place', name: 'China' },
-};
-const webSiteSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'uWine',
-  url: `${siteUrl}${base}`,
-  inLanguage: ['zh-CN', 'en'],
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: {
-      '@type': 'EntryPoint',
-      urlTemplate: `${siteUrl}${base}knowledge/?q={search_term_string}`,
-    },
-    'query-input': 'required name=search_term_string',
-  },
-};
+// BreadcrumbList, Article) are emitted by the components that have the data.
+const orgSchema = organizationSchema(seoCtx);
+const siteSchema = webSiteSchema(seoCtx);
 
 // Primary navigation (2026-12-20, task-oriented IA): 首页 / 学葡萄酒 / 探索产区 /
 // 行业情报 / AI 侍酒师 / 我的酒窖. 12 Variables and Docs are methodology /
@@ -76,17 +75,26 @@ const nav = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} · uWine</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content={`${title} · uWine`} />
+    {noindex && <meta name="robots" content="noindex,follow" />}
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content="uWine" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    {/* Site-wide default share image: licensed Commons hero (CC BY-SA 4.0, credit on home). */}
-    <meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/1_Saint-%C3%89milion_aerial_pano_2016.jpg/960px-1_Saint-%C3%89milion_aerial_pano_2016.jpg" />
-    <meta property="og:image:alt" content="圣埃美隆产区航拍（Wikimedia Commons，CC BY-SA 4.0）" />
+    {/* Share image: licensed local hero (CC BY-SA 4.0, credit on home). */}
+    <meta property="og:image" content={shareImage} />
+    <meta property="og:image:alt" content={shareImageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={shareImage} />
+    <meta name="twitter:image:alt" content={shareImageAlt} />
+    <meta name="theme-color" content="#F4F0E7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141B18" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <!-- All fonts self-hosted: CJK unicode-range shards + Latin brand fonts
          (Fraunces/Inter) in /fonts, @font-face declared in global.css. No
@@ -96,7 +104,7 @@ const nav = [
          guess wrong; font-display:swap + small shards keep text visible fast. -->
     <meta name="generator" content={Astro.generator} />
     <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
-    <script type="application/ld+json" set:html={JSON.stringify(webSiteSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(siteSchema)} />
   </head>
   <body class="pb-16 font-sans antialiased lg:pb-0">
     <a

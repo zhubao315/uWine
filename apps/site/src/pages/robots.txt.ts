@@ -1,19 +1,18 @@
 import type { APIRoute } from 'astro';
+import { contentUrl, normalizeBase, normalizeSiteUrl } from '../lib/seo';
 
-// Dynamic robots.txt: Sitemap directive must follow the deployed origin+base
-// (GitHub Pages project site = /uWine, local/Docker = /). Static public/ copy
-// cannot express this; removed in favor of this route.
+// robots.txt is generated (not a static public/ file) so the Sitemap line
+// always carries the real deployed origin + base path instead of a placeholder.
 export const GET: APIRoute = ({ site }) => {
-  const origin = site ? site.toString().replace(/\/$/, '') : '';
-  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-  const lines = [
+  const ctx = { siteUrl: normalizeSiteUrl(site), base: normalizeBase(import.meta.env.BASE_URL) };
+  const body = [
     'User-agent: *',
     'Allow: /',
     '',
-    ...(origin ? [`Sitemap: ${origin}${base}/sitemap-index.xml`] : []),
+    `Sitemap: ${contentUrl('sitemap-index.xml', ctx)}`,
     '',
-  ];
-  return new Response(lines.join('\n'), {
+  ].join('\n');
+  return new Response(body, {
     headers: { 'Content-Type': 'text/plain; charset=utf-8' },
   });
 };

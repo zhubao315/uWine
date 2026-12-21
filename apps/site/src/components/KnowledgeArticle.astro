@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
+import { articleSchema, canonicalUrl, normalizeBase, normalizeSiteUrl } from '../lib/seo';
 
 interface Props {
   article: {
@@ -27,9 +28,24 @@ const statusConfig = {
 };
 
 const status = statusConfig[article.review_status];
+
+// Article structured data: only fields the article really carries. No
+// author byline is invented; uWine as publisher is the only known party.
+const seoCtx = { siteUrl: normalizeSiteUrl(Astro.site), base: normalizeBase(import.meta.env.BASE_URL) };
+const articleJsonLd = articleSchema(
+  {
+    headline: article.title_zh,
+    description: article.summary,
+    url: canonicalUrl(Astro.url.pathname, seoCtx),
+    dateModified: article.updated_at,
+    section: article.chapter,
+  },
+  seoCtx,
+);
 ---
 
-<BaseLayout title={`${article.title_zh} · uWine Knowledge`} description={article.summary}>
+<BaseLayout title={article.title_zh} description={article.summary} ogType="article">
+  <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
   <Breadcrumbs items={[
     { label: '首页', href: href('') },
     { label: '知识', href: href('knowledge/') },
