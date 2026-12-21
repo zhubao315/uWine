@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 ---
 
-<BaseLayout title="页面未找到" description="该页面不存在。返回首页，或从学葡萄酒、探索产区、行业情报与 AI 侍酒师继续。">
+<BaseLayout noindex title="页面未找到" description="该页面不存在。返回首页，或从学葡萄酒、探索产区、行业情报与 AI 侍酒师继续。">
   <section class="rounded-lg bg-parchment p-10 text-center">
     <p class="font-display text-6xl font-bold text-vine-dark">404</p>
     <h1 class="mt-3 font-display text-2xl font-bold text-ink">这一杯还没找到</h1>
@@ -16,6 +16,13 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
       <a href={`${base}knowledge/`} class="btn-quiet">学葡萄酒</a>
       <a href={`${base}atlas/`} class="btn-quiet">探索产区</a>
       <a href={`${base}radar/`} class="btn-quiet">行业情报</a>
+      <a href={`${base}sommelier/`} class="btn-quiet">AI 侍酒师</a>
+      <a href={`${base}me/`} class="btn-quiet">我的酒窖</a>
+      <a href={`${base}discovery/`} class="btn-quiet">品鉴实验室</a>
+      <a href={`${base}framework/`} class="btn-quiet">12 变量框架</a>
     </div>
+    <p class="mt-4 text-xs text-ink/75">
+      也可以按 <kbd class="rounded border border-sun bg-ivory px-1">/</kbd> 打开站内搜索，或从页脚进入开发者文档与关于页面。
+    </p>
   </section>
 </BaseLayout>

@@ -15,6 +15,7 @@ import {
   getGlossary,
 } from '../../lib/data';
 import { glossaryAnchor } from '../../lib/glossary';
+import { buildKnowledgeClusters } from '../../lib/clusters';
 
 const variables = getVariables();
 const glossary = getGlossary();
@@ -40,6 +41,10 @@ const wineryCount = getWineries().length;
 const atlasLine = `${countryCount} 国 · ${regionCount} 大区 · ${appellationCount} 法定产区 · ${wineryCount} 酒庄`;
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const knowledgeClusters = buildKnowledgeClusters(
+  allArticles.map((a) => ({ id: a.id, title_zh: a.title_zh, category: a.category, subcategory: a.subcategory })),
+  base,
+);
 const href = (p: string) => `${base}${p}`;
 
 type DomainStatus = 'live' | 'partial';
@@ -250,6 +255,33 @@ const learningPaths = [
           </article>
         );
       })}
+    </div>
+  </section>
+
+  <section class="mt-12" aria-labelledby="clusters-heading">
+    <div class="flex flex-wrap items-end justify-between gap-2">
+      <h2 id="clusters-heading" class="font-display text-2xl font-bold text-ink">主题集群</h2>
+      <p class="text-xs text-ink/75">{allArticles.length} 篇文章 · {knowledgeClusters.length} 组 · 每组回链模块首页</p>
+    </div>
+    <p class="mt-1 text-sm text-ink/75">
+      按文章主题分组，便于顺着一个问题读下去；分组是编辑分类，不代表内容相似度评分。
+    </p>
+    <div class="mt-4 grid gap-4 md:grid-cols-2">
+      {knowledgeClusters.map((c) => (
+        <article class="rounded-lg border border-sun bg-white/70 p-5">
+          <h3 class="font-display text-lg font-bold text-vine-dark">
+            <a class="underline-offset-4 hover:underline" href={c.hubHref}>{c.label}</a>
+          </h3>
+          <p class="mt-0.5 text-xs text-ink/75">
+            {c.description} · {c.members.length} 篇 · 模块：{c.category === 'viticulture' ? '葡萄栽培与风土' : '酿造工艺'}
+          </p>
+          <ul class="mt-2 space-y-1 text-sm">
+            {c.members.map((m) => (
+              <li><a class="text-vine-dark underline-offset-2 hover:underline" href={m.href}>{m.title}</a></li>
+            ))}
+          </ul>
+        </article>
+      ))}
     </div>
   </section>
 
