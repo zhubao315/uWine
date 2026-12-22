@@ -17,6 +17,7 @@ import {
 import { glossaryAnchor } from '../../lib/glossary';
 import { buildKnowledgeClusters } from '../../lib/clusters';
 import KnowledgeMap from '../../components/KnowledgeMap.astro';
+import { listNotes } from '../../lib/notes';
 
 const variables = getVariables();
 const glossary = getGlossary();
@@ -292,6 +293,14 @@ const learningPaths = [
         </article>
       ))}
     </div>
+  </section>
+
+  <section class="mt-12 rounded-lg border border-sun bg-white/70 p-5" aria-labelledby="notes-heading">
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <h2 id="notes-heading" class="font-display text-2xl font-bold text-ink">学习笔记</h2>
+      <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('knowledge/notes/')}>全部 {listNotes().length} 篇 →</a>
+    </div>
+    <p class="mt-1 text-sm text-ink/75">从酒庄材料、课程手册与产区教材提炼的主题笔记；术语已统一，不保留原文出处。</p>
   </section>
 
   <section class="mt-12" id="tasting" aria-labelledby="terms-heading">

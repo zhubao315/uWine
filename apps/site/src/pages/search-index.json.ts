@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { normalizeSearchText } from '../lib/search';
 import { glossaryAnchor, glossarySearchHay } from '../lib/glossary';
+import { listNotes } from '../lib/notes';
 import { getRegions, getWineries, getVariables, getIntelItemsAll, getGrapes, getKnowledgeArticles, getLibraryItems, getGlossary } from '../lib/data';
 
 // Static search index: built once at build time from the same data getters the
@@ -159,6 +160,17 @@ export const GET: APIRoute = () => {
       type: '术语',
       url: `${base}knowledge/#${glossaryAnchor(t.id)}`,
       hay: `${glossarySearchHay(t)} ${normalizeSearchText(t.category)}`,
+    });
+  }
+  // Learning notes (Zhu Bao import): titles + excerpts only; the note body is
+  // deliberately not indexed for the same noise reasons as knowledge chapters.
+  for (const note of listNotes()) {
+    entries.push({
+      title: note.title,
+      sub: '学习笔记 · 主题提炼',
+      type: '笔记',
+      url: `${base}knowledge/notes/${note.slug}/`,
+      hay: normalizeSearchText(`${note.title} ${note.excerpt} 学习笔记`),
     });
   }
   // Interactive tools worth surfacing in search.
