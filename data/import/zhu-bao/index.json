@@ -1056,8 +1056,8 @@
       "bytes": 17206,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/reading-wine-labels.md"
     }
   ]
 }
