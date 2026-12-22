@@ -633,8 +633,8 @@
       "bytes": 11683,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/porto-douro-tutorial.md"
     },
     {
       "id": "zb-071",
@@ -678,8 +678,8 @@
       "bytes": 11683,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/porto-douro-tutorial.md"
     },
     {
       "id": "zb-076",
