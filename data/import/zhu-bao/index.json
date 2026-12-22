@@ -100,9 +100,9 @@
       "id": "zb-011",
       "source": "BetterWine/SHEET_AWARDS.md",
       "bytes": 3586,
-      "category": "seminar-handout",
-      "publish": "candidate",
-      "status": "pending",
+      "category": "commercial-awards-sheet",
+      "publish": "excluded",
+      "status": "excluded-awards",
       "output": null
     },
     {
@@ -111,8 +111,8 @@
       "bytes": 2630,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/california-sustainable-winegrowing.md"
     },
     {
       "id": "zb-013",
@@ -120,8 +120,8 @@
       "bytes": 5799,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/california-sustainable-winegrowing.md"
     },
     {
       "id": "zb-014",
