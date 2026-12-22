@@ -993,8 +993,8 @@
       "bytes": 8693,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/wine-import-china.md"
     },
     {
       "id": "zb-111",
@@ -1009,9 +1009,9 @@
       "id": "zb-112",
       "source": "Life/03_DrinkBetterWine/葡萄酒品鉴大全 (2).md",
       "bytes": 8926,
-      "category": "seminar-handout",
-      "publish": "candidate",
-      "status": "pending",
+      "category": "unreadable-encoding",
+      "publish": "excluded",
+      "status": "encoding-unusable",
       "output": null
     },
     {
@@ -1047,8 +1047,8 @@
       "bytes": 8831,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/bottle-condition-codes.md"
     },
     {
       "id": "zb-117",
