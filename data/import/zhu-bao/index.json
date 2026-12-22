@@ -192,8 +192,8 @@
       "bytes": 10702,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pilot-summary",
-      "output": "summary/val-des-pins.md"
+      "status": "pending",
+      "output": null
     },
     {
       "id": "zb-022",
