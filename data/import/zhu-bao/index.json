@@ -1,0 +1,1063 @@
+{
+  "meta": {
+    "version": 1,
+    "note": "内部来源索引：仅用于核对，不随网站发布；发布文本不含出处。",
+    "documents": 117,
+    "source_root": "/home/hermes/BaiduNetdisk/Zhu_Bao_md"
+  },
+  "documents": [
+    {
+      "id": "zb-001",
+      "source": "BetterWine/2019葡萄酒报价（经销商）李晶.md",
+      "bytes": 5744,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-002",
+      "source": "BetterWine/2021 - MASTERCLASS_compressed.md",
+      "bytes": 14864,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-003",
+      "source": "BetterWine/2021 阿根廷葡萄酒峰会手册(1).md",
+      "bytes": 58860,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-004",
+      "source": "BetterWine/2021SeminarsTech-BJ.md",
+      "bytes": 30585,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-005",
+      "source": "BetterWine/2_1_橙色庄园FEUDO ARANCIO 2022 01 wine dinner.md",
+      "bytes": 18689,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-006",
+      "source": "BetterWine/AAVAsPoste.md",
+      "bytes": 6800,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-007",
+      "source": "BetterWine/Donnafugata-资料中文.md",
+      "bytes": 7833,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-008",
+      "source": "BetterWine/GUSZHU讲义_SH&GZ.md",
+      "bytes": 37843,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-009",
+      "source": "BetterWine/NOVAVINO诺瓦维诺经销价v7.12.md",
+      "bytes": 14039,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-010",
+      "source": "BetterWine/Rioja 线上课.md",
+      "bytes": 16518,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pilot-summary",
+      "output": "summary/rioja-26-questions.md"
+    },
+    {
+      "id": "zb-011",
+      "source": "BetterWine/SHEET_AWARDS.md",
+      "bytes": 3586,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-012",
+      "source": "BetterWine/TopReasonsCAWinesEco2020-WI1.md",
+      "bytes": 2630,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-013",
+      "source": "BetterWine/swpbrochure2013_weblow59.md",
+      "bytes": 5799,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-014",
+      "source": "BetterWine/【丰德酒业】柯诺苏2019.03.md",
+      "bytes": 7080,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-015",
+      "source": "BetterWine/【丰德酒业】翠帝2019.03.md",
+      "bytes": 4186,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-016",
+      "source": "BetterWine/价格.md",
+      "bytes": 1889,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-017",
+      "source": "BetterWine/价格表到20211231.md",
+      "bytes": 16195,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-018",
+      "source": "BetterWine/加拿大威兰德酒庄.md",
+      "bytes": 17118,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-019",
+      "source": "BetterWine/北京马尔贝克日讲义.md",
+      "bytes": 23105,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-020",
+      "source": "BetterWine/南法/VP酒庄.md",
+      "bytes": 10234,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-021",
+      "source": "BetterWine/南法/VP酒庄介绍.md",
+      "bytes": 10702,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-022",
+      "source": "BetterWine/如意顶汇画册.md",
+      "bytes": 5382,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-023",
+      "source": "BetterWine/德国/地狱园干型雷司令.md",
+      "bytes": 2030,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-024",
+      "source": "BetterWine/德国/地狱园雷司令贵腐逐串精选.md",
+      "bytes": 1949,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-025",
+      "source": "BetterWine/德国/地狱园雷司令逐串精选.md",
+      "bytes": 1704,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-026",
+      "source": "BetterWine/德国/地狱园黑皮诺.md",
+      "bytes": 1959,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-027",
+      "source": "BetterWine/德国/城堡山园施埃博逐串精选.md",
+      "bytes": 2321,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-028",
+      "source": "BetterWine/德国/村级干型雷司令.md",
+      "bytes": 1924,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-029",
+      "source": "BetterWine/德国/村级黑皮诺.md",
+      "bytes": 1447,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-030",
+      "source": "BetterWine/德国/珍藏干型霞多丽.md",
+      "bytes": 1797,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-031",
+      "source": "BetterWine/德国/酒庄级半干雷司令.md",
+      "bytes": 1539,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-032",
+      "source": "BetterWine/德国/酒庄级干型雷司令.md",
+      "bytes": 1548,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-033",
+      "source": "BetterWine/德国/酒庄级干型霞多丽.md",
+      "bytes": 1409,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-034",
+      "source": "BetterWine/德国/酒庄级黑皮诺.md",
+      "bytes": 1668,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-035",
+      "source": "BetterWine/德国/雷司令晚收.md",
+      "bytes": 1685,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-036",
+      "source": "BetterWine/德国/预言园干型雷司令.md",
+      "bytes": 2059,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-037",
+      "source": "BetterWine/德国/预言园黑皮诺.md",
+      "bytes": 1843,
+      "category": "winery-material",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-038",
+      "source": "BetterWine/格拉斯哥（Glasgow）酒厂及核心酒款介绍.md",
+      "bytes": 7112,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-039",
+      "source": "BetterWine/法国宝豆酒庄.md",
+      "bytes": 17630,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-040",
+      "source": "BetterWine/玛鲁西亚精品威士忌课程.md",
+      "bytes": 17189,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-041",
+      "source": "BetterWine/美国精度酒庄产品报价表.md",
+      "bytes": 13779,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-042",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/1- Bodegas Bleda(布莱达酒庄)/1.- Bodegas Bleda(布莱达酒庄)视频字幕.md",
+      "bytes": 1155,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-043",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/2-西尔瓦诺·加西亚酒庄（SILVANO GARCÍA）/西尔瓦诺·加西亚酒庄视频介绍字幕.md",
+      "bytes": 2837,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-044",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/3-萨尔西罗酒庄(SALZILLO)/萨尔西罗酒庄视频介绍字幕.md",
+      "bytes": 3162,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-045",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/4-比奥拉莫酒庄(PIO DEL RAMO)/比奥拉莫酒庄视频介绍字幕.md",
+      "bytes": 1715,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-046",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/1-5/5-德兰帕酒庄(DELAMPA)/德兰帕酒庄视频介绍字幕.md",
+      "bytes": 1510,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-047",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/11- 塞隆酒庄（BODEGA CERRON_PRES LA SERVIL）/塞隆酒庄视频介绍字幕.md",
+      "bytes": 1347,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-048",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/12 - 阿尔塞尼奥酒庄（Bodegas Alceño）/阿尔塞尼奥酒庄视频介绍字幕.md",
+      "bytes": 1816,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-049",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/13-加西亚·卡里翁酒庄-(1890)JGarcía Carrión/加西亚·卡里翁酒庄视频介绍字幕.md",
+      "bytes": 1540,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-050",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/14-维娜·埃琳娜酒庄（BODEGAS VINA ELENA）/维娜·埃琳娜酒庄视频介绍字幕.md",
+      "bytes": 2973,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-051",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/11-15/15-托雷卡斯蒂略酒庄（Bodegas Torrecastillo）/托雷卡斯蒂略酒庄视频介绍字幕.md",
+      "bytes": 1724,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-052",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/16-埃森西亚精华酒庄（ESENCIA）/埃森西亚精华酒庄视频介绍字幕.md",
+      "bytes": 1645,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-053",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/17-卡尔切洛酒庄（CARCHELO）/卡尔切洛酒庄视频介绍字幕.md",
+      "bytes": 1622,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-054",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/18-北塞拉酒庄（SIERRA NORTE）/北塞拉酒庄视频介绍字幕.md",
+      "bytes": 1707,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-055",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/19 - 阿森西奥·卡塞伦酒庄（Viñedos y Bodegas Asensio Carcelén）/阿森西奥·卡塞伦酒庄视频介绍字幕.md",
+      "bytes": 1529,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-056",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/16-20/20-鲁颂酒庄(LUZÓN)/鲁颂酒庄视频介绍字幕.md",
+      "bytes": 1860,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-057",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/6-10/10- 山谷之地酒庄（Parajes del Valle）/山谷之地酒庄视频介绍字幕.md",
+      "bytes": 2266,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-058",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/6-10/6-马德里罗梅罗酒庄(Bodega Madrid Romero)/马德里罗梅罗酒庄视频介绍字幕.md",
+      "bytes": 1097,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-059",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/6-10/8-圣伊西德罗酒庄(BSI)/圣伊西德罗酒庄视频介绍字幕.md",
+      "bytes": 1800,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-060",
+      "source": "BetterWine/胡米亚（Jumilla）DOP产区品鉴会资料/6-10/9 -奥利瓦雷斯酒庄（Bodegas Olivares）/奥利瓦雷斯酒庄视频介绍字幕.md",
+      "bytes": 1732,
+      "category": "video-subtitles",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-061",
+      "source": "BetterWine/西班牙精品葡萄酒入门讲座 杜埃罗河岸和卢埃达(1).md",
+      "bytes": 23506,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-062",
+      "source": "BetterWine/西西里大师班ppt 北京.md",
+      "bytes": 18878,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-063",
+      "source": "BetterWine/贝斯隆奶酪报价单最新2023年4月19日.md",
+      "bytes": 15162,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-064",
+      "source": "BetterWine/贺兰山东麓产区品鉴之旅.md",
+      "bytes": 18600,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-065",
+      "source": "BetterWine/里奥哈中文教材资料-whole version.md",
+      "bytes": 122258,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-066",
+      "source": "BetterWine/雄鹿堡.md",
+      "bytes": 9867,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-067",
+      "source": "Life/03_DrinkBetterWine/2017-5月路演 SULU价格表.md",
+      "bytes": 17353,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-068",
+      "source": "Life/03_DrinkBetterWine/Donnafugata-资料中文.md",
+      "bytes": 7833,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-069",
+      "source": "Life/03_DrinkBetterWine/DrinkBetterWine/世界葡萄酒地图.md",
+      "bytes": 1471533,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-070",
+      "source": "Life/03_DrinkBetterWine/Porto & Douro Wines EN.md",
+      "bytes": 11683,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-071",
+      "source": "Life/03_DrinkBetterWine/Wine/WSET 3 葡萄酒与烈酒认知风格与质量.md",
+      "bytes": 992973,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-072",
+      "source": "Life/03_DrinkBetterWine/Wine/《酒瓶里的风景：布根地葡萄酒》林裕森.md",
+      "bytes": 607208,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-073",
+      "source": "Life/03_DrinkBetterWine/Wine/欧洲史.md",
+      "bytes": 1002018,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-074",
+      "source": "Life/03_DrinkBetterWine/Wine/苏富比百科全书The+New+Sotheby's+Wine+Encyclopedia.md",
+      "bytes": 4636460,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-075",
+      "source": "Life/03_DrinkBetterWine/Wines of Portugal/Porto & Douro Wines EN.md",
+      "bytes": 11683,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-076",
+      "source": "Life/03_DrinkBetterWine/Wines of Portugal/WOP_Brochure_English.md",
+      "bytes": 136671,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-077",
+      "source": "Life/03_DrinkBetterWine/Wines of Portugal/WOP_Brochure_Simp Chinese.md",
+      "bytes": 154914,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-078",
+      "source": "Life/03_DrinkBetterWine/[环球奢侈品系列·葡萄酒].宿宁编著.插图版.md",
+      "bytes": 249011,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-079",
+      "source": "Life/03_DrinkBetterWine/[葡萄酒的品尝].(Wine.Tasting).Ronald.S.Jackson.1st.edition.md",
+      "bytes": 772034,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-080",
+      "source": "Life/03_DrinkBetterWine/关于世界葡萄酒的介绍完整版.md",
+      "bytes": 780584,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-081",
+      "source": "Life/03_DrinkBetterWine/唐竹四级复习资料分享/[邢威 WSET Diploma] Unit 3 历年试题总结（最新版）.md",
+      "bytes": 43282,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-082",
+      "source": "Life/03_DrinkBetterWine/唐竹四级复习资料分享/加强酒需练习的词条及历年试题总结.md",
+      "bytes": 2831,
+      "category": "course-notes",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-083",
+      "source": "Life/03_DrinkBetterWine/唐竹四级复习资料分享/相关网站链接及参考书目.md",
+      "bytes": 2391,
+      "category": "course-notes",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-084",
+      "source": "Life/03_DrinkBetterWine/希腊大师班-北京.md",
+      "bytes": 14249,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-085",
+      "source": "Life/03_DrinkBetterWine/报价单/10箱起.md",
+      "bytes": 5118,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-086",
+      "source": "Life/03_DrinkBetterWine/报价单/15、统一商贸进口葡萄酒价格表（空白报价表）20150305V.md",
+      "bytes": 8244,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-087",
+      "source": "Life/03_DrinkBetterWine/报价单/2016天鹅庄品牌价格体系表20151210（非签约价）.md",
+      "bytes": 6339,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-088",
+      "source": "Life/03_DrinkBetterWine/报价单/2019葡萄酒报价（经销商）.md",
+      "bytes": 5612,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-089",
+      "source": "Life/03_DrinkBetterWine/报价单/Bottles & Closing caps.md",
+      "bytes": 2495,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-090",
+      "source": "Life/03_DrinkBetterWine/报价单/CTP Wines Presentation.md",
+      "bytes": 16999,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-091",
+      "source": "Life/03_DrinkBetterWine/报价单/Ominaromana 2014-2015 酒款介绍.md",
+      "bytes": 16514,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-092",
+      "source": "Life/03_DrinkBetterWine/报价单/PPT-The Art of Italian Wine 2015.md",
+      "bytes": 22926,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-093",
+      "source": "Life/03_DrinkBetterWine/报价单/PRICE LIST 2015 - CTP Wines.md",
+      "bytes": 943,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-094",
+      "source": "Life/03_DrinkBetterWine/报价单/Terrapura Brochure.md",
+      "bytes": 2817,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-095",
+      "source": "Life/03_DrinkBetterWine/报价单/The Lakes报价单（代理零售）.md",
+      "bytes": 3745,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-096",
+      "source": "Life/03_DrinkBetterWine/报价单/The Lakes报价单（经销零售）.md",
+      "bytes": 3755,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-097",
+      "source": "Life/03_DrinkBetterWine/报价单/The Lakes报价单（零售）.md",
+      "bytes": 3664,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-098",
+      "source": "Life/03_DrinkBetterWine/报价单/stonefish澳大利亚石鱼.pdfx.md",
+      "bytes": 15505,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-099",
+      "source": "Life/03_DrinkBetterWine/报价单/加拿大酒.md",
+      "bytes": 20558,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-100",
+      "source": "Life/03_DrinkBetterWine/报价单/意大利酒.md",
+      "bytes": 7062,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-101",
+      "source": "Life/03_DrinkBetterWine/报价单/报价单(1).md",
+      "bytes": 599,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-102",
+      "source": "Life/03_DrinkBetterWine/报价单/报价单.md",
+      "bytes": 599,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-103",
+      "source": "Life/03_DrinkBetterWine/报价单/清仓-停止代理产品150414.md",
+      "bytes": 69316,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-104",
+      "source": "Life/03_DrinkBetterWine/报价单/澳太酒业 独家进口澳洲酒 经销价（23款）201501 最新版.md",
+      "bytes": 27260,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-105",
+      "source": "Life/03_DrinkBetterWine/报价单/蓝海红程价格表(1).md",
+      "bytes": 63585,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-106",
+      "source": "Life/03_DrinkBetterWine/报价单/蓝海红程价格表.md",
+      "bytes": 63585,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-107",
+      "source": "Life/03_DrinkBetterWine/报价单/西班牙酒.md",
+      "bytes": 6412,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-108",
+      "source": "Life/03_DrinkBetterWine/报价单/诺亚产品新供价_2013_July.29.md",
+      "bytes": 90657,
+      "category": "commercial-price-list",
+      "publish": "excluded",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-109",
+      "source": "Life/03_DrinkBetterWine/智利 葡萄酒 ZANCHETTA RAFFY.md",
+      "bytes": 10389,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-110",
+      "source": "Life/03_DrinkBetterWine/红酒进口流程+关税.md",
+      "bytes": 8693,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-111",
+      "source": "Life/03_DrinkBetterWine/葡萄酒全书_台湾林裕森.doc.md",
+      "bytes": 637847,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-112",
+      "source": "Life/03_DrinkBetterWine/葡萄酒品鉴大全 (2).md",
+      "bytes": 8926,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-113",
+      "source": "Life/03_DrinkBetterWine/葡萄酒培训3-解读酒标.md",
+      "bytes": 17535,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-114",
+      "source": "Life/03_DrinkBetterWine/葡萄酒生产350问.md",
+      "bytes": 709178,
+      "category": "third-party-book",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-115",
+      "source": "Life/03_DrinkBetterWine/西西里大师班ppt 北京.md",
+      "bytes": 18878,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-116",
+      "source": "Life/03_DrinkBetterWine/酒标注释.md",
+      "bytes": 8831,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    },
+    {
+      "id": "zb-117",
+      "source": "Life/03_DrinkBetterWine/阅读酒标.md",
+      "bytes": 17206,
+      "category": "seminar-handout",
+      "publish": "candidate",
+      "status": "pending",
+      "output": null
+    }
+  ]
+}

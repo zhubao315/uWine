@@ -38,3 +38,6 @@ secrets/
 04-统一口径表.md
 12变量统一规范.md
 agent_runtime.py
+
+# Third-party source images stay local until publication rights are documented.
+data/import/zhu-bao/assets/
