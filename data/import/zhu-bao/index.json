@@ -354,8 +354,8 @@
       "bytes": 17630,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/domaine-boudau.md"
     },
     {
       "id": "zb-040",
