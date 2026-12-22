@@ -390,8 +390,8 @@
       "bytes": 2837,
       "category": "video-subtitles",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/jumilla-wineries-1.md"
     },
     {
       "id": "zb-044",
