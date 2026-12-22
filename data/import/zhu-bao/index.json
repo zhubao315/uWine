@@ -21,8 +21,8 @@
       "bytes": 14864,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/rum-masterclass-mezan.md"
     },
     {
       "id": "zb-003",
