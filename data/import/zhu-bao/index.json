@@ -561,8 +561,8 @@
       "bytes": 18878,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/sicilia-doc-overview.md"
     },
     {
       "id": "zb-063",
@@ -1039,8 +1039,8 @@
       "bytes": 18878,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/sicilia-doc-overview.md"
     },
     {
       "id": "zb-116",
