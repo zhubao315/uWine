@@ -426,8 +426,8 @@
       "bytes": 1347,
       "category": "video-subtitles",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/jumilla-wineries-5.md"
     },
     {
       "id": "zb-048",
@@ -453,8 +453,8 @@
       "bytes": 2973,
       "category": "video-subtitles",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/jumilla-wineries-5.md"
     },
     {
       "id": "zb-051",
@@ -462,8 +462,8 @@
       "bytes": 1724,
       "category": "video-subtitles",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/jumilla-wineries-5.md"
     },
     {
       "id": "zb-052",
