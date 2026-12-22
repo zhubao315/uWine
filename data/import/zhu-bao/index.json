@@ -57,8 +57,8 @@
       "bytes": 6800,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/california-avas.md"
     },
     {
       "id": "zb-007",
@@ -199,9 +199,9 @@
       "id": "zb-022",
       "source": "BetterWine/如意顶汇画册.md",
       "bytes": 5382,
-      "category": "seminar-handout",
-      "publish": "candidate",
-      "status": "pending",
+      "category": "image-only-brochure",
+      "publish": "excluded",
+      "status": "image-only",
       "output": null
     },
     {
@@ -345,8 +345,8 @@
       "bytes": 7112,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/glasgow-distillery.md"
     },
     {
       "id": "zb-039",
