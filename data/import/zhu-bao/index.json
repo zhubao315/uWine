@@ -579,8 +579,8 @@
       "bytes": 18600,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/ningxia-winery-journey.md"
     },
     {
       "id": "zb-065",
