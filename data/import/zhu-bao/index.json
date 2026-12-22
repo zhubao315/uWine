@@ -73,9 +73,9 @@
       "id": "zb-008",
       "source": "BetterWine/GUSZHU讲义_SH&GZ.md",
       "bytes": 37843,
-      "category": "seminar-handout",
-      "publish": "candidate",
-      "status": "pending",
+      "category": "image-only-slides",
+      "publish": "excluded",
+      "status": "image-only",
       "output": null
     },
     {
