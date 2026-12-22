@@ -1020,8 +1020,9 @@
       "bytes": 17535,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/reading-wine-labels.md",
+      "note": "与《阅读酒标》为同一套幻灯片，仅主讲人与日期不同；共用已有摘要。"
     },
     {
       "id": "zb-114",
