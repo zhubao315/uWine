@@ -552,8 +552,8 @@
       "bytes": 23506,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/spain-wine-intro.md"
     },
     {
       "id": "zb-062",
