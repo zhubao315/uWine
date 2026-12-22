@@ -165,8 +165,8 @@
       "bytes": 17118,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/vineland-estates.md"
     },
     {
       "id": "zb-019",
