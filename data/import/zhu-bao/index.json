@@ -48,8 +48,8 @@
       "bytes": 18689,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/feudo-arancio.md"
     },
     {
       "id": "zb-006",
