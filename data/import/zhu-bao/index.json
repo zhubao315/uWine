@@ -741,16 +741,16 @@
       "bytes": 2831,
       "category": "course-notes",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/fortified-wine-study-map.md"
     },
     {
       "id": "zb-083",
       "source": "Life/03_DrinkBetterWine/唐竹四级复习资料分享/相关网站链接及参考书目.md",
       "bytes": 2391,
-      "category": "course-notes",
-      "publish": "candidate",
-      "status": "pending",
+      "category": "reference-list",
+      "publish": "excluded",
+      "status": "reference-list",
       "output": null
     },
     {
@@ -984,8 +984,8 @@
       "bytes": 10389,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/zanchetta-raffy.md"
     },
     {
       "id": "zb-110",
