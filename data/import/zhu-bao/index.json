@@ -37,9 +37,9 @@
       "id": "zb-004",
       "source": "BetterWine/2021SeminarsTech-BJ.md",
       "bytes": 30585,
-      "category": "seminar-handout",
-      "publish": "candidate",
-      "status": "pending",
+      "category": "image-only-slides",
+      "publish": "excluded",
+      "status": "image-only",
       "output": null
     },
     {
