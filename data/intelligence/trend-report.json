@@ -1,20 +1,24 @@
 {
-  "analysis_date": "2026-12-21",
+  "analysis_date": "2026-12-22",
   "period_days": 7,
-  "total_items_analyzed": 57,
+  "total_items_analyzed": 71,
   "entity_trends": {
     "top_entities": [
       {
         "entity": "中国",
-        "count": 7
+        "count": 10
       },
       {
         "entity": "贺兰山东麓（宁夏）",
-        "count": 4
+        "count": 6
       },
       {
         "entity": "夏布利",
         "count": 4
+      },
+      {
+        "entity": "香槟",
+        "count": 2
       },
       {
         "entity": "意大利",
@@ -33,6 +37,22 @@
         "count": 2
       },
       {
+        "entity": "格鲁吉亚",
+        "count": 1
+      },
+      {
+        "entity": "麦克拉伦谷",
+        "count": 1
+      },
+      {
+        "entity": "澳大利亚",
+        "count": 1
+      },
+      {
+        "entity": "梅多克（波尔多左岸）",
+        "count": 1
+      },
+      {
         "entity": "杜罗河岸",
         "count": 1
       },
@@ -43,106 +63,91 @@
       {
         "entity": "达尔马提亚",
         "count": 1
-      },
-      {
-        "entity": "克罗地亚",
-        "count": 1
-      },
-      {
-        "entity": "新西兰",
-        "count": 1
-      },
-      {
-        "entity": "香槟",
-        "count": 1
-      },
-      {
-        "entity": "葡萄牙",
-        "count": 1
-      },
-      {
-        "entity": "西班牙",
-        "count": 1
       }
     ],
     "emerging_topics": [],
-    "total_unique_entities": 17
+    "total_unique_entities": 21
   },
   "source_diversity": {
     "source_distribution": [
       {
         "source_id": "src-decanter",
-        "count": 31,
-        "percentage": 54.4
+        "count": 38,
+        "percentage": 53.5
       },
       {
         "source_id": "src-jancis-robinson",
-        "count": 17,
-        "percentage": 29.8
+        "count": 18,
+        "percentage": 25.4
       },
       {
         "source_id": "src-google-news-ningxia",
-        "count": 6,
-        "percentage": 10.5
+        "count": 8,
+        "percentage": 11.3
       },
       {
         "source_id": "src-google-news-china-wine",
-        "count": 3,
-        "percentage": 5.3
+        "count": 6,
+        "percentage": 8.5
+      },
+      {
+        "source_id": "src-oiv",
+        "count": 1,
+        "percentage": 1.4
       }
     ],
     "publisher_distribution": [
       {
         "publisher": "Decanter",
-        "count": 31
+        "count": 38
       },
       {
         "publisher": "Jancis Robinson",
-        "count": 17
+        "count": 18
+      },
+      {
+        "publisher": "Vinetur",
+        "count": 2
       },
       {
         "publisher": "Sohu",
         "count": 2
       },
       {
+        "publisher": "International Organisation of Vine and Wine (OIV)",
+        "count": 1
+      },
+      {
+        "publisher": "http://www.jingjiribao.cn/",
+        "count": 1
+      },
+      {
+        "publisher": "手机新浪网",
+        "count": 1
+      },
+      {
+        "publisher": "葡萄酒商业观察",
+        "count": 1
+      },
+      {
+        "publisher": "网易新闻客户端",
+        "count": 1
+      },
+      {
         "publisher": "京报网",
-        "count": 1
-      },
-      {
-        "publisher": "新浪财经",
-        "count": 1
-      },
-      {
-        "publisher": "MNewsTV",
-        "count": 1
-      },
-      {
-        "publisher": "中国日报网",
-        "count": 1
-      },
-      {
-        "publisher": "凤凰网",
-        "count": 1
-      },
-      {
-        "publisher": "Vinetur",
-        "count": 1
-      },
-      {
-        "publisher": "华人头条",
         "count": 1
       }
     ],
-    "diversity_score": 0.78,
-    "unique_sources": 4,
-    "unique_publishers": 10
+    "diversity_score": 0.74,
+    "unique_sources": 5,
+    "unique_publishers": 15
   },
   "quality_patterns": {
     "grade_distribution": {},
     "average_confidence": 0,
     "average_entities_per_item": 0.6,
-    "items_with_entities": 30,
-    "items_without_entities": 27
+    "items_with_entities": 39,
+    "items_without_entities": 32
   },
   "coverage_gaps": {
     "missing_major_regions": [
@@ -166,21 +171,24 @@
       "纳帕谷"
     ],
     "region_coverage": {
-      "贺兰山东麓（宁夏）": 4,
+      "贺兰山东麓（宁夏）": 6,
       "夏布利": 4,
+      "香槟": 2,
       "波尔多": 2,
       "纳帕谷": 2,
       "普罗旺斯": 2,
+      "麦克拉伦谷": 1,
       "杜罗河岸": 1,
       "莱茵黑森": 1,
       "达尔马提亚": 1,
-      "香槟": 1,
       "勃艮第": 1,
       "托卡伊": 1
     },
     "country_coverage": {
-      "中国": 7,
+      "中国": 10,
       "意大利": 2,
+      "格鲁吉亚": 1,
+      "澳大利亚": 1,
       "克罗地亚": 1,
       "新西兰": 1,
       "葡萄牙": 1,

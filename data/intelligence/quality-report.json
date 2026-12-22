@@ -1,17 +1,17 @@
 {
   "schema": "uwine.radar-quality.v1",
-  "generated_at": "2026-12-21T12:36:37Z",
+  "generated_at": "2026-12-22T01:34:33Z",
   "based_on": {
-    "latest_generated_at": "2026-12-21T01:05:01Z",
+    "latest_generated_at": "2026-12-22T01:05:01Z",
     "window_days": 7,
-    "window_start": "2026-12-14",
-    "window_end": "2026-12-21"
+    "window_start": "2026-12-15",
+    "window_end": "2026-12-22"
   },
   "totals": {
-    "items": 37,
-    "active_sources": 4,
-    "entities_tagged": 22,
-    "entity_coverage": 0.595
+    "items": 44,
+    "active_sources": 5,
+    "entities_tagged": 26,
+    "entity_coverage": 0.591
   },
   "checks": {
     "duplicates": "pass",
@@ -30,7 +30,7 @@
     "threshold": 0.72
   },
   "dates": {
-    "valid": 37,
+    "valid": 44,
     "missing": 0,
     "invalid": 0,
     "future": 0,
@@ -38,11 +38,11 @@
     "issue_item_ids": []
   },
   "summaries": {
-    "complete": 37,
+    "complete": 44,
     "incomplete": 0,
     "completion_rate": 1.0,
-    "min_length": 140,
-    "avg_length": 184,
+    "min_length": 137,
+    "avg_length": 188,
     "required_sections": [
       "【内容摘要】",
       "【uWine 专业分析】"
@@ -51,10 +51,10 @@
   },
   "status_tier": {
     "status_distribution": {
-      "pending": 37
+      "pending": 44
     },
     "tier_distribution": {
-      "S1": 37
+      "S1": 44
     },
     "allowed_statuses": [
       "pending",
@@ -125,7 +125,7 @@
       "type_label": "专业媒体",
       "authority_level": "B",
       "domain": "decanter.com",
-      "items": 17
+      "items": 18
     },
     "src-dwwa": {
       "source_id": "src-dwwa",
@@ -152,7 +152,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 3
+      "items": 6
     },
     "src-google-news-ningxia": {
       "source_id": "src-google-news-ningxia",
@@ -161,7 +161,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 6
+      "items": 8
     },
     "src-jancis-robinson": {
       "source_id": "src-jancis-robinson",
@@ -215,7 +215,7 @@
       "type_label": "官方机构",
       "authority_level": "A",
       "domain": "oiv.org",
-      "items": 0
+      "items": 1
     },
     "src-poggione-official": {
       "source_id": "src-poggione-official",
@@ -260,6 +260,24 @@
       "type_label": "其他来源",
       "authority_level": "B",
       "domain": "en.wikipedia.org",
+      "items": 0
+    },
+    "src-wikipedia-ca": {
+      "source_id": "src-wikipedia-ca",
+      "name": "Wikipedia (Català)",
+      "type": "unknown",
+      "type_label": "其他来源",
+      "authority_level": "B",
+      "domain": "ca.wikipedia.org",
+      "items": 0
+    },
+    "src-wikipedia-de": {
+      "source_id": "src-wikipedia-de",
+      "name": "Wikipedia (Deutsch)",
+      "type": "unknown",
+      "type_label": "其他来源",
+      "authority_level": "B",
+      "domain": "de.wikipedia.org",
       "items": 0
     },
     "src-wine-searcher": {

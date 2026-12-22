@@ -1794,3 +1794,19 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **未加入**：Álvaro Palacios 官网正文为空；Emrich-Schönleber、Schäfer-Fröhlich 首页只有新闻/奖项，没有可核实的档案事实 → 不登记薄档案。
 - **计数**：酒庄 115→118，Atlas 实体 395→398，关系边 472→475，来源 22→25，页面 625→628（图片资产仍 402，版权台账 194）。
 - **验证**：903 Python 测试 OK · 176 Node 测试 OK · 628 页构建 · 图片审计 402 条 0 硬错误 · 无障碍 628 页 0 问题。
+
+---
+
+## 维护（R61 后）— 第十批：纳埃与普里奥拉特补齐（2026-12-21/22）
+
+| 酒庄 | 母产区 | 要点 |
+|---|---|---|
+| 埃姆里希-舍恩勒伯 Emrich-Schönleber | region-nahe | Monzingen；Werner/Frank Schönleber；约 20 公顷（85% 雷司令）；约 14 万瓶/年（德语维基） |
+| 迪尔城堡 Schlossgut Diel | region-nahe | Burg Layen, Nahe（德语维基） |
+| 阿尔瓦罗·帕拉西奥斯 Álvaro Palacios, S.L. | region-priorat | 1989 年 Gratallops 创立；24 公顷；年产 20 万升；Finca Dofí、Les Terrasses、L'Ermita 等（加泰罗尼亚语维基） |
+
+- **新增来源**：`src-wikipedia-de`、`src-wikipedia-ca`（CC BY-SA，仅摘要事实并改写，逐条注明语言版本）。
+- **里程碑**：纳埃 3、普里奥拉特 3 → 20 个重点产区全部达到 3 家以上（不表示全球 280 个产区都已覆盖，剩余仍按清单继续）。
+- **深度与诚实**：只记录条目摘要中的事实；价格为规则禁止字段，未收录；面积/产量未载的留空。
+- **计数**：酒庄 118→121，Atlas 实体 398→401，来源 25→27，页面 628→**646**（同期 Radar 自动采集新增情报页，页面数随数据变化），关系边 475→488。
+- **验证**：903 Python 测试 OK · 176 Node 测试 OK · 646 页构建 · 图片审计 402 条 0 硬错误 · 无障碍 646 页 0 问题。

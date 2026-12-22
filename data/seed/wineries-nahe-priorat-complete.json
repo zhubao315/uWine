@@ -1,0 +1,417 @@
+{
+  "description": "纳埃与普里奥拉特补充（埃姆里希-舍恩勒伯、迪尔城堡、阿尔瓦罗·帕拉西奥斯）。",
+  "entities": [
+    {
+      "entity_type": "winery",
+      "id": "winery-emrich-schoenleber",
+      "updated_at": "2026-12-22",
+      "name": {
+        "zh": "埃姆里希-舍恩勒伯酒庄",
+        "en": "Emrich-Schönleber",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-nahe"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia-de"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          7.8667,
+          49.85
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 条目未给酒庄坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Werner 与 Frank Schönleber（同时任酿酒师）"
+        },
+        "estates": {
+          "所有者": "Werner 与 Frank Schönleber（同时任酿酒师）",
+          "面积": "约 20 公顷；85% 雷司令、7% 灰皮诺、5% 白皮诺",
+          "品种": "见面积/条目",
+          "产量": "约 140,000 瓶/年",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "维基百科条目（语言版本见 source_ids；2026-12-22 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "region-nahe",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "条目未给酒庄坐标"
+            }
+          ],
+          "history_points": [
+            "位于 Nahe 产区 Monzingen（德语维基）。"
+          ],
+          "grapes_note": "见面积字段。",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [],
+        "wines_source": "维基百科条目（语言版本见 source_ids）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "维基条目级别来源，待官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              7.8887,
+              49.85
+            ],
+            [
+              7.8858,
+              49.8585
+            ],
+            [
+              7.8777,
+              49.8647
+            ],
+            [
+              7.8667,
+              49.867
+            ],
+            [
+              7.8557,
+              49.8647
+            ],
+            [
+              7.8476,
+              49.8585
+            ],
+            [
+              7.8447,
+              49.85
+            ],
+            [
+              7.8476,
+              49.8415
+            ],
+            [
+              7.8557,
+              49.8353
+            ],
+            [
+              7.8667,
+              49.833
+            ],
+            [
+              7.8777,
+              49.8353
+            ],
+            [
+              7.8858,
+              49.8415
+            ],
+            [
+              7.8887,
+              49.85
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自对应语言版本维基百科；坐标近似并明确标注；整体待官方复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-schlossgut-diel",
+      "updated_at": "2026-12-22",
+      "name": {
+        "zh": "迪尔城堡酒庄",
+        "en": "Schlossgut Diel",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-nahe"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia-de"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          7.8667,
+          49.85
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 条目未给酒庄坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Diel 家族（以官方为准）"
+        },
+        "estates": {
+          "所有者": "Diel 家族（以官方为准）",
+          "面积": "条目未载",
+          "品种": "见面积/条目",
+          "产量": "条目未载",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "维基百科条目（语言版本见 source_ids；2026-12-22 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "region-nahe",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "条目未给酒庄坐标"
+            }
+          ],
+          "history_points": [
+            "位于 Nahe 产区 Burg Layen 的酒庄（德语维基）。"
+          ],
+          "grapes_note": "见面积字段。",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [],
+        "wines_source": "维基百科条目（语言版本见 source_ids）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "维基条目级别来源，待官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              7.8887,
+              49.85
+            ],
+            [
+              7.8858,
+              49.8585
+            ],
+            [
+              7.8777,
+              49.8647
+            ],
+            [
+              7.8667,
+              49.867
+            ],
+            [
+              7.8557,
+              49.8647
+            ],
+            [
+              7.8476,
+              49.8585
+            ],
+            [
+              7.8447,
+              49.85
+            ],
+            [
+              7.8476,
+              49.8415
+            ],
+            [
+              7.8557,
+              49.8353
+            ],
+            [
+              7.8667,
+              49.833
+            ],
+            [
+              7.8777,
+              49.8353
+            ],
+            [
+              7.8858,
+              49.8415
+            ],
+            [
+              7.8887,
+              49.85
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自对应语言版本维基百科；坐标近似并明确标注；整体待官方复核。"
+    },
+    {
+      "entity_type": "winery",
+      "id": "winery-alvaro-palacios",
+      "updated_at": "2026-12-22",
+      "name": {
+        "zh": "阿尔瓦罗·帕拉西奥斯酒庄",
+        "en": "Álvaro Palacios, S.L.",
+        "aliases": []
+      },
+      "parent_ids": [
+        "region-priorat"
+      ],
+      "related_ids": [],
+      "verification_status": "pending",
+      "source_ids": [
+        "src-wikipedia-ca"
+      ],
+      "license_status": "restricted",
+      "attributes": {
+        "centroid": [
+          0.8167,
+          41.1333
+        ],
+        "centroid_source": "manual-approx (母产区中心点; 条目未给酒庄坐标)",
+        "size_class": "L",
+        "terroir": {
+          "human": "Álvaro Palacios（1989 年创立）"
+        },
+        "estates": {
+          "所有者": "Álvaro Palacios（1989 年创立）",
+          "面积": "24 公顷；年产 200,000 升",
+          "品种": "见面积/条目",
+          "产量": "条目未载",
+          "二级/其它": "条目未载"
+        },
+        "masterclass": {
+          "source": "维基百科条目（语言版本见 source_ids；2026-12-22 访问）；坐标为母产区中心近似。",
+          "stats": [
+            {
+              "label": "产区",
+              "value": "region-priorat",
+              "qualifier": "母实体"
+            },
+            {
+              "label": "坐标",
+              "value": "近似",
+              "qualifier": "条目未给酒庄坐标"
+            }
+          ],
+          "history_points": [
+            "1989 年由 Álvaro Palacios 在 Gratallops 创立（加泰罗尼亚语维基）。",
+            "2009 年出口占产量 65%。"
+          ],
+          "grapes_note": "见面积字段。",
+          "styles_note": "名庄档案；价格、评分与拍卖纪录不在本站收录范围；未取得字段留空。"
+        },
+        "wines": [
+          {
+            "name_zh": "Finca Dofí",
+            "name_en": "Finca Dofí",
+            "winemaking": "加泰罗尼亚语维基列出的品牌"
+          },
+          {
+            "name_zh": "Gratallops · Vi de Vila",
+            "name_en": "Gratallops · Vi de Vila",
+            "winemaking": "加泰罗尼亚语维基列出的品牌"
+          },
+          {
+            "name_zh": "Les Terrasses",
+            "name_en": "Les Terrasses",
+            "winemaking": "加泰罗尼亚语维基列出的品牌"
+          },
+          {
+            "name_zh": "L’Ermita",
+            "name_en": "L’Ermita",
+            "winemaking": "加泰罗尼亚语维基列出的品牌"
+          }
+        ],
+        "wines_source": "维基百科条目（语言版本见 source_ids）",
+        "verification": {
+          "coordinates": {
+            "status": "pending",
+            "source": "母产区中心近似",
+            "evidence": null
+          },
+          "profile": {
+            "status": "pending",
+            "note": "维基条目级别来源，待官方资料复核"
+          }
+        },
+        "schematic_extent": {
+          "kind": "schematic_not_official_boundary",
+          "note": "以母产区中心生成的示意范围（约 2 km 半径），不是酒庄或葡萄园边界。",
+          "approx_radius_km": 2,
+          "polygon": [
+            [
+              0.8387,
+              41.1333
+            ],
+            [
+              0.8358,
+              41.1418
+            ],
+            [
+              0.8277,
+              41.148
+            ],
+            [
+              0.8167,
+              41.1503
+            ],
+            [
+              0.8057,
+              41.148
+            ],
+            [
+              0.7976,
+              41.1418
+            ],
+            [
+              0.7947,
+              41.1333
+            ],
+            [
+              0.7976,
+              41.1248
+            ],
+            [
+              0.8057,
+              41.1186
+            ],
+            [
+              0.8167,
+              41.1163
+            ],
+            [
+              0.8277,
+              41.1186
+            ],
+            [
+              0.8358,
+              41.1248
+            ],
+            [
+              0.8387,
+              41.1333
+            ]
+          ]
+        }
+      },
+      "notes": "名庄档案：事实取自对应语言版本维基百科；坐标近似并明确标注；整体待官方复核。"
+    }
+  ]
+}

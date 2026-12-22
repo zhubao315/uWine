@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-21T01:05:01Z",
+  "generated_at": "2026-12-22T01:05:01Z",
   "window_days": 7,
   "sources": [
     {
       "source_id": "src-decanter",
       "ok": true,
       "fetched": 50,
-      "kept": 0,
+      "kept": 7,
       "error": null,
-      "filtered": 33,
-      "dropped_date": 33
+      "filtered": 32,
+      "dropped_date": 32
     },
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 29,
-      "kept": 0,
+      "fetched": 30,
+      "kept": 3,
       "error": null,
-      "filtered": 29,
+      "filtered": 27,
       "dropped_date": 0
     },
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 4,
-      "kept": 1,
+      "fetched": 6,
+      "kept": 2,
       "error": null,
       "filtered": 3,
       "dropped_date": 0
@@ -33,7 +33,7 @@
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 2,
+      "kept": 1,
       "error": null,
       "filtered": 14,
       "dropped_date": 14
@@ -42,10 +42,10 @@
       "source_id": "src-oiv",
       "ok": true,
       "fetched": 10,
-      "kept": 0,
+      "kept": 1,
       "error": null,
-      "filtered": 10,
-      "dropped_date": 10
+      "filtered": 9,
+      "dropped_date": 9
     },
     {
       "source_id": "src-winefolly",
@@ -58,6 +58,383 @@
     }
   ],
   "items": [
+    {
+      "item_id": "intel-6e073d1e93b2201c",
+      "content_hash": "6e073d1e93b2201c56017ba30dcf70712cf1f72b66fa20e4ac893ef5a2795f65",
+      "source_id": "src-google-news-china-wine",
+      "publisher": "Vinetur",
+      "title": "中国内地11月葡萄酒进口量同比增长47% - Vinetur",
+      "summary_excerpt": "中国内地11月葡萄酒进口量同比增长47% Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcy1kOTdYQ0dWWVEyRkp5cEZBV3l4bjRsOXJSVnFqbUlkcmxBaGc5bm1LVnhqQjkweG5FMnYwRkVLcC1VSjRpUGdjV1hid2RaZVdTWlhYem5aT2FESUVFYXNqejdZQ3lRLXFTRVNONHktT2ljTHptWVVXdWtqLTZVSlUxR2xFOGVab29mMmRMUUROdy1oOG81ZGdlemRHR3hKQmZsclhucE94aUo2OG9FdzgySm40TXNKa2paN05GWDRiUXPSAcgBQVVfeXFMT0doTlpyZzJYWUQtV2hOZFhxMnFkMnFYN00wYVRPdHZGME42TXZ2U214TTB1SVM0TWh3ZHVWX1daY0hiLXRuUURNbXJSODRnR1VNeld4RnJYb0pYUVVSZ2ltTkI4TXdWdWdQZmxhb1lwdWx6X3lRWG5ISXgxT3BTVGp4SzFnWkI0SUJfMGxOVHBQdHRwZVRrWTdzcERHOU9ubmFzeFBjVlJpaXZCSkJXNjF5X1dlR0c3Y2JLalE1My15VjZYR1RRSFY?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcy1kOTdYQ0dWWVEyRkp5cEZBV3l4bjRsOXJSVnFqbUlkcmxBaGc5bm1LVnhqQjkweG5FMnYwRkVLcC1VSjRpUGdjV1hid2RaZVdTWlhYem5aT2FESUVFYXNqejdZQ3lRLXFTRVNONHktT2ljTHptWVVXdWtqLTZVSlUxR2xFOGVab29mMmRMUUROdy1oOG81ZGdlemRHR3hKQmZsclhucE94aUo2OG9FdzgySm40TXNKa2paN05GWDRiUXPSAcgBQVVfeXFMT0doTlpyZzJYWUQtV2hOZFhxMnFkMnFYN00wYVRPdHZGME42TXZ2U214TTB1SVM0TWh3ZHVWX1daY0hiLXRuUURNbXJSODRnR1VNeld4RnJYb0pYUVVSZ2ltTkI4TXdWdWdQZmxhb1lwdWx6X3lRWG5ISXgxT3BTVGp4SzFnWkI0SUJfMGxOVHBQdHRwZVRrWTdzcERHOU9ubmFzeFBjVlJpaXZCSkJXNjF5X1dlR0c3Y2JLalE1My15VjZYR1RRSFY?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T19:06:31Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "中国内地11月葡萄酒进口量同比增长47% - Vinetur",
+      "excerpt_zh": "中国内地11月葡萄酒进口量同比增长47% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：中国内地11月葡萄酒进口量同比增长47% - Vinetur\n中国内地11月葡萄酒进口量同比增长47% Vinetur\n（发布时间 2026-12-21 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：中国葡萄酒行业新闻源。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-8f3c64365b174df1",
+      "content_hash": "8f3c64365b174df18c070e08c5bb27abba88e2875c50b3bb8ad7cba5f44ac9e8",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Georgian whisky: A pioneering distillery in the birthplace of wine",
+      "summary_excerpt": "One to watch...",
+      "url": "https://www.decanter.com/spirits/whisky/georgian-whisky-a-pioneering-distillery-in-the-birthplace-of-wine/",
+      "canonical_url": "https://www.decanter.com/spirits/whisky/georgian-whisky-a-pioneering-distillery-in-the-birthplace-of-wine",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T15:49:20Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-georgia",
+          "name_zh": "格鲁吉亚",
+          "name_en": "Georgia",
+          "matched": "Georgian"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "格鲁吉亚威士忌：酿酒发源地的先锋酿酒厂",
+      "excerpt_zh": "值得关注……",
+      "summary_zh": "【内容摘要】据Decanter报道：格鲁吉亚威士忌：酿酒发源地的先锋酿酒厂\n值得关注……\n（发布时间 2026-12-21 · 涉及 格鲁吉亚）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：格鲁吉亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-308345b95a18cb26",
+      "content_hash": "308345b95a18cb26c4ef6b614e189abc61a84b970f8eaaee67eddce87d3299a5",
+      "source_id": "src-oiv",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "title": "The Prix OIV are back with a renewed scope",
+      "summary_excerpt": "The Prix OIV are back with a renewed scope content-editor Mon, 12/21/2026 - 15:42 After almost 100 years of OIV Awards granting recognition to books on vine and wine, the OIV is reshaping its prestigious prize and launches in 2027 the Prix OIV for Vine and Wine Culture . The Inte",
+      "url": "https://www.oiv.int/press/prix-oiv-are-back-renewed-scope",
+      "canonical_url": "https://www.oiv.int/press/prix-oiv-are-back-renewed-scope",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T15:42:45Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "OIV奖项回归，范围有所扩大",
+      "excerpt_zh": "OIV奖项回归，范围和内容焕然一新content-editor 2026年12月21日（星期一）- 15:42 经过近100年对葡萄与葡萄酒书籍的表彰，OIV正在重塑其享有盛誉的奖项，并于2027年推出葡萄与葡萄酒文化OIV奖。",
+      "summary_zh": "【内容摘要】据International Organisation of Vine and Wine (OIV)报道：OIV奖项回归，范围有所扩大\nOIV奖项回归，范围和内容焕然一新content-editor 2026年12月21日（星期一）- 15:42 经过近100年对葡萄与葡萄酒书籍的表彰，OIV正在重塑其享有盛誉的奖项，并于2027年推出葡萄与葡萄酒文化OIV奖。\n（发布时间 2026-12-21）\n\n\n【uWine 专业分析】来源背景：国际葡萄与葡萄酒组织官方发布，代表行业政策方向。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-2c5edd757e47b021",
+      "content_hash": "2c5edd757e47b021363fbca3e60914bde790a9819b7164c488ff954ee0a246a7",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Andrew Jefford: 'I urge you to explore Uco’s most ambitious wines’",
+      "summary_excerpt": "‘My July 2026 winter journey was one of the most rewarding wine research trips I’ve made,’ writes Andrew Jefford in his latest Decanter magazine column.",
+      "url": "https://www.decanter.com/wine/mendoza/andrew-jefford-i-urge-you-to-explore-ucos-most-ambitious-wines/",
+      "canonical_url": "https://www.decanter.com/wine/mendoza/andrew-jefford-i-urge-you-to-explore-ucos-most-ambitious-wines",
+      "event_at": null,
+      "event_at_confidence": "seasonal-only",
+      "published_at": "2026-12-21T10:20:36Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Andrew Jefford：“我强烈建议您品鉴乌科谷最具雄心的葡萄酒”",
+      "excerpt_zh": "“我2026年7月的冬季之旅是我进行过的最有收获的葡萄酒考察之旅之一，”安德鲁·杰福德（Andrew Jefford）在他的最新《醇鉴》（Decanter）杂志专栏中写道。",
+      "summary_zh": "【内容摘要】据Decanter报道：Andrew Jefford：“我强烈建议您品鉴乌科谷最具雄心的葡萄酒”\n“我2026年7月的冬季之旅是我进行过的最有收获的葡萄酒考察之旅之一，”安德鲁·杰福德（Andrew Jefford）在他的最新《醇鉴》（Decanter）杂志专栏中写道。\n（发布时间 2026-12-21）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-8af36cb498d68225",
+      "content_hash": "8af36cb498d682258dda7274a9d67b369ce28f07fcdf16d1d26ac738f6284d27",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "http://www.jingjiribao.cn/",
+      "title": "盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 - http://www.jingjiribao.cn/",
+      "summary_excerpt": "盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 http://www.jingjiribao.cn/",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lM2tTVVppb1BfdEdaMHlMMTFZMHMyNWtwbzdPOXI2bDRmWjNWOUVTamFVQTBwbC02OXVjRDRqV0ZGaHllbEJVQ1hnT0l0Z0t0UkNxdmdPRWZLM2NxaW8wUzFSdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lM2tTVVppb1BfdEdaMHlMMTFZMHMyNWtwbzdPOXI2bDRmWjNWOUVTamFVQTBwbC02OXVjRDRqV0ZGaHllbEJVQ1hnT0l0Z0t0UkNxdmdPRWZLM2NxaW8wUzFSdw?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T08:59:49Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "宁夏"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 - http://www.jingjiribao.cn/",
+      "excerpt_zh": "盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 http://www.jingjiribao.cn/",
+      "summary_zh": "【内容摘要】据http://www.jingjiribao.cn/报道：盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 - http://www.jingjiribao.cn/\n盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 http://www.jingjiribao.cn/\n（发布时间 2026-12-21 · 涉及 贺兰山东麓（宁夏））\n\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-abaa95097b1f491d",
+      "content_hash": "abaa95097b1f491d9bdbc15401aa04fb44f94dc7f1fae5fb58de7efe5d2dc683",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Great McLaren Vale Shiraz, young and old",
+      "summary_excerpt": "A clarion call to Shiraz-lovers in Australia and beyond, no corkscrew needed.",
+      "url": "https://www.jancisrobinson.com/articles/great-mclaren-vale-shiraz-young-and-old",
+      "canonical_url": "https://www.jancisrobinson.com/articles/great-mclaren-vale-shiraz-young-and-old",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T08:45:00Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-mclaren-vale",
+          "name_zh": "麦克拉伦谷",
+          "name_en": "McLaren Vale",
+          "matched": "McLaren Vale"
+        },
+        {
+          "id": "country-australia",
+          "name_zh": "澳大利亚",
+          "name_en": "Australia",
+          "matched": "Australia"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "出色的麦克拉伦谷设拉子葡萄酒，新酒和陈酿",
+      "excerpt_zh": "向澳大利亚及其他地区的设拉子葡萄酒爱好者发出响亮号召，无需开瓶器。",
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：出色的麦克拉伦谷设拉子葡萄酒，新酒和陈酿\n向澳大利亚及其他地区的设拉子葡萄酒爱好者发出响亮号召，无需开瓶器。\n（发布时间 2026-12-21 · 涉及 麦克拉伦谷、澳大利亚）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：麦克拉伦谷, 澳大利亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-297d47a7e2baf681",
+      "content_hash": "297d47a7e2baf681c04156f7bcf6f86ce1f22a9ba65368b4e4fc69edaaa5b3bf",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "手机新浪网",
+      "title": "厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ - 手机新浪网",
+      "summary_excerpt": "厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPdnRKY3NoZG9KNFNfTkVXcXlnMEhfaXVBUnhDZjFoZVMwdVVrYlRJTGxPcHNsV2UtYTd6ekE2Z0UtRG5HNElmZE91NTBVNHcxNHBxRndxNXVzNE91ZWt0Y1hPSQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPdnRKY3NoZG9KNFNfTkVXcXlnMEhfaXVBUnhDZjFoZVMwdVVrYlRJTGxPcHNsV2UtYTd6ekE2Z0UtRG5HNElmZE91NTBVNHcxNHBxRndxNXVzNE91ZWt0Y1hPSQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T08:30:00Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "宁夏"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ - 手机新浪网",
+      "excerpt_zh": "厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ 手机新浪网",
+      "summary_zh": "【内容摘要】据手机新浪网报道：厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ - 手机新浪网\n厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ 手机新浪网\n（发布时间 2026-12-21 · 涉及 贺兰山东麓（宁夏））\n\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-97139602af89f33c",
+      "content_hash": "97139602af89f33cad763fdc12fd0f663ac4687210cb561368405b671ccb6186",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Two centuries of Léoville Barton: The château that never forgets who buys its wines",
+      "summary_excerpt": "Reflections on the evolution of this much-admired estate...",
+      "url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
+      "canonical_url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T06:05:00Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "巴顿里欧城堡两百年：从未忘记葡萄酒购买者的酒庄",
+      "excerpt_zh": "对这座备受赞誉的庄园演变历程的回顾……",
+      "summary_zh": "【内容摘要】据Decanter报道：巴顿里欧城堡两百年：从未忘记葡萄酒购买者的酒庄\n对这座备受赞誉的庄园演变历程的回顾……\n（发布时间 2026-12-21）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-219dc9befca074b6",
+      "content_hash": "219dc9befca074b682eb9880a495ad688a89420dc84333075d9c7294cb1ca982",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Panel tasting results: Classic Médoc Grand Cru Classé 2020",
+      "summary_excerpt": "Still young but very promising...",
+      "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+      "canonical_url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T06:00:00Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "appellation-medoc",
+          "name_zh": "梅多克（波尔多左岸）",
+          "name_en": "Médoc",
+          "matched": "Médoc"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "品鉴小组品鉴结果：2020 年经典梅多克特级酒庄葡萄酒",
+      "excerpt_zh": "还很年轻，但非常有前途……",
+      "summary_zh": "【内容摘要】据Decanter报道：品鉴小组品鉴结果：2020 年经典梅多克特级酒庄葡萄酒\n还很年轻，但非常有前途……\n（发布时间 2026-12-21 · 涉及 梅多克（波尔多左岸））\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-8f05de792dc695dc",
+      "content_hash": "8f05de792dc695dc5a06873e13fbfefe06565c88d4174ffc20919b81c3127306",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Magnum Force: Why this larger Champagne format is perfect in every way",
+      "summary_excerpt": "Bigger is, in fact, better...",
+      "url": "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way/",
+      "canonical_url": "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T06:00:00Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-champagne",
+          "name_zh": "香槟",
+          "name_en": "Champagne",
+          "matched": "Champagne"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "大瓶装的魅力：为什么这种大瓶装香槟在各方面都堪称完美",
+      "excerpt_zh": "事实上，越大越好……",
+      "summary_zh": "【内容摘要】据Decanter报道：大瓶装的魅力：为什么这种大瓶装香槟在各方面都堪称完美\n事实上，越大越好……\n（发布时间 2026-12-21 · 涉及 香槟）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-38eb28efeaad926e",
+      "content_hash": "38eb28efeaad926ee2643d510916f30a7cbe4f6d9b5844dd31e3214d589a1bb0",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Matt Walls' favourite bottles from a year of surprises",
+      "summary_excerpt": "Memorable bottles from 2026...",
+      "url": "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
+      "canonical_url": "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T06:00:00Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "马特·沃ल्स (Matt Walls) 在惊喜连连的一年中钟爱的葡萄酒",
+      "excerpt_zh": "来自 2026 年的难忘酒瓶……",
+      "summary_zh": "【内容摘要】据Decanter报道：马特·沃ल्स (Matt Walls) 在惊喜连连的一年中钟爱的葡萄酒\n来自 2026 年的难忘酒瓶……\n（发布时间 2026-12-21）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-1096c076de27e5d7",
+      "content_hash": "1096c076de27e5d7b9fc0f6f423b4b8b8474c20b22e0543520d7664eeaedfd1a",
+      "source_id": "src-decanter",
+      "publisher": "Decanter",
+      "title": "Collio Pinot Grigio: What matters more –terroir or winemaking?",
+      "summary_excerpt": "An examination of this misunderstood grape...",
+      "url": "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/",
+      "canonical_url": "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T06:00:00Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "柯利奥灰皮诺：哪一个更重要——风土还是酿酒工艺？",
+      "excerpt_zh": "对这种被误解的葡萄的探究……",
+      "summary_zh": "【内容摘要】据Decanter报道：柯利奥灰皮诺：哪一个更重要——风土还是酿酒工艺？\n对这种被误解的葡萄的探究……\n（发布时间 2026-12-21）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-796ce5612320b13e",
+      "content_hash": "796ce5612320b13e25793d2f1ce0561552e7bce020873751f90300273df86a70",
+      "source_id": "src-google-news-china-wine",
+      "publisher": "葡萄酒商业观察",
+      "title": "CMB马瑟兰大赛首次落地北京，为中国葡萄酒搭建国际交流平台 - 葡萄酒商业观察",
+      "summary_excerpt": "CMB马瑟兰大赛首次落地北京，为中国葡萄酒搭建国际交流平台 葡萄酒商业观察",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QOGtNT2F2WDFaS29XLXhmSEMxSHRadVh2VmNGYk4tYk9WWlF1Um5LNC1SR3VIeWJaZGtFczJxeUR3NTFzYWhB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QOGtNT2F2WDFaS29XLXhmSEMxSHRadVh2VmNGYk4tYk9WWlF1Um5LNC1SR3VIeWJaZGtFczJxeUR3NTFzYWhB?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-21T02:34:00Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "CMB马瑟兰大赛首次落地北京，为中国葡萄酒搭建国际交流平台 - 葡萄酒商业观察",
+      "excerpt_zh": "CMB马瑟兰大赛首次落地北京，为中国葡萄酒搭建国际交流平台 葡萄酒商业观察",
+      "summary_zh": "【内容摘要】据葡萄酒商业观察报道：CMB马瑟兰大赛首次落地北京，为中国葡萄酒搭建国际交流平台 - 葡萄酒商业观察\nCMB马瑟兰大赛首次落地北京，为中国葡萄酒搭建国际交流平台 葡萄酒商业观察\n（发布时间 2026-12-21 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：中国葡萄酒行业新闻源。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-7c59206448a1a0ec",
+      "content_hash": "7c59206448a1a0ecbd6119de08aa68401d2c454e2c134a30e98247bdb95e564e",
+      "source_id": "src-google-news-china-wine",
+      "publisher": "网易新闻客户端",
+      "title": "新疆葡萄酒展团，是ProWine上海酒展中国产区中规模最大 - 网易新闻客户端",
+      "summary_excerpt": "新疆葡萄酒展团，是ProWine上海酒展中国产区中规模最大 网易新闻客户端",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLYTZsZFVCbHhTeXZQTXFZSmZMMTJ2VU1jc1RfRjVsbXhyaTZQQmt5ZzF2OHA0bno0V3FSUEk0WExFTDhGOXhiTDl4WFpxZ3FKaldJ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLYTZsZFVCbHhTeXZQTXFZSmZMMTJ2VU1jc1RfRjVsbXhyaTZQQmt5ZzF2OHA0bno0V3FSUEk0WExFTDhGOXhiTDl4WFpxZ3FKaldJ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-20T11:50:27Z",
+      "captured_at": "2026-12-22T01:05:01Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "新疆葡萄酒展团，是ProWine上海酒展中国产区中规模最大 - 网易新闻客户端",
+      "excerpt_zh": "新疆葡萄酒展团，是ProWine上海酒展中国产区中规模最大 网易新闻客户端",
+      "summary_zh": "【内容摘要】据网易新闻客户端报道：新疆葡萄酒展团，是ProWine上海酒展中国产区中规模最大 - 网易新闻客户端\n新疆葡萄酒展团，是ProWine上海酒展中国产区中规模最大 网易新闻客户端\n（发布时间 2026-12-20 · 涉及 中国）\n\n\n【uWine 专业分析】来源背景：中国葡萄酒行业新闻源。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
     {
       "item_id": "intel-0e74e18f3eb19387",
       "content_hash": "0e74e18f3eb193874b870b8ff6ecb62d0d81d938ec5fc6c1813edf9d0db02387",
@@ -820,181 +1197,6 @@
       "summary_zh": "【内容摘要】据Decanter报道：与莎拉·诺尔斯 MW 的问答：2027 年 DWWA 意大利北部地区主席\nThe Wine Society 的采购员兼葡萄酒大师将负责 2027 年的意大利北部评审团。她谈到了精准的白葡萄酒、被忽视的弗留利红葡萄酒，以及她对每款葡萄酒仍会提出的问题。\n（发布时间 2026-12-15 · 涉及 意大利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "与莎拉·诺尔斯 MW 的问答：2027 年 DWWA 意大利北部地区主席",
       "excerpt_zh": "The Wine Society 的采购员兼葡萄酒大师将负责 2027 年的意大利北部评审团。她谈到了精准的白葡萄酒、被忽视的弗留利红葡萄酒，以及她对每款葡萄酒仍会提出的问题。"
-    },
-    {
-      "item_id": "intel-a7bad0a2e2bac2fe",
-      "content_hash": "a7bad0a2e2bac2fecc24cb95633cfda34e4b890a77fe382b9c63688620f7dbc9",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Joel Stein: Why I'm taking wine inspiration from A Charlie Brown Christmas",
-      "summary_excerpt": "'Christmas is different...'",
-      "url": "https://www.decanter.com/wine/joel-stein-why-im-taking-wine-inspiration-from-a-charlie-brown-christmas/",
-      "canonical_url": "https://www.decanter.com/wine/joel-stein-why-im-taking-wine-inspiration-from-a-charlie-brown-christmas",
-      "published_at": "2026-12-14T17:38:31Z",
-      "captured_at": "2026-12-17T06:55:40Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Joel Stein：我为什么从《查理·布朗的圣诞节》中汲取葡萄酒灵感\n“圣诞节不一样……”\n（发布时间 2026-12-14）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：2 天内发布，仍具参考价值。",
-      "title_zh": "Joel Stein：我为什么从《查理·布朗的圣诞节》中汲取葡萄酒灵感",
-      "excerpt_zh": "“圣诞节不一样……”"
-    },
-    {
-      "item_id": "intel-f1b35574548f56ff",
-      "content_hash": "f1b35574548f56ff2de361a82b588e1c27bde8e1d0f0552ff56819b94ee80d27",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Chablis 2025: Score tables",
-      "summary_excerpt": "A first taste of the new Chablis vintage...",
-      "url": "https://www.decanter.com/wine/chablis/chablis-2025-score-tables/",
-      "canonical_url": "https://www.decanter.com/wine/chablis/chablis-2025-score-tables",
-      "published_at": "2026-12-14T10:58:47Z",
-      "captured_at": "2026-12-17T06:55:40Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-chablis",
-          "name_zh": "夏布利",
-          "name_en": "Chablis",
-          "matched": "Chablis"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：夏布利 2025：评分表\n品尝新酿夏布利葡萄酒的第一口……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。",
-      "title_zh": "夏布利 2025：评分表",
-      "excerpt_zh": "品尝新酿夏布利葡萄酒的第一口……"
-    },
-    {
-      "item_id": "intel-24c258d6ccb9f160",
-      "content_hash": "24c258d6ccb9f160a17044ddcc47f7010ca9c3bae7d119326877821b202552d7",
-      "source_id": "src-jancis-robinson",
-      "publisher": "Jancis Robinson",
-      "title": "Smart 2024 bordeaux assessed",
-      "summary_excerpt": "Finding the bright spots in a gloomy vintage.",
-      "url": "https://www.jancisrobinson.com/articles/smart-2024-bordeaux-assessed",
-      "canonical_url": "https://www.jancisrobinson.com/articles/smart-2024-bordeaux-assessed",
-      "published_at": "2026-12-14T08:45:00Z",
-      "captured_at": "2026-12-17T06:55:40Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-bordeaux",
-          "name_zh": "波尔多",
-          "name_en": "Bordeaux",
-          "matched": "Bordeaux"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：2024 年波尔多智能评估\n在黯淡的年份中寻找亮点。\n（发布时间 2026-12-14 · 涉及 波尔多）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。",
-      "title_zh": "2024 年波尔多智能评估",
-      "excerpt_zh": "在黯淡的年份中寻找亮点。"
-    },
-    {
-      "item_id": "intel-5775708c9ab2fe4d",
-      "content_hash": "5775708c9ab2fe4dce288e7c73b91a8f575b1c154e0013fc6591f37384c2d3e6",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Under 30s Wine Trade Sips: Isobel, 26",
-      "summary_excerpt": "To help spread the word that wine is for everyone, we ask Zoomers working in the wine industry – bars, restaurants, cellars and retail – to share their experience of a bottle they love.",
-      "url": "https://www.decanter.com/wine/sparkling-wine/under-30s-wine-trade-sips-isobel-26/",
-      "canonical_url": "https://www.decanter.com/wine/sparkling-wine/under-30s-wine-trade-sips-isobel-26",
-      "published_at": "2026-12-14T08:00:00Z",
-      "captured_at": "2026-12-17T07:02:51Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：30 岁以下葡萄酒行业人士小酌：Isobel，26 岁\n为了帮助传播葡萄酒适合所有人的理念，我们请在葡萄酒行业（酒吧、餐厅、酒窖和零售店）工作的 Z 世代分享他们对一瓶心仪葡萄酒的体验。\n（发布时间 2026-12-14）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：3 天内发布，仍具参考价值。",
-      "title_zh": "30 岁以下葡萄酒行业人士小酌：Isobel，26 岁",
-      "excerpt_zh": "为了帮助传播葡萄酒适合所有人的理念，我们请在葡萄酒行业（酒吧、餐厅、酒窖和零售店）工作的 Z 世代分享他们对一瓶心仪葡萄酒的体验。"
-    },
-    {
-      "item_id": "intel-ab222882b6fc747e",
-      "content_hash": "ab222882b6fc747e54792e8319ba225297ce4482727079f4fa3b2d35b0fec1f2",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Inside Chablis 2025: The winemakers shaping the region's future",
-      "summary_excerpt": "Standout young talent and defining domaines...",
-      "url": "https://www.decanter.com/wine/chablis/inside-chablis-2025-the-winemakers-shaping-the-regions-future/",
-      "canonical_url": "https://www.decanter.com/wine/chablis/inside-chablis-2025-the-winemakers-shaping-the-regions-future",
-      "published_at": "2026-12-14T04:00:00Z",
-      "captured_at": "2026-12-17T07:02:51Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-chablis",
-          "name_zh": "夏布利",
-          "name_en": "Chablis",
-          "matched": "Chablis"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：深入了解夏布利 2025：塑造该产区未来的酿酒师\n出类拔萃的青年才俊和标志性的酒庄……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。",
-      "title_zh": "深入了解夏布利 2025：塑造该产区未来的酿酒师",
-      "excerpt_zh": "出类拔萃的青年才俊和标志性的酒庄……"
-    },
-    {
-      "item_id": "intel-aaef4fa90995b38c",
-      "content_hash": "aaef4fa90995b38cd6f5322f555c4d058a84ed2d703b227173d974a89176fb2c",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Finding value in the 2025 Chablis vintage: Top tips and top picks",
-      "summary_excerpt": "Bouncing back brings opportunities...",
-      "url": "https://www.decanter.com/wine/chablis/finding-value-in-the-2025-chablis-vintage-top-tips-and-top-picks/",
-      "canonical_url": "https://www.decanter.com/wine/chablis/finding-value-in-the-2025-chablis-vintage-top-tips-and-top-picks",
-      "published_at": "2026-12-14T04:00:00Z",
-      "captured_at": "2026-12-17T07:02:51Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-chablis",
-          "name_zh": "夏布利",
-          "name_en": "Chablis",
-          "matched": "Chablis"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：在2025年夏布利年份酒中发现价值：顶级建议和精选佳酿\n东山再起将带来机遇……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。",
-      "title_zh": "在2025年夏布利年份酒中发现价值：顶级建议和精选佳酿",
-      "excerpt_zh": "东山再起将带来机遇……"
-    },
-    {
-      "item_id": "intel-8aaebeaf3324c434",
-      "content_hash": "8aaebeaf3324c43448fc1e3886727d18d53bbc8ce4d2a0c40f3bc91c08ae7c2f",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Chablis 2025 Vintage Report: A sun-kissed harvest of surprising balance",
-      "summary_excerpt": "A vintage to celebrate...",
-      "url": "https://www.decanter.com/wine/chablis/chablis-2025-a-sun-kissed-vintage-of-surprising-balance/",
-      "canonical_url": "https://www.decanter.com/wine/chablis/chablis-2025-a-sun-kissed-vintage-of-surprising-balance",
-      "published_at": "2026-12-14T04:00:00Z",
-      "captured_at": "2026-12-17T07:02:51Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-chablis",
-          "name_zh": "夏布利",
-          "name_en": "Chablis",
-          "matched": "Chablis"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的均衡风味\n值得庆祝的年份……\n（发布时间 2026-12-14 · 涉及 夏布利）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：夏布利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。",
-      "title_zh": "2025 年夏布利年份报告：阳光普照的葡萄收获季，呈现出令人惊喜的均衡风味",
-      "excerpt_zh": "值得庆祝的年份……"
     }
   ]
 }

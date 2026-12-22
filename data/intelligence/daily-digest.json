@@ -1,6 +1,69 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "recommended": [
+    {
+      "item_id": "intel-abaa95097b1f491d",
+      "title": "Great McLaren Vale Shiraz, young and old",
+      "title_zh": "出色的麦克拉伦谷设拉子葡萄酒，新酒和陈酿",
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 64,
+      "url": "https://www.jancisrobinson.com/articles/great-mclaren-vale-shiraz-young-and-old"
+    },
+    {
+      "item_id": "intel-308345b95a18cb26",
+      "title": "The Prix OIV are back with a renewed scope",
+      "title_zh": "OIV奖项回归，范围有所扩大",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "grade": "C",
+      "score": 63,
+      "url": "https://www.oiv.int/press/prix-oiv-are-back-renewed-scope"
+    },
+    {
+      "item_id": "intel-8f3c64365b174df1",
+      "title": "Georgian whisky: A pioneering distillery in the birthplace of wine",
+      "title_zh": "格鲁吉亚威士忌：酿酒发源地的先锋酿酒厂",
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 61,
+      "url": "https://www.decanter.com/spirits/whisky/georgian-whisky-a-pioneering-distillery-in-the-birthplace-of-wine/"
+    },
+    {
+      "item_id": "intel-8f05de792dc695dc",
+      "title": "Magnum Force: Why this larger Champagne format is perfect in every way",
+      "title_zh": "大瓶装的魅力：为什么这种大瓶装香槟在各方面都堪称完美",
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 60,
+      "url": "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way/"
+    },
+    {
+      "item_id": "intel-2c5edd757e47b021",
+      "title": "Andrew Jefford: 'I urge you to explore Uco’s most ambitious wines’",
+      "title_zh": "Andrew Jefford：“我强烈建议您品鉴乌科谷最具雄心的葡萄酒”",
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 59,
+      "url": "https://www.decanter.com/wine/mendoza/andrew-jefford-i-urge-you-to-explore-ucos-most-ambitious-wines/"
+    },
+    {
+      "item_id": "intel-97139602af89f33c",
+      "title": "Two centuries of Léoville Barton: The château that never forgets who buys its wines",
+      "title_zh": "巴顿里欧城堡两百年：从未忘记葡萄酒购买者的酒庄",
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 58,
+      "url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/"
+    },
+    {
+      "item_id": "intel-219dc9befca074b6",
+      "title": "Panel tasting results: Classic Médoc Grand Cru Classé 2020",
+      "title_zh": "品鉴小组品鉴结果：2020 年经典梅多克特级酒庄葡萄酒",
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 57,
+      "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/"
+    },
     {
       "item_id": "intel-fe4f8a33144cb81c",
       "title": "Londoners get spicy",
@@ -11,100 +74,37 @@
       "url": "https://www.jancisrobinson.com/articles/londoners-get-spicy"
     },
     {
-      "item_id": "intel-d5b6bd9cb19e9a01",
-      "title": "Rediscovering Ukraine's wine history",
-      "title_zh": "重拾乌克兰的葡萄酒历史",
-      "publisher": "Jancis Robinson",
+      "item_id": "intel-1096c076de27e5d7",
+      "title": "Collio Pinot Grigio: What matters more –terroir or winemaking?",
+      "title_zh": "柯利奥灰皮诺：哪一个更重要——风土还是酿酒工艺？",
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 56,
+      "url": "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/"
+    },
+    {
+      "item_id": "intel-38eb28efeaad926e",
+      "title": "Matt Walls' favourite bottles from a year of surprises",
+      "title_zh": "马特·沃ल्स (Matt Walls) 在惊喜连连的一年中钟爱的葡萄酒",
+      "publisher": "Decanter",
       "grade": "C",
       "score": 55,
-      "url": "https://www.jancisrobinson.com/articles/rediscovering-ukraines-wine-history"
-    },
-    {
-      "item_id": "intel-1236827c57b9618b",
-      "title": "Protecting Prošek – Dalmatia's sweet wine",
-      "title_zh": "保护普罗舍克——达尔马提亚的甜葡萄酒",
-      "publisher": "Jancis Robinson",
-      "grade": "C",
-      "score": 55,
-      "url": "https://www.jancisrobinson.com/articles/protecting-prosek-dalmatias-sweet-wine"
-    },
-    {
-      "item_id": "intel-35dbe83655fef01c",
-      "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
-      "title_zh": "Deiva：Tempos Vega Sicilia 在里亚斯-巴伊萨斯推出新项目",
-      "publisher": "Decanter",
-      "grade": "D",
-      "score": 52,
-      "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/"
-    },
-    {
-      "item_id": "intel-bc0591474a6d9754",
-      "title": "Q&A with Sarah Knowles MW: DWWA 2027 Regional Chair for Northern Italy",
-      "title_zh": "与莎拉·诺尔斯 MW 的问答：2027 年 DWWA 意大利北部地区主席",
-      "publisher": "Decanter",
-      "grade": "D",
-      "score": 52,
-      "url": "https://www.decanter.com/decanter-awards/dwwa-judges/q-and-a-with-sarah-knowles-mw-dwwa-2027-regional-chair-for-northern-italy/"
-    },
-    {
-      "item_id": "intel-2d03f6cdee5d9a09",
-      "title": "Artelium Kitchen, Hassocks, East Sussex",
-      "title_zh": "东萨塞克斯郡哈索克斯 Artelium 厨房",
-      "publisher": "Jancis Robinson",
-      "grade": "D",
-      "score": 51,
-      "url": "https://www.jancisrobinson.com/articles/artelium-kitchen-hassocks-east-sussex"
-    },
-    {
-      "item_id": "intel-94a7c50b84454bd1",
-      "title": "Riesling to brighten the dark days",
-      "title_zh": "雷司令点亮阴霾的日子",
-      "publisher": "Jancis Robinson",
-      "grade": "D",
-      "score": 51,
-      "url": "https://www.jancisrobinson.com/articles/riesling-brighten-dark-days"
-    },
-    {
-      "item_id": "intel-f8898673fcae6626",
-      "title": "Decanter Flavours Spain & Portugal",
-      "title_zh": "《醇鉴》西班牙与葡萄牙风味",
-      "publisher": "Decanter",
-      "grade": "D",
-      "score": 51,
-      "url": "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027/"
-    },
-    {
-      "item_id": "intel-f321390fed0c5f80",
-      "title": "Wines for the 2026 festivities – sweet and/or strong",
-      "title_zh": "适合 2026 年庆祝活动的葡萄酒——甜度和/或酒精度较高的葡萄酒",
-      "publisher": "Jancis Robinson",
-      "grade": "D",
-      "score": 50,
-      "url": "https://www.jancisrobinson.com/articles/wines-2026-festivities-sweet-andor-strong"
-    },
-    {
-      "item_id": "intel-31486fcf45afa2d2",
-      "title": "Panel tasting results: 'Rewarding' 2018 and 2019 Vintage Champagnes",
-      "title_zh": "品鉴小组品鉴结果：“令人愉悦”的2018和2019年份香槟",
-      "publisher": "Decanter",
-      "grade": "D",
-      "score": 50,
-      "url": "https://www.decanter.com/wine/champagne/panel-tasting-results-rewarding-2018-and-2019-vintage-champagnes/"
+      "url": "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/"
     }
   ],
   "stats": {
-    "total_items": 37,
+    "total_items": 44,
     "grade_distribution": {
-      "C": 3,
-      "D": 34
+      "C": 12,
+      "D": 32
     },
-    "unique_entities": 13,
+    "unique_entities": 15,
     "top_sources": [
-      "Decanter",
-      "Sohu",
-      "凤凰网",
-      "华人头条",
-      "京报网"
+      "网易新闻客户端",
+      "http://www.jingjiribao.cn/",
+      "中国日报网",
+      "Vinetur",
+      "手机新浪网"
     ]
   }
 }

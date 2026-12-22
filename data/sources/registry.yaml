@@ -432,3 +432,35 @@ sources:
     last_error: null
     notes: >-
       酒庄官方自述；用于档案 fact/summary/link。官方自述与独立核验分开标注；图片版权归官方，未复制。
+
+  - source_id: src-wikipedia-de
+    name: Wikipedia (Deutsch)
+    domain: de.wikipedia.org
+    type: unknown
+    authority_level: B
+    license_status: licensed
+    allowed_use: [link, summary]
+    collection_method: official_api
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      CC BY-SA；只用摘要事实并改写，不复制正文；逐条注明语言版本。
+
+  - source_id: src-wikipedia-ca
+    name: Wikipedia (Català)
+    domain: ca.wikipedia.org
+    type: unknown
+    authority_level: B
+    license_status: licensed
+    allowed_use: [link, summary]
+    collection_method: official_api
+    update_frequency: irregular
+    registered_at: 2026-12-21
+    last_verified_at: 2026-12-21
+    last_success_at: 2026-12-21T00:00:00Z
+    last_error: null
+    notes: >-
+      CC BY-SA；只用摘要事实并改写，不复制正文；逐条注明语言版本。
