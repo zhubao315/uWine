@@ -174,8 +174,8 @@
       "bytes": 23105,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/malbec-world-day.md"
     },
     {
       "id": "zb-020",
