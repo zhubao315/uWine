@@ -588,8 +588,9 @@
       "bytes": 122258,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "partial-summary",
+      "output": "summary/rioja-educator-geography.md",
+      "note": "仅整理第一章（地理与风土）；其余章节待续。"
     },
     {
       "id": "zb-066",
