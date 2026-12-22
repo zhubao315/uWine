@@ -732,8 +732,8 @@
       "bytes": 43282,
       "category": "third-party-book",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/wset-diploma-unit3-question-map.md"
     },
     {
       "id": "zb-082",
