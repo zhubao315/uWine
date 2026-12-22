@@ -66,8 +66,8 @@
       "bytes": 7833,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/donnafugata.md"
     },
     {
       "id": "zb-008",
@@ -183,8 +183,8 @@
       "bytes": 10234,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/val-des-pins.md"
     },
     {
       "id": "zb-021",
@@ -192,8 +192,8 @@
       "bytes": 10702,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/val-des-pins.md"
     },
     {
       "id": "zb-022",
@@ -597,8 +597,8 @@
       "bytes": 9867,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/el-coto.md"
     },
     {
       "id": "zb-067",
@@ -615,8 +615,8 @@
       "bytes": 7833,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/donnafugata.md"
     },
     {
       "id": "zb-069",
