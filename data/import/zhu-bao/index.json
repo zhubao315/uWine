@@ -363,8 +363,8 @@
       "bytes": 17189,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/whisky-masterclass.md"
     },
     {
       "id": "zb-041",
