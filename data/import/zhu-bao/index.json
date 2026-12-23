@@ -129,8 +129,8 @@
       "bytes": 7080,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/cono-sur.md"
     },
     {
       "id": "zb-015",
@@ -138,8 +138,8 @@
       "bytes": 4186,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "pilot-summary",
+      "output": "summary/trapiche.md"
     },
     {
       "id": "zb-016",
@@ -192,8 +192,9 @@
       "bytes": 10702,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/val-des-pins.md",
+      "note": "与 VP酒庄.md 内容重叠，共用摘要。"
     },
     {
       "id": "zb-022",
@@ -210,8 +211,9 @@
       "bytes": 2030,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-riesling-tiers.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-024",
@@ -219,8 +221,9 @@
       "bytes": 1949,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-late-harvest.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-025",
@@ -228,8 +231,9 @@
       "bytes": 1704,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-late-harvest.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-026",
@@ -237,8 +241,9 @@
       "bytes": 1959,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-pinot-noir-tiers.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-027",
@@ -246,8 +251,9 @@
       "bytes": 2321,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-late-harvest.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-028",
@@ -255,8 +261,9 @@
       "bytes": 1924,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-riesling-tiers.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-029",
@@ -264,8 +271,9 @@
       "bytes": 1447,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-pinot-noir-tiers.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-030",
@@ -273,8 +281,9 @@
       "bytes": 1797,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-chardonnay-and-feinherb.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-031",
@@ -282,8 +291,9 @@
       "bytes": 1539,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-chardonnay-and-feinherb.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-032",
@@ -291,8 +301,9 @@
       "bytes": 1548,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-riesling-tiers.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-033",
@@ -300,8 +311,9 @@
       "bytes": 1409,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-chardonnay-and-feinherb.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-034",
@@ -309,8 +321,9 @@
       "bytes": 1668,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-pinot-noir-tiers.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-035",
@@ -318,8 +331,9 @@
       "bytes": 1685,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-late-harvest.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-036",
@@ -327,8 +341,9 @@
       "bytes": 2059,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-riesling-tiers.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-037",
@@ -336,8 +351,9 @@
       "bytes": 1843,
       "category": "winery-material",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "duplicate",
+      "output": "summary/thole-pinot-noir-tiers.md",
+      "note": "已有同主题摘要，共用输出；此前因文件名编码差异未标记。"
     },
     {
       "id": "zb-038",

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "version": 3,
+    "updated": "2026-12-23",
+    "remaining": 10,
+    "documents_total": 117
+  },
+  "queue": [
+    {
+      "id": "zb-080",
+      "source": "Life/03_DrinkBetterWine/关于世界葡萄酒的介绍完整版.md",
+      "bytes": 780584,
+      "category": "seminar-handout",
+      "priority": 2,
+      "status": "queued"
+    },
+    {
+      "id": "zb-078",
+      "source": "Life/03_DrinkBetterWine/[环球奢侈品系列·葡萄酒].宿宁编著.插图版.md",
+      "bytes": 249011,
+      "category": "third-party-book",
+      "priority": 3,
+      "status": "queued"
+    },
+    {
+      "id": "zb-072",
+      "source": "Life/03_DrinkBetterWine/Wine/《酒瓶里的风景：布根地葡萄酒》林裕森.md",
+      "bytes": 607208,
+      "category": "third-party-book",
+      "priority": 3,
+      "status": "queued"
+    },
+    {
+      "id": "zb-111",
+      "source": "Life/03_DrinkBetterWine/葡萄酒全书_台湾林裕森.doc.md",
+      "bytes": 637847,
+      "category": "third-party-book",
+      "priority": 3,
+      "status": "queued"
+    },
+    {
+      "id": "zb-114",
+      "source": "Life/03_DrinkBetterWine/葡萄酒生产350问.md",
+      "bytes": 709178,
+      "category": "third-party-book",
+      "priority": 3,
+      "status": "queued"
+    },
+    {
+      "id": "zb-079",
+      "source": "Life/03_DrinkBetterWine/[葡萄酒的品尝].(Wine.Tasting).Ronald.S.Jackson.1st.edition.md",
+      "bytes": 772034,
+      "category": "third-party-book",
+      "priority": 3,
+      "status": "queued"
+    },
+    {
+      "id": "zb-071",
+      "source": "Life/03_DrinkBetterWine/Wine/WSET 3 葡萄酒与烈酒认知风格与质量.md",
+      "bytes": 992973,
+      "category": "third-party-book",
+      "priority": 3,
+      "status": "queued"
+    },
+    {
+      "id": "zb-073",
+      "source": "Life/03_DrinkBetterWine/Wine/欧洲史.md",
+      "bytes": 1002018,
+      "category": "third-party-book",
+      "priority": 3,
+      "status": "queued"
+    },
+    {
+      "id": "zb-069",
+      "source": "Life/03_DrinkBetterWine/DrinkBetterWine/世界葡萄酒地图.md",
+      "bytes": 1471533,
+      "category": "third-party-book",
+      "priority": 3,
+      "status": "queued"
+    },
+    {
+      "id": "zb-074",
+      "source": "Life/03_DrinkBetterWine/Wine/苏富比百科全书The+New+Sotheby's+Wine+Encyclopedia.md",
+      "bytes": 4636460,
+      "category": "third-party-book",
+      "priority": 3,
+      "status": "queued"
+    }
+  ]
+}
