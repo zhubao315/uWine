@@ -690,8 +690,9 @@
       "bytes": 4636460,
       "category": "third-party-book",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "partial-summary",
+      "output": "summary/sotheby-encyclopedia-part1.md",
+      "note": "已整理前 300 行（产区层级体系、法国与波尔多/梅多克导论等 9 个主题）；其余待续。"
     },
     {
       "id": "zb-075",

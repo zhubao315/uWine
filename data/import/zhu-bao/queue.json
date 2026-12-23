@@ -4,7 +4,7 @@
     "updated": "2026-12-23",
     "remaining": 10,
     "documents_total": 117,
-    "note": "4 本书已部分提炼（关于世界葡萄酒的介绍、世界葡萄酒地图、葡萄酒的品尝、葡萄酒生产350问）；继续时从各书下一段接续，其余 6 本书待开始。"
+    "note": "10 本书中 8 本已开始（各完成一部分），2 本待开始；每轮并行子会话推进不同书的不同段落。"
   },
   "queue": [
     {
@@ -85,7 +85,7 @@
       "bytes": 4636460,
       "category": "third-party-book",
       "priority": 3,
-      "status": "queued"
+      "status": "in-progress"
     }
   ]
 }
