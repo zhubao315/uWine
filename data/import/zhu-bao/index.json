@@ -727,8 +727,9 @@
       "bytes": 249011,
       "category": "third-party-book",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "partial-summary",
+      "output": "summary/luxury-wine-part1.md",
+      "note": "已整理前 300 行（奢侈品逻辑、市场信号、名庄阵容、拉菲堡、玛歌堡）；其余待续。"
     },
     {
       "id": "zb-079",
