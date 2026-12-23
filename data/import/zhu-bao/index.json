@@ -661,8 +661,8 @@
       "category": "third-party-book",
       "publish": "candidate",
       "status": "partial-summary",
-      "output": "summary/wset3-part1.md",
-      "note": "已整理前 300 行（问题框架、葡萄藤结构与功能、种类与砧木、品种起源、品系与无性繁殖）；其余待续。"
+      "output": "summary/wset3-part2.md",
+      "note": "已整理第 0–600 行（两部分：框架/藤结构/品种起源；繁殖、杂交、根瘤蚜与砧木、嫁接、白红品种、生长环境）；其余待续。"
     },
     {
       "id": "zb-072",
