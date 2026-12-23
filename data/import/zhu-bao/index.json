@@ -671,8 +671,8 @@
       "category": "third-party-book",
       "publish": "candidate",
       "status": "partial-summary",
-      "output": "summary/burgundy-bottle-landscape-part1.md",
-      "note": "已整理前 300 行（土质、品种、产酒单位、分级、五大产区、风土观）；其余待续。"
+      "output": "summary/burgundy-bottle-landscape-part2.md",
+      "note": "已整理第 0–600 行（两段：概貌/土质/品种/分级/产区/风土观；气候与小气候、地质岩层、土壤组成、区域土质）；其余待续。"
     },
     {
       "id": "zb-073",
@@ -738,8 +738,8 @@
       "category": "third-party-book",
       "publish": "candidate",
       "status": "partial-summary",
-      "output": "summary/wine-tasting-jackson-part2.md",
-      "note": "已整理第 0–700 行（两部分：品鉴流程与感官生理；器具、外观、香气、口中感受、余味、整体质量、比较与记录）；其余待续。"
+      "output": "summary/wine-tasting-jackson-part3.md",
+      "note": "已整理第 0–1000 行（三段：流程与感官；器具/外观/香气/口感/质量；颜色感知与陈年、澄清度、黏度与气泡）；其余待续。"
     },
     {
       "id": "zb-080",
