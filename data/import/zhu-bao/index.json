@@ -642,8 +642,8 @@
       "category": "third-party-book",
       "publish": "candidate",
       "status": "partial-summary",
-      "output": "summary/world-atlas-part2.md",
-      "note": "已整理第 0–600 行（两个部分：框架与产区目录；风土、气候资料读法、地图原则、全球版图）；其余待续。"
+      "output": "summary/world-atlas-part3.md",
+      "note": "已整理第 0–900 行（三段：框架与产区目录；风土/气候/地图原则；全球葡萄园分布与历史脉络）；其余待续。"
     },
     {
       "id": "zb-070",
