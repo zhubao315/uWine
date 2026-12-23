@@ -738,8 +738,8 @@
       "category": "third-party-book",
       "publish": "candidate",
       "status": "partial-summary",
-      "output": "summary/wine-tasting-jackson-part1.md",
-      "note": "已整理前 350 行（品鉴流程、感官生理、判断因素、方法与品质来源）；其余待续。"
+      "output": "summary/wine-tasting-jackson-part2.md",
+      "note": "已整理第 0–700 行（两部分：品鉴流程与感官生理；器具、外观、香气、口中感受、余味、整体质量、比较与记录）；其余待续。"
     },
     {
       "id": "zb-080",
