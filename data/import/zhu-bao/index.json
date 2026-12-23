@@ -681,8 +681,8 @@
       "category": "third-party-book",
       "publish": "candidate",
       "status": "partial-summary",
-      "output": "summary/european-history-part1.md",
-      "note": "已整理前 300 行（前置页与图版说明中的葡萄酒线索：拜占庭赋税、布鲁日商业网络）；其余待续。"
+      "output": "summary/european-history-part2.md",
+      "note": "已整理第 0–600 行；第 300–600 行为通史，未出现与葡萄酒相关的内容，已如实记录，不附会。其余待续。"
     },
     {
       "id": "zb-074",
