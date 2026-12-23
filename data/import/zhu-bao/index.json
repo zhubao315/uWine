@@ -641,8 +641,9 @@
       "bytes": 1471533,
       "category": "third-party-book",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "partial-summary",
+      "output": "summary/world-atlas-part1.md",
+      "note": "已整理前 300 行（框架与产区目录）；其余待续。"
     },
     {
       "id": "zb-070",
@@ -731,8 +732,9 @@
       "bytes": 772034,
       "category": "third-party-book",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "partial-summary",
+      "output": "summary/wine-tasting-jackson-part1.md",
+      "note": "已整理前 350 行（品鉴流程、感官生理、判断因素、方法与品质来源）；其余待续。"
     },
     {
       "id": "zb-080",
@@ -1048,8 +1050,9 @@
       "bytes": 709178,
       "category": "third-party-book",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "partial-summary",
+      "output": "summary/production-350q-part1.md",
+      "note": "已整理前 400 行（全书定位、栽培、发酵、储存陈酿与勾兑、过滤澄清）；其余待续。"
     },
     {
       "id": "zb-115",
