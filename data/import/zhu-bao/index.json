@@ -1027,8 +1027,9 @@
       "bytes": 637847,
       "category": "third-party-book",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "partial-summary",
+      "output": "summary/wine-complete-lin-part1.md",
+      "note": "已整理前 300 行（双重性格、本土化、种植酿造、培养保存与年份、品鉴配餐侍酒、全球产区、经典分级）；其余待续。"
     },
     {
       "id": "zb-112",
