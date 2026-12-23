@@ -3,7 +3,8 @@
     "version": 3,
     "updated": "2026-12-23",
     "remaining": 10,
-    "documents_total": 117
+    "documents_total": 117,
+    "note": "队首《关于世界葡萄酒的介绍完整版》已部分提炼，继续从书内下一段接续；其余 9 本书待开始。"
   },
   "queue": [
     {
@@ -12,7 +13,7 @@
       "bytes": 780584,
       "category": "seminar-handout",
       "priority": 2,
-      "status": "queued"
+      "status": "in-progress"
     },
     {
       "id": "zb-078",

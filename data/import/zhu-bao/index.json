@@ -740,8 +740,9 @@
       "bytes": 780584,
       "category": "seminar-handout",
       "publish": "candidate",
-      "status": "pending",
-      "output": null
+      "status": "partial-summary",
+      "output": "summary/world-wine-intro-opening.md",
+      "note": "已整理开篇（历史/化学/误区/法国酒类）；其余待续。"
     },
     {
       "id": "zb-081",
