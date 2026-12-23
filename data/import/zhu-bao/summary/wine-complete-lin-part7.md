@@ -156,7 +156,7 @@
 
 ### 常见酒标用语
 
-- **Appellation d'Origine Contrôlée (AOC)**：法定产区等级白酒
+- **Appellation d'Origine Contrôlée (AOC)**：法定产区等级葡萄酒
 - **Blanc**：白葡萄酒
 - **Brut**：最常见的香槟类型，每升含糖低于 15 克
 - **Cave Coopérative**：酿酒合作社
