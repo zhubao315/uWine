@@ -71,5 +71,3 @@
 把这份词表纵向串起，最反复出现的主题是"同名异物"与"异物同名"。Sauvignonasse 曾冒充长相思，Trousseau Gris 与 Welschriesling 都曾被贴上雷司令的标签，Sercial 与雷司令的远亲传说缺乏形态支持；南美 Torrontés 与西班牙同名品种、西班牙 Grenache de Logroño 与丹魄、Mataro 与慕合怀特和佳丽酿的别名、Alicante 与 Alicante Bouschet、Lemberger 与佳美，都在名称上制造过混乱。Norton 与 Cynthiana 曾长期被当成两个品种，Kadarka 与仙粉黛的同种旧说则已废弃；另有 Cabernet Pfeffer 与 Fer Servadou 这样一个名称被两地倒置的例子，而 Gamay Beaujolais 在法国正是真佳美的同义词。
 
 时间线同样清晰：十九世纪有加州的 Cabernet Pfeffer 杂交与"卡奥尔黑酒"的名声流传，禁酒令让染色葡萄 Alicante Bouschet 一度吃香；一九二五年皮诺塔吉在南非育成，一九四〇年交响在美国育成；维欧尼在七十年代进入澳大利亚，九十年代借朗格多克-鲁西永与加州完成扩张，同期智利才纠正 Sauvignonasse 的身分、加州开始大量种下交响；一九九五年之后 Alicante Bouschet 的栽培面积回升，一九九六年特雷米内特面世。品种的兴衰从来不只是味觉问题，也受市场需求、命名习惯与栽培技术左右。
-
-> 本文只整理该书第 2100–2400 行；其余部分待续。

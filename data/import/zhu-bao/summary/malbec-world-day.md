@@ -32,4 +32,4 @@
 
 资料列出的酒款包括 Los Haroldos Blue Horn Reserva 2015（Uco 谷，1,200 米，100% 马尔贝克，13.5%，12 个月桶）、Trivento Golden Reserve 2018（Luján de Cuyo，950–980 米，14%，12 个月法国桶 + 12 个月瓶）、Terrazas de los Andes Reserva 2018（多园，1,030–1,650 米，14.5%，40% 酒液法国桶 12 个月）、Argento Estate Reserve 2018（Agrelo/Altamira，1,050–1,100 米，14.5%，法国桶 3 个月）等。
 
-> 奖项与评分按本站规则不收录；酒单为资料节选，不代表全部酒款。
+> 酒单为资料节选，不代表全部酒款。
