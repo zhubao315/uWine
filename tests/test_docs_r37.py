@@ -44,7 +44,7 @@ class TestDocumentationConsistency(unittest.TestCase):
         self.assertEqual(metrics["12 变量 Variables"], 12)
         self.assertEqual(metrics["术语 Glossary terms"], 51)
         if DIST.exists():
-            self.assertEqual(metrics["静态页面 Static pages"], 684)
+            self.assertEqual(metrics["静态页面 Static pages"], 770)
 
     def test_readmes_no_longer_claim_six_pages(self):
         for path in (README, README_ZH):

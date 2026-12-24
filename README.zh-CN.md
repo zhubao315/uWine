@@ -22,7 +22,7 @@ uWine 是一个开放式葡萄酒智能平台：以专业知识为基础，以�
 | 12 变量 Variables | 12 |
 | 术语 Glossary terms | 51 |
 | 侍酒师候选 Sommelier candidates | 247 |
-| 静态页面 Static pages | 684 |
+| 静态页面 Static pages | 770 |
 <!-- STATUS:END -->
 
 ---
