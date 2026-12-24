@@ -15,11 +15,14 @@ function parse(file: string, slug: string): LearningNote {
   const body = readFileSync(resolve(NOTES_DIR, file), 'utf-8');
   const lines = body.split('\n');
   const title = (lines.find((l) => l.startsWith('# ')) ?? `# ${slug}`).slice(2).trim();
-  const excerpt =
-    lines
-      .filter((l) => l.trim() && !l.startsWith('#') && !l.startsWith('>') && !l.startsWith('!'))
-      .map((l) => l.replace(/[*`|]/g, '').trim())
-      .find((l) => l.length > 20) ?? '';
+  const candidates = lines
+    .filter((l) => l.trim() && !l.startsWith('#') && !l.startsWith('>') && !l.startsWith('!'))
+    .map((l) => ({
+      prose: !/^\s*([-*]|\d+\.)\s+/.test(l),
+      text: l.replace(/^[-*]\s+/, '').replace(/^\d+\.\s+/, '').replace(/[*`|]/g, '').trim(),
+    }))
+    .filter((c) => c.text.length > 20);
+  const excerpt = (candidates.find((c) => c.prose) ?? candidates[0])?.text ?? '';
   return {
     slug,
     title,

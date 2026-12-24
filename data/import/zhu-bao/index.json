@@ -681,8 +681,8 @@
       "category": "third-party-book",
       "publish": "candidate",
       "status": "partial-summary",
-      "output": "summary/european-history-part4.md",
-      "note": "已整理第 0–1200 行；中后段多为通史，无葡萄酒内容，已如实记录，不附会。其余待续。"
+      "output": "book-log/european-history-part4.md",
+      "note": "欧洲通史逐段核对：仅少量葡萄种植与贸易线索，多数段落无葡萄酒内容；不作学习笔记发布，留存内部核对记录。"
     },
     {
       "id": "zb-074",

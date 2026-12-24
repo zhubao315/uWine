@@ -73,7 +73,7 @@ class TestRealBuild(unittest.TestCase):
         self.assertEqual(self.result["issues"], [])
 
     def test_all_pages_scanned(self):
-        self.assertEqual(self.result["pages"], 770)
+        self.assertEqual(self.result["pages"], 766)
 
     def test_report_is_current(self):
         self.assertEqual(a11y.main(["--dist", str(DIST), "--check"]), 0)
