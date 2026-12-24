@@ -12,6 +12,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -32,10 +33,14 @@ from .verification.checker import find_forbidden
 ROOT = Path(__file__).resolve().parents[1]
 INTEL_DIR = ROOT / "data" / "intelligence"
 
-_PER_SOURCE_CAP = 12
-_DAILY_CAP = 60
-_LATEST_CAP = 150
-_SEEN_CAP = 5000
+# Throughput budget (2026-12-24 scale-up): ~45 configured feeds × up to 60
+# per-source candidates, 8 collection runs/day, 7-day rolling window.
+# Hard caps keep GitHub Pages build and quality gates bounded.
+_PER_SOURCE_CAP = 60
+_DAILY_CAP = 600
+_LATEST_CAP = 2000
+_SEEN_CAP = 50000
+_FETCH_WORKERS = 12
 _FRESHNESS_WINDOW_DAYS = FRESHNESS_WINDOW_DAYS
 
 
@@ -119,6 +124,26 @@ def load_alias_index() -> list[dict[str, Any]]:
     _REGION_SHORT_FORMS = {
         "region-rhone": ["Rhône", "Rhone"],
         "region-napa-valley": ["Napa"],
+        "region-douro": ["Douro"],
+        "region-loire": ["Loire"],
+        "region-barossa": ["Barossa"],
+        "region-sonoma": ["Sonoma"],
+        "region-tuscany": ["Toscana", "Chianti"],
+        "region-piedmont": ["Piemonte", "Barolo", "Barbaresco"],
+        "region-rioja": ["Rioja"],
+        "region-mosel": ["Moselle"],
+        "region-marlborough": ["Marlborough"],
+        "region-mendoza": ["Mendoza"],
+        "region-stellenbosch": ["Stellenbosch"],
+        "region-champagne": ["Champagne"],
+        "region-burgundy": ["Bourgogne"],
+        "region-bordeaux": ["Bordelais"],
+        "region-california": ["Californian"],
+        "country-us": ["US", "USA", "U.S.", "U.S.A."],
+        "country-uk": ["UK", "Britain", "England", "Scotland", "Wales"],
+        "country-newzealand": ["Aotearoa"],
+        "country-southafrica": ["RSA"],
+        "country-china": ["PRC"],
     }
     region_by_id = {a["id"]: a for a in aliases}
     for rid, forms in _REGION_SHORT_FORMS.items():
@@ -154,7 +179,14 @@ def tag_entities(text: str, aliases: list[dict[str, Any]], *, limit: int = 6) ->
     found: dict[str, dict[str, Any]] = {}
     for entry in aliases:
         alias = entry["alias"]
-        if alias.lower() in low and entry["id"] not in found:
+        key = alias.lower()
+        # Short Latin aliases ("US", "UK", "Napa") need word boundaries,
+        # otherwise "us" matches inside "must"/"business".
+        if key.isascii() and len(key) <= 5:
+            hit = re.search(r"(?<![a-z0-9])" + re.escape(key) + r"(?![a-z0-9])", low) is not None
+        else:
+            hit = key in low
+        if hit and entry["id"] not in found:
             found[entry["id"]] = {
                 "id": entry["id"],
                 "name_zh": entry["name_zh"],
@@ -169,6 +201,14 @@ def tag_entities(text: str, aliases: list[dict[str, Any]], *, limit: int = 6) ->
 
 
 _CHINA_TERMS = ("中国", "宁夏", "新疆", "山东", "河北", "云南", "烟台", "怀来", "张家口", "香格里拉", "贺兰山")
+# Shared wine-relevance vocabulary for discovery (search-query) feeds.
+# Curated wine feeds are wine-only by construction; query feeds are not.
+_WINE_TERMS = (
+    "wine", "wines", "winery", "wineries", "vintage", "vineyard", "viticulture",
+    "champagne", "bordeaux", "burgundy", "riesling", "malbec", "napa", "grape",
+    "vin", "vins", "vignoble", "vino", "bodega", "cantina", "wein", "winzer",
+    "vinho", "葡萄酒", "酒庄", "产区", "葡萄园", "葡萄", "酿酒", "贺兰山",
+)
 
 
 def passes_relevance(source_id: str, text: str) -> bool:
@@ -178,6 +218,9 @@ def passes_relevance(source_id: str, text: str) -> bool:
         return "宁夏" in text or "贺兰山" in text
     if source_id == "src-google-news-china-wine":
         return "葡萄酒" in text and any(t in text for t in _CHINA_TERMS)
+    if source_id.startswith("src-gnews-"):
+        low = text.lower()
+        return any(term in low for term in _WINE_TERMS)
     return True
 
 
@@ -205,6 +248,25 @@ def save_seen(state: dict[str, Any]) -> None:
         json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def _fetch_feeds(active: list[tuple[str, dict[str, Any]]]) -> dict[str, tuple[bytes | None, str | None]]:
+    """Fetch all configured feeds concurrently; one bad host never stalls the batch."""
+    results: dict[str, tuple[bytes | None, str | None]] = {}
+
+    def one(source_id: str, src: dict[str, Any]) -> tuple[str, tuple[bytes | None, str | None]]:
+        url = src.get("feed_url") or src.get("query_url")
+        try:
+            return source_id, (fetch_url(url), None)
+        except Exception as exc:  # noqa: BLE001 - per-source isolation, reported explicitly
+            return source_id, (None, f"{type(exc).__name__}: {exc}")
+
+    with ThreadPoolExecutor(max_workers=_FETCH_WORKERS) as pool:
+        futures = [pool.submit(one, sid, src) for sid, src in active]
+        for fut in as_completed(futures):
+            sid, outcome = fut.result()
+            results[sid] = outcome
+    return results
+
+
 def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None = None) -> dict[str, Any]:
     """Collect from every source that has feed_url/query_url configured."""
     today = today or _now().date().isoformat()
@@ -218,16 +280,23 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
     new_items: list[dict[str, Any]] = []
     seen_in_run: set[str] = set()
 
-    for source_id, src in sorted(sources.items()):
-        feed_url = src.get("feed_url") or src.get("query_url")
-        if not feed_url:
-            continue
+    active = [
+        (sid, src) for sid, src in sorted(sources.items())
+        if src.get("feed_url") or src.get("query_url")
+    ]
+    fetched_by_source = _fetch_feeds(active)
+
+    for source_id, src in active:
         report: dict[str, Any] = {
             "source_id": source_id, "ok": False, "fetched": 0, "kept": 0,
             "error": None, "filtered": 0, "dropped_date": 0,
         }
+        raw, error = fetched_by_source.get(source_id, (None, "not fetched"))
+        if error or raw is None:
+            report["error"] = error or "empty response"
+            source_reports.append(report)
+            continue
         try:
-            raw = fetch_url(feed_url)
             parsed = parse_feed(raw, source_id=source_id, publisher_default=src.get("name", ""))
         except Exception as exc:  # noqa: BLE001 - per-source isolation, reported explicitly
             report["error"] = f"{type(exc).__name__}: {exc}"
@@ -284,7 +353,7 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
                 "event_at_confidence": event_conf,
                 "published_at": item["published_at"],
                 "captured_at": captured_at,
-                "language": "zh" if source_id.startswith("src-google-news") else "en",
+                "language": "zh" if re.search(r"[\u4e00-\u9fff]", item["title"]) else "en",
                 "entities": entities,
                 "status": "pending",
                 "tier": "S1",
@@ -379,6 +448,12 @@ def collect(sources: dict[str, Any], *, dry_run: bool = False, today: str | None
     # the translation step existed.
     missing = [i for i in rolling if not i.get("title_zh") or not i.get("summary_zh")]
     enriched_backfill = enrich_items(missing) if missing else 0
+    # Rebuild extractive summaries deterministically so the rolling window
+    # always satisfies summary_flags and the 450-char schema limit.
+    from .translation import make_summary
+    for it in rolling:
+        it.setdefault("title_zh", it.get("title", ""))
+        it["summary_zh"] = make_summary(it)
     (INTEL_DIR / "latest.json").write_text(
         json.dumps({"generated_at": captured_at, "window_days": 7, "sources": source_reports, "items": rolling},
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

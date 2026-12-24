@@ -4,8 +4,8 @@
 > Schema 版本登记见 `docs/governance/schema-registry.json`；本报告同时充当数据字典。
 
 - 结果：✅ 通过
-- Schema 登记：13 个 · 实例校验：{'sources': 27, 'content': 16, 'knowledge': 24, 'intel': 51}
-- 来源登记：27 个；种子/资料数据引用其中 16 个
+- Schema 登记：13 个 · 实例校验：{'sources': 65, 'content': 16, 'knowledge': 24, 'intel': 398}
+- 来源登记：65 个；种子/资料数据引用其中 16 个
 - 功能矩阵：8 个模块 · 51 项功能 · 44 项 verified
 
 ## 1. Schema 版本登记
@@ -303,6 +303,44 @@
 | `src-mas-doix-official` | Mas Doix（官方站） | commercial_service | B | restricted | fact, summary, link |
 | `src-wikipedia-de` | Wikipedia (Deutsch) | unknown | B | licensed | link, summary |
 | `src-wikipedia-ca` | Wikipedia (Català) | unknown | B | licensed | link, summary |
+| `src-wine-enthusiast` | Wine Enthusiast | professional_media | B | restricted | summary, link |
+| `src-winemag` | Wine Magazine (US) | professional_media | B | restricted | summary, link |
+| `src-just-drinks` | Just Drinks | professional_media | B | restricted | summary, link |
+| `src-winemag-italy` | WineMag Italia | professional_media | B | restricted | summary, link |
+| `src-wine-australia` | Wine Australia | official_body | A | restricted | summary, link |
+| `src-tim-atkin` | Tim Atkin MW | expert | B | restricted | summary, link |
+| `src-wine-anorak` | The Wine Anorak | expert | B | restricted | summary, link |
+| `src-wine-pilot` | Wine Pilot | professional_media | B | restricted | summary, link |
+| `src-gnews-france-wine` | Google News — france wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-bordeaux` | Google News — bordeaux (discovery) | social | C | restricted | summary, link |
+| `src-gnews-burgundy` | Google News — burgundy (discovery) | social | C | restricted | summary, link |
+| `src-gnews-italy-wine` | Google News — italy wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-spain-wine` | Google News — spain wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-portugal-wine` | Google News — portugal wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-germany-wine` | Google News — germany wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-us-wine` | Google News — us wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-napa` | Google News — napa (discovery) | social | C | restricted | summary, link |
+| `src-gnews-argentina-wine` | Google News — argentina wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-chile-wine` | Google News — chile wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-australia-wine` | Google News — australia wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-nz-wine` | Google News — nz wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-southafrica-wine` | Google News — southafrica wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-japan-wine` | Google News — japan wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-wine-market` | Google News — wine market (discovery) | social | C | restricted | summary, link |
+| `src-gnews-wine-export` | Google News — wine export (discovery) | social | C | restricted | summary, link |
+| `src-gnews-wine-harvest` | Google News — wine harvest (discovery) | social | C | restricted | summary, link |
+| `src-gnews-wine-climate` | Google News — wine climate (discovery) | social | C | restricted | summary, link |
+| `src-gnews-wine-awards` | Google News — wine awards (discovery) | social | C | restricted | summary, link |
+| `src-gnews-champagne` | Google News — champagne (discovery) | social | C | restricted | summary, link |
+| `src-gnews-natural-wine` | Google News — natural wine (discovery) | social | C | restricted | summary, link |
+| `src-gnews-wine-tech` | Google News — wine tech (discovery) | social | C | restricted | summary, link |
+| `src-gnews-wine-es` | Google News — wine es (discovery) | social | C | restricted | summary, link |
+| `src-gnews-wine-pt` | Google News — wine pt (discovery) | social | C | restricted | summary, link |
+| `src-gnews-cn-wine` | Google News — cn wine (中文发现源) | social | C | restricted | summary, link |
+| `src-gnews-cn-ningxia` | Google News — cn ningxia (中文发现源) | social | C | restricted | summary, link |
+| `src-gnews-cn-xinjiang` | Google News — cn xinjiang (中文发现源) | social | C | restricted | summary, link |
+| `src-gnews-cn-wine-market` | Google News — cn wine market (中文发现源) | social | C | restricted | summary, link |
+| `src-gnews-cn-winery` | Google News — cn winery (中文发现源) | social | C | restricted | summary, link |
 
 许可状态取值：open / restricted / licensed / pending；允许用途取值：fact / summary / link / price_observation。
 

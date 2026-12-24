@@ -23,10 +23,11 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 MEDIA = "{http://search.yahoo.com/mrss/}"
 
 
-def fetch_url(url: str, *, timeout: float = 25.0) -> bytes:
-    delay = 3.0
+def fetch_url(url: str, *, timeout: float = 15.0) -> bytes:
+    """Fetch one feed with bounded retry (fails fast so one bad host cannot stall a batch)."""
+    delay = 1.5
     last_exc: Exception | None = None
-    for attempt in range(3):
+    for attempt in range(2):
         req = urllib.request.Request(
             url,
             headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5"},
@@ -36,9 +37,8 @@ def fetch_url(url: str, *, timeout: float = 25.0) -> bytes:
                 return resp.read()
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError) as exc:
             last_exc = exc
-            if attempt < 2:
+            if attempt == 0:
                 time.sleep(delay)
-                delay *= 2
     assert last_exc is not None
     raise last_exc
 

@@ -60,14 +60,14 @@ class TestGovernanceCollect(unittest.TestCase):
 
     def test_instances_are_schema_validated(self):
         checked = self.result["instances"]["checked"]
-        self.assertEqual(checked["sources"], 27)
+        self.assertEqual(checked["sources"], len(self.result["sources"]["rows"]))
         self.assertEqual(checked["knowledge"], 24)
         self.assertGreater(checked["content"], 0)
         self.assertGreater(checked["intel"], 0)
 
     def test_source_registry_has_license_and_use(self):
         rows = self.result["sources"]["rows"]
-        self.assertEqual(len(rows), 27)
+        self.assertGreaterEqual(len(rows), 27)
         for row in rows:
             self.assertIn(row["license"], {"open", "restricted", "licensed", "pending"}, row["source_id"])
             self.assertTrue(row["allowed_use"].strip(), row["source_id"])

@@ -74,7 +74,7 @@ const href = (p: string) => `${base}${p}`;
     <div class="flex flex-wrap items-end justify-between gap-2">
       <h2 id="daily-heading" class="font-display text-xl font-bold">今日采集（{intel.items.length} 条 · 近 7 天滚动）</h2>
       <a class="text-sm font-semibold text-vine-dark underline-offset-4 hover:underline" href={href('radar/history/')}>全部历史归档 →</a>
-      {intel.generated_at && <span class="text-xs text-ink/75">更新于 {intel.generated_at}（UTC）· 每日 09:00 自动更新</span>}
+      {intel.generated_at && <span class="text-xs text-ink/75">更新于 {intel.generated_at}（UTC）· 每 3 小时自动更新</span>}
     </div>
     {/* Per-source collection status is an operations view. A reader needs to
         know whether today's run covered its sources, not which ids failed. */}

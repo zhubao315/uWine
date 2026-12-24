@@ -19,6 +19,7 @@ import json
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from typing import Any, Callable
 
 API = "https://api.mymemory.translated.net/get"
@@ -94,6 +95,10 @@ def _generate_uwine_analysis(item: dict[str, Any]) -> str:
     source_context = SOURCE_CONTEXT.get(source_id)
     if source_context:
         analysis_parts.append(f"来源背景：{source_context}。")
+    elif source_id.startswith("src-gnews-"):
+        analysis_parts.append("来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。")
+    elif item.get("publisher"):
+        analysis_parts.append(f"来源背景：{item['publisher']} 发布的行业报道线索，引用前需核对原文。")
     
     # Entity-based analysis
     entities = item.get("entities", [])
@@ -145,16 +150,17 @@ def make_summary(item: dict[str, Any]) -> str:
     excerpt = item.get("excerpt_zh") or item.get("summary_excerpt") or ""
     publisher = item.get("publisher") or item.get("source_id") or ""
     
-    # Part 1: Content summary
-    parts = []
-    parts.append(f"【内容摘要】据{publisher}报道：{title}" if publisher else f"【内容摘要】{title}")
-    
+    # Part 1: Content summary (bounded so both sections always fit schema max 450)
+    head = f"【内容摘要】据{publisher}报道：{title}" if publisher else f"【内容摘要】{title}"
+    head = head[:150].rstrip("。；，、 ") + "…" if len(head) > 150 else head
+    parts = [head]
+
     if excerpt and excerpt.strip().lower() not in title.lower():
         snippet = excerpt.strip()
-        if len(snippet) > 200:
-            snippet = snippet[:200].rstrip("。；，、 ") + "…"
+        if len(snippet) > 120:
+            snippet = snippet[:120].rstrip("。；，、 ") + "…"
         parts.append(snippet)
-    
+
     # Metadata context
     tail = []
     if item.get("published_at"):
@@ -164,13 +170,13 @@ def make_summary(item: dict[str, Any]) -> str:
         tail.append("涉及 " + "、".join(entities[:3]))
     if tail:
         parts.append("（" + " · ".join(tail) + "）")
-    
+
+    part1 = "\n".join(parts)[:250].rstrip()
+
     # Part 2: uWine professional analysis
     uwine_analysis = _generate_uwine_analysis(item)
-    parts.append(f"\n\n【uWine 专业分析】{uwine_analysis}")
-    
-    summary = "\n".join(parts)
-    return summary[:800]  # Increased limit for enhanced summaries
+    part2 = ("【uWine 专业分析】" + uwine_analysis)[:196].rstrip()
+    return f"{part1}\n\n{part2}"
 
 
 def enrich_items(
@@ -183,15 +189,38 @@ def enrich_items(
     Chinese-language items skip MT entirely. English items go through
     translate_fn (defaults to MyMemory en->zh-CN) with polite pacing.
     """
+    default_fn = translate_fn is None
     fn = translate_fn or (lambda t: mymemory_translate(t, source_lang="en"))
     enriched = 0
-    cache: dict[str, str | None] = {}
 
-    def cached(text: str) -> str | None:
-        if text not in cache:
-            cache[text] = fn(text)
-            time.sleep(0.35)
-        return cache[text]
+    # Collect unique strings needing MT, then translate concurrently so a
+    # 500-item batch does not take minutes of serial network latency.
+    pending_texts: set[str] = set()
+    for item in items:
+        if item.get("title_zh") and item.get("summary_zh"):
+            continue
+        if item.get("language") == "zh":
+            continue
+        for key in ("title", "summary_excerpt"):
+            text = (item.get(key) or "").strip()
+            if text and not (item.get("title_zh") if key == "title" else item.get("excerpt_zh")):
+                pending_texts.add(text[:450])
+
+    def safe_translate(text: str) -> str | None:
+        try:
+            result = fn(text)
+        except Exception:  # noqa: BLE001 - MT is best-effort, never fatal
+            return None
+        if default_fn:
+            time.sleep(0.05)
+        return result
+
+    cache: dict[str, str | None] = {}
+    if pending_texts:
+        workers = 8 if default_fn else 1
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for text, result in zip(sorted(pending_texts), pool.map(safe_translate, sorted(pending_texts))):
+                cache[text] = result
 
     for item in items:
         if item.get("title_zh") and item.get("summary_zh"):
@@ -202,15 +231,18 @@ def enrich_items(
             if item.get("summary_excerpt"):
                 item.setdefault("excerpt_zh", item["summary_excerpt"])
         else:
-            translated_title = cached(item.get("title", ""))
-            if translated_title:
-                item["title_zh"] = translated_title
-            translated_excerpt = cached(item.get("summary_excerpt", ""))
+            translated_title = cache.get((item.get("title") or "").strip()[:450])
+            # MT is best-effort and free-tier quota is finite at 100x volume.
+            # When unavailable, keep the original title as title_zh (the site
+            # hides the "原文标题" line when they are identical); never invent
+            # a translation.
+            item["title_zh"] = translated_title or item.get("title", "")
+            translated_excerpt = cache.get((item.get("summary_excerpt") or "").strip()[:450])
             if translated_excerpt:
                 item["excerpt_zh"] = translated_excerpt
-        
+
         # Generate enhanced summary with uWine analysis
         item["summary_zh"] = make_summary(item)
         enriched += 1
-    
+
     return enriched

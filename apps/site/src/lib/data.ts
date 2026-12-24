@@ -1,4 +1,4 @@
-import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { RecommendationExplanationMeta } from './sommelier-explain';
 
@@ -302,21 +302,37 @@ export function getIntel(): IntelFeed {
   return readJson<IntelFeed>('data/intelligence/latest.json', { items: [] });
 }
 
-/** All collected items ever (latest window + daily archives), newest first. */
+let intelCache: { key: string; items: IntelItem[] } | null = null;
+
+/** All collected items ever (latest window + daily archives), newest first.
+ * Memoized for the build process: with thousands of archive items, 2000+
+ * static news pages must not re-read every JSON file per page. */
 export function getIntelItemsAll(): IntelItem[] {
+  const dailyDir = resolve(REPO_ROOT, 'data/intelligence/daily');
+  const latestPath = resolve(REPO_ROOT, 'data/intelligence/latest.json');
+  const files = existsSync(dailyDir)
+    ? readdirSync(dailyDir).filter((x) => x.endsWith('.json')).sort()
+    : [];
+  let stamp = '';
+  try {
+    stamp = `${statSync(latestPath).mtimeMs}:${files.map((f) => statSync(resolve(dailyDir, f)).mtimeMs).join(',')}`;
+  } catch {
+    stamp = `${Date.now()}:${files.length}`;
+  }
+  if (intelCache && intelCache.key === stamp) return intelCache.items;
+
   const byId = new Map<string, IntelItem>();
   const latest = getIntel();
   for (const it of latest.items ?? []) byId.set(it.item_id, it);
-  const dailyDir = resolve(REPO_ROOT, 'data/intelligence/daily');
-  if (existsSync(dailyDir)) {
-    for (const f of readdirSync(dailyDir).filter((x) => x.endsWith('.json')).sort()) {
-      const day = readJson<{ items?: IntelItem[] }>(`data/intelligence/daily/${f}`, {});
-      for (const it of day.items ?? []) if (!byId.has(it.item_id)) byId.set(it.item_id, it);
-    }
+  for (const f of files) {
+    const day = readJson<{ items?: IntelItem[] }>(`data/intelligence/daily/${f}`, {});
+    for (const it of day.items ?? []) if (!byId.has(it.item_id)) byId.set(it.item_id, it);
   }
-  return [...byId.values()].sort((a, b) =>
+  const items = [...byId.values()].sort((a, b) =>
     (b.published_at ?? b.captured_at ?? '').localeCompare(a.published_at ?? a.captured_at ?? ''),
   );
+  intelCache = { key: stamp, items };
+  return items;
 }
 
 export interface IntelDay {

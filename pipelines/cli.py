@@ -311,6 +311,15 @@ def cmd_collect(args) -> int:
             encoding="utf-8"
         )
 
+    # Keep every derived report in sync with the collected window. A stale
+    # governance/quality report previously caused CI to reject the entire run.
+    if not args.dry_run:
+        import subprocess
+        subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "governance_check.py"), "--write"],
+            check=True,
+        )
+
     print(json.dumps(
         {
             "date": result["date"],

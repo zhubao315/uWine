@@ -5,8 +5,8 @@
 # B = professional media, expert, licensed commercial service
 # C = social/forum leads only; must be re-verified before publication
 
-version: 2
-updated: 2026-12-21
+version: 3
+updated: 2026-12-24
 
 sources:
   - source_id: src-oiv
@@ -464,3 +464,649 @@ sources:
     last_error: null
     notes: >-
       CC BY-SA；只用摘要事实并改写，不复制正文；逐条注明语言版本。
+
+  - source_id: src-wine-enthusiast
+    name: Wine Enthusiast
+    domain: wineenthusiast.com
+    type: professional_media
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: 2026-12-24
+    last_success_at: null
+    last_error: null
+    feed_url: https://www.wineenthusiast.com/feed/
+    notes: >-
+      RSS headlines/excerpts only; discovery leads, verify at original publisher.
+
+  - source_id: src-winemag
+    name: Wine Magazine (US)
+    domain: winemag.com
+    type: professional_media
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: 2026-12-24
+    last_success_at: null
+    last_error: null
+    feed_url: https://www.winemag.com/feed/
+    notes: >-
+      RSS headlines/excerpts only; scores are not purchase recommendations.
+
+  - source_id: src-just-drinks
+    name: Just Drinks
+    domain: just-drinks.com
+    type: professional_media
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: 2026-12-24
+    last_success_at: null
+    last_error: null
+    feed_url: https://www.just-drinks.com/feed/
+    notes: >-
+      Trade news headlines/excerpts only; discovery leads, no full-text copying.
+
+  - source_id: src-winemag-italy
+    name: WineMag Italia
+    domain: winemag.it
+    type: professional_media
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: 2026-12-24
+    last_success_at: null
+    last_error: null
+    feed_url: https://www.winemag.it/feed/
+    notes: >-
+      Italian wine trade headlines/excerpts only; discovery leads, no full-text copying.
+
+  - source_id: src-wine-australia
+    name: Wine Australia
+    domain: wineaustralia.com
+    type: official_body
+    authority_level: A
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: 2026-12-24
+    last_success_at: null
+    last_error: null
+    feed_url: https://www.wineaustralia.com/rss
+    notes: >-
+      Official body releases; statistics must keep publication date and wording.
+
+  - source_id: src-tim-atkin
+    name: Tim Atkin MW
+    domain: timatkin.com
+    type: expert
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: 2026-12-24
+    last_success_at: null
+    last_error: null
+    feed_url: https://www.timatkin.com/rss
+    notes: >-
+      Expert commentary headlines/excerpts only; member content never reproduced.
+
+  - source_id: src-wine-anorak
+    name: The Wine Anorak
+    domain: wineanorak.com
+    type: expert
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: 2026-12-24
+    last_success_at: null
+    last_error: null
+    feed_url: https://www.wineanorak.com/feed/
+    notes: >-
+      Expert commentary headlines/excerpts only; discovery leads.
+
+  - source_id: src-wine-pilot
+    name: Wine Pilot
+    domain: winepilot.com
+    type: professional_media
+    authority_level: B
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: 2026-12-24
+    last_success_at: null
+    last_error: null
+    feed_url: https://www.winepilot.com/feed/
+    notes: >-
+      Australian wine media headlines/excerpts only; discovery leads.
+
+  - source_id: src-gnews-france-wine
+    name: Google News — france wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=France%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-bordeaux
+    name: Google News — bordeaux (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Bordeaux%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-burgundy
+    name: Google News — burgundy (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Burgundy%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-italy-wine
+    name: Google News — italy wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Italian%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-spain-wine
+    name: Google News — spain wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Spanish%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-portugal-wine
+    name: Google News — portugal wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Portuguese%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-germany-wine
+    name: Google News — germany wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=German%20wine%20Riesling%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-us-wine
+    name: Google News — us wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=California%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-napa
+    name: Google News — napa (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Napa%20Valley%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-argentina-wine
+    name: Google News — argentina wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Argentina%20Malbec%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-chile-wine
+    name: Google News — chile wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Chilean%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-australia-wine
+    name: Google News — australia wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Australian%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-nz-wine
+    name: Google News — nz wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=New%20Zealand%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-southafrica-wine
+    name: Google News — southafrica wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=South%20African%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-japan-wine
+    name: Google News — japan wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Japanese%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-wine-market
+    name: Google News — wine market (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=global%20wine%20market%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-wine-export
+    name: Google News — wine export (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=wine%20exports%20imports%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-wine-harvest
+    name: Google News — wine harvest (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=wine%20harvest%20vintage%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-wine-climate
+    name: Google News — wine climate (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=wine%20climate%20change%20vineyard%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-wine-awards
+    name: Google News — wine awards (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=wine%20awards%20competition%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-champagne
+    name: Google News — champagne (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=Champagne%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-natural-wine
+    name: Google News — natural wine (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=natural%20wine%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-wine-tech
+    name: Google News — wine tech (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=viticulture%20technology%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-wine-es
+    name: Google News — wine es (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=vino%20Espa%C3%B1a%20bodega%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-wine-pt
+    name: Google News — wine pt (discovery)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=vinho%20Portugal%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    notes: >-
+      Discovery leads in English; publisher taken from <source> element. Items stay pending; open original publisher before citing or reusing.
+
+  - source_id: src-gnews-cn-wine
+    name: Google News — cn wine (中文发现源)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD%20%E8%91%A1%E8%90%84%E9%85%92%20when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    notes: >-
+      中文发现线索；条目保持 pending，引用前须打开原发布方核实。
+
+  - source_id: src-gnews-cn-ningxia
+    name: Google News — cn ningxia (中文发现源)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=%E5%AE%81%E5%A4%8F%20%E8%91%A1%E8%90%84%E9%85%92%20when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    notes: >-
+      中文发现线索；条目保持 pending，引用前须打开原发布方核实。
+
+  - source_id: src-gnews-cn-xinjiang
+    name: Google News — cn xinjiang (中文发现源)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=%E6%96%B0%E7%96%86%20%E8%91%A1%E8%90%84%E9%85%92%20when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    notes: >-
+      中文发现线索；条目保持 pending，引用前须打开原发布方核实。
+
+  - source_id: src-gnews-cn-wine-market
+    name: Google News — cn wine market (中文发现源)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=%E8%91%A1%E8%90%84%E9%85%92%20%E5%B8%82%E5%9C%BA%20%E8%BF%9B%E5%8F%A3%20when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    notes: >-
+      中文发现线索；条目保持 pending，引用前须打开原发布方核实。
+
+  - source_id: src-gnews-cn-winery
+    name: Google News — cn winery (中文发现源)
+    domain: news.google.com
+    type: social
+    authority_level: C
+    license_status: restricted
+    allowed_use: [summary, link]
+    collection_method: rss
+    update_frequency: daily
+    registered_at: 2026-12-24
+    last_verified_at: null
+    last_success_at: null
+    last_error: null
+    query_url: "https://news.google.com/rss/search?q=%E9%85%92%E5%BA%84%20%E8%91%A1%E8%90%84%E9%85%92%20when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    notes: >-
+      中文发现线索；条目保持 pending，引用前须打开原发布方核实。

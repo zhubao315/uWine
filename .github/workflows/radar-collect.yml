@@ -1,15 +1,16 @@
-name: Radar daily collect (candidate only)
+name: Radar collect (candidate only)
 
-# Daily batch: collects CANDIDATE intelligence items from configured RSS
-# sources (data/sources/registry.yaml). Nothing is published as verified
-# fact. Items stay status=pending; the bot commits the raw collection directly
-# to main (see the commit step) and then dispatches the Pages deployment.
+# High-cadence batch: collects CANDIDATE intelligence items from configured RSS
+# and discovery sources (data/sources/registry.yaml) every 3 hours. Nothing is
+# published as verified fact. Items stay status=pending; the bot commits the raw
+# collection AND its derived quality/governance reports directly to main, then
+# dispatches the Pages deployment.
 # Note: scheduled workflows can be delayed and are disabled after 60 days
 # without repository activity (GitHub policy).
 
 on:
   schedule:
-    - cron: "0 1 * * *"  # daily 01:00 UTC = 09:00 Asia/Shanghai
+    - cron: "0 */3 * * *"  # every 3 hours UTC (8 runs/day)
   workflow_dispatch:
 
 permissions:
@@ -23,7 +24,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,28 +36,43 @@ jobs:
         run: python -m pipelines.cli validate
       - name: Collect daily intelligence (RSS sources)
         run: python -m pipelines.cli collect
-      - name: Validate collected output and run tests
+      - name: Sync derived reports and run tests
         run: |
+          # `collect` already refreshes quality-report + GOVERNANCE_REPORT so
+          # freshness assertions can never reject a successful collection.
+          python -m pipelines.cli radar-quality --check
+          python scripts/governance_check.py --check
           python -m pipelines.cli validate
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone, timedelta
+          data = json.load(open('data/intelligence/latest.json', encoding='utf-8'))
+          gen = datetime.fromisoformat(data['generated_at'].replace('Z', '+00:00'))
+          assert datetime.now(timezone.utc) - gen < timedelta(hours=6), 'stale radar snapshot'
+          print(f"OK: fresh radar snapshot {data['generated_at']} ({len(data['items'])} items)")
+          PY
           python -m unittest discover -s tests -v
       - name: Commit and push collected intelligence
         id: commit
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- data/intelligence docs/radar; then
+          if git diff --quiet -- data/intelligence docs/radar docs/governance; then
             echo "No changes to commit."
             echo "changed=false" >> $GITHUB_OUTPUT
             exit 0
           fi
-          
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          
-          # Commit directly to main (simpler than PR workflow)
-          git add data/intelligence docs/radar
-          git commit -m "data(radar): daily intelligence collection for $(date +%Y-%m-%d)"
-          
+
+          # Commit directly to main, then rebase onto any concurrent content
+          # commits before pushing so a busy repository never blocks collection.
+          git add data/intelligence docs/radar docs/governance
+          git diff --cached --quiet && { echo "changed=false" >> $GITHUB_OUTPUT; exit 0; }
+          git commit -m "data(radar): intelligence collection for $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+
           # Push with retry logic
           for i in 1 2 3; do
             if git push origin main; then
@@ -93,7 +109,7 @@ jobs:
           # deploy, so we surface status without failing the collection job on
           # ambiguity — the dispatch step above already fails loudly if the
           # trigger itself is rejected.
-          for attempt in $(seq 1 30); do
+          for attempt in $(seq 1 40); do
             STATUS=$(gh api "repos/${{ github.repository }}/actions/workflows/pages.yml/runs?per_page=1" \
               --jq '.workflow_runs[0] | "\(.status)/\(.conclusion // "")"' 2>/dev/null || echo "unknown/")
 
@@ -106,11 +122,11 @@ jobs:
                 echo "   Inspect: https://github.com/${{ github.repository }}/actions/workflows/pages.yml"
                 exit 1 ;;
               *)
-                echo "   attempt $attempt/30 — status: $STATUS" ;;
+                echo "   attempt $attempt/40 — status: $STATUS" ;;
             esac
-            sleep 10
+            sleep 15
           done
 
-          echo "⚠️  Timed out after 5 minutes; deploy may still be running."
+          echo "⚠️  Timed out after 10 minutes; deploy may still be running."
           echo "    Check: https://github.com/${{ github.repository }}/actions/workflows/pages.yml"
           exit 0

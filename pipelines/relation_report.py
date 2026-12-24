@@ -181,7 +181,16 @@ def build_edges(graph: dict[str, list[dict[str, Any]]]) -> list[dict[str, str]]:
 
     for item in graph["intel"]:
         for entity in item.get("entities") or []:
-            add("intel", item["item_id"], "region", entity.get("id", ""), "intel-mentions")
+            eid = entity.get("id", "")
+            # Entity aliases may resolve to wineries/grapes as well as regions;
+            # map by node namespace so links never dangle.
+            if eid.startswith("winery-"):
+                target_type = "winery"
+            elif eid.startswith("grape-"):
+                target_type = "grape"
+            else:
+                target_type = "region"
+            add("intel", item["item_id"], target_type, eid, "intel-mentions")
 
     return edges
 
@@ -338,7 +347,7 @@ def render_report(graph: dict[str, list[dict[str, Any]]], report: dict[str, Any]
         "",
         "## 6. 口径与已知缺口",
         "",
-        f"- 情报实体引用：{report['intel_entities']['resolved']} / {report['intel_entities']['total']} 可解析到产区内节点，未解析 {report['intel_entities']['unresolved']} 条（见第 4 节）。",
+        f"- 情报实体引用：{report['intel_entities']['resolved']} / {report['intel_entities']['total']} 可解析到已知节点（产区/国家/酒庄/品种），未解析 {report['intel_entities']['unresolved']} 条（见第 4 节）。",
         f"- 知识文章的 related_entities 目标类型分布：{json.dumps(report['article_targets'], ensure_ascii=False)}。当前知识内容以方法论为主，尚无品种/产区/酒庄的策展引用；关系页只在数据存在时显示。",
         "- 品种↔产区、酒庄↔产区为同一对数据的双向渲染，互惠对数分别为 "
         f"{report['reciprocal_pairs']['grape_region']} 与 {report['reciprocal_pairs']['winery_region']}。",

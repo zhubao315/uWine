@@ -93,33 +93,6 @@
       "summary_zh": "【内容摘要】据Jancis Robinson报道：Artelium Kitchen, Hassocks, East Sussex\nThe art of wine and food in situ: a good Sunday lunch in a vineyard in the heart of the… …\n（发布时间 2026-12-19）\n\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-35dbe83655fef01c",
-      "content_hash": "35dbe83655fef01c40265c79be2f5650fe2e1f71501cb933d6b3eae34cd29d86",
-      "source_id": "src-decanter",
-      "publisher": "Decanter",
-      "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
-      "summary_excerpt": "The Galician winery is the latest project in the increasingly diverse collection of Tempos Vega Sicilia, the group headlined by the Ribera del Duero powerhouse.",
-      "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/",
-      "canonical_url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-18T10:39:19Z",
-      "captured_at": "2026-12-19T05:50:35Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-ribera-del-duero",
-          "name_zh": "杜罗河岸",
-          "name_en": "Ribera del Duero",
-          "matched": "Ribera del Duero"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa\nThe Galician winery is the latest project in the increasingly diverse collection of Tempos Vega Sicilia, the group headlined by the Ribera del Duero powerhouse.\n（发布时间 2026-12-18 · 涉及 杜罗河岸）\n\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及产区：杜罗河岸。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-50b31b114d6716ef",
       "content_hash": "50b31b114d6716efcbef5fc001051e2386444b39f099be87450a798b0ee86f7f",
       "source_id": "src-google-news-china-wine",

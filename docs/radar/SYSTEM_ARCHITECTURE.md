@@ -117,8 +117,10 @@ to fail the command when any gate does not pass.
 
 ### GitHub Actions Workflow (`.github/workflows/radar-collect.yml`)
 
-**Schedule**: Daily at 01:00 UTC (09:00 Asia/Shanghai)  
-**Trigger**: Scheduled + manual dispatch available
+**Schedule**: Every 3 hours (`0 */3 * * *` UTC, 8 runs/day)  
+**Trigger**: Scheduled + manual dispatch available  
+**Single writer**: GitHub Actions is the sole collector; the local host cron
+(`scripts/daily_update.sh`) only mirrors `origin/main` and rebuilds Docker.
 
 **Steps**:
 1. Checkout code

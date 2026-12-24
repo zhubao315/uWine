@@ -79,7 +79,8 @@ class TestRelationGraph(unittest.TestCase):
         text = rr.REPORT_PATH.read_text(encoding="utf-8")
         for phrase in ("不含网络请求", "不做静默丢弃", "正文相似度推断不计入", "已知缺口"):
             self.assertIn(phrase, text)
-        self.assertIn("| **合计（去重）** | **488** |", text)
+        self.assertRegex(text, r"\| \*\*合计（去重）\*\* \| \*\*\d+\*\* \|")
+        self.assertIn("可解析到已知节点", text)
 
 
 class TestCrossModuleUi(unittest.TestCase):

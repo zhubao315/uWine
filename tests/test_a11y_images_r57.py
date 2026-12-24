@@ -73,7 +73,9 @@ class TestRealBuild(unittest.TestCase):
         self.assertEqual(self.result["issues"], [])
 
     def test_all_pages_scanned(self):
-        self.assertEqual(self.result["pages"], 766)
+        # Radar collection grows the static page count continuously; derive the
+        # expected count from dist instead of pinning a stale number.
+        self.assertEqual(self.result["pages"], len(list(DIST.rglob("*.html"))))
 
     def test_report_is_current(self):
         self.assertEqual(a11y.main(["--dist", str(DIST), "--check"]), 0)
