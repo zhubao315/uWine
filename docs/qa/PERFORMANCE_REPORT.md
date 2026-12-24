@@ -13,7 +13,7 @@
 |---|--------|----|----|------|
 | 1 | **CJK 字体纠错+替换** | Google 源子集 1,978 KB：字重标注错误（Thin 冒充 400/600/700）且缺 963/2,294 个站点字符（静默回退系统字体） | Noto Sans SC **可变字体**（单文件覆盖 400–700，667 KB）+ Noto Serif SC 700（437 KB）；2,294 字符全覆盖、字重正确 | CJK 1,978→1,104 KB（**-44%**），且渲染质量从"错"变"对" |
 | 2 | **Latin 字体自托管** | Google Fonts 渲染阻塞样式表 + 第三方 origin（GDPR/延迟双重成本） | Fraunces/Inter 可变子集各 1 文件（共 168 KB，134 字符），`@font-face` 本地声明 | **零第三方字体请求**；少一个渲染阻塞源 |
-| 3 | **诗酒师数据 runtime fetch** | 217 KB HTML-escaped island props 内嵌 HTML | `/data/sommelier-*.json` 同源 fetch（gzip ~35 KB）+ 诚实 loading/error 态 | HTML 252→**30 KB（-88%）** |
+| 3 | **侍酒师数据 runtime fetch** | 217 KB HTML-escaped island props 内嵌 HTML | `/data/sommelier-*.json` 同源 fetch（gzip ~35 KB）+ 诚实 loading/error 态 | HTML 252→**30 KB（-88%）** |
 | 4 | **Atlas index props 白名单** | 全量实体进 island props | 只传 AtlasMap 实际读取的字段；index 不带 schematic_extent | HTML 346→**184 KB（-47%）** |
 | 5 | **图片治理** | 101 张本地 jpg 未优化 8.0 MB；hero 走外部 wikimedia 232 KB；葡萄图鉴 58 图全外链（含 unscaled 原图） | 本地图 q78 progressive 重压缩（仅当更小时替换）8.0→5.2 MB；hero 自托管 137 KB；葡萄图自托管 700px/q75（3.8 MB） | 本地图 **-35%**；hero LCP 源 -41%；图鉴页零第三方图片依赖 |
 | 6 | **地图引擎懒加载**（上轮 fc3e818，本轮复验） | MapLibre 1,088 KB 单块 `client:visible` | dynamic import + `client:idle`，glue chunk 13 KB；loading 覆盖层 + lite 模式兜底 | 首屏零地图字节；慢网有诚实占位 |
@@ -42,7 +42,7 @@ harness 换了 Chrome 版本，方向性结论成立，精确差值以磁盘事�
 | CJK 字体 | 1,978 KB（错字重+缺字） | 1,104 KB（正确+全覆盖） |
 | Latin 字体 | Google Fonts 外链 | 168 KB 自托管可变子集 |
 | 首页 HTML | ~40 KB | 34 KB |
-| 诗酒师 HTML | 252 KB | 30 KB |
+| 侍酒师 HTML | 252 KB | 30 KB |
 | Atlas index HTML | 346 KB | 184 KB |
 | 本地图片总量 | 8.0 MB | 5.2 MB（assets）+ 3.8 MB（葡萄图，原为外链） |
 

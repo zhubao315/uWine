@@ -1,4 +1,4 @@
-"""Contract tests for the upgraded AI 诗酒师 (AI Sommelier) web product.
+"""Contract tests for the upgraded AI 侍酒师 (AI Sommelier) web product.
 
 The React island is client-rendered, so static HTML grep cannot see its
 strings. These tests pin the source contracts instead: the 8 modes, the
@@ -113,20 +113,21 @@ class TestWebSourceContracts(unittest.TestCase):
         self.assertIn("专业是底座，推荐是核心，诗意是差异化体验", self.page)
 
     def test_navigation_and_search_renamed(self):
-        # R22 (2026-12-20): task-oriented primary nav uses 任务词「AI 侍酒师」;
-        # the product page keeps its brand heading「AI 诗酒师」 and both names stay searchable.
+        # R01 (2026-12-24): unified product name「AI 侍酒师」across nav, page,
+        # discovery and search; the earlier spelling survives only as an alias.
         nav_text = NAV.read_text(encoding="utf-8")
         self.assertIn("AI 侍酒师", nav_text)
         search = SEARCH.read_text(encoding="utf-8")
-        self.assertIn("AI 诗酒师", search)
+        self.assertIn("AI 侍酒师", search)
         self.assertIn("餐酒搭配", search)
-        self.assertIn("诗酒", search)
         self.assertIn("酒标", search)
-        # old name kept only as a search alias
-        self.assertIn("ai 侍酒师", search)
+        # legacy spelling kept only as a search alias
+        self.assertIn("ai 诗酒师", search)
+        self.assertNotIn("AI 诗酒师", self.page)
+        self.assertNotIn("AI 诗酒师", DISCOVERY.read_text(encoding="utf-8"))
         # page path preserved
         self.assertIn("path: 'sommelier/'", NAV.read_text(encoding="utf-8"))
-        self.assertIn("AI 诗酒师", DISCOVERY.read_text(encoding="utf-8"))
+        self.assertIn("AI 侍酒师", DISCOVERY.read_text(encoding="utf-8"))
 
     def test_no_wcag_opacity_regression(self):
         for path in (APP, PAGE):
@@ -217,11 +218,11 @@ class TestDeliveryDocs(unittest.TestCase):
         plan = (DOCS / "AI_SOMMELIER_PLAN.md").read_text(encoding="utf-8")
         self.assertIn("2.0", plan)
         self.assertIn("懂酒，更懂生活", plan)
-        self.assertIn("62", plan)
+        self.assertIn("82", plan)
 
     def test_roadmap_mentions_v2_delivery(self):
         roadmap = (ROOT / "ROADMAP.md").read_text(encoding="utf-8")
-        self.assertIn("AI 诗酒师", roadmap)
+        self.assertIn("AI 侍酒师", roadmap)
         self.assertIn("skills/ai-sommelier/", roadmap)
 
 

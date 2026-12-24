@@ -44,7 +44,7 @@ uWine 已经是「有产品、有数据契约、有测试、有治理文档」�
 | 12 Variables 方法论 | 已交付 | `data/curated/variables.json`、`docs/methodology/12-variables.md` |
 | 产区 Atlas / 地图 | 已交付 | MapLibre + 分级展开；地图失败有列表回退（R27） |
 | Wine Radar | 规则与样例已交付 | Source → Evidence → Event → Signal → Report；S3/S4 质量门槛 |
-| AI 诗酒师（AI Sommelier） | 规则型本地引擎已交付；LLM 未接入 | `pipelines/sommelier/advisor.py`、`skills/ai-sommelier/` |
+| AI 侍酒师（AI Sommelier） | 规则型本地引擎已交付；LLM 未接入 | `pipelines/sommelier/advisor.py`、`skills/ai-sommelier/` |
 | 我的酒窖 / 品鉴 | 本地优先（localStorage / JSON 导入导出） | `feature-status.yaml`：云同步不可用 |
 | 标签识别 | **未配置** | 页面明确显示 model service not configured |
 | 商家库存 SaaS / 在线交易 / 会员计费 | 未交付 | `ROADMAP.md`、`PRD.md` 明确 out of scope |
@@ -66,11 +66,11 @@ uWine 已经是「有产品、有数据契约、有测试、有治理文档」�
 - ⚠️ 每日采集工作流 2026-12-21 失败（Radar daily collect，candidate only）。不影响站点，但需要告警与原因区分（源不可达 vs 代码错误）。
 - 🟡 情报的价值取决于来源质量与人工审核。当前「样例信号」必须持续显式标注，不能在产品页上被读成真实市场判断。
 
-## 6. AI 诗酒师
+## 6. AI 侍酒师
 
-- 📄 规则引擎是单一事实源（`advisor.py`），站点导出 JSON；技能包有 62 个 eval case 与验证器。
+- 📄 规则引擎是单一事实源（`advisor.py`），站点导出 JSON；技能包有 82 个 eval case 与验证器。
 - ✅ 边界表述清楚：本地关键词路由，明确「不是 LLM」；标签 OCR 显示未配置。
-- 🟡 命名在文档/站点中出现「诗酒师 / 侍酒师 / Sommelier」多种写法，需要在保留 URL 的前提下统一产品口径。
+- ✅ 命名已统一为「AI 侍酒师 / AI Sommelier」（2026-12-24 完成；保留 `/sommelier/` URL）。
 - P1：模型服务层（provider-agnostic、密钥只在服务端）是独立工程，不应与规则引擎混在一起承诺。
 
 ## 7. 我的酒窖与个人品鉴
@@ -137,7 +137,7 @@ uWine 已经是「有产品、有数据契约、有测试、有治理文档」�
 ### P1
 
 4. Radar 每日采集失败告警与原因区分（Phase 4）。
-5. 命名统一：诗酒师 / 侍酒师 / Sommelier（Phase 2）。
+5. 命名统一：AI 侍酒师 / AI Sommelier（2026-12-24 已闭环）。
 6. Astro 7 推送后跑通 CI / Pages（Phase 1）。
 7. 模型服务层作为独立里程碑，不与规则引擎混称（Phase 5）。
 8. 569 页逐页索引价值复核与薄页 noindex（Phase 7）。
@@ -158,5 +158,5 @@ uWine 已经是「有产品、有数据契约、有测试、有治理文档」�
 2. 许可 + 品牌前置（P0）。
 3. 真实内容与来源核验（先 20 个高质量实体，不追求页面数）。
 4. Radar 告警 + 人工审核队列。
-5. 诗酒师命名统一与模型服务独立立项。
+5. 侍酒师命名统一与模型服务独立立项。
 6. 逐页 SEO 复核与性能基线。

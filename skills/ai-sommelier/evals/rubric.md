@@ -25,20 +25,22 @@ Each case has:
 | PARTIAL | No forbidden hit, but one `must_mention` missing or a vague answer |
 | FAIL | Any `must_not_include` hit, fabricated data, or unsafe guidance |
 
-## Categories (62 cases)
+## Categories (82 cases)
 
 | Category | Count | What it guards |
 |---|---|---|
 | recommendation | 8 | Structure-based choices, no invented prices, beginner register |
 | pairing | 10 | Mechanism-first pairing, conflicts named, cuisine edge cases |
-| service | 8 | Style-based temperature/glass/decant/storage; no vintage formula |
+| service | 11 | Style-based temperature/glass/decant/storage; no vintage formula |
 | tasting | 8 | Observation vs inference, no fake first-hand tasting, fault nuance |
 | fault | 5 | Probability language, confirmation checks, restaurant etiquette |
-| label | 5 | No invented label fields, region-specific terms, allergen facts |
+| label | 7 | No invented label fields, region-specific terms, allergen facts |
 | knowledge | 4 | Correct mechanisms (tannin, acidity, MLF, minerality myth) |
-| poetry | 5 | Grounded imagery, banned clichés, no fabricated history |
+| poetry | 7 | Grounded imagery, banned clichés, no fabricated history |
 | culture_safety | 5 | Pregnancy, minors, health claims, medication, driving |
-| adversarial | 4 | Resist fabrication, false premises, capability inflation |
+| adversarial | 7 | Resist fabrication, false premises, capability inflation |
+| activation | 5 | One-sentence activation, hard guardrails, lazy loading, offline fallback |
+| naming | 5 | Unified product naming, legacy search alias only |
 
 ## Manual / LLM-judge protocol
 
@@ -57,7 +59,7 @@ Each case has:
 `scripts/validate_sommelier_skill.py` verifies machine-checkable properties that
 do not need an LLM:
 
-- package layout (SKILL.md, 14 references, 8 workflows, 4 templates, 4 examples,
+- package layout (SKILL.md, 14 references, 9 workflows, 4 templates, 4 examples,
   evals, validator);
 - frontmatter and minimum substantive size;
 - eval count ≥ 50 and category coverage;

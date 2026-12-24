@@ -11,7 +11,7 @@ import { ServingGauge } from './sommelier/ServingGauge';
 import { CellarEmptyState, CellarLabel, CellarStatsStrip } from './cellar/CellarVisuals';
 
 /**
- * AI 诗酒师 (AI Sommelier) — uWine's core product UI.
+ * AI 侍酒师 (AI Sommelier) — uWine's core product UI.
  *
  * 专业是底座，推荐是核心，诗意是差异化体验。
  * Every number, serving note, pairing reason and poetic line comes from the
@@ -927,7 +927,7 @@ export default function SommelierApp({ base }: Props) {
 
   function addCandidateToCellar(c: SommelierCandidate) {
     const name = candidateLabel(c);
-    const existing = cellar.find((e) => e.name === name && e.note.startsWith('从 AI 诗酒师推荐加入'));
+    const existing = cellar.find((e) => e.name === name && e.note.startsWith('从 AI 侍酒师推荐加入'));
     if (existing) {
       setRecNotice(`「${name}」已在本机酒窖中（状态：${existing.status}）。`);
       return;
@@ -940,7 +940,7 @@ export default function SommelierApp({ base }: Props) {
       vintage: '',
       detail: detailParts.join(' · '),
       status: '收藏',
-      note: '从 AI 诗酒师推荐加入；未对应具体酒款/年份。',
+      note: '从 AI 侍酒师推荐加入；未对应具体酒款/年份。',
       addedAt: new Date().toISOString().slice(0, 10),
     };
     persistCellar([entry, ...cellar]);
@@ -1050,13 +1050,13 @@ export default function SommelierApp({ base }: Props) {
 
       {/* Ask box — deterministic local routing, disclosed as not an LLM */}
       <section className="rounded-lg border border-vine-dark/30 bg-vine/10 p-5" aria-labelledby="ask-heading">
-        <h2 id="ask-heading" className="font-display text-xl font-bold text-ink">问问 AI 诗酒师</h2>
+        <h2 id="ask-heading" className="font-display text-xl font-bold text-ink">问问 AI 侍酒师</h2>
         <p className="mt-1 text-xs text-ink/80">
           输入一句需求：本地关键词解析后，自动切到对应模块并预填偏好。未接入大语言模型，不生成自由文本。
         </p>
         <form onSubmit={onAskSubmit} className="mt-3 flex flex-col gap-2 sm:flex-row">
           <label className="flex-1">
-            <span className="sr-only">向 AI 诗酒师提问</span>
+            <span className="sr-only">向 AI 侍酒师提问</span>
             <input
               className={inputCls}
               value={askText}
@@ -1129,7 +1129,7 @@ export default function SommelierApp({ base }: Props) {
       {/* Mode tabs */}
       <div
         role="tablist"
-        aria-label="AI 诗酒师能力模块"
+        aria-label="AI 侍酒师能力模块"
         className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4"
       >
         {MODES.map((m) => {
@@ -2095,7 +2095,7 @@ export default function SommelierApp({ base }: Props) {
             <div className={`${cardCls} mt-5`}>
               <h3 className="font-display text-lg font-bold text-ink">酒标常见字段核对清单</h3>
               <p className="mt-1 text-xs text-ink/78">
-                字段含义与常见误读，来自 AI 诗酒师 Skill 的 label checklist。
+                字段含义与常见误读，来自 AI 侍酒师 Skill 的 label checklist。
               </p>
               <ul className="mt-3 grid gap-3">
                 {(advice.label_checklist ?? []).map((item) => (
@@ -2151,10 +2151,10 @@ export default function SommelierApp({ base }: Props) {
             </div>
 
             <div className={`${cardCls} mt-5`}>
-              <h3 className="font-display text-lg font-bold text-ink">AI 诗酒师 Skill（独立可复用）</h3>
+              <h3 className="font-display text-lg font-bold text-ink">AI 侍酒师 Skill（独立可复用）</h3>
               <p className="mt-1 text-sm text-ink/80">
-                与网页共用同一套规则与证据分级（A–F）：14 个知识模块、8 个标准工作流、4 个结构化输出模板、
-                62 条评测用例。位于仓库 <code className="rounded bg-parchment px-1.5 py-0.5 text-xs">skills/ai-sommelier/</code>，
+                与网页共用同一套规则与证据分级（A–F）：14 个知识模块、9 个标准工作流、4 个结构化输出模板、
+                82 条评测用例。位于仓库 <code className="rounded bg-parchment px-1.5 py-0.5 text-xs">skills/ai-sommelier/</code>，
                 可独立安装给其他智能体使用。
               </p>
               <ul className="mt-3 grid gap-1 text-sm text-ink/80 sm:grid-cols-2">
@@ -2226,7 +2226,7 @@ export default function SommelierApp({ base }: Props) {
 
       <p className="mt-6 rounded border border-sun/70 bg-white/70 p-3 text-xs text-ink/80">
         理性饮酒：未成年人请勿饮酒。孕期、备孕、服药期间或需要开车时请勿饮酒；如需替代，可选无酒精饮品。
-        AI 诗酒师提供风格级参考，不提供健康建议，也不替代真人侍酒师对具体酒款、年份与储存状态的判断。
+        AI 侍酒师提供风格级参考，不提供健康建议，也不替代真人侍酒师对具体酒款、年份与储存状态的判断。
       </p>
     </div>
   );

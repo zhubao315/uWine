@@ -51,7 +51,7 @@
 
 ```
 测试：      262 passed (unittest discover)
-Skill 校验： PASS（14 references / 8 workflows / 62 eval cases）
+Skill 校验： PASS（14 references / 9 workflows / 82 eval cases）
 构建：      634 pages, tsc 0 errors
 链接：      25,436 internal links, 0 broken
 CI：        green（768150e）

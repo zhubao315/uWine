@@ -29,9 +29,9 @@ class TestSkillStructure(unittest.TestCase):
         refs = sorted(p.name for p in (SKILL / "references").glob("*.md"))
         self.assertEqual(len(refs), 14, refs)
 
-    def test_eight_workflows(self):
+    def test_nine_workflows(self):
         flows = sorted(p.name for p in (SKILL / "workflows").glob("*.md"))
-        self.assertEqual(len(flows), 8, flows)
+        self.assertEqual(len(flows), 9, flows)
 
     def test_four_templates(self):
         templates = sorted(p.name for p in (SKILL / "templates").glob("*.yaml"))

@@ -297,7 +297,7 @@ Aglianico、Dolcetto、Negroamaro、Verdicchio、Cortese、Fiano、Rondinella、
 - **标签统一**：「知识」（非 Knowledge/知识体系）、「首页」（非 Home）；产品名 Wine Radar / Wine Atlas 保留英文（品牌名）。
 - **结果**：748 页面包屑全部以「首页」起始，零例外。
 
-**空状态审计**：已完备——Radar 无条目、搜索无结果、品鉴实验室未开放、诗酒师未配置、我的预览页均有明确提示。404 页验证在线（HTTP 404 + 「这一杯还没找到」+ 恢复链接）。
+**空状态审计**：已完备——Radar 无条目、搜索无结果、品鉴实验室未开放、侍酒师未配置、我的预览页均有明确提示。404 页验证在线（HTTP 404 + 「这一杯还没找到」+ 恢复链接）。
 
 **测试**：新增 `test_breadcrumbs.py`（7 项）——trail 起点一致性、禁英文标签、知识标签统一、组件 schema 守卫、404 检查。
 

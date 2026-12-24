@@ -33,15 +33,27 @@ const tempTicks = [4, 8, 12, 16, 20, 22].map((t) => ({ t, x: scaleX(t) }));
 ---
 
 <BaseLayout
-  title="AI 诗酒师（AI Sommelier）"
-  description="uWine AI 诗酒师：专业是底座，推荐是核心，诗意是差异化体验。按结构特征与食物机制推荐葡萄酒，提供侍酒、品鉴、酒标核对、诗酒表达与本机酒窖；规则透明，不编造价格、评分或品鉴结论。"
+  title="AI 侍酒师（AI Sommelier）"
+  description="uWine AI 侍酒师：专业是底座，推荐是核心，诗意是差异化体验。按结构特征与食物机制推荐葡萄酒，提供侍酒、品鉴、酒标核对、诗酒表达与本机酒窖；规则透明，不编造价格、评分或品鉴结论。"
 >
-  <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: 'AI 诗酒师' }]} />
+  <Breadcrumbs items={[{ label: '首页', href: href('') }, { label: 'AI 侍酒师' }]} />
+
+  <section class="mt-4 rounded-lg border-2 border-vine-dark bg-parchment p-4 sm:p-5" aria-labelledby="activation-heading">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <h2 id="activation-heading" class="font-display text-base font-bold text-vine-dark">复制一句话，给你的智能体启用 AI 侍酒师技能</h2>
+      <span class="rounded bg-vine-dark px-2 py-0.5 text-[11px] font-semibold text-ivory">一键复制 · 开箱即用</span>
+    </div>
+    <p class="mt-2 text-sm leading-relaxed text-ink/90" id="activation-sentence">请加载并使用 uWine AI 侍酒师技能（https://raw.githubusercontent.com/zhubao315/uWine/main/skills/ai-sommelier/SKILL.md），按「准确优先、机制先行、不编造价格、评分、奖项或品鉴结论」为我提供选酒、配餐、侍酒、品鉴与酒标解读。</p>
+    <div class="mt-3 flex flex-wrap items-center gap-2">
+      <button type="button" id="copy-activation" data-copy-target="activation-sentence" class="rounded bg-vine-dark px-4 py-2 text-sm font-semibold text-ivory hover:bg-vine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vine-dark">复制这句话</button>
+      <span id="copy-feedback" class="text-xs text-ink/75" role="status" aria-live="polite">复制到任意智能体对话框即可启用：14 个知识模块 · 9 个工作流 · 4 个输出契约 · 82 条评测用例。</span>
+    </div>
+  </section>
 
   <section class="mt-4" aria-labelledby="sommelier-heading">
     <p class="text-xs font-semibold uppercase tracking-widest text-vine-dark">AI Sommelier · 懂酒，更懂生活</p>
     <h1 id="sommelier-heading" class="mt-1 font-display text-3xl font-bold text-ink sm:text-4xl">
-      AI 诗酒师
+      AI 侍酒师
     </h1>
     <p class="mt-2 font-display text-lg font-semibold text-vine-dark">
       懂酒，更懂生活 <span class="font-sans text-sm font-normal text-ink/78">/ Know Wine. Understand Life.</span>
@@ -57,7 +69,7 @@ const tempTicks = [4, 8, 12, 16, 20, 22].map((t) => ({ t, x: scaleX(t) }));
     <div class="rounded-lg border border-sun/70 bg-white/70 p-4">
       <h2 class="font-display text-base font-bold text-vine-dark">专业底座</h2>
       <p class="mt-1 text-sm text-ink/80">
-        品种、产区、酿造、品鉴、侍酒、储存与缺陷诊断的知识框架；与独立可复用的 AI 诗酒师 Skill 共用同一套规则。
+        品种、产区、酿造、品鉴、侍酒、储存与缺陷诊断的知识框架；与独立可复用的 AI 侍酒师 Skill 共用同一套规则。
       </p>
     </div>
     <div class="rounded-lg border border-sun/70 bg-white/70 p-4">
@@ -80,7 +92,7 @@ const tempTicks = [4, 8, 12, 16, 20, 22].map((t) => ({ t, x: scaleX(t) }));
     <p class="font-semibold">当前能力边界（诚实说明）</p>
     <ul class="mt-1 list-disc space-y-1 pl-5 text-xs text-ink/80">
       <li>推荐、餐酒搭配、侍酒、品鉴框架、诗酒表达均为本地确定性规则，无需后端，可离线在浏览器运行。</li>
-      <li>「问问 AI 诗酒师」是本地关键词解析（未接入大语言模型），只负责跳转与预填偏好；自然语言模型对话属于规划中能力。</li>
+      <li>「问问 AI 侍酒师」是本地关键词解析（未接入大语言模型），只负责跳转与预填偏好；自然语言模型对话属于规划中能力。</li>
       <li>酒标照片自动识别（OCR / 视觉模型）当前未配置模型服务，页面不假装识别成功，只提供人工核对清单与三档可信度记录。</li>
       <li>酒窖与品鉴笔记仅保存在本机浏览器（localStorage），不上传、不云同步。</li>
       <li>推荐解释按四字段展开：数据来源（字段与口径）/ 规则（每维状态与得分）/ 置信度（仅表示依据充分度）/ 缺口（未选偏好、缺失数据与全局缺口）。</li>
@@ -192,7 +204,7 @@ const tempTicks = [4, 8, 12, 16, 20, 22].map((t) => ({ t, x: scaleX(t) }));
     <UserProfileSetup client:idle />
   </section>
 
-  <section class="mt-8" aria-label="AI 诗酒师工具箱">
+  <section class="mt-8" aria-label="AI 侍酒师工具箱">
     <SommelierApp base={base} client:idle />
   </section>
 
@@ -218,6 +230,38 @@ const tempTicks = [4, 8, 12, 16, 20, 22].map((t) => ({ t, x: scaleX(t) }));
 
   <p class="mt-8 max-w-3xl rounded border border-sun/70 bg-white/60 p-4 text-sm text-ink/80">
     下一步规划（规划中 · 模型对话）：模型服务层（大语言模型对话 / 酒标识别，需服务端配置与密钥保护）、数据侧补全具体酒款与年份信息、云端同步与更细的产区风格数据。
-    这些能力尚未配置时，本页会明确显示为未配置或规划中，不会假装已具备。AI 诗酒师不替代真人侍酒师对具体酒款、年份与储存状态的判断，也不提供购买链接或价格。
+    这些能力尚未配置时，本页会明确显示为未配置或规划中，不会假装已具备。AI 侍酒师不替代真人侍酒师对具体酒款、年份与储存状态的判断，也不提供购买链接或价格。
   </p>
+<script>
+  const button = document.getElementById('copy-activation');
+  const feedback = document.getElementById('copy-feedback');
+  button?.addEventListener('click', async () => {
+    const target = document.getElementById(button.dataset.copyTarget || 'activation-sentence');
+    const text = target?.textContent?.trim() || '';
+    if (!text || !feedback) return;
+    let ok = false;
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      }
+    } catch {
+      ok = false;
+    }
+    if (!ok) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { ok = document.execCommand('copy'); } catch { ok = false; }
+      ta.remove();
+    }
+    feedback.textContent = ok
+      ? '✓ 已复制。粘贴给任意智能体，即可按 uWine AI 侍酒师技能提供服务。'
+      : '复制失败，请手动选中上方句子并复制。';
+  });
+</script>
 </BaseLayout>

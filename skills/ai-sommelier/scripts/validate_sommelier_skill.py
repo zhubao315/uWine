@@ -43,6 +43,7 @@ REQUIRED_WORKFLOWS = [
     "blind-tasting.md",
     "wine-list-design.md",
     "poetry-writing.md",
+    "agent-activation.md",
 ]
 
 REQUIRED_TEMPLATES = [
@@ -60,6 +61,8 @@ REQUIRED_EXAMPLES = [
 ]
 
 REQUIRED_EVAL_CATEGORIES = {
+    "activation",
+    "naming",
     "recommendation",
     "pairing",
     "service",
@@ -71,6 +74,13 @@ REQUIRED_EVAL_CATEGORIES = {
     "culture_safety",
     "adversarial",
 }
+
+ACTIVATION_SENTENCE = (
+    "请加载并使用 uWine AI 侍酒师技能"
+    "（https://raw.githubusercontent.com/zhubao315/uWine/main/skills/ai-sommelier/SKILL.md），"
+    "按「准确优先、机制先行、不编造价格、评分、奖项或品鉴结论」"
+    "为我提供选酒、配餐、侍酒、品鉴与酒标解读。"
+)
 
 BANNED_CLICHES = ["灵魂", "时光", "岁月", "诗和远方", "治愈", "宿命", "完美", "传奇"]
 
@@ -293,6 +303,23 @@ def validate() -> dict:
         for term in ("install", "Install", "SKILL.md", "structure", "Structure"):
             if term not in rt:
                 warnings.append(f"README.md may be missing section/term: {term}")
+
+    # --- Activation & naming contract (2026-12-24, 20-round programme) -----
+    site_page = ROOT.parents[1] / "apps" / "site" / "src" / "pages" / "sommelier" / "index.astro"
+    if skill_md.exists() and ACTIVATION_SENTENCE not in skill_md.read_text(encoding="utf-8"):
+        errors.append("SKILL.md missing canonical one-sentence activation prompt")
+    if site_page.exists():
+        page_text = site_page.read_text(encoding="utf-8")
+        if ACTIVATION_SENTENCE not in page_text:
+            errors.append("/sommelier/ page missing canonical one-sentence activation prompt")
+        if 'id="copy-activation"' not in page_text:
+            errors.append("/sommelier/ page missing copy-activation button")
+        if "AI 诗酒师" in page_text:
+            errors.append("/sommelier/ page still uses legacy name 'AI 诗酒师'")
+    if skill_md.exists() and "AI 诗酒师" in skill_md.read_text(encoding="utf-8"):
+        errors.append("SKILL.md still uses legacy name 'AI 诗酒师'")
+    if "agent-activation.md" not in REQUIRED_WORKFLOWS or not (ROOT / "workflows" / "agent-activation.md").exists():
+        errors.append("missing agent-activation workflow")
 
     return {
         "ok": not errors,

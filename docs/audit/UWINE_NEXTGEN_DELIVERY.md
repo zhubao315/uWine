@@ -32,7 +32,7 @@ SITE_BASE=/uWine SITE_URL=https://zhubao315.github.io npm run build
 
 | 阶段 | 未完成项 | 原因 |
 |---|---|---|
-| Phase 2 | 六大主入口与中英文命名统一（诗酒师 / 侍酒师 / Sommelier） | 需要产品口径决策；保留 URL |
+| Phase 2 | 六大主入口与中英文命名统一（AI 侍酒师 / AI Sommelier） | 2026-12-24 已统一；保留 URL |
 | Phase 3 | 知识工程真实内容（20+ 高质量实体、来源核验） | 需要人工内容与来源审核 |
 | Phase 4 | Radar 真实来源接入、S3/S4 质量门槛运行 | 需要来源与人工审核；每日采集失败待排查 |
 | Phase 5 | 模型服务层（LLM provider、标签 OCR、对话） | 独立工程与密钥管理，不能与规则引擎混称 |

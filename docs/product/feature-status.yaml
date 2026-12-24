@@ -272,7 +272,7 @@ modules:
     name_en: Discovery
     status: live
     maturity: 7.8
-    description: 本地优先的品鉴记录工具 + 规则版 AI 诗酒师推荐引擎
+    description: 本地优先的品鉴记录工具 + 规则版 AI 侍酒师推荐引擎
     features:
     - id: tasting-lab-tool
       name: 品鉴实验室工具
@@ -351,7 +351,7 @@ modules:
       - 集成轻量级全文搜索引擎（Fuse.js）
       - 增加更多筛选维度（产区、品种、年份）
     - id: ai-sommelier-integration
-      name: AI 诗酒师集成
+      name: AI 侍酒师集成
       status: local-rules-only
       verified: true
       limitations:

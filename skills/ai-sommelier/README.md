@@ -67,7 +67,7 @@ skills/ai-sommelier/
 │   ├── fortified-wine.md
 │   ├── wine-culture.md
 │   └── poetry-and-wine.md
-├── workflows/                # 8 step-by-step processes
+├── workflows/                # 9 step-by-step processes (incl. agent-activation)
 │   ├── wine-recommendation.md
 │   ├── food-pairing.md
 │   ├── wine-service.md
@@ -75,7 +75,8 @@ skills/ai-sommelier/
 │   ├── wine-identification.md
 │   ├── blind-tasting.md
 │   ├── wine-list-design.md
-│   └── poetry-writing.md
+│   ├── poetry-writing.md
+│   └── agent-activation.md
 ├── templates/                # 4 YAML output contracts
 │   ├── wine-profile.yaml
 │   ├── tasting-note.yaml
@@ -86,7 +87,7 @@ skills/ai-sommelier/
 │   ├── food-pairing.md
 │   ├── tasting-note.md
 │   └── poetry-grounded.md
-├── evals/                    # 56-case regression suite + rubric
+├── evals/                    # 82-case regression suite + rubric
 │   ├── cases.json
 │   └── rubric.md
 └── scripts/

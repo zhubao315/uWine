@@ -55,13 +55,13 @@ scoring body / tannin / acidity / sweetness / food pairing, 36 grapes + 136
 appellations, client-side React island mirroring the Python rules, presets and
 transparent score breakdown.
 
-### AI 诗酒师 (AI Sommelier) v2 · delivered 2026-12-17
+### AI 侍酒师 (AI Sommelier) v2 · delivered 2026-12-17
 
 Upgraded v1 into uWine's core product — **professional foundation, recommendation
 at the core, poetry as the difference** — plus a standalone reusable skill package:
 
-- [x] Skill-first package `skills/ai-sommelier/`: SKILL.md, 14 references, 8 workflows,
-      4 YAML templates, 4 worked examples, 62 eval cases, validator (PASS)
+- [x] Skill-first package `skills/ai-sommelier/`: SKILL.md, 14 references, 9 workflows,
+      4 YAML templates, 4 worked examples, 82 eval cases, validator (PASS)
 - [x] Advisory layer `pipelines/sommelier/advisor.py` (single source of truth) and
       static export `data/seed/sommelier-advice.json` (172 serving codes + 172 poems,
       12 pairing principles, 4-part tasting framework, 7-field label checklist)
@@ -71,7 +71,7 @@ at the core, poetry as the difference** — plus a standalone reusable skill pac
 - [x] Honest boundaries: label OCR shows "model service not configured" (manual
       checklist + confirmed/likely/pending tiers); tasting notes & cellar are
       localStorage only; no cloud sync
-- [x] Nav, search index, and discovery copy renamed to AI 诗酒师 (path kept)
+- [x] Product name unified to AI 侍酒师 (AI Sommelier); the legacy 诗酒师 spelling survives only as a search alias (URL kept)
 - [x] Tests: sommelier advisor/skill/export/web contract suites; 23,340 internal links intact
 - [ ] P1 model service layer (provider-agnostic, keys server-side only, label OCR, chat)
 - [ ] P2 cellar & taste-profile features (cloud sync requires backend)

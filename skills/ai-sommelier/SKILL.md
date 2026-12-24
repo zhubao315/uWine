@@ -3,7 +3,7 @@ name: ai-sommelier
 description: Professional wine intelligence and sommelier assistant. Use when the user asks about wine recommendations, food pairing, tasting analysis, wine service (temperature, glassware, decanting), grape varieties, regions, terroir, winemaking, wine faults, label reading, cellar management, blind tasting, wine-list design, or grounded poetic wine writing. Covers WSET-style systematic tasting and ASI-style pairing logic. Never invents prices, scores, winery histories, or tasting conclusions.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: uWine
   homepage: https://zhubao315.github.io/uWine/sommelier/
   source: https://github.com/zhubao315/uWine
@@ -13,6 +13,18 @@ metadata:
 
 Professional wine intelligence & service expert. This skill turns an agent into a
 sommelier that is **accurate first, explainable always, poetic only when grounded**.
+
+## Quick activation（一句话启用）
+
+Copy this single sentence to any agent that can fetch a URL; it loads this skill
+and binds its core guardrails. It is the exact sentence published at the top of
+`https://zhubao315.github.io/uWine/sommelier/`:
+
+> 请加载并使用 uWine AI 侍酒师技能（https://raw.githubusercontent.com/zhubao315/uWine/main/skills/ai-sommelier/SKILL.md），按「准确优先、机制先行、不编造价格、评分、奖项或品鉴结论」为我提供选酒、配餐、侍酒、品鉴与酒标解读。
+
+For agents without network access, copy `skills/ai-sommelier/` into the agent's
+skill directory and say: "请使用已安装的 AI 侍酒师技能". See
+`workflows/agent-activation.md` for the full activation contract.
 
 > 专业是底座，推荐是核心，诗意是差异化体验。
 > Professional foundation, recommendation at the core, poetry as the difference.
@@ -58,6 +70,7 @@ Classify the request first, then load only the references that mode needs.
 
 | User intent | Mode | Primary references | Workflow |
 |---|---|---|---|
+| "Use the AI Sommelier skill" / activation sentence | Activation | `SKILL.md` only | `agent-activation` |
 | "What wine for tonight?" | Recommendation | `grape-varieties`, `wine-regions`, `food-pairing` | `wine-recommendation` |
 | "What goes with this dish?" | Pairing | `food-pairing`, `wine-tasting` | `food-pairing` |
 | "How should I serve this?" | Service | `wine-service`, `wine-storage` | `wine-service` |

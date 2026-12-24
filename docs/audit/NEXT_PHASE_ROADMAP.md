@@ -192,7 +192,7 @@ This roadmap outlines the strategic development plan for uWine over the next 10 
   Our intelligent AI chat service provides personalized wine recommendations...
   
   <!-- AFTER (accurate) -->
-  ## AI 诗酒师 (AI Sommelier)
+  ## AI 侍酒师 (AI Sommelier)
   A rule-based recommendation engine using structured wine data and deterministic algorithms.
   **Note**: Currently a local rules version — not connected to large language models.
   Future phases may integrate LLM capabilities once backend infrastructure is ready.

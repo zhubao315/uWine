@@ -410,7 +410,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
       "name_en": "Discovery",
       "status": "live",
       "maturity": 7.8,
-      "description": "本地优先的品鉴记录工具 + 规则版 AI 诗酒师推荐引擎",
+      "description": "本地优先的品鉴记录工具 + 规则版 AI 侍酒师推荐引擎",
       "features": [
         {
           "id": "tasting-lab-tool",
@@ -522,7 +522,7 @@ export const FEATURE_MATRIX: FeatureMatrix = {
         },
         {
           "id": "ai-sommelier-integration",
-          "name": "AI 诗酒师集成",
+          "name": "AI 侍酒师集成",
           "status": "local-rules-only",
           "verified": true,
           "limitations": [

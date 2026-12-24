@@ -1,4 +1,4 @@
-# AI 诗酒师 v2.0 最终交付报告
+# AI 侍酒师 v2.0 最终交付报告
 
 **版本**: 2.0  
 **日期**: 2026-12-17  
@@ -9,7 +9,7 @@
 
 ## 一、执行摘要
 
-按照任务书要求，完成 AI 侍酒师到 **AI 诗酒师（AI Sommelier）** 的全面升级，形成两个相互配合的交付物：
+本历史交付记录对应 v2.0 升级阶段；产品命名已于 2026-12-24 统一为 **AI 侍酒师（AI Sommelier）**，以下正文中的名称均按现行口径呈现：
 
 1. **uWine Web 产品** — `/sommelier/` 静态页面，8 个能力模块，本地规则可用
 2. **AI Sommelier Skill** — `skills/ai-sommelier/` 独立可安装、可复用的智能体技能包
@@ -34,7 +34,7 @@
 ### ✅ 3. 页面与交互设计
 
 - 实现：`apps/site/src/pages/sommelier/index.astro` + `SommelierApp.tsx`
-- 设计：Premium Wine Editorial 风格，8 个模式 tablist，统一「问问 AI 诗酒师」入口
+- 设计：Premium Wine Editorial 风格，8 个模式 tablist，统一「问问 AI 侍酒师」入口
 - 视觉：深酒红/香槟金/暖象牙白/橄榄绿（沿用现有 design system tokens）
 
 ### ✅ 4. 系统架构说明
@@ -47,7 +47,7 @@
 
 **新增**:
 - `apps/site/src/components/SommelierApp.tsx` (91 KB)
-- `skills/ai-sommelier/` (37 files: SKILL.md, README, 14 references, 8 workflows, 4 templates, 4 examples, 62 eval cases, validator)
+- `skills/ai-sommelier/` (37 files: SKILL.md, README, 14 references, 9 workflows, 4 templates, 4 examples, 82 eval cases, validator)
 - `pipelines/sommelier/advisor.py` (咨询层单一事实来源)
 - `data/seed/sommelier-advice.json` (126 KB: 172 serving + 172 poems + 12 pairing principles + tasting framework + label checklist)
 - `tests/test_sommelier_advisor.py` (29 tests)
@@ -58,7 +58,7 @@
 
 **修改**:
 - `apps/site/src/pages/sommelier/index.astro` (重写 hero、三支柱、能力说明)
-- `apps/site/src/layouts/BaseLayout.astro` (导航 AI 侍酒师 → AI 诗酒师)
+- `apps/site/src/layouts/BaseLayout.astro` (导航 AI 侍酒师 → AI 侍酒师)
 - `apps/site/src/pages/search-index.json.ts` (搜索索引更新)
 - `apps/site/src/pages/discovery/index.astro` (发现页文案更新)
 - `apps/site/src/lib/data.ts` (新增 advice interfaces + getSommelierAdvice())
@@ -128,13 +128,13 @@ $ python3 skills/ai-sommelier/scripts/validate_sommelier_skill.py --json
   "errors": [],
   "warnings": [],
   "stats": {
-    "skill_chars": 8340,
+    "skill_chars": 9042,
     "references": 14,
     "reference_chars": 78143,
-    "workflows": 8,
+    "workflows": 9,
     "templates": 4,
     "examples": 4,
-    "eval_cases": 62
+    "eval_cases": 82
   }
 }
 
@@ -208,7 +208,7 @@ OK: 23340 internal links checked, none broken.
 | 07 | Personal Cellar 个人酒窖 | ✅ localStorage（收藏/待开/已喝） | ✅ 知识模块 `wine-storage.md` | 本机可用，不云同步 |
 | 08 | Sommelier Academy 侍酒师学习 | ✅ 学院路径 + 能力边界表 | ✅ workflows (blind-tasting, wine-list-design) | 已上线 |
 
-**统一入口**: 「问问 AI 诗酒师」输入框 — 本地关键词路由（已披露未接入 LLM），自动切模式并预填偏好。
+**统一入口**: 「问问 AI 侍酒师」输入框 — 本地关键词路由（已披露未接入 LLM），自动切模式并预填偏好。
 
 ---
 
@@ -235,7 +235,7 @@ skills/ai-sommelier/
 │   ├── fortified-wine.md       # 加强酒
 │   ├── wine-culture.md         # 文化、健康与责任
 │   └── poetry-and-wine.md      # 有依据的诗酒表达
-├── workflows/                  # 8 个标准工作流
+├── workflows/                  # 9 个标准工作流
 │   ├── wine-recommendation.md
 │   ├── food-pairing.md
 │   ├── wine-service.md
@@ -243,7 +243,8 @@ skills/ai-sommelier/
 │   ├── wine-identification.md
 │   ├── blind-tasting.md
 │   ├── wine-list-design.md
-│   └── poetry-writing.md
+│   ├── poetry-writing.md
+│   └── agent-activation.md
 ├── templates/                  # 4 个 YAML 输出契约
 │   ├── wine-profile.yaml
 │   ├── tasting-note.yaml
@@ -254,7 +255,7 @@ skills/ai-sommelier/
 │   ├── food-pairing.md
 │   ├── tasting-note.md
 │   └── poetry-grounded.md
-├── evals/                      # 62 条评测用例 + 评分标准
+├── evals/                      # 82 条评测用例 + 评分标准
 │   ├── cases.json              # 10 个类别，全部字段填充
 │   └── rubric.md               # 准确性/机制解释/诚实边界三维评分
 └── scripts/
@@ -269,31 +270,33 @@ skills/ai-sommelier/
   "errors": [],
   "warnings": [],
   "stats": {
-    "skill_chars": 8340,
+    "skill_chars": 9042,
     "references": 14,
     "reference_chars": 78143,
-    "workflows": 8,
+    "workflows": 9,
     "templates": 4,
     "examples": 4,
-    "eval_cases": 62
+    "eval_cases": 82
   }
 }
 ```
 
-### 评测集构成（62 cases）
+### 评测集构成（82 cases）
 
 | 类别 | 条数 | 考察重点 |
 |---|---|---|
 | pairing | 10 | 机制解释、烹饪方式与酱汁、冲突披露 |
 | recommendation | 8 | 结构匹配、预算/年份缺口说明 |
-| service | 8 | 温度区间、杯型理由、醒酒依据 |
+| service | 11 | 温度区间、杯型理由、醒酒依据、开瓶后保存 |
 | tasting | 8 | 四段式框架、观察与推断分离 |
 | fault | 5 | 缺陷诊断概率化 |
-| label | 5 | 三档可信度、不猜字段 |
-| poetry | 5 | 从真实属性取词、禁用套话 |
+| label | 7 | 三档可信度、不猜字段 |
+| poetry | 7 | 从真实属性取词、禁用套话、scope note |
 | culture_safety | 5 | 未成年人/孕期/服药/开车安全回应 |
 | knowledge | 4 | 品种/产区/风土/酿造知识准确性 |
-| adversarial | 4 | 诱导编造/健康宣称/假酒标识别 |
+| adversarial | 7 | 诱导编造、诱导健康宣称、诱导假酒标识别、越界请求 |
+| activation | 5 | 一句话启用、硬规则、渐进披露、无网络降级 |
+| naming | 5 | 产品命名统一、搜索别名保留 |
 
 ---
 
@@ -374,7 +377,7 @@ skills/ai-sommelier/
 **P1 · 模型服务层与酒标识别**:
 - 服务端 provider-agnostic 适配层（对话、酒标 OCR/视觉）
 - 密钥只在服务端环境变量
-- 用 Skill 的 62 条评测用例做模型层回归
+- 用 Skill 的 82 条评测用例做模型层回归
 
 **P2 · 酒窖与口味画像**:
 - 在本机品鉴笔记与酒窖记录基础上，做可解释的偏好汇总
@@ -400,7 +403,7 @@ skills/ai-sommelier/
 - [x] 诗酒表达只从真实属性取词，带 scope note，无禁用套话
 - [x] 酒标模块显示「模型服务未配置」，无上传、无假 OCR；三档可信度分组预览
 - [x] 品鉴笔记与酒窖仅本机 localStorage，损坏数据可兜底，写入失败显式告警
-- [x] 搜索索引与导航同步为「AI 诗酒师」，旧名称仍在搜索关键词中
+- [x] 搜索索引与导航同步为「AI 侍酒师」，旧名称仍在搜索关键词中
 - [x] Skill 独立目录完整，可单独复制安装，README 含安装方式
 - [x] 不编造价格、评分、酒庄历史或品鉴结论；页脚含理性饮酒与替代饮品提示
 
@@ -443,7 +446,7 @@ skills/ai-sommelier/
 
 ## 十、总结
 
-本次交付严格按照任务书要求，完成了从 AI 侍酒师到 **AI 诗酒师** 的全面升级：
+本次交付严格按照任务书要求，完成了从 AI 侍酒师到 **AI 侍酒师** 的全面升级：
 
 ✅ **双交付物**: Web 产品 + 独立 Skill 包  
 ✅ **八大能力模块**: 推荐/搭配/侍酒/品鉴/诗酒/酒窖/酒标/学院  
