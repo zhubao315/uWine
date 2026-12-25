@@ -312,13 +312,15 @@ def cmd_collect(args) -> int:
         )
 
     # Keep every derived report in sync with the collected window. A stale
-    # governance/quality report previously caused CI to reject the entire run.
+    # governance/quality/relation report previously caused CI to reject the
+    # entire run (test_relations_r32.test_committed_report_is_current).
     if not args.dry_run:
         import subprocess
-        subprocess.run(
+        for cmd in (
             [sys.executable, str(ROOT / "scripts" / "governance_check.py"), "--write"],
-            check=True,
-        )
+            [sys.executable, str(ROOT / "pipelines" / "relation_report.py"), "--write"],
+        ):
+            subprocess.run(cmd, check=True)
 
     print(json.dumps(
         {

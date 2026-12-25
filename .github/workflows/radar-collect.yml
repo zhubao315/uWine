@@ -10,7 +10,8 @@ name: Radar collect (candidate only)
 
 on:
   schedule:
-    - cron: "0 */3 * * *"  # every 3 hours UTC (8 runs/day)
+    # Off-peak minute reduces GitHub's schedule-queue delay at the top of the hour.
+    - cron: "13 */3 * * *"  # every 3 hours UTC (8 runs/day)
   workflow_dispatch:
 
 permissions:
@@ -38,8 +39,10 @@ jobs:
         run: python -m pipelines.cli collect
       - name: Sync derived reports and run tests
         run: |
-          # `collect` already refreshes quality-report + GOVERNANCE_REPORT so
-          # freshness assertions can never reject a successful collection.
+          # `collect` already refreshes quality-report + GOVERNANCE_REPORT +
+          # RELATION_REPORT so freshness assertions can never reject a
+          # successful collection. Re-assert the relation report explicitly.
+          python -m pipelines.relation_report --write
           python -m pipelines.cli radar-quality --check
           python scripts/governance_check.py --check
           python -m pipelines.cli validate
@@ -57,7 +60,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- data/intelligence docs/radar docs/governance; then
+          if git diff --quiet -- data/intelligence docs/radar docs/governance docs/knowledge; then
             echo "No changes to commit."
             echo "changed=false" >> $GITHUB_OUTPUT
             exit 0
@@ -68,7 +71,7 @@ jobs:
 
           # Commit directly to main, then rebase onto any concurrent content
           # commits before pushing so a busy repository never blocks collection.
-          git add data/intelligence docs/radar docs/governance
+          git add data/intelligence docs/radar docs/governance docs/knowledge
           git diff --cached --quiet && { echo "changed=false" >> $GITHUB_OUTPUT; exit 0; }
           git commit -m "data(radar): intelligence collection for $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase origin main
