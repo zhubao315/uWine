@@ -4,7 +4,7 @@
 > Schema 版本登记见 `docs/governance/schema-registry.json`；本报告同时充当数据字典。
 
 - 结果：✅ 通过
-- Schema 登记：13 个 · 实例校验：{'sources': 65, 'content': 16, 'knowledge': 24, 'intel': 549}
+- Schema 登记：13 个 · 实例校验：{'sources': 65, 'content': 16, 'knowledge': 24, 'intel': 564}
 - 来源登记：65 个；种子/资料数据引用其中 16 个
 - 功能矩阵：8 个模块 · 51 项功能 · 44 项 verified
 

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T16:37:01Z",
+  "generated_at": "2026-12-25T18:42:41Z",
   "sources": [
     {
       "source_id": "src-decanter",
@@ -17,16 +17,16 @@
       "fetched": 2,
       "kept": 0,
       "error": null,
-      "filtered": 0,
+      "filtered": 1,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-australia-wine",
       "ok": true,
       "fetched": 29,
-      "kept": 2,
+      "kept": 1,
       "error": null,
-      "filtered": 19,
+      "filtered": 21,
       "dropped_date": 0
     },
     {
@@ -41,26 +41,26 @@
     {
       "source_id": "src-gnews-burgundy",
       "ok": true,
-      "fetched": 19,
-      "kept": 4,
+      "fetched": 16,
+      "kept": 2,
       "error": null,
-      "filtered": 8,
+      "filtered": 5,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-champagne",
       "ok": true,
       "fetched": 62,
-      "kept": 10,
+      "kept": 12,
       "error": null,
-      "filtered": 7,
+      "filtered": 8,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-chile-wine",
       "ok": true,
-      "fetched": 15,
-      "kept": 3,
+      "fetched": 19,
+      "kept": 6,
       "error": null,
       "filtered": 2,
       "dropped_date": 0
@@ -69,7 +69,7 @@
       "source_id": "src-gnews-cn-ningxia",
       "ok": true,
       "fetched": 3,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 2,
       "dropped_date": 0
@@ -77,8 +77,8 @@
     {
       "source_id": "src-gnews-cn-wine",
       "ok": true,
-      "fetched": 23,
-      "kept": 6,
+      "fetched": 20,
+      "kept": 2,
       "error": null,
       "filtered": 6,
       "dropped_date": 0
@@ -86,8 +86,8 @@
     {
       "source_id": "src-gnews-cn-wine-market",
       "ok": true,
-      "fetched": 12,
-      "kept": 4,
+      "fetched": 11,
+      "kept": 0,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -95,8 +95,8 @@
     {
       "source_id": "src-gnews-cn-winery",
       "ok": true,
-      "fetched": 11,
-      "kept": 3,
+      "fetched": 10,
+      "kept": 1,
       "error": null,
       "filtered": 1,
       "dropped_date": 0
@@ -113,17 +113,17 @@
     {
       "source_id": "src-gnews-france-wine",
       "ok": true,
-      "fetched": 50,
-      "kept": 16,
+      "fetched": 51,
+      "kept": 10,
       "error": null,
-      "filtered": 5,
+      "filtered": 7,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-germany-wine",
       "ok": true,
       "fetched": 4,
-      "kept": 0,
+      "kept": 1,
       "error": null,
       "filtered": 1,
       "dropped_date": 0
@@ -131,26 +131,26 @@
     {
       "source_id": "src-gnews-italy-wine",
       "ok": true,
-      "fetched": 49,
-      "kept": 5,
+      "fetched": 53,
+      "kept": 4,
       "error": null,
-      "filtered": 26,
+      "filtered": 30,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-japan-wine",
       "ok": true,
-      "fetched": 24,
-      "kept": 2,
+      "fetched": 22,
+      "kept": 0,
       "error": null,
-      "filtered": 18,
+      "filtered": 17,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-napa",
       "ok": true,
-      "fetched": 23,
-      "kept": 9,
+      "fetched": 20,
+      "kept": 1,
       "error": null,
       "filtered": 2,
       "dropped_date": 0
@@ -158,35 +158,35 @@
     {
       "source_id": "src-gnews-natural-wine",
       "ok": true,
-      "fetched": 26,
-      "kept": 5,
+      "fetched": 25,
+      "kept": 2,
       "error": null,
-      "filtered": 14,
+      "filtered": 15,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-nz-wine",
       "ok": true,
-      "fetched": 29,
-      "kept": 8,
+      "fetched": 26,
+      "kept": 3,
       "error": null,
-      "filtered": 12,
+      "filtered": 10,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-portugal-wine",
       "ok": true,
       "fetched": 10,
-      "kept": 0,
+      "kept": 1,
       "error": null,
-      "filtered": 5,
+      "filtered": 4,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-southafrica-wine",
       "ok": true,
-      "fetched": 33,
-      "kept": 3,
+      "fetched": 34,
+      "kept": 1,
       "error": null,
       "filtered": 23,
       "dropped_date": 0
@@ -194,8 +194,8 @@
     {
       "source_id": "src-gnews-spain-wine",
       "ok": true,
-      "fetched": 26,
-      "kept": 4,
+      "fetched": 25,
+      "kept": 0,
       "error": null,
       "filtered": 12,
       "dropped_date": 0
@@ -203,16 +203,16 @@
     {
       "source_id": "src-gnews-us-wine",
       "ok": true,
-      "fetched": 58,
-      "kept": 6,
+      "fetched": 61,
+      "kept": 2,
       "error": null,
-      "filtered": 36,
+      "filtered": 42,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-awards",
       "ok": true,
-      "fetched": 11,
+      "fetched": 10,
       "kept": 2,
       "error": null,
       "filtered": 3,
@@ -221,8 +221,8 @@
     {
       "source_id": "src-gnews-wine-climate",
       "ok": true,
-      "fetched": 12,
-      "kept": 4,
+      "fetched": 11,
+      "kept": 3,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -239,8 +239,8 @@
     {
       "source_id": "src-gnews-wine-export",
       "ok": true,
-      "fetched": 33,
-      "kept": 8,
+      "fetched": 35,
+      "kept": 3,
       "error": null,
       "filtered": 3,
       "dropped_date": 0
@@ -248,7 +248,7 @@
     {
       "source_id": "src-gnews-wine-harvest",
       "ok": true,
-      "fetched": 1,
+      "fetched": 0,
       "kept": 0,
       "error": null,
       "filtered": 0,
@@ -258,9 +258,9 @@
       "source_id": "src-gnews-wine-market",
       "ok": true,
       "fetched": 25,
-      "kept": 7,
+      "kept": 6,
       "error": null,
-      "filtered": 8,
+      "filtered": 7,
       "dropped_date": 0
     },
     {
@@ -284,10 +284,10 @@
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 23,
-      "kept": 1,
+      "fetched": 20,
+      "kept": 2,
       "error": null,
-      "filtered": 18,
+      "filtered": 15,
       "dropped_date": 0
     },
     {
@@ -357,7 +357,7 @@
       "source_id": "src-wine-enthusiast",
       "ok": true,
       "fetched": 10,
-      "kept": 0,
+      "kept": 1,
       "error": null,
       "filtered": 1,
       "dropped_date": 1
@@ -384,7 +384,7 @@
       "source_id": "src-winemag",
       "ok": true,
       "fetched": 10,
-      "kept": 2,
+      "kept": 0,
       "error": null,
       "filtered": 1,
       "dropped_date": 1
@@ -400,6 +400,84 @@
     }
   ],
   "items": [
+    {
+      "item_id": "intel-0767829851b0ace9",
+      "content_hash": "0767829851b0ace946448a1b046d04406f97edeed07ae80d9f26b5bdd6edb924",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "Paulaner Plans to More Than Double Capacity at Its Gotha Plant - Vinetur",
+      "summary_excerpt": "Paulaner Plans to More Than Double Capacity at Its Gotha Plant Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSzBER19kalgwNUpNRVJSeVUxMjlkejF3OW0xeVVIOG81NnhzRHBVY3V1VU1NRDA4Y1F0TjhnVHV6dlZaVDFlVHY5em5jRF9ubTBrak55NjY1ZWtGQTZiOWRaYzhxTU5OZ3ZjYjVKb3V0dTBuUGxDTWdkT2U5OWRieWQzb1dNWVhkWWJYaVYxalljVWI5c1VfaHp5bk83cEZ0SzloUWZwM0liZjlyY3fSAbMBQVVfeXFMTi1VNTdidDgzWi1UVzVIallvdkdMb3JKZjFWb2xRZXB3SEFxMUdnZzBXVlBoZGFBbXRVeVVpbnBVRWluRDRzazRleTJURVV5Z1V5WXlsN3cyXzA2X09aV1VnalBBQW9IWUFVNllOS2c4akxhV29ORkxyVDJVZnhBQUx1U0lvbDhxblo0YkF3aE9MN1FHX21wT2tiU2puVXNvU2VYRGRSLUlSV0FWZzNZYThfaWM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSzBER19kalgwNUpNRVJSeVUxMjlkejF3OW0xeVVIOG81NnhzRHBVY3V1VU1NRDA4Y1F0TjhnVHV6dlZaVDFlVHY5em5jRF9ubTBrak55NjY1ZWtGQTZiOWRaYzhxTU5OZ3ZjYjVKb3V0dTBuUGxDTWdkT2U5OWRieWQzb1dNWVhkWWJYaVYxalljVWI5c1VfaHp5bk83cEZ0SzloUWZwM0liZjlyY3fSAbMBQVVfeXFMTi1VNTdidDgzWi1UVzVIallvdkdMb3JKZjFWb2xRZXB3SEFxMUdnZzBXVlBoZGFBbXRVeVVpbnBVRWluRDRzazRleTJURVV5Z1V5WXlsN3cyXzA2X09aV1VnalBBQW9IWUFVNllOS2c4akxhV29ORkxyVDJVZnhBQUx1U0lvbDhxblo0YkF3aE9MN1FHX21wT2tiU2puVXNvU2VYRGRSLUlSV0FWZzNZYThfaWM?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T16:55:10Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Paulaner Plans to More Than Double Capacity at Its Gotha Plant - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Paulaner Plans to More Than Double Capacity at Its Gotha Plant - Vinetur\nPaulaner Plans to More Than Double Capacity at Its Gotha Plant Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-bcd85a4618f072c3",
+      "content_hash": "bcd85a4618f072c3ab0e0d0ed2096f50b58a9989bb2b8223a17125a2c84c1fe6",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "中国白酒业迎来春节复苏初步检验 - Vinetur",
+      "summary_excerpt": "中国白酒业迎来春节复苏初步检验 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV0VLNTNTTzZoTVJscWxhNnZVQldSaUhJOTBVdlVyNmEwLTZsaFdNT0lVUjdvcEgwNWd2WDlNeW5ldF94SnNLb3lKVFNNT0FYNThETVFZUi1qS3NKS2J0a2V5MnVfa0s0dzZCUTFIWTFpUkFVWWRPcTlwYTBCaXRNQjZQZEhZT180YmthaTVzRS0wYTVyZExSMUo2RFZRZk8tdk4tRXUteXpxRDBHZkF3MzVudjZhVmFRME14WmJGdE7SAcYBQVVfeXFMUDBBdmJZT1BnMEpZa0FmeHpmR3ZiUEQ2Z2dzMC1sWXVQQXdHV1dkY3lGODkwTEJpWV8zTEhvMGIwaTRYOGNFT2JmZy1hT2JLTkowR21RcHhHT1RDNFhjSFZnbjAzQkZ4UXl5SXQ3R0ExT1R1WEFDY1BYQzJvU2oxb0NFMXN1cU9zZEpQNDRjNlRzOXRfaU04WC1JeHVsbUU5NDhIX18yZkZsTzMyallxVFZqTm05ZnQ3VXJoLWhXWWdUZVVNXy1n?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV0VLNTNTTzZoTVJscWxhNnZVQldSaUhJOTBVdlVyNmEwLTZsaFdNT0lVUjdvcEgwNWd2WDlNeW5ldF94SnNLb3lKVFNNT0FYNThETVFZUi1qS3NKS2J0a2V5MnVfa0s0dzZCUTFIWTFpUkFVWWRPcTlwYTBCaXRNQjZQZEhZT180YmthaTVzRS0wYTVyZExSMUo2RFZRZk8tdk4tRXUteXpxRDBHZkF3MzVudjZhVmFRME14WmJGdE7SAcYBQVVfeXFMUDBBdmJZT1BnMEpZa0FmeHpmR3ZiUEQ2Z2dzMC1sWXVQQXdHV1dkY3lGODkwTEJpWV8zTEhvMGIwaTRYOGNFT2JmZy1hT2JLTkowR21RcHhHT1RDNFhjSFZnbjAzQkZ4UXl5SXQ3R0ExT1R1WEFDY1BYQzJvU2oxb0NFMXN1cU9zZEpQNDRjNlRzOXRfaU04WC1JeHVsbUU5NDhIX18yZkZsTzMyallxVFZqTm05ZnQ3VXJoLWhXWWdUZVVNXy1n?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T16:38:40Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "中国白酒业迎来春节复苏初步检验 - Vinetur",
+      "excerpt_zh": "中国白酒业迎来春节复苏初步检验 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：中国白酒业迎来春节复苏初步检验 - Vinetur\n中国白酒业迎来春节复苏初步检验 Vinetur\n（发布时间 2026-12-25 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-1b81895d85ceac1b",
+      "content_hash": "1b81895d85ceac1b9dc639f48284341d9b786280cb74e34f94b73a8c04fedeb1",
+      "source_id": "src-gnews-france-wine",
+      "publisher": "Vinetur",
+      "title": "Three Italian Wine Producers Expect to Match or Exceed Their 2025 Export Sales - Vinetur",
+      "summary_excerpt": "Three Italian Wine Producers Expect to Match or Exceed Their 2025 Export Sales Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZXdRS05RcFpTTXNfUEh4bDBtT1lzT0pHdGc5OVdQY3lpMGVhdjNsVmU4ODZ5aDBvYmI4S3FpTlNzcFRJN3FueDJqSVl6Qnd3NDNwR0NpWFp2NnR6cUpWMUlIc2FMMmEzZHpVdVdrMEJCNGkwLVJBU09ZVGI3SjZuQ2JMc0RvLWNUaUdINXp6T0dUU0M1ZEpSZHhmLXE2bnh3RTBqU2d5MzJxY0NvelQ1akYxcmhjNElGRzctQU5RbngyWkJzQ2R3OdIByAFBVV95cUxNZXdRS05RcFpTTXNfUEh4bDBtT1lzT0pHdGc5OVdQY3lpMGVhdjNsVmU4ODZ5aDBvYmI4S3FpTlNzcFRJN3FueDJqSVl6Qnd3NDNwR0NpWFp2NnR6cUpWMUlIc2FMMmEzZHpVdVdrMEJCNGkwLVJBU09ZVGI3SjZuQ2JMc0RvLWNUaUdINXp6T0dUU0M1ZEpSZHhmLXE2bnh3RTBqU2d5MzJxY0NvelQ1akYxcmhjNElGRzctQU5RbngyWkJzQ2R3OQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZXdRS05RcFpTTXNfUEh4bDBtT1lzT0pHdGc5OVdQY3lpMGVhdjNsVmU4ODZ5aDBvYmI4S3FpTlNzcFRJN3FueDJqSVl6Qnd3NDNwR0NpWFp2NnR6cUpWMUlIc2FMMmEzZHpVdVdrMEJCNGkwLVJBU09ZVGI3SjZuQ2JMc0RvLWNUaUdINXp6T0dUU0M1ZEpSZHhmLXE2bnh3RTBqU2d5MzJxY0NvelQ1akYxcmhjNElGRzctQU5RbngyWkJzQ2R3OdIByAFBVV95cUxNZXdRS05RcFpTTXNfUEh4bDBtT1lzT0pHdGc5OVdQY3lpMGVhdjNsVmU4ODZ5aDBvYmI4S3FpTlNzcFRJN3FueDJqSVl6Qnd3NDNwR0NpWFp2NnR6cUpWMUlIc2FMMmEzZHpVdVdrMEJCNGkwLVJBU09ZVGI3SjZuQ2JMc0RvLWNUaUdINXp6T0dUU0M1ZEpSZHhmLXE2bnh3RTBqU2d5MzJxY0NvelQ1akYxcmhjNElGRzctQU5RbngyWkJzQ2R3OQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T16:30:57Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italian"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Three Italian Wine Producers Expect to Match or Exceed Their 2025 Export Sales - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Three Italian Wine Producers Expect to Match or Exceed Their 2025 Export Sales - Vinetur\nThree Italian Wine Producers Expect to Match or Exceed Their 2025 Export Sales Vinetur\n（发布时间 2026-12-25 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
     {
       "item_id": "intel-5f60e6fad49836e9",
       "content_hash": "5f60e6fad49836e94bbfe6188303124ef4a85aeec70e70653eb1aec2b07bf657",
@@ -459,6 +537,62 @@
       "summary_zh": "【内容摘要】据Vinetur报道：意大利超四成超市起泡酒以折扣价销售 - Vinetur\n意大利超四成超市起泡酒以折扣价销售 Vinetur\n（发布时间 2026-12-25 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-0713cd2854743d75",
+      "content_hash": "0713cd2854743d752a4d71b8c41800a74db3ce8f53ee77f8c07062fa2d2c58c0",
+      "source_id": "src-gnews-france-wine",
+      "publisher": "Vinetur",
+      "title": "More Than 4 in 10 Bottles of Sparkling Wine in Italian Supermarkets Sell at a Discount - Vinetur",
+      "summary_excerpt": "More Than 4 in 10 Bottles of Sparkling Wine in Italian Supermarkets Sell at a Discount Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMy1zOF9KbDY4Q1RoY2tBUkxvdDQxdzRPZXhDZDBXNGk3aVQ0RTFETjctRlBKTlY0SGRycGg5Y3lxcTRLTnk0bDEwQUptMVFJTlNybWc5NTZiT000c0xSNGM4VEdmQ1J3QW9jMHppQ3NfcF96MURabVNHVklpcFZYdnpKUkxoaDFqOF9mZExvLXlrVmJXWEZiVmRkbUlCVVNJdGxaT0sxOXBaQVVXbDRkekpFYTlmalNDa1VEcXpkaWdxZ3J3ZlVNRllwLU9GQdIB0wFBVV95cUxNSXF4MkJCa2pXT2oxZEkydFJrVDRlWkx0TTJ3ZTMwZ3VzNTJWWUxjSDlPSEItWUZ6WTdKelBfSDY2TE5fdm5SclZFU2FPdG9pNWpuOGxhR2FMNFZNWWJVeFVtQk05T2lHcGIxc1J4QVBaMmxHazQtaU9FSVZvVmZUdDF4YWRxOTFYUnhjclYzUkNLc3Z5dmlqSnVmcVZQcFRPb1hUNzNPdTlqQXExWmRKTFVTMkNqQ1ExUzF4LVl6SnlXelpsN2lFOE05VDduanBCLVhR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMy1zOF9KbDY4Q1RoY2tBUkxvdDQxdzRPZXhDZDBXNGk3aVQ0RTFETjctRlBKTlY0SGRycGg5Y3lxcTRLTnk0bDEwQUptMVFJTlNybWc5NTZiT000c0xSNGM4VEdmQ1J3QW9jMHppQ3NfcF96MURabVNHVklpcFZYdnpKUkxoaDFqOF9mZExvLXlrVmJXWEZiVmRkbUlCVVNJdGxaT0sxOXBaQVVXbDRkekpFYTlmalNDa1VEcXpkaWdxZ3J3ZlVNRllwLU9GQdIB0wFBVV95cUxNSXF4MkJCa2pXT2oxZEkydFJrVDRlWkx0TTJ3ZTMwZ3VzNTJWWUxjSDlPSEItWUZ6WTdKelBfSDY2TE5fdm5SclZFU2FPdG9pNWpuOGxhR2FMNFZNWWJVeFVtQk05T2lHcGIxc1J4QVBaMmxHazQtaU9FSVZvVmZUdDF4YWRxOTFYUnhjclYzUkNLc3Z5dmlqSnVmcVZQcFRPb1hUNzNPdTlqQXExWmRKTFVTMkNqQ1ExUzF4LVl6SnlXelpsN2lFOE05VDduanBCLVhR?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T15:39:38Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italian"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "More Than 4 in 10 Bottles of Sparkling Wine in Italian Supermarkets Sell at a Discount - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：More Than 4 in 10 Bottles of Sparkling Wine in Italian Supermarkets Sell at a Discount - Vinetur\nMore Than 4 in 10 Bottles of Sparkling Wine in Italian Supermarkets Sell at a Discount Vinetur\n（发布时间 2026-12-25 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-807b34cdbfc773e7",
+      "content_hash": "807b34cdbfc773e70d05adc22a003773b48a9b39d194711ab64d8a5fc728fbf0",
+      "source_id": "src-gnews-france-wine",
+      "publisher": "Vinetur",
+      "title": "Wine Inventories Held by French Producers Fell 9% From a Year Earlier - Vinetur",
+      "summary_excerpt": "Wine Inventories Held by French Producers Fell 9% From a Year Earlier Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZFdSWDBoM3dWOXh2WE52MHBKajZhZDlOa09PZmk2X0VlbEpBVDhwZ21OamJlRWMtR083VXdSTS1ZWjZFY1AwSGxnLVJVX0ItdnJoYTJJVFZXaWxzWGxkMlg1RjJnU3BISXpmWnI2Q2dMeHJzeUNkNEdrbm53eHRWcnVpVGRldHJlbjNqb1dRZ3JfblFqejJaZTUzTk14QURQdVhtVDRySHhzanNPTUJmRm9Sd0pUQdIBuwFBVV95cUxPeXRtWnVEc0tvQ1RsU2toZTZabUpJSVFUdGJhcWh2SllLTTJVRnFKWDJOUFFGMGI4V0lYNjB2T0FaQjdoTVpqZ0hvQ2UxaV9HUVpQM0JVMllyNXJLdExTVEZBelEydVl3Zmpkcm8xdEJyMUFLdXlEZEZ4SzdxeUJMaVhVZmtCVWo1RDJMaUFVd2xPT2xrakRHX3JmNUp6Ry1mNmJZRDhuSTB3cWJob01BYmhOUTl6T0hYTzYw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZFdSWDBoM3dWOXh2WE52MHBKajZhZDlOa09PZmk2X0VlbEpBVDhwZ21OamJlRWMtR083VXdSTS1ZWjZFY1AwSGxnLVJVX0ItdnJoYTJJVFZXaWxzWGxkMlg1RjJnU3BISXpmWnI2Q2dMeHJzeUNkNEdrbm53eHRWcnVpVGRldHJlbjNqb1dRZ3JfblFqejJaZTUzTk14QURQdVhtVDRySHhzanNPTUJmRm9Sd0pUQdIBuwFBVV95cUxPeXRtWnVEc0tvQ1RsU2toZTZabUpJSVFUdGJhcWh2SllLTTJVRnFKWDJOUFFGMGI4V0lYNjB2T0FaQjdoTVpqZ0hvQ2UxaV9HUVpQM0JVMllyNXJLdExTVEZBelEydVl3Zmpkcm8xdEJyMUFLdXlEZEZ4SzdxeUJMaVhVZmtCVWo1RDJMaUFVd2xPT2xrakRHX3JmNUp6Ry1mNmJZRDhuSTB3cWJob01BYmhOUTl6T0hYTzYw?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T15:31:01Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-france",
+          "name_zh": "法国",
+          "name_en": "France",
+          "matched": "French"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Wine Inventories Held by French Producers Fell 9% From a Year Earlier - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Wine Inventories Held by French Producers Fell 9% From a Year Earlier - Vinetur\nWine Inventories Held by French Producers Fell 9% From a Year Earlier Vinetur\n（发布时间 2026-12-25 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-94fc6d9b6ec23e3f",
       "content_hash": "94fc6d9b6ec23e3f864d473d2d942f0ea2bc7f0f09d1bc422e783922ee08189c",
       "source_id": "src-gnews-cn-wine",
@@ -488,6 +622,34 @@
       "summary_zh": "【内容摘要】据Vinetur报道：法国生产商持有的葡萄酒库存同比下降9% - Vinetur\n法国生产商持有的葡萄酒库存同比下降9% Vinetur\n（发布时间 2026-12-25 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-011043b82807b78e",
+      "content_hash": "011043b82807b78ef4304e93122a8336e32452023843eb1c0b682005c3e6bb7d",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "Jeremy Clarkson-Backed Hawkstone Expands Into More Than 4,000 British Pubs - Vinetur",
+      "summary_excerpt": "Jeremy Clarkson-Backed Hawkstone Expands Into More Than 4,000 British Pubs Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0RXWDZwWnpYS0FVZVVXMVJwa1FwRF9nUFB6R0xZVldPbm9vRFI4ekhUdHFBbkoxdHp2YURJNGsxV3RLQk1GdEROZXgyUGhpRjBrcFNPNXVpdUhVS0JiNm0xaExnUVpNallxWWR4bnhWMGNEMFFTQndBUDJPN055YW94NGU0UklaTFJKY1JmX3pEa3J0VW1idWtSb3VOck5hTzlLZDc3WnZjOXBleWFlU1ZMLWRVVl85VjJyVNIBwgFBVV95cUxNRHo0NEhfMjFzNkVYMTdjUFV2VzJIeVB5VWYyV1F2UDc4QXVGUHFkOEVpLWI5ZEdYOHVFeUhaXzJjUER6Mm03aEpPenJPakRQVFNENThwQWNlZVVJM3JjOTJCTXMxdDJNM0xMVXktMGRZTGpxOHY1Ri1WRlVPVktIVk83TTJobElIYktCMzNmUFpOR213cmJ5ZU9NbjE0MXlSRXByaC12Zy1sQl9fd0dUd2dJTC1tS3hYNTdZMlhQbnNTQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0RXWDZwWnpYS0FVZVVXMVJwa1FwRF9nUFB6R0xZVldPbm9vRFI4ekhUdHFBbkoxdHp2YURJNGsxV3RLQk1GdEROZXgyUGhpRjBrcFNPNXVpdUhVS0JiNm0xaExnUVpNallxWWR4bnhWMGNEMFFTQndBUDJPN055YW94NGU0UklaTFJKY1JmX3pEa3J0VW1idWtSb3VOck5hTzlLZDc3WnZjOXBleWFlU1ZMLWRVVl85VjJyVNIBwgFBVV95cUxNRHo0NEhfMjFzNkVYMTdjUFV2VzJIeVB5VWYyV1F2UDc4QXVGUHFkOEVpLWI5ZEdYOHVFeUhaXzJjUER6Mm03aEpPenJPakRQVFNENThwQWNlZVVJM3JjOTJCTXMxdDJNM0xMVXktMGRZTGpxOHY1Ri1WRlVPVktIVk83TTJobElIYktCMzNmUFpOR213cmJ5ZU9NbjE0MXlSRXByaC12Zy1sQl9fd0dUd2dJTC1tS3hYNTdZMlhQbnNTQQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T15:19:05Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-uk",
+          "name_zh": "英国",
+          "name_en": "United Kingdom",
+          "matched": "British"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Jeremy Clarkson-Backed Hawkstone Expands Into More Than 4,000 British Pubs - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Jeremy Clarkson-Backed Hawkstone Expands Into More Than 4,000 British Pubs - Vinetur\nJeremy Clarkson-Backed Hawkstone Expands Into More Than 4,000 British Pubs Vinetur\n（发布时间 2026-12-25 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-7baaa9d28315b002",
       "content_hash": "7baaa9d28315b0028167fb78b698f4ff5198059d9ef96ce4589285f305c49678",
       "source_id": "src-gnews-wine-export",
@@ -514,6 +676,34 @@
       "sample": false,
       "title_zh": "Distribution Losses Explain About Two-Thirds of the Deepening U.S. Retail Wine Slump, an Analysis Finds - Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：Distribution Losses Explain About Two-Thirds of the Deepening U.S. Retail Wine Slump, an Analysis Finds - Vinetur\nDistribution Losses Explain About Two-Thirds of the Deepening U.S. Retail Wine Slump, an Analysis Finds Vinetur\n（发布时间 2\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-4155a05f3a880352",
+      "content_hash": "4155a05f3a8803526d1a6ac08761372046fb42f2e72d2005876e0211dd4ea29d",
+      "source_id": "src-gnews-wine-export",
+      "publisher": "Vinetur",
+      "title": "Guinness Sales Rose About 25% in the U.S. Over a Decade - Vinetur",
+      "summary_excerpt": "Guinness Sales Rose About 25% in the U.S. Over a Decade Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeTZEanY4aVd6Y19YZktKWWw5Z084Y3hTZHczUjZpWXpSZlZNei1pRWF0aWNDLUZaYVVCSHZPS2Y4NWdHem95ck9ad3VyY1I4ZFFMeXZXcmJfNzVmNjAzUEpYYXptbWk3VkczZkthSm03YmQ1R2JRaHpKaXRDVWthbWthRENFcEstbXlvWVZNaHlwVHFfVGdZZ1haaUZFNGJn0gGmAUFVX3lxTFBObEpOUHlxZDFYME5PTzYzamFWeVp3V0FRS1ptUWxuMHJIY01OQ2NETVRMR1A4anNpNWxabkFmbmpjaVJpaC1WNk9tODVPTDdlOVp6enBILXQyWGkzQkhIaXZoYm5zd0drWXFzdlVzcVJKdjNpWG0zLTZpVk43LURTZUZDOGVQMFAta0ZTWWRCLXpvWVlHb3VjRHM0NXpaQlk1QkI4RkE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeTZEanY4aVd6Y19YZktKWWw5Z084Y3hTZHczUjZpWXpSZlZNei1pRWF0aWNDLUZaYVVCSHZPS2Y4NWdHem95ck9ad3VyY1I4ZFFMeXZXcmJfNzVmNjAzUEpYYXptbWk3VkczZkthSm03YmQ1R2JRaHpKaXRDVWthbWthRENFcEstbXlvWVZNaHlwVHFfVGdZZ1haaUZFNGJn0gGmAUFVX3lxTFBObEpOUHlxZDFYME5PTzYzamFWeVp3V0FRS1ptUWxuMHJIY01OQ2NETVRMR1A4anNpNWxabkFmbmpjaVJpaC1WNk9tODVPTDdlOVp6enBILXQyWGkzQkhIaXZoYm5zd0drWXFzdlVzcVJKdjNpWG0zLTZpVk43LURTZUZDOGVQMFAta0ZTWWRCLXpvWVlHb3VjRHM0NXpaQlk1QkI4RkE?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T15:18:30Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-us",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "matched": "U.S."
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Guinness Sales Rose About 25% in the U.S. Over a Decade - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Guinness Sales Rose About 25% in the U.S. Over a Decade - Vinetur\nGuinness Sales Rose About 25% in the U.S. Over a Decade Vinetur\n（发布时间 2026-12-25 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-375908ba177de817",
@@ -773,6 +963,27 @@
       "sample": false,
       "title_zh": "Chinese Winemakers Pitch Their Bottles for Hotpot and Barbecue - Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：Chinese Winemakers Pitch Their Bottles for Hotpot and Barbecue - Vinetur\nChinese Winemakers Pitch Their Bottles for Hotpot and Barbecue Vinetur\n（发布时间 2026-12-25 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-10ca8deaed4a59af",
+      "content_hash": "10ca8deaed4a59afafc416e303909e1ba36ddd7136b6fd7eceaccdd7cc65171e",
+      "source_id": "src-gnews-portugal-wine",
+      "publisher": "Vinetur",
+      "title": "Kaolin Coatings Can Cool Grapevines During Heat Waves, a Review Finds - Vinetur",
+      "summary_excerpt": "Kaolin Coatings Can Cool Grapevines During Heat Waves, a Review Finds Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmNoUlh5a1RQalY5NGFEZkpHWWxkRDZPWXVpNVZleDI4d252X3F1MzBYSmxPc0pnMWJUaEtQTlR5cXI1aG93YkxkX2JVWFlVT0wtNTk4UmxNS0JucWZ4Rlp5d2d6ZmtaTmg2OHFLTURnVGhZUHA2VTJBUW9UNmFjUE5UM3FqQUdJYWlyNGhUemNlQV8yWjlSRHgwXzhoeGpCX2ZDSEIxZzRkWDBWTzZCZENodmljd9IBuwFBVV95cUxQajJRck51RUxaVlF3QVQwZG54dDBYR1B4RWcwcTZWTnlkUTN5eVpUNTVHeE1xZGRHN0t5ZGJBVWROdXpqZ243ZzRoX01LdXoyUC1UbFBWblQ0eDl1MWpiQ1ZYUXdlNFVyVVF0Z0txNjA2X0ZWSE9qak1SXzdiVkV2b1M5VGZSUFJfVnJhMUFlVXV1VEZaZ01mZzhwNU5zSHVFVmkxMTNLQkdCOFBsclhtTHh4US1ydnVUZmQ0?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmNoUlh5a1RQalY5NGFEZkpHWWxkRDZPWXVpNVZleDI4d252X3F1MzBYSmxPc0pnMWJUaEtQTlR5cXI1aG93YkxkX2JVWFlVT0wtNTk4UmxNS0JucWZ4Rlp5d2d6ZmtaTmg2OHFLTURnVGhZUHA2VTJBUW9UNmFjUE5UM3FqQUdJYWlyNGhUemNlQV8yWjlSRHgwXzhoeGpCX2ZDSEIxZzRkWDBWTzZCZENodmljd9IBuwFBVV95cUxQajJRck51RUxaVlF3QVQwZG54dDBYR1B4RWcwcTZWTnlkUTN5eVpUNTVHeE1xZGRHN0t5ZGJBVWROdXpqZ243ZzRoX01LdXoyUC1UbFBWblQ0eDl1MWpiQ1ZYUXdlNFVyVVF0Z0txNjA2X0ZWSE9qak1SXzdiVkV2b1M5VGZSUFJfVnJhMUFlVXV1VEZaZ01mZzhwNU5zSHVFVmkxMTNLQkdCOFBsclhtTHh4US1ydnVUZmQ0?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T13:39:19Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Kaolin Coatings Can Cool Grapevines During Heat Waves, a Review Finds - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Kaolin Coatings Can Cool Grapevines During Heat Waves, a Review Finds - Vinetur\nKaolin Coatings Can Cool Grapevines During Heat Waves, a Review Finds Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-606030fb27e5e9d0",
@@ -1035,6 +1246,34 @@
       "summary_zh": "【内容摘要】据Wine-Searcher报道：The Best Chenin Blancs of 2026 - Wine-Searcher\nThe Best Chenin Blancs of 2026 Wine-Searcher\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-a5f642f3b1a5740d",
+      "content_hash": "a5f642f3b1a5740d6776b601e3eb175e40fabc2dcc2efd6efc19fa166ae1d8d8",
+      "source_id": "src-gnews-italy-wine",
+      "publisher": "la Repubblica",
+      "title": "Italian wines for traditional dishes at Christmas and New Year - la Repubblica",
+      "summary_excerpt": "Italian wines for traditional dishes at Christmas and New Year la Repubblica",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUtVOWVjODhvT19FV2hPZk1kc3BTQnFaQndOTnV4a0xVOXNsd2Q3ZEVkOFBOM0NOLUlCUFBoRlRldnRxbkRUWXpoMFB2X0Q4SG4yV20zZ0oxZXNrbGZnWmxSZWtVRllvdDR1SmVuVnNPV0NXczNzNkpqbkc5dFItWk05dThaOWg3NDlQb1lUZkZURU1TUTZvc0p3dkJoaVQ3dmlHckEtLWlnbFp4MnJEUExCUGpWclp5TlljUVl5TGE1ODlu?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUtVOWVjODhvT19FV2hPZk1kc3BTQnFaQndOTnV4a0xVOXNsd2Q3ZEVkOFBOM0NOLUlCUFBoRlRldnRxbkRUWXpoMFB2X0Q4SG4yV20zZ0oxZXNrbGZnWmxSZWtVRllvdDR1SmVuVnNPV0NXczNzNkpqbkc5dFItWk05dThaOWg3NDlQb1lUZkZURU1TUTZvc0p3dkJoaVQ3dmlHckEtLWlnbFp4MnJEUExCUGpWclp5TlljUVl5TGE1ODlu?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T11:13:44Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italian"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Italian wines for traditional dishes at Christmas and New Year - la Repubblica",
+      "summary_zh": "【内容摘要】据la Repubblica报道：Italian wines for traditional dishes at Christmas and New Year - la Repubblica\nItalian wines for traditional dishes at Christmas and New Year la Repubblica\n（发布时间 2026-12-25 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-b3e3164fdc688ea1",
       "content_hash": "b3e3164fdc688ea12326a821cd4264c34ab9222d7e9af54c5a887d3c99651ae9",
       "source_id": "src-gnews-champagne",
@@ -1062,6 +1301,27 @@
       "title_zh": "圣诞节冰镇香槟时应记住的30分钟法则 - OK!杂志",
       "excerpt_zh": "圣诞节时冰镇香槟应谨记的30分钟法则《OK!》杂志",
       "summary_zh": "【内容摘要】据OK! Magazine报道：圣诞节冰镇香槟时应记住的30分钟法则 - OK!杂志\n圣诞节时冰镇香槟应谨记的30分钟法则《OK!》杂志\n（发布时间 2026-12-25 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-3856e8b35ae42702",
+      "content_hash": "3856e8b35ae42702926adbbcf37fb60b6b429326eb486a4172506db23a9bbfe6",
+      "source_id": "src-gnews-wine-market",
+      "publisher": "Ink.com",
+      "title": "From investment 'bubble' to recovery for fine wines - Ink.com",
+      "summary_excerpt": "From investment 'bubble' to recovery for fine wines Ink.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWMndTQjdaNmQ3WFl2b2ttUUhYNEY3WjAxV0QxZGtDX2QyeGtFc3MzOHRlZ1ctU2V0Ym04al9hQ2VSMVQ4V2tKSi0wc1JvVUYyblZyS2pEUVh3QmdvdmVwdFNZYm9rZm9JeGlxMUVTU042UWNpamRzWFVHTFE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWMndTQjdaNmQ3WFl2b2ttUUhYNEY3WjAxV0QxZGtDX2QyeGtFc3MzOHRlZ1ctU2V0Ym04al9hQ2VSMVQ4V2tKSi0wc1JvVUYyblZyS2pEUVh3QmdvdmVwdFNZYm9rZm9JeGlxMUVTU042UWNpamRzWFVHTFE?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T09:20:00Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "From investment 'bubble' to recovery for fine wines - Ink.com",
+      "summary_zh": "【内容摘要】据Ink.com报道：From investment 'bubble' to recovery for fine wines - Ink.com\nFrom investment 'bubble' to recovery for fine wines Ink.com\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-eec6570423c0b89c",
@@ -2032,6 +2292,27 @@
       "summary_zh": "【内容摘要】据Tasting Table报道：This Whiskey Owned By A Popular California Winery Is A Budget-Friendly Pick That Goes Down Smoothly - Tasting Table\nThis Whiskey Owned By A Popular California Winery Is A Budget-Friendly Pick That Goes Down Smoothly Tasting Tab\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-72af0f4583a1bb77",
+      "content_hash": "72af0f4583a1bb770c1122bdac696d930dee8a203e5dd668c389c277ceee2639",
+      "source_id": "src-gnews-italy-wine",
+      "publisher": "Vinetur",
+      "title": "India Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute - Vinetur",
+      "summary_excerpt": "India Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVFOWVZjT2I4U0NhejB1bTJwelRFbkg3ZjlneDZLbUpkbGh1UmJUWHpUcDFKQ01nTXZEeEF3QWJtZDBDVWNEWU5ua1Y1dFZPV3U1RVprWGhfZ0lMLUY3QU5WMmhtQk9nWjRyQ1VsUWJOZ1dZekJWdnllOHh4Q2RDek1qZWNDdGY0anFPOUFmd0g0MmxJU2NJb1R1UFVTNTJCRGNGcnY2bGhtWVFBeE5wa3AyTHE5dk4zb3h5QUd0Wm5TdjjSAcgBQVVfeXFMUG4ycEtUbkhMZGt3YnJUejAwN3FWLXpUOVV5NnRnaGk3YmpCc01FUFVRWTN1ZkFTYUo4MXR4UV9FNVNRVnZFdkZSb21ZdVdLRDU3VkdHSGd2Wk5zblN3MFVJZUtldFpTRW5Od0hxdllQalFfTkdQS3F0TEJfWEFvbUpoRFA4RVlWRDRsQjV1WjlSbEx2WjRMcWF4Q2VUOEVxZUI2Vjh2RFVKVVFQLXozRU1RcFRncjI1cFdWWWZnSW9OMUN6d1UxVk8?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVFOWVZjT2I4U0NhejB1bTJwelRFbkg3ZjlneDZLbUpkbGh1UmJUWHpUcDFKQ01nTXZEeEF3QWJtZDBDVWNEWU5ua1Y1dFZPV3U1RVprWGhfZ0lMLUY3QU5WMmhtQk9nWjRyQ1VsUWJOZ1dZekJWdnllOHh4Q2RDek1qZWNDdGY0anFPOUFmd0g0MmxJU2NJb1R1UFVTNTJCRGNGcnY2bGhtWVFBeE5wa3AyTHE5dk4zb3h5QUd0Wm5TdjjSAcgBQVVfeXFMUG4ycEtUbkhMZGt3YnJUejAwN3FWLXpUOVV5NnRnaGk3YmpCc01FUFVRWTN1ZkFTYUo4MXR4UV9FNVNRVnZFdkZSb21ZdVdLRDU3VkdHSGd2Wk5zblN3MFVJZUtldFpTRW5Od0hxdllQalFfTkdQS3F0TEJfWEFvbUpoRFA4RVlWRDRsQjV1WjlSbEx2WjRMcWF4Q2VUOEVxZUI2Vjh2RFVKVVFQLXozRU1RcFRncjI1cFdWWWZnSW9OMUN6d1UxVk8?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-24T17:39:12Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "India Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：India Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute - Vinetur\nIndia Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-672a467f051953e0",
       "content_hash": "672a467f051953e0156e0491fc512a73f103909fe73fa0df0fef8a1cfccb0dfc",
       "source_id": "src-gnews-champagne",
@@ -2376,9 +2657,9 @@
       "summary_zh": "【内容摘要】据kalkine.ca报道：Corby Spirit and Wine Limited Sets Its Next Catalyst as the S&P/TSX Composite Turns Higher (TSX:CSW.A) - kalkine.ca\nCorby Spirit and Wine Limited Sets Its Next Catalyst as the S&P/TSX Composite Turns Higher (TSX:CSW.A) kalkine.ca\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-f93f9c16980cf8b2",
-      "content_hash": "f93f9c16980cf8b20885b02e022daac3e6aaf9eeae9bff24a55dda8af0d68fce",
-      "source_id": "src-gnews-france-wine",
+      "item_id": "intel-061a4857f73583eb",
+      "content_hash": "061a4857f73583eb043eb69990e5c56e97dc47ad0ef50ec050ecded10ba1291f",
+      "source_id": "src-gnews-champagne",
       "publisher": "Vinetur",
       "title": "DoorDash Says Its U.S. Alcohol Delivery Business Is Still Growing - Vinetur",
       "summary_excerpt": "DoorDash Says Its U.S. Alcohol Delivery Business Is Still Growing Vinetur",
@@ -2387,7 +2668,7 @@
       "event_at": null,
       "event_at_confidence": null,
       "published_at": "2026-12-24T15:34:15Z",
-      "captured_at": "2026-12-25T10:32:48Z",
+      "captured_at": "2026-12-25T18:42:41Z",
       "language": "en",
       "entities": [
         {
@@ -2400,9 +2681,8 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "title_zh": "DoorDash 表示，其美国酒类派送业务仍在增长 - Vinetur",
-      "excerpt_zh": "DoorDash 表示，其美国酒类派送业务仍在增长 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：DoorDash 表示，其美国酒类派送业务仍在增长 - Vinetur\nDoorDash 表示，其美国酒类派送业务仍在增长 Vinetur\n（发布时间 2026-12-24 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "title_zh": "DoorDash Says Its U.S. Alcohol Delivery Business Is Still Growing - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：DoorDash Says Its U.S. Alcohol Delivery Business Is Still Growing - Vinetur\nDoorDash Says Its U.S. Alcohol Delivery Business Is Still Growing Vinetur\n（发布时间 2026-12-24 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-ecf715c675e676ad",
@@ -3162,9 +3442,9 @@
       "summary_zh": "【内容摘要】据凤凰网报道：小店大国|反转产销思路！宁夏茶饮小店走出本土风物破圈新路径 - 凤凰网\n小店大国|反转产销思路！宁夏茶饮小店走出本土风物破圈新路径 凤凰网\n（发布时间 2026-12-24 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-17b1455995ade5c3",
-      "content_hash": "17b1455995ade5c3206c99454b64bfcb59aa002f95248103cc88fe4a2e35c4a4",
-      "source_id": "src-gnews-spain-wine",
+      "item_id": "intel-a562de186312a4ff",
+      "content_hash": "a562de186312a4ffc47c38deb453e1ddc9a09ce9325c64a4400329b14deb9889",
+      "source_id": "src-gnews-champagne",
       "publisher": "Olive Press News Spain",
       "title": "Expert tips on how to choose great festive wines from Spain to try this Christmas - Olive Press News Spain",
       "summary_excerpt": "Expert tips on how to choose great festive wines from Spain to try this Christmas Olive Press News Spain",
@@ -3173,7 +3453,7 @@
       "event_at": null,
       "event_at_confidence": null,
       "published_at": "2026-12-24T13:00:00Z",
-      "captured_at": "2026-12-25T10:32:48Z",
+      "captured_at": "2026-12-25T18:42:41Z",
       "language": "en",
       "entities": [
         {
@@ -3186,9 +3466,8 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "title_zh": "关于如何挑选来自西班牙的优质节日葡萄酒，以在今年圣诞节品尝的专家建议 - Olive Press News Spain",
-      "excerpt_zh": "关于如何挑选来自西班牙的优质节日葡萄酒的专家建议，不妨在今年圣诞节品尝一下 Olive Press News Spain",
-      "summary_zh": "【内容摘要】据Olive Press News Spain报道：关于如何挑选来自西班牙的优质节日葡萄酒，以在今年圣诞节品尝的专家建议 - Olive Press News Spain\n关于如何挑选来自西班牙的优质节日葡萄酒的专家建议，不妨在今年圣诞节品尝一下 Olive Press News Spain\n（发布时间 2026-12-24 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。 内容类型：实用指南，适合操作参考。"
+      "title_zh": "Expert tips on how to choose great festive wines from Spain to try this Christmas - Olive Press News Spain",
+      "summary_zh": "【内容摘要】据Olive Press News Spain报道：Expert tips on how to choose great festive wines from Spain to try this Christmas - Olive Press News Spain\nExpert tips on how to choose great festive wines from Spain to try this Christmas Olive Press News Spain\n（发布时间\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。 内容类型：实用指南，适合操作参考。"
     },
     {
       "item_id": "intel-8672984961defbbd",
@@ -3432,6 +3711,34 @@
       "sample": false,
       "title_zh": "Believe it or not, there was some good news this year for California wine - San Francisco Chronicle",
       "summary_zh": "【内容摘要】据San Francisco Chronicle报道：Believe it or not, there was some good news this year for California wine - San Francisco Chronicle\nBelieve it or not, there was some good news this year for California wine San Francisco Chronicle\n（发布时间 2026-12-24 ·\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-6d86b64ebcd2ec3a",
+      "content_hash": "6d86b64ebcd2ec3a437e777122462b6cd46fa81c8900eaf7f858ac244f62b42b",
+      "source_id": "src-gnews-france-wine",
+      "publisher": "The Telegraph",
+      "title": "Vineyards, châteaux or clifftop pools: which French escape is more your style? - The Telegraph",
+      "summary_excerpt": "Vineyards, châteaux or clifftop pools: which French escape is more your style? The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JRTZQN2s1enBGbXZlZVJkdm9RdVd4Y1VQbk81c2hWZU5ZX3BhRWY1WHJKclQ5OEM4M1NyM1ZERjZCS3lwRWJlQ0FKazZrdS0td2UzT0ZzSHdwZmg1YnBGY21zVVlLM19QRmNCbV9rOTgxZlFWRWVsTExGbHNNQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JRTZQN2s1enBGbXZlZVJkdm9RdVd4Y1VQbk81c2hWZU5ZX3BhRWY1WHJKclQ5OEM4M1NyM1ZERjZCS3lwRWJlQ0FKazZrdS0td2UzT0ZzSHdwZmg1YnBGY21zVVlLM19QRmNCbV9rOTgxZlFWRWVsTExGbHNNQQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-24T12:10:00Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-france",
+          "name_zh": "法国",
+          "name_en": "France",
+          "matched": "French"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Vineyards, châteaux or clifftop pools: which French escape is more your style? - The Telegraph",
+      "summary_zh": "【内容摘要】据The Telegraph报道：Vineyards, châteaux or clifftop pools: which French escape is more your style? - The Telegraph\nVineyards, châteaux or clifftop pools: which French escape is more your style? The Telegraph\n（发布时间 2026-12-24 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-92ca895970d89e91",
@@ -3785,6 +4092,27 @@
       "summary_zh": "【内容摘要】据Капитал报道：Two hours from Bulgaria: The wine revolution of Thessaloniki - Капитал\nTwo hours from Bulgaria: The wine revolution of Thessaloniki Капитал\n（发布时间 2026-12-24 · 涉及 保加利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：保加利亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-da5286c93607b1bd",
+      "content_hash": "da5286c93607b1bdd5ed99f61a57c932ff512100968f8b6d3ce53885fa27a602",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "Growing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says - Vinetur",
+      "summary_excerpt": "Growing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSFItdVFHQWxyN3ZQS1NCUmpfQ3pzNWI0LXE0R1g2NnhSaTRxR2oyZlFWMDVWVXlKOFVDdWl6T3RUN2swTkpUUVl3aHdrQlRIUVFXSmliUGdiYnBtVkVZX2p3YXR1S1c0SmVvcnliWnptRlZmWUlvUXRvMDRuTGdaRWJMSnlGWk1uMlZoZTBVNy1neC1HTkxFLUFmb0g5QV9rRzUxZmRkZFFIeEZ1Qzc1WUZaYlBkRUtlLWJpTm90TdIBxAFBVV95cUxOdzB4NjFuY09kXzhIMkNmVDVvM19NTnF3MUtLN0lYZDRUYVBTLVc3MjNWUzJtQWJHbHRubjlYU1FsbjI2OUlmVVpnY1RTX0tqUXB1ejdZTXA3aW1VYU9GYnRHVW5iYml1NjlWUE9sSnFoTkZBQ3RMVFBuZlJDUDFpdXJVTk5hUnhBVVBGcDdRRXZGcUg1V2o3ZkFJZTd1djMzS3lWM0pfcGJNWmdWUU9CRWFoYmdQMllFaTdOYVJFaG1RU3dI?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSFItdVFHQWxyN3ZQS1NCUmpfQ3pzNWI0LXE0R1g2NnhSaTRxR2oyZlFWMDVWVXlKOFVDdWl6T3RUN2swTkpUUVl3aHdrQlRIUVFXSmliUGdiYnBtVkVZX2p3YXR1S1c0SmVvcnliWnptRlZmWUlvUXRvMDRuTGdaRWJMSnlGWk1uMlZoZTBVNy1neC1HTkxFLUFmb0g5QV9rRzUxZmRkZFFIeEZ1Qzc1WUZaYlBkRUtlLWJpTm90TdIBxAFBVV95cUxOdzB4NjFuY09kXzhIMkNmVDVvM19NTnF3MUtLN0lYZDRUYVBTLVc3MjNWUzJtQWJHbHRubjlYU1FsbjI2OUlmVVpnY1RTX0tqUXB1ejdZTXA3aW1VYU9GYnRHVW5iYml1NjlWUE9sSnFoTkZBQ3RMVFBuZlJDUDFpdXJVTk5hUnhBVVBGcDdRRXZGcUg1V2o3ZkFJZTd1djMzS3lWM0pfcGJNWmdWUU9CRWFoYmdQMllFaTdOYVJFaG1RU3dI?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-24T08:00:00Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Growing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Growing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says - Vinetur\nGrowing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-67e638b615aba241",
       "content_hash": "67e638b615aba2410a8da01c1b05b68164cc122ef1b81ba38ff1d91661d10e68",
       "source_id": "src-gnews-spain-wine",
@@ -3978,6 +4306,34 @@
       "summary_zh": "【内容摘要】据Vinetur报道：Taiwan’s Food Service Revenue Fell 1.0% in November, Ending Nine Months of Growth - Vinetur\nTaiwan’s Food Service Revenue Fell 1.0% in November, Ending Nine Months of Growth Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-bb199347277cc1df",
+      "content_hash": "bb199347277cc1df565f14290bb63b19a30628bcdc92d4bed829b1112c6a725c",
+      "source_id": "src-gnews-wine-export",
+      "publisher": "Vinetur",
+      "title": "Dining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years - Vinetur",
+      "summary_excerpt": "Dining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU0ctNUI2empILTlyNDhRLWNZUTJXZ2toZ2FRN0ZpZTUzclZOSmdmUXdIaExTcDRNeklKV3U4ZnQ4WEU1Nk9ndG50bDNzYWQ3VFVnbWkzYm1BT2NfR0NYaGhJZFZjNkMwdW5QaEI5N0JONjQwU3FRN3BhNk45Rk1GQXNuZVJfejdBRTB0bmN5NURYY0F6UklsNTRKMmhzTkpnUV9WcEVEX1BZRlh0bmc5ZVpua3piaHc3UVZPMUdYcEFESWhwb1lCU3dMNWrSAdIBQVVfeXFMT05Td3VpcTd1QWZVM0JQcmVyWU9uRFRtT1NuSnhDTTBZRnZfZUNKaEZlSEZSUlBFZ0F5cWRSeU9Odk5tRzdoOTV0VUVpLW16Sm9HSFBlZWsweUhBQzhhdFdCNHE0YnFJeFM4WHdWZ0J6dFBVN3dYd0l3cHhRSDI0YlN6Q1R3Q01JZXE5b1Y4Unloam53RWY0R2t4NU9MbzY5bnI5Wi1PNmJNMjhONHViWjZWUnotdFQzcFprYnlqVnhsTEpQZlc0T3ktQVNCRHF2a19R?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU0ctNUI2empILTlyNDhRLWNZUTJXZ2toZ2FRN0ZpZTUzclZOSmdmUXdIaExTcDRNeklKV3U4ZnQ4WEU1Nk9ndG50bDNzYWQ3VFVnbWkzYm1BT2NfR0NYaGhJZFZjNkMwdW5QaEI5N0JONjQwU3FRN3BhNk45Rk1GQXNuZVJfejdBRTB0bmN5NURYY0F6UklsNTRKMmhzTkpnUV9WcEVEX1BZRlh0bmc5ZVpua3piaHc3UVZPMUdYcEFESWhwb1lCU3dMNWrSAdIBQVVfeXFMT05Td3VpcTd1QWZVM0JQcmVyWU9uRFRtT1NuSnhDTTBZRnZfZUNKaEZlSEZSUlBFZ0F5cWRSeU9Odk5tRzdoOTV0VUVpLW16Sm9HSFBlZWsweUhBQzhhdFdCNHE0YnFJeFM4WHdWZ0J6dFBVN3dYd0l3cHhRSDI0YlN6Q1R3Q01JZXE5b1Y4Unloam53RWY0R2t4NU9MbzY5bnI5Wi1PNmJNMjhONHViWjZWUnotdFQzcFprYnlqVnhsTEpQZlc0T3ktQVNCRHF2a19R?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-23T21:36:24Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-brazil",
+          "name_zh": "巴西",
+          "name_en": "Brazil",
+          "matched": "Brazil"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Dining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Dining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years - Vinetur\nDining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years Vinetur\n（发布时间 2026-12-23 · 涉及 巴西）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-d62fa1b0a0de0b2a",
       "content_hash": "d62fa1b0a0de0b2a59ae7b348d14dddf0fa406a97441cd935313af75ba4af02f",
       "source_id": "src-gnews-napa",
@@ -4131,6 +4487,27 @@
       "title_zh": "意大利的度假过夜住宿预计将下降0.4%至1920万次 - Vinetur",
       "excerpt_zh": "意大利的度假过夜住宿预计将下降0.4%至1920万人次",
       "summary_zh": "【内容摘要】据Vinetur报道：意大利的度假过夜住宿预计将下降0.4%至1920万次 - Vinetur\n意大利的度假过夜住宿预计将下降0.4%至1920万人次\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-9d37cf211060534d",
+      "content_hash": "9d37cf211060534d2c7ed8b5c7e3021e0f888de60d27b37f1bbcb3eb5fec5f1a",
+      "source_id": "src-gnews-champagne",
+      "publisher": "Vinetur",
+      "title": "Hotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October - Vinetur",
+      "summary_excerpt": "Hotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNE9GLUVHRGxUdWg4c3BMUXZJYk9YVWxYTURLNTI1aHpKNEZRNjBEOTQ2RnlpakFoaUJ1b1k2Mkhmc0xUWTJqSmJyVDh4U2ZPUHYzeTQ2SW80MjNhdGNFT1g4YjBnZUZMOGtObzlVZWdkVXNwSzVPSGdERG03ZDYySVRKejJaZUNLcW5BRkhvb1NPRlNSUk5NWFk1NkdjaTRqdTlZRWdNLUN0bzBCdmduY25sZlozTjTSAbwBQVVfeXFMTmFIbUhicExmY3R3Ym5pUU9aSDNlSkx2cEVLaTJSM0l3S1FXVjQ5NUM2T2tfWUE4TnB2T2lHTVdna0VvWTkycjlWdHpQZnY5dmpoX3ZwX04zRmdJaDJ6NEFoSldkNWhSOVp0SGg5WDR5X2VrcVRJNkM0bjRZY09MT0ZGZnVKWFhpSkdlR29qSzNtV0VGRlBaVHh5Q0x1TDJ6NVg3ZGl1MG9KdjZPX1pkUTEtUzk4WlpyYVdHSnY?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNE9GLUVHRGxUdWg4c3BMUXZJYk9YVWxYTURLNTI1aHpKNEZRNjBEOTQ2RnlpakFoaUJ1b1k2Mkhmc0xUWTJqSmJyVDh4U2ZPUHYzeTQ2SW80MjNhdGNFT1g4YjBnZUZMOGtObzlVZWdkVXNwSzVPSGdERG03ZDYySVRKejJaZUNLcW5BRkhvb1NPRlNSUk5NWFk1NkdjaTRqdTlZRWdNLUN0bzBCdmduY25sZlozTjTSAbwBQVVfeXFMTmFIbUhicExmY3R3Ym5pUU9aSDNlSkx2cEVLaTJSM0l3S1FXVjQ5NUM2T2tfWUE4TnB2T2lHTVdna0VvWTkycjlWdHpQZnY5dmpoX3ZwX04zRmdJaDJ6NEFoSldkNWhSOVp0SGg5WDR5X2VrcVRJNkM0bjRZY09MT0ZGZnVKWFhpSkdlR29qSzNtV0VGRlBaVHh5Q0x1TDJ6NVg3ZGl1MG9KdjZPX1pkUTEtUzk4WlpyYVdHSnY?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-23T19:49:43Z",
+      "captured_at": "2026-12-25T18:42:41Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Hotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Hotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October - Vinetur\nHotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-910487e22fd28488",
