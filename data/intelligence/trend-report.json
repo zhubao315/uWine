@@ -1,98 +1,98 @@
 {
   "analysis_date": "2026-12-25",
   "period_days": 7,
-  "total_items_analyzed": 511,
+  "total_items_analyzed": 554,
   "entity_trends": {
     "top_entities": [
       {
         "entity": "香槟",
-        "count": 42
-      },
-      {
-        "entity": "意大利",
-        "count": 28
+        "count": 45
       },
       {
         "entity": "法国",
-        "count": 27
+        "count": 34
+      },
+      {
+        "entity": "意大利",
+        "count": 30
       },
       {
         "entity": "中国",
-        "count": 23
+        "count": 29
       },
       {
         "entity": "纳帕谷",
-        "count": 21
+        "count": 26
       },
       {
         "entity": "美国",
-        "count": 16
+        "count": 19
       },
       {
         "entity": "加利福尼亚",
-        "count": 14
+        "count": 15
+      },
+      {
+        "entity": "澳大利亚",
+        "count": 13
       },
       {
         "entity": "阿根廷",
         "count": 13
       },
       {
-        "entity": "澳大利亚",
-        "count": 12
-      },
-      {
         "entity": "西班牙",
-        "count": 11
+        "count": 12
       },
       {
         "entity": "贺兰山东麓（宁夏）",
         "count": 9
       },
       {
+        "entity": "波尔多",
+        "count": 8
+      },
+      {
         "entity": "日本",
         "count": 8
       },
       {
-        "entity": "波尔多",
+        "entity": "英国",
         "count": 7
       },
       {
-        "entity": "英国",
-        "count": 6
-      },
-      {
-        "entity": "托罗",
-        "count": 6
+        "entity": "格鲁吉亚",
+        "count": 7
       }
     ],
     "emerging_topics": [
       {
         "entity": "香槟",
-        "recent_count": 27,
+        "recent_count": 30,
         "older_count": 12,
         "trend": "emerging"
       },
       {
         "entity": "法国",
-        "recent_count": 19,
+        "recent_count": 26,
         "older_count": 6,
         "trend": "emerging"
       },
       {
         "entity": "纳帕谷",
-        "recent_count": 14,
+        "recent_count": 19,
         "older_count": 7,
         "trend": "emerging"
       },
       {
         "entity": "美国",
-        "recent_count": 14,
+        "recent_count": 17,
         "older_count": 2,
         "trend": "emerging"
       },
       {
         "entity": "加利福尼亚",
-        "recent_count": 10,
+        "recent_count": 11,
         "older_count": 4,
         "trend": "emerging"
       },
@@ -104,8 +104,14 @@
       },
       {
         "entity": "西班牙",
-        "recent_count": 9,
+        "recent_count": 10,
         "older_count": 2,
+        "trend": "emerging"
+      },
+      {
+        "entity": "波尔多",
+        "recent_count": 6,
+        "older_count": 1,
         "trend": "emerging"
       },
       {
@@ -115,14 +121,8 @@
         "trend": "emerging"
       },
       {
-        "entity": "波尔多",
-        "recent_count": 5,
-        "older_count": 1,
-        "trend": "emerging"
-      },
-      {
         "entity": "英国",
-        "recent_count": 5,
+        "recent_count": 6,
         "older_count": 1,
         "trend": "emerging"
       }
@@ -133,181 +133,181 @@
     "source_distribution": [
       {
         "source_id": "src-gnews-champagne",
-        "count": 53,
-        "percentage": 10.4
+        "count": 60,
+        "percentage": 10.8
       },
       {
         "source_id": "src-gnews-france-wine",
-        "count": 39,
-        "percentage": 7.6
+        "count": 41,
+        "percentage": 7.4
+      },
+      {
+        "source_id": "src-gnews-cn-wine",
+        "count": 35,
+        "percentage": 6.3
       },
       {
         "source_id": "src-gnews-wine-export",
         "count": 32,
-        "percentage": 6.3
-      },
-      {
-        "source_id": "src-gnews-cn-wine",
-        "count": 30,
-        "percentage": 5.9
+        "percentage": 5.8
       },
       {
         "source_id": "src-gnews-italy-wine",
-        "count": 29,
-        "percentage": 5.7
+        "count": 30,
+        "percentage": 5.4
       },
       {
         "source_id": "src-gnews-wine-market",
-        "count": 25,
-        "percentage": 4.9
+        "count": 29,
+        "percentage": 5.2
       },
       {
         "source_id": "src-gnews-napa",
+        "count": 27,
+        "percentage": 4.9
+      },
+      {
+        "source_id": "src-gnews-cn-winery",
         "count": 22,
-        "percentage": 4.3
+        "percentage": 4.0
       },
       {
         "source_id": "src-gnews-us-wine",
         "count": 22,
-        "percentage": 4.3
+        "percentage": 4.0
       },
       {
-        "source_id": "src-gnews-cn-winery",
-        "count": 20,
-        "percentage": 3.9
+        "source_id": "src-gnews-natural-wine",
+        "count": 19,
+        "percentage": 3.4
+      },
+      {
+        "source_id": "src-gnews-cn-wine-market",
+        "count": 16,
+        "percentage": 2.9
       },
       {
         "source_id": "src-gnews-nz-wine",
         "count": 15,
-        "percentage": 2.9
-      },
-      {
-        "source_id": "src-gnews-cn-wine-market",
-        "count": 15,
-        "percentage": 2.9
-      },
-      {
-        "source_id": "src-gnews-natural-wine",
-        "count": 15,
-        "percentage": 2.9
+        "percentage": 2.7
       },
       {
         "source_id": "src-gnews-wine-climate",
-        "count": 14,
+        "count": 15,
         "percentage": 2.7
       },
       {
         "source_id": "src-decanter",
         "count": 14,
-        "percentage": 2.7
+        "percentage": 2.5
       },
       {
-        "source_id": "src-winemag-italy",
-        "count": 12,
+        "source_id": "src-gnews-spain-wine",
+        "count": 13,
         "percentage": 2.3
       },
       {
         "source_id": "src-gnews-bordeaux",
         "count": 12,
-        "percentage": 2.3
+        "percentage": 2.2
+      },
+      {
+        "source_id": "src-winemag-italy",
+        "count": 12,
+        "percentage": 2.2
       },
       {
         "source_id": "src-gnews-australia-wine",
-        "count": 11,
+        "count": 12,
         "percentage": 2.2
+      },
+      {
+        "source_id": "src-winemag",
+        "count": 11,
+        "percentage": 2.0
       },
       {
         "source_id": "src-wine-anorak",
         "count": 11,
-        "percentage": 2.2
+        "percentage": 2.0
       },
       {
         "source_id": "src-jancis-robinson",
         "count": 11,
-        "percentage": 2.2
+        "percentage": 2.0
       },
       {
         "source_id": "src-wine-pilot",
         "count": 11,
-        "percentage": 2.2
-      },
-      {
-        "source_id": "src-gnews-spain-wine",
-        "count": 10,
         "percentage": 2.0
       },
       {
         "source_id": "src-just-drinks",
         "count": 10,
-        "percentage": 2.0
-      },
-      {
-        "source_id": "src-winemag",
-        "count": 9,
         "percentage": 1.8
       },
       {
         "source_id": "src-gnews-southafrica-wine",
-        "count": 8,
-        "percentage": 1.6
-      },
-      {
-        "source_id": "src-google-news-ningxia",
-        "count": 8,
+        "count": 9,
         "percentage": 1.6
       },
       {
         "source_id": "src-gnews-burgundy",
-        "count": 7,
+        "count": 8,
         "percentage": 1.4
+      },
+      {
+        "source_id": "src-google-news-ningxia",
+        "count": 8,
+        "percentage": 1.4
+      },
+      {
+        "source_id": "src-gnews-chile-wine",
+        "count": 7,
+        "percentage": 1.3
       },
       {
         "source_id": "src-oiv",
         "count": 7,
-        "percentage": 1.4
+        "percentage": 1.3
       },
       {
         "source_id": "src-gnews-japan-wine",
-        "count": 5,
-        "percentage": 1.0
-      },
-      {
-        "source_id": "src-gnews-chile-wine",
-        "count": 5,
-        "percentage": 1.0
+        "count": 6,
+        "percentage": 1.1
       },
       {
         "source_id": "src-gnews-portugal-wine",
         "count": 5,
-        "percentage": 1.0
+        "percentage": 0.9
       },
       {
         "source_id": "src-gnews-argentina-wine",
         "count": 4,
-        "percentage": 0.8
+        "percentage": 0.7
       },
       {
         "source_id": "src-google-news-china-wine",
         "count": 4,
-        "percentage": 0.8
+        "percentage": 0.7
       },
       {
         "source_id": "src-gnews-wine-awards",
         "count": 3,
-        "percentage": 0.6
+        "percentage": 0.5
       },
       {
         "source_id": "src-gnews-germany-wine",
         "count": 3,
-        "percentage": 0.6
+        "percentage": 0.5
       },
       {
         "source_id": "src-gnews-wine-harvest",
         "count": 3,
-        "percentage": 0.6
+        "percentage": 0.5
       },
       {
-        "source_id": "src-wine-enthusiast",
+        "source_id": "src-gnews-cn-ningxia",
         "count": 2,
         "percentage": 0.4
       },
@@ -322,11 +322,6 @@
         "percentage": 0.2
       },
       {
-        "source_id": "src-gnews-cn-ningxia",
-        "count": 1,
-        "percentage": 0.2
-      },
-      {
         "source_id": "src-gnews-cn-xinjiang",
         "count": 1,
         "percentage": 0.2
@@ -335,20 +330,33 @@
         "source_id": "src-gnews-wine-tech",
         "count": 1,
         "percentage": 0.2
+      },
+      {
+        "source_id": "src-wine-enthusiast",
+        "count": 1,
+        "percentage": 0.2
       }
     ],
     "publisher_distribution": [
       {
         "publisher": "Vinetur",
-        "count": 160
+        "count": 177
       },
       {
         "publisher": "Decanter",
         "count": 18
       },
       {
+        "publisher": "The Napa Valley Register",
+        "count": 14
+      },
+      {
         "publisher": "WineMag Italia",
         "count": 12
+      },
+      {
+        "publisher": "Wine Magazine (US)",
+        "count": 11
       },
       {
         "publisher": "The Wine Anorak",
@@ -367,28 +375,20 @@
         "count": 10
       },
       {
-        "publisher": "The Napa Valley Register",
-        "count": 9
-      },
-      {
-        "publisher": "Wine Magazine (US)",
-        "count": 9
-      },
-      {
         "publisher": "葡萄酒商业观察",
         "count": 7
       }
     ],
     "diversity_score": 0.9,
     "unique_sources": 41,
-    "unique_publishers": 205
+    "unique_publishers": 217
   },
   "quality_patterns": {
     "grade_distribution": {},
     "average_confidence": 0,
-    "average_entities_per_item": 0.6,
-    "items_with_entities": 273,
-    "items_without_entities": 238
+    "average_entities_per_item": 0.7,
+    "items_with_entities": 302,
+    "items_without_entities": 252
   },
   "coverage_gaps": {
     "missing_major_regions": [
@@ -408,11 +408,11 @@
       "索诺玛"
     ],
     "region_coverage": {
-      "香槟": 42,
-      "纳帕谷": 21,
-      "加利福尼亚": 14,
+      "香槟": 45,
+      "纳帕谷": 26,
+      "加利福尼亚": 15,
       "贺兰山东麓（宁夏）": 9,
-      "波尔多": 7,
+      "波尔多": 8,
       "托罗": 6,
       "勃艮第": 3,
       "皮埃蒙特": 2,
@@ -430,21 +430,21 @@
       "西西里": 1
     },
     "country_coverage": {
-      "意大利": 28,
-      "法国": 27,
-      "中国": 23,
-      "美国": 16,
+      "法国": 34,
+      "意大利": 30,
+      "中国": 29,
+      "美国": 19,
+      "澳大利亚": 13,
       "阿根廷": 13,
-      "澳大利亚": 12,
-      "西班牙": 11,
+      "西班牙": 12,
       "日本": 8,
-      "英国": 6,
-      "格鲁吉亚": 6,
+      "英国": 7,
+      "格鲁吉亚": 7,
+      "德国": 6,
       "智利": 5,
       "加拿大": 5,
       "南非": 5,
-      "德国": 5,
-      "葡萄牙": 3
+      "新西兰": 4
     }
   },
   "recommendations": [
