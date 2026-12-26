@@ -3294,41 +3294,6 @@
       "summary_zh": "【内容摘要】据Vinetur报道：皮埃蒙特原产地红酒在出口市场的平均售价下跌8.2% - Vinetur\n皮埃蒙特原产地红酒在出口市场的平均售价下跌8.2% Vinetur\n（发布时间 2026-12-24 · 涉及 皮埃蒙特）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：皮埃蒙特。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-74a6e1849eaef558",
-      "content_hash": "74a6e1849eaef5588cb680e855dede88949f41054adfe588fbdb02f86bf6d732",
-      "source_id": "src-gnews-cn-winery",
-      "publisher": "Vinetur",
-      "title": "智利干露收购阿根廷酒庄 Zorzal Wines - Vinetur",
-      "summary_excerpt": "智利干露收购阿根廷酒庄 Zorzal Wines Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2w1REpnTE1fYmJZd0gyZTVLUkdMVXladkpWUDE2N3lJZWJWaE1YQk54UzhESm53MlJhNjRWYTRjaF9nRmRrVFRfWWEtZkV2T0F4N2ltaFk1TV92YWZ1LXk1Y19DYm1fdnFzTlo1Nlp1WkF1RFpYZDlId241NEFkTGNZS2ZselVacUtVc3dlQ2JVNzdJeWFSOGQyblBCbEVVYmfSAacBQVVfeXFMT1JzLUVJemtOWXcxXzBKZS1wamJocDR4d1BfbXk0UnZYMk53Z0RybG9fUFZINkluYTZ2dXl4Y2hLSzhJdXVfN3FJY1ZUekhqWFdNakpUQkFSX0lIdFZPd0h2cWtOUTN3TmRha1dSRVppYU9XT0FjY0RCbWhkQzNYUFVjalQzRXJpRkFwMkJnZmVLZ1NLcEQ5VWYxVFBjNVlMZHFKcXdDLTg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2w1REpnTE1fYmJZd0gyZTVLUkdMVXladkpWUDE2N3lJZWJWaE1YQk54UzhESm53MlJhNjRWYTRjaF9nRmRrVFRfWWEtZkV2T0F4N2ltaFk1TV92YWZ1LXk1Y19DYm1fdnFzTlo1Nlp1WkF1RFpYZDlId241NEFkTGNZS2ZselVacUtVc3dlQ2JVNzdJeWFSOGQyblBCbEVVYmfSAacBQVVfeXFMT1JzLUVJemtOWXcxXzBKZS1wamJocDR4d1BfbXk0UnZYMk53Z0RybG9fUFZINkluYTZ2dXl4Y2hLSzhJdXVfN3FJY1ZUekhqWFdNakpUQkFSX0lIdFZPd0h2cWtOUTN3TmRha1dSRVppYU9XT0FjY0RCbWhkQzNYUFVjalQzRXJpRkFwMkJnZmVLZ1NLcEQ5VWYxVFBjNVlMZHFKcXdDLTg?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-24T13:10:24Z",
-      "captured_at": "2026-12-25T10:32:48Z",
-      "language": "zh",
-      "entities": [
-        {
-          "id": "country-argentina",
-          "name_zh": "阿根廷",
-          "name_en": "Argentina",
-          "matched": "阿根廷"
-        },
-        {
-          "id": "country-chile",
-          "name_zh": "智利",
-          "name_en": "Chile",
-          "matched": "智利"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "智利干露收购阿根廷酒庄 Zorzal Wines - Vinetur",
-      "excerpt_zh": "智利干露收购阿根廷酒庄 Zorzal Wines Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：智利干露收购阿根廷酒庄 Zorzal Wines - Vinetur\n智利干露收购阿根廷酒庄 Zorzal Wines Vinetur\n（发布时间 2026-12-24 · 涉及 阿根廷、智利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷, 智利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-221067f4c25d67f3",
       "content_hash": "221067f4c25d67f380ab6c3425841520073533fd74f6ddc889c28a61d03e518b",
       "source_id": "src-gnews-wine-market",
