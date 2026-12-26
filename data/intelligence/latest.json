@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T07:36:43Z",
+  "generated_at": "2026-12-26T09:54:17Z",
   "window_days": 7,
   "sources": [
     {
       "source_id": "src-decanter",
       "ok": true,
       "fetched": 50,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 32,
       "dropped_date": 32
@@ -14,7 +14,7 @@
     {
       "source_id": "src-gnews-argentina-wine",
       "ok": true,
-      "fetched": 1,
+      "fetched": 0,
       "kept": 0,
       "error": null,
       "filtered": 0,
@@ -23,25 +23,25 @@
     {
       "source_id": "src-gnews-australia-wine",
       "ok": true,
-      "fetched": 21,
-      "kept": 1,
+      "fetched": 18,
+      "kept": 0,
       "error": null,
-      "filtered": 15,
+      "filtered": 13,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-bordeaux",
       "ok": true,
-      "fetched": 11,
-      "kept": 0,
+      "fetched": 10,
+      "kept": 3,
       "error": null,
-      "filtered": 1,
+      "filtered": 2,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-burgundy",
       "ok": true,
-      "fetched": 15,
+      "fetched": 13,
       "kept": 0,
       "error": null,
       "filtered": 5,
@@ -50,17 +50,17 @@
     {
       "source_id": "src-gnews-champagne",
       "ok": true,
-      "fetched": 62,
-      "kept": 5,
+      "fetched": 60,
+      "kept": 6,
       "error": null,
-      "filtered": 12,
+      "filtered": 10,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-chile-wine",
       "ok": true,
-      "fetched": 32,
-      "kept": 9,
+      "fetched": 31,
+      "kept": 6,
       "error": null,
       "filtered": 2,
       "dropped_date": 0
@@ -68,17 +68,17 @@
     {
       "source_id": "src-gnews-cn-ningxia",
       "ok": true,
-      "fetched": 5,
+      "fetched": 6,
       "kept": 0,
       "error": null,
-      "filtered": 3,
+      "filtered": 4,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-cn-wine",
       "ok": true,
-      "fetched": 27,
-      "kept": 7,
+      "fetched": 26,
+      "kept": 0,
       "error": null,
       "filtered": 3,
       "dropped_date": 0
@@ -87,7 +87,7 @@
       "source_id": "src-gnews-cn-wine-market",
       "ok": true,
       "fetched": 9,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -113,17 +113,17 @@
     {
       "source_id": "src-gnews-france-wine",
       "ok": true,
-      "fetched": 49,
-      "kept": 6,
+      "fetched": 53,
+      "kept": 8,
       "error": null,
-      "filtered": 9,
+      "filtered": 12,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-germany-wine",
       "ok": true,
-      "fetched": 4,
-      "kept": 1,
+      "fetched": 2,
+      "kept": 0,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -131,17 +131,17 @@
     {
       "source_id": "src-gnews-italy-wine",
       "ok": true,
-      "fetched": 50,
-      "kept": 4,
+      "fetched": 52,
+      "kept": 10,
       "error": null,
-      "filtered": 22,
+      "filtered": 27,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-japan-wine",
       "ok": true,
-      "fetched": 23,
-      "kept": 1,
+      "fetched": 22,
+      "kept": 0,
       "error": null,
       "filtered": 18,
       "dropped_date": 0
@@ -149,8 +149,8 @@
     {
       "source_id": "src-gnews-napa",
       "ok": true,
-      "fetched": 15,
-      "kept": 1,
+      "fetched": 13,
+      "kept": 0,
       "error": null,
       "filtered": 2,
       "dropped_date": 0
@@ -158,25 +158,25 @@
     {
       "source_id": "src-gnews-natural-wine",
       "ok": true,
-      "fetched": 25,
-      "kept": 2,
+      "fetched": 21,
+      "kept": 0,
       "error": null,
-      "filtered": 14,
+      "filtered": 15,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-nz-wine",
       "ok": true,
-      "fetched": 28,
+      "fetched": 26,
       "kept": 1,
       "error": null,
-      "filtered": 11,
+      "filtered": 12,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-portugal-wine",
       "ok": true,
-      "fetched": 3,
+      "fetched": 2,
       "kept": 0,
       "error": null,
       "filtered": 1,
@@ -185,35 +185,35 @@
     {
       "source_id": "src-gnews-southafrica-wine",
       "ok": true,
-      "fetched": 32,
-      "kept": 2,
+      "fetched": 30,
+      "kept": 1,
       "error": null,
-      "filtered": 24,
+      "filtered": 22,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-spain-wine",
       "ok": true,
-      "fetched": 19,
-      "kept": 1,
+      "fetched": 18,
+      "kept": 0,
       "error": null,
-      "filtered": 11,
+      "filtered": 10,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-us-wine",
       "ok": true,
-      "fetched": 59,
+      "fetched": 62,
       "kept": 2,
       "error": null,
-      "filtered": 46,
+      "filtered": 49,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-awards",
       "ok": true,
       "fetched": 7,
-      "kept": 0,
+      "kept": 1,
       "error": null,
       "filtered": 2,
       "dropped_date": 0
@@ -222,7 +222,7 @@
       "source_id": "src-gnews-wine-climate",
       "ok": true,
       "fetched": 12,
-      "kept": 2,
+      "kept": 0,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -239,8 +239,8 @@
     {
       "source_id": "src-gnews-wine-export",
       "ok": true,
-      "fetched": 28,
-      "kept": 9,
+      "fetched": 24,
+      "kept": 2,
       "error": null,
       "filtered": 1,
       "dropped_date": 0
@@ -257,8 +257,8 @@
     {
       "source_id": "src-gnews-wine-market",
       "ok": true,
-      "fetched": 23,
-      "kept": 3,
+      "fetched": 22,
+      "kept": 1,
       "error": null,
       "filtered": 7,
       "dropped_date": 0
@@ -284,16 +284,16 @@
     {
       "source_id": "src-google-news-china-wine",
       "ok": true,
-      "fetched": 27,
-      "kept": 2,
+      "fetched": 26,
+      "kept": 0,
       "error": null,
-      "filtered": 22,
+      "filtered": 21,
       "dropped_date": 0
     },
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 5,
+      "fetched": 6,
       "kept": 2,
       "error": null,
       "filtered": 1,
@@ -303,16 +303,16 @@
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 0,
+      "kept": 1,
       "error": null,
-      "filtered": 16,
-      "dropped_date": 16
+      "filtered": 15,
+      "dropped_date": 15
     },
     {
       "source_id": "src-just-drinks",
       "ok": true,
       "fetched": 10,
-      "kept": 2,
+      "kept": 0,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -400,6 +400,137 @@
     }
   ],
   "items": [
+    {
+      "item_id": "intel-721234afc1a08c01",
+      "content_hash": "721234afc1a08c01047ec30d3699a27a7e8a3a4023db952ef0797ee4de152ad5",
+      "source_id": "src-gnews-italy-wine",
+      "publisher": "Traders Union",
+      "title": "Marchesi Antinori loses an estimated €5m in wine theft - Traders Union",
+      "summary_excerpt": "Marchesi Antinori loses an estimated €5m in wine theft Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHdmVmdCZmZTM3pvWWRyVmtlRV8xM253MlNrTmZBc0dRcHhqNDdvY3RKNTU4MDIxUU10eXZ3NHRmTWNNNUM2aDlQamhFdmc0aUltVl84SzkzWWI3TzliNURsWVUtNDlfWDlsblM2QzF6SDNDRUZlTHhqVlI2c2taVkdrZEx2NHFnMFE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHdmVmdCZmZTM3pvWWRyVmtlRV8xM253MlNrTmZBc0dRcHhqNDdvY3RKNTU4MDIxUU10eXZ3NHRmTWNNNUM2aDlQamhFdmc0aUltVl84SzkzWWI3TzliNURsWVUtNDlfWDlsblM2QzF6SDNDRUZlTHhqVlI2c2taVkdrZEx2NHFnMFE?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-26T09:41:29Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "winery-antinori",
+          "name_zh": "安东尼世家",
+          "name_en": "Marchesi Antinori",
+          "matched": "Marchesi Antinori"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Marchesi Antinori因葡萄酒被盗损失约500万欧元 - Traders Union",
+      "excerpt_zh": "Marchesi Antinori因葡萄酒被盗损失约500万欧元 Traders Union",
+      "summary_zh": "【内容摘要】据Traders Union报道：Marchesi Antinori因葡萄酒被盗损失约500万欧元 - Traders Union\nMarchesi Antinori因葡萄酒被盗损失约500万欧元 Traders Union\n（发布时间 2026-12-26 · 涉及 安东尼世家）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-009f4e5880f0d64a",
+      "content_hash": "009f4e5880f0d64a243f295a745a39f37cc29a0c76a172dfb90ca8a34a645c13",
+      "source_id": "src-gnews-bordeaux",
+      "publisher": "아시아경제",
+      "title": "Wineglass Clinks Fall Silent at Year's End... Wineries Flood the Market [Weekend Money] - 아시아경제",
+      "summary_excerpt": "Wineglass Clinks Fall Silent at Year's End... Wineries Flood the Market [Weekend Money] 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kXzNndFFURkp3Vy1TWTFndTlnSkw4a0l4SkVFWTNveTlraHZURHVPM3FFTFdpancxdmJ3NTJiaFNSVzBKNlczbktteVc3MWcya1R1VUlhdDNuLVh6dldsWjNGWUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kXzNndFFURkp3Vy1TWTFndTlnSkw4a0l4SkVFWTNveTlraHZURHVPM3FFTFdpancxdmJ3NTJiaFNSVzBKNlczbktteVc3MWcya1R1VUlhdDNuLVh6dldsWjNGWUQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-26T09:40:00Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "年末酒杯叮当声归于沉寂……酿酒厂涌入市场 [周末理财] - 아시아경제",
+      "excerpt_zh": "年末酒杯叮当声渐歇……酒庄产品涌入市场 [周末理财] 아시아경제",
+      "summary_zh": "【内容摘要】据아시아경제报道：年末酒杯叮当声归于沉寂……酿酒厂涌入市场 [周末理财] - 아시아경제\n年末酒杯叮当声渐歇……酒庄产品涌入市场 [周末理财] 아시아경제\n（发布时间 2026-12-26）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-f0a24d98c5c67a76",
+      "content_hash": "f0a24d98c5c67a76f3ea6e368b30e575511719b43b2e47e647207c6a3962ef4e",
+      "source_id": "src-jancis-robinson",
+      "publisher": "Jancis Robinson",
+      "title": "Wines of the week 2026 – a look back",
+      "summary_excerpt": "Fifty-one great buys from a chorus of voices all aiming to highlight a well-priced, recommended wine you’re likely to be… …",
+      "url": "https://www.jancisrobinson.com/articles/wines-week-2026-look-back",
+      "canonical_url": "https://www.jancisrobinson.com/articles/wines-week-2026-look-back",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-26T08:45:00Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "2026 年每周精选葡萄酒 – 回顾",
+      "excerpt_zh": "来自众多声音的 51 款超值佳酿，它们都旨在突出一款价格合理、值得推荐的葡萄酒，您很可能会……",
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：2026 年每周精选葡萄酒 – 回顾\n来自众多声音的 51 款超值佳酿，它们都旨在突出一款价格合理、值得推荐的葡萄酒，您很可能会……\n（发布时间 2026-12-26）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-f955ac2f6cb99fa8",
+      "content_hash": "f955ac2f6cb99fa8b7de29f5d07ff8ed95cbb5d71c81955b68cdabd5e57b681e",
+      "source_id": "src-gnews-italy-wine",
+      "publisher": "The Guardian",
+      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery? - The Guardian",
+      "summary_excerpt": "The great Italian wine heist: who stole 30,000 bottles from high-end winery? The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnExN1VmUXI5UTFDRy1QWHZudXVQaFZkalBSaHpMbEdwSXlPRHdNTDlYcnpQalhManJKYThWMUp5TGNVc0x0M0ZoRmRnZ2NpTWU1eFdJNXNISWl2V0pneTNiUm9VV2FoeFVLV2szNHRKTVB3SEpBTWd4Y0pnTnpOX0xrSV9HVFZjZDNMeWhsTWhWM0JPN0huckd1R1Q5RVNvbU9WME5pTTJzZDB3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnExN1VmUXI5UTFDRy1QWHZudXVQaFZkalBSaHpMbEdwSXlPRHdNTDlYcnpQalhManJKYThWMUp5TGNVc0x0M0ZoRmRnZ2NpTWU1eFdJNXNISWl2V0pneTNiUm9VV2FoeFVLV2szNHRKTVB3SEpBTWd4Y0pnTnpOX0xrSV9HVFZjZDNMeWhsTWhWM0JPN0huckd1R1Q5RVNvbU9WME5pTTJzZDB3?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-26T08:10:00Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italian"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "意大利葡萄酒大盗窃案：谁从高端酒庄偷走了3万瓶葡萄酒？——《卫报》",
+      "excerpt_zh": "意大利葡萄酒大盗案：谁从高端酒庄偷走了3万瓶葡萄酒？《卫报》",
+      "summary_zh": "【内容摘要】据The Guardian报道：意大利葡萄酒大盗窃案：谁从高端酒庄偷走了3万瓶葡萄酒？——《卫报》\n意大利葡萄酒大盗案：谁从高端酒庄偷走了3万瓶葡萄酒？《卫报》\n（发布时间 2026-12-26 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-b904169d2488c69e",
+      "content_hash": "b904169d2488c69e3c7aced7e30f9d2f784a73b72e1e2526614a3042c73dd301",
+      "source_id": "src-gnews-southafrica-wine",
+      "publisher": "AD HOC NEWS",
+      "title": "Stellenbosch wine region hosts garden music on 30 December - AD HOC NEWS",
+      "summary_excerpt": "Stellenbosch wine region hosts garden music on 30 December AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSV9GaGxqbTJzRGx0WGxicEFQWTRjUDJzeElfZm9XQmNUMU54dERWY01Rc01Vbk44c1o5UUVwUU90QWgxWlNmZ3lMZXlsYkxQM3RGSUVtNEtDQ1pSSURvNU04b2dDUFRod0NQXzYyRW9lQ3lKQ3RfUjNoVFJxdy11aHNPeXpMcDdpa1ZJU1hSOVhsSDBWOXNQUjZUOGZUUUxOa25BbzFsdktEU0xJX1FLeFd0LWM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSV9GaGxqbTJzRGx0WGxicEFQWTRjUDJzeElfZm9XQmNUMU54dERWY01Rc01Vbk44c1o5UUVwUU90QWgxWlNmZ3lMZXlsYkxQM3RGSUVtNEtDQ1pSSURvNU04b2dDUFRod0NQXzYyRW9lQ3lKQ3RfUjNoVFJxdy11aHNPeXpMcDdpa1ZJU1hSOVhsSDBWOXNQUjZUOGZUUUxOa25BbzFsdktEU0xJX1FLeFd0LWM?oc=5",
+      "event_at": "2026-12-30T00:00:00Z",
+      "event_at_confidence": "high",
+      "published_at": "2026-12-26T08:07:27Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-stellenbosch",
+          "name_zh": "斯泰伦博斯",
+          "name_en": "Stellenbosch",
+          "matched": "Stellenbosch"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "斯泰伦博斯葡萄酒产区将于12月30日举办花园音乐会 - AD HOC NEWS",
+      "excerpt_zh": "斯泰伦博斯葡萄酒产区将于12月30日举办花园音乐会\n临时新闻",
+      "summary_zh": "【内容摘要】据AD HOC NEWS报道：斯泰伦博斯葡萄酒产区将于12月30日举办花园音乐会 - AD HOC NEWS\n斯泰伦博斯葡萄酒产区将于12月30日举办花园音乐会\n临时新闻\n（发布时间 2026-12-26 · 涉及 斯泰伦博斯）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：斯泰伦博斯。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
     {
       "item_id": "intel-a8fcf5cab82e60a2",
       "content_hash": "a8fcf5cab82e60a2668f04fdea56487a99cd2af99ace99eb346af75dbb4af461",
@@ -561,6 +692,35 @@
       "summary_zh": "【内容摘要】据IOL报道：2027年葡萄收成减少，令南非酿酒商再度担忧 - IOL\n2027年葡萄收成减少，南非酿酒商再度忧心忡忡 IOL\n（发布时间 2026-12-26 · 涉及 南非）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：南非。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-7ff1ba6900b6b354",
+      "content_hash": "7ff1ba6900b6b354010548f1a5e102a497543797e505a46dba58e328d173411b",
+      "source_id": "src-google-news-ningxia",
+      "publisher": "搜狐网",
+      "title": "第十三届全国大众冰雪季（宁夏分会场）在银川启幕 - 搜狐网",
+      "summary_excerpt": "第十三届全国大众冰雪季（宁夏分会场）在银川启幕 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2Z5c1d3Yjd6eWItV296RjhlMldyVXQ1ZHpSbnBhUWFudHNQUTY2QTJEQ0NkemFhSUFRNFZpTUlGdF9jU2JsblFKYVpObG5xRXQwcUlCM3ZIemY4bVNQYU1PcXlVMTFMbWNBZUd2YnEtbjd5MTVvMDhKNHNnZ1FDN0NpNDZfVzd3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2Z5c1d3Yjd6eWItV296RjhlMldyVXQ1ZHpSbnBhUWFudHNQUTY2QTJEQ0NkemFhSUFRNFZpTUlGdF9jU2JsblFKYVpObG5xRXQwcUlCM3ZIemY4bVNQYU1PcXlVMTFMbWNBZUd2YnEtbjd5MTVvMDhKNHNnZ1FDN0NpNDZfVzd3?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-26T04:09:00Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-ningxia-helan",
+          "name_zh": "贺兰山东麓（宁夏）",
+          "name_en": "Helan Mountain East Foothills (Ningxia)",
+          "matched": "宁夏"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "第十三届全国大众冰雪季（宁夏分会场）在银川启幕 - 搜狐网",
+      "excerpt_zh": "第十三届全国大众冰雪季（宁夏分会场）在银川启幕 搜狐网",
+      "summary_zh": "【内容摘要】据搜狐网报道：第十三届全国大众冰雪季（宁夏分会场）在银川启幕 - 搜狐网\n第十三届全国大众冰雪季（宁夏分会场）在银川启幕 搜狐网\n（发布时间 2026-12-26 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-62cc4e52a86c8545",
       "content_hash": "62cc4e52a86c8545e2cb8dee8d38a98a6e37a51322e75f834c1261096e33f5b3",
       "source_id": "src-gnews-champagne",
@@ -720,6 +880,28 @@
       "title_zh": "俄勒冈州葡萄酒产区这片被低估的区域拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - Yahoo",
       "excerpt_zh": "俄勒冈州葡萄酒产区这片被低估的土地拥有地中海气候、薰衣草小径和20个值得探索的葡萄园 Yahoo",
       "summary_zh": "【内容摘要】据Yahoo报道：俄勒冈州葡萄酒产区这片被低估的区域拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - Yahoo\n俄勒冈州葡萄酒产区这片被低估的土地拥有地中海气候、薰衣草小径和20个值得探索的葡萄园 Yahoo\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-875885f3f1d7523e",
+      "content_hash": "875885f3f1d7523ebf4efd5d9861a721ab041298144c4a1fa0bfcf4111ac3423",
+      "source_id": "src-gnews-us-wine",
+      "publisher": "Travel + Leisure",
+      "title": "Applegate Valley Oregon Has a Mediterranean Climate, Lavender Trails, and 20 Vineyards to Explore - Travel + Leisure",
+      "summary_excerpt": "Applegate Valley Oregon Has a Mediterranean Climate, Lavender Trails, and 20 Vineyards to Explore Travel + Leisure",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rUlBNZGY4Q1pFNlFfSDVQeS14OEJOOFhmQ1BQbThzM0xvVE9DcnE4ZGE5c0U3c3d3aW9NNWEtTDJUU0oyb1M5b3JxRVhmQnV6MERwMlAtNWloSXc4aU5SbzFqVXhFWkREbGdLaUI2amY3TnM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rUlBNZGY4Q1pFNlFfSDVQeS14OEJOOFhmQ1BQbThzM0xvVE9DcnE4ZGE5c0U3c3d3aW9NNWEtTDJUU0oyb1M5b3JxRVhmQnV6MERwMlAtNWloSXc4aU5SbzFqVXhFWkREbGdLaUI2amY3TnM?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-25T20:35:00Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - 《悦游》",
+      "excerpt_zh": "俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20座葡萄园，值得探索《Travel + Leisure》",
+      "summary_zh": "【内容摘要】据Travel + Leisure报道：俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - 《悦游》\n俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20座葡萄园，值得探索《Travel + Leisure》\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-2cc15b29a2e0f025",
@@ -3068,6 +3250,35 @@
       "summary_zh": "【内容摘要】据Australia’s Wine Business Magazine报道：Legendary wine writer Philip White passes away - Australia’s Wine Business Magazine\nLegendary wine writer Philip White passes away Australia’s Wine Business Magazine\n（发布时间 2026-12-24 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-46a0912d072fab8d",
+      "content_hash": "46a0912d072fab8d118f4f5c41eca255b92faf0161601968a82aed4fdcd14a38",
+      "source_id": "src-gnews-italy-wine",
+      "publisher": "Agenzia Nova",
+      "title": "Three million bottles of sparkling wine per year: Sardinian wineries focus on native grape varieties - Agenzia Nova",
+      "summary_excerpt": "Three million bottles of sparkling wine per year: Sardinian wineries focus on native grape varieties Agenzia Nova",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDZmVnM1LWdOYUdGYm1PcF9TYmNsOFp0MFNFaENPdTVDdExpX09TaVU2YldTTEFYSzJLLVFPcFFMdGQyRnlKbVNTWWhNd1l4aDRITjJpTUxYTjFPTUh1aUp2b0R5aU9LMGljSTBnNXplNDZJN2pkblJ2UkhJYlNRNXd1R3kxNVRIZS1rbTcxbXlHMTN1YTM0bTREc1ZENzBmaGNPR08wUi1pQzRieXYwRGNhNVRpSnYxQ0xQZHdyMG5QQUhDMGlpTg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDZmVnM1LWdOYUdGYm1PcF9TYmNsOFp0MFNFaENPdTVDdExpX09TaVU2YldTTEFYSzJLLVFPcFFMdGQyRnlKbVNTWWhNd1l4aDRITjJpTUxYTjFPTUh1aUp2b0R5aU9LMGljSTBnNXplNDZJN2pkblJ2UkhJYlNRNXd1R3kxNVRIZS1rbTcxbXlHMTN1YTM0bTREc1ZENzBmaGNPR08wUi1pQzRieXYwRGNhNVRpSnYxQ0xQZHdyMG5QQUhDMGlpTg?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-24T23:00:11Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-sardinia",
+          "name_zh": "撒丁岛",
+          "name_en": "Sardinia",
+          "matched": "Sardinia"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "每年300万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 - Agenzia Nova",
+      "excerpt_zh": "每年 300 万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 Agenzia Nova",
+      "summary_zh": "【内容摘要】据Agenzia Nova报道：每年300万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 - Agenzia Nova\n每年 300 万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 Agenzia Nova\n（发布时间 2026-12-24 · 涉及 撒丁岛）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：撒丁岛。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-7c741259a839a479",
       "content_hash": "7c741259a839a479442cb4ba7cb5c05c6261688bb44e359cdc16a27017da4e2c",
       "source_id": "src-gnews-champagne",
@@ -3345,6 +3556,28 @@
       "summary_zh": "【内容摘要】据Vinetur报道：India Reviews Whether Whisky Labels That Highlight Scotch Must Say How Much They Contain - Vinetur\nIndia Reviews Whether Whisky Labels That Highlight Scotch Must Say How Much They Contain Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-9a263afd751a8fc9",
+      "content_hash": "9a263afd751a8fc98829c32a2647190cbe70b4fefaeda531a5799d1b6f65acf7",
+      "source_id": "src-gnews-france-wine",
+      "publisher": "Vinetur",
+      "title": "Carlsberg India Shares Debut 20% Above Their Offering Price - Vinetur",
+      "summary_excerpt": "Carlsberg India Shares Debut 20% Above Their Offering Price Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT21yYTFaNE90aTBQekdSVm10NWZKVGZGdUpPaEJ5TUVtYlRxVi1NYzZEdnI5SDVwSXM4WXNwOHJkaW9iM09zNmhpUGdJR0ppcjhQSFFOQnp4TUMxS0RpSTBKY1paelI3bWxUTGtMdThpV1dnaFBuMm5nTU95OEtDV2lrWlNHMzRWcl80dWhhVVVNVERGM2YtVkVNZXpUcUVTNUFvYVZQVWHSAa4BQVVfeXFMTjl4QllQRlNMYVhxdUR1LVNBeTRNc0JvdDJ5dlcxWEhwLW93TTlueVRtblJxNHEzTV84NmxiM3pYLXl4LWJZZWMzZ0FrcFV3bi1OQ0dpOG1pNUJfc0owbzZTV21Nb1psX1NJX2d1SGg4UTRaTG1OMzFKTVRrS0RfdkUxRGd1bUU3OVlvSDJVaFRqMUttNVJCX3oyTERXMWt0Q0JKTVJ1Uzlna0p2dEpB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT21yYTFaNE90aTBQekdSVm10NWZKVGZGdUpPaEJ5TUVtYlRxVi1NYzZEdnI5SDVwSXM4WXNwOHJkaW9iM09zNmhpUGdJR0ppcjhQSFFOQnp4TUMxS0RpSTBKY1paelI3bWxUTGtMdThpV1dnaFBuMm5nTU95OEtDV2lrWlNHMzRWcl80dWhhVVVNVERGM2YtVkVNZXpUcUVTNUFvYVZQVWHSAa4BQVVfeXFMTjl4QllQRlNMYVhxdUR1LVNBeTRNc0JvdDJ5dlcxWEhwLW93TTlueVRtblJxNHEzTV84NmxiM3pYLXl4LWJZZWMzZ0FrcFV3bi1OQ0dpOG1pNUJfc0owbzZTV21Nb1psX1NJX2d1SGg4UTRaTG1OMzFKTVRrS0RfdkUxRGd1bUU3OVlvSDJVaFRqMUttNVJCX3oyTERXMWt0Q0JKTVJ1Uzlna0p2dEpB?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-24T18:15:29Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "嘉士伯印度公司股票上市首日较发行价上涨20% - Vinetur",
+      "excerpt_zh": "嘉士伯印度上市首日股价较发行价高出20% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：嘉士伯印度公司股票上市首日较发行价上涨20% - Vinetur\n嘉士伯印度上市首日股价较发行价高出20% Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-7de4e94586cd3d98",
       "content_hash": "7de4e94586cd3d98180a50cc28f267e9d3570f2ec00d1a26ffbcb566a006348a",
       "source_id": "src-gnews-champagne",
@@ -3442,6 +3675,28 @@
       "sample": false,
       "title_zh": "Boys & Girls Clubs of Napa Valley marks 70 years of serving local youth - The Napa Valley Register",
       "summary_zh": "【内容摘要】据The Napa Valley Register报道：Boys & Girls Clubs of Napa Valley marks 70 years of serving local youth - The Napa Valley Register\nBoys & Girls Clubs of Napa Valley marks 70 years of serving local youth The Napa Valley Register\n（发布时间 2026-12-24 · 涉\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-28f9e54a042f61de",
+      "content_hash": "28f9e54a042f61de2e00b828ce14e3aea4f1002fe68508b49e51fb0c925b0e05",
+      "source_id": "src-gnews-champagne",
+      "publisher": "Vinetur",
+      "title": "Used Bourbon Barrel Prices Fell About 40% in 2025 - Vinetur",
+      "summary_excerpt": "Used Bourbon Barrel Prices Fell About 40% in 2025 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczg4UGk2am9qaE56YVVraFdoekdERlA1eU5abnIzM1g3UEJMR3pQal9rTFlUcS0tQXNlendFNm9OcU8td3N0Zjk1SmpGalo3NVNYUEpGQW1pOHNQTDg4MDFzOTRlbEhmUGVsRk9jcy1jY196MXp6OFhqaVZKdWJpWkhkeGVCaUFkZzd6VHJudTBZQXotU0xwOVVnONIBoAFBVV95cUxPcVN4VURib2E2dVVubjF2TzRjRGVjOTBuRlBueVhpaDNGX003SFRsUkN2eEk3V0JVWnBCMjFkWmRMT0w2LTh2T0tPWnVMWUxrdmFBS2FYOWFGSi1qYTZsbklqVXRkWVkxT1EzY1hUejNLRkpMT3hLQWJJU2FkYnd0Tkk5bXhaRXAyOElFU3B2azVoWXFvVnB1andRTlA0Tkl4?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczg4UGk2am9qaE56YVVraFdoekdERlA1eU5abnIzM1g3UEJMR3pQal9rTFlUcS0tQXNlendFNm9OcU8td3N0Zjk1SmpGalo3NVNYUEpGQW1pOHNQTDg4MDFzOTRlbEhmUGVsRk9jcy1jY196MXp6OFhqaVZKdWJpWkhkeGVCaUFkZzd6VHJudTBZQXotU0xwOVVnONIBoAFBVV95cUxPcVN4VURib2E2dVVubjF2TzRjRGVjOTBuRlBueVhpaDNGX003SFRsUkN2eEk3V0JVWnBCMjFkWmRMT0w2LTh2T0tPWnVMWUxrdmFBS2FYOWFGSi1qYTZsbklqVXRkWVkxT1EzY1hUejNLRkpMT3hLQWJJU2FkYnd0Tkk5bXhaRXAyOElFU3B2azVoWXFvVnB1andRTlA0Tkl4?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-24T17:41:17Z",
+      "captured_at": "2026-12-26T09:54:17Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "2025年二手波本桶价格将下跌约40% - Vinetur",
+      "excerpt_zh": "2025 年二手波本桶价格将下跌约 40% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：2025年二手波本桶价格将下跌约40% - Vinetur\n2025 年二手波本桶价格将下跌约 40% Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-72af0f4583a1bb77",
@@ -5133,28 +5388,6 @@
       "summary_zh": "【内容摘要】据Sunset Magazine报道：Best of Class Winners of the 2026 Sunset International Wine Competition - Sunset Magazine\nBest of Class Winners of the 2026 Sunset International Wine Competition Sunset Magazine\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-913b4fb895efd49e",
-      "content_hash": "913b4fb895efd49e7d255b7298b4f5f64511b681975294bb66be2147893c44ac",
-      "source_id": "src-gnews-wine-awards",
-      "publisher": "Sunset Magazine",
-      "title": "Double Gold Winners of the 2026 Sunset International Wine Competition - Sunset Magazine",
-      "summary_excerpt": "Double Gold Winners of the 2026 Sunset International Wine Competition Sunset Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkg4MlZqU0FjTjRTODFVU3Z1SUZYOGdkWlNnenZtNEZCLS12TXlBYWtPc3hZWEtuenYwUDZZWEI4bk56aTU3MDlka1I5V0hOeFlwVEQ5eFZkazdnVXRiQVRqUHd2NDJJNHIyNEtwNW1CZ3UyOFd2OWZIaFA4Sk8xVVhIaGNlaGwwTmphb0xNTGJNd1RmOWtteXd6VkRoNzV2NlBVQkVPNlo?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkg4MlZqU0FjTjRTODFVU3Z1SUZYOGdkWlNnenZtNEZCLS12TXlBYWtPc3hZWEtuenYwUDZZWEI4bk56aTU3MDlka1I5V0hOeFlwVEQ5eFZkazdnVXRiQVRqUHd2NDJJNHIyNEtwNW1CZ3UyOFd2OWZIaFA4Sk8xVVhIaGNlaGwwTmphb0xNTGJNd1RmOWtteXd6VkRoNzV2NlBVQkVPNlo?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-24T11:31:38Z",
-      "captured_at": "2026-12-26T01:09:31Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "2026 年日落国际葡萄酒大赛双金奖得主 - 《日落》杂志",
-      "excerpt_zh": "2026 年日落国际葡萄酒大赛双金奖得主《日落》杂志",
-      "summary_zh": "【内容摘要】据Sunset Magazine报道：2026 年日落国际葡萄酒大赛双金奖得主 - 《日落》杂志\n2026 年日落国际葡萄酒大赛双金奖得主《日落》杂志\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-7e4d2510ed0100f4",
       "content_hash": "7e4d2510ed0100f4c50f303e3d661f65f4331bd7ed02edd3718a129a59d97495",
       "source_id": "src-gnews-nz-wine",
@@ -5370,7 +5603,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Spirits have a future, but not all of them - Vinetur\nSpirits have a future, but not all of them Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Spirits have a future, but not all of them - Vinetur\nSpirits have a future, but not all of them Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "Spirits have a future, but not all of them - Vinetur"
     },
     {
@@ -5398,7 +5631,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据The Inquirer and Mirror报道：Wine Cellar: Champagne beyond the toast - The Inquirer and Mirror\nWine Cellar: Champagne beyond the toast The Inquirer and Mirror\n（发布时间 2026-12-24 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据The Inquirer and Mirror报道：Wine Cellar: Champagne beyond the toast - The Inquirer and Mirror\nWine Cellar: Champagne beyond the toast The Inquirer and Mirror\n（发布时间 2026-12-24 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "Wine Cellar: Champagne beyond the toast - The Inquirer and Mirror"
     },
     {
@@ -5419,7 +5652,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Why is cognac revenue falling? - Vinetur\nWhy is cognac revenue falling? Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Why is cognac revenue falling? - Vinetur\nWhy is cognac revenue falling? Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "Why is cognac revenue falling? - Vinetur"
     },
     {
@@ -5442,7 +5675,7 @@
       "sample": false,
       "title_zh": "干邑销售额为何下滑？ - Vinetur",
       "excerpt_zh": "干邑销售额为何下滑？ Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：干邑销售额为何下滑？ - Vinetur\n干邑销售额为何下滑？ Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：干邑销售额为何下滑？ - Vinetur\n干邑销售额为何下滑？ Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-2f931c13ea698398",
@@ -5464,7 +5697,7 @@
       "sample": false,
       "title_zh": "如何让无酒精葡萄酒重现入口时的温热感？ - Vinetur",
       "excerpt_zh": "如何让无酒精葡萄酒重现入口时的温热感？ Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：如何让无酒精葡萄酒重现入口时的温热感？ - Vinetur\n如何让无酒精葡萄酒重现入口时的温热感？ Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。 内容类型：实用指南，适合操作参考。"
+      "summary_zh": "【内容摘要】据Vinetur报道：如何让无酒精葡萄酒重现入口时的温热感？ - Vinetur\n如何让无酒精葡萄酒重现入口时的温热感？ Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。"
     },
     {
       "item_id": "intel-bdd79a8a64c69ad9",
@@ -5484,7 +5717,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：How can we bring back the warmth of alcohol-free wines on the palate? - Vinetur\nHow can we bring back the warmth of alcohol-free wines on the palate? Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据Vinetur报道：How can we bring back the warmth of alcohol-free wines on the palate? - Vinetur\nHow can we bring back the warmth of alcohol-free wines on the palate? Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "How can we bring back the warmth of alcohol-free wines on the palate? - Vinetur"
     },
     {
@@ -5513,7 +5746,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "WineNews confirms among Italian wine voices to be followed worldwide for FeedSpot - WineNews",
-      "summary_zh": "【内容摘要】据WineNews报道：WineNews confirms among Italian wine voices to be followed worldwide for FeedSpot - WineNews\nWineNews confirms among Italian wine voices to be followed worldwide for FeedSpot WineNews\n（发布时间 2026-12-24 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据WineNews报道：WineNews confirms among Italian wine voices to be followed worldwide for FeedSpot - WineNews\nWineNews confirms among Italian wine voices to be followed worldwide for FeedSpot WineNews\n（发布时间 2026-12-24 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-13727197cc3f2844",
@@ -5542,7 +5775,7 @@
       "sample": false,
       "title_zh": "大型零售和消费：意大利葡萄酒期待“圣诞奇迹”以遏制销售下滑 - WineNews",
       "excerpt_zh": "大型零售和消费：意大利葡萄酒期待“圣诞奇迹”以遏制销量下滑 WineNews",
-      "summary_zh": "【内容摘要】据WineNews报道：大型零售和消费：意大利葡萄酒期待“圣诞奇迹”以遏制销售下滑 - WineNews\n大型零售和消费：意大利葡萄酒期待“圣诞奇迹”以遏制销量下滑 WineNews\n（发布时间 2026-12-24 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据WineNews报道：大型零售和消费：意大利葡萄酒期待“圣诞奇迹”以遏制销售下滑 - WineNews\n大型零售和消费：意大利葡萄酒期待“圣诞奇迹”以遏制销量下滑 WineNews\n（发布时间 2026-12-24 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-26daab9fe4e68e72",
@@ -5562,7 +5795,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据The-Buyer.net报道：The Libération Tardive movement and why wine ageing is a dying art - The-Buyer.net\nThe Libération Tardive movement and why wine ageing is a dying art The-Buyer.net\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据The-Buyer.net报道：The Libération Tardive movement and why wine ageing is a dying art - The-Buyer.net\nThe Libération Tardive movement and why wine ageing is a dying art The-Buyer.net\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "The Libération Tardive movement and why wine ageing is a dying art - The-Buyer.net"
     },
     {
@@ -5592,7 +5825,7 @@
       "sample": false,
       "title_zh": "日本拟对“日本威士忌”正式立法，“伪日威”空间将进一步被压缩 - 葡萄酒商业观察",
       "excerpt_zh": "日本拟对“日本威士忌”正式立法，“伪日威”空间将进一步被压缩 葡萄酒商业观察",
-      "summary_zh": "【内容摘要】据葡萄酒商业观察报道：日本拟对“日本威士忌”正式立法，“伪日威”空间将进一步被压缩 - 葡萄酒商业观察\n日本拟对“日本威士忌”正式立法，“伪日威”空间将进一步被压缩 葡萄酒商业观察\n（发布时间 2026-12-24 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据葡萄酒商业观察报道：日本拟对“日本威士忌”正式立法，“伪日威”空间将进一步被压缩 - 葡萄酒商业观察\n日本拟对“日本威士忌”正式立法，“伪日威”空间将进一步被压缩 葡萄酒商业观察\n（发布时间 2026-12-24 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-c1597a207ed3b493",
@@ -5614,7 +5847,7 @@
       "sample": false,
       "title_zh": "Apollo's Praise酿酒师荣获“2026年度新星酿酒师”称号 - Wine Business",
       "excerpt_zh": "Apollo's Praise酿酒师荣获《葡萄酒商业》“2026年度新星酿酒师”称号",
-      "summary_zh": "【内容摘要】据Wine Business报道：Apollo's Praise酿酒师荣获“2026年度新星酿酒师”称号 - Wine Business\nApollo's Praise酿酒师荣获《葡萄酒商业》“2026年度新星酿酒师”称号\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Wine Business报道：Apollo's Praise酿酒师荣获“2026年度新星酿酒师”称号 - Wine Business\nApollo's Praise酿酒师荣获《葡萄酒商业》“2026年度新星酿酒师”称号\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-5419bef1a14a8547",
@@ -5648,7 +5881,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Wines Export Presents Its Selection of Italian Wines and Wineries to U.S. Distributors - FinancialContent",
-      "summary_zh": "【内容摘要】据FinancialContent报道：Wines Export Presents Its Selection of Italian Wines and Wineries to U.S. Distributors - FinancialContent\nWines Export Presents Its Selection of Italian Wines and Wineries to U.S. Distributors FinancialContent\n（发布时间 2026-12-\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利, 美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据FinancialContent报道：Wines Export Presents Its Selection of Italian Wines and Wineries to U.S. Distributors - FinancialContent\nWines Export Presents Its Selection of Italian Wines and Wineries to U.S. Distributors FinancialContent\n（发布时间 2026-12-\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利, 美国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-276bb21c9e7cdd18",
@@ -5687,7 +5920,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Wine Business报道：Josh Cellars Reserve Sonoma County Sauvignon Blanc Arrives Nationwide as an Accessible California Alternative to Sancerre - Win…\nJosh Cellars Reserve Sonoma County Sauvignon Blanc Arrives Nationwide as an Accessible California\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：索诺玛, 加利福尼亚, 桑塞尔。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据Wine Business报道：Josh Cellars Reserve Sonoma County Sauvignon Blanc Arrives Nationwide as an Accessible California Alternative to Sancerre - Win…\nJosh Cellars Reserve Sonoma County Sauvignon Blanc Arrives Nationwide as an Accessible California\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：索诺玛, 加利福尼亚, 桑塞尔。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "Josh Cellars Reserve Sonoma County Sauvignon Blanc Arrives Nationwide as an Accessible California Alternative to Sancerre - Wine Business"
     },
     {
@@ -5708,7 +5941,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Wine Business报道：La Ponca Looks Back on 2026: A Year of Encounters, Accolades and New Projects - Wine Business\nLa Ponca Looks Back on 2026: A Year of Encounters, Accolades and New Projects Wine Business\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据Wine Business报道：La Ponca Looks Back on 2026: A Year of Encounters, Accolades and New Projects - Wine Business\nLa Ponca Looks Back on 2026: A Year of Encounters, Accolades and New Projects Wine Business\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "La Ponca Looks Back on 2026: A Year of Encounters, Accolades and New Projects - Wine Business"
     },
     {
@@ -5729,7 +5962,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据SouthCoastToday.com报道：Family, tradition and loyal customers keep New Bedford butcher thriving - SouthCoastToday.com\nFamily, tradition and loyal customers keep New Bedford butcher thriving SouthCoastToday.com\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据SouthCoastToday.com报道：Family, tradition and loyal customers keep New Bedford butcher thriving - SouthCoastToday.com\nFamily, tradition and loyal customers keep New Bedford butcher thriving SouthCoastToday.com\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "Family, tradition and loyal customers keep New Bedford butcher thriving - SouthCoastToday.com"
     },
     {
@@ -5751,7 +5984,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Château Le Fantôme Collaborates with (RED) in Its Fight to End AIDS as a Public Health Crisis. - Wine Business",
-      "summary_zh": "【内容摘要】据Wine Business报道：Château Le Fantôme Collaborates with (RED) in Its Fight to End AIDS as a Public Health Crisis. - Wine Business\nChâteau Le Fantôme Collaborates with (RED) in Its Fight to End AIDS as a Public Health Crisis. Wine Business\n（发布时间 2\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Wine Business报道：Château Le Fantôme Collaborates with (RED) in Its Fight to End AIDS as a Public Health Crisis. - Wine Business\nChâteau Le Fantôme Collaborates with (RED) in Its Fight to End AIDS as a Public Health Crisis. Wine Business\n（发布时间 2\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-ba95e99aac68ed6a",
@@ -5771,7 +6004,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据WineNews报道：Christmas, it’s time to open your favorite bottles. The 27 favorites of WineNews followers - WineNews\nChristmas, it’s time to open your favorite bottles. The 27 favorites of WineNews followers WineNews\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据WineNews报道：Christmas, it’s time to open your favorite bottles. The 27 favorites of WineNews followers - WineNews\nChristmas, it’s time to open your favorite bottles. The 27 favorites of WineNews followers WineNews\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "Christmas, it’s time to open your favorite bottles. The 27 favorites of WineNews followers - WineNews"
     },
     {
@@ -5793,7 +6026,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "与 Dermot Sugrue 共进爱尔兰午餐",
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：与 Dermot Sugrue 共进爱尔兰午餐\nI was asked by the editor of the weekend edition of the Financial Times to choose a wine-related subject for… …\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：与 Dermot Sugrue 共进爱尔兰午餐\nI was asked by the editor of the weekend edition of the Financial Times to choose a wine-related subject for… …\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-07d716510f0e7df0",
@@ -5826,7 +6059,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Briefly News报道：Pinotage to Franschhoek: South Africa's wine story began in 1659 - Briefly News\nPinotage to Franschhoek: South Africa's wine story began in 1659 Briefly News\n（发布时间 2026-12-24 · 涉及 南非、弗兰茨胡克）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：南非, 弗兰茨胡克。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据Briefly News报道：Pinotage to Franschhoek: South Africa's wine story began in 1659 - Briefly News\nPinotage to Franschhoek: South Africa's wine story began in 1659 Briefly News\n（发布时间 2026-12-24 · 涉及 南非、弗兰茨胡克）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：南非, 弗兰茨胡克。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "Pinotage to Franschhoek: South Africa's wine story began in 1659 - Briefly News"
     },
     {
@@ -5848,7 +6081,7 @@
       "tier": "S1",
       "sample": false,
       "excerpt_zh": "这是一部非凡的艺术与学术著作，为乌克兰葡萄酒正名。",
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：Ukrainian wine history, rewritten\n这是一部非凡的艺术与学术著作，为乌克兰葡萄酒正名。\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：Ukrainian wine history, rewritten\n这是一部非凡的艺术与学术著作，为乌克兰葡萄酒正名。\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "Ukrainian wine history, rewritten"
     },
     {
@@ -5876,7 +6109,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：France’s Association of Elected Officials for Vine and Wine Expands Its Board From 24 to 30 Seats - Vinetur\nFrance’s Association of Elected Officials for Vine and Wine Expands Its Board From 24 to 30 Seats Vinetur\n（发布时间 2026-12-24 ·\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据Vinetur报道：France’s Association of Elected Officials for Vine and Wine Expands Its Board From 24 to 30 Seats - Vinetur\nFrance’s Association of Elected Officials for Vine and Wine Expands Its Board From 24 to 30 Seats Vinetur\n（发布时间 2026-12-24 ·\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "France’s Association of Elected Officials for Vine and Wine Expands Its Board From 24 to 30 Seats - Vinetur"
     },
     {
@@ -5905,7 +6138,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Q&A: Chef Big Arttasit on what connects a California vineyard to his Bangkok kitchen - Lifestyle Asia Hong Kong",
-      "summary_zh": "【内容摘要】据Lifestyle Asia Hong Kong报道：Q&A: Chef Big Arttasit on what connects a California vineyard to his Bangkok kitchen - Lifestyle Asia Hong Kong\nQ&A: Chef Big Arttasit on what connects a California vineyard to his Bangkok kitchen Lifestyle Asia Hong\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Lifestyle Asia Hong Kong报道：Q&A: Chef Big Arttasit on what connects a California vineyard to his Bangkok kitchen - Lifestyle Asia Hong Kong\nQ&A: Chef Big Arttasit on what connects a California vineyard to his Bangkok kitchen Lifestyle Asia Hong\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-c2960a28af47750a",
@@ -5933,7 +6166,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Fortunati Vineyards Named Best Boutique Winery in Press Democrat's Best of Napa County for Second Year in a Row - Wine Business",
-      "summary_zh": "【内容摘要】据Wine Business报道：Fortunati Vineyards Named Best Boutique Winery in Press Democrat's Best of Napa County for Second Year in a Row - Wine Business\nFortunati Vineyards Named Best Boutique Winery in Press Democrat's Best of Napa County for Second Y\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Wine Business报道：Fortunati Vineyards Named Best Boutique Winery in Press Democrat's Best of Napa County for Second Year in a Row - Wine Business\nFortunati Vineyards Named Best Boutique Winery in Press Democrat's Best of Napa County for Second Y\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-878531107e5fa7a3",
@@ -5953,7 +6186,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Ireland Live News报道：Delicious ‘wines of the year’ to drink again and again - Ireland Live News\nDelicious ‘wines of the year’ to drink again and again Ireland Live News\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。",
+      "summary_zh": "【内容摘要】据Ireland Live News报道：Delicious ‘wines of the year’ to drink again and again - Ireland Live News\nDelicious ‘wines of the year’ to drink again and again Ireland Live News\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
       "title_zh": "Delicious ‘wines of the year’ to drink again and again - Ireland Live News"
     },
     {
@@ -5983,7 +6216,7 @@
       "sample": false,
       "title_zh": "法国葡萄与葡萄酒民选官员协会扩大理事会席位：从24席增至30席 - Vinetur",
       "excerpt_zh": "法国葡萄与葡萄酒民选官员协会扩大理事会席位：从24席增至30席 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：法国葡萄与葡萄酒民选官员协会扩大理事会席位：从24席增至30席 - Vinetur\n法国葡萄与葡萄酒民选官员协会扩大理事会席位：从24席增至30席 Vinetur\n（发布时间 2026-12-24 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：法国葡萄与葡萄酒民选官员协会扩大理事会席位：从24席增至30席 - Vinetur\n法国葡萄与葡萄酒民选官员协会扩大理事会席位：从24席增至30席 Vinetur\n（发布时间 2026-12-24 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-5ba001d342ee12b5",
@@ -6017,7 +6250,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Sip & Swirl: Beyond Napa Cabernet, where California delivers value - The Bakersfield Californian",
-      "summary_zh": "【内容摘要】据The Bakersfield Californian报道：Sip & Swirl: Beyond Napa Cabernet, where California delivers value - The Bakersfield Californian\nSip & Swirl: Beyond Napa Cabernet, where California delivers value The Bakersfield Californian\n（发布时间 2026-12-24 · 涉及\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚, 纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据The Bakersfield Californian报道：Sip & Swirl: Beyond Napa Cabernet, where California delivers value - The Bakersfield Californian\nSip & Swirl: Beyond Napa Cabernet, where California delivers value The Bakersfield Californian\n（发布时间 2026-12-24 · 涉及\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚, 纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-33da5100862015d9",
@@ -6045,7 +6278,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Two hours from Bulgaria: The wine revolution of Thessaloniki - Капитал",
-      "summary_zh": "【内容摘要】据Капитал报道：Two hours from Bulgaria: The wine revolution of Thessaloniki - Капитал\nTwo hours from Bulgaria: The wine revolution of Thessaloniki Капитал\n（发布时间 2026-12-24 · 涉及 保加利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：保加利亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Капитал报道：Two hours from Bulgaria: The wine revolution of Thessaloniki - Капитал\nTwo hours from Bulgaria: The wine revolution of Thessaloniki Капитал\n（发布时间 2026-12-24 · 涉及 保加利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：保加利亚。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-da5286c93607b1bd",
@@ -6066,7 +6299,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Growing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Growing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says - Vinetur\nGrowing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Growing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says - Vinetur\nGrowing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-fb252f0dd725f4b7",
@@ -6095,7 +6328,7 @@
       "sample": false,
       "title_zh": "Boundary Breaks酒庄的Mary-Kate Badalamenti谈“葡萄酒的艺术” - Finger Lakes Daily News",
       "excerpt_zh": "《葡萄酒的艺术》 ，作者：Mary-Kate Badalamenti，Boundary Breaks 酒庄《芬格湖日报》",
-      "summary_zh": "【内容摘要】据Finger Lakes Daily News报道：Boundary Breaks酒庄的Mary-Kate Badalamenti谈“葡萄酒的艺术” - Finger Lakes Daily News\n《葡萄酒的艺术》 ，作者：Mary-Kate Badalamenti，Boundary Breaks 酒庄《芬格湖日报》\n（发布时间 2026-12-24 · 涉及 指湖区）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：指湖区。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Finger Lakes Daily News报道：Boundary Breaks酒庄的Mary-Kate Badalamenti谈“葡萄酒的艺术” - Finger Lakes Daily News\n《葡萄酒的艺术》 ，作者：Mary-Kate Badalamenti，Boundary Breaks 酒庄《芬格湖日报》\n（发布时间 2026-12-24 · 涉及 指湖区）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：指湖区。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-98e54edb6f30b774",
@@ -6124,7 +6357,7 @@
       "sample": false,
       "title_zh": "法国葡萄园试验发现，在冬季覆盖作物刈割和萌芽期浅耕后，产量未见损失 - Vinetur",
       "excerpt_zh": "法国葡萄园试验发现，在萌芽期刈割冬季覆盖作物并浅耕后，产量未见下降 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：法国葡萄园试验发现，在冬季覆盖作物刈割和萌芽期浅耕后，产量未见损失 - Vinetur\n法国葡萄园试验发现，在萌芽期刈割冬季覆盖作物并浅耕后，产量未见下降 Vinetur\n（发布时间 2026-12-24 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：法国葡萄园试验发现，在冬季覆盖作物刈割和萌芽期浅耕后，产量未见损失 - Vinetur\n法国葡萄园试验发现，在萌芽期刈割冬季覆盖作物并浅耕后，产量未见下降 Vinetur\n（发布时间 2026-12-24 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-ca447c6ea7a82da9",
@@ -10810,7 +11043,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Queen drummer Roger Taylor on his favourite wines - Decanter\nQueen drummer Roger Taylor on his favourite wines Decanter\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Decanter报道：Queen drummer Roger Taylor on his favourite wines - Decanter\nQueen drummer Roger Taylor on his favourite wines Decanter\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。",
       "title_zh": "Queen drummer Roger Taylor on his favourite wines - Decanter"
     },
     {
@@ -10840,7 +11073,7 @@
       "sample": false,
       "title_zh": "中国酿酒商寻求在日常餐桌上的发展 - Big News Network.com",
       "excerpt_zh": "中国酿酒商寻求在日常餐桌上实现增长 Big News Network.com",
-      "summary_zh": "【内容摘要】据Big News Network.com报道：中国酿酒商寻求在日常餐桌上的发展 - Big News Network.com\n中国酿酒商寻求在日常餐桌上实现增长 Big News Network.com\n（发布时间 2026-12-23 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Big News Network.com报道：中国酿酒商寻求在日常餐桌上的发展 - Big News Network.com\n中国酿酒商寻求在日常餐桌上实现增长 Big News Network.com\n（发布时间 2026-12-23 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-45c8911608623e29",
@@ -10869,7 +11102,7 @@
       "sample": false,
       "title_zh": "阿根廷的夏日圣诞节：侍酒桃红葡萄酒的艺术 - 《牙买加观察家报》",
       "excerpt_zh": "阿根廷的夏日圣诞节：侍酒玫瑰酒的艺术 Jamaica Observer",
-      "summary_zh": "【内容摘要】据Jamaica Observer报道：阿根廷的夏日圣诞节：侍酒桃红葡萄酒的艺术 - 《牙买加观察家报》\n阿根廷的夏日圣诞节：侍酒玫瑰酒的艺术 Jamaica Observer\n（发布时间 2026-12-23 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jamaica Observer报道：阿根廷的夏日圣诞节：侍酒桃红葡萄酒的艺术 - 《牙买加观察家报》\n阿根廷的夏日圣诞节：侍酒玫瑰酒的艺术 Jamaica Observer\n（发布时间 2026-12-23 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-e33ddc8cfb1ce1e2",
@@ -10891,7 +11124,7 @@
       "sample": false,
       "title_zh": "Rarezza称榜单最高价葡萄酒单瓶成交价含佣金达65,725美元 - Vinetur",
       "excerpt_zh": "Rarezza称榜单最高价葡萄酒单瓶成交价含佣金达65,725美元 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Rarezza称榜单最高价葡萄酒单瓶成交价含佣金达65,725美元 - Vinetur\nRarezza称榜单最高价葡萄酒单瓶成交价含佣金达65,725美元 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Rarezza称榜单最高价葡萄酒单瓶成交价含佣金达65,725美元 - Vinetur\nRarezza称榜单最高价葡萄酒单瓶成交价含佣金达65,725美元 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-b57abf38cc36f9fe",
@@ -10911,7 +11144,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Highsnobiety报道：adidas' Wine-Colored Spezial Is a Welcome Change of Pace - Highsnobiety\nadidas' Wine-Colored Spezial Is a Welcome Change of Pace Highsnobiety\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Highsnobiety报道：adidas' Wine-Colored Spezial Is a Welcome Change of Pace - Highsnobiety\nadidas' Wine-Colored Spezial Is a Welcome Change of Pace Highsnobiety\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。",
       "title_zh": "adidas' Wine-Colored Spezial Is a Welcome Change of Pace - Highsnobiety"
     },
     {
@@ -10932,7 +11165,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Mashable报道：These 'House of the Dragon'-themed wines are the perfect treat for a finale watch party - Mashable\nThese 'House of the Dragon'-themed wines are the perfect treat for a finale watch party Mashable\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Mashable报道：These 'House of the Dragon'-themed wines are the perfect treat for a finale watch party - Mashable\nThese 'House of the Dragon'-themed wines are the perfect treat for a finale watch party Mashable\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。",
       "title_zh": "These 'House of the Dragon'-themed wines are the perfect treat for a finale watch party - Mashable"
     },
     {
@@ -10955,7 +11188,7 @@
       "sample": false,
       "title_zh": "破坏行为之后：合作拯救历史悠久的葡萄品种 - wein.plus",
       "excerpt_zh": "破坏之后：合作拯救历史悠久的葡萄品种 wein.plus",
-      "summary_zh": "【内容摘要】据wein.plus报道：破坏行为之后：合作拯救历史悠久的葡萄品种 - wein.plus\n破坏之后：合作拯救历史悠久的葡萄品种 wein.plus\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据wein.plus报道：破坏行为之后：合作拯救历史悠久的葡萄品种 - wein.plus\n破坏之后：合作拯救历史悠久的葡萄品种 wein.plus\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-5d503532ba1e7430",
@@ -10977,7 +11210,7 @@
       "sample": false,
       "title_zh": "卖房、砍藤、转让股权：国产葡萄酒进入“瘦身”期？ - 21财经",
       "excerpt_zh": "卖房、砍藤、转让股权：国产葡萄酒进入“瘦身”期？ 21财经",
-      "summary_zh": "【内容摘要】据21财经报道：卖房、砍藤、转让股权：国产葡萄酒进入“瘦身”期？ - 21财经\n卖房、砍藤、转让股权：国产葡萄酒进入“瘦身”期？ 21财经\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据21财经报道：卖房、砍藤、转让股权：国产葡萄酒进入“瘦身”期？ - 21财经\n卖房、砍藤、转让股权：国产葡萄酒进入“瘦身”期？ 21财经\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-ef1b084b8431ae99",
@@ -10997,7 +11230,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据The-Buyer.net报道：Switzerland’s Valais wines: there’s ‘gold’ in them thar hills - The-Buyer.net\nSwitzerland’s Valais wines: there’s ‘gold’ in them thar hills The-Buyer.net\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据The-Buyer.net报道：Switzerland’s Valais wines: there’s ‘gold’ in them thar hills - The-Buyer.net\nSwitzerland’s Valais wines: there’s ‘gold’ in them thar hills The-Buyer.net\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。",
       "title_zh": "Switzerland’s Valais wines: there’s ‘gold’ in them thar hills - The-Buyer.net"
     },
     {
@@ -11025,7 +11258,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Firstpost报道：‘Our tradition is experimentation’: Penfolds’ Steph Dutton on keeping a 182-year wine legacy alive - Firstpost\n‘Our tradition is experimentation’: Penfolds’ Steph Dutton on keeping a 182-year wine legacy alive Firstpost\n（发布时间 2026-\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Firstpost报道：‘Our tradition is experimentation’: Penfolds’ Steph Dutton on keeping a 182-year wine legacy alive - Firstpost\n‘Our tradition is experimentation’: Penfolds’ Steph Dutton on keeping a 182-year wine legacy alive Firstpost\n（发布时间 2026-\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。",
       "title_zh": "‘Our tradition is experimentation’: Penfolds’ Steph Dutton on keeping a 182-year wine legacy alive - Firstpost"
     },
     {
@@ -11048,7 +11281,7 @@
       "sample": false,
       "title_zh": "海岸居民与让他们行动起来的索诺玛葡萄园",
       "excerpt_zh": "具有开创意义的地点，以及大海的召唤。",
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：海岸居民与让他们行动起来的索诺玛葡萄园\n具有开创意义的地点，以及大海的召唤。\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：海岸居民与让他们行动起来的索诺玛葡萄园\n具有开创意义的地点，以及大海的召唤。\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-717ee72c3871b2ff",
@@ -11075,7 +11308,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Glamour South Africa报道：Why does wine get overlooked during Summer? Avontuur Wine Estate weighs in - Glamour South Africa\nWhy does wine get overlooked during Summer? Avontuur Wine Estate weighs in Glamour South Africa\n（发布时间 2026-12-23 · 涉及 南非）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：南非。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Glamour South Africa报道：Why does wine get overlooked during Summer? Avontuur Wine Estate weighs in - Glamour South Africa\nWhy does wine get overlooked during Summer? Avontuur Wine Estate weighs in Glamour South Africa\n（发布时间 2026-12-23 · 涉及 南非）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：南非。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。",
       "title_zh": "Why does wine get overlooked during Summer? Avontuur Wine Estate weighs in - Glamour South Africa"
     },
     {
@@ -11105,7 +11338,7 @@
       "sample": false,
       "title_zh": "宁夏大学2人捧回“金桥奖” - 央广网",
       "excerpt_zh": "宁夏大学2人捧回“金桥奖” 央广网",
-      "summary_zh": "【内容摘要】据央广网报道：宁夏大学2人捧回“金桥奖” - 央广网\n宁夏大学2人捧回“金桥奖” 央广网\n（发布时间 2026-12-23 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据央广网报道：宁夏大学2人捧回“金桥奖” - 央广网\n宁夏大学2人捧回“金桥奖” 央广网\n（发布时间 2026-12-23 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-73e0f0ffbafa2713",
@@ -11132,7 +11365,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据WineNews报道：Fattoria dei Barbi opens the sale of the collection of Riserve di Brunello di Montalcino - WineNews\nFattoria dei Barbi opens the sale of the collection of Riserve di Brunello di Montalcino WineNews\n（发布时间 2026-12-23 · 涉及 蒙塔奇诺布鲁奈罗）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据WineNews报道：Fattoria dei Barbi opens the sale of the collection of Riserve di Brunello di Montalcino - WineNews\nFattoria dei Barbi opens the sale of the collection of Riserve di Brunello di Montalcino WineNews\n（发布时间 2026-12-23 · 涉及 蒙塔奇诺布鲁奈罗）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。",
       "title_zh": "Fattoria dei Barbi opens the sale of the collection of Riserve di Brunello di Montalcino - WineNews"
     },
     {
@@ -11154,7 +11387,7 @@
       "tier": "S1",
       "sample": false,
       "excerpt_zh": "《Decanter》杂志请全球18至29岁的年轻人就他们曾慷慨解囊购买的葡萄酒发表坦诚的意见，并询问是否物有所值。",
-      "summary_zh": "【内容摘要】据Decanter报道：Gen Z Wine Challenge: Nanna, 24\n《Decanter》杂志请全球18至29岁的年轻人就他们曾慷慨解囊购买的葡萄酒发表坦诚的意见，并询问是否物有所值。\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：2 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Decanter报道：Gen Z Wine Challenge: Nanna, 24\n《Decanter》杂志请全球18至29岁的年轻人就他们曾慷慨解囊购买的葡萄酒发表坦诚的意见，并询问是否物有所值。\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 时效性：3 天内发布，仍具参考价值。",
       "title_zh": "Gen Z Wine Challenge: Nanna, 24"
     },
     {
@@ -15100,7 +15333,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "德拉蒂特灰皮诺 2026",
-      "summary_zh": "【内容摘要】据Wine Pilot报道：德拉蒂特灰皮诺 2026\nThis is a Pinot Gris which sits very comfortably among the better examples found in this country. The team employ biodyn…\n（发布时间 2026-12-22）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Wine Pilot报道：德拉蒂特灰皮诺 2026\nThis is a Pinot Gris which sits very comfortably among the better examples found in this country. The team employ biodyn…\n（发布时间 2026-12-22）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-cf14bb9c4ce9de97",
@@ -15121,7 +15354,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "德拉蒂特酒庄黑皮诺葡萄酒 2024",
-      "summary_zh": "【内容摘要】据Wine Pilot报道：德拉蒂特酒庄黑皮诺葡萄酒 2024\nPinot Noir made in accordance with biodynamic principles, the colour is a russet/garnet. The nose reveals the aromas of…\n（发布时间 2026-12-22）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Wine Pilot报道：德拉蒂特酒庄黑皮诺葡萄酒 2024\nPinot Noir made in accordance with biodynamic principles, the colour is a russet/garnet. The nose reveals the aromas of…\n（发布时间 2026-12-22）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-0a4b85a982965924",
@@ -15148,7 +15381,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据WineMag Italia报道：Georgia, nasce la 34ª denominazione vinicola: Guriis Chkhaveri\nLa Georgia ha una nuova denominazione di origine. Si chiama Guriis Chkhaveri (გურიის ჩხავერი) e porta a 34 il numero dei…\n（发布时间 2026-12-22 · 涉及 格鲁吉亚）\n\n【uWine 专业分析】来源背景：WineMag Italia 发布的行业报道线索，引用前需核对原文。 涉及国家：格鲁吉亚。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据WineMag Italia报道：Georgia, nasce la 34ª denominazione vinicola: Guriis Chkhaveri\nLa Georgia ha una nuova denominazione di origine. Si chiama Guriis Chkhaveri (გურიის ჩხავერი) e porta a 34 il numero dei…\n（发布时间 2026-12-22 · 涉及 格鲁吉亚）\n\n【uWine 专业分析】来源背景：WineMag Italia 发布的行业报道线索，引用前需核对原文。 涉及国家：格鲁吉亚。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "Georgia, nasce la 34ª denominazione vinicola: Guriis Chkhaveri"
     },
     {
@@ -15171,7 +15404,7 @@
       "sample": false,
       "title_zh": "德拉蒂特丹魄酿酒葡萄葡萄酒 2024",
       "excerpt_zh": "一款令人印象深刻的丹魄葡萄酒，采用野生酵母进行开放式发酵，符合酒庄的生物动力学酿酒理念。呈血红色，边缘呈石榴红色，散发着红色水果、干香草、略带酸味的番茄、熟食肉类和茴香的丰富香气。",
-      "summary_zh": "【内容摘要】据Wine Pilot报道：德拉蒂特丹魄酿酒葡萄葡萄酒 2024\n一款令人印象深刻的丹魄葡萄酒，采用野生酵母进行开放式发酵，符合酒庄的生物动力学酿酒理念。呈血红色，边缘呈石榴红色，散发着红色水果、干香草、略带酸味的番茄、熟食肉类和茴香的丰富香气。\n（发布时间 2026-12-22）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Wine Pilot报道：德拉蒂特丹魄酿酒葡萄葡萄酒 2024\n一款令人印象深刻的丹魄葡萄酒，采用野生酵母进行开放式发酵，符合酒庄的生物动力学酿酒理念。呈血红色，边缘呈石榴红色，散发着红色水果、干香草、略带酸味的番茄、熟食肉类和茴香的丰富香气。\n（发布时间 2026-12-22）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-d483598596543d40",
@@ -15198,7 +15431,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Giles Pinot Noir 2025\nThe Giles Pinot Noir has long been a contender for the leading Pinot Noir made in the Adelaide Hills, and this latest re…\n（发布时间 2026-12-22 · 涉及 亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Giles Pinot Noir 2025\nThe Giles Pinot Noir has long been a contender for the leading Pinot Noir made in the Adelaide Hills, and this latest re…\n（发布时间 2026-12-22 · 涉及 亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "Henschke Giles Pinot Noir 2025"
     },
     {
@@ -15226,7 +15459,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Bursaria Pinot Noir 2025\nFor those not aware, which I suspect is most of us, the wine is not named after an embarrassing disease, but Bursuria is…\n（发布时间 2026-12-22 · 涉及 亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Bursaria Pinot Noir 2025\nFor those not aware, which I suspect is most of us, the wine is not named after an embarrassing disease, but Bursuria is…\n（发布时间 2026-12-22 · 涉及 亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "Henschke Bursaria Pinot Noir 2025"
     },
     {
@@ -15261,7 +15494,7 @@
       "tier": "S1",
       "sample": false,
       "excerpt_zh": "这款霞多丽来自该家族位于阿德莱德山脉的伦斯伍德葡萄园，采用有机和生物动力相结合的种植方式。发酵后，葡萄酒在法国橡木桶中陈酿，其中14%为新桶，71%为旧桶，其余15%在不锈钢桶中陈酿。",
-      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Croft Chardonnay 2025\n这款霞多丽来自该家族位于阿德莱德山脉的伦斯伍德葡萄园，采用有机和生物动力相结合的种植方式。发酵后，葡萄酒在法国橡木桶中陈酿，其中14%为新桶，71%为旧桶，其余15%在不锈钢桶中陈酿。\n（发布时间 2026-12-22 · 涉及 亨施克酒庄、法国）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 涉及国家：亨施克酒庄, 法国。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Croft Chardonnay 2025\n这款霞多丽来自该家族位于阿德莱德山脉的伦斯伍德葡萄园，采用有机和生物动力相结合的种植方式。发酵后，葡萄酒在法国橡木桶中陈酿，其中14%为新桶，71%为旧桶，其余15%在不锈钢桶中陈酿。\n（发布时间 2026-12-22 · 涉及 亨施克酒庄、法国）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 涉及国家：亨施克酒庄, 法国。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "Henschke Croft Chardonnay 2025"
     },
     {
@@ -15289,7 +15522,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Lomandra Chardonnay 2025\nPrue Henschke is internationally famous as a viticulturalist, so if anyone was going to bring the bushfire devastated vi…\n（发布时间 2026-12-22 · 涉及 亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Lomandra Chardonnay 2025\nPrue Henschke is internationally famous as a viticulturalist, so if anyone was going to bring the bushfire devastated vi…\n（发布时间 2026-12-22 · 涉及 亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "Henschke Lomandra Chardonnay 2025"
     },
     {
@@ -15318,7 +15551,7 @@
       "tier": "S1",
       "sample": false,
       "excerpt_zh": "这款葡萄酒由 95% 的梅洛和 5% 的赤霞珠混酿而成，葡萄来自 Hemschke 的伦斯伍德（阿德莱德山）葡萄园。该葡萄园采用有机和生物动力种植方式，葡萄藤在 2019 年 12 月遭遇毁灭性丛林大火后得以精心恢复。散发出碾碎的蓝黑色浆果芳香，结构感十足，",
-      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Abbotts Prayer 2024\n这款葡萄酒由 95% 的梅洛和 5% 的赤霞珠混酿而成，葡萄来自 Hemschke 的伦斯伍德（阿德莱德山）葡萄园。该葡萄园采用有机和生物动力种植方式，葡萄藤在 2019 年 12 月遭遇毁灭性丛林大火后得以精心恢复。散发出碾碎的蓝黑色浆果…\n（发布时间 2026-12-22 · 涉及 亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Abbotts Prayer 2024\n这款葡萄酒由 95% 的梅洛和 5% 的赤霞珠混酿而成，葡萄来自 Hemschke 的伦斯伍德（阿德莱德山）葡萄园。该葡萄园采用有机和生物动力种植方式，葡萄藤在 2019 年 12 月遭遇毁灭性丛林大火后得以精心恢复。散发出碾碎的蓝黑色浆果…\n（发布时间 2026-12-22 · 涉及 亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "Henschke Abbotts Prayer 2024"
     },
     {
@@ -15352,7 +15585,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Julius Riesling 2026\nHenschke’s reserve style Riesling, this is grown in the family’s Eden Valley vineyard, and despite a tricky growing seas…\n（发布时间 2026-12-22 · 涉及 伊甸谷、亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：Henschke Julius Riesling 2026\nHenschke’s reserve style Riesling, this is grown in the family’s Eden Valley vineyard, and despite a tricky growing seas…\n（发布时间 2026-12-22 · 涉及 伊甸谷、亨施克酒庄）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "Henschke Julius Riesling 2026"
     },
     {
@@ -15380,7 +15613,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：What makes a great wine merchant?\nWine merchants take the stage to see who will be crowned the best caviste in France.\n（发布时间 2026-12-22 · 涉及 法国）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：What makes a great wine merchant?\nWine merchants take the stage to see who will be crowned the best caviste in France.\n（发布时间 2026-12-22 · 涉及 法国）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "What makes a great wine merchant?"
     },
     {
@@ -15408,7 +15641,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Wine Pilot报道：Passel Estate Lot 71 Reserve Chardonnay 2024\nThe reserve is made from the best parcels of fruit, matured on lees in French barriques. Here we see a richness and pote…\n（发布时间 2026-12-22 · 涉及 法国）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：Passel Estate Lot 71 Reserve Chardonnay 2024\nThe reserve is made from the best parcels of fruit, matured on lees in French barriques. Here we see a richness and pote…\n（发布时间 2026-12-22 · 涉及 法国）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "Passel Estate Lot 71 Reserve Chardonnay 2024"
     },
     {
@@ -15429,7 +15662,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Wine Pilot报道：Passel Estate Syrah 2022\nThe 2022 Syrah is indicative of the classic year, with high toned perfume, great flavour development and excellent fresh…\n（发布时间 2026-12-22）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：3 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：Passel Estate Syrah 2022\nThe 2022 Syrah is indicative of the classic year, with high toned perfume, great flavour development and excellent fresh…\n（发布时间 2026-12-22）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：4 天内发布，仍具参考价值。",
       "title_zh": "Passel Estate Syrah 2022"
     },
     {
@@ -15748,7 +15981,7 @@
       "sample": false,
       "title_zh": "盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 - http://www.jingjiribao.cn/",
       "excerpt_zh": "盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 http://www.jingjiribao.cn/",
-      "summary_zh": "【内容摘要】据http://www.jingjiribao.cn/报道：盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 - http://www.jingjiribao.cn/\n盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 http://www.jingjiribao.cn/\n（发布时间 2026-12-21 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据http://www.jingjiribao.cn/报道：盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 - http://www.jingjiribao.cn/\n盒马鲜生宁夏首店签约落地银川 计划2027年“五一”前开业 http://www.jingjiribao.cn/\n（发布时间 2026-12-21 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-abaa95097b1f491d",
@@ -15783,7 +16016,7 @@
       "sample": false,
       "title_zh": "出色的麦克拉伦谷设拉子葡萄酒，新酒和陈酿",
       "excerpt_zh": "向澳大利亚及其他地区的设拉子葡萄酒爱好者发出响亮号召，无需开瓶器。",
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：出色的麦克拉伦谷设拉子葡萄酒，新酒和陈酿\n向澳大利亚及其他地区的设拉子葡萄酒爱好者发出响亮号召，无需开瓶器。\n（发布时间 2026-12-21 · 涉及 麦克拉伦谷、澳大利亚）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：麦克拉伦谷, 澳大利亚。建议关注该产区的最新法规和市场动态。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：出色的麦克拉伦谷设拉子葡萄酒，新酒和陈酿\n向澳大利亚及其他地区的设拉子葡萄酒爱好者发出响亮号召，无需开瓶器。\n（发布时间 2026-12-21 · 涉及 麦克拉伦谷、澳大利亚）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：麦克拉伦谷, 澳大利亚。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-297d47a7e2baf681",
@@ -15812,7 +16045,7 @@
       "sample": false,
       "title_zh": "厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ - 手机新浪网",
       "excerpt_zh": "厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ 手机新浪网",
-      "summary_zh": "【内容摘要】据手机新浪网报道：厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ - 手机新浪网\n厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ 手机新浪网\n（发布时间 2026-12-21 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据手机新浪网报道：厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ - 手机新浪网\n厦航飞机上空姐推荐的红酒，厦航跟宁夏贺兰神（宁夏）国际葡萄酒庄合作的项目。#红酒[超话]# ​ 手机新浪网\n（发布时间 2026-12-21 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-97139602af89f33c",
@@ -16075,7 +16308,7 @@
       "sample": false,
       "title_zh": "宁夏中部弧形山地首次发现岩画群 - 京报网",
       "excerpt_zh": "宁夏中部弧形山地首次发现岩画群 京报网",
-      "summary_zh": "【内容摘要】据京报网报道：宁夏中部弧形山地首次发现岩画群 - 京报网\n宁夏中部弧形山地首次发现岩画群 京报网\n（发布时间 2026-12-20 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据京报网报道：宁夏中部弧形山地首次发现岩画群 - 京报网\n宁夏中部弧形山地首次发现岩画群 京报网\n（发布时间 2026-12-20 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-fe4f8a33144cb81c",
@@ -16104,7 +16337,7 @@
       "sample": false,
       "title_zh": "伦敦人爱上辣味",
       "excerpt_zh": "尼克结识了一位出色的餐厅公关，她特别青睐那些正在改变伦敦口味的华人餐饮从业者。",
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：伦敦人爱上辣味\n尼克结识了一位出色的餐厅公关，她特别青睐那些正在改变伦敦口味的华人餐饮从业者。\n（发布时间 2026-12-20 · 涉及 中国）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：伦敦人爱上辣味\n尼克结识了一位出色的餐厅公关，她特别青睐那些正在改变伦敦口味的华人餐饮从业者。\n（发布时间 2026-12-20 · 涉及 中国）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-d5b6bd9cb19e9a01",
@@ -16126,7 +16359,7 @@
       "sample": false,
       "title_zh": "重拾乌克兰的葡萄酒历史",
       "excerpt_zh": "Drinklusive 学员 Natalia Pasichnyk 采访了《29个世纪：乌克兰葡萄酒的再发现史》的作者 Anna Yanchenko。",
-      "summary_zh": "【内容摘要】据Jancis Robinson报道：重拾乌克兰的葡萄酒历史\nDrinklusive 学员 Natalia Pasichnyk 采访了《29个世纪：乌克兰葡萄酒的再发现史》的作者 Anna Yanchenko。\n（发布时间 2026-12-20）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Jancis Robinson报道：重拾乌克兰的葡萄酒历史\nDrinklusive 学员 Natalia Pasichnyk 采访了《29个世纪：乌克兰葡萄酒的再发现史》的作者 Anna Yanchenko。\n（发布时间 2026-12-20）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-9be4d93affe824eb",

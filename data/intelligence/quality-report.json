@@ -1,17 +1,17 @@
 {
   "schema": "uwine.radar-quality.v1",
-  "generated_at": "2026-12-26T07:37:06Z",
+  "generated_at": "2026-12-26T09:54:35Z",
   "based_on": {
-    "latest_generated_at": "2026-12-26T07:36:43Z",
+    "latest_generated_at": "2026-12-26T09:54:17Z",
     "window_days": 7,
     "window_start": "2026-12-19",
     "window_end": "2026-12-26"
   },
   "totals": {
-    "items": 617,
+    "items": 626,
     "active_sources": 41,
-    "entities_tagged": 329,
-    "entity_coverage": 0.533
+    "entities_tagged": 334,
+    "entity_coverage": 0.534
   },
   "checks": {
     "duplicates": "pass",
@@ -30,7 +30,7 @@
     "threshold": 0.72
   },
   "dates": {
-    "valid": 617,
+    "valid": 626,
     "missing": 0,
     "invalid": 0,
     "future": 0,
@@ -38,11 +38,11 @@
     "issue_item_ids": []
   },
   "summaries": {
-    "complete": 617,
+    "complete": 626,
     "incomplete": 0,
     "completion_rate": 1.0,
     "min_length": 138,
-    "avg_length": 256,
+    "avg_length": 255,
     "required_sections": [
       "【内容摘要】",
       "【uWine 专业分析】"
@@ -51,10 +51,10 @@
   },
   "status_tier": {
     "status_distribution": {
-      "pending": 617
+      "pending": 626
     },
     "tier_distribution": {
-      "S1": 617
+      "S1": 626
     },
     "allowed_statuses": [
       "pending",
@@ -170,7 +170,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 13
+      "items": 14
     },
     "src-gnews-burgundy": {
       "source_id": "src-gnews-burgundy",
@@ -188,7 +188,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 68
+      "items": 69
     },
     "src-gnews-chile-wine": {
       "source_id": "src-gnews-chile-wine",
@@ -251,7 +251,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 49
+      "items": 50
     },
     "src-gnews-germany-wine": {
       "source_id": "src-gnews-germany-wine",
@@ -269,7 +269,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 38
+      "items": 41
     },
     "src-gnews-japan-wine": {
       "source_id": "src-gnews-japan-wine",
@@ -323,7 +323,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 10
+      "items": 11
     },
     "src-gnews-spain-wine": {
       "source_id": "src-gnews-spain-wine",
@@ -341,7 +341,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 25
+      "items": 26
     },
     "src-gnews-wine-awards": {
       "source_id": "src-gnews-wine-awards",
@@ -350,7 +350,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 4
+      "items": 3
     },
     "src-gnews-wine-climate": {
       "source_id": "src-gnews-wine-climate",
@@ -431,7 +431,7 @@
       "type_label": "发现源",
       "authority_level": "C",
       "domain": "news.google.com",
-      "items": 9
+      "items": 10
     },
     "src-jancis-robinson": {
       "source_id": "src-jancis-robinson",
@@ -440,7 +440,7 @@
       "type_label": "专业媒体",
       "authority_level": "B",
       "domain": "jancisrobinson.com",
-      "items": 9
+      "items": 10
     },
     "src-just-drinks": {
       "source_id": "src-just-drinks",
