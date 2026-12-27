@@ -1020,41 +1020,6 @@
       "summary_zh": "【内容摘要】据Women.com报道：Charlize Theron Proves A Red Lip & Burgundy Nail Combo Looks Stunning If You Have Pale Skin - Women.com\nCharlize Theron Proves A Red Lip & Burgundy Nail Combo Looks Stunning If You Have Pale Skin Women.com\n（发布时间 2026-12-26 · 涉及 勃艮第\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-085323091f9d8a52",
-      "content_hash": "085323091f9d8a522ddc22200e9e16bfdfb472f8ac9cb036e2dc06304121302a",
-      "source_id": "src-gnews-australia-wine",
-      "publisher": "Vinetur",
-      "title": "French Wine Shipments to the U.S. Rose 10% by Volume Through October - Vinetur",
-      "summary_excerpt": "French Wine Shipments to the U.S. Rose 10% by Volume Through October Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjJWMUs2eTdEWGIyWV9IclhkaG1ra0dVSzBLLVZrWnZnVVFxR094M3dEYzBjcm1NTmgxcnlaTkNpRHl4NlZIV0JpaXRhVnphbUF3WGNqaG5JejA0ODJFVlVRQklzUEZYYV9KYlloZGtGdjg1Mk1TUUNBdFBXSTMtckhONzViQXdvbmJlQlJZZjZxY3daUm1Ed2N1dEZtWTR2RUxqVEE5VkJtNmhzVE16NG9R0gG3AUFVX3lxTE5RVlBnOERxemg3NXNFajNicklZUWtIWjVhT1FsR0gzUDZJSTg4Q1JvNE5acUZ5QnZkWWxiNEgybzJNcWY4dWFLc2pGT1FrRkwwcjFHUGZzRVI3Um9Nay1CcWVDZDA5UHFTZkQzcnlxZmVpMHlwanduTktnWjhGeGtKVUpJX0IxcUk3VlhLUlpCXzlZXzJPc0ZZVHE2U2VoTnRVN1M2bzB1WFNWQVZCVXVzc00tQkl6VQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjJWMUs2eTdEWGIyWV9IclhkaG1ra0dVSzBLLVZrWnZnVVFxR094M3dEYzBjcm1NTmgxcnlaTkNpRHl4NlZIV0JpaXRhVnphbUF3WGNqaG5JejA0ODJFVlVRQklzUEZYYV9KYlloZGtGdjg1Mk1TUUNBdFBXSTMtckhONzViQXdvbmJlQlJZZjZxY3daUm1Ed2N1dEZtWTR2RUxqVEE5VkJtNmhzVE16NG9R0gG3AUFVX3lxTE5RVlBnOERxemg3NXNFajNicklZUWtIWjVhT1FsR0gzUDZJSTg4Q1JvNE5acUZ5QnZkWWxiNEgybzJNcWY4dWFLc2pGT1FrRkwwcjFHUGZzRVI3Um9Nay1CcWVDZDA5UHFTZkQzcnlxZmVpMHlwanduTktnWjhGeGtKVUpJX0IxcUk3VlhLUlpCXzlZXzJPc0ZZVHE2U2VoTnRVN1M2bzB1WFNWQVZCVXVzc00tQkl6VQ?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-26T15:54:15Z",
-      "captured_at": "2026-12-26T21:47:04Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-france",
-          "name_zh": "法国",
-          "name_en": "France",
-          "matched": "French"
-        },
-        {
-          "id": "country-us",
-          "name_zh": "美国",
-          "name_en": "United States",
-          "matched": "U.S."
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "截至10月，法国葡萄酒对美国的出口量增长了10% - Vinetur",
-      "excerpt_zh": "截至10月，法国葡萄酒对美国的出口量增长了10% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：截至10月，法国葡萄酒对美国的出口量增长了10% - Vinetur\n截至10月，法国葡萄酒对美国的出口量增长了10% Vinetur\n（发布时间 2026-12-26 · 涉及 法国、美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国, 美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-8b7d597b90ad4a04",
       "content_hash": "8b7d597b90ad4a049268e5e7b26b891e0e77df8b4ed67611cee3cb8a04f13daa",
       "source_id": "src-gnews-us-wine",
@@ -1933,28 +1898,6 @@
       "title_zh": "越南连续第二个月成为日本最大麦芽啤酒供应国 - Vinetur",
       "excerpt_zh": "越南连续第二个月成为日本最大麦芽啤酒供应国 Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：越南连续第二个月成为日本最大麦芽啤酒供应国 - Vinetur\n越南连续第二个月成为日本最大麦芽啤酒供应国 Vinetur\n（发布时间 2026-12-26 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-423d8a23d4263d0b",
-      "content_hash": "423d8a23d4263d0b0cd90f4234c2274e973bd3e8e00be9936ee073120e15286c",
-      "source_id": "src-gnews-france-wine",
-      "publisher": "Vinetur",
-      "title": "Carlsberg India Shares Close 18.54% Above Their Offer Price in Market Debut - Vinetur",
-      "summary_excerpt": "Carlsberg India Shares Close 18.54% Above Their Offer Price in Market Debut Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHU3S2Ztb0dXSXVjR3BVY0JDR2ZjdmF0NEZvaVhVaXVSUjVwb3NTT1dMWnJfa1lXcmZtWlhGX2VKMjlucmhNMzZhdHhpSEJ2Q0JRX0FnNFpfSm5ENS1rVUlvUURKTDViQ1dveWZuZkFYSFplVXpDcmtSd3FiMVJ5SkJWMVN0cnFkTlhIVVQ3NVZmSkpwXzFaaTc0MTd6b2dlcXYwRHM4WXpXQXVfbHpJdGRSMHhZUU1IMUdxctIBwgFBVV95cUxOaUNUbjRFd0ZORVQ3OVYzSG81ZVZqZGxiSFc4bzVDNTF1Mnh6amRkWkZ0N0UtbXdoUFpmcmpIN2NlZVFTYldpOHIzcXh0SE9ZVkhqZFBlMzFiV21nMEY3b0dHeU8wMjV5YWJaVTVLbmlrN2Ffci1KVGNkSTMtRnZsd2dIZEVTVGVzZVJMMTZrNGJKUUxpUnhER256T0d5NDhWTENJMmZoMEM4V3laMno2V0ZiUEY0Z2dkNUJuVEd6ZjhiQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHU3S2Ztb0dXSXVjR3BVY0JDR2ZjdmF0NEZvaVhVaXVSUjVwb3NTT1dMWnJfa1lXcmZtWlhGX2VKMjlucmhNMzZhdHhpSEJ2Q0JRX0FnNFpfSm5ENS1rVUlvUURKTDViQ1dveWZuZkFYSFplVXpDcmtSd3FiMVJ5SkJWMVN0cnFkTlhIVVQ3NVZmSkpwXzFaaTc0MTd6b2dlcXYwRHM4WXpXQXVfbHpJdGRSMHhZUU1IMUdxctIBwgFBVV95cUxOaUNUbjRFd0ZORVQ3OVYzSG81ZVZqZGxiSFc4bzVDNTF1Mnh6amRkWkZ0N0UtbXdoUFpmcmpIN2NlZVFTYldpOHIzcXh0SE9ZVkhqZFBlMzFiV21nMEY3b0dHeU8wMjV5YWJaVTVLbmlrN2Ffci1KVGNkSTMtRnZsd2dIZEVTVGVzZVJMMTZrNGJKUUxpUnhER256T0d5NDhWTENJMmZoMEM4V3laMno2V0ZiUEY0Z2dkNUJuVEd6ZjhiQQ?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-26T14:17:27Z",
-      "captured_at": "2026-12-26T21:47:04Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "嘉士伯印度公司股票在上市首日收盘价较发行价高出18.54% - Vinetur",
-      "excerpt_zh": "嘉士伯印度在上市首日收盘时股价较发行价高出18.54% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：嘉士伯印度公司股票在上市首日收盘价较发行价高出18.54% - Vinetur\n嘉士伯印度在上市首日收盘时股价较发行价高出18.54% Vinetur\n（发布时间 2026-12-26）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-5aa12fa69bee8271",
@@ -3357,35 +3300,6 @@
       "sample": false,
       "title_zh": "'Ha Jung-woo wine' draws long lines in Seongsu-dong, with art and merchandise on display [Real Log M] - 머니투데이",
       "summary_zh": "【内容摘要】据머니투데이报道：'Ha Jung-woo wine' draws long lines in Seongsu-dong, with art and merchandise on display [Real Log M] - 머니투데이\n'Ha Jung-woo wine' draws long lines in Seongsu-dong, with art and merchandise on display [Real Log M] 머니투데이\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-00f39426aeb9a4b2",
-      "content_hash": "00f39426aeb9a4b228ebab5ef74c39c3588842f669fd9543cb8f5b69bc37e475",
-      "source_id": "src-gnews-champagne",
-      "publisher": "Chosunbiz",
-      "title": "Gosset Extra Brut reflects Champagne's evolution from still wine to luxury - Chosunbiz",
-      "summary_excerpt": "Gosset Extra Brut reflects Champagne's evolution from still wine to luxury Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjYW9Xb1ZHQmtSajdPV0ptTXpKSGFMSEFfYk9feFF0cEZEZWpZbUdaZmhEbGVFQWJkM0ZKbTBMWWRGdXktSGdnd1FLUjhlOUl1ek5kV0c3bW9EZWpvbjREbUdjZWlxeTh5VW00UjFzYkZfYkZZRDRLLXEtbFpLMG_SAZMBQVVfeXFMTWZ0cWJobkVDazA0N0I0SlRSQkF2MEs4SXBtaWFPcEwwSXJhNWdVX1RyQndpdmdQakxHOHF4MnhnUVNXTGg0VU5fVGwteGl3aHpMRGltT1hsYWttWUV3Ri1vWC0yYkpmU1BYQUxmTWNjMmtBV2M4YUU0d29MRHhOMVlpUXZpY2QybFlVSHlyd3BTd3Jn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjYW9Xb1ZHQmtSajdPV0ptTXpKSGFMSEFfYk9feFF0cEZEZWpZbUdaZmhEbGVFQWJkM0ZKbTBMWWRGdXktSGdnd1FLUjhlOUl1ek5kV0c3bW9EZWpvbjREbUdjZWlxeTh5VW00UjFzYkZfYkZZRDRLLXEtbFpLMG_SAZMBQVVfeXFMTWZ0cWJobkVDazA0N0I0SlRSQkF2MEs4SXBtaWFPcEwwSXJhNWdVX1RyQndpdmdQakxHOHF4MnhnUVNXTGg0VU5fVGwteGl3aHpMRGltT1hsYWttWUV3Ri1vWC0yYkpmU1BYQUxmTWNjMmtBV2M4YUU0d29MRHhOMVlpUXZpY2QybFlVSHlyd3BTd3Jn?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-25T21:00:00Z",
-      "captured_at": "2026-12-26T21:47:04Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-champagne",
-          "name_zh": "香槟",
-          "name_en": "Champagne",
-          "matched": "Champagne"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "Gosset 特级干型香槟彰显了香槟从静止葡萄酒到奢华酒品的演变历程 - 朝鲜日报",
-      "excerpt_zh": "高雪特特级干型香槟彰显了香槟从静止葡萄酒到奢华香槟的演变历程 Chosunbiz",
-      "summary_zh": "【内容摘要】据Chosunbiz报道：Gosset 特级干型香槟彰显了香槟从静止葡萄酒到奢华酒品的演变历程 - 朝鲜日报\n高雪特特级干型香槟彰显了香槟从静止葡萄酒到奢华香槟的演变历程 Chosunbiz\n（发布时间 2026-12-25 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-875885f3f1d7523e",

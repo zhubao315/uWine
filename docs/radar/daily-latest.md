@@ -1,42 +1,42 @@
-# Wine Radar 每日情报 — 2026-12-26
+# Wine Radar 每日情报 — 2026-12-27
 
-> Generated: 2026-12-26T21:47:04Z · 状态：采集线索 · 本报告不构成购买、采购或投资建议。
+> Generated: 2026-12-27T05:41:27Z · 状态：采集线索 · 本报告不构成购买、采购或投资建议。
 
 ## 来源状态
 
 - ✅ src-decanter: fetched 50, new 0
 - ✅ src-gnews-argentina-wine: fetched 0, new 0
-- ✅ src-gnews-australia-wine: fetched 13, new 2
-- ✅ src-gnews-bordeaux: fetched 10, new 3
-- ✅ src-gnews-burgundy: fetched 15, new 1
-- ✅ src-gnews-champagne: fetched 62, new 9
-- ✅ src-gnews-chile-wine: fetched 11, new 3
-- ✅ src-gnews-cn-ningxia: fetched 8, new 0
-- ✅ src-gnews-cn-wine: fetched 32, new 5
-- ✅ src-gnews-cn-wine-market: fetched 11, new 4
-- ✅ src-gnews-cn-winery: fetched 11, new 0
-- ✅ src-gnews-cn-xinjiang: fetched 1, new 0
-- ✅ src-gnews-france-wine: fetched 59, new 13
-- ✅ src-gnews-germany-wine: fetched 2, new 0
-- ✅ src-gnews-italy-wine: fetched 55, new 0
-- ✅ src-gnews-japan-wine: fetched 19, new 1
-- ✅ src-gnews-napa: fetched 11, new 3
-- ✅ src-gnews-natural-wine: fetched 20, new 1
-- ✅ src-gnews-nz-wine: fetched 16, new 0
-- ✅ src-gnews-portugal-wine: fetched 2, new 0
-- ✅ src-gnews-southafrica-wine: fetched 26, new 0
-- ✅ src-gnews-spain-wine: fetched 18, new 0
-- ✅ src-gnews-us-wine: fetched 60, new 4
-- ✅ src-gnews-wine-awards: fetched 1, new 0
-- ✅ src-gnews-wine-climate: fetched 12, new 3
+- ✅ src-gnews-australia-wine: fetched 21, new 5
+- ✅ src-gnews-bordeaux: fetched 8, new 1
+- ✅ src-gnews-burgundy: fetched 16, new 1
+- ✅ src-gnews-champagne: fetched 60, new 6
+- ✅ src-gnews-chile-wine: fetched 14, new 3
+- ✅ src-gnews-cn-ningxia: fetched 9, new 0
+- ✅ src-gnews-cn-wine: fetched 31, new 5
+- ✅ src-gnews-cn-wine-market: fetched 11, new 1
+- ✅ src-gnews-cn-winery: fetched 12, new 4
+- ✅ src-gnews-cn-xinjiang: fetched 0, new 0
+- ✅ src-gnews-france-wine: fetched 59, new 11
+- ✅ src-gnews-germany-wine: fetched 3, new 0
+- ✅ src-gnews-italy-wine: fetched 58, new 4
+- ✅ src-gnews-japan-wine: fetched 23, new 4
+- ✅ src-gnews-napa: fetched 10, new 3
+- ✅ src-gnews-natural-wine: fetched 23, new 2
+- ✅ src-gnews-nz-wine: fetched 20, new 2
+- ✅ src-gnews-portugal-wine: fetched 5, new 0
+- ✅ src-gnews-southafrica-wine: fetched 22, new 0
+- ✅ src-gnews-spain-wine: fetched 17, new 3
+- ✅ src-gnews-us-wine: fetched 61, new 2
+- ✅ src-gnews-wine-awards: fetched 3, new 0
+- ✅ src-gnews-wine-climate: fetched 13, new 3
 - ✅ src-gnews-wine-es: fetched 0, new 0
-- ✅ src-gnews-wine-export: fetched 23, new 3
-- ✅ src-gnews-wine-harvest: fetched 0, new 0
-- ✅ src-gnews-wine-market: fetched 30, new 7
+- ✅ src-gnews-wine-export: fetched 24, new 5
+- ✅ src-gnews-wine-harvest: fetched 1, new 0
+- ✅ src-gnews-wine-market: fetched 24, new 2
 - ✅ src-gnews-wine-pt: fetched 0, new 0
 - ✅ src-gnews-wine-tech: fetched 0, new 0
-- ✅ src-google-news-china-wine: fetched 32, new 0
-- ✅ src-google-news-ningxia: fetched 8, new 1
+- ✅ src-google-news-china-wine: fetched 31, new 0
+- ✅ src-google-news-ningxia: fetched 9, new 3
 - ✅ src-jancis-robinson: fetched 25, new 0
 - ✅ src-just-drinks: fetched 10, new 0
 - ✅ src-oiv: fetched 10, new 0
@@ -47,521 +47,569 @@
 - ✅ src-wine-pilot: fetched 12, new 0
 - ✅ src-winefolly: fetched 100, new 0
 - ✅ src-winemag: fetched 10, new 0
-- ✅ src-winemag-italy: fetched 10, new 1
+- ✅ src-winemag-italy: fetched 10, new 0
 
-## 新条目（64）
+## 新条目（70）
 
-### [src-gnews-wine-climate] Discover the best of Australian summer wines - Cranbourne Star News
+### [src-gnews-burgundy] Why I buy the best winemakers’ cheapest wines - Financial Times
 
-- 发布时间: 2026-12-26T21:05:03Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Cranbourne Star News · [原文链接](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZFJveFB4dElabFYtdjk4LXFmZ3F2ZUs0TnlfUV95bTRjZ3hubldvblJzMW9aNC1UanRYRE9LWUIyTzY1WFZQRlF2eTM4aktaOXF1NUd2OGxidTU0aHFaSXlBWFA4RVNCZnlRUHhsYUpDT1JnYTZUMEJGR3BZS3laOS1TcWNxMWhLbUFaY29lMllyakdWTjBKcEhyb2lXZ1VxSEw3ZFVQYTQ?oc=5)
-- 摘要（源提供）: Discover the best of Australian summer wines Cranbourne Star News
+- 发布时间: 2026-12-27T05:00:11Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Financial Times · [原文链接](https://news.google.com/rss/articles/CBMicEFVX3lxTE1kWUZiX01JdmM3ejYyV1JfaG1MbjY2anNhN1gtRUhRZGN2SlpMRHNybzdYTk9ac3l4YnIxZnhsYzdGSVUtMUNCcFBYRGVzLUt2TjNNaThTcmZsa0lwZDNFWEdwWk1EMDRNeWtvS3pBRDA?oc=5)
+- 摘要（源提供）: Why I buy the best winemakers’ cheapest wines Financial Times
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-7012d960c7a3a7dd`
+
+### [src-gnews-japan-wine] Godzilla gets his own wine in Japan — and it spent 143 days ‘listening’ to his original movie soundtrack - Malay Mail
+
+- 发布时间: 2026-12-27T04:56:31Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Malay Mail · [原文链接](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSHp3dzJvbHpTTVZsZ0lwSGcwN21ucEFqNXVaUjNtUE9hT2JXNEc0TDI2ZnN5Vkh3cm1TN2dnMzF0b2UtS2xacXBXaW9aaEN1OUJRb3hrdHpGamp2Uy1UNER4OEdMeUYzM1lweHdSc3RIVzZWcHJ0T0xmRWE0a1FENVo1LUJXanFDNEZSSDhyZVkyTnBDTXRhRkN0bUpaVlJsQmtGMmJNd1VOaklWYlgyMmpNMGw5T28tMVBrRmtQOEwwd0xvcTBZQ0sxNVV0RGdGY1VLYnc4QV8zMWFNRlYwaG1QdXc3b05RdWo0THlR0gHzAUFVX3lxTFBxd0Jla2JZd2thb3VYczhiSGFic0wtNlUyTVd5QzgzSXlMWEEwU2swM19mcnJ0cWFyWDdRVlNmeHBUNjJLLWtOcXhiWnR2TXVfOFU3dWxobFc4ZXBZM0VRTFgyT2t0d0QxR19Wb1ZmZVZxV0FmRHhIUlJRTlYwcEQ4eXhkckZQNkRwQUVsd3RLdVM2azI0NmExZ0NzRy1ncXFDN3E0ZkFJYUdRZjk2Ny1mSjNvTEI4aTlZQzE5cDVLMmdITDJTSm50Mmo5YjJ5YVJiak0zWkVXSEpnUkRIODhsVlB0R0lKOENmeDI2ZkxobHNEYw?oc=5)
+- 摘要（源提供）: Godzilla gets his own wine in Japan — and it spent 143 days ‘listening’ to his original movie soundtrack Malay Mail
+- 关联实体: 日本
+- 状态: S1 信息动态线索 · item_id: `intel-3981598a1a9e1684`
+
+### [src-gnews-japan-wine] Wine Aged with ‘Godzilla’ Music, Made in Composer’s Hometown, Goes on Sale - The Japan News
+
+- 发布时间: 2026-12-27T04:37:49Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: The Japan News · [原文链接](https://news.google.com/rss/articles/CBMidkFVX3lxTE1vaG9XQlJJSEVUX3JXQ0JaZTFMai01ekZuSXVJQlRHTVpDZ0xWREZ3QzZmZjZjbVZSaS04cFZBWnpKVTVfYUZoUmxOeEdfY2JhYy1nWDZGQWxDcHFxMGFmbGMwQXAxWEU2MDk4b1BaZmdwWHRNcnc?oc=5)
+- 摘要（源提供）: Wine Aged with ‘Godzilla’ Music, Made in Composer’s Hometown, Goes on Sale The Japan News
+- 关联实体: 日本
+- 状态: S1 信息动态线索 · item_id: `intel-855cf4764217169b`
+
+### [src-gnews-france-wine] Riesling, one of the world’s most versatile white grape varieties - EL PAÍS English
+
+- 发布时间: 2026-12-27T04:00:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: EL PAÍS English · [原文链接](https://news.google.com/rss/articles/CBMitwFBVV95cUxNT19IWTA2eGlsT2hRNVVHbURvbG9hNy1NSkNpNXpoTkswM1pfU0IycXpFVTdmdGhfVHBMRlhyQnJEM3JFTkZ2WV9hOS1fT09JMDl3OW9LTEN1U2pwc0xoRmFWZWcyVnNsbC1zYjY2YWIxSjdVdXlLbElRZUQzWmVqM05faDJuMzEwaXRiVEdJc0k5enY2bi1TYmhnWkpTeXFuNnB0ZV9EUDQ4SklfSXBUM1FGcnNWRU3SAcsBQVVfeXFMUDFkU1FoVlZHcm9JVDdnX2hDSTBKVVE1a1Rnenh3R0NqU3pYdEotdHZNUC1NbDkzQnd1Q2pzOUpFUDI4M0VXUWVEdVZKN29QeERfRTd6dnF4YUVjUUg5VDZNQXFjNWhJTDlnNXhNWnV1cXNKVWlZbmJNSmgwYzU1ZlpRcWJyaWVKbWJjSi1iZFFHWUxmbDhVemphMDk0Qy1hcENfeVE1b3JQOXk5YjBTNW9EMXBEWWZ0YWU4UW13TW5RWFJwSnFJMm1oeTQ?oc=5)
+- 摘要（源提供）: Riesling, one of the world’s most versatile white grape varieties EL PAÍS English
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-4d543f3faa66b6c3`
+
+### [src-gnews-bordeaux] Wine expert's guide to affordable alternatives to the world's most expensive bottles - Somerset Live
+
+- 发布时间: 2026-12-27T02:13:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Somerset Live · [原文链接](https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2drTHVDWWk2ekR1YUVNN2RFd0ZUQ2ZxdF9CTVRYVDY4bkQ1RndRajBnbDdad0tFRjVzTV8wZm8xQlZucGROdUo4TVVpVlFmenhMYmpLMVktd1VDazdXSUttU2ZoNFNoUm1lamRibktWalR4UG9HX1hIRGZWYnc4NUUyTnBFZlVlRzRYVzFTdjlGaHhFQVQ2S1ZJUUpERjN6dUctZw?oc=5)
+- 摘要（源提供）: Wine expert's guide to affordable alternatives to the world's most expensive bottles Somerset Live
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-0d5bcb77f1044206`
+
+### [src-gnews-australia-wine] ‘The one and only’: SA’s ‘greatest’ wine writer mourned - Adelaide Now
+
+- 发布时间: 2026-12-27T02:06:54Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Adelaide Now · [原文链接](https://news.google.com/rss/articles/CBMilAJBVV95cUxPYW4yV0g3ZGtNb2VBVjJ2ZVVyU3VXWXJ1aERUckhDSkpqQlRFZ09LVjRETEh4ckNHb1JTOFVGUC1SZlE4NEZTd21ub3NOVjdraUpidlFfRVVqQ1JRX1BrTjZ4Q0xnSFlNRU5GVS1GWFFlXy1TSGMwTHktT09KaFJWalJadThDbHA3MzAtcDl1RGFNN0pSbjctVVRsOGd3azd1QmNsWDFxZDUzXzVMVjhSc0d3WUM1VVV5SnA4N0JaclR4d3NYc0lkSm1pYUM4dEpKa0k1VXJHbzlHUS1SSUhuRG42QWNUNXFuM1B6NEJxMlZCaXhVR1BBcXVtZ3VoQXpreTF6T21DMlY5ejVXXzdxZ3luYmQ?oc=5)
+- 摘要（源提供）: ‘The one and only’: SA’s ‘greatest’ wine writer mourned Adelaide Now
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-c9087ddd34e19a87`
+
+### [src-gnews-cn-wine] 大好河山vlog | 打卡世界葡萄酒之窗 一杯品风土 一窗阅山河 - 搜狐网
+
+- 发布时间: 2026-12-27T02:03:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: 搜狐网 · [原文链接](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR24zLVJkUVR4eURJOVBYTDRULUVtNEJRSUhWRllNVC0wMUU3VUx5MnQ1akZMMklZZ1JzNHpNRFh6aXhMSXNnYlNhZkY1SzVTVWc0SmM2WWNZd1lrMDZPa216bzAydGlDSlhHZHo3a3lWUVI3VjdEVzZvS1ZKVlhEanBRcGdrOHNKWDVFbg?oc=5)
+- 摘要（源提供）: 大好河山vlog | 打卡世界葡萄酒之窗 一杯品风土 一窗阅山河 搜狐网
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-ed41ca1d3695d552`
+
+### [src-gnews-australia-wine] 2026 Year in Review: Tasty food and wine stories to sink your teeth into - About Regional
+
+- 发布时间: 2026-12-27T01:19:33Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: About Regional · [原文链接](https://news.google.com/rss/articles/CBMirAFBVV95cUxORF9NcTJVelNUeHBkMWxHc01pcktkenM1aUdLQVpQVktJLWV5NWRZVWd3NWxYZzZyd0phTHFsNnhpYXJnV0lJN0pGRm1qMXVfTTlJMEk1cWZTU3hIcHUzR3AwbG1SYnRpb2g1dW5yM0U0SlYwcldmSGhYLWZDRUtyRl9mWFB3TDVKSTQ4RnZoR0dfaklvTW5nblA3Ujk3c3BYX2NFUU9NdlhUNnhZ?oc=5)
+- 摘要（源提供）: 2026 Year in Review: Tasty food and wine stories to sink your teeth into About Regional
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-063d80fbed89d95f`
+
+### [src-gnews-champagne] Summer series: Champagne, caviar and the politics of pairings - Drinks Trade
+
+- 发布时间: 2026-12-27T01:17:52Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Drinks Trade · [原文链接](https://news.google.com/rss/articles/CBMinAFBVV95cUxQc01mTzZ5RlJZaWgzM0J6UHh1NHl5dTJrZmVWSDRxQ3ItRWM0WExLbGo3SHAyaGhpd1VYMmtTSFplZGpPdTVPU3RvVllvOHM2U1FrdTZ5eV9QWTgyVm1INllEUTNXZFNhcGxfZGJpeVR5SnZ0RWtsVDVvWGoySE5ORlZPVzlCVHRyUFl2TVdBWnhiRDFud2c2bkVjQm4?oc=5)
+- 摘要（源提供）: Summer series: Champagne, caviar and the politics of pairings Drinks Trade
+- 关联实体: 香槟
+- 状态: S1 信息动态线索 · item_id: `intel-6b6101ed490f944a`
+
+### [src-gnews-italy-wine] What sparkling wines to buy for the year-end party - The Japan Times
+
+- 发布时间: 2026-12-26T23:15:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: The Japan Times · [原文链接](https://news.google.com/rss/articles/CBMijwFBVV95cUxOX1NoMGJXMUpiTkFybFEwcHpaOGRCUUhSUkpJakwwUkFNanRvTEJ1UEMzbV9BNDNyUWR0c2tua3dxVGF4RzhwX1ROQjhGQlF5MmlZSkFQbHE5RFc2M0Z2TVRCZXlYb3R6TndDeE5OTnlmNUp6NjJUeWVQeExzY3d2dXBSU05VWnpweWllc01VNA?oc=5)
+- 摘要（源提供）: What sparkling wines to buy for the year-end party The Japan Times
+- 关联实体: 日本
+- 状态: S1 信息动态线索 · item_id: `intel-794fe8d1d15f7414`
+
+### [src-gnews-natural-wine] This French Village Has Centuries-old Vineyards, Historic Estates, and Provençal Charm Without the Crowds - Travel + Leisure
+
+- 发布时间: 2026-12-26T22:55:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Travel + Leisure · [原文链接](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vOXlRSVJZaUg1YV9CSVBMelkyTTZhcjRFZnE3NGYyYTg2SzV2QmJQTjZjT3l1VTQwWTVuOVlYckl2Z2U5dDJIM05yQkJwcDEwOG9uM0JVc3QxVE8tdTVuYnFLMGE4bTRCOXhiTjdFaUNfY3V5N0xZ?oc=5)
+- 摘要（源提供）: This French Village Has Centuries-old Vineyards, Historic Estates, and Provençal Charm Without the Crowds Travel + Leisure
+- 关联实体: 法国
+- 状态: S1 信息动态线索 · item_id: `intel-3f3c797db3a8c1e9`
+
+### [src-gnews-us-wine] Scallops, Fisherman's Stew And Free Bites From The Chef Make This Wine Country Portuguese Hideaway Worth The Drive - Fast Food Club
+
+- 发布时间: 2026-12-26T22:33:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Fast Food Club · [原文链接](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0hnb3BVcXRydXBZZ1E0RnU5eXBsTTNzUnNqa2l1NVVaenZVMVYxQ0swSmNYOWtpZk1BN1BLU0RKUUl6eFp4U0F5SHc2UG05MFV0ZUhMRS1CM0ptcEl0OGxpdXpnN0NXWTlBbXlGOFp0WnhSdWFtbmtGUERueW1CdTVaNjQ5SXNGWG4yT19WX0ZRakhtTk5QVDJBX2w0Z0ZpZmR5aDh1SVlXLVpRYW03aG9DMjlXVnNyc014MVRzbG9yaVRsLW9CNUVqbExGVzFFWEFoRUVjdw?oc=5)
+- 摘要（源提供）: Scallops, Fisherman's Stew And Free Bites From The Chef Make This Wine Country Portuguese Hideaway Worth The Drive Fast Food Club
+- 关联实体: 葡萄牙
+- 状态: S1 信息动态线索 · item_id: `intel-2b4ba343a691cec5`
+
+### [src-gnews-australia-wine] Discover the best of Australian summer wines - Northern | Star Weekly
+
+- 发布时间: 2026-12-26T21:02:22Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Northern | Star Weekly · [原文链接](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEt6bTBvZ2hvdzFmb2hmLTZ0UkJkWndQRS1ZZkJyc2dCRVdQMnNheGZrMmpJQlRiR1J1MnZ1VEtlSTNEaXZ0YVFCWmk0dEMzbEdMVFEtek1JZTlwSDBnOHhmOGhuZmNvRU1LUDBEQ292SVJNamM5eFFHQ3pRVEIwYTdKTGNGYmVIa0l4d00tdXE?oc=5)
+- 摘要（源提供）: Discover the best of Australian summer wines Northern | Star Weekly
 - 关联实体: 澳大利亚
-- 状态: S1 信息动态线索 · item_id: `intel-6304863a059a1c12`
+- 状态: S1 信息动态线索 · item_id: `intel-aba988aaf1cf778a`
 
-### [src-gnews-us-wine] What A Napa Valley Vineyard Worker Earns - WorldAtlas
+### [src-gnews-napa] What A Napa Valley Vineyard Worker Earns - WorldAtlas
 
-- 发布时间: 2026-12-26T20:45:00Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T20:45:00Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: WorldAtlas · [原文链接](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWRwQUNuUGd0WHI2T0NWRGJOcXNPTV9lZnNrdGpDU0pvN3VUZExhbjdPV3gxdnVQOGJzWmwtNjVULXFFSzkyVXdXWnQweHFQY2JOdFA3TWV1R19uSnZFT0NCY0tPbFM0ZUhMNmtYZW1GVl9pOGhEMlJ3Y0sxcXBFZklSVjFJbUU?oc=5)
 - 摘要（源提供）: What A Napa Valley Vineyard Worker Earns WorldAtlas
 - 关联实体: 纳帕谷
-- 状态: S1 信息动态线索 · item_id: `intel-6b0aa130b62d2499`
+- 状态: S1 信息动态线索 · item_id: `intel-ae647cc6565d55ed`
 
-### [src-gnews-australia-wine] The Devil Wears Prada is screening under the stars at a McLaren Vale winery - Glam Adelaide
+### [src-gnews-italy-wine] Major wine theft in Italy: Who stole 30.000 bottles from a prestigious winery? - vijesti.me
 
-- 发布时间: 2026-12-26T18:07:01Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Glam Adelaide · [原文链接](https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1VaWFI1YlNNNEN3YTlxT193TGNYcnlZdVNHNlZxUDB4Ri12VWFKcWZib3RFaFdNcVVhYVZJQUFHSTFMY2RwT1h4dEdMb3NMYU5DeFcxVDNqVVpudG1QSFFiby1hQS1lbURqTy1RcVlsbmVqS1VVU29SNFF6WS1kT1R1STNjdWZwUlZwR1RFMUpINzRXYmprUmM4WGRoOHQyemVCSTRYcw?oc=5)
-- 摘要（源提供）: The Devil Wears Prada is screening under the stars at a McLaren Vale winery Glam Adelaide
-- 关联实体: 麦克拉伦谷
-- 状态: S1 信息动态线索 · item_id: `intel-76f0608a4c4fe602`
+- 发布时间: 2026-12-26T19:55:09Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: vijesti.me · [原文链接](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSE4tRlU3bkEyR1hDSTRKUXhFLXNuOTRtZE9lX2syd3U2R1pvYXVnV2RjclpJa1JMb2JYWGx6dUEyUFBPcW10c0d5Nl9RdnNXSVNjRTFYV2MwcFY3c0lpUDREdlZ5QlBwRC1OQWdPV0pVS0VMZkh1RGtULTE3SEVDRmJxd2NNbHhFdmhaZ1hrVXYwU2FrZk84MkRhTHR0Y1pCTFVwWFJIVWUxTERQR0o0cW15MllkTDF40gGqAUFVX3lxTE9KaUxlTXlyWnBFZXZvOUhiVi1UYlg4QVpyWVlhZUxmNjRGY0Y0T1ZOVElCcHgyM056T3luYm9mcDNST3gzblRKcU12MnNYeWdRVkdQM1pERTJ5SHIxNmRFam9kUk5nV253dXN2ZUdNanFjX1pSWDdEcC0tMWVGUXdLOTdkWVdaSW52c3gyU1YxTzJHMF95N1Zsc0hSUUxPQmhFNHM3ZDEyYzd3?oc=5)
+- 摘要（源提供）: Major wine theft in Italy: Who stole 30.000 bottles from a prestigious winery? vijesti.me
+- 关联实体: 意大利
+- 状态: S1 信息动态线索 · item_id: `intel-37db26760b52e4c1`
 
-### [src-gnews-japan-wine] 23 Years Later, Toonami’s Legendary Sci-Fi Anime Has Only Aged Like Fine Wine - FandomWire
+### [src-gnews-napa] Napa Bookmine Literary Foundation expands its mission - The Napa Valley Register
 
-- 发布时间: 2026-12-26T17:27:15Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: FandomWire · [原文链接](https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWs3LV9ESTQ4NXhfUjZxR01MN0IzNFBCZUE4MzhudDVkT0F0M3cwd290dXJtc28xUEhHeEhwTy11T0EwYXVUTG9ia0RfcUo3NmNDNUlVSm5sdUZOU1lqbU9tbW1Lb2M1NDhrNEJ1UHhHZDI4d3Bwa3UxSDJWbU1yMndtd0U?oc=5)
-- 摘要（源提供）: 23 Years Later, Toonami’s Legendary Sci-Fi Anime Has Only Aged Like Fine Wine FandomWire
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-9e3407d47b51c4b8`
+- 发布时间: 2026-12-26T18:00:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: The Napa Valley Register · [原文链接](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWW9wekdSQ05uWDlab1lVZHJ3cmNfWUZkbjhkdHNVM0dKWWM1SFdqMlJ6dG9zWFZyYTlyUl8xd2JobTlMVXZ0bzQxd09nNE5HU0lUTGkzOVJ5MTZaSE5NelFRRjV1a3UtWDdOc1pKZnZrWThhOWxWUXJiS2lUMWtVOGtMazR1bF9GMUxCaVE4Yk14R1I2VTBiYTk2Um4wV0d1NlB3Vm50aTNaQ1k3TEZrTFJ4b0o2VjlHR01MYm9WTzBGUGNKVmRDbXZGRThPNWt1SHJHdg?oc=5)
+- 摘要（源提供）: Napa Bookmine Literary Foundation expands its mission The Napa Valley Register
+- 关联实体: 纳帕谷
+- 状态: S1 信息动态线索 · item_id: `intel-baf5c6d4309f475a`
 
-### [src-gnews-wine-climate] Italy Recognizes Overnight Stays at Wineries as Wine Tourism - Vinetur
+### [src-gnews-chile-wine] Italy Recognizes Overnight Stays at Wineries as Wine Tourism - Vinetur
 
-- 发布时间: 2026-12-26T17:17:41Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T17:17:41Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeDdyOXU3NGp1TC0td2pUNDFpdjVCa0Z2bUhMV1phUkl0OEpTbXBSVGNDTFVBY0QybF9KclptRVJzU01XVWU4N2sxYW91ZmtVbHFWZUFsVkRNQ3o0Nm9zVHZ1ZHVYNy1uZFZIZHMwWWJpVF9VOExYMkwtcHE0bzh3cjhqeTFfQnFCaFAyOGJROFM4dmFIUmY3M2RyUmpCZVJOZ1NjSk1CU3lJZFXSAbABQVVfeXFMUDBHQ3B3aVFjRjJUOFpvWlFIOHlKd0c0cUxMNkthOGVUOXBqZzV5Ymo0RVptT3hvbHdnR0JjazZtMWFVTHZ3aUFpXzZmbDNmdk9Rajk1WG5VelJPQ3JnMzZQSUJtdjd5YkQ5SUNhd3F4ekl1UDhUUVdoakNVTk9fQU1NX2VxdWh3ekpleFpsaVQxbVZBa0VJR0NkZnVHMlI0V1FKVlVocFNTR1lEZ3RGRkE?oc=5)
 - 摘要（源提供）: Italy Recognizes Overnight Stays at Wineries as Wine Tourism Vinetur
 - 关联实体: 意大利
-- 状态: S1 信息动态线索 · item_id: `intel-3392d857409079a7`
+- 状态: S1 信息动态线索 · item_id: `intel-3be6dce1b2f4891d`
 
-### [src-gnews-champagne] Mainland China’s Sparkling Wine Imports More Than Doubled in Value in November - Vinetur
+### [src-gnews-australia-wine] Mainland China’s Sparkling Wine Imports More Than Doubled in Value in November - Vinetur
 
-- 发布时间: 2026-12-26T16:54:18Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdVpfZ3hLMGk3WGljNUs5XzktMC1iakVmQnVLUVF3VGFuVk1CYkp0RS1KamhLMEJaWVZjb1JhRFhlMWdJelJ2d0hlamtoTFlYU3hzVEwyMVJyVENuRnY3LVVMRzdURlJGanZLLXJqMFhqT2RlTXVZMVVIOHhiZ0ZBdGhTZ3RCOE0xdTI1MVFRUVpSV2h0Y00zdXRZNG5EVE51Z0RmcUZtQW1DVzEyYWgxd0l0ZTNqanhrVE5BV1JnOVBOQdIBxwFBVV95cUxNNUFQcUxsZmRHT0V0Nm40SEduTVJVZDVwb1N0M1BWbjdtNjdja1BCUjZGRUZBWEt6RWFBcm5mMUdIQ1BscFJKMHNsZHBuZWI4VzRmLURLcDN4eWpPWVJEejFOUzJ0SWNiWmNfbXFmaGpaMmpDd1p1azhOWG1jYTV3d21lWWtWY3czbWxEenk1UlRKdkVScmhEN1lJanUyNVVaYkpTd1pRZ2s2em1oOGNsUWFrMUd0WDBJQ0l1SXFNek1fVlRTOXdr?oc=5)
 - 摘要（源提供）: Mainland China’s Sparkling Wine Imports More Than Doubled in Value in November Vinetur
 - 关联实体: 中国
-- 状态: S1 信息动态线索 · item_id: `intel-0169505e5cbb61db`
+- 状态: S1 信息动态线索 · item_id: `intel-0b349360586c5c2d`
 
-### [src-gnews-france-wine] Britain Has No Plans to Adopt the E.U. Wine Labeling Rules That Will Apply in Northern Ireland - Vinetur
+### [src-gnews-champagne] Britain Has No Plans to Adopt the E.U. Wine Labeling Rules That Will Apply in Northern Ireland - Vinetur
 
-- 发布时间: 2026-12-26T16:54:18Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQTJTdV9FZUlCVWRSZm5BWE1MY1d0Sl9NZnJTaDJaUTh5ckVOOWk5d2hiLWU4SzhSU2diU3pSZVgzMGQ3REZkY1RzNnlVX2trR0NoNjZtM2JYVXZpem1nNVNYQnhPTU9zSVBUT21IRFU0M0pfRHd1eEtZNTdncmZUOG9oM1Z1WWRBSk9XNG1sSDZLWTIzZ1B2enEwNXVkMklONTl4aVZCbkJXZEFmeURENUdIc1NUMEVseWhacTFSbHB5YUFvMnVEOE9zeU9YN3oyTHBjS3BR0gHbAUFVX3lxTFBxaV93Q2FjaDdJaHlRbk4zSG5lQUU2X29qckwyamlfLVdRWlBRSjVfa2JkY1E4MENRQXhUYVE0Z3hYTXF5emJPejVFa0NwM2xZdHRzNTZnNGxGMjBxTDBlTG95SGhmZlpNR0MzXzkyVXRJSlFqalV5aEQ4bkZ4dlVGTXFfeHpQWVhQV0tETC02Z09qWGpPQjNEd01CVG44U01mdG5SVG8zTnNPOWczaHg1MVBwRXpaMUZCakk3a3EtWHJsdmpQa0plVjNfalJpMzZrMFNiYWhEUmVFNA?oc=5)
 - 摘要（源提供）: Britain Has No Plans to Adopt the E.U. Wine Labeling Rules That Will Apply in Northern Ireland Vinetur
 - 关联实体: 英国
-- 状态: S1 信息动态线索 · item_id: `intel-6a9b887bb02927c2`
+- 状态: S1 信息动态线索 · item_id: `intel-987efa6ecdf37680`
 
-### [src-gnews-wine-export] Australia Sold 110 Million Liters More Wine Than It Produced in 2025–26 - Vinetur
+### [src-gnews-france-wine] White Wine Gains Ground in Argentina, Reaching 26.4% of Domestic Shipments - Vinetur
 
-- 发布时间: 2026-12-26T16:54:18Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMixAFBVV95cUxPODVpN0JKb0VKMlVSVXhSbE1UR0tLcFFSejdVX1ZrN0lpM0gtZnM2RjFmWnVIWThNaEdkby1TQ2dFak5FbXJvRVFwV0ZOQlM5eGI3dVBFdGlQVkFnY1pEMjVPeElHUDVRT0FiUE5TWGx5NXpLOHhKUElyYmJYVEhnNXQ4Z3U2NFRaeERGdlMtYk04SkxvX3dBOHRyOTBiRmlfVGNZZS1IQXJmMUdYME9UN3htS3plZzVPVnhUeTNzeXYxVWY40gHKAUFVX3lxTE8zby00YlgxTmxYZFdVamJWYnZVenpzNDRxdHZDRDc4aUlTY2FkanlpbFBPNkpoenUwQ3VMYmxRcE91QzBlSi1aS0NxemxUN295SXNXUjJvdTVjZkQ1OGtRTTZDaVRvalk1QmZmbU1nYll6RkQ5aU5DZmNsaXBqb3dCT1ZVUS1iQkxndFlrTmRVcjNPT2UtMDU2UDVteDdIVjZ4M3RNcFpjQjhzSXRENlVlWWtDY2kzVXJXM25DVWZud0N6dk5wV240anc?oc=5)
-- 摘要（源提供）: Australia Sold 110 Million Liters More Wine Than It Produced in 2025–26 Vinetur
-- 关联实体: 澳大利亚
-- 状态: S1 信息动态线索 · item_id: `intel-247b3a8b308181d4`
-
-### [src-gnews-champagne] Global Bulk Wine Trade Fell 11.6% by Volume in the Year Through August - Vinetur
-
-- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUEJtMDNtemdsM3diWEQ3Z3hEUmNWRDZfSHRPWko2TWprT2NxLVM0U2hReE52cmZLMVZpWXdIaEJoQVJGX1lwV3VFTjhzSXdYUUIyQlNfU2pGQ244OE9waGxfRFpENVFxZDc2eEtsZGRxR0dBTDRQaXJKekY1d19YZXFKcVdrOUlrbE1CRGNyQ2NQV0FmTWJmb0ZfQl84SmNqbDhiRVlZNFRsSFFJXzhDQzloa1hYd9IBuwFBVV95cUxNQ0lNZ25UREZLck5LdkRfR1ZiREhpVGdaeHpJUzJ0QkVDR01Hdm55bEdZbnpoVzN1NkdUVWcyX1J0Vl9IcVZaU3pZVlpnWnZWazVFa0F1ZUNmcUdIczR4SkFHdUMybEFWTjhYNDdwdjJpaXdENlF4RmN3T0JFcXo3TXc5TG9DbkVvZmJHWWgzcGVvSmRvekFXalJOMGtrTVJYbU9VcDhJbHIxekRORXpZcHU4dy1HZlhzUXJZ?oc=5)
-- 摘要（源提供）: Global Bulk Wine Trade Fell 11.6% by Volume in the Year Through August Vinetur
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-24a92f3a9dad3819`
-
-### [src-gnews-chile-wine] White Wine Gains Ground in Argentina, Reaching 26.4% of Domestic Shipments - Vinetur
-
-- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiugFBVV95cUxNT0pZMzA4Z01EX0dXNlYtb24wRUJwUkZFUGN6VTdiRHhPUGc3dFB4R0NMcEZUQkNCSm1EemM5R0lOaVJWU0xnOS1HUjNYcjRPUVZreXluZVF0eVFTdW5KTlkweWhWMEpyb2h1Tzd3MDFaVkd0N180YndtSXhUdGJaWnN5RDNTWl8waUFNcU5EMnZOdDZPXzQ0WkRCaExTTTJCX09vYnRjMWE5Ujc2N3B4TmdoVEpia216ZGfSAb8BQVVfeXFMT3JaM2FmQk9fUlVHMnhfdGVzb2JBU01JWFFvY1ZsSEtRbTdnZ1RVcllEVnR2czRQUllxbV9hQ2hLQTdmVEFuajMxZFhuWUhjZkd6TnFCNXpZVWFhd3hkS18xNS1DdmdlbUg5blExbEcxM0dmdUkwT2NoMGVPc0JjVWsxUXVReXNOb3Yxc1lUaGQ2bDZyRnVSdHJOMnY0alR0YmR6X2I4b3E0U0hfVm92YjVBcnU0cWhGVFRpR3FkR1U?oc=5)
 - 摘要（源提供）: White Wine Gains Ground in Argentina, Reaching 26.4% of Domestic Shipments Vinetur
 - 关联实体: 阿根廷
-- 状态: S1 信息动态线索 · item_id: `intel-1c66e9576824e4a9`
+- 状态: S1 信息动态线索 · item_id: `intel-65205879bf462abb`
 
-### [src-gnews-france-wine] Prosecco Overtakes Champagne in Bottle Sales at French Supermarkets and Hypermarkets - Vinetur
+### [src-gnews-france-wine] Spain’s Wine Export Volume Falls 12.4% in the First 10 Months of 2026 - Vinetur
 
-- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiywFBVV95cUxQWEt3VXhXTjVZT19Bd0g2VG1mMXlYSXNRVXN4VlF0NUFoM1FQUXdNNkhQRi1jTUMtby1BdXVva0w1UVUzRVNvbmlsNWNKZnlmMkt4SEU1Y3QtOWVUdFVUSWlPWndyTjZjYjdHNDl6cHNtTlZQOHRBQklOVnpFaGNHY045dEVBVmY5ZmtTdUxKSXFYcG9JVlhzb09UUXY2b3RoOHg2dUE2Y0cxQnFzR0VKaGpDQlhQRzExZWJ3U1hKS25WYXZPYi1WWGhqY9IB0AFBVV95cUxNblA5TEJYUWpIdUNzVHl5ZVAwVkhrT2F4LXlBVFpQTDUxUHFGQTAyNDFzbTY4c0lpbVY5NVRKVjJMdWZiRDJWZmVZd19Fb0txY0FqV09YSXlzOTlGQmFjSjZLTDRPQW5vNERfeGJKY0ZLdVd1bFp4Skl3WFJSa0JVVWdmY2E4ZHY3dk5PczZxeThkd1M3ZEVvRTBYWHFUWEgyMmZmRi11VFZIQWhHaVJDNXgyQVYxMVdKNGtXbnZNS1ZyVTQwTnpHTkNTcjFIUjdN?oc=5)
-- 摘要（源提供）: Prosecco Overtakes Champagne in Bottle Sales at French Supermarkets and Hypermarkets Vinetur
-- 关联实体: 香槟、法国
-- 状态: S1 信息动态线索 · item_id: `intel-5494a5d23929d156`
-
-### [src-gnews-wine-market] Spain’s Wine Export Volume Falls 12.4% in the First 10 Months of 2026 - Vinetur
-
-- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiswFBVV95cUxPcFliemYxWGxwVm1ITjVQQl9uelFSSTZucmhEc3FvZ0RVT0pLcTVIWUk2RTZNSTc4ZE5pOHhpekZCMTNSLWYyaFNjc1ZqUUp2R0tHRWdhMnZDcVp1X3pfZGc0dWJHR1dGRmVZRmhmaEdCRXB1bzZ4U01hRldfLXNOWThqUzJPZGJMZDQ2Q19MaEFBbG8wRG5mRjdOek5sQ3ZnSEVFYnhOT0lqeTZJaG03RjBRY9IBuAFBVV95cUxPcG5zbnUydWk4ay1mUEVoTlJMMXJaT2NwY2pUQkJZYW5mVWtXVEh1VkZMS0VxNU81bVJPOUxEMnFjSmcxZTJDVGhWTFk2YkhaYTZoSW54LXpfZ0JlZFhxamRoMWFJY3FYOUxkd3VoeXoyVE96dllwVEUyV0VaZkRxdjNMMGdMYXVvOU9BbTdidFhlM2VfSEYxN3RiSUw1V3lTNkhaTnJ4YjljLVNZWFlOMkxSeS15VGRt?oc=5)
 - 摘要（源提供）: Spain’s Wine Export Volume Falls 12.4% in the First 10 Months of 2026 Vinetur
 - 关联实体: 西班牙
-- 状态: S1 信息动态线索 · item_id: `intel-220b18482de3288f`
+- 状态: S1 信息动态线索 · item_id: `intel-32f6521c7e8df81f`
 
-### [src-gnews-cn-wine] 白葡萄酒在阿根廷市场份额升至26.4% - Vinetur
+### [src-gnews-nz-wine] Prosecco Overtakes Champagne in Bottle Sales at French Supermarkets and Hypermarkets - Vinetur
 
-- 发布时间: 2026-12-26T16:49:40Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEN6MTVNanBfdzNzbjVTcGtRRFJIazdIY0p0VDMwXzJEZlprZXJCMU9LUGVQbVh6eXVOZWxnRFA2bnlSWmE0cGEzQ1poY3A1VU53VzlLR2JTSDdhRWUzMDV5WlRBLTlHTlNFb0dFcXhOVWZtd2FOZDd2YTBybTloUWRJeFJjWlg2VjlPWWp3dTlhNlczeVYteF81UVo4WHRtVnZxcUVuM2w2OEVyeVBUcEtKWkdUcDl4a2fSAb8BQVVfeXFMTWtvZlFnLTB6OWE1dTJxRE9rQWZtZG44OGxPNURvSTQ2aXFWNE5ySUg2WDItckdidzdOQ2lvUWh4MnR2UksxRzFiOUtNVWF6a1hFRHFJbjJ6UDFvdm1vY3A0VEJnSjd3VTZ1M0NFdXRSMkxabFJHUHl2X1pXcFNLejB2YVF3bTNlS0ZNdjBsdWdRb2wtOEs2UXhuV3NtUVFDZzlCSUFaRWtoelduSVVtSnkzYlVUa3RJcEstX3IzSkk?oc=5)
-- 摘要（源提供）: 白葡萄酒在阿根廷市场份额升至26.4% Vinetur
-- 关联实体: 阿根廷
-- 状态: S1 信息动态线索 · item_id: `intel-a749824adb40ba47`
+- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiywFBVV95cUxQWEt3VXhXTjVZT19Bd0g2VG1mMXlYSXNRVXN4VlF0NUFoM1FQUXdNNkhQRi1jTUMtby1BdXVva0w1UVUzRVNvbmlsNWNKZnlmMkt4SEU1Y3QtOWVUdFVUSWlPWndyTjZjYjdHNDl6cHNtTlZQOHRBQklOVnpFaGNHY045dEVBVmY5ZmtTdUxKSXFYcG9JVlhzb09UUXY2b3RoOHg2dUE2Y0cxQnFzR0VKaGpDQlhQRzExZWJ3U1hKS25WYXZPYi1WWGhqY9IB0AFBVV95cUxNblA5TEJYUWpIdUNzVHl5ZVAwVkhrT2F4LXlBVFpQTDUxUHFGQTAyNDFzbTY4c0lpbVY5NVRKVjJMdWZiRDJWZmVZd19Fb0txY0FqV09YSXlzOTlGQmFjSjZLTDRPQW5vNERfeGJKY0ZLdVd1bFp4Skl3WFJSa0JVVWdmY2E4ZHY3dk5PczZxeThkd1M3ZEVvRTBYWHFUWEgyMmZmRi11VFZIQWhHaVJDNXgyQVYxMVdKNGtXbnZNS1ZyVTQwTnpHTkNTcjFIUjdN?oc=5)
+- 摘要（源提供）: Prosecco Overtakes Champagne in Bottle Sales at French Supermarkets and Hypermarkets Vinetur
+- 关联实体: 香槟、法国
+- 状态: S1 信息动态线索 · item_id: `intel-5e413aceb30c2ee1`
 
-### [src-gnews-cn-wine] 意大利将酒庄过夜住宿纳入葡萄酒旅游 - Vinetur
+### [src-gnews-spain-wine] Global Bulk Wine Trade Fell 11.6% by Volume in the Year Through August - Vinetur
 
-- 发布时间: 2026-12-26T16:45:40Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX1ZXNjNVS3QwVWs0UVVmMmhlZC1INE5ZZVBqR0IyRjRZVnFaOXE5ZGYybzI0MDJ5a2hzYkFxTzE3NFhhY3M3aU0wOFZ2VzBsZ2VoRDJUdW1pdW1oVmx2cWNNbm9wM2FyZ3RBRllndDJ6M05IOV9TLVprRF9ybWM3bEJhTURVb1NCbEExY3l5S3Vic3ZacVh5U1JJX1A0WndjZklZVVdaQkRwNzDSAbABQVVfeXFMTnZjM0F5QVpGOUk1MmYxTmZGNi1ya25qMGRiVGN3Q3drS29QMU82MmpBRmNkMG9kRVBHakdlU0lqLThWQUVMQkVEZ1ZWV0dhS2xsWGFpX0o4cFBtSFZNcm9LalVsZG1SWlRrOEVoWm40MTltR0s5eVd6X1FlYTM5WE90a1VFY1ljWkFQZ09NRkZZTzVtVVBGZ082eWVBWHdEdlN6dXY2LVZMQmxoWUxLblk?oc=5)
-- 摘要（源提供）: 意大利将酒庄过夜住宿纳入葡萄酒旅游 Vinetur
-- 关联实体: 意大利
-- 状态: S1 信息动态线索 · item_id: `intel-ec94a3f904ff66a6`
+- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUEJtMDNtemdsM3diWEQ3Z3hEUmNWRDZfSHRPWko2TWprT2NxLVM0U2hReE52cmZLMVZpWXdIaEJoQVJGX1lwV3VFTjhzSXdYUUIyQlNfU2pGQ244OE9waGxfRFpENVFxZDc2eEtsZGRxR0dBTDRQaXJKekY1d19YZXFKcVdrOUlrbE1CRGNyQ2NQV0FmTWJmb0ZfQl84SmNqbDhiRVlZNFRsSFFJXzhDQzloa1hYd9IBuwFBVV95cUxNQ0lNZ25UREZLck5LdkRfR1ZiREhpVGdaeHpJUzJ0QkVDR01Hdm55bEdZbnpoVzN1NkdUVWcyX1J0Vl9IcVZaU3pZVlpnWnZWazVFa0F1ZUNmcUdIczR4SkFHdUMybEFWTjhYNDdwdjJpaXdENlF4RmN3T0JFcXo3TXc5TG9DbkVvZmJHWWgzcGVvSmRvekFXalJOMGtrTVJYbU9VcDhJbHIxekRORXpZcHU4dy1HZlhzUXJZ?oc=5)
+- 摘要（源提供）: Global Bulk Wine Trade Fell 11.6% by Volume in the Year Through August Vinetur
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-0b06c6e4dca4a73b`
 
-### [src-gnews-cn-wine-market] 英国暂无计划采纳将适用于北爱尔兰的欧盟葡萄酒标签规则 - Vinetur
+### [src-gnews-wine-market] Australia Sold 110 Million Liters More Wine Than It Produced in 2025–26 - Vinetur
 
-- 发布时间: 2026-12-26T16:45:40Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQXZHR2drNzlRd0VoNnZjUXVWWExudjlfcTN4Wk5TUTBWcTJ5ZFlWVkMzb2QyR0ZrNV9pU29PYTRsVjg0akdnQ0RCanJfWVlDdFZQaFFPQUgtVVU1Vkw3UnpTUHRpRXVuYW93VGRLWV9sNVZ5dExtUUJBbk5uVTZ3ZTBFMVRBSThXamlmVjBEVE1hMU12a1pPY3hOYXBlLTB3QnJfR3lHalhGU1ROaUdjRnVFR0FYbzdPTDR0cVI3eGo0LVVTSE1hOTByVXpfZ1dZMUdqXzhB0gHbAUFVX3lxTE5GN3hHU2xLU2J6ZlRXeUxMdXRlUzRELW9Ja081elZlMEM3WVVuSnFHQlk0Qy0xY2pxMFFMM2hQVktTRzJDN2FxQXJLQWhfX0NUTEVwWm44cG9wc05HYk1DUG1XRGFCdTE3UWRORHE2QjhqRHRLTzlYWlRaQkQta3RjcjRVb0JsSUFUNUdfSEVzN2szTjVtX3IzQmlKV0MwRFF2ZFlSZ3N5NkJVRXZ5UGl2NlFoYVhCT0JxNE5EU1BVLXlDbndBSDlWRm54OHZQZ2U5LVdwUUVKM0VCYw?oc=5)
-- 摘要（源提供）: 英国暂无计划采纳将适用于北爱尔兰的欧盟葡萄酒标签规则 Vinetur
-- 关联实体: 英国
-- 状态: S1 信息动态线索 · item_id: `intel-c85d66c5149bf098`
+- 发布时间: 2026-12-26T16:53:45Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMixAFBVV95cUxPODVpN0JKb0VKMlVSVXhSbE1UR0tLcFFSejdVX1ZrN0lpM0gtZnM2RjFmWnVIWThNaEdkby1TQ2dFak5FbXJvRVFwV0ZOQlM5eGI3dVBFdGlQVkFnY1pEMjVPeElHUDVRT0FiUE5TWGx5NXpLOHhKUElyYmJYVEhnNXQ4Z3U2NFRaeERGdlMtYk04SkxvX3dBOHRyOTBiRmlfVGNZZS1IQXJmMUdYME9UN3htS3plZzVPVnhUeTNzeXYxVWY40gHKAUFVX3lxTE8zby00YlgxTmxYZFdVamJWYnZVenpzNDRxdHZDRDc4aUlTY2FkanlpbFBPNkpoenUwQ3VMYmxRcE91QzBlSi1aS0NxemxUN295SXNXUjJvdTVjZkQ1OGtRTTZDaVRvalk1QmZmbU1nYll6RkQ5aU5DZmNsaXBqb3dCT1ZVUS1iQkxndFlrTmRVcjNPT2UtMDU2UDVteDdIVjZ4M3RNcFpjQjhzSXRENlVlWWtDY2kzVXJXM25DVWZud0N6dk5wV240anc?oc=5)
+- 摘要（源提供）: Australia Sold 110 Million Liters More Wine Than It Produced in 2025–26 Vinetur
+- 关联实体: 澳大利亚
+- 状态: S1 信息动态线索 · item_id: `intel-365e6608e5a1d916`
 
-### [src-gnews-france-wine] Chile’s Concha y Toro Buys Argentina’s Zorzal Wines - Vinetur
+### [src-gnews-us-wine] Chile’s Concha y Toro Buys Argentina’s Zorzal Wines - Vinetur
 
-- 发布时间: 2026-12-26T16:05:23Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T16:05:23Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVA1a1JNM3kxLTZqTHpmYmJhX3JrcWNZWGJ1cnB4ZEgxVVpCTXRka3R5NmlSb3UxS3hET3NQV19HVnU4ZllicTg4SVJiVTRWaV9PaFNwTTlxQkFIbXB1cjJFOC1SSS0wOUJJU2M5M2VfNnhwTnp4Z3lkV29kbzQzcjB5clNhUnZwZm56TmNqck1uUHViNlpxUjJTNEbSAaIBQVVfeXFMTWpzb2otZlVGRHVmQmpzY1F1SG51Tk5VZzc3OU0wMUs0NzdoVTE1cDdWVkp1UDVKQm9IemwxWE5hb3hnSXFJR185aThhWXNXTFJzcjEyVkNGY0hPd0t1S0pPXzc5azdyMHhTWXkxT0trRVpibFkwT2tCcWpwUGllZTc5WjBPTjlodGFISE40aVF6dWV1Z3B5dllWZy01cEh2VTBB?oc=5)
 - 摘要（源提供）: Chile’s Concha y Toro Buys Argentina’s Zorzal Wines Vinetur
 - 关联实体: 干露酒庄、阿根廷、智利、托罗
-- 状态: S1 信息动态线索 · item_id: `intel-08a82b597d8a19fd`
+- 状态: S1 信息动态线索 · item_id: `intel-242d09bab8fd59f2`
 
-### [src-gnews-napa] Top Stories of 2026: Yountville Commons housing plan put on hold - The Napa Valley Register
+### [src-gnews-wine-export] French Wine Shipments to the U.S. Rose 10% by Volume Through October - Vinetur
 
-- 发布时间: 2026-12-26T16:00:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: The Napa Valley Register · [原文链接](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd1c3czVyZUw0Vlo1N1BfdkVPYVEyOGJMZXBJVDdvVERpSmsxVGVwQk1udThsWFBfZkt6V0pCOW5SR2hZZ2M4QkltV05jY3hlT1JoajdXalVpT05FUjE4Mjh0cVFmNEJHRzFzRE1Ib3pqV2kyaTVOdlN5QmVhM25Ec3JxeGFoYldPamVubmpTNkxzemEwaXZvOVZUSkNDSXZFSDVEYlRrTi14YVFaVGZhSEs2Z3dDYVlSTmRNRGZqdHdMajVGRl9wYXFYLUROdEhYc0ZJ?oc=5)
-- 摘要（源提供）: Top Stories of 2026: Yountville Commons housing plan put on hold The Napa Valley Register
-- 关联实体: 纳帕谷
-- 状态: S1 信息动态线索 · item_id: `intel-398be6d144cd0cf7`
-
-### [src-gnews-australia-wine] French Wine Shipments to the U.S. Rose 10% by Volume Through October - Vinetur
-
-- 发布时间: 2026-12-26T15:54:15Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T15:54:15Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjJWMUs2eTdEWGIyWV9IclhkaG1ra0dVSzBLLVZrWnZnVVFxR094M3dEYzBjcm1NTmgxcnlaTkNpRHl4NlZIV0JpaXRhVnphbUF3WGNqaG5JejA0ODJFVlVRQklzUEZYYV9KYlloZGtGdjg1Mk1TUUNBdFBXSTMtckhONzViQXdvbmJlQlJZZjZxY3daUm1Ed2N1dEZtWTR2RUxqVEE5VkJtNmhzVE16NG9R0gG3AUFVX3lxTE5RVlBnOERxemg3NXNFajNicklZUWtIWjVhT1FsR0gzUDZJSTg4Q1JvNE5acUZ5QnZkWWxiNEgybzJNcWY4dWFLc2pGT1FrRkwwcjFHUGZzRVI3Um9Nay1CcWVDZDA5UHFTZkQzcnlxZmVpMHlwanduTktnWjhGeGtKVUpJX0IxcUk3VlhLUlpCXzlZXzJPc0ZZVHE2U2VoTnRVN1M2bzB1WFNWQVZCVXVzc00tQkl6VQ?oc=5)
 - 摘要（源提供）: French Wine Shipments to the U.S. Rose 10% by Volume Through October Vinetur
 - 关联实体: 法国、美国
-- 状态: S1 信息动态线索 · item_id: `intel-085323091f9d8a52`
+- 状态: S1 信息动态线索 · item_id: `intel-405662df4e933121`
 
-### [src-gnews-cn-wine] 中国内地11月起泡酒进口额逾翻一倍 - Vinetur
+### [src-gnews-cn-wine-market] 德国葡萄酒生产商拓展无醇葡萄酒业务 - Vinetur
 
-- 发布时间: 2026-12-26T15:47:36Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVmVQZVR3bFRDZXJveXp6VDk0b1NpYjNHQ2xYUUtGMF90VGdXSElYLXpvWmV6SlFETFR3c3d6cExMZlNVVjJ2TzJPQ1N3TlNBaFFhTXM4VW12ZjZBZm5PajhyMFJDNUJzT2RGQUJFMmhhWUdrMXZFOURuSTB3Z0dHc0duM2pNcjZXa2FWcjVsNDVadm1BeVNRR3BUMktiN2JqTV9pTkxubEdCOU1RajJHQVlJY0tJajF5VnRMVlJGYi1md9IBxwFBVV95cUxPeXgtV0NHMGFmWlRtX3hra3U4cWFrd3RoZncyaVpBaUFhNkN5QmgtY2FlZ3dqMTVVN0FvN2VwVk1ray1Bb0JKZWRmaThHQWlwaUFNcTdjLVRURWhGOWtNTENTX2lYYUxYdFJheURvTWNsUkg5VTFZOVRPcHRSaUgwNVBGREpDYkhGVVc2bF9xdE8xY3U3aGhMaDVGeEQ5YXh2Z3JhYmI1am5fN1dFS3JhNnJiTTRoQzhMMm00QkFBYWlFLWdiUnZv?oc=5)
-- 摘要（源提供）: 中国内地11月起泡酒进口额逾翻一倍 Vinetur
-- 关联实体: 中国
-- 状态: S1 信息动态线索 · item_id: `intel-ff54b84e425658de`
-
-### [src-gnews-cn-wine] 德国葡萄酒生产商拓展无醇葡萄酒业务 - Vinetur
-
-- 发布时间: 2026-12-26T15:47:35Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T15:47:35Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSkpkal9xbWdQYUlGUWFIT2hvNmNIWWU3aEdUR2JLc2xSRVFDQnpSUEYzd2VNZmpJc2FYQkNjNHhIM21kanlYYl9oY3lEVTVrVGRhOTdUMEIyeUhOZGVONERHcVVBZGNyQktsODJlUHltYnBQN2pGeS1WYXJ4UXZMa094bTh6YkhlaXNwRmh0TUFfR3BDNUtqU3NR0gGfAUFVX3lxTFBDVkk4c05fNm1RaEZ6bFY1YVdYTUxLYTZ4RXJrLUJESWtWU29MV0hSRzhxMlh2NFFsZnF0ckNEblpHVW9mRFNsZXNwUGFsTVo4WG9LRmYtLXVjVzNJZi16NGF2ZllBeExuUGZocmVjNl9sWW0xZjU3VnRycUIxTGdxdGY2T3BlV28xUTBmdUROaVNUMTlyRFZsU0J3dGIwTQ?oc=5)
 - 摘要（源提供）: 德国葡萄酒生产商拓展无醇葡萄酒业务 Vinetur
 - 关联实体: 德国
-- 状态: S1 信息动态线索 · item_id: `intel-aaf3d85429baf11e`
+- 状态: S1 信息动态线索 · item_id: `intel-5f109aa3489491ca`
 
-### [src-winemag-italy] Morto improvvisamente Pierangelo Boatti, anima di Monsupello
+### [src-gnews-cn-wine] 智利干露酒庄收购阿根廷Zorzal Wines - Vinetur
 
-- 发布时间: 2026-12-26T15:43:30Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: WineMag Italia · [原文链接](https://www.winemag.it/morto-pierangelo-boatti-monsupello-oltrepo-pavese/)
-- 摘要（源提供）: Lutto nel mondo del vino italiano e in particolare in Oltrepò Pavese per la scomparsa improvvisa di Pierangelo Boatti, una delle anime di Monsupello, storica cantina di Torricella Verzate (Pavia). L’imprenditore sarebbe stato trovato senza vita nelle scorse ore. Secondo le prime 
-- 关联实体: 意大利
-- 状态: S1 信息动态线索 · item_id: `intel-6af2ac6d6494f9b1`
+- 发布时间: 2026-12-26T15:47:34Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVmpJR2t1enBvWkxSZUZrcHdsSDVRbDBxT2wtRHhhQjB1elR4OUN5emdLd0h6Um9ucHA5ZVR5VFFOZGFYelhTcmJWclVhQjVFUWVyOWVtX2ZoQXhScHJoODBYQk5kR1FESVBkZkVabEpNMGJqWUlmdm5zZzVJeVkwZ1YzYmJVbV93QkttT0R6Y0htRnYtcjdraGRuR2PSAaIBQVVfeXFMTU1sMkptSHkzNlhGc2IwRmdIX3hBZjl0X3pjSmU0MEdPbnNBV0tqak1rQi1oRlVWRmZMVVh5UTRCc0t2UHNkTFczczVXV0tFYjJsV0w5R2daMzFScmZQRlBTMTlaRERwdk9ZNGlmLXBQWFU5OEt6NHFwZ3d3bm10S3lwNGZyX2dTbzJrdFRKb3dURldQRzNZWXNRUm5tWUExMzhB?oc=5)
+- 摘要（源提供）: 智利干露酒庄收购阿根廷Zorzal Wines Vinetur
+- 关联实体: 干露酒庄、阿根廷、智利
+- 状态: S1 信息动态线索 · item_id: `intel-6398a1441d9a7b61`
 
-### [src-gnews-champagne] Don't pour out that leftover holiday wine yet — here's how long an open bottle actually lasts - AOL.com
+### [src-gnews-france-wine] Russian Court Puts Bankruptcy Petition Against Vodka Maker KLVZ Kristall on Hold - Vinetur
 
-- 发布时间: 2026-12-26T15:38:44Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T15:44:14Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWZFUzFMell3U2hkZm05bEM0Z3NmRTF0alR0MTF5TXhReExwcVRNTG9yZTZscElYem9SVl9kd2QwV1lhQmdNdk1zMFJxdFhsWWRvenBPYkM5NHY0UDIweUNuREx0RUx5M1JMRjJWc3VJSEJfckVOS2FQVEZUaFFGNkRJRUZzaWt1VUk1ZVMwYjNhYnJWdnMwNHFkbWEzZkxKRnVMTEJGd2IyTDZ5ei0zY1JhaGFTUVZnZnU2b29WUGtZMG1QQWfSAcsBQVVfeXFMTUF5U0JTLW1ic1JKVFd6LTlWaVRjVHZNVUQzSG1iX2J3Q3c2ZFRqMFI4SWszWHJ2bGVoV2FMbnhkVGVqWUZWdWJ0UUc1RUJUUHBBVzJjU1J5UUNFcmZCSFRvbE43eVBzNVpCOGh1R1VlYmRGVjg5UjFmNUtWZjlxYUM5Ry1BMzFTU0l0WDhWUTdUd0FEY3luU0hvLU1tbGtLSk9HTXlZYjVLakVkRUo1ZjdhU25PbTVzYVdNSjRnTFJHNERYcVUzNzFlSEk?oc=5)
+- 摘要（源提供）: Russian Court Puts Bankruptcy Petition Against Vodka Maker KLVZ Kristall on Hold Vinetur
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-2852bffed0faf537`
+
+### [src-gnews-natural-wine] Don't pour out that leftover holiday wine yet; here's how long an open bottle actually lasts - AOL.com
+
+- 发布时间: 2026-12-26T15:38:44Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: AOL.com · [原文链接](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Q2VFNSRWZBRng5N1B2VU1HaGI3QnN3dkZBRnBtRFhCbVo1M2pSRjdlcER4aXZTOTR5UVdXVlJiNExac255WERpakVJY1VWRjZxUkFQOUZWMXhNck9JdVd3ZkJXb0NWR1NSZzB1X0VuMjYzZGJ6eTBlS28wWFRyMA?oc=5)
-- 摘要（源提供）: Don't pour out that leftover holiday wine yet — here's how long an open bottle actually lasts AOL.com
+- 摘要（源提供）: Don't pour out that leftover holiday wine yet; here's how long an open bottle actually lasts AOL.com
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-2e4f79da97edfcfd`
+- 状态: S1 信息动态线索 · item_id: `intel-5e18cbb6b46c3b62`
 
-### [src-gnews-wine-market] Brazil Delays Its New Tax on Distilled Spirits Until March 1, 2027 - Vinetur
+### [src-gnews-wine-export] U.S. Retail Beer Spending Hit an Inflation-Adjusted Record in November - Vinetur
 
-- 发布时间: 2026-12-26T15:27:39Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMVFzOHozZjIzejBXY1Z1UDNPQzFQenh6VGJjWHFJaXdGQmk4VXdQVWxraFU4T0RJSGFuOUl6V2phRGIxMDl4RG01R2kzSDlpdlJWbS1PU3pEekZzR0paNUZmMUkyaGNrbU9IZW9TY2FqVzZxOEFhYnFXcl92U08xS0p5N1dvRVdQOHVoODIwSXc1c3lDZUFXR0dTQW80Q21lbzlON2hhX29GZFhKczhMQ1hR0gG3AUFVX3lxTE1jRmxacElhVjhjX2paQlRneTBYcnJNNlJublY1M01fcTl0OWNZOVFJZmJwU3FOSkYzUXRObHVHbjZjSVdrWEF0ODRMVmJBWFNGLTZKclRKc1QwZWxPM2JZZXF5YW5Nd3pXZnN0Y3FLVVJ4RmdzY1pRN2ozVzVCUVpKWGl3amdCdHhNR0pGYU5SZHlHSHA4M1hJanA2ZnBmOTBMRVQzOC0zZy1Kc2pkVzhqalNaZzRCTQ?oc=5)
-- 摘要（源提供）: Brazil Delays Its New Tax on Distilled Spirits Until March 1, 2027 Vinetur
-- 关联实体: 巴西
-- 状态: S1 信息动态线索 · item_id: `intel-a4018b671bfbe85f`
+- 发布时间: 2026-12-26T15:29:34Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMitgFBVV95cUxNc2s3dDVGMXpydVRVVFVXd3hiYUVaMXJPSG9nc0ZpNWxfMXdDdzJReUNBaG1GczIwX2YzWFRLb0JBWUlDbXluSEdwRng0ZGRQTWVrdXR1TWYwZWR4Q1FUZUxDV3B2dkdZOWotX1k1ZHVNWGh0RU5EbzJYbUdrMEJKZHZuSE55clBKdE5DV1RRbDhNVDl3WVl6M0t4WWY5cHBReUVDNV9ibWJvYTRQTjFmVm9CUUdRQdIBuwFBVV95cUxNREk3M1I1ZjNqMDFxMGx0Y1EyWk9pd0RacmVqQkRadFVpNkNWdE5jLTJaQUozaXN5WEpLR2h2czQxUnF3ZFRISk1xeDQxSnprZWVKcGdRc2Vidm1ZTzc1dTNlbGJwRjdJZloyQVNJSHBWb0huUGFIVHhpNjJKQ3lDeGZsTzFJQnhFanh3TlAtSzljUkZtUHhaOWVnc19JX1gtT0Q2YlBKUGxmeFp3N3dFVWFjVHlJMUlfNjRB?oc=5)
+- 摘要（源提供）: U.S. Retail Beer Spending Hit an Inflation-Adjusted Record in November Vinetur
+- 关联实体: 美国
+- 状态: S1 信息动态线索 · item_id: `intel-c60850318db9a3df`
 
-### [src-gnews-champagne] Colombia Enacts Beer Tax Based on Alcohol Content and Container Size - Vinetur
+### [src-gnews-champagne] Colombia Raises the Value-Added Tax on Most Distilled Spirits From 5% to 19% - Vinetur
 
-- 发布时间: 2026-12-26T15:27:33Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcXdmaUI2STl2MEFQMFBiNWpSSmVGbnByeEtZUTBJSkFuRklVSmZyM3VUd0xScXRjSWU5UHFLQUZpaHJYeWowQ3lPX2RyN3VadzN3N0ZwWDliMlhvMm9XSUtUSVVnejFkN2R5eDIyNjB1TllNbzJvME8wckhXUHBPRHV1Q1lHSGJUUXB2RVBfTkx6eXVVMUZhY096QmxIVUxpU1VPTTFISXh4Q3JxWHl4blZ0YWZpQdIBuwFBVV95cUxOQXpsR3N1WEszNVM0cnk0MjY5a19YYS1rNE9zcjEydFVYUHVfQjE3VWNDb3dLcTE3RU9zOFNzQlBqSEVEemdhODM5TnlxV1N1bVh2dUgwRHd1X0RrczlxdW95VldSakFPZVE5M01SRUlqQTRBSlpOb2FObmkteUlTT0JDTFVfQW55cFNLMGRFY2dYVnJmUERDb0VwNVhncU9BYjNUamNuM1FmaktreFNsQzVfb1R2U1NTS1d3?oc=5)
-- 摘要（源提供）: Colombia Enacts Beer Tax Based on Alcohol Content and Container Size Vinetur
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-230bf6c05da55f69`
-
-### [src-gnews-chile-wine] German Winemakers Expand Into Alcohol-Free Wine - Vinetur
-
-- 发布时间: 2026-12-26T15:27:33Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQzBCa09ndUxPeGRGQ2hJcjJYTkg3aFhQaldhRks4SXh1bEpHZDVad1M3VlNrV3I3TXU1OWU5dVhCYVYzNDd3czQwM0NVa3pQUUw2QTdkYUZSXzBtZ2JKZzBfS1lXVlNzWktyOFZJNTRzVEtoZDlvYW8zRjdUZEFudTZjWlY2b0cwSDhEODJIY2w5LWV5Y1E0SjRR0gGfAUFVX3lxTE8yQjNfV1puSW9hUTJpNlVMUkZiU3VHRlF3QUxsdldqQUVKSk5MSnF0MEI2eVVjbHo0ZjhaWDg2OEtTdmlmQUxWbm5PaFpYLXZuRlJfd2l3YXRPWExnWE1UN1J3MzBodmVlYXRqMVpPRnN2YUp0R3lHN25KS2NpMEdxMTNQY0NEVEd3dGRRd1hYNU9nTk51WFVwSVpmYVBfOA?oc=5)
-- 摘要（源提供）: German Winemakers Expand Into Alcohol-Free Wine Vinetur
-- 关联实体: 德国
-- 状态: S1 信息动态线索 · item_id: `intel-8a4ccf5b345d5f6f`
-
-### [src-gnews-france-wine] Colombia Raises the Value-Added Tax on Most Distilled Spirits From 5% to 19% - Vinetur
-
-- 发布时间: 2026-12-26T15:27:33Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T15:27:33Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdEhtbDM2SmNfa1Z1YUVMRDF4Um5vcFJYbWwzUk01YXlmVXYtSFV3ZUM2Q0ZKbEJRU09acWlwYWVUWEhxSmFhd3VwaWJFckpSdDZmNWkzYTNVN1FHT09WN2cxODFyY0RNQXY0TnhZN0tzUFJxZ3VLRjhMUVZoenNybUIyTkhmdTd1WWw0Qkh0MzJWR2lBalZQd1JWZFc3WFlqcXg4SU9LT0dMaVlwTHd1VkdGTUtfekNTS2ZuY0FR0gHDAUFVX3lxTE0wTDNxaWJQTnlpanRlZjRXLWlZYUdoTGdaZnRfQTBSdmhDRTlEN2VvbzFhVXd4WFlvT2lRejNuSjRxQnFnWmQ4OERzRC1ibHptRms5LTVvT0hsWnU3cjJmX0VIZWtCUS1BNFZSczNHSFNwSG9qMFVPTGE2cmpaX3ZqblZXdkUxZzBsZTg3VEI0cnF0UGhNLUI4UjZNWjlIbmlLdHhtRXUteHhmMGRVd0thUE1OMFNDTUpJNkZac2syQjdBYw?oc=5)
 - 摘要（源提供）: Colombia Raises the Value-Added Tax on Most Distilled Spirits From 5% to 19% Vinetur
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-2e137ed4bcf49fab`
+- 状态: S1 信息动态线索 · item_id: `intel-34a1cab6198686ae`
 
-### [src-gnews-wine-export] India Proposes a Tariff Break for Canadian Rye Whisky - Vinetur
+### [src-gnews-france-wine] Colombia Enacts Beer Tax Based on Alcohol Content and Container Size - Vinetur
 
-- 发布时间: 2026-12-26T15:27:33Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T15:27:33Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcXdmaUI2STl2MEFQMFBiNWpSSmVGbnByeEtZUTBJSkFuRklVSmZyM3VUd0xScXRjSWU5UHFLQUZpaHJYeWowQ3lPX2RyN3VadzN3N0ZwWDliMlhvMm9XSUtUSVVnejFkN2R5eDIyNjB1TllNbzJvME8wckhXUHBPRHV1Q1lHSGJUUXB2RVBfTkx6eXVVMUZhY096QmxIVUxpU1VPTTFISXh4Q3JxWHl4blZ0YWZpQdIBuwFBVV95cUxOQXpsR3N1WEszNVM0cnk0MjY5a19YYS1rNE9zcjEydFVYUHVfQjE3VWNDb3dLcTE3RU9zOFNzQlBqSEVEemdhODM5TnlxV1N1bVh2dUgwRHd1X0RrczlxdW95VldSakFPZVE5M01SRUlqQTRBSlpOb2FObmkteUlTT0JDTFVfQW55cFNLMGRFY2dYVnJmUERDb0VwNVhncU9BYjNUamNuM1FmaktreFNsQzVfb1R2U1NTS1d3?oc=5)
+- 摘要（源提供）: Colombia Enacts Beer Tax Based on Alcohol Content and Container Size Vinetur
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-ebaedaa3f1b83f19`
+
+### [src-gnews-spain-wine] India Proposes a Tariff Break for Canadian Rye Whisky - Vinetur
+
+- 发布时间: 2026-12-26T15:27:33Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGhpeDRlX2hNX1RMYXBkUFZlT3JMc25heFBNYzhnUkZ2VnYxMzRhS3hyQlMyc2RjTko5Q3Q3aVpNRzU5ZVBkLUtiVGJQVFJob3Z4S1NKSVdGVU1SenlVLVI0VW9KVW9pV3Y2YWJ5QWNjcjNTM0FoUFkzVk1rNFFtTk9nWndJX3NiOS02clVKcjJJV21MRWNKRUFET2FFXzJENVHSAacBQVVfeXFMT0hIRjBIVWlGa0ZxVkZqYm80V2ZQbGYxNTRhYXlGbk1XZGxYeGN0bmJ4R3RkTVM4dTFYcHh2clZOOU9FT3kzblNPWkhoNkoxemMzeWFSSkFUcWNGZHBia3FCazd2QWhuY3phTlpDaENnYWFOUUlzRU04MmlhS2VvcjFITWUzdEhlZ0RLOTh6aGNEWnIyZ2ZWUUdqTkJxLWhQdXlRcXU1c3M?oc=5)
 - 摘要（源提供）: India Proposes a Tariff Break for Canadian Rye Whisky Vinetur
 - 关联实体: 加拿大
-- 状态: S1 信息动态线索 · item_id: `intel-a4a8ef3ce9df2e11`
+- 状态: S1 信息动态线索 · item_id: `intel-87b6a39fa022bf6d`
 
-### [src-gnews-france-wine] Japan’s Beer Exports More Than Doubled in Value in November - Vinetur
+### [src-gnews-wine-export] Vietnam Will Raise Its Spirits Tax on Jan. 1, Starting Five Years of Increases - Vinetur
 
-- 发布时间: 2026-12-26T15:21:35Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T15:24:12Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNXpSckxORkpXM1FvMHdvRC1HazhIencwX0pKODhWNUgxMjg4djliRk9jcE5ZX2dIeHIzX1psUUpMWFJubndXTWo4eTk1YUFEc2xhd1N0YlJYdTNDSWUwekdEWllyRFV2UEJrdG95alZGTXpsWlIwazd4TTlVeFQ5RnM1S2s0Y0FsemZ1WXJQb2VqdzJ6VVJUeVpWZzI3WXI3WjZHUUp0V0M0YjFmb19lZ3BJcmtrRDVZOUZ0NXpra2vSAcYBQVVfeXFMT3hBRXprbk5nY1h2SmtfS2habGt1SmdwamdHckM0V0tzanRCeHo3c1Y4NUxsWWxLQjBvTTVCTHRheDRSdDM4RUhiOHFvSzN0M2NRYS0xX0pvVGY1bjc3MHBEYXJlQkhtRlpkTndTa1B4MGpDSTVUTXFTaTd4cTdBNW5mNXlNWDIwdTdXdGhkanpid3pRc2JNazNwSEJ6TVo4a2pvUGZmdW1tamRZcHVJekt4cHZKckJoaVRITVpkM1ZqZkJEaDZB?oc=5)
+- 摘要（源提供）: Vietnam Will Raise Its Spirits Tax on Jan. 1, Starting Five Years of Increases Vinetur
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-d00dbd371997c601`
+
+### [src-gnews-wine-export] Japan’s Beer Exports More Than Doubled in Value in November - Vinetur
+
+- 发布时间: 2026-12-26T15:21:35Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEZyOTJlUGlCbU9SRC11SmJrcDBST3dTbHJMeUd2WmdoV3MzZFQ1SUZocWlHOVphbGp6emhySzk2QV9qb1gzU3NGSWhkWGNQZ3BQUVVKdnNDU2ZmZ083UlNxa3B3Wi0xVnotMDFITlY1X0xrTU54UjN1eDVWTFBFZkRFTld6TTdEZWF3Y0pBNnpOMVRqSklzX1I0emI3djhQLUlCdDVNblnSAa4BQVVfeXFMTzA0V0c0d2s4OEtfM3NMTEd1MG9QMEtTXy1oYXRNUXlCTGVsSjQ4S1VvTGUtYVdnNE1BM01CM0ZLUmxxUy1EMzdaZTRidnRuY01nT25SV2NnaGE0VmhXc1gyNTMxaVgtUGtreDNmbU55NkZoUkpZdDVLeWZCNUJ2a3BnQlJvSWhHOElxaWJQNjBmMHQ5MHJiZ3kyUmNpcjFaTGFIU2phaGgtdkN3RGF3?oc=5)
 - 摘要（源提供）: Japan’s Beer Exports More Than Doubled in Value in November Vinetur
 - 关联实体: 日本
-- 状态: S1 信息动态线索 · item_id: `intel-05325144d39d61ae`
+- 状态: S1 信息动态线索 · item_id: `intel-2df8f19a18166364`
 
-### [src-gnews-wine-market] Spirits Sales Fall More Than 21% at Britain’s Hospitality Chains in Each of Two December Weeks - Vinetur
+### [src-gnews-nz-wine] South Korea’s Discount Soju Program Sells 7.42 Million Bottles - Vinetur
 
-- 发布时间: 2026-12-26T15:15:46Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUVJCY0VZd1ltNDA1NHFKMFhvOHB1eVlUMUUxMUExeFJ5cXZHaHY0aDhvV0ZhWXdtYm0xUDROYmYwLS0tRzNKRFZUQmtVQVU3ZXR6MFlIUUxsUkpOMDA5WFlOR0RmMGZqMTBPWVZzTHZ2Q1dBN3RNbHZOREUwYWdfdm9ScC1QMldLYkNPLWRrVFpZWE95RHQ1MGVOMjViVHZsZkhwVWxqNVROamkyck9NS2pQNEtnakthZmJBakJEcmhYaVU0OFUxQTBEWGlLRWl1ekV1NmdB0gHbAUFVX3lxTFBPNFQ2RGo0Z2pKSUY1NlZfdTFfMnpCbVBpMVZOQWRPelB5THZ6S2E4bXB4MGhjel9VaTJvMlRmeU0xV0kxdW91THBsTlIyUGJZLWM2aWRRUGFQZVFnZTlmdDBRWlNMRGNZR0VqdWNER3NrTlFybnVYTG1vc2tvdWVSUWhSMVFHQ0NrMXJKNTNUcW5YNmNoQ3dLVEtjTmRyZ3lFcHNwaEMwYmVuVEg4SjZBNmRhck14OXRCTnFHS25qWjNyX2hDNWxLWm5zOURoS2kyakZPdm5CY2hibw?oc=5)
-- 摘要（源提供）: Spirits Sales Fall More Than 21% at Britain’s Hospitality Chains in Each of Two December Weeks Vinetur
-- 关联实体: 英国
-- 状态: S1 信息动态线索 · item_id: `intel-7399f4cf11949656`
+- 发布时间: 2026-12-26T15:15:51Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSTBGUThQdFY4UGJqZlJoWk4taGlaZWZQY1hYVnY2d3hkeF80dG5ITnVlbGlYWFRSTEFsR1NsTjR6aXpjZFQxcVFnWTRpRkZmNUoydzdaTmpwT2ZJRjAxYndmVmprSUl2SnZnY3hPaFhwaTIwbjlWbXEzQ292Y0Y4RkFHRWdkUlhwRDBDY2c4MERkNXhUWWM2MzR1TE8tSk5PZkVTWHpNVi10Z3fSAbABQVVfeXFMT21Nc3VxWFBVZXB1SXR3TzIzRzlYWlBRWTFUczFPREhmVFl6NnQ2SWlPUDA5Y09pamdsMjk0Sl8tVWJRazF0Rksxc2tJRzE1QjlvNnh0Ml83SDRnb2gtVTgtT2diUEIzWVZ3R09lS3J0RGhOeE5FbWhlMC03TFNGMXpxbUdIM3hSV0RoU2dpYXBGNFdpeVhoZDNYUUxEby1RTU8zTDVoRFBKc3JqYVpKRmY?oc=5)
+- 摘要（源提供）: South Korea’s Discount Soju Program Sells 7.42 Million Bottles Vinetur
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-396a1eaec01207a0`
 
-### [src-gnews-france-wine] Lübzer Brewery Plans to Raise Annual Capacity to About 2 Million Hectoliters - Vinetur
+### [src-gnews-champagne] Lübzer Brewery Plans to Raise Annual Capacity to About 2 Million Hectoliters - Vinetur
 
-- 发布时间: 2026-12-26T15:07:33Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T15:07:33Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXhWNDJUSUo2SlZ1Q3FWMk4wcDc2TzVMclBHNFBFTmhickRNaE5KN2JDR3lGTzd6NDF6dmhMOGk3NGZITjg4aWlHNEw4RTg0RHpORmZiZXVKNklYWjhFSGI5V3RMbXN0cnUyQmV2aFFKRmhXbzQ1M2hMN0w5WmNZTkxJTWQySkxIckxNTzBFQkRMZkJObTE3Njc2OUNkY3NfdjNxaFlIdVZYOWxQRzMxSHMtYXlaSnF5dWszTlhZc0fSAcYBQVVfeXFMTWFzOEV3bkpwSVV1Q0tidXo3MWVqd0pvS2ZKeDBka1laNTBHUlJXLTFxRW9rc1U2cllzeHV3UzZzUGZZUmV4cExqZFFxdEgyRERZSjE0aXhxczBnSndXaWNJQkw3Vkd3M2dIOFdRSjJibFk5NFpDMjZaUmxUaHkyNnN2TkRneFVDRGNPRFR6eFlhSjRIaGxXNjJFaFEwMDFhaUJZYWxpZHZ5MkFLUDgzN2tUTmtmZERCVFBZRkl3NEVyRC02LUZn?oc=5)
 - 摘要（源提供）: Lübzer Brewery Plans to Raise Annual Capacity to About 2 Million Hectoliters Vinetur
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-b9e73baf1d21e12f`
+- 状态: S1 信息动态线索 · item_id: `intel-6299ec1130c70efc`
 
-### [src-gnews-france-wine] Anthony Gismondi: Why Champagne rules as the special occasion wine - Yahoo News Canada
+### [src-gnews-champagne] Anthony Gismondi: Why Champagne rules as the special occasion wine - Vancouver Sun
 
-- 发布时间: 2026-12-26T15:00:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Yahoo News Canada · [原文链接](https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0duSlhJSnFpY2JYSkttNE1LZFBwRXozOXBDOVNodENuVTc5MUhDNURrck5PWF95V0hPQzVXekJBaHEybGh2c1NVUkZ6bUdqSVh6OE0yMS0tRFhLZWhuZDBTQW1xVlVYMFRnWC1fcWd6TkhDWllFTFlRbm1kcWhlemhOaw?oc=5)
-- 摘要（源提供）: Anthony Gismondi: Why Champagne rules as the special occasion wine Yahoo News Canada
-- 关联实体: 香槟、加拿大
-- 状态: S1 信息动态线索 · item_id: `intel-f0aba0e1b227c40c`
+- 发布时间: 2026-12-26T15:00:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vancouver Sun · [原文链接](https://news.google.com/rss/articles/CBMingFBVV95cUxNaEZObGhIT3RTVWxIUXRtUEVIZXB3ZWUtUUdFaThqU2t6U1hhSUhzTWlxbmF3Z3R0MFI0THQ3WlZQUXMtcm5XcWpZQVhna1pGZEdlT3RlOS0yZWo3Uk44YzY0Tk1ZdDEyUDFRaGRBTHlReFNNSGZiemlWbTBQWERaU2ZPSWJhbGlCWU5hQ1hBVEhJdE1RV3VhUnpSSFRCQQ?oc=5)
+- 摘要（源提供）: Anthony Gismondi: Why Champagne rules as the special occasion wine Vancouver Sun
+- 关联实体: 香槟
+- 状态: S1 信息动态线索 · item_id: `intel-3b318ebcf68462a8`
 
-### [src-gnews-france-wine] Bihar’s Chief Minister Rules Out a Review of the State’s Liquor Ban - Vinetur
+### [src-gnews-cn-winery] 标志性红酒需求下滑，波尔多种植者开始拔除葡萄藤 - Vinetur
 
-- 发布时间: 2026-12-26T14:42:30Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUm1LeTBUeXNRMVhqYmwwcE56bERTblNkNmtvM2Z5TjBNTmRRM0hmT0R6LVplbjNfdlBuZWdhZHNCbGd3TWU5VlJ5QUZwVUlaYTdhRmNLTDllbmRzQTdKS0wyeFhCbGVqczhsWTRFbU5WTlJvOEVRRS1adHZ6U2l5Zy1yUjhKeGdOTUdHZjNfZlBTMV8xTi14M0ZRblpfTTMtbXd3VG1TXzVndHdrM0xWOUhR0gG3AUFVX3lxTE1CajEtYnlMbG5EOVJaU0IzWHBtMDVFTVNESkFxeTVtODMzZGpTSlZHZFdyckFqMmJ6SzgxN1FVVV9pQkM5eGpTQ2xta1BaZ0JQT3JPV05yaGhNM0lJRjk1czRhWEhBYkhISzl4SEtaVl9YLTJHUERqZjd3NHlWUGJEN19idHh4V00tckFfX3FwLUw5M210QjdTWWZ4UHRfNGlIZzlJVmtVcG9tTEtGUlJLYzJTVlY0WQ?oc=5)
-- 摘要（源提供）: Bihar’s Chief Minister Rules Out a Review of the State’s Liquor Ban Vinetur
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-d3e3c7f64e68ad53`
+- 发布时间: 2026-12-26T14:49:22Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMivwFBVV95cUxNT20tZld6M01WM2Z1TGJCSGZxdVRTOTBxZVI4UzJMMGdZRWVmamV5dVBfa0djWDNvbC00a3FNdjVHMndidnJOQmpqZ2VxOGVfNjBCR1RZWWc0Um05RjRQb1J4bW00S1BhNXl6TjJXaGFCWk9CLW5DWldOQnRocXZOS1FQczZtVXRDNEh2R01vTGI0YzJ5SDJEWnVlVnpsc0o5N19HRUFxLW9pMXhOVmltUm90ekpmbzFNa3A2VGN3SdIBxAFBVV95cUxNQkNJNHJRTjNBeHJwV2V0aWFoeDNzd09CaEFzbWJMUUdfRXlTR3RKbWYzMXJhc0FxRkozUDhEd2VzVXU0a1FBRktPY0ZYT19IdFU1ZEwyUnQ5djJReWdxV1RObHdaUmZwVDhxQkJaczJuT21OSnpKNlh6bmVSemlMcjg0a0EtLUhxck55R1BybTV5Sy11RUY2NkRvM2pPN3pyU2RsU1VLTHZqOC1BYVR0WGx2S3dWM1p5UkhMSDFOaF9JbTRN?oc=5)
+- 摘要（源提供）: 标志性红酒需求下滑，波尔多种植者开始拔除葡萄藤 Vinetur
+- 关联实体: 波尔多
+- 状态: S1 信息动态线索 · item_id: `intel-9b810b2bb7323f17`
 
-### [src-gnews-cn-wine-market] 越南连续第二个月成为日本最大麦芽啤酒供应国 - Vinetur
+### [src-gnews-wine-export] Lower Saxony Loses Its Last Industrial Malting Plant - Vinetur
 
-- 发布时间: 2026-12-26T14:21:20Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY2JuZjJrMmVkRDVRRDhuNFVzaUZKY1NiREJGMXQ4V05lU0I4YmYzUk05eVNqbHNMNjB4TkJicXpTZ2hYck53MFZCTFo4SENvdTI3dnJ6cHUtcXN5UzJxUHFaMDM1ejNOZ1BoeHotWWxYdTdtWG12c3RaNW9vcVVGUjJjSldvSV81Z0ZYY0VDeU0wTmdCTGxiRW5PQWw3NGhRRThEQ29hVEZrV3J4WGVnOE1VeW56UGgyWXBWTtIBwgFBVV95cUxNdmxZWURaQ3BnU0pOWjd5eEFjYUZKaFRUMEJtVXMyZU52aElsSERWaHc2RWJwT3VDYU5UZ3Q5WHJ0Mll6RFZfaWF4S2pTdmEyNi1vU0czOHM3Tmk0WDJKbS1iVVdUOHZwVlFKQzZ4cEgxUDRzXy0tazVKWjVNdmJwRV84YW5hRWQ4WFR4Qm14MVo4R1c2SW92eHVHNThRNHl0OGlJZ0FZN2hmQldmVk9VQWFjQk9venVwNWJxNEJqR1lpUQ?oc=5)
-- 摘要（源提供）: 越南连续第二个月成为日本最大麦芽啤酒供应国 Vinetur
-- 关联实体: 日本
-- 状态: S1 信息动态线索 · item_id: `intel-6aec0db58e8bc8d0`
+- 发布时间: 2026-12-26T14:39:07Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUEVaRTNEZV9uLWdHb2l3cEVSZllBeV9nVFRDODJhU2FYVW5fQ2Rra2tIcm5XS2JmNFNWZmwwVzVMYkJIeHVXZllGb3V3LXd6NnZWVnlwVW4yYzNsRlgtMWl3MXRyU0FBdnIyc245S05RV0RMN2xQUmdqVUZPcml1aHo3TENVczlzNTdGZ2dqSzZyRVkwZmdfbGFWWEt6U0th0gGmAUFVX3lxTE5tQjM0Mlg2OUplUmliMXZKRGdhRFViNmJRV0F3UjBaM2gxVzNDeG1MSVM0elgzaVVidlBtWjhabTV3Y19IYmNFR3pnbVJqQ3lubWN0LUlaTFluMW1QZEpqeEtXZlhHN0tOTS1BdHJVT0lSdHplWXB5QnlGazFrd2tteGVCeXhORzBWajJBek9DMnhvZ2gxU3RoZ0p5OTYtZlp0VExnYlE?oc=5)
+- 摘要（源提供）: Lower Saxony Loses Its Last Industrial Malting Plant Vinetur
+- 关联实体: 萨克森
+- 状态: S1 信息动态线索 · item_id: `intel-576ab5b45bc52233`
 
-### [src-gnews-france-wine] Carlsberg India Shares Close 18.54% Above Their Offer Price in Market Debut - Vinetur
+### [src-gnews-champagne] Carlsberg India Shares Close 18.54% Above Their Offer Price in Market Debut - Vinetur
 
-- 发布时间: 2026-12-26T14:17:27Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T14:17:27Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHU3S2Ztb0dXSXVjR3BVY0JDR2ZjdmF0NEZvaVhVaXVSUjVwb3NTT1dMWnJfa1lXcmZtWlhGX2VKMjlucmhNMzZhdHhpSEJ2Q0JRX0FnNFpfSm5ENS1rVUlvUURKTDViQ1dveWZuZkFYSFplVXpDcmtSd3FiMVJ5SkJWMVN0cnFkTlhIVVQ3NVZmSkpwXzFaaTc0MTd6b2dlcXYwRHM4WXpXQXVfbHpJdGRSMHhZUU1IMUdxctIBwgFBVV95cUxOaUNUbjRFd0ZORVQ3OVYzSG81ZVZqZGxiSFc4bzVDNTF1Mnh6amRkWkZ0N0UtbXdoUFpmcmpIN2NlZVFTYldpOHIzcXh0SE9ZVkhqZFBlMzFiV21nMEY3b0dHeU8wMjV5YWJaVTVLbmlrN2Ffci1KVGNkSTMtRnZsd2dIZEVTVGVzZVJMMTZrNGJKUUxpUnhER256T0d5NDhWTENJMmZoMEM4V3laMno2V0ZiUEY0Z2dkNUJuVEd6ZjhiQQ?oc=5)
 - 摘要（源提供）: Carlsberg India Shares Close 18.54% Above Their Offer Price in Market Debut Vinetur
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-423d8a23d4263d0b`
+- 状态: S1 信息动态线索 · item_id: `intel-81d97d020b60656f`
 
-### [src-gnews-us-wine] No. 3: Napa’s Vineyard Downturn Reaches the Ground + Beckstoffer Retreats From Lake County - Napa Valley Features | Substack
+### [src-gnews-napa] Who pays for California’s plastic law? Shoppers could feel the pinch before they see less plastic - The Napa Valley Register
 
-- 发布时间: 2026-12-26T14:01:56Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Napa Valley Features | Substack · [原文链接](https://news.google.com/rss/articles/CBMihgFBVV95cUxPSG5NRlN1RU4zeGtrdlZjcGtuZTZDSVRSQk1Jdk1Xb3hRWHJHQnpFT2llc1NUTlFTWHpORHI1Z2x6ZHo4VE5BM19mcVA2WC1CVk9zbHZiWm15a3JBMFFUMk00SkFYTDhhZE5OT1JqaFVENkgway1nWklRUlpNRjh3a3pVcV9mdw?oc=5)
-- 摘要（源提供）: No. 3: Napa’s Vineyard Downturn Reaches the Ground + Beckstoffer Retreats From Lake County Napa Valley Features | Substack
-- 关联实体: 纳帕谷
-- 状态: S1 信息动态线索 · item_id: `intel-86aa30e102eb560c`
+- 发布时间: 2026-12-26T14:00:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: The Napa Valley Register · [原文链接](https://news.google.com/rss/articles/CBMiigJBVV95cUxOYjluVEZTNVNTc3lyTjZTUGIyd2dRMThOTnhkMjd4S3YtSnNlbDVXa180QVUtczdvZm1TTU4xcHNDRkloV0RYdkQ0ZFFhRzFYWk1VTW5vX1MyV1FPbWNKakQ3UVRPN3RQSFFSNDVvUUhRYWhuSEtRdXRNRU0xOFlTNWh0aWYxTTlPTm5KMDJwaUlvN01yaEl4emdPMTBLM1RtbEJXRU5rV0NZRThiUURtTWhFSHBYMlcwRENEejZwaHptTVZiNlg5VVNjQlNYM0FWc3hrOHBPMGhwbmluYjB6UmhrdXc2WUhsOFl1LWRUQ1V5dl9hb3RqWXg0ZGlDc3hNU3Y3Umdpd0JZUQ?oc=5)
+- 摘要（源提供）: Who pays for California’s plastic law? Shoppers could feel the pinch before they see less plastic The Napa Valley Register
+- 关联实体: 纳帕谷、加利福尼亚
+- 状态: S1 信息动态线索 · item_id: `intel-188c455642cd5061`
 
-### [src-gnews-us-wine] In Mexico, a Different Kind of Bubbly Steals the Show on New Year’s Eve - Food & Wine
+### [src-gnews-spain-wine] In Mexico, a Different Kind of Bubbly Steals the Show on New Year’s Eve - Food & Wine
 
-- 发布时间: 2026-12-26T14:00:00Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T14:00:00Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Food & Wine · [原文链接](https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OWJmU1RfQTBYb1dmWmVCQUFmS1hJSjd6Q1J6dHJvd3hveGVnMEdtYjkwM1RyYmROempETV9mVjQxcVlnaGlLaTdpS3g5anU1OXFQVXQtaDI3dDgtWW5sWkh1RmZzOF9ZUkRNOVJ3UUk?oc=5)
 - 摘要（源提供）: In Mexico, a Different Kind of Bubbly Steals the Show on New Year’s Eve Food & Wine
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-67baafbf2fe68b5c`
+- 状态: S1 信息动态线索 · item_id: `intel-d25d5f71fe959d73`
 
-### [src-gnews-france-wine] Merlot Vines Under Solar Panels Yielded 2.2% More Grapes in a Southern Spain Trial - Vinetur
+### [src-gnews-wine-climate] Merlot Vines Under Solar Panels Yielded 2.2% More Grapes in a Southern Spain Trial - Vinetur
 
-- 发布时间: 2026-12-26T13:54:48Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T13:54:48Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ0s2SGFIVFh6Qjd3Wmh2LXplTmhoYTZQbGFWODdyTXNYWHFSUV9iUGJwdEFZZFF5TzRGd19fS2xuOGgwT01LUU9raU5penVIWU9XSmtsLWNwd3BGVDFtSzFCZU8xV3oxSjBpUlM0QnFyT3dMX1dOMnRjMDExQTZyVFUwQWd0YUVnaGFmMWlPZ2xlNDh5UmVUd1pGdkxiVnR3NEZJN3ZVaExpYWQ0WERLNWZjeHZZWE53aGhiU1dPZkVJMHdCMGfSAcsBQVVfeXFMTktocUJMMUhvUGo4aHk4enM5WmllLWdSa1VCbXIzTFE4M2hDRDVRd01DRWFSejQ2b0FKbWdick94QVZBMy1NejVKbXJDV1hzSmdBX1ltc3FSTThjd3hKQ3NyNWVEa0d3a3ZjUGpSM3BjRXduSThKcVhJMWRoZklTVnpHemFxam51eUY0bERtdmduaW5mZ29Dd2hXUzhQTldCLVpKZXA1RVpQUG1UNHJ5Y2FNWHlOTE9tQjZGUDVLNFNZRXI1eXpaTDNkQmM?oc=5)
 - 摘要（源提供）: Merlot Vines Under Solar Panels Yielded 2.2% More Grapes in a Southern Spain Trial Vinetur
 - 关联实体: 西班牙
-- 状态: S1 信息动态线索 · item_id: `intel-77fa6e5b9e045cff`
+- 状态: S1 信息动态线索 · item_id: `intel-c4f2760c3b149fb8`
 
-### [src-gnews-cn-wine-market] 尽管哥伦比亚计划加税，Dislicores仍维持2027年最乐观情景下增长5%的目标 - Vinetur
+### [src-gnews-australia-wine] Dislicores Keeps Its Best-Case Growth Target at 5% for 2027 Despite Colombia’s Planned Tax Increase - Vinetur
 
-- 发布时间: 2026-12-26T13:51:14Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMExCSnZkWWxpSHBZTGdsdFRPTVFLaTNvQUJjd1pITFFRMXctdktiLWMtb1hOTXpVWVRyaXcwTnMtcDBNOWVmcWJ4UFJCT1FfTlNEYXBUY1lpMXF6aVFzeVRYVUdQRFR3TVVxX2Fsd09hbkgzWHp4Qjl2UmRhZDRyNjhUOFpONllpRU81cnFHZGlPVkdFa2pDek14WW9BcktfQndXM1BCTDBIZWFIZ3ZrR2FURDluMllDWWI4UWN1ZjNoX2FidVVIYmlSRFBlaHFSWHFDeUxqMy1iV0hl0gHiAUFVX3lxTE4wUG9GNEFOVkZSaGk1QnVzbGlabmR3cThWYVdTNTlmeVczWGRWamtpamhMdWhCWUZiU3RyU2xLb1A1QzhrSFVoSWVibGhUWncwQTlYNk1GOHlpeG9WT3d2anVmX3hHT0tZdUNoRmpaWEtIalRmcllMaUNBZlI1aThXX282T05Yb2dFalg4bTRUVUJfRXFEY3pGUmI2NC10ZVltRjc5bXhaZkxCNkdFeFBMU01ackM2UENpaWlqeGtfNlMzUndrSGVUc2VrS3hCR2U3RWt0MkhjTzd0V2Utd1lrbkE?oc=5)
-- 摘要（源提供）: 尽管哥伦比亚计划加税，Dislicores仍维持2027年最乐观情景下增长5%的目标 Vinetur
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-997ae9ffd8462a8b`
-
-### [src-gnews-france-wine] A Yeast Enzyme Preparation Helped Frappato Wine Retain Its Color Without Added Sulfur Dioxide in a Lab Trial - Vinetur
-
-- 发布时间: 2026-12-26T13:47:25Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLVowOE1wXzhFb29uNDRaUGRlVnFyX0VHOS04NkFxQXpQRDlTOS1nZDNSaWlVMVoyajBKR2VjdEJFYjJ1YTF2RlBTUlpTVGQ2S3FEdThWdUxuRE9sZnc1dUJtWTJoejFhVlh6UjM0cm1ENEM3VnlOYWxJTnBjbXVnYVJ0NjROZE01LUR6OERCNTB6eG1LQWkzM05oanUwMDBPTGpkQ052c052NXFObC1QaW5SUlpJcTQ1TGlzS2h4Z3Y1US1DcTdiRGdBb2dWNm1HQWM0blJjSzUtRldBbW9IVmxPSG9mbnNoX3U40gHwAUFVX3lxTE5PdlFVclF4NHN2dEt2WnZ6MXpmX09vaWZuMkxWSHl3bWk4MW5DZmtWQVZvNUNtMzlUQmNnVzZ2RHdWd3FXaVBicVdpRl9fc2pucm5YUlFfU2w2ME9YaVNBNGdCQ3RVbFZnUVNZdWExQ2Nmdlc4RDhlVTNPUlV0XzdSMjVId1p3b1pDS2cxOV80RjJGbm1ZdERhUFpHemZXaDVLalBCbl83R0hKRkhNMV8wS3JyS0FOa3dTMmVoenFBUVBpdnZ4SWxDTjRmMkRBcWtJUW44T0tRMTFoWVM5SFRCOWdueHpGWmUtR2F3LTFvLQ?oc=5)
-- 摘要（源提供）: A Yeast Enzyme Preparation Helped Frappato Wine Retain Its Color Without Added Sulfur Dioxide in a Lab Trial Vinetur
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-53bec21d9130dc06`
-
-### [src-gnews-champagne] Dislicores Keeps Its Best-Case Growth Target at 5% for 2027 Despite Colombia’s Planned Tax Increase - Vinetur
-
-- 发布时间: 2026-12-26T13:39:13Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T13:39:13Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS1JJUGZ5Ymg0Wk9CTlVDMVc4ek8tV0NlakV3ZFNWb1g0VDB6NDlzVVVOd2NfcHAzZDNkVmFDWVhGcFB6enA5anR3cHRMaXVOVmoyR0ZBd2FVdVdlRkNhc1J0ZjNlajVSaEM4aGs3UUV4bFZ6ajRZZktycWpkVUFtX3llNG9tSUF2cWc0NklPenFjTkNheDVJY2g1ZExzYmdOM0RpMWxLOFNyWDU2LUVIWmljdVZYZVV5eDhpWGlEVm52MUNteFR3VEs2S245Qk9VSmo4akVsZHJoSHNl0gHiAUFVX3lxTFB5U0xYdWRNdGI3aTJzaDV0bW9UVnRVOVFlZzktcGJvaEdVRVlzVG01a0F1bU00Tm5RajdiQ1NzVF92U1BFTlBjVmgxNndXeFJXVmNrbGYzd3VGUkZIMFcyRWF6emZJZng3OFVTdFJFdUJicnFaZk14THVvNDRPSWxlbmtKTzZWVWxiU1pPZlB1UlJBZHE3MEU0MTRDUzJteVZxeWhGVW5yWlB6M2Q0Z0toc1lBSV9ZWjRWQ3ZzOWFQQmdRWm1BMjE1ZEQ0cVlGYk14NUNNb0lmZWdsYUFGQzVkU0E?oc=5)
 - 摘要（源提供）: Dislicores Keeps Its Best-Case Growth Target at 5% for 2027 Despite Colombia’s Planned Tax Increase Vinetur
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-d5dfeadb6ac12f6c`
+- 状态: S1 信息动态线索 · item_id: `intel-2dbe962ab082f66f`
 
-### [src-gnews-champagne] Card Spending at South Korean Restaurants, Bars and Cafes Falls for a Seventh Straight Week - Vinetur
+### [src-gnews-france-wine] Brazil’s Bar and Restaurant Sales Fell 5.5% in November - Vinetur
 
-- 发布时间: 2026-12-26T13:39:13Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T13:39:13Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlBldVYwWEdTcXk1RFFjNTE1eldvbXhEM2Z0eXVSSjR4OVBLZmgyajRiM3djWW5aYnR5Ym9SZnlndHhvNmlWTVF2aml2LUE2UUl4WG5iLVpNUDNCWFdGcF9WUDNPb216UGhrVGplMnIxVHU4eWlycGVTNUJzMlFTTjRXV3JRTUxNQmt3VmpDQUNwa1IyVVlIc3h0OG9oNEpT0gGmAUFVX3lxTE9UUjl5cVZQVktIYjhNdHQ0VFY2NXBSdkVQNF9GWWtsMTJjUl9WYWlhSEN1dEVxb0d1Qm1wUTJoSFQ3eWxMVXg2WElzQnloaVpxZTBHNklSbF9sZWxRUE8wMjFaN011NEJaMWpiZTNGTEF1aEtFaFRWWU92d2N0aGJJX243OGVTR1FlMVA1LW85ZVUxUS1VWXVOLUxQWHRQWUwtR1N2N2c?oc=5)
+- 摘要（源提供）: Brazil’s Bar and Restaurant Sales Fell 5.5% in November Vinetur
+- 关联实体: 巴西
+- 状态: S1 信息动态线索 · item_id: `intel-095175dd52cf2d95`
+
+### [src-gnews-france-wine] Card Spending at South Korean Restaurants, Bars and Cafes Falls for a Seventh Straight Week - Vinetur
+
+- 发布时间: 2026-12-26T13:39:13Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2JybGk0bXczQWNYLXdxNE5wWnpSYnVCYjlON0tZak9GOFhGNHpXcDdkM0VxWXpua3pmbjFsdGV4SG12VU1fUkJZX0luakItVXlkV2lkMnpucnExYVRiVzF2OWFkT0tEVGZsZWZ3UGdBcWFLM0ZlSERJTHZBZUFlX0hhdlBZSzJDZEhuRUd0ZVRqYWQzdHR0VVVQQ3VXN1pkVEU3YVIzcVhQbHV0UHVzT202RE0td01iODdBU29kb2paTHBDbFlEWklpRlE2RXNsSEM00gHYAUFVX3lxTFBHblNIV2RIZlRzSWVmVFotWXJPMXN3eVI0aFJtNFNjaUJtSzJ0aDlNa2VoRm0zNEdyb0JmdmJTN19WWDNVTjF6QkZaY3VkRUpkaTBtYW85ZzNhTVBxY2V2Q1pzNllWZnItR0hjNndWNVpUYWE1NGdlS1pCcFBDdHVrQ3ptSnpEZlhMbGtNWGpDN0d1eGpucG1zRjctZ0lCV3BzMlM4SVRhMXF3Tl9LS2pxb0ZxUExNeHNlNS14SDZmdElmbklna29DY0xPclNXZ19xakY0ZGIxSA?oc=5)
 - 摘要（源提供）: Card Spending at South Korean Restaurants, Bars and Cafes Falls for a Seventh Straight Week Vinetur
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-86b499382814a421`
+- 状态: S1 信息动态线索 · item_id: `intel-b275b97b22cdb708`
 
-### [src-gnews-france-wine] Pittsburgh wine experts offer tips on Champagne and sparkling wine for New Year’s Eve - TribLIVE.com
+### [src-gnews-france-wine] Hotel Revenue per Available Room Falls 2.03% in São Paulo State, the First Year-Over-Year Decline Since June - Vinetur
 
-- 发布时间: 2026-12-26T13:10:08Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T13:39:13Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcDVkekxpMGJmUE00LVgzYzI3ZWlSMlh0amNmZTlGTTV5SUppbGJyTGM2cW9YbWJoc2JkaG5XY2hOeGdrbFlMRjFaeFhpY2JJX2RTeXllWWZJdDdua3g0VVBad0E0dTFkSzlSNjlRM0pfR1gwSkhLTkt1UnJhOHlFLThzaFU0SG9sblhvM21mRUNHWV93Q3BrS2hPSW1Td0RpQnJPZVZ4V29kdVFfN3Atdk5IV19RY1ZRNmxOeWpUX3FxVFBIRFJYVU80RVNVU3FRZVprRXJwbEtYRVVXMS1BQWRaN21tQkXSAewBQVVfeXFMTm9YV2haX0dCQzgydDIyVmZUcjRuNHZwc1hDZS00U0dEV29VU3lVS3I1Sl9vUUwtdXl4M29xcUZLRGU2VkpSYVJiRHNibkJ4akszTTBLTVV6YlY4LTNmdl8wZElIODdRaGwzMi1DUGRpcHQzaGg1OEpjNjA1dExXUXltVFFKbW9FSkhGQ1hOOG9NVHNVaXdScUFkdGhIRTA4WW8wNHVBTnh0ME1BQzBrVEY4WDJXMGp3c21QbHU2X1FVclB5eHJxV3l1Szd2bHlqZmxnaHdDQzBEZDl3S0FOd1hldUVaXzFBblZTTU0?oc=5)
+- 摘要（源提供）: Hotel Revenue per Available Room Falls 2.03% in São Paulo State, the First Year-Over-Year Decline Since June Vinetur
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-3754f0e7c4be9b09`
+
+### [src-gnews-cn-wine] 实验室试验发现：酵母酶制剂可帮助弗拉帕托葡萄酒在不添加二氧化硫的情况下保色 - Vinetur
+
+- 发布时间: 2026-12-26T13:21:10Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPd1p0bDlKR3paU2FobXdGUGlsZ2FZTXRNTGJvZ04wb0RVNEU4cnJ2N2UwcVRoT0VnVkV0aGtSbTlGamlDWEE3SE9GcFNRdWtwaWVIWkMxb3Vxel9oLXlwYTVoQWVRcmtWT1BqZGVIdVFIaEVRU2ZjNko2V3hzMUJKSm9WbXVWQWtEc21UVlJJSm9JLVZabnFiXzRoZmlOeWY3MFo0aDBVNUxkVnY2dGg0VHlWZDJqOVlIb3RkYzEwb1QyRUpTZ2FHM2tyc3F6MnBKdGZ4ek93NE9EcnVGSW5qcjBKZ3JhWGxzaXI40gHwAUFVX3lxTE5jS1Npc1VOSVhRck5qWmxRVUdYREJTOWNGUl9iS0hvaV94N1lTYU01a1lsUVE0UnEtRVFLMVkxblA0dWNTRS1rUU00cFFJbjhaTjBmLXh6WHVYNDg1Vmlmdy14STlaODllaVRDUXlLUGwyUkE0UlJsc0JnVFAxOWZ2LUlpQ2hHSXV2eHBEMjR1Ti1aTW5MNHB1WW9rV0hlbVNUY0hLYXl5b01DWENkb09zcFkzb1d6S0RVQTJzMGhTSmVQb0prTEJmSDJ5SDNqemJCcFVHc1BGb043TzAzUXJqU1dmRUlxWmUxMlRpM2d4eg?oc=5)
+- 摘要（源提供）: 实验室试验发现：酵母酶制剂可帮助弗拉帕托葡萄酒在不添加二氧化硫的情况下保色 Vinetur
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-c88849e54d367822`
+
+### [src-gnews-italy-wine] Pittsburgh wine experts offer tips on Champagne and sparkling wine for New Year’s Eve - TribLIVE.com
+
+- 发布时间: 2026-12-26T13:10:08Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: TribLIVE.com · [原文链接](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZjV3bUctc0VxZmh0NnRpci1zWldMc3NBSkZqcU1UaXBZcFZFSHgyWEFuYmpRMXpLQW15YlpaRDhadWRmTEtQME1NVXFZYVFMZXE4aGh6R1ZVakE1b040Z0EzdVFYRzRraldNYjlQOHpoSEc0NlZCRUVCX0djdjJPOVRxSFhxZG1zOFVIT3hZLU1SRHZPbERVcVcxRmtyVmY0NkMtdWpTMFhVSUJyVVpYYnl1RUFmdWM3aklMMGNZVHlaYmFPX1JZ?oc=5)
 - 摘要（源提供）: Pittsburgh wine experts offer tips on Champagne and sparkling wine for New Year’s Eve TribLIVE.com
 - 关联实体: 香槟
-- 状态: S1 信息动态线索 · item_id: `intel-799d1b8db72e3098`
+- 状态: S1 信息动态线索 · item_id: `intel-948c8331d996e517`
 
-### [src-gnews-wine-export] Veneto’s Food and Agricultural Exports Reach 9.3 Billion Euros - Vinetur
+### [src-gnews-chile-wine] Seven Beer Distributors Form Alliance to Sell Wine and Spirits Across New York - Vinetur
 
-- 发布时间: 2026-12-26T12:49:06Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUtnYkJERTg5dGV4TEQybGd2YlBqSUVfNkhRdGI1VEZSS0dpTGpiblVTRy15VmZTTDNub0RQOEhzdTJGRlg2bjM0eldtZUJaUWJ2ZEZhbzQxenEwNndwRHJLYUtwSVhIbmhTNmN4dTRONW5SRzdOc3ZMMG5rMFdGN2cyblI2RGlCZzhYWXFfWFMzRk1HS1N4S0ppd0pHU0VSUVl1cjBUYm9GbVXSAbABQVVfeXFMTVR1bjN0MnJORmJzZklWWldLcnlPVTNLdWdRellaQ1k2SDlMRHNHTExoRUpMZW1UR3ZRbm9Hd0FubGNWN3dEamFnRVIwYTdYa3p4azZsZ19ua2M1WUZXdUIxNjFpQzhtV3BJT0dGWWVBcGtERDQydFI3amE0OURWMFFHXzZ2T2xHVTZwNGFOYWVBQ2I0YnpTdkpyV2RxSlQ5NjYwZlp4QWpfb2FTN3ZreWU?oc=5)
-- 摘要（源提供）: Veneto’s Food and Agricultural Exports Reach 9.3 Billion Euros Vinetur
-- 关联实体: 威尼托
-- 状态: S1 信息动态线索 · item_id: `intel-de6320568bee8c62`
+- 发布时间: 2026-12-26T13:08:13Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2FwRzFBT3o4YVN2ZWJzT1NqdmpMYzdzMElOdFktM0FCVDJISVVKMHdOamdPRFY1eEZzU0JkcGMtMG9qZnhmejVPOUtGeThxSG5sZWZhbHJ0YU1iSzF5Q2I4ZmJWVUtjLXl5YU5DcnZ5UUtlb0pNbk1OTmkzYW84eF9VQjI0S295SGF4VGxPMW9DRWhINXAtd01ZUW5iT1gzQ3NzdlRIbGVEdjJJb0Nja2ZZV296Q0x2ZXJ3M1VrNVNEZknSAcgBQVVfeXFMTUNIRXpzT0s3TF8xOGZlQmNmY1VnU3ZCNUkxTWlWb0liYjAxNGpUUFlPdEVOVko0SzFnVHcxckJFNFBVelU3YjlqbkJuZTVvWXp0TWp5a21ZVE4zSlItb0RYSmtlYWZKQVJzcndxSVZDYklWandVUlk5UFY5VGJxT19tdVBLTGEteW5SMlhmSUNtWUduQzZiNVFZTkoyWG91dUNkZUNEbS1EcDU3Zk5KQjlZMWxWUDZMZ0d4RUJ0QUtOMk1xWll5Mlo?oc=5)
+- 摘要（源提供）: Seven Beer Distributors Form Alliance to Sell Wine and Spirits Across New York Vinetur
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-423b645d989bc555`
 
-### [src-gnews-wine-market] Argentina’s Wine Export Revenue Rose More Than 20% in November - Vinetur
+### [src-gnews-cn-winery] 阿根廷11月葡萄酒出口收入增长逾20% - Vinetur
 
-- 发布时间: 2026-12-26T12:34:03Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T12:51:06Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2lwTk9QR3ZZUEVzb3JmQmt0N3lUNEUwUkNmZ2JhNnBSSWJQbnI2QWxpQ2JsazkzZnlqOEdHSlpkYTQ2T18wLTM0YTVRS2F6MzJXUzNZU0M4TWZCaU5TczVlWFRYbnU5ME5tWExBX0tlZGQzZ0VjRGJpUEVfbEZqMWtHMXQtbDJmVUtIUUpYVEE5c0NGU3Y0WFZVcWRFM1cwUTJwSjVMUmlOVjjSAbABQVVfeXFMTzJocUlMTUJ6Ykt4UnNuclhkYWEyN3JIUUE0S3Q3LXJBTkp4bFI0c3BZMFJPb0RVNF9EMFluNFh6eUI3eTExcFpmNXllOFFfS3M3LXI1b2ZDY2Nzei16TmdRY1BlRHBQeDBpVWoyZERmUUhVYk1TMktiTC0xN3Bod3F4ZUtzUUx6Vm5qU2VHZDlJZ0doNTlsUDZvSWpoVHR2YVNWVW8xMWVjZV9yMHlhZkc?oc=5)
+- 摘要（源提供）: 阿根廷11月葡萄酒出口收入增长逾20% Vinetur
+- 关联实体: 阿根廷
+- 状态: S1 信息动态线索 · item_id: `intel-f1f284e71f5d59bf`
+
+### [src-gnews-chile-wine] Argentina’s Wine Export Revenue Rose More Than 20% in November - Vinetur
+
+- 发布时间: 2026-12-26T12:34:03Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaERjWk1JdERlWlFwME44QXdnUkJqRFF6VC1oeDZTNWV2TjBMN3JlUDhZTGlGS0pzcDJFLUtwTThjWGxoYTZtamQ0bmlyTWZWRGJoTTRRcHduaTlsTnJGV1QyM1V1anRxY2MyazBtYko0V3dMYThzVE5YMzFDbHdSb2FPX0wxelNENC1YV1J3cXlaNG1wd282X1E5cDZlNHNyb0hIa0daU2NmN1XSAbABQVVfeXFMT1BwNnJkVHF1NTI5aWRJM3EwWG40TkRaeFhoMjM5NEVyYzZZV0t1cm1uUWJoWnI0U1RqR3hVbXljNDVTeWJBSHpESkVtQ19PY0QxMVk2aXcybHVQcFhqN3RkVnpxS1hHajRNaEh6YUdRN1h0bTMtNmt4SXBGWnR6ZnEyZjd4dDBDYm1WdUdQSlZJV1hYRVR1UlZENjRvZHZSTmZhbWhBQnFvR2o0VHJ0MjI?oc=5)
 - 摘要（源提供）: Argentina’s Wine Export Revenue Rose More Than 20% in November Vinetur
 - 关联实体: 阿根廷
-- 状态: S1 信息动态线索 · item_id: `intel-51246f19cfc79c25`
+- 状态: S1 信息动态线索 · item_id: `intel-6907ecb8444c8b7a`
 
-### [src-gnews-cn-wine-market] 七家啤酒经销商结盟，拟在纽约州销售葡萄酒和烈酒 - Vinetur
+### [src-gnews-cn-wine] 西班牙葡萄园面积2026年减少1.8万公顷 - Vinetur
 
-- 发布时间: 2026-12-26T12:18:58Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-26T12:24:59Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiowFBVV95cUxORDN4MXZvLUlyVldTMGRoeDl4UnZDck9XYUR4UnBXWEVFa3B2Z0xQem5zMUstcU1CeWo2cG0xRlo5a08tN293c0ZWVVNTTF9MUlZidEFGQ0YtbTYzRENRMmNOc0Q0bWV5em4yVkdJYmF1TXFlNDhMWjRZMnc0bUtmN294dVM5Yk9OemhaYzVwWFlQVS1ZYTQtZ3MzTVlRU2Y4MmJF0gGoAUFVX3lxTE1yYWNpdTRZY3lJX1pSTHNFTWZHMFZVNXVTekpISS1fRmZpNS1TaHI4V3VOa3pKMW9uWmpIVjR3YUx0OUQ5cU9MeDQtWE16bVlSc0JUWXh6ZFhXRUxENkEtaXpQTXdmYlNlQVFQbU96d0o0MEZFQlRZU1BEUkIyVmNna0EzTENEX0kzeHFEM3FSTFVuRUx3cDZ3MGR0N3NyRmZqVGpXeDZhdQ?oc=5)
+- 摘要（源提供）: 西班牙葡萄园面积2026年减少1.8万公顷 Vinetur
+- 关联实体: 西班牙
+- 状态: S1 信息动态线索 · item_id: `intel-5dfbafe798fe2cc6`
+
+### [src-gnews-cn-winery] 七家啤酒经销商结盟，拟在纽约州销售葡萄酒和烈酒 - Vinetur
+
+- 发布时间: 2026-12-26T12:18:58Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlN2RVF2LVlaZGo5cEVrbnh1TEh1dVlRZmEwNGFSSGpWOWJSc1RvRTRGZGVRc3p2YmsxMWRnTWNGOFg3VVdGN2VmcTBGc3I3NW5QaHpoXzMtaFhtNnM4Q21Lc0N4a3UyRVZZY2VIcjU0Y1NUUkJlT1JyM290a0lqNVNTbGd3ZjFrY09VT2Z0b09iNENDbjNRWGw4dGdzQWljSFFRbnNkZTh2NlZJQXhDVGVyYVJQNm1JVTFoNTZ4UWozZ2PSAcgBQVVfeXFMTVdZR0tNV3JSLTg1Z29pc0w0dThrNjVsbTZLcnRvdkFxdm9WVlFxM19oX0tYRzhjQXhNeEhaQUNZZG0ycVhYdUVtc1lLZVVodjdEdGxVN2V4SDJVWWdUdEx6OHNnTGNkRWVncUhzNEtVS0I2WFBDZmh3TVg5R0JPeldjUU53ZlRMRUdzdUw1dUd3V2daWUFjbDZUZGY0TDNNTUNTTkoxUXlHUUZzYmFqWkRyNFdWcUFwY0RaMy1ZelJGX1RPR0pBVjI?oc=5)
 - 摘要（源提供）: 七家啤酒经销商结盟，拟在纽约州销售葡萄酒和烈酒 Vinetur
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-3ee789d25b5c6fbb`
+- 状态: S1 信息动态线索 · item_id: `intel-e944d2903ed0eb77`
 
-### [src-gnews-cn-wine] 年末葡萄酒杯碰撞声渐稀……酒庄大批挂牌出售[周末理财] - 아시아경제
+### [src-google-news-ningxia] 2026年宁夏农垦冬季文化旅游活动启幕 - 央广网
 
-- 发布时间: 2026-12-26T09:40:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: 아시아경제 · [原文链接](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JZ0VOcFV0U3JTbVNjZWFGV3pPdzJxTmw5bFNTalJ5YkNfd1FYdjQ0MFdkQk9UcEdfX1RVaWNfMUpxQmpoRVNpcWI3V0FQVi1YeUpJY1JzM0FIYjJ2Vm53U1FERU4?oc=5)
-- 摘要（源提供）: 年末葡萄酒杯碰撞声渐稀……酒庄大批挂牌出售[周末理财] 아시아경제
+- 发布时间: 2026-12-26T11:56:29Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: 央广网 · [原文链接](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sQXNiRS1BaHBuTk5XZUxFeTFPN1ZFYThkcXVQU1h5V19RMkF5Ni14anhUR0tmWGloSFYzSGI5ZGFwa0xqMHZWSGhCR1JDQ3dwbnhRRmIyLVVkekU1WHhjT0I0VG1fS3FY?oc=5)
+- 摘要（源提供）: 2026年宁夏农垦冬季文化旅游活动启幕 央广网
+- 关联实体: 贺兰山东麓（宁夏）
+- 状态: S1 信息动态线索 · item_id: `intel-5db96b99ff9f8060`
+
+### [src-gnews-cn-winery] 在穆拉韦拉，节礼日当天，圣安东尼奥广场将展出糖果、葡萄酒和音乐。 - L'Unione Sarda
+
+- 发布时间: 2026-12-26T11:15:45Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: L'Unione Sarda · [原文链接](https://news.google.com/rss/articles/CBMixgNBVV95cUxQSVJ1dzNSejg0UzY1ZjRvXzFPNkJXdno3Zlh0eFREaU1HX1J4VzgxUU1IbENVdnFpWVd4QmpnRk9WR1Zwd0w4LVdCUXRYTmRGTFVQYkhqclZ2UU0xWDJJX05WcjlpcTdMTGdjVkoxZ1phWGNhcmVyMkE5SVlNUUhvZzFpTnJObG50M1c2aU1xQWR5bTktRzJ6OVFBMWJyVjl3TDJzTjF2X25QYkZrd2FiUGRVZXNRMU5HQVBGMGFIQjQ5WmZZTHBublFQQTVIRHhlNWFPbm9Xc0VCbm1JOE5CZnRSMXc4V2VQT0FraVl4OVB0UmZsUWx3ZmhWNTM1MWQ1X3JBYngxdFo0dTNPMXBkNHZBem1iWEdOcFNNRlBrY3VNR1FZZng0ejhhbFVzbnplNHRRRjZOWmZOelJiRXBKRzB4TXRZNWtuR3F1UE51S05zLW9jNzBFVWhIRk05c3B1aFRFa1J6eDlYNGtKQklMSm83TE0tSmdqMVBUbVZmNTlfOVVxTEJYRXp4bFBKMUNQcE95OWtWTW95ZHNOZmlkMDBKTE03Q292QXMtZTFIVnN4dTIteERsXzRuZjRvU1RmYzFCeDhn0gHOA0FVX3lxTE80VVBaUVZadzc0UHh3OV9aWlYtaEZRSlBOU2tLa3FoOVBkcWt4Q0JwQjM3TkRYUkJJSmhNSmV1OHpFZDRXUmxwZmNhWTFuUFZaMENJTURRbWdTVHFhNVBVVm9ENVBwcWtrVzRsTFg5S2dqX0FpdUpDWldwaWkzTnk0Y1BPMjREeE5jMm1lM04xbVEzWWZkdk5MLXlXWDU4c2ZmNFRBZTFvbFRBZHBnMHdxOC1UMVgyVGtLdTI5eF9DYkpoZ3FoNkNnM3luWWNGQ3NhMHJwVi02bks0U0lWcWlxU2p0LTl6N25WbHZOYmJ4cWw5NWUzdmw5elluMDg0eUx1WlFWQkxia0p6NzJDODlpRzRZM3o4Wks0R01aSXdvWTJWLUZZZl9JVmFBUlBTNG9GaWJxeG9JaWtxN3hYZThXdG1LcEJ1OTRPOFhLb3hZcnFWdkNKRE15aFJUcnhsRXAxZ1VFbEFRdkZUaVRTaVdENlZlT2FUQkJ5dGxDTHBkV0lkM3pxb2swYWx5dklTeG1lazBXaUQ1bGI0d3I1UkV3V3g0ajlBN09wY2cxTzhSdnZqVUViMEs4TGw5ZFFKNVhram50dnBBRnN5dXYzdw?oc=5)
+- 摘要（源提供）: 在穆拉韦拉，节礼日当天，圣安东尼奥广场将展出糖果、葡萄酒和音乐。 L'Unione Sarda
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-fc18510e2ae18fb7`
+- 状态: S1 信息动态线索 · item_id: `intel-e7d4f7093adb75bd`
 
-### [src-gnews-wine-market] Wineglass Clinks Fall Silent at Year's End... Wineries Flood the Market [Weekend Money] - 아시아경제
+### [src-gnews-cn-wine] RNDC倒闭加速美国饮料批发行业整合 - Vinetur
 
-- 发布时间: 2026-12-26T09:40:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: 아시아경제 · [原文链接](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kXzNndFFURkp3Vy1TWTFndTlnSkw4a0l4SkVFWTNveTlraHZURHVPM3FFTFdpancxdmJ3NTJiaFNSVzBKNlczbktteVc3MWcya1R1VUlhdDNuLVh6dldsWjNGWUQ?oc=5)
-- 摘要（源提供）: Wineglass Clinks Fall Silent at Year's End... Wineries Flood the Market [Weekend Money] 아시아경제
+- 发布时间: 2026-12-26T09:56:48Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMy1yc2tWUkNPVWVnNmR6bUpBbmFGNFRZem82VHJFMnBSVXU4NWJhZWVYOHFNSGxNM3MzcDl6SDlRblVlUGhUamN4UE5FbGxmbnoyanA2RHVDMWNTbzJiQ2FnQ1BxQzNyeGZIYnJkSUNFMHZ1YkNyaHBkSGl0aUV0LTdvdV9KdW9mRkdZXzVGZUxiMWZQZUE3Zzl2elVXeExZbm5MYlF3VXd0eXJYanp4NlJjckpOLWdYMWfSAb8BQVVfeXFMTU5BX3ZaVkp5OG51QjBheEhOUzBwb1JUd1F0eXVtc0VvMkJIbUFzOFRUeHA2SzVSWWdoWVNaR3d3Vi01N2JZT3JaU25TdU1JT001YkdTVno4bU5odVBRU3lTN0JjeHIyTzluU0p2ZXhfSXoxUjJLOS0tZE1yVGNkOVZ6dGhBLS1vNWR0SHJuazJ4VTB1aDBBWGlXUnRzTnFPbDRwM0l5UExOYl81OFJ1NDBubXlIY2dFamJXOHg0VEU?oc=5)
+- 摘要（源提供）: RNDC倒闭加速美国饮料批发行业整合 Vinetur
+- 关联实体: 美国
+- 状态: S1 信息动态线索 · item_id: `intel-6fc6942b90d4937b`
+
+### [src-gnews-wine-climate] North Yorkshire vineyard celebrates first Christmas and award-winning start - gazetteherald
+
+- 发布时间: 2026-12-26T05:00:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: gazetteherald · [原文链接](https://news.google.com/rss/articles/CBMinwFBVV95cUxQazZpdUxVcm9xVUxQWEQ4TTlsbUREUXFPR21nSlB5LU1nOTFhYU15dkljSWxCYlVOTm9OWG1pNGxfTWNNMVNBaTE3WUZDS1BNWVBtVVlWeGxMYjBvTWNWUUtOUVB1dEdfMDhlcnQ2SXRqR2ZnUGN0OVE5OFVldnhNWTUxQVR2S3hTNjFOMjRJV1JtVVRFX2JkQUYxdU8xdUk?oc=5)
+- 摘要（源提供）: North Yorkshire vineyard celebrates first Christmas and award-winning start gazetteherald
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-ccc3559b72d53562`
+- 状态: S1 信息动态线索 · item_id: `intel-c42613253c3fac7f`
 
-### [src-gnews-wine-market] German winemakers expand alcohol-free sales as wine demand falls - Traders Union
+### [src-gnews-italy-wine] Irpinia Wines Shine at Osteria 500 in Sarasota - Il Mattino
 
-- 发布时间: 2026-12-26T05:41:25Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Traders Union · [原文链接](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3BVbkdhbkNSTUF6eEJiclJVaWFMV0trWm1NM21ZTUg5LTBEWndHVXEwbDZCU0lOWGxib0RQeWRDbjJtV1Fzb2FtdDZ0UnZYcVAwZWJ1d1U3WVF5S1c3dVVCOVpBdzA0VFlocndjZGRpWG9tTnFEWmEtREVmcEkyeFJyTE5aVGxnUXdmNEJXWHZ2SkVGX3h5bG1DUnhZaVFqb09z?oc=5)
-- 摘要（源提供）: German winemakers expand alcohol-free sales as wine demand falls Traders Union
-- 关联实体: 德国
-- 状态: S1 信息动态线索 · item_id: `intel-6cd949dbe829b888`
-
-### [src-gnews-natural-wine] ‘India combines characteristics of several different wine markets’: Sarah Heller - Livemint
-
-- 发布时间: 2026-12-26T05:00:05Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Livemint · [原文链接](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0dtZk1zU0lEZS1aaGExTzRLdHh4alB0cnRHMVl1ckJjU3RoUHFSeHhXUGlpbU5ZNEwyOVJBbnV5RHJ1TjhmM1pzam1Pd0E2RUVLcXloUzBTdXBZSmJkNHZzM3NaM3ZxQy03MWJ1blMyY0tVRXpDbXRpNGRCUFlKMUFKUUUzSkI5UXZBUFo4SnhySFlFR1dKcnpQa3NBZi1VRGlTbzBZdXNZX3pJcmpWU0dZSU_SAboBQVVfeXFMTUlGdXBZbVlSTEJLTW9MUUZMTGZpMkZ6MGFnalhQUzMyUHN4c0E2U2pITnN0M29aSF9RZGdMeUxJQ1V1N1J2VUJydUhtdWdFZTdTaUcwTG1zbnJVS29fV3dncTgxdDlXLVl5T1g4c2tQVFdqTHpJMHdFYlVRSnNSSFhtcHNmYktwbkxhTXY0a2s5WnhKcUVLMmhOYjJtWDhydkxwWlNMRjdpQWhJZkV4VGpUMTFfYkJNaEFn?oc=5)
-- 摘要（源提供）: ‘India combines characteristics of several different wine markets’: Sarah Heller Livemint
+- 发布时间: 2026-12-26T02:39:09Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Il Mattino · [原文链接](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSXNBNUpCSlpZU253b3N5YW5reDg2blZ0N3lwaU5oR0VKbUo1cFR0STExR2IzU0c0cTM5R1l0YkR0VVNzRnYya04yT3dPc1BzT2h4MXFtZmlVdFNNMEU4eGhjTS1nTWgxTl92ajl4ZDNsVXRmUGRGNW1TTVFNa2d5eHU3dEQ0cmVyZ0dRMFVBX3jSAZYBQVVfeXFMTjRCQ05VZGhjdFJPY0ZfLXNIQjFTN1JTYmZnOTJCdUNKcnNvdzRYV0IyZWtEMTctWUlMNG9mT1JpcE0zc01VRnUyRnlESmFqM3d6aDNjdHRJTC1tU0sxbV9oZmd5XzZGWDAybHdhYmhXNjkxa2JLcFVzRG4wSUdRX214aXJ3VURETTJtOElXWm9pVVpKWjFB?oc=5)
+- 摘要（源提供）: Irpinia Wines Shine at Osteria 500 in Sarasota Il Mattino
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-a32be9ab119571ab`
+- 状态: S1 信息动态线索 · item_id: `intel-044aa2c9607efeaf`
 
-### [src-gnews-france-wine] 360° Reportage - Japanese Sake: Rice Wine of the Gods - Watch the full documentary | ARTE in English - ARTE.tv
+### [src-gnews-france-wine] Gosset Extra Brut reflects Champagne's evolution from still wine to luxury - Chosunbiz
 
-- 发布时间: 2026-12-26T04:00:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: ARTE.tv · [原文链接](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oZGxOYVNYOW44ZXZyZmZkNTIzMzY1TFlLYTN2TVBXeGdVS2ZsUVkxQm9OUFU1b09vbmVyZjJGSTZobmFyR21rUU5ld3RINHZURl9kdjJja3pFOTBtM1NvYk9LR05RY3Fw?oc=5)
-- 摘要（源提供）: 360° Reportage - Japanese Sake: Rice Wine of the Gods - Watch the full documentary | ARTE in English ARTE.tv
-- 关联实体: 日本
-- 状态: S1 信息动态线索 · item_id: `intel-9532ad4b2362a5bf`
-
-### [src-gnews-us-wine] Wine column: May your New Year’s be bright and bubbly - KelownaNow
-
-- 发布时间: 2026-12-26T00:00:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: KelownaNow · [原文链接](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjh1Nk4wRk9ObkZiOXUtdnU5anpONUZWbkh1ZXdwN0xWRzZyVjhJN2VtQ04zZE0xNDdya0UzZnFDdmZGMVowT2ZKcnh5Q19lTkpzSWJYaXRyMUJXeTZRekxCdllQYjl0dHc5NldwRmpiLWdRMmtFTS1QbWZxZU1Wdkc4U0V6LWE0cjVHTEl6NlZ1UQ?oc=5)
-- 摘要（源提供）: Wine column: May your New Year’s be bright and bubbly KelownaNow
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-64f5643240b88c73`
-
-### [src-gnews-champagne] Gosset Extra Brut reflects Champagne's evolution from still wine to luxury - Chosunbiz
-
-- 发布时间: 2026-12-25T21:00:00Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-25T21:00:00Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Chosunbiz · [原文链接](https://news.google.com/rss/articles/CBMif0FVX3lxTFBjYW9Xb1ZHQmtSajdPV0ptTXpKSGFMSEFfYk9feFF0cEZEZWpZbUdaZmhEbGVFQWJkM0ZKbTBMWWRGdXktSGdnd1FLUjhlOUl1ek5kV0c3bW9EZWpvbjREbUdjZWlxeTh5VW00UjFzYkZfYkZZRDRLLXEtbFpLMG_SAZMBQVVfeXFMTWZ0cWJobkVDazA0N0I0SlRSQkF2MEs4SXBtaWFPcEwwSXJhNWdVX1RyQndpdmdQakxHOHF4MnhnUVNXTGg0VU5fVGwteGl3aHpMRGltT1hsYWttWUV3Ri1vWC0yYkpmU1BYQUxmTWNjMmtBV2M4YUU0d29MRHhOMVlpUXZpY2QybFlVSHlyd3BTd3Jn?oc=5)
 - 摘要（源提供）: Gosset Extra Brut reflects Champagne's evolution from still wine to luxury Chosunbiz
 - 关联实体: 香槟
-- 状态: S1 信息动态线索 · item_id: `intel-00f39426aeb9a4b2`
+- 状态: S1 信息动态线索 · item_id: `intel-9df8c77db4b0d159`
 
-### [src-gnews-napa] Napa Wildlife Rescue: 35 years of second chances - The Napa Valley Register
+### [src-gnews-japan-wine] Three Italian Wine Producers Expect to Match or Exceed Their 2025 Export Sales - Vinetur
 
-- 发布时间: 2026-12-25T18:00:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: The Napa Valley Register · [原文链接](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlhnX2IzcEY1VXJCZW9RZG5OV1ZTQUZpUWxTQUdwVjNKZkdqTlJqZDhnN1huSGIwdlpUOUxBRlFIOWpmUUlwMjdDSE1DUm1iYWxsdHVOaTNzSzFDMWlhdlRnaFpNdlBNdVhWbXZMa0JIaUZMY2ZZYnR2cGY4aGlwcmpjTlBfY2FlNUNyYlVUR2F4NzBHZ1Z0VUYtLTh1bW5DX1gwdWJ4M1Q5X0Y3bWx3YUk0VlFaUQ?oc=5)
-- 摘要（源提供）: Napa Wildlife Rescue: 35 years of second chances The Napa Valley Register
-- 关联实体: 纳帕谷
-- 状态: S1 信息动态线索 · item_id: `intel-2130981d98628831`
+- 发布时间: 2026-12-25T16:54:25Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd0NPVmpaOFQwXy1vamFiTEJtWUhVRkIyd0tyZUNndUhxckhHbjlhNzYxcm52dlR3Q0VQaVRFbnZaeElKTmdRZ0VacWRvcV9RaW5zZGhIRW43NkRqZDRGV2gwcGlmWWFxWXpIRzVsQWlaaVJSR2NkRk5TeFNMQlYxZ1ZwTC1DR0RydGI0V3BQdjhJMVQwbEk4aDU2R1pDX1A0WC1CdWJnTUIyX2hiVDBMMkVweVVtQ2JMYV9fRGtBSDVwRWfSAcgBQVVfeXFMTWV3UUtOUXBaU01zX1BIeGwwbU9Zc09KR3RnOTlXUGN5aTBlYXYzbFZlODg2eWgwb2JiOEtxaU5Tc3BUSTdxbngyaklZekJ3dzQzcEdDaVhadjZ0enFKVjFJSHNhTDJhM2R6VXVXazBCQjRpMC1SQVNPWVRiN0o2bkNiTHNEby1jVGlHSDV6ek9HVFNDNWRKUmR4Zi1xNm54d0UwalNneTMycWNDb3pUNWpGMXJoYzRJRkc3LUFOUW54MlpCc0Nkdzk?oc=5)
+- 摘要（源提供）: Three Italian Wine Producers Expect to Match or Exceed Their 2025 Export Sales Vinetur
+- 关联实体: 意大利
+- 状态: S1 信息动态线索 · item_id: `intel-c4d6b45105310163`
 
-### [src-gnews-champagne] Franconian Winegrowers File 240 Aid Applications to Uproot Nearly 250 Hectares of Vines - Vinetur
+### [src-gnews-japan-wine] More Than 4 in 10 Bottles of Sparkling Wine in Italian Supermarkets Sell at a Discount - Vinetur
 
-- 发布时间: 2026-12-25T16:54:44Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMizwFBVV95cUxQU2s4dTUwYW1YNVhhVTNkaHEteC1vVzRkWE1EY0pOSlB1b0V4bWswZ3VrZWhad1dUSUhpUHZXSm9UeW92V2hLeUlXWlhCUTBmVUlIR29ibGJwck9VZkpxUXB0MXpxTm44elRIM2lRbm1vQTFTRVh0VVAwNkNMVm0yOC1lWXBPWG9ndFRVbHdacnJsQkdCdkExVW92Q0h1MEdtalFhRy1TZ2xGLXpHUC1QRUYzQzhJdWttTjIwV1hRV242M1NTOUcyaG1TcGZfLWPSAdQBQVVfeXFMTlBLZ2hNblhnU1M1WkpES2U4N2cxaE9zd3JiZFluaEZoUEs5SE9nRVY3V0o1bHhWdG9fRFBuaDBmeWhOalJjdFl6XzNEVDN3SXhZZXdhM0hhOUpZR0t4ZUFMcFc4V2NOblJCb2YyaTlyRjRXODdYYjFMSWZUcl9KTUIxUGlDYlZoWUpGZ1VuTVRSZWpRcTBMYkhMd1djaHplQ2V4NkdOZEUtM2lPbWpoODNTVTNPZFRnRXRER19GTjJxZWNRMnE2emFjbVNkUUszOHpBZUI?oc=5)
-- 摘要（源提供）: Franconian Winegrowers File 240 Aid Applications to Uproot Nearly 250 Hectares of Vines Vinetur
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-cabee700a07a73f2`
-
-### [src-gnews-chile-wine] More Than 4 in 10 Bottles of Sparkling Wine in Italian Supermarkets Sell at a Discount - Vinetur
-
-- 发布时间: 2026-12-25T16:44:26Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-25T16:44:26Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSXF4MkJCa2pXT2oxZEkydFJrVDRlWkx0TTJ3ZTMwZ3VzNTJWWUxjSDlPSEItWUZ6WTdKelBfSDY2TE5fdm5SclZFU2FPdG9pNWpuOGxhR2FMNFZNWWJVeFVtQk05T2lHcGIxc1J4QVBaMmxHazQtaU9FSVZvVmZUdDF4YWRxOTFYUnhjclYzUkNLc3Z5dmlqSnVmcVZQcFRPb1hUNzNPdTlqQXExWmRKTFVTMkNqQ1ExUzF4LVl6SnlXelpsN2lFOE05VDduanBCLVhR0gHTAUFVX3lxTE1JcXgyQkJraldPajFkSTJ0UmtUNGVaTHRNMndlMzBndXM1MlZZTGNIOU9IQi1ZRnpZN0p6UF9INjZMTl92blJyVkVTYU90b2k1am44bGFHYUw0Vk1ZYlV4VW1CTTlPaUdwYjFzUnhBUFoybEdrNC1pT0VJVm9WZlR0MXhhZHE5MVhSeGNyVjNSQ0tzdnl2aWpKdWZxVlBwVE9vWFQ3M091OWpBcTFaZEpMVVMyQ2pDUTFTMXgtWXpKeVd6Wmw3aUU4TTlUN25qcEItWFE?oc=5)
 - 摘要（源提供）: More Than 4 in 10 Bottles of Sparkling Wine in Italian Supermarkets Sell at a Discount Vinetur
 - 关联实体: 意大利
-- 状态: S1 信息动态线索 · item_id: `intel-328eb5e14aa56a28`
+- 状态: S1 信息动态线索 · item_id: `intel-73d082000c75ddbd`
 
-### [src-gnews-burgundy] Burgundy Nails Are Lovely, But This Subtle Tweak Makes Your Manicure So Much Chicer - NewsBreak: Local News & Alerts
+### [src-gnews-france-wine] Colombia Approves a Tax Increase to 19% From 5% on Wine and Spirits - Vinetur
 
-- 发布时间: 2026-12-25T12:31:52Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: NewsBreak: Local News & Alerts · [原文链接](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZFlsNnRVWk1HdTJCVi11ZDQ3UE5td01VcWVCUDE0WkNaNWdwbTJRaEtmS294a2F3NVhIeTRlRFp0WlZmcEctWUQwUXNEcy1ib05Sb3BGMVkwSl9MbEVrMmNabEpKY0FDa19VV3p1NTRjcXVrSHpoMjlWWjRZNmNtU01jeGhGbTNMV3AtWlp3LW9jZV85YUxTaVpUVlhVMnZVMGNJNTR5Qjd6eldvMWgxUTBlSmNpUFJhUFlnYjh3UTgzYkFwNHBPT2VDY0tCM3hGVUlkM3VxY2w?oc=5)
-- 摘要（源提供）: Burgundy Nails Are Lovely, But This Subtle Tweak Makes Your Manicure So Much Chicer NewsBreak: Local News & Alerts
-- 关联实体: 勃艮第
-- 状态: S1 信息动态线索 · item_id: `intel-d160b9e8a02fee5e`
+- 发布时间: 2026-12-25T13:42:17Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTZkRTBuSmpVUU1UR1lZN1VyVzVIVm1KZ0p0WFVpcFRreElwME1oRFZlOEkwdmVuZVAzOXZWMlpUNmpOMnNQZFBDdURfSElwN3hWVTVkY2FXZmd2T2t2cDdya1diaXVpQkN6U2JLcllYMjJlLTVRcWJNTXpuTGE2T1h4UDVwdFJLRUM5SlhTTlJwd05OZTZHRmh6MGxSTVAxcmYwUHdZbmhqRzZkN05lSldR0gG3AUFVX3lxTFA4UHFhM0pPai1HV1o0ZWNRM0ppZ2tRU3dUTGNHRGJ4Q3kzUXVMeXQxS1FGQTJhc1BrWVpqQUVuTk5VU2Q0Mmx6dEhVV3JUNGdCekFKTjg3dHlpalkyaXdQSVB5dTk2NEN1Z0RSaDZ0UnhJT3JLM09sTXJDeDJkMDhHeXM0dk9LVDNPSGFWcHpZSzhTQ28xX0dWZTdmQVBQSExqUU9EeXZZNUNLY3U2dGphbEQwdnc4RQ?oc=5)
+- 摘要（源提供）: Colombia Approves a Tax Increase to 19% From 5% on Wine and Spirits Vinetur
+- 关联实体: —
+- 状态: S1 信息动态线索 · item_id: `intel-80620a6521a15455`
 
-### [src-gnews-bordeaux] Fine wine is up for the first time in four years, with a boost from Michael Burry - Oninvest
+### [src-google-news-ningxia] “山海联动融合赋能”跨区域文旅消费交流活动在宁夏银川举办 - 搜狐网
 
-- 发布时间: 2026-12-25T12:10:21Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-25T13:28:51Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: 搜狐网 · [原文链接](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYXJvcUxKaTN3LTJtakw3ajdHX1hheVpub3k2ZUc3U3FTUkZ2UjZENkN0b2NzTm5HUW1aN0xSUTRMOFZYVmJWMzQyUTcwMDRsekZzZnUwTW9vbXVReFV0MHp5MnQyTkYxSFIteUNYWGMtaDhIRnAxeGpLSF9HUUYwSE5iU1JiTUJfWTRBTQ?oc=5)
+- 摘要（源提供）: “山海联动融合赋能”跨区域文旅消费交流活动在宁夏银川举办 搜狐网
+- 关联实体: 贺兰山东麓（宁夏）
+- 状态: S1 信息动态线索 · item_id: `intel-fe53501fb3af2d5d`
+
+### [src-gnews-wine-market] Fine wine is up for the first time in four years, with a boost from Michael Burry - Oninvest
+
+- 发布时间: 2026-12-25T12:10:21Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Oninvest · [原文链接](https://news.google.com/rss/articles/CBMisgFBVV95cUxQR29DR2Q5M19oMzBseDhqUTlKY214cWt0U29fTzFrSnloN1B6U2l2RXNCRVg0bC1kLThhRU10YUFmdHJ5SkNUZDBIRHpodmZSWVR0QnlrQ29qSHZsRDMwSDVaYVhDNzZJT2ViWWxuLUFYcGtzc0xQeVVqNGpvM0ZxYmxGeTF5UDlDalo4d1c1TEdKWk4xSmtRM2R4RkVCeFZjWmhpNVNKMFVRTDZnN1NiMEdn?oc=5)
 - 摘要（源提供）: Fine wine is up for the first time in four years, with a boost from Michael Burry Oninvest
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-8aa1bb9fd08bc91d`
+- 状态: S1 信息动态线索 · item_id: `intel-94abd40b9ec14f9f`
 
-### [src-gnews-wine-market] November wine imports vol & value up, avg price down - 葡萄酒商业观察
+### [src-google-news-ningxia] 【宁夏研究院】宁夏特色农业科技成果及创新团队供需对接活动举行 - 西北农林科技大学
 
-- 发布时间: 2026-12-25T08:13:48Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: 葡萄酒商业观察 · [原文链接](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGNFdzemY5ck8xMVFyQS1zUW9tZ3RKWjRad3FuQ0VFRmpoS2dYUnFHQnZaZ1VfQmE0RmhBZVpmODJQWVBLdGlr?oc=5)
-- 摘要（源提供）: November wine imports vol & value up, avg price down 葡萄酒商业观察
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-c33026c3ccedf605`
+- 发布时间: 2026-12-25T08:59:39Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: 西北农林科技大学 · [原文链接](https://news.google.com/rss/articles/CBMid0FVX3lxTFBDRExwbE9YQjluOWNkLV85OFRpN3V4czl1Z0FhbkRsbENmeWJ5YXhJLXh6NG92a1BBYnFzRnpuVkVtQi1vcFpNbWkzTTNsQlJiZGgtNWxJRUFsQmljREVMT2s1SUk1ZGlOV1VDRWhYaW1wWUFZQUNv?oc=5)
+- 摘要（源提供）: 【宁夏研究院】宁夏特色农业科技成果及创新团队供需对接活动举行 西北农林科技大学
+- 关联实体: 贺兰山东麓（宁夏）
+- 状态: S1 信息动态线索 · item_id: `intel-b17ce20bd82329a4`
 
-### [src-gnews-bordeaux] Falling Demand for Bordeaux’s Signature Reds Prompts Growers to Remove Vines - Vinetur
+### [src-gnews-france-wine] Study Links Heavier Holiday Drinking to Poorer Sleep and Lower Mood the Next Day - Vinetur
 
-- 发布时间: 2026-12-25T08:00:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2ZESDhUaGpObFRtVDM0c2cxem9ETEl5RFJOVzFDNm1KNU51V19CcklpTUp0djcyY0tFc2FGSmpqVFdiUXVEcm93Qjk3OFNnZWVBZXE3czlJeVJyLTNPYlJOb2g4Z1dJekJTRW5xWXpwTTNQaUkwenlEMEhwbm9EVTZFWElSX0FSY1NCMlp0ejJmNmtNMU5WS1Q5UEE3UzVSRDQzaS1zTWYzS1V2SF9GWVJMRkVCNXBHVzVTZHV4UdIBxAFBVV95cUxQT201MEpKRkJKNjlTUUxibzhBU0VKQ0p2VUcweVZJRC0xcmRSZ3d5SGxlN3A0WExYQlNnRlpEbjliaXM0TkVkNjE0aHhQSy1jRDRxaHhOaFU4WGNyZ28tUk1tal9ZYlMxR1dkQzA1TF9rNWtObFpoRFhQVVFBMkhxMGY5amtSSWVHYmwzcGlZQUNJQ2xSOURnRjFXQ1ZwdUNEOE5BSDFQVDhpNHBTcjdtUDBzY01rR3lEQXZ1RUxyTTNkYmRk?oc=5)
-- 摘要（源提供）: Falling Demand for Bordeaux’s Signature Reds Prompts Growers to Remove Vines Vinetur
-- 关联实体: 波尔多
-- 状态: S1 信息动态线索 · item_id: `intel-894f137114fcbb1b`
-
-### [src-gnews-champagne] Study Links Heavier Holiday Drinking to Poorer Sleep and Lower Mood the Next Day - Vinetur
-
-- 发布时间: 2026-12-25T08:00:00Z · 抓取: 2026-12-26T21:47:04Z
+- 发布时间: 2026-12-25T08:00:00Z · 抓取: 2026-12-27T05:41:27Z
 - 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUUtMeFBvUzZpc1VHeWotd05XUGYxaVNWY0lEOXpMYmgzWFFBZ1QyZ0J2a0VCRXlUYUFXcTl6LUVlR0QwU1pGZ1ZmUk5TOWY0NmdVdFQ5Q3g5dWNoXzltbVo5X1AteXZrUUMyblFYaGdtZm1jT3VpY2VwX1V6dEZGWlhacTlZbGY1bjFfaW9BLVViSWRVZFplNkZKb3ozZHY0WTJLckUtaEhMa0tpNkdMZWREZWUyenZfWDhOSjlxdXp1ODFBcFHSAcsBQVVfeXFMUHVoVVFRX0dhWnBoWklOQ0dFZmpUM3ZkaVl6YjFVbG1OWjZaMVF3WXFSek9nMUJ5WTlOdno4MkI3RzZidWZRVTZmVDZJSmRtOXN6b0JXMzBic2JWQlZhOW9jWlJ3dlFWeTZFRzMweGozMVpsRkRoRURqdkNXSEg5bjc5MkM4a0RUd3J1YW54c05Cb1FJRnRXUWZkUUxabzVTV2VyeVNGNllYWHVSUHpiYVk0bURqaUwtWVBOdERSTk5GbE1ZNFpKVDIxVzQ?oc=5)
 - 摘要（源提供）: Study Links Heavier Holiday Drinking to Poorer Sleep and Lower Mood the Next Day Vinetur
 - 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-256769dea362f506`
+- 状态: S1 信息动态线索 · item_id: `intel-e0b8fcd2bd7c346e`
 
-### [src-gnews-wine-climate] Can solar panels help European wines retain their flavor? - krib.bg
+### [src-gnews-wine-climate] Falling Demand for Bordeaux’s Signature Reds Prompts Growers to Remove Vines - Vinetur
 
-- 发布时间: 2026-12-25T08:00:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: krib.bg · [原文链接](https://news.google.com/rss/articles/CBMivgJBVV95cUxOR2ZnTFN6bzJSTlJXZF8ycUt2enJfdTFQVnpiMVZRY01EUFNSVE5oTS1UNWxOMkFGd1RZNUFaVTJOenA3c3htTU9kTk41bzlfRWxPWkJTUEpuWjhhanRSaTl6VWhmeXRDZmtVZHlRUGhRUFRnME9SN2w2MEZRNlZYaXZrRW9tVFFlRnF0OXJIemRLRFVhNTV3TUo1c1drRmNSZ0g2elFzV2RxVjlpVUtWM2d0V0NyRE9pZFpxUXNoU2JHcGdjWTV0MUdvem1BVVQzckdnUmJzV0hZcGx1b09pQ3FFTTA3NVQ0LVo1ckhUMnpfWXBPcERQTDY0R1U3QTZ5MHlHNTdaUHVRWFVGZy10RFhlZVhUQnVXbmdLeTc4NDhfeUVoSWpOTEI2RHBHeXdaM3pVZ3R2azl0U2pRcHc?oc=5)
-- 摘要（源提供）: Can solar panels help European wines retain their flavor? krib.bg
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-7ee2e3203724c2c6`
-
-### [src-google-news-ningxia] 宁夏大学两人捧回全国技术市场领域最高奖项 - 华人头条
-
-- 发布时间: 2026-12-25T03:44:53Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: 华人头条 · [原文链接](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVA1b1VtWHRieFJud3lCcGd3WkszV1BzRDNBYWxVeC1vWVp0ckdTUU9XOHpDWjF2ME5sUjJfTFIteVJDaHhGY0pfblJjRnRuWFlLY3Q3SnQ2Skllak5lSDZQQXJkU202N3VkTWZ6ZnBlWFgzYW1yVWIzUHZ6Nm1zYXdRVVhIUmNS?oc=5)
-- 摘要（源提供）: 宁夏大学两人捧回全国技术市场领域最高奖项 华人头条
-- 关联实体: 贺兰山东麓（宁夏）
-- 状态: S1 信息动态线索 · item_id: `intel-679de6e9f7653fad`
-
-### [src-gnews-bordeaux] CONTEST: This wine advent calendar is the ultimate holiday countdown - Vancouver Is Awesome
-
-- 发布时间: 2026-12-24T23:25:00Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: Vancouver Is Awesome · [原文链接](https://news.google.com/rss/articles/CBMivgFBVV95cUxOR2x2aFdLNEY2VE82NFJwN1FfT1lTak1uM1hmSk8xclhNa1lVeXBYVUdiM1NMVmlsZ1YwRDVRS21KV01Tcl9STFBsTk9UNC1yODRnbW12bXJwLUM2T2lVM182WlpDbWZtYkxyLVRRNEd0M19oXzNWX0ZUeVFjdFVIRi1fRkhkVFlIM0h5MWRLVXpOSU9JTHlGQVZmXzRlakdCcUlnd2N3NTUwR2FXSDFpazFfczJCSllyTkNFeFJ3?oc=5)
-- 摘要（源提供）: CONTEST: This wine advent calendar is the ultimate holiday countdown Vancouver Is Awesome
-- 关联实体: —
-- 状态: S1 信息动态线索 · item_id: `intel-9ea7744b438574c7`
-
-### [src-gnews-napa] Dr. Constance McMillan Brings Grandma’s Kitchen-Table Wisdom to Readers in “Grandma’s Precious Pearls of Wisdom,” a Memoir of Love, Loss, and Lasting Faith - The Napa Valley Register
-
-- 发布时间: 2026-12-24T22:05:02Z · 抓取: 2026-12-26T21:47:04Z
-- 来源: The Napa Valley Register · [原文链接](https://news.google.com/rss/articles/CBMirAJBVV95cUxNUWVOWkkxVGZsWS05clRPWTBESzJDSEJuTTczNElDTzdKVkVoWUMyVzYzMVExVnkzUG5pUzYyTDl6ajBXaExUTFFhVVR4X1ZaU3lIVk1XcklTel9ENDdhWWJYMllkaU5RSGo5LTJ3eUdJSzFiMUhJRnJsaDg3dHFZY1JHVGdhSHg0eExSMlJWVXE4QXVaNlNzb3dpMDc0cV9yMkRDUmloc2NDWjhzUDZNQWZGMmF3V1R5Sm9OTXk4WnFSS0E5QjdXNXMtaUlISWxQNUh5Zm5tYkxiTGYxbThNNVozdHp6dGxaTlZwRmcyWXlkeUhHQ3IwYjhWRlhEWUstTjF0Y1dPd1hjUHdocU9FeE55Vy1HSkVpeE1ObGNVQllxXzI1SWJweGtQRWI?oc=5)
-- 摘要（源提供）: Dr. Constance McMillan Brings Grandma’s Kitchen-Table Wisdom to Readers in “Grandma’s Precious Pearls of Wisdom,” a Memoir of Love, Loss, and Lasting Faith The Napa Valley Register
-- 关联实体: 纳帕谷
-- 状态: S1 信息动态线索 · item_id: `intel-58bc7e77db554481`
+- 发布时间: 2026-12-25T08:00:00Z · 抓取: 2026-12-27T05:41:27Z
+- 来源: Vinetur · [原文链接](https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2ZESDhUaGpObFRtVDM0c2cxem9ETEl5RFJOVzFDNm1KNU51V19CcklpTUp0djcyY0tFc2FGSmpqVFdiUXVEcm93Qjk3OFNnZWVBZXE3czlJeVJyLTNPYlJOb2g4Z1dJekJTRW5xWXpwTTNQaUkwenlEMEhwbm9EVTZFWElSX0FSY1NCMlp0ejJmNmtNMU5WS1Q5UEE3UzVSRDQzaS1zTWYzS1V2SF9GWVJMRkVCNXBHVzVTZHV4UdIBxAFBVV95cUxQT201MEpKRkJKNjlTUUxibzhBU0VKQ0p2VUcweVZJRC0xcmRSZ3d5SGxlN3A0WExYQlNnRlpEbjliaXM0TkVkNjE0aHhQSy1jRDRxaHhOaFU4WGNyZ28tUk1tal9ZYlMxR1dkQzA1TF9rNWtObFpoRFhQVVFBMkhxMGY5amtSSWVHYmwzcGlZQUNJQ2xSOURnRjFXQ1ZwdUNEOE5BSDFQVDhpNHBTcjdtUDBzY01rR3lEQXZ1RUxyTTNkYmRk?oc=5)
+- 摘要（源提供）: Falling Demand for Bordeaux’s Signature Reds Prompts Growers to Remove Vines Vinetur
+- 关联实体: 波尔多
+- 状态: S1 信息动态线索 · item_id: `intel-96e7f1f25b0ed026`
 
 ---
 
