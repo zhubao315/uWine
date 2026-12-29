@@ -1,109 +1,110 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "recommended": [
     {
-      "item_id": "intel-242d09bab8fd59f2",
-      "title": "Chile’s Concha y Toro Buys Argentina’s Zorzal Wines - Vinetur",
-      "title_zh": "智利的康佳·托罗收购了阿根廷的Zorzal Wines - Vinetur",
-      "publisher": "Vinetur",
+      "item_id": "intel-b1e97320057084cd",
+      "title": "Spoiled for choice in Slovenia's Štajerska",
+      "title_zh": "Spoiled for choice in Slovenia's Štajerska",
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 62,
+      "url": "https://www.jancisrobinson.com/articles/spoiled-choice-slovenias-stajerska"
+    },
+    {
+      "item_id": "intel-b8e2ca8531b2ac06",
+      "title": "Barolo 2023 preview – unexpected beauty",
+      "title_zh": "2023 年巴罗洛葡萄酒预览 – 出乎意料的美妙",
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 61,
+      "url": "https://www.jancisrobinson.com/articles/barolo-2023-preview-unexpected-beauty"
+    },
+    {
+      "item_id": "intel-fb3e46f60f8501c6",
+      "title": "Bolgheri: Moving on beyond its Cabernet Sauvignon era",
+      "title_zh": "博尔盖里：超越赤霞珠时代的蜕变",
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 58,
+      "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/"
+    },
+    {
+      "item_id": "intel-d59c6bcfa03f9739",
+      "title": "Nick's new year message to the hospitality industry",
+      "title_zh": "Nick's new year message to the hospitality industry",
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 55,
+      "url": "https://www.jancisrobinson.com/articles/nicks-new-year-message-hospitality-industry"
+    },
+    {
+      "item_id": "intel-7249a5f573762764",
+      "title": "Northern soul: The white wines of Hermitage and Crozes-Hermitage",
+      "title_zh": "Northern soul: The white wines of Hermitage and Crozes-Hermitage",
+      "publisher": "Decanter",
       "grade": "D",
       "score": 54,
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVA1a1JNM3kxLTZqTHpmYmJhX3JrcWNZWGJ1cnB4ZEgxVVpCTXRka3R5NmlSb3UxS3hET3NQV19HVnU4ZllicTg4SVJiVTRWaV9PaFNwTTlxQkFIbXB1cjJFOC1SSS0wOUJJU2M5M2VfNnhwTnp4Z3lkV29kbzQzcjB5clNhUnZwZm56TmNqck1uUHViNlpxUjJTNEbSAaIBQVVfeXFMTWpzb2otZlVGRHVmQmpzY1F1SG51Tk5VZzc3OU0wMUs0NzdoVTE1cDdWVkp1UDVKQm9IemwxWE5hb3hnSXFJR185aThhWXNXTFJzcjEyVkNGY0hPd0t1S0pPXzc5azdyMHhTWXkxT0trRVpibFkwT2tCcWpwUGllZTc5WjBPTjlodGFISE40aVF6dWV1Z3B5dllWZy01cEh2VTBB?oc=5"
+      "url": "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/"
     },
     {
-      "item_id": "intel-5e413aceb30c2ee1",
-      "title": "Prosecco Overtakes Champagne in Bottle Sales at French Supermarkets and Hypermarkets - Vinetur",
-      "title_zh": "普罗塞克起泡酒在法国超市和大卖场的瓶装销量超越香槟 - Vinetur",
-      "publisher": "Vinetur",
+      "item_id": "intel-f97184b133a91614",
+      "title": "Gérard Bertrand: Handing over the reins to the next generation",
+      "title_zh": "Gérard Bertrand: Handing over the reins to the next generation",
+      "publisher": "Decanter",
       "grade": "D",
-      "score": 49,
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWEt3VXhXTjVZT19Bd0g2VG1mMXlYSXNRVXN4VlF0NUFoM1FQUXdNNkhQRi1jTUMtby1BdXVva0w1UVUzRVNvbmlsNWNKZnlmMkt4SEU1Y3QtOWVUdFVUSWlPWndyTjZjYjdHNDl6cHNtTlZQOHRBQklOVnpFaGNHY045dEVBVmY5ZmtTdUxKSXFYcG9JVlhzb09UUXY2b3RoOHg2dUE2Y0cxQnFzR0VKaGpDQlhQRzExZWJ3U1hKS25WYXZPYi1WWGhqY9IB0AFBVV95cUxNblA5TEJYUWpIdUNzVHl5ZVAwVkhrT2F4LXlBVFpQTDUxUHFGQTAyNDFzbTY4c0lpbVY5NVRKVjJMdWZiRDJWZmVZd19Fb0txY0FqV09YSXlzOTlGQmFjSjZLTDRPQW5vNERfeGJKY0ZLdVd1bFp4Skl3WFJSa0JVVWdmY2E4ZHY3dk5PczZxeThkd1M3ZEVvRTBYWHFUWEgyMmZmRi11VFZIQWhHaVJDNXgyQVYxMVdKNGtXbnZNS1ZyVTQwTnpHTkNTcjFIUjdN?oc=5"
+      "score": 53,
+      "url": "https://www.decanter.com/wine/languedoc-roussillon/gerard-bertrand-handing-over-the-reins-to-the-next-generation/"
     },
     {
-      "item_id": "intel-188c455642cd5061",
-      "title": "Who pays for California’s plastic law? Shoppers could feel the pinch before they see less plastic - The Napa Valley Register",
-      "title_zh": "谁来为加州的塑料法买单？购物者在看到塑料减少之前可能会感到压力——《纳帕谷纪事报》",
+      "item_id": "intel-aa47527a8030d9d1",
+      "title": "«Io, fatto fuori dal Consorzio». Matteo Ascheri e le verità su Grandi Langhe",
+      "title_zh": "«Io, fatto fuori dal Consorzio». Matteo Ascheri e le verità su Grandi Langhe",
+      "publisher": "WineMag Italia",
+      "grade": "D",
+      "score": 52,
+      "url": "https://www.winemag.it/matteo-ascheri-grandi-langhe-consorzio-barolo-barbaresco/"
+    },
+    {
+      "item_id": "intel-2675fd4292df8ea6",
+      "title": "塞上回响：2026宁夏年度关键词 - 新华网宁夏",
+      "title_zh": "塞上回响：2026宁夏年度关键词 - 新华网宁夏",
+      "publisher": "新华网宁夏",
+      "grade": "D",
+      "score": 51,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzhmU1AzQW9HbG45Y0FaQnhjVHA0STB2Ymp3ZnlpT0xnNzlIMjJXVUNmZHZrRE5lbG85WE1veFBEUDQxY25GZkFQcjN6R0tOYUtJeTRlUDAzZnFwdGNCWHozTUFEVHJZU3RLM0pRSHNzdnpFRVluNDVCOG1JUlFxRmZB?oc=5"
+    },
+    {
+      "item_id": "intel-02a5ffa18b77611f",
+      "title": "Bay Area Congress members call U.S. air strikes on Cuba 'reckless and illegal' - The Napa Valley Register",
+      "title_zh": "湾区国会议员称美国对古巴的空袭“鲁莽且非法” - 《纳帕谷纪事报》",
       "publisher": "The Napa Valley Register",
       "grade": "D",
-      "score": 49,
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYjluVEZTNVNTc3lyTjZTUGIyd2dRMThOTnhkMjd4S3YtSnNlbDVXa180QVUtczdvZm1TTU4xcHNDRkloV0RYdkQ0ZFFhRzFYWk1VTW5vX1MyV1FPbWNKakQ3UVRPN3RQSFFSNDVvUUhRYWhuSEtRdXRNRU0xOFlTNWh0aWYxTTlPTm5KMDJwaUlvN01yaEl4emdPMTBLM1RtbEJXRU5rV0NZRThiUURtTWhFSHBYMlcwRENEejZwaHptTVZiNlg5VVNjQlNYM0FWc3hrOHBPMGhwbmluYjB6UmhrdXc2WUhsOFl1LWRUQ1V5dl9hb3RqWXg0ZGlDc3hNU3Y3Umdpd0JZUQ?oc=5"
+      "score": 50,
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOR2dxdjM4NFNxM0NFLW56U3M4OG5NM2owRHplZUdzRktBOXhSeUZTcG1CcDUtS0kzaktWTENxbnlsSzVXcmlfVWo0Wl9ySnVXVGU2MWRlVmpWOUFTQUFJSzR5RVg4enhuQVAtajlkOE9IeEpoSmtQYWZ3UGZISUZEeUtUYmdlUmJEcERaaUMySmowMmRxaURTeHVYTFlJeEl6TTVjR1A0TjliYXJWdVdocG0tc25CdUtOaWJWVEdiaHhsbkg3YzJ4bG5RdmhlWmNVZzhTSWdkTTZiSHVwNldKcFBmRUF3dTJLM010QmJaVDIzLUhjdDJDd21jeDU0TVk?oc=5"
     },
     {
-      "item_id": "intel-5db96b99ff9f8060",
-      "title": "2026年宁夏农垦冬季文化旅游活动启幕 - 央广网",
-      "title_zh": "2026年宁夏农垦冬季文化旅游活动启幕 - 央广网",
-      "publisher": "央广网",
+      "item_id": "intel-9a74bd89c6b998de",
+      "title": "Champagne at Your Fingertips: Vogue Names the Most Elegant Manicure for Ringing In 2027 - NEWS.am Style",
+      "title_zh": "香槟触手可及：《Vogue》评选出最优雅的美甲，迎接2027年——NEWS.am Style",
+      "publisher": "NEWS.am Style",
       "grade": "D",
       "score": 49,
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sQXNiRS1BaHBuTk5XZUxFeTFPN1ZFYThkcXVQU1h5V19RMkF5Ni14anhUR0tmWGloSFYzSGI5ZGFwa0xqMHZWSGhCR1JDQ3dwbnhRRmIyLVVkekU1WHhjT0I0VG1fS3FY?oc=5"
-    },
-    {
-      "item_id": "intel-3981598a1a9e1684",
-      "title": "Godzilla gets his own wine in Japan — and it spent 143 days ‘listening’ to his original movie soundtrack - Malay Mail",
-      "title_zh": "哥斯拉在日本推出了自己的葡萄酒——这款葡萄酒“聆听”其原版电影原声带长达 143 天 - 马来邮报",
-      "publisher": "Malay Mail",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSHp3dzJvbHpTTVZsZ0lwSGcwN21ucEFqNXVaUjNtUE9hT2JXNEc0TDI2ZnN5Vkh3cm1TN2dnMzF0b2UtS2xacXBXaW9aaEN1OUJRb3hrdHpGamp2Uy1UNER4OEdMeUYzM1lweHdSc3RIVzZWcHJ0T0xmRWE0a1FENVo1LUJXanFDNEZSSDhyZVkyTnBDTXRhRkN0bUpaVlJsQmtGMmJNd1VOaklWYlgyMmpNMGw5T28tMVBrRmtQOEwwd0xvcTBZQ0sxNVV0RGdGY1VLYnc4QV8zMWFNRlYwaG1QdXc3b05RdWo0THlR0gHzAUFVX3lxTFBxd0Jla2JZd2thb3VYczhiSGFic0wtNlUyTVd5QzgzSXlMWEEwU2swM19mcnJ0cWFyWDdRVlNmeHBUNjJLLWtOcXhiWnR2TXVfOFU3dWxobFc4ZXBZM0VRTFgyT2t0d0QxR19Wb1ZmZVZxV0FmRHhIUlJRTlYwcEQ4eXhkckZQNkRwQUVsd3RLdVM2azI0NmExZ0NzRy1ncXFDN3E0ZkFJYUdRZjk2Ny1mSjNvTEI4aTlZQzE5cDVLMmdITDJTSm50Mmo5YjJ5YVJiak0zWkVXSEpnUkRIODhsVlB0R0lKOENmeDI2ZkxobHNEYw?oc=5"
-    },
-    {
-      "item_id": "intel-6b6101ed490f944a",
-      "title": "Summer series: Champagne, caviar and the politics of pairings - Drinks Trade",
-      "title_zh": "夏季系列：香槟、鱼子酱与搭配之道 - 饮品贸易",
-      "publisher": "Drinks Trade",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc01mTzZ5RlJZaWgzM0J6UHh1NHl5dTJrZmVWSDRxQ3ItRWM0WExLbGo3SHAyaGhpd1VYMmtTSFplZGpPdTVPU3RvVllvOHM2U1FrdTZ5eV9QWTgyVm1INllEUTNXZFNhcGxfZGJpeVR5SnZ0RWtsVDVvWGoySE5ORlZPVzlCVHRyUFl2TVdBWnhiRDFud2c2bkVjQm4?oc=5"
-    },
-    {
-      "item_id": "intel-3f3c797db3a8c1e9",
-      "title": "This French Village Has Centuries-old Vineyards, Historic Estates, and Provençal Charm Without the Crowds - Travel + Leisure",
-      "title_zh": "这座法国村庄拥有百年葡萄园、历史悠久的庄园和普罗旺斯的魅力，却鲜有游客光顾 - 《悦游》",
-      "publisher": "Travel + Leisure",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vOXlRSVJZaUg1YV9CSVBMelkyTTZhcjRFZnE3NGYyYTg2SzV2QmJQTjZjT3l1VTQwWTVuOVlYckl2Z2U5dDJIM05yQkJwcDEwOG9uM0JVc3QxVE8tdTVuYnFLMGE4bTRCOXhiTjdFaUNfY3V5N0xZ?oc=5"
-    },
-    {
-      "item_id": "intel-2b4ba343a691cec5",
-      "title": "Scallops, Fisherman's Stew And Free Bites From The Chef Make This Wine Country Portuguese Hideaway Worth The Drive - Fast Food Club",
-      "title_zh": "扇贝、渔夫炖菜和厨师的免费小食让这个葡萄牙葡萄酒产区的隐秘餐厅值得驱车前来——Fast Food Club",
-      "publisher": "Fast Food Club",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0hnb3BVcXRydXBZZ1E0RnU5eXBsTTNzUnNqa2l1NVVaenZVMVYxQ0swSmNYOWtpZk1BN1BLU0RKUUl6eFp4U0F5SHc2UG05MFV0ZUhMRS1CM0ptcEl0OGxpdXpnN0NXWTlBbXlGOFp0WnhSdWFtbmtGUERueW1CdTVaNjQ5SXNGWG4yT19WX0ZRakhtTk5QVDJBX2w0Z0ZpZmR5aDh1SVlXLVpRYW03aG9DMjlXVnNyc014MVRzbG9yaVRsLW9CNUVqbExGVzFFWEFoRUVjdw?oc=5"
-    },
-    {
-      "item_id": "intel-baf5c6d4309f475a",
-      "title": "Napa Bookmine Literary Foundation expands its mission - The Napa Valley Register",
-      "title_zh": "Napa Bookmine文学基金会拓展其使命——《纳帕谷纪事报》",
-      "publisher": "The Napa Valley Register",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWW9wekdSQ05uWDlab1lVZHJ3cmNfWUZkbjhkdHNVM0dKWWM1SFdqMlJ6dG9zWFZyYTlyUl8xd2JobTlMVXZ0bzQxd09nNE5HU0lUTGkzOVJ5MTZaSE5NelFRRjV1a3UtWDdOc1pKZnZrWThhOWxWUXJiS2lUMWtVOGtMazR1bF9GMUxCaVE4Yk14R1I2VTBiYTk2Um4wV0d1NlB3Vm50aTNaQ1k3TEZrTFJ4b0o2VjlHR01MYm9WTzBGUGNKVmRDbXZGRThPNWt1SHJHdg?oc=5"
-    },
-    {
-      "item_id": "intel-855cf4764217169b",
-      "title": "Wine Aged with ‘Godzilla’ Music, Made in Composer’s Hometown, Goes on Sale - The Japan News",
-      "title_zh": "在“哥斯拉”音乐中陈酿的葡萄酒在作曲家的家乡酿造并上市销售 - 日本新闻",
-      "publisher": "The Japan News",
-      "grade": "D",
-      "score": 47,
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vaG9XQlJJSEVUX3JXQ0JaZTFMai01ekZuSXVJQlRHTVpDZ0xWREZ3QzZmZjZjbVZSaS04cFZBWnpKVTVfYUZoUmxOeEdfY2JhYy1nWDZGQWxDcHFxMGFmbGMwQXAxWEU2MDk4b1BaZmdwWHRNcnc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCb1lxS1BrU1BPRWNDMU16QU9PZGRyT3E3d2pLaEVTUEZ1QXBQOWZ6cWhGLW1kRklIUTVqdjRNOHl5c0hOV3BnVGZGeHo?oc=5"
     }
   ],
   "stats": {
-    "total_items": 70,
+    "total_items": 264,
     "grade_distribution": {
-      "D": 70
+      "C": 4,
+      "D": 260
     },
-    "unique_entities": 22,
+    "unique_entities": 42,
     "top_sources": [
-      "The Japan Times",
-      "Il Mattino",
-      "Northern | Star Weekly",
-      "TribLIVE.com",
-      "Chosunbiz"
+      "Tasting Table",
+      "WineMag Italia",
+      "Dandenong Star Journal",
+      "Wine Magazine (US)",
+      "go.sevenfifty.com"
     ]
   }
 }
