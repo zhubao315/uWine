@@ -1,24 +1,13 @@
 {
   "date": "2026-12-29",
   "stats": {
-    "total_verified": 264,
+    "total_verified": 145,
     "status_distribution": {
-      "needs_review": 254,
-      "flagged": 1,
-      "verified": 9
+      "needs_review": 143,
+      "verified": 2
     },
-    "average_confidence": 72.2,
-    "flagged_count": 1
+    "average_confidence": 71.9,
+    "flagged_count": 0
   },
-  "flagged_items": [
-    {
-      "item_id": "intel-2c68d7c6c14d93c3",
-      "title": "葡萄酒为什么会变成醋？ - Vinetur",
-      "confidence": 55,
-      "flags": [
-        "suspicious_pattern:(?!^)[A-Z]{5,}",
-        "summary_too_short"
-      ]
-    }
-  ]
+  "flagged_items": []
 }

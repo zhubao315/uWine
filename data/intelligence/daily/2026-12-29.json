@@ -1,12 +1,12 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T17:14:33Z",
+  "generated_at": "2026-12-29T23:34:46Z",
   "sources": [
     {
       "source_id": "src-decanter",
       "ok": true,
       "fetched": 50,
-      "kept": 3,
+      "kept": 0,
       "error": null,
       "filtered": 35,
       "dropped_date": 35
@@ -15,7 +15,7 @@
       "source_id": "src-gnews-argentina-wine",
       "ok": true,
       "fetched": 2,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 1,
       "dropped_date": 0
@@ -23,35 +23,35 @@
     {
       "source_id": "src-gnews-australia-wine",
       "ok": true,
-      "fetched": 23,
-      "kept": 6,
+      "fetched": 32,
+      "kept": 4,
       "error": null,
-      "filtered": 14,
+      "filtered": 21,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-bordeaux",
       "ok": true,
-      "fetched": 18,
-      "kept": 9,
+      "fetched": 23,
+      "kept": 3,
       "error": null,
-      "filtered": 4,
+      "filtered": 5,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-burgundy",
       "ok": true,
-      "fetched": 19,
-      "kept": 7,
+      "fetched": 20,
+      "kept": 3,
       "error": null,
-      "filtered": 7,
+      "filtered": 8,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-champagne",
       "ok": true,
-      "fetched": 54,
-      "kept": 27,
+      "fetched": 58,
+      "kept": 16,
       "error": null,
       "filtered": 9,
       "dropped_date": 0
@@ -59,8 +59,8 @@
     {
       "source_id": "src-gnews-chile-wine",
       "ok": true,
-      "fetched": 16,
-      "kept": 8,
+      "fetched": 23,
+      "kept": 12,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -68,7 +68,7 @@
     {
       "source_id": "src-gnews-cn-ningxia",
       "ok": true,
-      "fetched": 5,
+      "fetched": 4,
       "kept": 1,
       "error": null,
       "filtered": 3,
@@ -77,8 +77,8 @@
     {
       "source_id": "src-gnews-cn-wine",
       "ok": true,
-      "fetched": 35,
-      "kept": 31,
+      "fetched": 36,
+      "kept": 16,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -86,8 +86,8 @@
     {
       "source_id": "src-gnews-cn-wine-market",
       "ok": true,
-      "fetched": 13,
-      "kept": 6,
+      "fetched": 15,
+      "kept": 8,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -95,10 +95,10 @@
     {
       "source_id": "src-gnews-cn-winery",
       "ok": true,
-      "fetched": 15,
+      "fetched": 12,
       "kept": 7,
       "error": null,
-      "filtered": 1,
+      "filtered": 0,
       "dropped_date": 0
     },
     {
@@ -113,8 +113,8 @@
     {
       "source_id": "src-gnews-france-wine",
       "ok": true,
-      "fetched": 27,
-      "kept": 9,
+      "fetched": 29,
+      "kept": 10,
       "error": null,
       "filtered": 2,
       "dropped_date": 0
@@ -123,7 +123,7 @@
       "source_id": "src-gnews-germany-wine",
       "ok": true,
       "fetched": 3,
-      "kept": 2,
+      "kept": 0,
       "error": null,
       "filtered": 1,
       "dropped_date": 0
@@ -131,17 +131,17 @@
     {
       "source_id": "src-gnews-italy-wine",
       "ok": true,
-      "fetched": 59,
-      "kept": 12,
+      "fetched": 58,
+      "kept": 4,
       "error": null,
-      "filtered": 38,
+      "filtered": 36,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-japan-wine",
       "ok": true,
-      "fetched": 29,
-      "kept": 8,
+      "fetched": 28,
+      "kept": 0,
       "error": null,
       "filtered": 21,
       "dropped_date": 0
@@ -149,8 +149,8 @@
     {
       "source_id": "src-gnews-napa",
       "ok": true,
-      "fetched": 23,
-      "kept": 18,
+      "fetched": 24,
+      "kept": 9,
       "error": null,
       "filtered": 1,
       "dropped_date": 0
@@ -158,26 +158,26 @@
     {
       "source_id": "src-gnews-natural-wine",
       "ok": true,
-      "fetched": 37,
-      "kept": 8,
+      "fetched": 39,
+      "kept": 3,
       "error": null,
-      "filtered": 26,
+      "filtered": 28,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-nz-wine",
       "ok": true,
-      "fetched": 32,
-      "kept": 16,
+      "fetched": 30,
+      "kept": 6,
       "error": null,
-      "filtered": 11,
+      "filtered": 10,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-portugal-wine",
       "ok": true,
-      "fetched": 14,
-      "kept": 2,
+      "fetched": 17,
+      "kept": 1,
       "error": null,
       "filtered": 12,
       "dropped_date": 0
@@ -186,43 +186,43 @@
       "source_id": "src-gnews-southafrica-wine",
       "ok": true,
       "fetched": 18,
-      "kept": 1,
+      "kept": 2,
       "error": null,
-      "filtered": 14,
+      "filtered": 15,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-spain-wine",
       "ok": true,
       "fetched": 28,
-      "kept": 8,
+      "kept": 6,
       "error": null,
-      "filtered": 14,
+      "filtered": 11,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-us-wine",
       "ok": true,
       "fetched": 67,
-      "kept": 20,
+      "kept": 6,
       "error": null,
-      "filtered": 43,
+      "filtered": 41,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-awards",
       "ok": true,
-      "fetched": 5,
-      "kept": 1,
+      "fetched": 9,
+      "kept": 2,
       "error": null,
-      "filtered": 4,
+      "filtered": 6,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-climate",
       "ok": true,
-      "fetched": 3,
-      "kept": 3,
+      "fetched": 4,
+      "kept": 1,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -239,17 +239,17 @@
     {
       "source_id": "src-gnews-wine-export",
       "ok": true,
-      "fetched": 28,
-      "kept": 17,
+      "fetched": 33,
+      "kept": 12,
       "error": null,
-      "filtered": 1,
+      "filtered": 2,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-harvest",
       "ok": true,
-      "fetched": 4,
-      "kept": 2,
+      "fetched": 5,
+      "kept": 1,
       "error": null,
       "filtered": 1,
       "dropped_date": 0
@@ -257,17 +257,17 @@
     {
       "source_id": "src-gnews-wine-market",
       "ok": true,
-      "fetched": 27,
-      "kept": 11,
+      "fetched": 30,
+      "kept": 8,
       "error": null,
-      "filtered": 10,
+      "filtered": 8,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-pt",
       "ok": true,
       "fetched": 2,
-      "kept": 0,
+      "kept": 1,
       "error": null,
       "filtered": 1,
       "dropped_date": 0
@@ -293,8 +293,8 @@
     {
       "source_id": "src-google-news-ningxia",
       "ok": true,
-      "fetched": 5,
-      "kept": 2,
+      "fetched": 4,
+      "kept": 1,
       "error": null,
       "filtered": 1,
       "dropped_date": 0
@@ -303,7 +303,7 @@
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 3,
+      "kept": 0,
       "error": null,
       "filtered": 17,
       "dropped_date": 17
@@ -339,7 +339,7 @@
       "source_id": "src-wine-anorak",
       "ok": true,
       "fetched": 10,
-      "kept": 3,
+      "kept": 0,
       "error": null,
       "filtered": 4,
       "dropped_date": 4
@@ -357,7 +357,7 @@
       "source_id": "src-wine-enthusiast",
       "ok": true,
       "fetched": 10,
-      "kept": 0,
+      "kept": 2,
       "error": null,
       "filtered": 3,
       "dropped_date": 3
@@ -384,7 +384,7 @@
       "source_id": "src-winemag",
       "ok": true,
       "fetched": 10,
-      "kept": 2,
+      "kept": 0,
       "error": null,
       "filtered": 3,
       "dropped_date": 3
@@ -393,7 +393,7 @@
       "source_id": "src-winemag-italy",
       "ok": true,
       "fetched": 10,
-      "kept": 10,
+      "kept": 0,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
@@ -401,25 +401,1003 @@
   ],
   "items": [
     {
-      "item_id": "intel-2d61cb3937fbdd32",
-      "content_hash": "2d61cb3937fbdd32971817711e9f7bd7ec0f030f9cc2775365cf6656a380f7f7",
-      "source_id": "src-gnews-wine-climate",
-      "publisher": "Williams Lake Tribune",
-      "title": "Warmer 2050 climate could reshape Okanagan wines, global map projects - Williams Lake Tribune",
-      "summary_excerpt": "Warmer 2050 climate could reshape Okanagan wines, global map projects Williams Lake Tribune",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLVh3RzhZVk5qN3c4bFZ5aVVTUDk2S3RiczlPNmpLb2Mwc2x2dTJCem16WC1mV0hIb2d4YTVmbi1jSW9uaGh5Qm5KNV9OOEtoMnR1R09vUVg1VkdDR3NYZWhTR0NkbmI0YnBoSmFaSzE2VFF5RXc2a3VJd0JJMGwybkJKdGwzdTdnQ0ltS3VWcmF3WXlMTHU3ZkpDZ0VMdUhZUGRzcA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLVh3RzhZVk5qN3c4bFZ5aVVTUDk2S3RiczlPNmpLb2Mwc2x2dTJCem16WC1mV0hIb2d4YTVmbi1jSW9uaGh5Qm5KNV9OOEtoMnR1R09vUVg1VkdDR3NYZWhTR0NkbmI0YnBoSmFaSzE2VFF5RXc2a3VJd0JJMGwybkJKdGwzdTdnQ0ltS3VWcmF3WXlMTHU3ZkpDZ0VMdUhZUGRzcA?oc=5",
+      "item_id": "intel-54c3dec0c7858336",
+      "content_hash": "54c3dec0c7858336436aac4c9141dc599afea775e7768067be1d7492cc348cd9",
+      "source_id": "src-gnews-wine-market",
+      "publisher": "Santa Barbara Independent",
+      "title": "Santa Barbara Wine Country Completes One Block Challenge - Santa Barbara Independent",
+      "summary_excerpt": "Santa Barbara Wine Country Completes One Block Challenge Santa Barbara Independent",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0xMRWlUeHRUaU9EcUdvbGJFaHZNbzAxX05LS2MzZ0NNNk5kcFlYTDRTV1psSkU4bGNUT0ZXemlwV2lIRUpGYlJmZGt6bDc1THZKWnZyeEtVdmNsMUEwdGlCZEJ4ZWZuSlEtTkk4eFVTQ1Y5dWkyR0dQSGJaLVhKNWExU0RNOGpxNVl5TE9oSWxVVF95?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0xMRWlUeHRUaU9EcUdvbGJFaHZNbzAxX05LS2MzZ0NNNk5kcFlYTDRTV1psSkU4bGNUT0ZXemlwV2lIRUpGYlJmZGt6bDc1THZKWnZyeEtVdmNsMUEwdGlCZEJ4ZWZuSlEtTkk4eFVTQ1Y5dWkyR0dQSGJaLVhKNWExU0RNOGpxNVl5TE9oSWxVVF95?oc=5",
       "event_at": null,
       "event_at_confidence": null,
-      "published_at": "2026-12-29T16:53:01Z",
-      "captured_at": "2026-12-29T17:14:33Z",
+      "published_at": "2026-12-29T23:29:55Z",
+      "captured_at": "2026-12-29T23:34:46Z",
       "language": "en",
       "entities": [],
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "title_zh": "Warmer 2050 climate could reshape Okanagan wines, global map projects - Williams Lake Tribune",
-      "summary_zh": "【内容摘要】据Williams Lake Tribune报道：Warmer 2050 climate could reshape Okanagan wines, global map projects - Williams Lake Tribune\nWarmer 2050 climate could reshape Okanagan wines, global map projects Williams Lake Tribune\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "title_zh": "Santa Barbara Wine Country Completes One Block Challenge - Santa Barbara Independent",
+      "summary_zh": "【内容摘要】据Santa Barbara Independent报道：Santa Barbara Wine Country Completes One Block Challenge - Santa Barbara Independent\nSanta Barbara Wine Country Completes One Block Challenge Santa Barbara Independent\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-0a83dddfad9013a1",
+      "content_hash": "0a83dddfad9013a1fac645e8a821776a9183f64b7400acf79fca358c331ec297",
+      "source_id": "src-gnews-us-wine",
+      "publisher": "Wine Industry Advisor",
+      "title": "Castle Rock Winery Defies Wine Industry Headwinds with Approximately 33% Sales Volume Growth Across Its Brand Portfolio in 2026 - Wine Industry Advisor",
+      "summary_excerpt": "Castle Rock Winery Defies Wine Industry Headwinds with Approximately 33% Sales Volume Growth Across Its Brand Portfolio in 2026 Wine Industry Advisor",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUXZ0Q2RsRk9JY2ROdnprVFpHdnZiaHdEdkE4OWxRWUJiTkc3UG1meExrNVQyQWRJZ0RyUlh3SWNuVzJWNUVMLW9hWmxrNHZLb2d5MmQ0TDFkS2swbFVpa1YwWGNOZnVxMWNMYTl0bDA3ZUctTzZYLW9LWTVRQUJKR3hrdmRYM0hRT3llOGszWDhNU1R6c1ZTVWx5ZnBrMElkUHNtamZFOTVIbk4tRl9zZ2NWNGEwalNKV09SdS1nN0FEQ3FpdDV3Rjg3a1Zab0o2dkkxRzdzTl9iZ3k3VDFVb081b3hoczRSVVZNUjlCZU9xWlk4VkNpcEJIM3o0VTg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUXZ0Q2RsRk9JY2ROdnprVFpHdnZiaHdEdkE4OWxRWUJiTkc3UG1meExrNVQyQWRJZ0RyUlh3SWNuVzJWNUVMLW9hWmxrNHZLb2d5MmQ0TDFkS2swbFVpa1YwWGNOZnVxMWNMYTl0bDA3ZUctTzZYLW9LWTVRQUJKR3hrdmRYM0hRT3llOGszWDhNU1R6c1ZTVWx5ZnBrMElkUHNtamZFOTVIbk4tRl9zZ2NWNGEwalNKV09SdS1nN0FEQ3FpdDV3Rjg3a1Zab0o2dkkxRzdzTl9iZ3k3VDFVb081b3hoczRSVVZNUjlCZU9xWlk4VkNpcEJIM3o0VTg?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T23:07:01Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Castle Rock Winery 逆势而上，预计 2026 年其品牌组合的销售量将增长约 33% - 葡萄酒行业顾问",
+      "excerpt_zh": "Castle Rock Winery 逆势而上，2026 年其品牌组合的销售量预计将增长约 33% Wine Industry Advisor",
+      "summary_zh": "【内容摘要】据Wine Industry Advisor报道：Castle Rock Winery 逆势而上，预计 2026 年其品牌组合的销售量将增长约 33% - 葡萄酒行业顾问\nCastle Rock Winery 逆势而上，2026 年其品牌组合的销售量预计将增长约 33% Wine Industry Advisor\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-79db071ccae85b46",
+      "content_hash": "79db071ccae85b46b3e885e191c8114211e644311fafbc019f438fe523d2c46c",
+      "source_id": "src-gnews-wine-awards",
+      "publisher": "Business in Vancouver",
+      "title": "Okanagan wine producer wants end to retaliatory tariffs against the U.S. - Business in Vancouver",
+      "summary_excerpt": "Okanagan wine producer wants end to retaliatory tariffs against the U.S. Business in Vancouver",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSE9SOGlwT3Rqa2czWU1wLWhLRWQydnhDRVVUel92LU5udEFrRncwcGNuX1VOazhHWlgyVUF0UzdMaWZKTFJjRHRHVUVGYkFfLTVDMGxrQkVBRzRtOE14TUd4QkY3NjhsNXNEWFRwNTR2V3V4UTRvU3NTODBoTHdjQnNsV2hWc2x4NWVxYXBndVhRMDNNWDR6dzlxSVFveWFzQnZGRmhLUHZfSHZFM1R2SGlfTk9OMEQ0SDh0Y0ZUUkJtMXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSE9SOGlwT3Rqa2czWU1wLWhLRWQydnhDRVVUel92LU5udEFrRncwcGNuX1VOazhHWlgyVUF0UzdMaWZKTFJjRHRHVUVGYkFfLTVDMGxrQkVBRzRtOE14TUd4QkY3NjhsNXNEWFRwNTR2V3V4UTRvU3NTODBoTHdjQnNsV2hWc2x4NWVxYXBndVhRMDNNWDR6dzlxSVFveWFzQnZGRmhLUHZfSHZFM1R2SGlfTk9OMEQ0SDh0Y0ZUUkJtMXc?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T23:00:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-us",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "matched": "U.S."
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "欧肯纳根葡萄酒生产商希望结束针对美国的报复性关税 - 温哥华商业",
+      "excerpt_zh": "欧肯纳根葡萄酒生产商希望结束针对美国企业的报复性关税《温哥华商业》",
+      "summary_zh": "【内容摘要】据Business in Vancouver报道：欧肯纳根葡萄酒生产商希望结束针对美国的报复性关税 - 温哥华商业\n欧肯纳根葡萄酒生产商希望结束针对美国企业的报复性关税《温哥华商业》\n（发布时间 2026-12-29 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-29fe58b371249f3b",
+      "content_hash": "29fe58b371249f3be5d3c5c4c5b5449c80e22b3ae709e582662e755dbab29d46",
+      "source_id": "src-gnews-spain-wine",
+      "publisher": "Wine Industry Advisor",
+      "title": "Of 2,186 Active U.S. Wine Import Companies Tracked by USA Wine Importers, 1,309 Added at Least One New Brand in the Last 12 Months - Wine Industry Advisor",
+      "summary_excerpt": "Of 2,186 Active U.S. Wine Import Companies Tracked by USA Wine Importers, 1,309 Added at Least One New Brand in the Last 12 Months Wine Industry Advisor",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQenU5cWRnb0tVR1ctV2xaY18ydEVrWUQ1d1FQVnBqQ2ZVTVVpdF9nVGJtNjZiSjZMQXZySHZSOEplY1hsXzRHQnhVN2FJaHlMbHBLZmxsazZuOW1BNVV5bUZxRE9IeUQ5VXUzTEE5NEQtOU5hY2szc1ZGOXNocjNoVnEwaDZHekJreWExNFQtYW15dzhLWENxTlNmeTVjZ1ZXU0QwQmxWY2E5ZzhWNUdHanB0Mi1ZMEtxcDVjVjlBRDZnZ1h4Vk1ZWlU1WUtta1drOUcwcl9nZS00Yjk2UnZ6TE15eU5VRUs2ZzFLeG9QcS1hUThCejFhR0drb3pjVkU?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQenU5cWRnb0tVR1ctV2xaY18ydEVrWUQ1d1FQVnBqQ2ZVTVVpdF9nVGJtNjZiSjZMQXZySHZSOEplY1hsXzRHQnhVN2FJaHlMbHBLZmxsazZuOW1BNVV5bUZxRE9IeUQ5VXUzTEE5NEQtOU5hY2szc1ZGOXNocjNoVnEwaDZHekJreWExNFQtYW15dzhLWENxTlNmeTVjZ1ZXU0QwQmxWY2E5ZzhWNUdHanB0Mi1ZMEtxcDVjVjlBRDZnZ1h4Vk1ZWlU1WUtta1drOUcwcl9nZS00Yjk2UnZ6TE15eU5VRUs2ZzFLeG9QcS1hUThCejFhR0drb3pjVkU?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T21:56:35Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-us",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "matched": "U.S."
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "在 USA Wine Importers 跟踪的 2,186 家活跃的美国葡萄酒进口公司中，有 1,309 家在过去 12 个月内至少增加了一个新品牌 - Wine Industry Advisor",
+      "excerpt_zh": "在 USA Wine Importers 跟踪的 2,186 家活跃的美国葡萄酒进口公司中，有 1,309 家在过去 12 个月内至少增加了一个新品牌 Wine Industry Advisor",
+      "summary_zh": "【内容摘要】据Wine Industry Advisor报道：在 USA Wine Importers 跟踪的 2,186 家活跃的美国葡萄酒进口公司中，有 1,309 家在过去 12 个月内至少增加了一个新品牌 - Wine Industry Advisor\n在 USA Wine Importers 跟踪的 2,186 家活跃的美国葡萄酒进口公司中，有 1,309 家在过去 12 个月内至少增加了一个新品牌 Wine Industry Advisor\n（发布时间 2026-12-29 · 涉及\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-4b93406053a957e4",
+      "content_hash": "4b93406053a957e4e695ed9e6a971c30f5def54387b3cf555d172e5ac2cf3189",
+      "source_id": "src-gnews-france-wine",
+      "publisher": "City Lifestyle",
+      "title": "New Year's Toasts & Sparkling Wines | Timberline Liquor - City Lifestyle",
+      "summary_excerpt": "New Year's Toasts & Sparkling Wines | Timberline Liquor City Lifestyle",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sY2pRSmZySFNzTTJXVnVqSkpsV0NMeWc4SW9aOUg2dUhZSjNsVVVfbmZaVThpSjRWbFk2UTV0MDdqejBPSkNuMG9IMllnMW54M1hmaHZGb2NvMmF0N19GdGdwMFE5Ry10VERINlZiVWRDTGdZT1Rv?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sY2pRSmZySFNzTTJXVnVqSkpsV0NMeWc4SW9aOUg2dUhZSjNsVVVfbmZaVThpSjRWbFk2UTV0MDdqejBPSkNuMG9IMllnMW54M1hmaHZGb2NvMmF0N19GdGdwMFE5Ry10VERINlZiVWRDTGdZT1Rv?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T21:40:11Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "新年祝酒词与起泡酒 | Timberline Liquor - City Lifestyle",
+      "excerpt_zh": "新年祝酒词和起泡酒 | Timberline Liquor City Lifestyle",
+      "summary_zh": "【内容摘要】据City Lifestyle报道：新年祝酒词与起泡酒 | Timberline Liquor - City Lifestyle\n新年祝酒词和起泡酒 | Timberline Liquor City Lifestyle\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-9f04992a2d509419",
+      "content_hash": "9f04992a2d509419f9df4006d094a7e64250c1b9a33d23e2f31e9a70f8e8c200",
+      "source_id": "src-gnews-nz-wine",
+      "publisher": "KSRO",
+      "title": "Meet the Winemaker Matt Taylor Mascarin Wines - KSRO",
+      "summary_excerpt": "Meet the Winemaker Matt Taylor Mascarin Wines KSRO",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPak9CUURiamRnTTlDaW9jWlE2M0RzbmE4QURNa2xmYW53MW1rWHdXRzR0b1k4MDA2YldBWG5qRm1FVllFZERBTFhtWjZXSUR3YVdTMnZGZGZRV2hHRk15ODdaSGtoeVpubWktdW5rMUc1Ml9SRVBqSTN0MmN5MGR1WDJTeGo?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPak9CUURiamRnTTlDaW9jWlE2M0RzbmE4QURNa2xmYW53MW1rWHdXRzR0b1k4MDA2YldBWG5qRm1FVllFZERBTFhtWjZXSUR3YVdTMnZGZGZRV2hHRk15ODdaSGtoeVpubWktdW5rMUc1Ml9SRVBqSTN0MmN5MGR1WDJTeGo?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T21:32:44Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "认识酿酒师 Matt Taylor Mascarin Wines - KSRO",
+      "excerpt_zh": "认识酿酒师 Matt Taylor Mascarin Wines KSRO",
+      "summary_zh": "【内容摘要】据KSRO报道：认识酿酒师 Matt Taylor Mascarin Wines - KSRO\n认识酿酒师 Matt Taylor Mascarin Wines KSRO\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-a1ebe1be11d6ca29",
+      "content_hash": "a1ebe1be11d6ca29aa149d54727287997909e162ea75f1c5e0e61644866192b2",
+      "source_id": "src-gnews-champagne",
+      "publisher": "Vinetur",
+      "title": "Champagne Exports Rose 17.4% in November - Vinetur",
+      "summary_excerpt": "Champagne Exports Rose 17.4% in November Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXdUSHN3WGlveXl3X2xuc3pLNktUYnFfVnNWS19neXlVWjNuZzFhZ3RmRjBtVWUxYjh0ZzlZQTd0TlFReEtiN0dRSFNHbzVEMFotVktBUERpQWFRV09GdExVWi04RlhOQnRFQ19Rak1KRk1KemJhb0g4eGJUb01PLVpTRUZVNkNUZjdyWWhR0gGTAUFVX3lxTE10NjRxRWdJbTRWZ25BSVMxYTQtNi1zeGdydzBvNkdJT2R0T2JrQnd5bVF1eWNaZktTUnNLUXpFZUMwME1Vam9MN3Z5bldobGR3eHI0WlFnZ0wtZkh2alhmV2xZMmlDc2tXaU1aVjlvX3FkSFFNNHZNa0M0MWo2c21TdjY1NUJiMTFEaU5ienlrLU9Pdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXdUSHN3WGlveXl3X2xuc3pLNktUYnFfVnNWS19neXlVWjNuZzFhZ3RmRjBtVWUxYjh0ZzlZQTd0TlFReEtiN0dRSFNHbzVEMFotVktBUERpQWFRV09GdExVWi04RlhOQnRFQ19Rak1KRk1KemJhb0g4eGJUb01PLVpTRUZVNkNUZjdyWWhR0gGTAUFVX3lxTE10NjRxRWdJbTRWZ25BSVMxYTQtNi1zeGdydzBvNkdJT2R0T2JrQnd5bVF1eWNaZktTUnNLUXpFZUMwME1Vam9MN3Z5bldobGR3eHI0WlFnZ0wtZkh2alhmV2xZMmlDc2tXaU1aVjlvX3FkSFFNNHZNa0M0MWo2c21TdjY1NUJiMTFEaU5ienlrLU9Pdw?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T21:22:26Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-champagne",
+          "name_zh": "香槟",
+          "name_en": "Champagne",
+          "matched": "Champagne"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "11月份香槟出口量增长17.4% - Vinetur",
+      "excerpt_zh": "11月份香槟出口量增长17.4% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：11月份香槟出口量增长17.4% - Vinetur\n11月份香槟出口量增长17.4% Vinetur\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-9dc4973b0f2343ee",
+      "content_hash": "9dc4973b0f2343ee77c9b6a5196349bf0b95fd6c2b82d303bcf773e4497ff78f",
+      "source_id": "src-gnews-natural-wine",
+      "publisher": "Tastet",
+      "title": "Corner Peach: A Seasonal Bistro With Great Wine - Tastet",
+      "summary_excerpt": "Corner Peach: A Seasonal Bistro With Great Wine Tastet",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1dTMks1RWctS3FWOHV2N0hwYXNVdkN2bE9XUkh2VFRqckp4OTFDTlNxMUlUY3FPZk42dWVjTmVPU2lTVmlrMFktWDhibGlwc1FqNFM0ekZCY3NkNURpR05HLUNkdDJDVm9wczZTeFBpcVFqN1pwR0s4VG00VDJFZg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1dTMks1RWctS3FWOHV2N0hwYXNVdkN2bE9XUkh2VFRqckp4OTFDTlNxMUlUY3FPZk42dWVjTmVPU2lTVmlrMFktWDhibGlwc1FqNFM0ekZCY3NkNURpR05HLUNkdDJDVm9wczZTeFBpcVFqN1pwR0s4VG00VDJFZg?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T21:17:03Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Corner Peach：供应优质葡萄酒的季节性小酒馆 - Tastet",
+      "excerpt_zh": "Corner Peach：一家提供优质葡萄酒品鉴的季节性小酒馆",
+      "summary_zh": "【内容摘要】据Tastet报道：Corner Peach：供应优质葡萄酒的季节性小酒馆 - Tastet\nCorner Peach：一家提供优质葡萄酒品鉴的季节性小酒馆\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-b6b9f2ace560f911",
+      "content_hash": "b6b9f2ace560f911c34b144067124afcf4796e59b3669ebefedd45704fd4bfad",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "中国白酒12款产品价格连续第七天下跌 - Vinetur",
+      "summary_excerpt": "中国白酒12款产品价格连续第七天下跌 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVC03UlZtTS05aFBfR3IwdzFOamFFQUpJUnhBbk9na25aNWNIajB4WU81cVR4VzBPa3E0UVY5NmxkcTQ5aURMdURlUnhYNnRLVnE4VlZJSVNDYWVzTmFUZ3A2MWJZVVBTM3h4RVI4VUxPQVlVSE01aHRQSUgyc2ltbG5Femh2SUdOekt3ZWNjc25mRW95cWQ2TzZFVW9iSFVCazNTZWxvOFhYYkdTVVluaHlVTGtad253elZJbG5adE9IOGNR0gHKAUFVX3lxTE5zdG1aQlF3RGQydE42eFBod2VLdlZYSnV4WkZTX2hlSTNpazdkUnJMdEk3dFpJVGF6LVhXcVd3R012YldUXy01ZVVURG9FZGRrODBIYWZLd2tXWUhFV2xkZEswc3NqT1FMQ0tCNjZfR3REYXdtSUxIRlVrejRFNm1IVmxua1VMcWJjR21qS0VGTjB5UEY4cWlyQ196T2UwSWZWWV9udDZGMjVzdzlHZVVmeU5Ya3FObjMyNTFhVzFCY29PSGJJNGV1c1E?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVC03UlZtTS05aFBfR3IwdzFOamFFQUpJUnhBbk9na25aNWNIajB4WU81cVR4VzBPa3E0UVY5NmxkcTQ5aURMdURlUnhYNnRLVnE4VlZJSVNDYWVzTmFUZ3A2MWJZVVBTM3h4RVI4VUxPQVlVSE01aHRQSUgyc2ltbG5Femh2SUdOekt3ZWNjc25mRW95cWQ2TzZFVW9iSFVCazNTZWxvOFhYYkdTVVluaHlVTGtad253elZJbG5adE9IOGNR0gHKAUFVX3lxTE5zdG1aQlF3RGQydE42eFBod2VLdlZYSnV4WkZTX2hlSTNpazdkUnJMdEk3dFpJVGF6LVhXcVd3R012YldUXy01ZVVURG9FZGRrODBIYWZLd2tXWUhFV2xkZEswc3NqT1FMQ0tCNjZfR3REYXdtSUxIRlVrejRFNm1IVmxua1VMcWJjR21qS0VGTjB5UEY4cWlyQ196T2UwSWZWWV9udDZGMjVzdzlHZVVmeU5Ya3FObjMyNTFhVzFCY29PSGJJNGV1c1E?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T21:11:33Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "中国白酒12款产品价格连续第七天下跌 - Vinetur",
+      "excerpt_zh": "中国白酒12款产品价格连续第七天下跌 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：中国白酒12款产品价格连续第七天下跌 - Vinetur\n中国白酒12款产品价格连续第七天下跌 Vinetur\n（发布时间 2026-12-29 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-dfbaf50b360e3072",
+      "content_hash": "dfbaf50b360e30728f364c9d575311571568e5015d82730a7769d0f04f08cbfa",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "Rías Baixas Wineries Produce the Equivalent of 118,430 Bottles of Sparkling Wine - Vinetur",
+      "summary_excerpt": "Rías Baixas Wineries Produce the Equivalent of 118,430 Bottles of Sparkling Wine Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlRsUG1YVUl4aWxsNzV3TTFqVXY3Y2YxVmlZUlhzUmtfbFFVblNMWm1wSnZMbzg1YW9aS1BpaTRTVFBvMFVrSlczbEF0THNvTTU4U2ZGNUZYZTd1eGN4NUw1azY0c2J1emstNXdLUlE4ZG1WN0xYbXdmNm9EWDFiX3o2N3FCSVZiMjRFaTJfNVA5U2x3eDlvWEpVLU1BZXp3dlpsa1gzYkdJNWRybVBZN20wcjJMc0J6WGFOUE1WRHE4RTh60gHKAUFVX3lxTE8zNFFoZWpvMGU0RlZjSE9tRDFNckNybGwxalpoMWx5bzUwalNLV28zX1BVc3dyVkxYRDZwRmNueVBMa00wSXc0RUxLbFl3LVkyUnM4NmdJbW9iLTFsQWx0Q1BkRXFhX0tLLXE1MzdjdXh2OWxYeThQSTBvc0lSRkl4OXZrX1A5bHE0Zzk2enc3OUJxMXdrbDhUZi1vNlFHbEpGSENLWXZqMGZsbTBwblBiUG5pdjRkVHlyNWpJZGJPR20wVllVWlR5a1E?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlRsUG1YVUl4aWxsNzV3TTFqVXY3Y2YxVmlZUlhzUmtfbFFVblNMWm1wSnZMbzg1YW9aS1BpaTRTVFBvMFVrSlczbEF0THNvTTU4U2ZGNUZYZTd1eGN4NUw1azY0c2J1emstNXdLUlE4ZG1WN0xYbXdmNm9EWDFiX3o2N3FCSVZiMjRFaTJfNVA5U2x3eDlvWEpVLU1BZXp3dlpsa1gzYkdJNWRybVBZN20wcjJMc0J6WGFOUE1WRHE4RTh60gHKAUFVX3lxTE8zNFFoZWpvMGU0RlZjSE9tRDFNckNybGwxalpoMWx5bzUwalNLV28zX1BVc3dyVkxYRDZwRmNueVBMa00wSXc0RUxLbFl3LVkyUnM4NmdJbW9iLTFsQWx0Q1BkRXFhX0tLLXE1MzdjdXh2OWxYeThQSTBvc0lSRkl4OXZrX1A5bHE0Zzk2enc3OUJxMXdrbDhUZi1vNlFHbEpGSENLWXZqMGZsbTBwblBiUG5pdjRkVHlyNWpJZGJPR20wVllVWlR5a1E?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T21:05:48Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-rias-baixas",
+          "name_zh": "下海湾（里亚斯-拜沙斯）",
+          "name_en": "Rías Baixas",
+          "matched": "Rías Baixas"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Rías Baixas Wineries Produce the Equivalent of 118,430 Bottles of Sparkling Wine - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：Rías Baixas Wineries Produce the Equivalent of 118,430 Bottles of Sparkling Wine - Vinetur\nRías Baixas Wineries Produce the Equivalent of 118,430 Bottles of Sparkling Wine Vinetur\n（发布时间 2026-12-29 · 涉及 下海湾（里亚斯-拜沙斯））\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：下海湾（里亚斯-拜沙斯）。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-d98f62b5b0ef8692",
+      "content_hash": "d98f62b5b0ef8692e165be1f29c1de04293d869562e63d8dcb4fbcc217fa6441",
+      "source_id": "src-gnews-wine-market",
+      "publisher": "B2B News",
+      "title": "NZ wine exports up in volume as price per litre falls to $6.88 - B2B News",
+      "summary_excerpt": "NZ wine exports up in volume as price per litre falls to $6.88 B2B News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa3JMU0VJQnFUSjFCN0RwanoxXzY5RHhrWlp0aUlva0xBYUZyMzF2bnVlTVRRRmRtQ3JNLWtDbWlwaDhTZTRfek0wZ3lxd0Y2b2hZWm1Ia29VTms2TWMya1pSMzZRdHhBSG1ZLWFXa2FmOHVCNGdxeE1GSEVvdHdxTjRuU1ExSkNYcWpERjM2YUdIWHlBQkdMdmZrbw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa3JMU0VJQnFUSjFCN0RwanoxXzY5RHhrWlp0aUlva0xBYUZyMzF2bnVlTVRRRmRtQ3JNLWtDbWlwaDhTZTRfek0wZ3lxd0Y2b2hZWm1Ia29VTms2TWMya1pSMzZRdHhBSG1ZLWFXa2FmOHVCNGdxeE1GSEVvdHdxTjRuU1ExSkNYcWpERjM2YUdIWHlBQkdMdmZrbw?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T20:47:06Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "新西兰葡萄酒出口量增加，每升价格降至6.88美元 - B2B新闻",
+      "excerpt_zh": "新西兰葡萄酒出口量增加，每升价格降至6.88美元B2B新闻",
+      "summary_zh": "【内容摘要】据B2B News报道：新西兰葡萄酒出口量增加，每升价格降至6.88美元 - B2B新闻\n新西兰葡萄酒出口量增加，每升价格降至6.88美元B2B新闻\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-675d69d52c7b60ac",
+      "content_hash": "675d69d52c7b60ac8f96a1e17ae49d47258101cdfdd1208f527083a4dddaf161",
+      "source_id": "src-gnews-napa",
+      "publisher": "North Bay Bohemian",
+      "title": "Where It All Began | Bohemian | Sonoma & Napa Counties - North Bay Bohemian",
+      "summary_excerpt": "Where It All Began | Bohemian | Sonoma & Napa Counties North Bay Bohemian",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSVhYbHE1R1I0bmFPNVJPUWJPSThFUVRwWFhFbjJHc19QYWZNNExZTjU5bGltT1FYclpkOWk2Z2dzRWFtbzRfT3RHT0UwelVGUHc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSVhYbHE1R1I0bmFPNVJPUWJPSThFUVRwWFhFbjJHc19QYWZNNExZTjU5bGltT1FYclpkOWk2Z2dzRWFtbzRfT3RHT0UwelVGUHc?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T20:45:37Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-sonoma",
+          "name_zh": "索诺玛",
+          "name_en": "Sonoma County",
+          "matched": "Sonoma"
+        },
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Where It All Began | Bohemian | Sonoma & Napa Counties - North Bay Bohemian",
+      "summary_zh": "【内容摘要】据North Bay Bohemian报道：Where It All Began | Bohemian | Sonoma & Napa Counties - North Bay Bohemian\nWhere It All Began | Bohemian | Sonoma & Napa Counties North Bay Bohemian\n（发布时间 2026-12-29 · 涉及 索诺玛、纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：索诺玛, 纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-b6e1e96721b91d1a",
+      "content_hash": "b6e1e96721b91d1a8e5ea4840af479de596cffb742021e795ab445bc81ddacd0",
+      "source_id": "src-gnews-wine-market",
+      "publisher": "Vinetur",
+      "title": "More Italians Plan to Dine Out on New Year’s Eve, With 21% Up From 16% Last Year - Vinetur",
+      "summary_excerpt": "More Italians Plan to Dine Out on New Year’s Eve, With 21% Up From 16% Last Year Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZUhUOW5CTzFVXzhFQkd5NHJDSzl1Vkx2TEZETHpjZS1aQ0FBVTNubExUcnk4QkZ2dnpHeXlFOW8tQ0Z4SzlrTF9JSkkzYjgwbTNmVEpHeHRVcjh6bTBhYUhRaHc4WFZzX2VmSUdaNEhXMUdiUGEtTGxKTDRHdW1yeFhrS29nWjE0d1FYdkhLS2Etel8yTVZPal9PaTY0blNGMklyc1dhaHpQTmpaV3dUaWY2U0J0Uk1tY3hPUHJ1akfSAcYBQVVfeXFMTlZWYzJ0WFc0OEhCRjd6OFVoaFJGVU02ZXRVU1ZibkozU0FSaldFZWtfLVJlaktnSXlhS1ZMNzYta0pZRGEyenFiT2hIeHJpRTBzQndBOGdlZmp5MVJKVy1lZzE2ek9EeU1MX2JvcW95Ym5TSFB4ZnZRVU1lS1EwV21yTjQzdU41NWljRTlWODBMQUNGN1Q4U2o0ZUh6UVE1N0tmbXJXVEdXX0dBS1VyYndWdGx3RmNYeVR4b2lxd0duSHRRWHBB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZUhUOW5CTzFVXzhFQkd5NHJDSzl1Vkx2TEZETHpjZS1aQ0FBVTNubExUcnk4QkZ2dnpHeXlFOW8tQ0Z4SzlrTF9JSkkzYjgwbTNmVEpHeHRVcjh6bTBhYUhRaHc4WFZzX2VmSUdaNEhXMUdiUGEtTGxKTDRHdW1yeFhrS29nWjE0d1FYdkhLS2Etel8yTVZPal9PaTY0blNGMklyc1dhaHpQTmpaV3dUaWY2U0J0Uk1tY3hPUHJ1akfSAcYBQVVfeXFMTlZWYzJ0WFc0OEhCRjd6OFVoaFJGVU02ZXRVU1ZibkozU0FSaldFZWtfLVJlaktnSXlhS1ZMNzYta0pZRGEyenFiT2hIeHJpRTBzQndBOGdlZmp5MVJKVy1lZzE2ek9EeU1MX2JvcW95Ym5TSFB4ZnZRVU1lS1EwV21yTjQzdU41NWljRTlWODBMQUNGN1Q4U2o0ZUh6UVE1N0tmbXJXVEdXX0dBS1VyYndWdGx3RmNYeVR4b2lxd0duSHRRWHBB?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T20:42:05Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italian"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "更多意大利人计划在除夕夜外出用餐，比例从去年的16%上升至21% - Vinetur",
+      "excerpt_zh": "更多意大利人计划在除夕夜外出用餐，比例从去年的16%上升至21% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：更多意大利人计划在除夕夜外出用餐，比例从去年的16%上升至21% - Vinetur\n更多意大利人计划在除夕夜外出用餐，比例从去年的16%上升至21% Vinetur\n（发布时间 2026-12-29 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-4c4944eb1c12cc63",
+      "content_hash": "4c4944eb1c12cc6327895ef1dd4f9213e4609c3e12130644a717641c8c11cbc2",
+      "source_id": "src-gnews-burgundy",
+      "publisher": "Lake Chelan Now",
+      "title": "Climate Change Data Published for Columbia Valley Vineyards - Lake Chelan Now",
+      "summary_excerpt": "Climate Change Data Published for Columbia Valley Vineyards Lake Chelan Now",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVHoxaVVRbEJtNjU4V2k1THJ5cHVlZ2N5d2JtQzh5ZWRtVHpPalRjNzUwQW00OS1teDFyY2RCUlBCOUVQMHVobmhuLXJnaFF2YndPRzZjTGJSMDBaYjRNZV9OQ1B2SHozVVJBaXc1cXJrRm5keFNldmFpSjdqdTZRVTNTZUFvRVZ1cVQwdGtKQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVHoxaVVRbEJtNjU4V2k1THJ5cHVlZ2N5d2JtQzh5ZWRtVHpPalRjNzUwQW00OS1teDFyY2RCUlBCOUVQMHVobmhuLXJnaFF2YndPRzZjTGJSMDBaYjRNZV9OQ1B2SHozVVJBaXc1cXJrRm5keFNldmFpSjdqdTZRVTNTZUFvRVZ1cVQwdGtKQQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T20:23:44Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-columbia-valley",
+          "name_zh": "哥伦比亚谷",
+          "name_en": "Columbia Valley",
+          "matched": "Columbia Valley"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "哥伦比亚谷葡萄园的气候变化数据现已发布 - Lake Chelan Now",
+      "excerpt_zh": "哥伦比亚谷葡萄园谢兰湖气候变化数据现已发布",
+      "summary_zh": "【内容摘要】据Lake Chelan Now报道：哥伦比亚谷葡萄园的气候变化数据现已发布 - Lake Chelan Now\n哥伦比亚谷葡萄园谢兰湖气候变化数据现已发布\n（发布时间 2026-12-29 · 涉及 哥伦比亚谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：哥伦比亚谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-b981400485a8b562",
+      "content_hash": "b981400485a8b562b0b59d58691fbbbade0a7d9bf9a6535afe62d646cb9d26cd",
+      "source_id": "src-gnews-cn-winery",
+      "publisher": "Vinetur",
+      "title": "波兰酒厂再度挂牌出售，最低价下调至7000万兹罗提 - Vinetur",
+      "summary_excerpt": "波兰酒厂再度挂牌出售，最低价下调至7000万兹罗提 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVNMc2N2UElZWGdGU0FRTWllQmFBVVBicXA2ZEh2OFpHcERNR25OS0JfODVuMUxjb0RZU0pMeHV4eFRXMG50dEdXSHAySm1ubXdweUsxQU5KR1ctV19HeGNyZHBFX2FUdUZqcjlhdmZkTk5aUldjWV9welB3UFdQWEVrVFdWQmptTFRsekNUaUMzbFBzYTlNb3FQUnI4QjVEenlaSVFSWVlzaEc5ZzNlQjdRRVJsMUdIRG1nazNiY3JFYnA4SnhGSlZB0gHPAUFVX3lxTE83cHVOeHdGcG90aF81VFMzTzJtbUpFVUxobGdhN2ZodWJOR2JmRld2QlhIS2p2eHctTVpWUEhoMVkyY05ZcjRQUmk1MmpGNlRaLTd5cTM4NF9YVVIxU3dSUW16QzVQQi1uLTdfSkNaQTFxWTM3UzNXT1dfRmJxODc1UzlmYTZ3cElqa2U1dUxOLWthckRobUUyb1RHalNNUmk1X3Q5SFVvTUtObWZ4TUlScWxuYzVQUXlIS3VBWDRTRmdTTWN2LW5kYWo3dVJFZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVNMc2N2UElZWGdGU0FRTWllQmFBVVBicXA2ZEh2OFpHcERNR25OS0JfODVuMUxjb0RZU0pMeHV4eFRXMG50dEdXSHAySm1ubXdweUsxQU5KR1ctV19HeGNyZHBFX2FUdUZqcjlhdmZkTk5aUldjWV9welB3UFdQWEVrVFdWQmptTFRsekNUaUMzbFBzYTlNb3FQUnI4QjVEenlaSVFSWVlzaEc5ZzNlQjdRRVJsMUdIRG1nazNiY3JFYnA4SnhGSlZB0gHPAUFVX3lxTE83cHVOeHdGcG90aF81VFMzTzJtbUpFVUxobGdhN2ZodWJOR2JmRld2QlhIS2p2eHctTVpWUEhoMVkyY05ZcjRQUmk1MmpGNlRaLTd5cTM4NF9YVVIxU3dSUW16QzVQQi1uLTdfSkNaQTFxWTM3UzNXT1dfRmJxODc1UzlmYTZ3cElqa2U1dUxOLWthckRobUUyb1RHalNNUmk1X3Q5SFVvTUtObWZ4TUlScWxuYzVQUXlIS3VBWDRTRmdTTWN2LW5kYWo3dVJFZw?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T20:21:54Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "波兰酒厂再度挂牌出售，最低价下调至7000万兹罗提 - Vinetur",
+      "excerpt_zh": "波兰酒厂再度挂牌出售，最低价下调至7000万兹罗提 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：波兰酒厂再度挂牌出售，最低价下调至7000万兹罗提 - Vinetur\n波兰酒厂再度挂牌出售，最低价下调至7000万兹罗提 Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-7f42fb32708560d2",
+      "content_hash": "7f42fb32708560d21b019f315b2246a8a1afb436bf998b31ad3e3e3c017e6a12",
+      "source_id": "src-gnews-wine-export",
+      "publisher": "Vinetur",
+      "title": "Cuba Overtook Portugal as the Biggest Buyer of Spanish Nonalcoholic Beer by Volume - Vinetur",
+      "summary_excerpt": "Cuba Overtook Portugal as the Biggest Buyer of Spanish Nonalcoholic Beer by Volume Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkVMbDBDbkFjYzNDa1JoZGJpNXpGNW8wdnktME9ybkY5RDZvay1TYnpyeXpoYmFNYThBOUdwUk5XaHhzT2JteGItS0pBb1ZKTkxiYXJqV3lVZGRUYWwxWDRkRk91Nm5CSmRDeF9qVkgyM3hHTDRlWGlSeGtnVTBHRFlJeVdMaVZUdjI1c2xCT2IyQWpLcUlmczcxV3pjZDNIQVp0TW9hTkFteENfWm1ub0lGaXc4aENpUkxGTmY4dGlwb3ljQktrY9IBzgFBVV95cUxPdVFSQ2tFVXdCM2QyTGJqakJxT1R0cTlFSkhuR1Z2OVNJXzREY0V4QTJlTWVJZDNQSHVDTElhX0pMQTJsMmFSUGZORzlfa0w1c0NncnhvalZ2ai1OZzg3UjRURDhpN0J5TE1XRk4ybGk3SzZUbDRHczBLenR4T2VIaVN6b01YUGlldnQ4b3BHTTNxbnJFdU1JeDZOZHFRMGdwNXllb1ZjMVdZTDVHamxsNHc1aWJtYl91S01PM2FJaXdleHl1eXpqUXFMUTBhQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkVMbDBDbkFjYzNDa1JoZGJpNXpGNW8wdnktME9ybkY5RDZvay1TYnpyeXpoYmFNYThBOUdwUk5XaHhzT2JteGItS0pBb1ZKTkxiYXJqV3lVZGRUYWwxWDRkRk91Nm5CSmRDeF9qVkgyM3hHTDRlWGlSeGtnVTBHRFlJeVdMaVZUdjI1c2xCT2IyQWpLcUlmczcxV3pjZDNIQVp0TW9hTkFteENfWm1ub0lGaXc4aENpUkxGTmY4dGlwb3ljQktrY9IBzgFBVV95cUxPdVFSQ2tFVXdCM2QyTGJqakJxT1R0cTlFSkhuR1Z2OVNJXzREY0V4QTJlTWVJZDNQSHVDTElhX0pMQTJsMmFSUGZORzlfa0w1c0NncnhvalZ2ai1OZzg3UjRURDhpN0J5TE1XRk4ybGk3SzZUbDRHczBLenR4T2VIaVN6b01YUGlldnQ4b3BHTTNxbnJFdU1JeDZOZHFRMGdwNXllb1ZjMVdZTDVHamxsNHc1aWJtYl91S01PM2FJaXdleHl1eXpqUXFMUTBhQQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T20:17:13Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-portugal",
+          "name_zh": "葡萄牙",
+          "name_en": "Portugal",
+          "matched": "Portugal"
+        },
+        {
+          "id": "country-spain",
+          "name_zh": "西班牙",
+          "name_en": "Spain",
+          "matched": "Spanish"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "古巴超越葡萄牙，成为西班牙无醇啤酒的最大买家（按销量计）- Vinetur",
+      "excerpt_zh": "古巴超越葡萄牙成为西班牙无醇啤酒的最大买家（按销量计）Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：古巴超越葡萄牙，成为西班牙无醇啤酒的最大买家（按销量计）- Vinetur\n古巴超越葡萄牙成为西班牙无醇啤酒的最大买家（按销量计）Vinetur\n（发布时间 2026-12-29 · 涉及 葡萄牙、西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：葡萄牙, 西班牙。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-33470cf84c8cb00e",
+      "content_hash": "33470cf84c8cb00eda632b3eb2f921b0e04a70c7ea35cbb2e93fa422e5d6fb20",
+      "source_id": "src-gnews-spain-wine",
+      "publisher": "Los Alamos Daily Post",
+      "title": "Pig & Fig To Host Spanish-inspired Wine Dinner To Toast The New Year - Los Alamos Daily Post",
+      "summary_excerpt": "Pig & Fig To Host Spanish-inspired Wine Dinner To Toast The New Year Los Alamos Daily Post",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcTltMWE0UGpYNHZ3U3VTam5uQ3Z4Q1U1Sk1nSGJoeUFFTFVsTnA0Z1JGajEwRXdRR0sxdXpoay1qQkRlTFFGRWZuV3JNelphS1dNOWViQ1lxVXdRTEZMQlMwV1lHRTRyYS1IWnlSeHl5UWdEVlFCSE5JWTRyWDlwTXNoRmt2LWJ0ajQybEo0WjNSZWRVTHkyM3Q5QlY0RW1raHFMRi1SeUhudTZsSTRGU2hkU0hhYldfendmUkZPdHFkeFdlMlQ4OFBCSlFwUXhXZXBqOE1Ed2YyRFd6ZG9YZHNsb1AtM01HT1FB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcTltMWE0UGpYNHZ3U3VTam5uQ3Z4Q1U1Sk1nSGJoeUFFTFVsTnA0Z1JGajEwRXdRR0sxdXpoay1qQkRlTFFGRWZuV3JNelphS1dNOWViQ1lxVXdRTEZMQlMwV1lHRTRyYS1IWnlSeHl5UWdEVlFCSE5JWTRyWDlwTXNoRmt2LWJ0ajQybEo0WjNSZWRVTHkyM3Q5QlY0RW1raHFMRi1SeUhudTZsSTRGU2hkU0hhYldfendmUkZPdHFkeFdlMlQ4OFBCSlFwUXhXZXBqOE1Ed2YyRFd6ZG9YZHNsb1AtM01HT1FB?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:52:13Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-spain",
+          "name_zh": "西班牙",
+          "name_en": "Spain",
+          "matched": "Spanish"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Pig & Fig将举办西班牙风情葡萄酒晚宴，欢庆新年 - 洛斯阿拉莫斯日报",
+      "excerpt_zh": "Pig & Fig 将举办西班牙风情葡萄酒晚宴，喜迎新年《洛斯阿拉莫斯日报》",
+      "summary_zh": "【内容摘要】据Los Alamos Daily Post报道：Pig & Fig将举办西班牙风情葡萄酒晚宴，欢庆新年 - 洛斯阿拉莫斯日报\nPig & Fig 将举办西班牙风情葡萄酒晚宴，喜迎新年《洛斯阿拉莫斯日报》\n（发布时间 2026-12-29 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-6a2e19eedec38f42",
+      "content_hash": "6a2e19eedec38f4241227074ea0fa0c46949135f472eb98c3674a5f90c77ed24",
+      "source_id": "src-gnews-champagne",
+      "publisher": "Parade Magazine",
+      "title": "Cook's Champagne Is Launching Its First-Ever Alcohol-Removed Sparkling Wine for Under $10 - Parade Magazine",
+      "summary_excerpt": "Cook's Champagne Is Launching Its First-Ever Alcohol-Removed Sparkling Wine for Under $10 Parade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUtCX05zYnVERWhLWDR6SFdRa3BoR21NUVZZR2lacXFWbEFyTzdTUWFFU01DQ1QwaFpkdnlzOFctV2o5UTZTNGZCdE5FSkVqeWpqTWlYMjROTHRVZ2RXNW9salpWdTBkVEhzS1hVYjI5LWxCUXhuTUFoRjRicFlRYWhJN1lqdWhuemNBX1lLNGxHMmI3ZV84QmE4Vm9yNTFqcml6RHM5clRtZjAxcTg2MA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUtCX05zYnVERWhLWDR6SFdRa3BoR21NUVZZR2lacXFWbEFyTzdTUWFFU01DQ1QwaFpkdnlzOFctV2o5UTZTNGZCdE5FSkVqeWpqTWlYMjROTHRVZ2RXNW9salpWdTBkVEhzS1hVYjI5LWxCUXhuTUFoRjRicFlRYWhJN1lqdWhuemNBX1lLNGxHMmI3ZV84QmE4Vm9yNTFqcml6RHM5clRtZjAxcTg2MA?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:39:35Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-champagne",
+          "name_zh": "香槟",
+          "name_en": "Champagne",
+          "matched": "Champagne"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "库克香槟将推出首款无酒精起泡酒，售价不到10美元 - 《Parade》杂志",
+      "excerpt_zh": "库克香槟将推出首款无酒精起泡酒，售价低于10美元《Parade》杂志",
+      "summary_zh": "【内容摘要】据Parade Magazine报道：库克香槟将推出首款无酒精起泡酒，售价不到10美元 - 《Parade》杂志\n库克香槟将推出首款无酒精起泡酒，售价低于10美元《Parade》杂志\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-062edbc8829ac627",
+      "content_hash": "062edbc8829ac6277caa2ad96ffcbcedadfce13a18771a95aaf0a46f22d31103",
+      "source_id": "src-gnews-cn-winery",
+      "publisher": "Vinetur",
+      "title": "普通有色葡萄酒库存累积推动阿根廷葡萄酒库存增长1.17% - Vinetur",
+      "summary_excerpt": "普通有色葡萄酒库存累积推动阿根廷葡萄酒库存增长1.17% Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFdMLUdEay05SG00SGhmVnBVRnN4RGpPaHBEUWJvS3lGVks0bWx1SG9KM0RuLWJjZlJ2MUtaMDY1Zk53c19vYWFzcjdzcWtvSEt2T09BTjctWDdwYTdMdV9GZEl6eHlndWN3Y1ZnakE4UHFWRE54SDlOamVNWFRSRUwwalRfOVJsckVTRDJHYUI3dkRmZTdPWDl5ZUtwcU5tTWNkMjI5NTd6a0l0ekZyanFJRmthWTNkOGhZZdIBwgFBVV95cUxQaVliZFUzREhsaDlETXFWWTJ3dDY5Y1dCYW8wZmxzaVNCWGdfRk42TGZBdnBqWUdVanl6cnpvRkNidG9rYjZZMjgtdmpNY3p0SDdhT1NkWGZBVEpFbDZXSkJTQWlEMVo0SGl6R19KMjM3b29JNlhvdnI5WDR3cXM4cVRtbmp2LVhTZGRManRWUDN6ZmFTWFhQaXRqd0ZkV2hkUHhleG9VQ1lvYlNwN2NleG1NREU1RnB1b0dfeTVCdjB6Zw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFdMLUdEay05SG00SGhmVnBVRnN4RGpPaHBEUWJvS3lGVks0bWx1SG9KM0RuLWJjZlJ2MUtaMDY1Zk53c19vYWFzcjdzcWtvSEt2T09BTjctWDdwYTdMdV9GZEl6eHlndWN3Y1ZnakE4UHFWRE54SDlOamVNWFRSRUwwalRfOVJsckVTRDJHYUI3dkRmZTdPWDl5ZUtwcU5tTWNkMjI5NTd6a0l0ekZyanFJRmthWTNkOGhZZdIBwgFBVV95cUxQaVliZFUzREhsaDlETXFWWTJ3dDY5Y1dCYW8wZmxzaVNCWGdfRk42TGZBdnBqWUdVanl6cnpvRkNidG9rYjZZMjgtdmpNY3p0SDdhT1NkWGZBVEpFbDZXSkJTQWlEMVo0SGl6R19KMjM3b29JNlhvdnI5WDR3cXM4cVRtbmp2LVhTZGRManRWUDN6ZmFTWFhQaXRqd0ZkV2hkUHhleG9VQ1lvYlNwN2NleG1NREU1RnB1b0dfeTVCdjB6Zw?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:33:17Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-argentina",
+          "name_zh": "阿根廷",
+          "name_en": "Argentina",
+          "matched": "阿根廷"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "普通有色葡萄酒库存累积推动阿根廷葡萄酒库存增长1.17% - Vinetur",
+      "excerpt_zh": "普通有色葡萄酒库存累积推动阿根廷葡萄酒库存增长1.17% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：普通有色葡萄酒库存累积推动阿根廷葡萄酒库存增长1.17% - Vinetur\n普通有色葡萄酒库存累积推动阿根廷葡萄酒库存增长1.17% Vinetur\n（发布时间 2026-12-29 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-cbecc88f68b953ec",
+      "content_hash": "cbecc88f68b953ec58e4123ab40aea236ca85e333682cbc53dbd9569c0b68327",
+      "source_id": "src-gnews-wine-export",
+      "publisher": "Vinetur",
+      "title": "China Will Cut Its Tariff on Qualifying Japanese Whisky to 4.5% - Vinetur",
+      "summary_excerpt": "China Will Cut Its Tariff on Qualifying Japanese Whisky to 4.5% Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVBCQlZGM1lkWTI0SWFqWFpsTm0zamNzTGprS2RiaDNwRFYzTmdpV3hPemY4cUZMalc5ZWJZNFlPalR4b2JsemdreW13TjdTZkFnYVBObG1ZMzFjNjdkVXNPTEcxTXJWbWRtT3BJNXc5Ni04ZXA2bzh5cXpZTUJ5OE1LbFIwb3k3QUtCRnJBTWlmZkJsMEVLUnFvSGdKc25icGs5UXVSWW5zRmo10gGyAUFVX3lxTFB4bGYtNS0xRnZvazRCV0c4clNhSVZsNzBIWHkwR1BNZFFBXzdEbDl2VjRJMXFQc3BrOGV3VmRyWUR2Y0dHbERTc3h6b2hURE9fQUtndnd4bTNydy00STV0ZkNNdHNjZHV4VTBHR01OVzdEdnR1S1pVem4wbll3Mk5BNlg0SVU0cjNOMUlXR2xNenU1MWJJTUdWSDRUMlhQaUphQ0N0M1B1U0lNSkZ4bDNfVWc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVBCQlZGM1lkWTI0SWFqWFpsTm0zamNzTGprS2RiaDNwRFYzTmdpV3hPemY4cUZMalc5ZWJZNFlPalR4b2JsemdreW13TjdTZkFnYVBObG1ZMzFjNjdkVXNPTEcxTXJWbWRtT3BJNXc5Ni04ZXA2bzh5cXpZTUJ5OE1LbFIwb3k3QUtCRnJBTWlmZkJsMEVLUnFvSGdKc25icGs5UXVSWW5zRmo10gGyAUFVX3lxTFB4bGYtNS0xRnZvazRCV0c4clNhSVZsNzBIWHkwR1BNZFFBXzdEbDl2VjRJMXFQc3BrOGV3VmRyWUR2Y0dHbERTc3h6b2hURE9fQUtndnd4bTNydy00STV0ZkNNdHNjZHV4VTBHR01OVzdEdnR1S1pVem4wbll3Mk5BNlg0SVU0cjNOMUlXR2xNenU1MWJJTUdWSDRUMlhQaUphQ0N0M1B1U0lNSkZ4bDNfVWc?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:31:29Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-japan",
+          "name_zh": "日本",
+          "name_en": "Japan",
+          "matched": "Japanese"
+        },
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "China"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "中国将对符合条件的日本威士忌下调关税至4.5% - Vinetur",
+      "excerpt_zh": "中国将对符合条件的日本威士忌下调关税至4.5% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：中国将对符合条件的日本威士忌下调关税至4.5% - Vinetur\n中国将对符合条件的日本威士忌下调关税至4.5% Vinetur\n（发布时间 2026-12-29 · 涉及 日本、中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本, 中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-08c0d962439a396f",
+      "content_hash": "08c0d962439a396f0c4592402edc0b8758d6aa34aeb53b8a07eb6625f35e1b6d",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "India Says It Reviewed 93 Shipments of Scotch Whisky Concentrate in Tariff Dispute - Vinetur",
+      "summary_excerpt": "India Says It Reviewed 93 Shipments of Scotch Whisky Concentrate in Tariff Dispute Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMFZQYmRtS0dLVTBOQlBZOEZfamxTeEVEeWpycVBadWw2dGl5UkNuTklFZ3pNVThoaHgtd19jRUttR1BLSUNTcEZzb1pEbEFIa2JNWVJhQ3M4Wkd2eUNwYkp0N3Q5MFg2akNMVmdFekVaRmtoMjlCTk9aM3FtUWp1d2N6OVBaZnF5MTBsMXczWW5vU0tNLVZSVktGZVFERlpCSkJhNmlsV0FXdTV1emlZeldCd0tnRkZRN203ZjNRSVRVQWtuMER0StIBzgFBVV95cUxQcWhIMlhUXzItU1lzV2NaZEJMUjhhNHdpbTlRWi1IWS1kNUFTQU95bkl3OWpCejRPVHF0dFpsWGxNQ1RjZFRXRjZ6MUNEdTRpOG15ZFU2Ym1WYzhRZkMzQ0FReXhQcFNWbkM0RkVmZlNDVEpjdHp4a2FHeUc2OXRxdmRsWElUS2VWU1hCaG9NUy1YVU9KMmd4RkVncFdFa1ZfQ0htdUhZLURNUUNCUHNnSXVtaWJyNGdBdzFjZXdNTUp0UlZ0b296N3AyWTFUdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMFZQYmRtS0dLVTBOQlBZOEZfamxTeEVEeWpycVBadWw2dGl5UkNuTklFZ3pNVThoaHgtd19jRUttR1BLSUNTcEZzb1pEbEFIa2JNWVJhQ3M4Wkd2eUNwYkp0N3Q5MFg2akNMVmdFekVaRmtoMjlCTk9aM3FtUWp1d2N6OVBaZnF5MTBsMXczWW5vU0tNLVZSVktGZVFERlpCSkJhNmlsV0FXdTV1emlZeldCd0tnRkZRN203ZjNRSVRVQWtuMER0StIBzgFBVV95cUxQcWhIMlhUXzItU1lzV2NaZEJMUjhhNHdpbTlRWi1IWS1kNUFTQU95bkl3OWpCejRPVHF0dFpsWGxNQ1RjZFRXRjZ6MUNEdTRpOG15ZFU2Ym1WYzhRZkMzQ0FReXhQcFNWbkM0RkVmZlNDVEpjdHp4a2FHeUc2OXRxdmRsWElUS2VWU1hCaG9NUy1YVU9KMmd4RkVncFdFa1ZfQ0htdUhZLURNUUNCUHNnSXVtaWJyNGdBdzFjZXdNTUp0UlZ0b296N3AyWTFUdw?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:31:28Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "印度称已在关税争端中审查了93批苏格兰威士忌原液——Vinetur",
+      "excerpt_zh": "印度表示，在关税争端中已审查了93批苏格兰威士忌浓缩液——Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：印度称已在关税争端中审查了93批苏格兰威士忌原液——Vinetur\n印度表示，在关税争端中已审查了93批苏格兰威士忌浓缩液——Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-cd022bf3fd7ce069",
+      "content_hash": "cd022bf3fd7ce069cf755fffddcde5b480ac9549f4b612ddf1041eb0b55a1103",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "Poland Will Raise Its Excise Tax on Spirits by 20.47% on Jan. 1 - Vinetur",
+      "summary_excerpt": "Poland Will Raise Its Excise Tax on Spirits by 20.47% on Jan. 1 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPallxMnlSVU5VSHdqbHc5UFJFSHhvS3NhM2JsaHN1YzkxZFM2aGtFekV2UGRJTGl4VWZpbUl6THVmbjYxMU5wTldhZFNCRk1pbkVXUWp5cjVuTy1hZDk5MnRPRjI5eGRrXzFKN0lrd0JyaGFpckw4TlU3a2t2c3NaakJYWGcwaFprOENBcTRoTnpJUjFnbmlOamR0WjQ4aldWd29FdDU2cEN4Y0nSAbABQVVfeXFMTVJXSFpTdFp0R2xlSWVBYWZLekQzY2V1UkdRZFFhY2ExeGhzZkhNdWM5RkdDaDdHRUZnTENJaGlHNC1wSnU4eXNEZjR2TU1PUk1nR0RnNjlidW41S09wV2E2WEUyWmtSSjB6bUZuYjRxN08zYXlJZUhTTktUWU9mMllOVDBlV2puanFHLXQ3VlNIam5FN3ZON3VUTlJ5T0x1MGQ5b2JZYzExSHNKR0dHa2Y?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPallxMnlSVU5VSHdqbHc5UFJFSHhvS3NhM2JsaHN1YzkxZFM2aGtFekV2UGRJTGl4VWZpbUl6THVmbjYxMU5wTldhZFNCRk1pbkVXUWp5cjVuTy1hZDk5MnRPRjI5eGRrXzFKN0lrd0JyaGFpckw4TlU3a2t2c3NaakJYWGcwaFprOENBcTRoTnpJUjFnbmlOamR0WjQ4aldWd29FdDU2cEN4Y0nSAbABQVVfeXFMTVJXSFpTdFp0R2xlSWVBYWZLekQzY2V1UkdRZFFhY2ExeGhzZkhNdWM5RkdDaDdHRUZnTENJaGlHNC1wSnU4eXNEZjR2TU1PUk1nR0RnNjlidW41S09wV2E2WEUyWmtSSjB6bUZuYjRxN08zYXlJZUhTTktUWU9mMllOVDBlV2puanFHLXQ3VlNIam5FN3ZON3VUTlJ5T0x1MGQ5b2JZYzExSHNKR0dHa2Y?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:31:18Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "波兰将于1月1日起将烈酒消费税上调20.47% - Vinetur",
+      "excerpt_zh": "波兰将于1月1日将烈酒消费税上调20.47% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：波兰将于1月1日起将烈酒消费税上调20.47% - Vinetur\n波兰将于1月1日将烈酒消费税上调20.47% Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-cd8f1b63c6cde550",
+      "content_hash": "cd8f1b63c6cde550b343d883a7d7324246ca79633a6dd82162f6a7138ae46fba",
+      "source_id": "src-gnews-us-wine",
+      "publisher": "New York Post",
+      "title": "Exclusive | Gavin Newsom quietly lists California mansion for rent as White House speculations swirl - New York Post",
+      "summary_excerpt": "Exclusive | Gavin Newsom quietly lists California mansion for rent as White House speculations swirl New York Post",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXF1X24zdTY3X04zaVdqQnBTbVFRWVlLcjdjRkNVN2QyUklQdkp3dnU5b0FjWHNKallPbm1TUHhHRFI2dFdISUJtdGw4QVJ6ZXA5YTVCdDNDZlE1UnBZWEhUNXowdnd0LUthQkZVUmlUcm4xVkxZMXhlYU1paWVTeWFzOGhhdDZyMmJLb0ZlVE96RTB1NzB0T2pRV1g?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXF1X24zdTY3X04zaVdqQnBTbVFRWVlLcjdjRkNVN2QyUklQdkp3dnU5b0FjWHNKallPbm1TUHhHRFI2dFdISUJtdGw4QVJ6ZXA5YTVCdDNDZlE1UnBZWEhUNXowdnd0LUthQkZVUmlUcm4xVkxZMXhlYU1paWVTeWFzOGhhdDZyMmJLb0ZlVE96RTB1NzB0T2pRV1g?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:27:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-california",
+          "name_zh": "加利福尼亚",
+          "name_en": "California",
+          "matched": "California"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "独家 | 加文·纽瑟姆悄然挂出加州豪宅出租，引发白宫竞选猜测——《纽约邮报》",
+      "excerpt_zh": "独家 | 随着白宫猜测甚嚣尘上，加文·纽瑟姆悄然挂出加州豪宅出租《纽约邮报》",
+      "summary_zh": "【内容摘要】据New York Post报道：独家 | 加文·纽瑟姆悄然挂出加州豪宅出租，引发白宫竞选猜测——《纽约邮报》\n独家 | 随着白宫猜测甚嚣尘上，加文·纽瑟姆悄然挂出加州豪宅出租《纽约邮报》\n（发布时间 2026-12-29 · 涉及 加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-a03791329b5a8b3f",
+      "content_hash": "a03791329b5a8b3fde49c02c3f63a9ef32f80b020dfb779acbe943a1ace3894b",
+      "source_id": "src-gnews-napa",
+      "publisher": "The Napa Valley Register",
+      "title": "Napa County closes Oxbow Bypass floodgates to reduce Napa River flood risk as storm intensifies - The Napa Valley Register",
+      "summary_excerpt": "Napa County closes Oxbow Bypass floodgates to reduce Napa River flood risk as storm intensifies The Napa Valley Register",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSkNvSGtOYmJic0xmaGx0OG81aWNIb21QcHMtanRFUllLM042VmJQNzBndnJ6RVIwZkRFdVIyZjJERnlGQ3VyWWRaMmQ4Nzg1czlJSEpKaXVvS0I5dHZMbzFya0pJTVZ5ZC1GMDRVa3FGQ3VMMGtuaFNBb2lCbVlzZFlwSFZrbWpZTkVLTTBUMGRXT2szYmN4bS1rV2pCcTAyeVlSa0g5ZmhHTDhhMW1xNjhuVzZaVXZ5RGVZdG5BOEVNb0VaV05EWTdPRS1BTzd1eXp4dDdoWW5BbjNGVlBGQ1l4ZjBLRUowRHduSm5jbXhvOThLQmR4SjItbmZHLVkzbnE3SlZNTFZENDlJUkE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSkNvSGtOYmJic0xmaGx0OG81aWNIb21QcHMtanRFUllLM042VmJQNzBndnJ6RVIwZkRFdVIyZjJERnlGQ3VyWWRaMmQ4Nzg1czlJSEpKaXVvS0I5dHZMbzFya0pJTVZ5ZC1GMDRVa3FGQ3VMMGtuaFNBb2lCbVlzZFlwSFZrbWpZTkVLTTBUMGRXT2szYmN4bS1rV2pCcTAyeVlSa0g5ZmhHTDhhMW1xNjhuVzZaVXZ5RGVZdG5BOEVNb0VaV05EWTdPRS1BTzd1eXp4dDdoWW5BbjNGVlBGQ1l4ZjBLRUowRHduSm5jbXhvOThLQmR4SjItbmZHLVkzbnE3SlZNTFZENDlJUkE?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:25:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa Valley"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "随着风暴加剧，纳帕县关闭Oxbow Bypass泄洪闸，以降低纳帕河的洪灾风险 - 《纳帕谷纪事报》",
+      "excerpt_zh": "随着风暴加剧，纳帕县关闭了Oxbow Bypass的闸门，以降低纳帕河的洪涝风险。《纳帕谷纪事报》",
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：随着风暴加剧，纳帕县关闭Oxbow Bypass泄洪闸，以降低纳帕河的洪灾风险 - 《纳帕谷纪事报》\n随着风暴加剧，纳帕县关闭了Oxbow Bypass的闸门，以降低纳帕河的洪涝风险。《纳帕谷纪事报》\n（发布时间 2026-12-29 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-bfe81257528f0d29",
+      "content_hash": "bfe81257528f0d29c4eae78056957226c738e4ebd5984feb060dab6d8608e52c",
+      "source_id": "src-gnews-wine-harvest",
+      "publisher": "Maxim",
+      "title": "12 Great Champagnes For New Year’s Eve At Every Price Point - Maxim",
+      "summary_excerpt": "12 Great Champagnes For New Year’s Eve At Every Price Point Maxim",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ01oQURoUzZCSzdyaTFMMU1lMHB3c2Nub2M2QTBYYjVUSjMxek1aUV80Rnh5WlZwT2lxc2IwV3lERC1QbGI2UXE3a0UzNk5uV2M5TjdrTkYzUnktbGdVUjlEQjgyN2sySC00TVpTT1JYM2xlUTdlQ3N4eUhkeE9CVTV5alRpdWtqWW4wSFBMa2V6VS05MVFZ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ01oQURoUzZCSzdyaTFMMU1lMHB3c2Nub2M2QTBYYjVUSjMxek1aUV80Rnh5WlZwT2lxc2IwV3lERC1QbGI2UXE3a0UzNk5uV2M5TjdrTkYzUnktbGdVUjlEQjgyN2sySC00TVpTT1JYM2xlUTdlQ3N4eUhkeE9CVTV5alRpdWtqWW4wSFBMa2V6VS05MVFZ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:22:42Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-champagne",
+          "name_zh": "香槟",
+          "name_en": "Champagne",
+          "matched": "Champagne"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "适合跨年夜的12款优质香槟，覆盖各个价位 - Maxim",
+      "excerpt_zh": "适合跨年夜的12款优质香槟（各价位均有）Maxim",
+      "summary_zh": "【内容摘要】据Maxim报道：适合跨年夜的12款优质香槟，覆盖各个价位 - Maxim\n适合跨年夜的12款优质香槟（各价位均有）Maxim\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-5264635d16160546",
+      "content_hash": "5264635d16160546f47f8776646b942f2e01812fa3fa49c9704fd6f4390dde4e",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "中国将符合条件的日本威士忌关税降至4.5% - Vinetur",
+      "summary_excerpt": "中国将符合条件的日本威士忌关税降至4.5% Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHJBdXlTdHBCVVJMUXZSa3BTcU5INzhmbFZpS3l6SXBJSUVNTUVGdXE2RVE0SlBpcmdJQVJqbkJudUJ1eUJoX3FnQWxITWpqUTJMRk84V1JyTTVScGVnVkd2N0g5M3I3YlNpWnl5MC0wTW5WN01oZGlOakUzY2dlajgwMkRydWhNWHlITHVJUmJNdzRsazhZRUZZRHFReUJMV2VSVmpBenluN1Rr0gGyAUFVX3lxTE1zYTM0TEZ6Smg4NHhibUZ4bk5QM0VvTkhRYUtrMS1HWklWamJvdlRwaWRGVklQZm9LR0twNUdWcFBvMVZWaU8td01ERnZNNXJPc0FwUkR6SW1rMTlpRlFkSS1fY0lMdlJoME54UTJkcUpBWkVHcUtlbnRKcXJHdXoyUmY2enJkS0kyRHZyZktsaEJlaF9uSFlDdGFLXzRiR01NOVFYbGlJYTNfQlZnZ2dEa3c?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHJBdXlTdHBCVVJMUXZSa3BTcU5INzhmbFZpS3l6SXBJSUVNTUVGdXE2RVE0SlBpcmdJQVJqbkJudUJ1eUJoX3FnQWxITWpqUTJMRk84V1JyTTVScGVnVkd2N0g5M3I3YlNpWnl5MC0wTW5WN01oZGlOakUzY2dlajgwMkRydWhNWHlITHVJUmJNdzRsazhZRUZZRHFReUJMV2VSVmpBenluN1Rr0gGyAUFVX3lxTE1zYTM0TEZ6Smg4NHhibUZ4bk5QM0VvTkhRYUtrMS1HWklWamJvdlRwaWRGVklQZm9LR0twNUdWcFBvMVZWaU8td01ERnZNNXJPc0FwUkR6SW1rMTlpRlFkSS1fY0lMdlJoME54UTJkcUpBWkVHcUtlbnRKcXJHdXoyUmY2enJkS0kyRHZyZktsaEJlaF9uSFlDdGFLXzRiR01NOVFYbGlJYTNfQlZnZ2dEa3c?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:19:16Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "中国"
+        },
+        {
+          "id": "country-japan",
+          "name_zh": "日本",
+          "name_en": "Japan",
+          "matched": "日本"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "中国将符合条件的日本威士忌关税降至4.5% - Vinetur",
+      "excerpt_zh": "中国将符合条件的日本威士忌关税降至4.5% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：中国将符合条件的日本威士忌关税降至4.5% - Vinetur\n中国将符合条件的日本威士忌关税降至4.5% Vinetur\n（发布时间 2026-12-29 · 涉及 中国、日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国, 日本。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-1ef7a076b222937a",
+      "content_hash": "1ef7a076b222937a6004e22754ab534606ffdb2ddabba8c7ac151daf11e03f94",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "U.S. Retail Wine Sales Fell 11.2% in the Week Before Christmas - Vinetur",
+      "summary_excerpt": "U.S. Retail Wine Sales Fell 11.2% in the Week Before Christmas Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDNwMlBiYWJMYjhsdkMyV0hxTENfNU5pQ21ZLThDdHFPbExSXzNYZzVXWjE3SGpsbVRTZlZoT05jVVN4X0hyanNyMGwzVTRFbU1TQXppLVM2ZXRkQ2NUekQ1dWxHTlVoR2d2Y0U5MURNQkllWE84LVNFS296WXlSR2JuX1g0SEVOUC0zMDN3LUlXNnVFa0wxUVR2Vk0xVEJkQmxOV09raUHSAa4BQVVfeXFMTmp5NHpmNUJYdy1XU2FlVGNka0hraFlPNGpBNTdfbzh2cFVwdEFaZmp6SGVjQUlxUnFvNE9NRHRuSjhZcTBOTGtqc0k2enkyV2R0SkJZSGFuSnhWSHY5bGZISUhVdl9hT0YyQ1hqTG1lY1dqdmpkbklfczFCY01RWmVmbV9wS2lxUHlYajUtNWZZdUZ3anBsSHZiYWdvbUJJbjc1N0tVb3JBenhVNDBB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDNwMlBiYWJMYjhsdkMyV0hxTENfNU5pQ21ZLThDdHFPbExSXzNYZzVXWjE3SGpsbVRTZlZoT05jVVN4X0hyanNyMGwzVTRFbU1TQXppLVM2ZXRkQ2NUekQ1dWxHTlVoR2d2Y0U5MURNQkllWE84LVNFS296WXlSR2JuX1g0SEVOUC0zMDN3LUlXNnVFa0wxUVR2Vk0xVEJkQmxOV09raUHSAa4BQVVfeXFMTmp5NHpmNUJYdy1XU2FlVGNka0hraFlPNGpBNTdfbzh2cFVwdEFaZmp6SGVjQUlxUnFvNE9NRHRuSjhZcTBOTGtqc0k2enkyV2R0SkJZSGFuSnhWSHY5bGZISUhVdl9hT0YyQ1hqTG1lY1dqdmpkbklfczFCY01RWmVmbV9wS2lxUHlYajUtNWZZdUZ3anBsSHZiYWdvbUJJbjc1N0tVb3JBenhVNDBB?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:14:02Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-us",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "matched": "U.S."
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "U.S. Retail Wine Sales Fell 11.2% in the Week Before Christmas - Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：U.S. Retail Wine Sales Fell 11.2% in the Week Before Christmas - Vinetur\nU.S. Retail Wine Sales Fell 11.2% in the Week Before Christmas Vinetur\n（发布时间 2026-12-29 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-856ae56f0541ca77",
+      "content_hash": "856ae56f0541ca774e977507bb3cc6013128182f6284c720b3541eb6fe6d34f7",
+      "source_id": "src-gnews-wine-market",
+      "publisher": "Wine-Searcher",
+      "title": "The World's Best Bordeaux of 2026 - Wine-Searcher",
+      "summary_excerpt": "The World's Best Bordeaux of 2026 Wine-Searcher",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xenR2dzIzd0dqdmkwQVNJcEFVZzNKNXFKRG1iTTFLMUlSbGJPOC1nQ3d5c25Sd1hrc3RkemRpaHA1dTJnc18yTHRscTBfMnJud0E3QzBQOEFWSWVlRzJLaVE4ZWZ3X0xaZ1JEUHFMYmZxaXZiREhfR1NSVXA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xenR2dzIzd0dqdmkwQVNJcEFVZzNKNXFKRG1iTTFLMUlSbGJPOC1nQ3d5c25Sd1hrc3RkemRpaHA1dTJnc18yTHRscTBfMnJud0E3QzBQOEFWSWVlRzJLaVE4ZWZ3X0xaZ1JEUHFMYmZxaXZiREhfR1NSVXA?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T19:09:40Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-bordeaux",
+          "name_zh": "波尔多",
+          "name_en": "Bordeaux",
+          "matched": "Bordeaux"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "The World's Best Bordeaux of 2026 - Wine-Searcher",
+      "summary_zh": "【内容摘要】据Wine-Searcher报道：The World's Best Bordeaux of 2026 - Wine-Searcher\nThe World's Best Bordeaux of 2026 Wine-Searcher\n（发布时间 2026-12-29 · 涉及 波尔多）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-3ce33778279f518a",
+      "content_hash": "3ce33778279f518af73a5fcef99e343cdef98f0de89087357eff9d2f88a8c1fa",
+      "source_id": "src-gnews-wine-export",
+      "publisher": "Vinetur",
+      "title": "Cava Overtakes Champagne in Dutch Import Volume in the Fourth Quarter of 2025 - Vinetur",
+      "summary_excerpt": "Cava Overtakes Champagne in Dutch Import Volume in the Fourth Quarter of 2025 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnF6Tk50MjVKREV3b2xBNHhsMDA3c2U4TWlFejkyNzRFSnprWk81dzB3VTRBeldCcjFEdG9reU9pQ3RFSDF2UjFUVGd0VDEtcUFUbjRJTnhieS16RklsSXlIUEZpeGRKd0Y3Smw1V0Y1T2FVVUdLaTMyRlBqOGZVYzg5ZV9SSDFMZDFSUXlRa2VESFlzajJKRFdsbVlLaUU4RGkzdFRoU3dGc2JpLUFqMEdFcUZObFJVYmF3YVJEalBkUdIBxwFBVV95cUxOTzVsemJ3a1JyVFZ1WWVTOEJYUWFiZTJXVlhWcWlVaERuUG5IQkRfZFNJRGQ3bmMxSnh4OGlWeVBHcWVzV1JvVGcyVTFpZmhRbm5CNWNZRDBUYklkVEpyX0JaZW1yYl9xOGVUcV96Rk1aTHdVLUI1V0FzeHVFSlZNY2dUTHRQTXlQRi1TZWt1T2JSTFVjSEwyOFZ6Z3g3Sy1sUUFBNjJic2Y5X0NibjI3bkN3SnNrSDFjdHNPSFJRZ0N2Qm9GaHdN?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnF6Tk50MjVKREV3b2xBNHhsMDA3c2U4TWlFejkyNzRFSnprWk81dzB3VTRBeldCcjFEdG9reU9pQ3RFSDF2UjFUVGd0VDEtcUFUbjRJTnhieS16RklsSXlIUEZpeGRKd0Y3Smw1V0Y1T2FVVUdLaTMyRlBqOGZVYzg5ZV9SSDFMZDFSUXlRa2VESFlzajJKRFdsbVlLaUU4RGkzdFRoU3dGc2JpLUFqMEdFcUZObFJVYmF3YVJEalBkUdIBxwFBVV95cUxOTzVsemJ3a1JyVFZ1WWVTOEJYUWFiZTJXVlhWcWlVaERuUG5IQkRfZFNJRGQ3bmMxSnh4OGlWeVBHcWVzV1JvVGcyVTFpZmhRbm5CNWNZRDBUYklkVEpyX0JaZW1yYl9xOGVUcV96Rk1aTHdVLUI1V0FzeHVFSlZNY2dUTHRQTXlQRi1TZWt1T2JSTFVjSEwyOFZ6Z3g3Sy1sUUFBNjJic2Y5X0NibjI3bkN3SnNrSDFjdHNPSFJRZ0N2Qm9GaHdN?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T18:45:14Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-champagne",
+          "name_zh": "香槟",
+          "name_en": "Champagne",
+          "matched": "Champagne"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "2025年第四季度，卡瓦酒在荷兰进口量上超越香槟酒 - Vinetur",
+      "excerpt_zh": "2025年第四季度，卡瓦酒在荷兰进口量上超越香槟酒 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：2025年第四季度，卡瓦酒在荷兰进口量上超越香槟酒 - Vinetur\n2025年第四季度，卡瓦酒在荷兰进口量上超越香槟酒 Vinetur\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-0ba29a4ce7c9d68c",
+      "content_hash": "0ba29a4ce7c9d68c161cddaacd1e274d0cfb19d957fb6c06aafe639cdc29e02f",
+      "source_id": "src-gnews-cn-wine-market",
+      "publisher": "Vinetur",
+      "title": "2025年第四季度卡瓦进口量超过香槟 - Vinetur",
+      "summary_excerpt": "2025年第四季度卡瓦进口量超过香槟 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeWRUdUE0Nk1tTmF2b1pMMm0zNmRSNFJzSDNsempRWjQ5ZENVMGhKNWhNdnRqa1hfMXBwVzNzeWxiWWdHT3R1cGFmUjV6V2ZIbElRYXV4bGFJM1NCVTE4VjB2cHpjWnNucHNXWURQcWEycDRYcWtfWnRBeUhCSnlDN1Y0Qmo2YkhiSG1qZmswRmtkVjluWmgzUk0zWXdQbHZLVExMLXlkSGx1b215dUhKcDdKLS1PcUVtcUhGeWJkS0NKQdIBxwFBVV95cUxOakxsOGpSSGZod05SdVJGMjNWUGRfdTFQY0VfdzlGaXNDQ0xOemxVYTkzOUJnbmlwMDRnYS1lQ0JuYnZMRFZZTFhqdTBxbUFiLURmMnY5ZXVJa3lacFpRTmJSMVZBbzJVY0VpUnlZdW4xc0tSVkEzRHBEUmxCaUM0bHI0ajRIMGJkcnJnbnluXzB3X1lsSi1XQUdweDdmem41WkdOLTlSRnVReUdNYUE3QWxwVXUzclFMYnlKdDhPdG50OEhTUDZF?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeWRUdUE0Nk1tTmF2b1pMMm0zNmRSNFJzSDNsempRWjQ5ZENVMGhKNWhNdnRqa1hfMXBwVzNzeWxiWWdHT3R1cGFmUjV6V2ZIbElRYXV4bGFJM1NCVTE4VjB2cHpjWnNucHNXWURQcWEycDRYcWtfWnRBeUhCSnlDN1Y0Qmo2YkhiSG1qZmswRmtkVjluWmgzUk0zWXdQbHZLVExMLXlkSGx1b215dUhKcDdKLS1PcUVtcUhGeWJkS0NKQdIBxwFBVV95cUxOakxsOGpSSGZod05SdVJGMjNWUGRfdTFQY0VfdzlGaXNDQ0xOemxVYTkzOUJnbmlwMDRnYS1lQ0JuYnZMRFZZTFhqdTBxbUFiLURmMnY5ZXVJa3lacFpRTmJSMVZBbzJVY0VpUnlZdW4xc0tSVkEzRHBEUmxCaUM0bHI0ajRIMGJkcnJnbnluXzB3X1lsSi1XQUdweDdmem41WkdOLTlSRnVReUdNYUE3QWxwVXUzclFMYnlKdDhPdG50OEhTUDZF?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T18:21:09Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "region-champagne",
+          "name_zh": "香槟",
+          "name_en": "Champagne",
+          "matched": "香槟"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "2025年第四季度卡瓦进口量超过香槟 - Vinetur",
+      "excerpt_zh": "2025年第四季度卡瓦进口量超过香槟 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：2025年第四季度卡瓦进口量超过香槟 - Vinetur\n2025年第四季度卡瓦进口量超过香槟 Vinetur\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-701209099565eb50",
+      "content_hash": "701209099565eb505bb3da7019d4ad1102b8e696ce1c0db364ba96e28642a842",
+      "source_id": "src-gnews-us-wine",
+      "publisher": "Haute Living",
+      "title": "Ôde by Jônt: Ryan Ratino’s 24-Seat West Hollywood Debut - Haute Living",
+      "summary_excerpt": "Ôde by Jônt: Ryan Ratino’s 24-Seat West Hollywood Debut Haute Living",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUM1VWdLX2JYZmlfbHZ1d2tyY0lZRzJkM2YzUDNMNXd1Yk5QOXg1clo2THRGQ3hHX1Q5SWlXTWpBNDVKSjctWF91WGZrWTRHZDRLbDhYSjBSRTF3Z0Y4bENGenBMTDZWdG1jVi1FMHhxZHdNeWR6QmtMZFViNW9EekI2akd1ejhqdkVWbTR2UnUxV00?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUM1VWdLX2JYZmlfbHZ1d2tyY0lZRzJkM2YzUDNMNXd1Yk5QOXg1clo2THRGQ3hHX1Q5SWlXTWpBNDVKSjctWF91WGZrWTRHZDRLbDhYSjBSRTF3Z0Y4bENGenBMTDZWdG1jVi1FMHhxZHdNeWR6QmtMZFViNW9EekI2akd1ejhqdkVWbTR2UnUxV00?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T18:06:09Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Ôde by Jônt: Ryan Ratino’s 24-Seat West Hollywood Debut - Haute Living",
+      "summary_zh": "【内容摘要】据Haute Living报道：Ôde by Jônt: Ryan Ratino’s 24-Seat West Hollywood Debut - Haute Living\nÔde by Jônt: Ryan Ratino’s 24-Seat West Hollywood Debut Haute Living\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-264646444a65be5b",
+      "content_hash": "264646444a65be5b23adb112402df0d99be293c43aeea6aaf7f91b52cb4e49b1",
+      "source_id": "src-gnews-nz-wine",
+      "publisher": "ParrySound.com",
+      "title": "Going to a party? These are the wines to give your host - ParrySound.com",
+      "summary_excerpt": "Going to a party? These are the wines to give your host ParrySound.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX01IdFRBaTZYQXNHNldTaFkxcEpBQ1A4WURYUzlnbHMtT014a2RUQlFnci1KNE5fSmVEcGw5eFJ1Qk1QUWNibHZrUThZWF9DT0tVYkhCYmJMQzlzOEthNnlBZk40Xy0wMFdVNU04ZjJkaHJGMEVnd0V6VlFndmlkanI5NVlLTUNhdmxQc2R0eThmeDhLWVE1X3hmTWpoaTVDN3BFb3JpVWpxTVhYRnQ3YXp3LWdLNWxkRGJaVUFvXzJPNFpsSWtRdW95YjNFTTh6cXdRM01RM2d5Q19fNHBqeEJkLW13WHE2MEE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX01IdFRBaTZYQXNHNldTaFkxcEpBQ1A4WURYUzlnbHMtT014a2RUQlFnci1KNE5fSmVEcGw5eFJ1Qk1QUWNibHZrUThZWF9DT0tVYkhCYmJMQzlzOEthNnlBZk40Xy0wMFdVNU04ZjJkaHJGMEVnd0V6VlFndmlkanI5NVlLTUNhdmxQc2R0eThmeDhLWVE1X3hmTWpoaTVDN3BFb3JpVWpxTVhYRnQ3YXp3LWdLNWxkRGJaVUFvXzJPNFpsSWtRdW95YjNFTTh6cXdRM01RM2d5Q19fNHBqeEJkLW13WHE2MEE?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T17:41:44Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "要去参加派对吗？这些是送给主人的葡萄酒 - ParrySound.com",
+      "excerpt_zh": "要去参加派对吗？这些是送给主人的葡萄酒 ParrySound.com",
+      "summary_zh": "【内容摘要】据ParrySound.com报道：要去参加派对吗？这些是送给主人的葡萄酒 - ParrySound.com\n要去参加派对吗？这些是送给主人的葡萄酒 ParrySound.com\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-714573eb9bc89320",
+      "content_hash": "714573eb9bc893200458aca7c18f974068e4532b6dc11d8aea9c82aea69992a6",
+      "source_id": "src-gnews-wine-market",
+      "publisher": "Yahoo",
+      "title": "Only Texas winery to make global list ranks among world's top 30 - Yahoo",
+      "summary_excerpt": "Only Texas winery to make global list ranks among world's top 30 Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeno4a3pNSlVldVhZSHJrLUhxS3RtbDNrNmt5VlpjWUd4eW8xTEpqRlhGNnlhdktwcGNPQTZBZVdKSkxYTlZfUmlRZHNleFU3SFM3Um5DUE1MWHA5TXhGU0wxcDVySGlyVjFEM195TENzTThlMldiUm5lUk0yLTRTNVlVeXdIT3lDbVZzdFRNdE5qTS1ZWjlQMWtmanlURjRjWjByUGFNSWJlX09CWWotWk1GTUk3QQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeno4a3pNSlVldVhZSHJrLUhxS3RtbDNrNmt5VlpjWUd4eW8xTEpqRlhGNnlhdktwcGNPQTZBZVdKSkxYTlZfUmlRZHNleFU3SFM3Um5DUE1MWHA5TXhGU0wxcDVySGlyVjFEM195TENzTThlMldiUm5lUk0yLTRTNVlVeXdIT3lDbVZzdFRNdE5qTS1ZWjlQMWtmanlURjRjWjByUGFNSWJlX09CWWotWk1GTUk3QQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T17:05:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "唯一一家跻身全球30强榜单的德州酒庄 - Yahoo",
+      "excerpt_zh": "唯一一家跻身全球前30名的德州酒庄 Yahoo",
+      "summary_zh": "【内容摘要】据Yahoo报道：唯一一家跻身全球30强榜单的德州酒庄 - Yahoo\n唯一一家跻身全球前30名的德州酒庄 Yahoo\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-a6dbbe46a1bcdf1f",
+      "content_hash": "a6dbbe46a1bcdf1f42aac9e8b5822c0a4b4937700bebc2d588b9656b43baec33",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "Napa and Sonoma Landowners Weigh New Uses for Former Vineyards - Vinetur",
+      "summary_excerpt": "Napa and Sonoma Landowners Weigh New Uses for Former Vineyards Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlVHWDBzd3hiN2xIaDBjV3JmOWVCb281VGdwdERodlhUY0NMMG1WZTNzZXpiQkh4UFRHTWxrSnVhNkNha1d1aXYxaUJ6TXBMTlVNS1UzQXRQNGNDX0tNNlF4a3BJRGtscEdUNFVqWXZmYWNoY29qbnRiUkpQUWJHMW1NZGhhSFhrSmNobnRMejBqZDNaQzZkV3p4NG41UzY5Vkx6dnREZ0NaenU3cVHSAbMBQVVfeXFMUG5TN05kSUpFa3BZTzA0UVA4NGdCMFRyeC1jcDd4a2tWUmZnbUdZSUJrYV9mZkVzVnN4T1lqMDFIR0I3OHQtUUhFRWxRSHNMUHVfZ19tSmltU09STTk1RUtKVzFrT3UwWHhOSUprdGpjZEtBcVUzRG5GWVUtbXZkSXJiWVA5Uk9lU2ZTOGh2QzYxUGRCckoyd2RiRmJQa0VyTGxNaWRScml3aFlXRlFBTzJTRlk?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlVHWDBzd3hiN2xIaDBjV3JmOWVCb281VGdwdERodlhUY0NMMG1WZTNzZXpiQkh4UFRHTWxrSnVhNkNha1d1aXYxaUJ6TXBMTlVNS1UzQXRQNGNDX0tNNlF4a3BJRGtscEdUNFVqWXZmYWNoY29qbnRiUkpQUWJHMW1NZGhhSFhrSmNobnRMejBqZDNaQzZkV3p4NG41UzY5Vkx6dnREZ0NaenU3cVHSAbMBQVVfeXFMUG5TN05kSUpFa3BZTzA0UVA4NGdCMFRyeC1jcDd4a2tWUmZnbUdZSUJrYV9mZkVzVnN4T1lqMDFIR0I3OHQtUUhFRWxRSHNMUHVfZ19tSmltU09STTk1RUtKVzFrT3UwWHhOSUprdGpjZEtBcVUzRG5GWVUtbXZkSXJiWVA5Uk9lU2ZTOGh2QzYxUGRCckoyd2RiRmJQa0VyTGxNaWRScml3aFlXRlFBTzJTRlk?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T16:56:29Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-sonoma",
+          "name_zh": "索诺玛",
+          "name_en": "Sonoma County",
+          "matched": "Sonoma"
+        },
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "纳帕和索诺玛的地主正在考虑将旧葡萄园用于新用途 - Vinetur",
+      "excerpt_zh": "纳帕和索诺玛的地主正在考虑将旧葡萄园用于新用途 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：纳帕和索诺玛的地主正在考虑将旧葡萄园用于新用途 - Vinetur\n纳帕和索诺玛的地主正在考虑将旧葡萄园用于新用途 Vinetur\n（发布时间 2026-12-29 · 涉及 索诺玛、纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：索诺玛, 纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-b094aa7dde5445ed",
+      "content_hash": "b094aa7dde5445ed3e844f9fadb4bff18a173cf649e6e9cd2b547918cc453462",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "Oregon’s Craft Brewery Count Fell More Slowly Than the Nation’s in 2025 - Vinetur",
+      "summary_excerpt": "Oregon’s Craft Brewery Count Fell More Slowly Than the Nation’s in 2025 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRzZOWDQ5bEJQempMS05qYVdWaWVmc3FfamF3bEJxR21oSmVEN0V3Y3c4NkhDMEJmeWNidnpJcWhnNXVzNWVKd1JzR3d4b0VLZU4zQk4wcy1SdC1FQnBqZm5ocmM1Y04zSGk3RjZlbEhieU1Qa3RkMm5XNW9LSXFLUGxJazdkY0xNMzd0dm1nUGN3ZFRTbTdLZFlPenBYSFVZS1IyRm9VWm4tX1RfTHNNRDRUM0FiWmPSAbwBQVVfeXFMT3Z4WExrZERIZ3lXbi0temFac3JIZ2lRbWhmWU9TcngwdGE0NmRsY1dCVXdhRnlJSWQ4aWEzZmNMR3RhNDk5SWpSM3k5SDNOdjFMMHh5QWtPMjFwSUJJelZ1NXctcFJudk9SbmMyX2twN1h0aEZ1NTdtd3NvTGpTbGJlOWJVbFFIQ1dFdks5NlBQWFRwTDd6SENFZHRQT0RYbF8wLW1qVUdsSHR6N0VaYUlpUWpFRUlodE5RbEc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRzZOWDQ5bEJQempMS05qYVdWaWVmc3FfamF3bEJxR21oSmVEN0V3Y3c4NkhDMEJmeWNidnpJcWhnNXVzNWVKd1JzR3d4b0VLZU4zQk4wcy1SdC1FQnBqZm5ocmM1Y04zSGk3RjZlbEhieU1Qa3RkMm5XNW9LSXFLUGxJazdkY0xNMzd0dm1nUGN3ZFRTbTdLZFlPenBYSFVZS1IyRm9VWm4tX1RfTHNNRDRUM0FiWmPSAbwBQVVfeXFMT3Z4WExrZERIZ3lXbi0temFac3JIZ2lRbWhmWU9TcngwdGE0NmRsY1dCVXdhRnlJSWQ4aWEzZmNMR3RhNDk5SWpSM3k5SDNOdjFMMHh5QWtPMjFwSUJJelZ1NXctcFJudk9SbmMyX2twN1h0aEZ1NTdtd3NvTGpTbGJlOWJVbFFIQ1dFdks5NlBQWFRwTDd6SENFZHRQT0RYbF8wLW1qVUdsSHR6N0VaYUlpUWpFRUlodE5RbEc?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T16:49:21Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "2025年俄勒冈州精酿啤酒厂数量的下降速度将慢于全国水平 - Vinetur",
+      "excerpt_zh": "2025年俄勒冈州精酿啤酒厂数量的下降速度慢于全美水平 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：2025年俄勒冈州精酿啤酒厂数量的下降速度将慢于全国水平 - Vinetur\n2025年俄勒冈州精酿啤酒厂数量的下降速度慢于全美水平 Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-99df30022ec3bf66",
+      "content_hash": "99df30022ec3bf66fc9b39321686aafc83a80d7f112b0c4cb0cc196a60c35ae8",
+      "source_id": "src-gnews-chile-wine",
+      "publisher": "Vinetur",
+      "title": "India’s Customs Board Advises Provisional Clearance for Disputed Scotch Whisky Concentrate Imports - Vinetur",
+      "summary_excerpt": "India’s Customs Board Advises Provisional Clearance for Disputed Scotch Whisky Concentrate Imports Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNDYzYnl5b1duRnVTdG9ibDQxY1Y0Wk52WmFPMDc4LVl6WFNEVFNvcjR6OW5xODlqMDJuOUlTLTJKNVpXMHpnWTkzYlJicHFmSndzcTdqQXFLZGJERlJhX0tDZE1jR1lIa1pSbVA3ZENPTEtDTzY5QWxyb1p2UkJsNk5fWWY0ZkFLRFc0WWRNRk9XMGlpdVdJSmVIWmlLMGRDS2ExRDVvSUJueGxfYVVPRDBrNUoyN2YtSHBCUmhNMURHcFRzYWJtOXlLT1h2eW1hcFdxZGMyTnhlTDRj0gHiAUFVX3lxTE92cUh5V0JlcHhYRU1FV0ZSUzRNMzVoM280cUJveGE1dk9PRVNOdjNha05zdV94TnpPVUlLMGRWT2ZGWm56MUhMcUtTalAyV3E0MjB2dmtFVE50RElLU3cxcEJsMDYtTXRHd2ZBcEM4dVlVZ1pCTUx3TmVMeGtOSkx6b3Z3NzJvYXFJZ19hSC03d0xNbnBvUG5DVlIwRjF0OGVrNUFLLVJDOFdYd01KTUlZc3RJWDNzVnNaYXdpSFpBdXhqS19MckllUXdyYTlmcmpmbXp3ZW9zTWZJY2x0U25xYlE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNDYzYnl5b1duRnVTdG9ibDQxY1Y0Wk52WmFPMDc4LVl6WFNEVFNvcjR6OW5xODlqMDJuOUlTLTJKNVpXMHpnWTkzYlJicHFmSndzcTdqQXFLZGJERlJhX0tDZE1jR1lIa1pSbVA3ZENPTEtDTzY5QWxyb1p2UkJsNk5fWWY0ZkFLRFc0WWRNRk9XMGlpdVdJSmVIWmlLMGRDS2ExRDVvSUJueGxfYVVPRDBrNUoyN2YtSHBCUmhNMURHcFRzYWJtOXlLT1h2eW1hcFdxZGMyTnhlTDRj0gHiAUFVX3lxTE92cUh5V0JlcHhYRU1FV0ZSUzRNMzVoM280cUJveGE1dk9PRVNOdjNha05zdV94TnpPVUlLMGRWT2ZGWm56MUhMcUtTalAyV3E0MjB2dmtFVE50RElLU3cxcEJsMDYtTXRHd2ZBcEM4dVlVZ1pCTUx3TmVMeGtOSkx6b3Z3NzJvYXFJZ19hSC03d0xNbnBvUG5DVlIwRjF0OGVrNUFLLVJDOFdYd01KTUlZc3RJWDNzVnNaYXdpSFpBdXhqS19MckllUXdyYTlmcmpmbXp3ZW9zTWZJY2x0U25xYlE?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T16:48:53Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "印度海关委员会建议对有争议的苏格兰威士忌浓缩液进口实行临时清关 - Vinetur",
+      "excerpt_zh": "印度海关总署建议对有争议的苏格兰威士忌浓缩液进口给予临时清关 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：印度海关委员会建议对有争议的苏格兰威士忌浓缩液进口实行临时清关 - Vinetur\n印度海关总署建议对有争议的苏格兰威士忌浓缩液进口给予临时清关 Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-b7501ea8c9689617",
+      "content_hash": "b7501ea8c968961790a593f3421009180bb45c86b3f1cd82546e4da84b025cb8",
+      "source_id": "src-gnews-wine-export",
+      "publisher": "Vinetur",
+      "title": "Piedmont’s Alta Langa Exports Only About 500,000 of the 3.7 Million Bottles It Produces Each Year - Vinetur",
+      "summary_excerpt": "Piedmont’s Alta Langa Exports Only About 500,000 of the 3.7 Million Bottles It Produces Each Year Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQUtSd2l0SDNNbkJ4SnQyZWt2Wks1Q0ZfNG1KVmR3MV9rTGlKNUQtakhwWTBSRmVDdV9iTGdEcU5PR2cweWFocVBNWUlQOW80OThYYjFPek9JcVRlQ1RDX21PaGF2SVQxQ3dfTG1ZeU9xbUkyVERXVW92S0lhakRGcnc2ODBqRGdXYXlBbmVtb1Jyb0F5Z2RXMzk0bkZ5TlBOWUQ1d054R21FSlFzdldYejM4V1dieXhvWEQzaURITUtXcHVudktMLXd1N2VpZHZuM3YxS09Tcm7SAd4BQVVfeXFMT3lpTm1Wd0ladVpEYWZrdWFYTl8wcFg0THhUbkdlU0tPTEJieG0xVXBsOG9MN1FvMHByNEFsZmxIcGxlOEljbjJKdTUtemtXVG9LNDJoZEFISUxDZi1qdm8wRzRtdHRtb182OFBYcW5idjBJUUlXc09yMWpyN1o1c0NfQ2JkWWZRS3R0czVQT2V1UWRIcUZhZTVlVXYyTkFwaXpaYi1pajYwTWhMeDh3emZXblg5b0RhMzVpUlNPWDlCVlZzTVVheEdoNVNVTXU1WllHVGxfcHA5N21fS25n?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQUtSd2l0SDNNbkJ4SnQyZWt2Wks1Q0ZfNG1KVmR3MV9rTGlKNUQtakhwWTBSRmVDdV9iTGdEcU5PR2cweWFocVBNWUlQOW80OThYYjFPek9JcVRlQ1RDX21PaGF2SVQxQ3dfTG1ZeU9xbUkyVERXVW92S0lhakRGcnc2ODBqRGdXYXlBbmVtb1Jyb0F5Z2RXMzk0bkZ5TlBOWUQ1d054R21FSlFzdldYejM4V1dieXhvWEQzaURITUtXcHVudktMLXd1N2VpZHZuM3YxS09Tcm7SAd4BQVVfeXFMT3lpTm1Wd0ladVpEYWZrdWFYTl8wcFg0THhUbkdlU0tPTEJieG0xVXBsOG9MN1FvMHByNEFsZmxIcGxlOEljbjJKdTUtemtXVG9LNDJoZEFISUxDZi1qdm8wRzRtdHRtb182OFBYcW5idjBJUUlXc09yMWpyN1o1c0NfQ2JkWWZRS3R0czVQT2V1UWRIcUZhZTVlVXYyTkFwaXpaYi1pajYwTWhMeDh3emZXblg5b0RhMzVpUlNPWDlCVlZzTVVheEdoNVNVTXU1WllHVGxfcHA5N21fS25n?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T16:48:53Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-piedmont",
+          "name_zh": "皮埃蒙特",
+          "name_en": "Piedmont",
+          "matched": "Piedmont"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮埃蒙特大区的阿尔塔·朗格每年生产370万瓶葡萄酒，但出口量仅约50万瓶 - Vinetur",
+      "excerpt_zh": "皮埃蒙特大区的阿尔塔·朗格每年生产370万瓶葡萄酒，但出口量仅约50万瓶 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：皮埃蒙特大区的阿尔塔·朗格每年生产370万瓶葡萄酒，但出口量仅约50万瓶 - Vinetur\n皮埃蒙特大区的阿尔塔·朗格每年生产370万瓶葡萄酒，但出口量仅约50万瓶 Vinetur\n（发布时间 2026-12-29 · 涉及 皮埃蒙特）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：皮埃蒙特。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-60d60e8e02c3f732",
@@ -494,6 +1472,27 @@
       "summary_zh": "【内容摘要】据Vinetur报道：印度海关委员会建议暂时放行争议性苏格兰威士忌浓缩液进口货物 - Vinetur\n印度海关委员会建议暂时放行争议性苏格兰威士忌浓缩液进口货物 Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-f0d51cb6a5f7c967",
+      "content_hash": "f0d51cb6a5f7c9677cf9afdb5b8086eee3abe8258581f0303e0a89504823a34c",
+      "source_id": "src-gnews-champagne",
+      "publisher": "12News",
+      "title": "Your New Year's Eve 2026 sparking wine guide - 12News",
+      "summary_excerpt": "Your New Year's Eve 2026 sparking wine guide 12News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSWxobTZtUkl4YS12cGhsUDZUZGRob0lTWXgyQVRZRDlocjBiX0xfVzh2eE1qbkhkVnF0Ukc5eUNEUHV5ODFYMXBlbUJVaS1QUDdYZnN1UHZSSFRpSF9aYlNzOE1XWjMtSHFiRUx0ZzJYU2l4Mkxta21DVkVFcGZiY3lJMlJFenpWUnZhcmktM05lNUQzME0zdFlSLTJ0QjBQRURnN3JqbUQyNTllbC1wLXhfWjR5ZlpXWVFRN09YUHVYcEg3UDFWRVNsNWRhTV9t?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSWxobTZtUkl4YS12cGhsUDZUZGRob0lTWXgyQVRZRDlocjBiX0xfVzh2eE1qbkhkVnF0Ukc5eUNEUHV5ODFYMXBlbUJVaS1QUDdYZnN1UHZSSFRpSF9aYlNzOE1XWjMtSHFiRUx0ZzJYU2l4Mkxta21DVkVFcGZiY3lJMlJFenpWUnZhcmktM05lNUQzME0zdFlSLTJ0QjBQRURnN3JqbUQyNTllbC1wLXhfWjR5ZlpXWVFRN09YUHVYcEg3UDFWRVNsNWRhTV9t?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T16:18:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Your New Year's Eve 2026 sparking wine guide - 12News",
+      "summary_zh": "【内容摘要】据12News报道：Your New Year's Eve 2026 sparking wine guide - 12News\nYour New Year's Eve 2026 sparking wine guide 12News\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。 内容类型：实用指南，适合操作参考。"
+    },
+    {
       "item_id": "intel-654a5c9ff2b03a75",
       "content_hash": "654a5c9ff2b03a75d7e0bee312dd7028e08def2c7d2158e07af22a85acbef1f9",
       "source_id": "src-gnews-australia-wine",
@@ -513,6 +1512,28 @@
       "sample": false,
       "title_zh": "Summer series: The wines that defined 2026, according to Langtons - Drinks Trade",
       "summary_zh": "【内容摘要】据Drinks Trade报道：Summer series: The wines that defined 2026, according to Langtons - Drinks Trade\nSummer series: The wines that defined 2026, according to Langtons Drinks Trade\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-d121a096247d3888",
+      "content_hash": "d121a096247d38880cba7d3164f0bacb1e1a044407170bfd093ab211c53af653",
+      "source_id": "src-gnews-champagne",
+      "publisher": "AOL.com",
+      "title": "Drinkers switch to half bottles of wine in ‘less but better’ trend - AOL.com",
+      "summary_excerpt": "Drinkers switch to half bottles of wine in ‘less but better’ trend AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQjdja0Q2WjB5ZnBoY1ZLV1BNZFdTU1R1SER5bmo5c3NBX2VBa0tmSWMzNVgzSjJtakQ0X29OSVRuVnRlN2tBdTE2YkdfYnV6a1d4VlpQRzI2WUVFMEtZVTgzWmtmV3Z0alhhc3BzLUFId2RqU1lPVmUyZzZZMGlySWI2clM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQjdja0Q2WjB5ZnBoY1ZLV1BNZFdTU1R1SER5bmo5c3NBX2VBa0tmSWMzNVgzSjJtakQ0X29OSVRuVnRlN2tBdTE2YkdfYnV6a1d4VlpQRzI2WUVFMEtZVTgzWmtmV3Z0alhhc3BzLUFId2RqU1lPVmUyZzZZMGlySWI2clM?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T15:30:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "饮酒者转向半瓶装葡萄酒，顺应“量少质优”的趋势 - AOL.com",
+      "excerpt_zh": "饮酒者转向半瓶装葡萄酒，顺应“少而精”的趋势 AOL.com",
+      "summary_zh": "【内容摘要】据AOL.com报道：饮酒者转向半瓶装葡萄酒，顺应“量少质优”的趋势 - AOL.com\n饮酒者转向半瓶装葡萄酒，顺应“少而精”的趋势 AOL.com\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-bb1641258ef190a0",
@@ -637,6 +1658,27 @@
       "summary_zh": "【内容摘要】据Vinetur报道：Putin Signs Law Requiring at Least 20% of Wine Labels on Offer to Be Russian - Vinetur\nPutin Signs Law Requiring at Least 20% of Wine Labels on Offer to Be Russian Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-14297a4e6f404eaa",
+      "content_hash": "14297a4e6f404eaaa57020d05e9ad800b785fccd68cbd3c9fa79adf6a1c14834",
+      "source_id": "src-gnews-wine-climate",
+      "publisher": "The Similkameen Spotlight",
+      "title": "Warmer 2050 climate could reshape Okanagan wines, global map projects - The Similkameen Spotlight",
+      "summary_excerpt": "Warmer 2050 climate could reshape Okanagan wines, global map projects The Similkameen Spotlight",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVlFJd2tzOFU1ZWxvV1p2ZUlPeE91T2F2Vm1WTWNVUVlMUm5yak5wakZvaHAxNG1DN1o3OExBWEpROFM3aEtwczNFZ2VZNlFNamRESnVXRVRPYllqYlFqSDZPYUJwaHBWRFpyc2pTdGJPcDNLcjhzWW9pUTM5QnJQTWlOcWQydmMtazlycVdIYkJhQVlTbWYxSjhkbF9xcXFCVlRmNV9aYUU0cHdXQXhzNkRjQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVlFJd2tzOFU1ZWxvV1p2ZUlPeE91T2F2Vm1WTWNVUVlMUm5yak5wakZvaHAxNG1DN1o3OExBWEpROFM3aEtwczNFZ2VZNlFNamRESnVXRVRPYllqYlFqSDZPYUJwaHBWRFpyc2pTdGJPcDNLcjhzWW9pUTM5QnJQTWlOcWQydmMtazlycVdIYkJhQVlTbWYxSjhkbF9xcXFCVlRmNV9aYUU0cHdXQXhzNkRjQQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T15:04:38Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Warmer 2050 climate could reshape Okanagan wines, global map projects - The Similkameen Spotlight",
+      "summary_zh": "【内容摘要】据The Similkameen Spotlight报道：Warmer 2050 climate could reshape Okanagan wines, global map projects - The Similkameen Spotlight\nWarmer 2050 climate could reshape Okanagan wines, global map projects The Similkameen Spotlight\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-3f659aea8cb3a069",
       "content_hash": "3f659aea8cb3a0698a2e55b1ee64467e98545b98bb6771f28753368c9b319846",
       "source_id": "src-gnews-napa",
@@ -747,6 +1789,28 @@
       "sample": false,
       "title_zh": "Tuscany Lets Wine Tourism Operators Host Pairings in Buildings Outside Their Farms - Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：Tuscany Lets Wine Tourism Operators Host Pairings in Buildings Outside Their Farms - Vinetur\nTuscany Lets Wine Tourism Operators Host Pairings in Buildings Outside Their Farms Vinetur\n（发布时间 2026-12-29 · 涉及 托斯卡纳）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：托斯卡纳。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-46cdb9e559c67549",
+      "content_hash": "46cdb9e559c67549a3abbecad6398597d3f1eda17069e507e3f61b9ecbc3ea55",
+      "source_id": "src-gnews-champagne",
+      "publisher": "CBS News",
+      "title": "Pop, Fizz, Clink! Sparkling Wines to Ring in the New Year - CBS News",
+      "summary_excerpt": "Pop, Fizz, Clink! Sparkling Wines to Ring in the New Year CBS News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjRVVFdQZGNaaldub3F1bE8wQ2pGTUhGZzc0NVN2a3FuVnFYWm55cmI1eTFHc3hSa1A5d1M0TzdyLUNiTFZmVmstVUdZTWJDYld0NUR5T3huajVkZUFnbjFUSE0tdzJBWnZfVW1KZEotMi0yMjM1TVdHM0xWSW5Kb2FUNEhnMzNOMGRhbTBrNXA5N0xQTTdDNmFWZkU?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjRVVFdQZGNaaldub3F1bE8wQ2pGTUhGZzc0NVN2a3FuVnFYWm55cmI1eTFHc3hSa1A5d1M0TzdyLUNiTFZmVmstVUdZTWJDYld0NUR5T3huajVkZUFnbjFUSE0tdzJBWnZfVW1KZEotMi0yMjM1TVdHM0xWSW5Kb2FUNEhnMzNOMGRhbTBrNXA5N0xQTTdDNmFWZkU?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T14:54:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "砰、滋、叮！用起泡酒来迎接新年 - CBS新闻",
+      "excerpt_zh": "碰杯、欢呼、庆祝！用起泡酒迎接新年——CBS新闻",
+      "summary_zh": "【内容摘要】据CBS News报道：砰、滋、叮！用起泡酒来迎接新年 - CBS新闻\n碰杯、欢呼、庆祝！用起泡酒迎接新年——CBS新闻\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-1af404068bd504c9",
@@ -964,9 +2028,9 @@
       "summary_zh": "【内容摘要】据Sortir à Paris报道：Akatcha：我们品尝了这家位于皮嘉勒、以葡萄酒为特色的法日餐厅 - Sortir à Paris\nAkatcha：我们品尝了这家位于皮嘉勒的法日餐厅，该餐厅以葡萄酒为特色 Sortir à Paris\n（发布时间 2026-12-29 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-41538d1eebc24ed3",
-      "content_hash": "41538d1eebc24ed34770aa198bbea0e81f7d66b153256ce51847a8de29f0ddf6",
-      "source_id": "src-gnews-spain-wine",
+      "item_id": "intel-586aa2334d32f60e",
+      "content_hash": "586aa2334d32f60e44e432d773145897d4062c7438c35ac1ef2bcb8453db023b",
+      "source_id": "src-gnews-champagne",
       "publisher": "Bergen Record",
       "title": "Forget the spritz. Explore sparkling wine in North Jersey in 2027 - Bergen Record",
       "summary_excerpt": "Forget the spritz. Explore sparkling wine in North Jersey in 2027 Bergen Record",
@@ -975,15 +2039,15 @@
       "event_at": null,
       "event_at_confidence": null,
       "published_at": "2026-12-29T14:07:00Z",
-      "captured_at": "2026-12-29T17:14:33Z",
+      "captured_at": "2026-12-29T23:34:46Z",
       "language": "en",
       "entities": [],
       "status": "pending",
       "tier": "S1",
       "sample": false,
       "title_zh": "别再喝斯普利茨鸡尾酒了。2027年，在新泽西州北部探索起泡酒 - 《卑尔根纪事报》",
-      "excerpt_zh": "别再喝斯普利茨鸡尾酒了。2027 年在北泽西探索起泡酒《博根纪事报》",
-      "summary_zh": "【内容摘要】据Bergen Record报道：别再喝斯普利茨鸡尾酒了。2027年，在新泽西州北部探索起泡酒 - 《卑尔根纪事报》\n别再喝斯普利茨鸡尾酒了。2027 年在北泽西探索起泡酒《博根纪事报》\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "excerpt_zh": "别再喝斯普利茨鸡尾酒了。2027 年，在北泽西探索起泡酒 Bergen Record",
+      "summary_zh": "【内容摘要】据Bergen Record报道：别再喝斯普利茨鸡尾酒了。2027年，在新泽西州北部探索起泡酒 - 《卑尔根纪事报》\n别再喝斯普利茨鸡尾酒了。2027 年，在北泽西探索起泡酒 Bergen Record\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-9e76f33ceca145ee",
@@ -1150,6 +2214,41 @@
       "summary_zh": "【内容摘要】据Robb Report报道：Thomas Keller Co-Owns This 500-Acre Napa Valley Estate. Now It Can Be Yours for $39 Million. - Robb Report\nThomas Keller Co-Owns This 500-Acre Napa Valley Estate. Now It Can Be Yours for $39 Million. Robb Report\n（发布时间 2026-12-29\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。 内容类型：研究报告或数据分析，适合深度阅读。"
     },
     {
+      "item_id": "intel-1185e0fa4197eb92",
+      "content_hash": "1185e0fa4197eb9282b6e4d30f6a2219445d790aa15833370053a22d1aa9d583",
+      "source_id": "src-gnews-italy-wine",
+      "publisher": "Italianismo",
+      "title": "Italian Brazilian winemaker Mônica Rossetti dies in Italy at 43 - Italianismo",
+      "summary_excerpt": "Italian Brazilian winemaker Mônica Rossetti dies in Italy at 43 Italianismo",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEeXd0Sms1Q09NRjdTUW1MaGZ1Ri1RTFNzdnRfNnBPSl9aWFFHNkxfYWRLTDJNcmxrM3prckU5MEJWSGdtcmlhZXJIUF83ODJvdlc5VWg4bXZIODRsUjY2ZE50Wkh1U1NoX3ZNN212d0VUQlM3dlg5MVlR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEeXd0Sms1Q09NRjdTUW1MaGZ1Ri1RTFNzdnRfNnBPSl9aWFFHNkxfYWRLTDJNcmxrM3prckU5MEJWSGdtcmlhZXJIUF83ODJvdlc5VWg4bXZIODRsUjY2ZE50Wkh1U1NoX3ZNN212d0VUQlM3dlg5MVlR?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T13:46:19Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-brazil",
+          "name_zh": "巴西",
+          "name_en": "Brazil",
+          "matched": "Brazilian"
+        },
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italian"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "意大利裔巴西酿酒师莫妮卡·罗塞蒂（Mônica Rossetti）在意大利去世，享年 43 岁 - Italianismo",
+      "excerpt_zh": "意大利裔巴西酿酒师莫妮卡·罗塞蒂（Mônica Rossetti）在意大利去世，享年 43 岁 Italianismo",
+      "summary_zh": "【内容摘要】据Italianismo报道：意大利裔巴西酿酒师莫妮卡·罗塞蒂（Mônica Rossetti）在意大利去世，享年 43 岁 - Italianismo\n意大利裔巴西酿酒师莫妮卡·罗塞蒂（Mônica Rossetti）在意大利去世，享年 43 岁 Italianismo\n（发布时间 2026-12-29 · 涉及 巴西、意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西, 意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-a84975047f97dae8",
       "content_hash": "a84975047f97dae8a71d8f93f4fcf00e62314d6c5236d982f41e16ff23f636ea",
       "source_id": "src-gnews-champagne",
@@ -1254,6 +2353,35 @@
       "title_zh": "格鲁吉亚收紧天然葡萄酒生产的规定 - Caspian Post",
       "excerpt_zh": "格鲁吉亚收紧天然葡萄酒生产的规定 Caspian Post",
       "summary_zh": "【内容摘要】据Caspian Post报道：格鲁吉亚收紧天然葡萄酒生产的规定 - Caspian Post\n格鲁吉亚收紧天然葡萄酒生产的规定 Caspian Post\n（发布时间 2026-12-29 · 涉及 格鲁吉亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：格鲁吉亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-8242815fee471d13",
+      "content_hash": "8242815fee471d130cc43e424c36f429b4d152eb86ce7791edb6771ff17e3bd6",
+      "source_id": "src-gnews-southafrica-wine",
+      "publisher": "London Evening Standard",
+      "title": "Best Champagne and sparkling wine for New Year’s Eve celebrations, expert-chosen - London Evening Standard",
+      "summary_excerpt": "Best Champagne and sparkling wine for New Year’s Eve celebrations, expert-chosen London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWtFdUNyaVA5azFQZEdzTllENXFwNDlnU1N4RkRaMW9PZm5nb0RVOThkUllRbjJ6UWt1bWVJdGl5UlRMUU9IcDNlU1dZOTg3VFgta2RRZWFwVnk2Zk1XMjdUck5xMXpzSXBCeWlUMjFCSml5MWZPZm5GUXo1YUNtNXh6cEZXT2NOTy1HT1hNR0F2YzNNdmZpTExWSUxZLWRneFVCbnVlemtyX2F4OHQwUUpHcDdzMEk3NXZv?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWtFdUNyaVA5azFQZEdzTllENXFwNDlnU1N4RkRaMW9PZm5nb0RVOThkUllRbjJ6UWt1bWVJdGl5UlRMUU9IcDNlU1dZOTg3VFgta2RRZWFwVnk2Zk1XMjdUck5xMXpzSXBCeWlUMjFCSml5MWZPZm5GUXo1YUNtNXh6cEZXT2NOTy1HT1hNR0F2YzNNdmZpTExWSUxZLWRneFVCbnVlemtyX2F4OHQwUUpHcDdzMEk3NXZv?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T13:22:59Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-champagne",
+          "name_zh": "香槟",
+          "name_en": "Champagne",
+          "matched": "Champagne"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "专家精选的跨年夜庆祝佳品：最佳香槟和起泡酒 - 《伦敦晚旗报》",
+      "excerpt_zh": "《伦敦晚旗报》专家精选的跨年夜庆典最佳香槟和起泡酒",
+      "summary_zh": "【内容摘要】据London Evening Standard报道：专家精选的跨年夜庆祝佳品：最佳香槟和起泡酒 - 《伦敦晚旗报》\n《伦敦晚旗报》专家精选的跨年夜庆典最佳香槟和起泡酒\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-30836f0f41ad0f16",
@@ -1493,35 +2621,6 @@
       "summary_zh": "【内容摘要】据Vinetur报道：阿根廷酒庄库存可满足约15个月的出货需求 - Vinetur\n阿根廷酒庄库存可满足约15个月的出货需求 Vinetur\n（发布时间 2026-12-29 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-5c18b06d50821b7e",
-      "content_hash": "5c18b06d50821b7ea071670e58be3ea1cdc9b1eca946f6448f36480bf5a9cde6",
-      "source_id": "src-gnews-champagne",
-      "publisher": "London Evening Standard",
-      "title": "Best Champagne and sparkling wine for New Year’s Eve celebrations, expert-chosen - London Evening Standard",
-      "summary_excerpt": "Best Champagne and sparkling wine for New Year’s Eve celebrations, expert-chosen London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWtFdUNyaVA5azFQZEdzTllENXFwNDlnU1N4RkRaMW9PZm5nb0RVOThkUllRbjJ6UWt1bWVJdGl5UlRMUU9IcDNlU1dZOTg3VFgta2RRZWFwVnk2Zk1XMjdUck5xMXpzSXBCeWlUMjFCSml5MWZPZm5GUXo1YUNtNXh6cEZXT2NOTy1HT1hNR0F2YzNNdmZpTExWSUxZLWRneFVCbnVlemtyX2F4OHQwUUpHcDdzMEk3NXZv?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWtFdUNyaVA5azFQZEdzTllENXFwNDlnU1N4RkRaMW9PZm5nb0RVOThkUllRbjJ6UWt1bWVJdGl5UlRMUU9IcDNlU1dZOTg3VFgta2RRZWFwVnk2Zk1XMjdUck5xMXpzSXBCeWlUMjFCSml5MWZPZm5GUXo1YUNtNXh6cEZXT2NOTy1HT1hNR0F2YzNNdmZpTExWSUxZLWRneFVCbnVlemtyX2F4OHQwUUpHcDdzMEk3NXZv?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T12:36:07Z",
-      "captured_at": "2026-12-29T17:14:33Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-champagne",
-          "name_zh": "香槟",
-          "name_en": "Champagne",
-          "matched": "Champagne"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "专家精选的跨年夜庆祝佳酿：顶级香槟和起泡酒 - 《伦敦晚旗报》",
-      "excerpt_zh": "《伦敦晚旗报》专家精选的跨年夜最佳香槟和起泡酒",
-      "summary_zh": "【内容摘要】据London Evening Standard报道：专家精选的跨年夜庆祝佳酿：顶级香槟和起泡酒 - 《伦敦晚旗报》\n《伦敦晚旗报》专家精选的跨年夜最佳香槟和起泡酒\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-0b095ca25addfe76",
       "content_hash": "0b095ca25addfe763f3f84833264f8f9cfe135f78d27649296b2a4c1a51f36e2",
       "source_id": "src-gnews-italy-wine",
@@ -1542,6 +2641,35 @@
       "title_zh": "布拉德利·霍恩：我2026年的10款葡萄酒和难忘的葡萄酒时刻 - The-Buyer.net",
       "excerpt_zh": "布拉德利·霍恩：我的 10 款葡萄酒和 2026 年难忘的葡萄酒时刻 The-Buyer.net",
       "summary_zh": "【内容摘要】据The-Buyer.net报道：布拉德利·霍恩：我2026年的10款葡萄酒和难忘的葡萄酒时刻 - The-Buyer.net\n布拉德利·霍恩：我的 10 款葡萄酒和 2026 年难忘的葡萄酒时刻 The-Buyer.net\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-b9aa937f9882699d",
+      "content_hash": "b9aa937f9882699dcb4c2bd9f8238f25ca0187de847d79fef2d72af565174db3",
+      "source_id": "src-gnews-napa",
+      "publisher": "The Napa Valley Register",
+      "title": "Reporter's Notebook: A 'Rocky' night of epic proportions - The Napa Valley Register",
+      "summary_excerpt": "Reporter's Notebook: A 'Rocky' night of epic proportions The Napa Valley Register",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ09iRmJJcmlCUVJ0amtjN2RsSm42UW4tM0lna2stSF9qZlRPcHVXVUdwOVg0bjBscTFmTXZ4MXFvdTM0dzJBdWFfZklDTE5JMDJDclZwVUhlZUc4eHBMa3ctLVl1QW1aT09feG15SmxVU0N2NWxaOTFLX0I4aFhycXpsY3g1cUZKcmlvMldUdURnVWUzU0Z3SEh1eExSRHRfRW5Pdms3LWZ3eTBFM3NxYk4zUmxLTV8xR3FwaHJBR3BTQkQtZVdmSk9DcUZadw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ09iRmJJcmlCUVJ0amtjN2RsSm42UW4tM0lna2stSF9qZlRPcHVXVUdwOVg0bjBscTFmTXZ4MXFvdTM0dzJBdWFfZklDTE5JMDJDclZwVUhlZUc4eHBMa3ctLVl1QW1aT09feG15SmxVU0N2NWxaOTFLX0I4aFhycXpsY3g1cUZKcmlvMldUdURnVWUzU0Z3SEh1eExSRHRfRW5Pdms3LWZ3eTBFM3NxYk4zUmxLTV8xR3FwaHJBR3BTQkQtZVdmSk9DcUZadw?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T12:30:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa Valley"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "记者手记：一场史诗级的“艰难”之夜 - 纳帕谷纪事报",
+      "excerpt_zh": "记者手记：一场史诗般的“艰难”之夜《纳帕谷纪事报》",
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：记者手记：一场史诗级的“艰难”之夜 - 纳帕谷纪事报\n记者手记：一场史诗般的“艰难”之夜《纳帕谷纪事报》\n（发布时间 2026-12-29 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。 内容类型：研究报告或数据分析，适合深度阅读。"
     },
     {
       "item_id": "intel-5d379cfa429231d2",
@@ -1845,6 +2973,35 @@
       "summary_zh": "【内容摘要】据Baltimore Sun报道：Wine, etc.: Chardonnay is a blank canvas, which leads us to Chablis | COMMENTARY - Baltimore Sun\nWine, etc.: Chardonnay is a blank canvas, which leads us to Chablis | COMMENTARY Baltimore Sun\n（发布时间 2026-12-29 · 涉及 夏布利、美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：夏布利, 美国。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-92663bc90d28d698",
+      "content_hash": "92663bc90d28d698292582a0fd3146a95d4835b8c793e26fd540b1f47a05a5c8",
+      "source_id": "src-gnews-nz-wine",
+      "publisher": "The Logic",
+      "title": "Canada’s ‘time-limited’ support for wineries looks increasingly permanent - The Logic",
+      "summary_excerpt": "Canada’s ‘time-limited’ support for wineries looks increasingly permanent The Logic",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rVzRUWWpDNmxDb1BWY2EzYjFYSHV0YnBibXYxWFJzNDNfb3JpSVl5SWJoQVVURjczVlpKckVXSmNFUTNuWEhFTVdIQXVaWXB3QzMxMlVmSHdkMFBSZWxKRmFtSHExQUY1d2c?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rVzRUWWpDNmxDb1BWY2EzYjFYSHV0YnBibXYxWFJzNDNfb3JpSVl5SWJoQVVURjczVlpKckVXSmNFUTNuWEhFTVdIQXVaWXB3QzMxMlVmSHdkMFBSZWxKRmFtSHExQUY1d2c?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T10:45:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-canada",
+          "name_zh": "加拿大",
+          "name_en": "Canada",
+          "matched": "Canada"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "加拿大对酿酒厂的“限时”支持看起来越来越像永久性支持 - The Logic",
+      "excerpt_zh": "加拿大对酿酒厂的“限时”支持看起来越来越像永久性支持 The Logic",
+      "summary_zh": "【内容摘要】据The Logic报道：加拿大对酿酒厂的“限时”支持看起来越来越像永久性支持 - The Logic\n加拿大对酿酒厂的“限时”支持看起来越来越像永久性支持 The Logic\n（发布时间 2026-12-29 · 涉及 加拿大）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：加拿大。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-ede1d751841ff59c",
       "content_hash": "ede1d751841ff59cc79022227cb22a4623eff2d9f665fcdde8acf441914fed35",
       "source_id": "src-gnews-france-wine",
@@ -1986,6 +3143,28 @@
       "title_zh": "在Berkley全新开业的葡萄酒吧塔帕斯餐厅“尝试新事物” - Taunton Daily Gazette",
       "excerpt_zh": "《汤顿每日公报》：在 Berkley 全新开业的葡萄酒吧小吃餐厅“尝试新事物”",
       "summary_zh": "【内容摘要】据Taunton Daily Gazette报道：在Berkley全新开业的葡萄酒吧塔帕斯餐厅“尝试新事物” - Taunton Daily Gazette\n《汤顿每日公报》：在 Berkley 全新开业的葡萄酒吧小吃餐厅“尝试新事物”\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-c4d8e974498edaee",
+      "content_hash": "c4d8e974498edaee49ccd53a8244de72ca084502b638a6c7cbfb72be41e4dc5f",
+      "source_id": "src-gnews-australia-wine",
+      "publisher": "SportsMint Media",
+      "title": "Cricket Victoria taps Victorian heritage with Tahbilk wine partnership - SportsMint Media",
+      "summary_excerpt": "Cricket Victoria taps Victorian heritage with Tahbilk wine partnership SportsMint Media",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWk9wdmFWaVMzOHFSODZFNUlvdTBMdFlpUTdrbVdJNkVuTUFCdzRPRGgyLUNLSi1ZUm9pX0pEYkNmRUNrbE1MQWs2blpHN0VpSl9xa2lfMnY3Nm1MSVFwc2R6TF95UG9VTE1NaW8xSFBhbm5LQTZjdGxNQXNtcnFZX05Ya25QTkpadElPMGhVcnVXdU5yTVVUZ05GN3BkajI4?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWk9wdmFWaVMzOHFSODZFNUlvdTBMdFlpUTdrbVdJNkVuTUFCdzRPRGgyLUNLSi1ZUm9pX0pEYkNmRUNrbE1MQWs2blpHN0VpSl9xa2lfMnY3Nm1MSVFwc2R6TF95UG9VTE1NaW8xSFBhbm5LQTZjdGxNQXNtcnFZX05Ya25QTkpadElPMGhVcnVXdU5yTVVUZ05GN3BkajI4?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-29T09:30:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "维多利亚州板球协会与塔比尔克酒庄合作，发扬维多利亚州传统文化 - SportsMint Media",
+      "excerpt_zh": "维多利亚州板球协会与塔比尔克酒庄合作，发扬维多利亚州传统 SportsMint Media",
+      "summary_zh": "【内容摘要】据SportsMint Media报道：维多利亚州板球协会与塔比尔克酒庄合作，发扬维多利亚州传统文化 - SportsMint Media\n维多利亚州板球协会与塔比尔克酒庄合作，发扬维多利亚州传统 SportsMint Media\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-191fbb9922231342",
@@ -2373,9 +3552,9 @@
       "summary_zh": "【内容摘要】据Travel And Tour World报道：Portugal’s Heritage Stays Connect Travellers With Rural Culture, Food and Wine - Travel And Tour World\nPortugal’s Heritage Stays Connect Travellers With Rural Culture, Food and Wine Travel And Tour World\n（发布时间 2026-12-2\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：葡萄牙。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-57f0ab46bf8bee71",
-      "content_hash": "57f0ab46bf8bee71e1fc4d0437c3de432ec00f2990030abf0b884b4b8c645f3a",
-      "source_id": "src-gnews-champagne",
+      "item_id": "intel-8445f9d11eab6eb2",
+      "content_hash": "8445f9d11eab6eb21b1dbbe5524761a55215ddc554f7a651ee5cf77ffd7ba986",
+      "source_id": "src-gnews-spain-wine",
       "publisher": "Centraal Bureau voor de Statistiek | CBS",
       "title": "Cava overtakes champagne as the most popular sparkling wine - Centraal Bureau voor de Statistiek | CBS",
       "summary_excerpt": "Cava overtakes champagne as the most popular sparkling wine Centraal Bureau voor de Statistiek | CBS",
@@ -2384,7 +3563,7 @@
       "event_at": null,
       "event_at_confidence": null,
       "published_at": "2026-12-29T05:30:00Z",
-      "captured_at": "2026-12-29T17:14:33Z",
+      "captured_at": "2026-12-29T23:34:46Z",
       "language": "en",
       "entities": [
         {
@@ -2397,9 +3576,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "title_zh": "卡瓦酒超越香槟成为最受欢迎的起泡酒 - 荷兰中央统计局 | CBS",
+      "title_zh": "卡瓦酒超越香槟，成为最受欢迎的起泡酒 - 荷兰中央统计局 | CBS",
       "excerpt_zh": "卡瓦酒超越香槟，成为最受欢迎的起泡酒荷兰中央统计局 | CBS",
-      "summary_zh": "【内容摘要】据Centraal Bureau voor de Statistiek | CBS报道：卡瓦酒超越香槟成为最受欢迎的起泡酒 - 荷兰中央统计局 | CBS\n卡瓦酒超越香槟，成为最受欢迎的起泡酒荷兰中央统计局 | CBS\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Centraal Bureau voor de Statistiek | CBS报道：卡瓦酒超越香槟，成为最受欢迎的起泡酒 - 荷兰中央统计局 | CBS\n卡瓦酒超越香槟，成为最受欢迎的起泡酒荷兰中央统计局 | CBS\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-048ae21879f525d0",
@@ -2992,6 +4171,35 @@
       "summary_zh": "【内容摘要】据Vinetur报道：澳大利亚还有多少葡萄酒库存？ - Vinetur\n澳大利亚还有多少葡萄酒库存？ Vinetur\n（发布时间 2026-12-28 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-06e8ed42d001553b",
+      "content_hash": "06e8ed42d001553b84de768f1b279eeb724242f0fb2d630ff73ce88982864564",
+      "source_id": "src-gnews-wine-export",
+      "publisher": "Vinetur",
+      "title": "How much do Americans spend on beer? - Vinetur",
+      "summary_excerpt": "How much do Americans spend on beer? Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVUY0VHNTLVJTbWtTXzMwM0FWOEt5cVh2Um10ZGh5QmNhN0k2RnNGTGZQYUJCWG03QXhnVWdROWJZeEFYMTFfQWE5S3Z3Vl9CV2xuMmk4RUZFc0pWeXZFcVNhRGJvd2xKaGVjWTVlSjNuWllHazZ5bXFOSUJUVjFlTmlDTXoxd0c5NVHSAY8BQVVfeXFMT20td2NxNmdNOHplNG1WUW1jZ0loZzVBR1NXNFEySzM5cHVBWEQ5MXJCUkhqM0RSaHYzaUhYNGQ1WlZyWTFtQ2x0RjlFZnpYcEhNQnhnZVQwVkE4bHh4NGdLSTZwM04tVlVoUC00Vml4OUNVOUYtM2haSWswS1ZVXzdGTm52SzVGWFlJWGRYNmc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVUY0VHNTLVJTbWtTXzMwM0FWOEt5cVh2Um10ZGh5QmNhN0k2RnNGTGZQYUJCWG03QXhnVWdROWJZeEFYMTFfQWE5S3Z3Vl9CV2xuMmk4RUZFc0pWeXZFcVNhRGJvd2xKaGVjWTVlSjNuWllHazZ5bXFOSUJUVjFlTmlDTXoxd0c5NVHSAY8BQVVfeXFMT20td2NxNmdNOHplNG1WUW1jZ0loZzVBR1NXNFEySzM5cHVBWEQ5MXJCUkhqM0RSaHYzaUhYNGQ1WlZyWTFtQ2x0RjlFZnpYcEhNQnhnZVQwVkE4bHh4NGdLSTZwM04tVlVoUC00Vml4OUNVOUYtM2haSWswS1ZVXzdGTm52SzVGWFlJWGRYNmc?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T22:04:21Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-us",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "matched": "American"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "美国人花多少钱在啤酒上？- Vinetur",
+      "excerpt_zh": "美国人花多少钱在啤酒上？Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：美国人花多少钱在啤酒上？- Vinetur\n美国人花多少钱在啤酒上？Vinetur\n（发布时间 2026-12-28 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-03296a78b41a5209",
       "content_hash": "03296a78b41a5209b1406190ba774f9e6501f6be1f0eb429a6343ef3901c2323",
       "source_id": "src-gnews-cn-wine",
@@ -3432,6 +4640,28 @@
       "summary_zh": "【内容摘要】据The Napa Valley Register报道：Season of Giving: Profiles of Napa Valley nonprofits making a difference in our community - The Napa Valley Register\nSeason of Giving: Profiles of Napa Valley nonprofits making a difference in our community The Napa\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-a8099f8e17bbc092",
+      "content_hash": "a8099f8e17bbc0923d8775a15ce7bfefd45bcaa0b14693b41de8c93e288943e4",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "贵州茅台2027年将按季度审查酱香酒配额 - Vinetur",
+      "summary_excerpt": "贵州茅台2027年将按季度审查酱香酒配额 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFhNNFZGRTRlZ0N3V1ZZTWFhWXd6QUVRTWc5LWtvQkpxSGtaNWhxdlNGb2pTWDI2bEh1ZWhuTkVIX3JpNC15Nlc5LUxONXJqaktuMXZzcnZubmxTLWc5aDJCWFRQck5veEg1Q2paUGZxWHJ3OEoyTDM3a0FoOUo4TEd0LXJHb2hiem5oVjF6SzBJSWhTNVZ3NEQ2YWszR0RUNXpCRnIxcFBfbzlaQ21LRG5VT2RHNWxteHRSZExB0gHDAUFVX3lxTFBRSzdDTC0tRUY1a041OTBSLVhUd3RNZ3lMSXlDMGV0dnNWbFJ4ZlFna21fRVpfRkhBNGZER25vTThyTXQwYXR2TFk0VkxJOHZLN0hidXVGai1Qdk9NMUFMOVNGSlNuQ0JKZ3BDQ0FTM3BHdUFGS0VuU29VakgtRENOM2xTZWhBQjdVcUs4M3JhdmZYUGY3ZUpHM2I3Z1dmTE5ReTlaUE1XWk1BeEVPbm5sQ1JZRjZQQ0ZTUWhpbnF4S19sWQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFhNNFZGRTRlZ0N3V1ZZTWFhWXd6QUVRTWc5LWtvQkpxSGtaNWhxdlNGb2pTWDI2bEh1ZWhuTkVIX3JpNC15Nlc5LUxONXJqaktuMXZzcnZubmxTLWc5aDJCWFRQck5veEg1Q2paUGZxWHJ3OEoyTDM3a0FoOUo4TEd0LXJHb2hiem5oVjF6SzBJSWhTNVZ3NEQ2YWszR0RUNXpCRnIxcFBfbzlaQ21LRG5VT2RHNWxteHRSZExB0gHDAUFVX3lxTFBRSzdDTC0tRUY1a041OTBSLVhUd3RNZ3lMSXlDMGV0dnNWbFJ4ZlFna21fRVpfRkhBNGZER25vTThyTXQwYXR2TFk0VkxJOHZLN0hidXVGai1Qdk9NMUFMOVNGSlNuQ0JKZ3BDQ0FTM3BHdUFGS0VuU29VakgtRENOM2xTZWhBQjdVcUs4M3JhdmZYUGY3ZUpHM2I3Z1dmTE5ReTlaUE1XWk1BeEVPbm5sQ1JZRjZQQ0ZTUWhpbnF4S19sWQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T20:16:49Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "贵州茅台2027年将按季度审查酱香酒配额 - Vinetur",
+      "excerpt_zh": "贵州茅台2027年将按季度审查酱香酒配额 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：贵州茅台2027年将按季度审查酱香酒配额 - Vinetur\n贵州茅台2027年将按季度审查酱香酒配额 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-f58238e887d44dae",
       "content_hash": "f58238e887d44dae5cb9eaf1ca07e5a8a290cb2b7b02c9aa37250d306bb27f76",
       "source_id": "src-gnews-wine-market",
@@ -3564,6 +4794,35 @@
       "title_zh": "阿根廷葡萄酒行业组织拟请国会取消强制缴费 - Vinetur",
       "excerpt_zh": "阿根廷葡萄酒行业组织拟请国会取消强制缴费 Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：阿根廷葡萄酒行业组织拟请国会取消强制缴费 - Vinetur\n阿根廷葡萄酒行业组织拟请国会取消强制缴费 Vinetur\n（发布时间 2026-12-28 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-2a9a586a27327c89",
+      "content_hash": "2a9a586a27327c8993ccc2c3d6ce78f6405312fc9b4c28fa95ccd1eb1e13b630",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "意大利传统法起泡酒在本国超市销量按量增长14% - Vinetur",
+      "summary_excerpt": "意大利传统法起泡酒在本国超市销量按量增长14% Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUEw0TGhHQkNwcFoySjlsRlFCUFJCV3J5a2RUdHhCMmFtT1o5QWU0S0JCWl9LY3VfZnU2eTBVcUtLbEpyTElZaExTSE1seHVsMVNvY1ZvR2xsTVVncG0zSG95a09WUS1ZXzN3Y2k4NWhUQWJjZ2hBMEQ0ejRQT0hkdmowaWZNX3VicDJHM0J1UWtISFhKZXZlemp1VTJ3Sm9ERXl0eTc4bThDcW9WM29nNl9uNV80b25GZDBhXzVJcGt3UlhJZW9aOEZ6d2ZzTjlh0gHWAUFVX3lxTFBoaDZPQkVmalF6SHByNmc5dkJKTmRubzRsd2dUVW01QjAwQzRPSWF3bzkxamMtaDF4SjhzRHpBZ1JaMTQtUVd4Q2dBcm5zdE1UOVBxYVIwTllCWEx2SkVWdl9mY1ItU3c2RDdSSU1GaW1WUmJzNWVVN3ZWaXIxazNLRzN5UlhpMVN0c3NqaVdzTk45TXhLUlplMV9peWpSeUJlSmFkdUNycTdNUW04YnYtWGlYWlh0TjVyYkNRVXhmRGhEUjhVZXVPUW4yX1J6NS1VUERfb0E?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUEw0TGhHQkNwcFoySjlsRlFCUFJCV3J5a2RUdHhCMmFtT1o5QWU0S0JCWl9LY3VfZnU2eTBVcUtLbEpyTElZaExTSE1seHVsMVNvY1ZvR2xsTVVncG0zSG95a09WUS1ZXzN3Y2k4NWhUQWJjZ2hBMEQ0ejRQT0hkdmowaWZNX3VicDJHM0J1UWtISFhKZXZlemp1VTJ3Sm9ERXl0eTc4bThDcW9WM29nNl9uNV80b25GZDBhXzVJcGt3UlhJZW9aOEZ6d2ZzTjlh0gHWAUFVX3lxTFBoaDZPQkVmalF6SHByNmc5dkJKTmRubzRsd2dUVW01QjAwQzRPSWF3bzkxamMtaDF4SjhzRHpBZ1JaMTQtUVd4Q2dBcm5zdE1UOVBxYVIwTllCWEx2SkVWdl9mY1ItU3c2RDdSSU1GaW1WUmJzNWVVN3ZWaXIxazNLRzN5UlhpMVN0c3NqaVdzTk45TXhLUlplMV9peWpSeUJlSmFkdUNycTdNUW04YnYtWGlYWlh0TjVyYkNRVXhmRGhEUjhVZXVPUW4yX1J6NS1VUERfb0E?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T19:42:42Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "意大利"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "意大利传统法起泡酒在本国超市销量按量增长14% - Vinetur",
+      "excerpt_zh": "意大利传统法起泡酒在本国超市销量按量增长14% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：意大利传统法起泡酒在本国超市销量按量增长14% - Vinetur\n意大利传统法起泡酒在本国超市销量按量增长14% Vinetur\n（发布时间 2026-12-28 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-1e1d6e9a8ed36e29",
@@ -3789,6 +5048,41 @@
       "summary_zh": "【内容摘要】据ABC News - Breaking News, Latest News and Videos报道：将水果冷冻，调制出浓郁欢庆的香槟潘趣酒 - ABC News - 最新消息、头条新闻和视频\n将水果冷冻，调制出浓郁喜庆的香槟潘趣酒 ABC News - 最新新闻、头条新闻和视频\n（发布时间 2026-12-28 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-60e5899097484b70",
+      "content_hash": "60e5899097484b708c1fea29af877760afa353cf695912d4e7cc039db2255c72",
+      "source_id": "src-gnews-napa",
+      "publisher": "The Napa Valley Register",
+      "title": "California bans child marriage as new law takes effect, culminating decade-long push - The Napa Valley Register",
+      "summary_excerpt": "California bans child marriage as new law takes effect, culminating decade-long push The Napa Valley Register",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQS2VoTzJEMWktYWhVSU5uVkkweGUzblVSOHhyMy1KUlF0bXVxcXd4NU1ocllONWg5QzZBamYxbzVKRkhtcXNEMWhMVWIwQzZpLUQwRlp5THV4QjBUQlhUQjdnZ1V4SFJaODFSQm1UNGdFTHVNbXF2NHptZGNwVnRwY2NUT3hUcWs3eTdLd0RFaFBXTWR5U1RoVm9rMzBhZmhLUmxUcU5UNEpqZ28zX3lCcmJjZWxVRWZ5QXFNd3dQQW5hOW5xRjhobTViYmRGNjMweWVwV2JrSTUyX0JPZlAzaDJPQVc0eUMySFJyanZYZzBJbTZHMGx4VFQtRzJwSlZXd1NndEQycDJEUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQS2VoTzJEMWktYWhVSU5uVkkweGUzblVSOHhyMy1KUlF0bXVxcXd4NU1ocllONWg5QzZBamYxbzVKRkhtcXNEMWhMVWIwQzZpLUQwRlp5THV4QjBUQlhUQjdnZ1V4SFJaODFSQm1UNGdFTHVNbXF2NHptZGNwVnRwY2NUT3hUcWs3eTdLd0RFaFBXTWR5U1RoVm9rMzBhZmhLUmxUcU5UNEpqZ28zX3lCcmJjZWxVRWZ5QXFNd3dQQW5hOW5xRjhobTViYmRGNjMweWVwV2JrSTUyX0JPZlAzaDJPQVc0eUMySFJyanZYZzBJbTZHMGx4VFQtRzJwSlZXd1NndEQycDJEUQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T17:00:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa Valley"
+        },
+        {
+          "id": "region-california",
+          "name_zh": "加利福尼亚",
+          "name_en": "California",
+          "matched": "California"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "加利福尼亚州新法生效，禁止童婚，历时十年的推动终于取得成果——《纳帕谷纪事报》",
+      "excerpt_zh": "随着新法律的生效，加利福尼亚州禁止童婚，这是长达十年的推动运动的巅峰之作。《纳帕谷纪事报》",
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：加利福尼亚州新法生效，禁止童婚，历时十年的推动终于取得成果——《纳帕谷纪事报》\n随着新法律的生效，加利福尼亚州禁止童婚，这是长达十年的推动运动的巅峰之作。《纳帕谷纪事报》\n（发布时间 2026-12-28 · 涉及 纳帕谷、加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-b45add6d16f1f073",
       "content_hash": "b45add6d16f1f0734dc4206711841300b96a0974467c9d279b62524966869f80",
       "source_id": "src-gnews-france-wine",
@@ -3883,6 +5177,35 @@
       "summary_zh": "【内容摘要】据NewsBreak: Local News & Alerts报道：据报道，Gordon Ramsay的餐厅对零售价为664美元的葡萄酒收取超过7000美元的费用 - NewsBreak：本地新闻和快讯\n戈登·拉姆齐的餐厅将零售价为664美元的葡萄酒以超过7000美元的价格出售——NewsBreak报道：本地新闻与资讯\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。 内容类型：研究报告或数据分析，适合深度阅读。"
     },
     {
+      "item_id": "intel-691664f1208307d7",
+      "content_hash": "691664f1208307d70a814fa5fd502415ec4cd7f3471e5991ced7bbd8691d92ae",
+      "source_id": "src-gnews-napa",
+      "publisher": "The Napa Valley Register",
+      "title": "New year, steady home: Simple steps to prep your home for 2027 weather - The Napa Valley Register",
+      "summary_excerpt": "New year, steady home: Simple steps to prep your home for 2027 weather The Napa Valley Register",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOenJNYUdEdTctMlh6TlpfUzlNbmwwUlFuLUxZZGxad0FWNDJKRGNWZEVTSkdpVGNnWUVYN0tXRjltZ29QbmQyUXhiVzRJTTl2cmpJWUxlMU1pd09mMXh2WmxjUXU5N1J3Q2lJS1paT3ktdFRxTUxzZ1dzMnZ6SnJDRkxwYTVxVWhOSHI5Si1IMGxEWkFKT05xakZFT2x5YTdXeXdtU1RpT1Zia09pNGw0MERxM2RZTVdDZGtCRFFoNlVmTUZyVTBEV3IwUVgtam5xZll5Z3VjRWpKOThGeHhYZXpCWEN0YXZMQWQxQ21FQ0xfY1ZhQTlLYk81bE5FblZ0Q01VX1lfWnFWSDAxb19SdmxzMTA5dHpEYXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOenJNYUdEdTctMlh6TlpfUzlNbmwwUlFuLUxZZGxad0FWNDJKRGNWZEVTSkdpVGNnWUVYN0tXRjltZ29QbmQyUXhiVzRJTTl2cmpJWUxlMU1pd09mMXh2WmxjUXU5N1J3Q2lJS1paT3ktdFRxTUxzZ1dzMnZ6SnJDRkxwYTVxVWhOSHI5Si1IMGxEWkFKT05xakZFT2x5YTdXeXdtU1RpT1Zia09pNGw0MERxM2RZTVdDZGtCRFFoNlVmTUZyVTBEV3IwUVgtam5xZll5Z3VjRWpKOThGeHhYZXpCWEN0YXZMQWQxQ21FQ0xfY1ZhQTlLYk81bE5FblZ0Q01VX1lfWnFWSDAxb19SdmxzMTA5dHpEYXc?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T16:01:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa Valley"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "新的一年，稳固的家：为2027年的天气为您的家做好准备的简单步骤 - 《纳帕谷纪事报》",
+      "excerpt_zh": "新的一年，稳固的家：为2027年的天气为您的家做好准备的简单步骤《纳帕谷纪事报》",
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：新的一年，稳固的家：为2027年的天气为您的家做好准备的简单步骤 - 《纳帕谷纪事报》\n新的一年，稳固的家：为2027年的天气为您的家做好准备的简单步骤《纳帕谷纪事报》\n（发布时间 2026-12-28 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-b5e29d323ae654c1",
       "content_hash": "b5e29d323ae654c170f2f658267123245eb9c3adf029ea1474032fe1febc1d56",
       "source_id": "src-gnews-napa",
@@ -3930,6 +5253,28 @@
       "sample": false,
       "title_zh": "Top 5 issues that impacted Niagara’s wine industry in 2026 - Niagara This Week",
       "summary_zh": "【内容摘要】据Niagara This Week报道：Top 5 issues that impacted Niagara’s wine industry in 2026 - Niagara This Week\nTop 5 issues that impacted Niagara’s wine industry in 2026 Niagara This Week\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-b3740127af536235",
+      "content_hash": "b3740127af536235d9d953a1e9c9715fecb2ffb2eeee03a38b904be66207bc29",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "吉尔吉斯斯坦国产包装啤酒消费税收入未达预算目标，差额为7430万索姆 - Vinetur",
+      "summary_excerpt": "吉尔吉斯斯坦国产包装啤酒消费税收入未达预算目标，差额为7430万索姆 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZENlY1ZmbGVQVUxzSGpQNTJXMXp4NjVjLWlsaVVzb3hpQ1BlTUdmQ3J0RU9yRFNvSUo2bTNHcHJxVERmRUhnMmxfR2NYZThjN3RZdzZaMjBrYmpvQ2VoNFN4eDJjR19vUU9IVlJsQ1d2R0hJSWd2SzdJLTBWZ01Sd05RLUEwNU1EZmJudVJKOTFpUk9lTTk2Wlg3OG9SOFlpRXhLM1ZUdnNmeFh0Z1NWUHNtRC1lcWxXbTJ1ME9HbnJwbHJKcmZoZS1B0gHPAUFVX3lxTE1mRmxQRFYxb1VRSlMxY2tZMzFUUEdmRHRKcXpMWldzQ2Q1aC1vb2o0MFp1ZGxUNkFDZjF4WWp1M0dwZy11c1VCNlk0Q1NIX3BvdGotak5rOVhMOG1lNk9aZWFHOG1tZEZmMkJuQjladXJ1Y0JBNFkwMW1hMk1vYkdWdVYycUw2ME9rUnVPeDhadUJNcUxTSW9kTWJGdm9tMDRsOURmOWxoSEd5dkhmYTBPb1JSTTFzUGVtT0xmcEF2NFgta0ItTXl1Rlh6SFNpQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZENlY1ZmbGVQVUxzSGpQNTJXMXp4NjVjLWlsaVVzb3hpQ1BlTUdmQ3J0RU9yRFNvSUo2bTNHcHJxVERmRUhnMmxfR2NYZThjN3RZdzZaMjBrYmpvQ2VoNFN4eDJjR19vUU9IVlJsQ1d2R0hJSWd2SzdJLTBWZ01Sd05RLUEwNU1EZmJudVJKOTFpUk9lTTk2Wlg3OG9SOFlpRXhLM1ZUdnNmeFh0Z1NWUHNtRC1lcWxXbTJ1ME9HbnJwbHJKcmZoZS1B0gHPAUFVX3lxTE1mRmxQRFYxb1VRSlMxY2tZMzFUUEdmRHRKcXpMWldzQ2Q1aC1vb2o0MFp1ZGxUNkFDZjF4WWp1M0dwZy11c1VCNlk0Q1NIX3BvdGotak5rOVhMOG1lNk9aZWFHOG1tZEZmMkJuQjladXJ1Y0JBNFkwMW1hMk1vYkdWdVYycUw2ME9rUnVPeDhadUJNcUxTSW9kTWJGdm9tMDRsOURmOWxoSEd5dkhmYTBPb1JSTTFzUGVtT0xmcEF2NFgta0ItTXl1Rlh6SFNpQQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T15:33:40Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "吉尔吉斯斯坦国产包装啤酒消费税收入未达预算目标，差额为7430万索姆 - Vinetur",
+      "excerpt_zh": "吉尔吉斯斯坦国产包装啤酒消费税收入未达预算目标，差额为7430万索姆 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：吉尔吉斯斯坦国产包装啤酒消费税收入未达预算目标，差额为7430万索姆 - Vinetur\n吉尔吉斯斯坦国产包装啤酒消费税收入未达预算目标，差额为7430万索姆 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-423bf3e4431b37f5",
@@ -4240,9 +5585,9 @@
       "summary_zh": "【内容摘要】据ABS-CBN报道：Great quality substitutes for the iconic French wines you can’t afford - ABS-CBN\nGreat quality substitutes for the iconic French wines you can’t afford ABS-CBN\n（发布时间 2026-12-28 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-6086567b646e449f",
-      "content_hash": "6086567b646e449f0652a792f4f48848101a4211b5f0effb17d08009f51b2a9f",
-      "source_id": "src-gnews-france-wine",
+      "item_id": "intel-81d8a302a537bd47",
+      "content_hash": "81d8a302a537bd47f24e3f93adef37c3717754ff80c5ae8b64e6fa94435af525",
+      "source_id": "src-gnews-chile-wine",
       "publisher": "Vinetur",
       "title": "27% of Adults Under 30 in France Say They Never Drink Wine, Survey Finds - Vinetur",
       "summary_excerpt": "27% of Adults Under 30 in France Say They Never Drink Wine, Survey Finds Vinetur",
@@ -4251,7 +5596,7 @@
       "event_at": null,
       "event_at_confidence": null,
       "published_at": "2026-12-28T15:09:34Z",
-      "captured_at": "2026-12-29T17:14:33Z",
+      "captured_at": "2026-12-29T23:34:46Z",
       "language": "en",
       "entities": [
         {
@@ -4264,9 +5609,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "title_zh": "调查显示，法国30岁以下成年人中有27%表示从不饮用葡萄酒 - Vinetur",
-      "excerpt_zh": "一项调查发现，法国30岁以下成年人中有27%表示从不饮用葡萄酒——Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：调查显示，法国30岁以下成年人中有27%表示从不饮用葡萄酒 - Vinetur\n一项调查发现，法国30岁以下成年人中有27%表示从不饮用葡萄酒——Vinetur\n（发布时间 2026-12-28 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。 内容类型：研究报告或数据分析，适合深度阅读。"
+      "title_zh": "调查显示，27% 的法国 30 岁以下成年人表示从不饮用葡萄酒 - Vinetur",
+      "excerpt_zh": "一项调查发现，法国30岁以下成年人中有27%表示他们从不喝葡萄酒——Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：调查显示，27% 的法国 30 岁以下成年人表示从不饮用葡萄酒 - Vinetur\n一项调查发现，法国30岁以下成年人中有27%表示他们从不喝葡萄酒——Vinetur\n（发布时间 2026-12-28 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。 内容类型：研究报告或数据分析，适合深度阅读。"
     },
     {
       "item_id": "intel-2963323ea1ce4153",
@@ -4833,6 +6178,35 @@
       "summary_zh": "【内容摘要】据Vinetur报道：贵州茅台将2027年经销商最高佣金率上调至8% - Vinetur\n贵州茅台将2027年经销商最高佣金率上调至8% Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-ea6b972b01264d81",
+      "content_hash": "ea6b972b01264d816d6302961cde3f48349c6d010614d52bcddc4bdbb9ff0783",
+      "source_id": "src-gnews-cn-wine-market",
+      "publisher": "Vinetur",
+      "title": "美国2026年收官：爱尔兰威士忌仍面临10%关税 - Vinetur",
+      "summary_excerpt": "美国2026年收官：爱尔兰威士忌仍面临10%关税 Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVmFYQ3Raa1ZVcFZWTGtZZHdTaXhaMW5qQWhwNjNGVU9xbjUta3QwU09XXy1LQmR6Q0lqQkUxaDNhek5mcUtvTjJmanduRlN5c0wwc1A4NUV3aDdFd042aGVWSWhWU2VqaE5mNTMxcWNrLURLcWFvZ0M5MGkyanFyd3VucV80dFRvczZkLXVsNFo3Z194UWhucFg2S2dKSVRpWHJHaVNwWDh3cVVYUURuY080RnHSAboBQVVfeXFMTnhfRTYtcG9HS0xMVXNoVlNiT3VZYThYVGlJd0s3NGFpbkRPX1Q3SXZjS2lSZ3RyOWl2Q2dVMGpnZ1pwZTFxajRNWDhPenNXU0piR3I4TXpUWWlzZ0stRUpSNTVwcXNXTUxkdDVvYVFsUDVzTTFQcUdEZE9QT0ptR0d1eHBTV2NxRkw4OUgxelFjM0QyUmtwejA5MlVEbTVLYjE3WkwxME9FMkstNkNISzNrZnBQQnBUZUdR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVmFYQ3Raa1ZVcFZWTGtZZHdTaXhaMW5qQWhwNjNGVU9xbjUta3QwU09XXy1LQmR6Q0lqQkUxaDNhek5mcUtvTjJmanduRlN5c0wwc1A4NUV3aDdFd042aGVWSWhWU2VqaE5mNTMxcWNrLURLcWFvZ0M5MGkyanFyd3VucV80dFRvczZkLXVsNFo3Z194UWhucFg2S2dKSVRpWHJHaVNwWDh3cVVYUURuY080RnHSAboBQVVfeXFMTnhfRTYtcG9HS0xMVXNoVlNiT3VZYThYVGlJd0s3NGFpbkRPX1Q3SXZjS2lSZ3RyOWl2Q2dVMGpnZ1pwZTFxajRNWDhPenNXU0piR3I4TXpUWWlzZ0stRUpSNTVwcXNXTUxkdDVvYVFsUDVzTTFQcUdEZE9QT0ptR0d1eHBTV2NxRkw4OUgxelFjM0QyUmtwejA5MlVEbTVLYjE3WkwxME9FMkstNkNISzNrZnBQQnBUZUdR?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T14:27:23Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-us",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "matched": "美国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "美国2026年收官：爱尔兰威士忌仍面临10%关税 - Vinetur",
+      "excerpt_zh": "美国2026年收官：爱尔兰威士忌仍面临10%关税 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：美国2026年收官：爱尔兰威士忌仍面临10%关税 - Vinetur\n美国2026年收官：爱尔兰威士忌仍面临10%关税 Vinetur\n（发布时间 2026-12-28 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-4625eff72ede285e",
       "content_hash": "4625eff72ede285efc085dcaae7c7f5004bc932c5787548577ccd7cd7bcd17b4",
       "source_id": "src-gnews-cn-winery",
@@ -5195,9 +6569,38 @@
       "summary_zh": "【内容摘要】据Vinetur报道：在英国试图减少饮酒的成年人中，圣诞节期间饮酒量增加约30% - Vinetur\n在英国成年人中，试图减少饮酒的人在圣诞节期间饮酒量增加了约30% Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-02cf6a96994360f7",
-      "content_hash": "02cf6a96994360f75a403088d1faa0c6115a84283a1a6db76c9c772d7c788bc5",
-      "source_id": "src-gnews-bordeaux",
+      "item_id": "intel-66dcd0c227260666",
+      "content_hash": "66dcd0c2272606668f1c6aeb60128c42c593ddb067715ab75a4241abc613ed96",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "美国批发商预计2027年烈酒出货量将下降3.58% - Vinetur",
+      "summary_excerpt": "美国批发商预计2027年烈酒出货量将下降3.58% Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3R3ZDZKQjdIdmNydWp6ektTVmxoaS1DT0VnZVQtZXNHc1psbll4X240TXFCc2RKVmk5a1QwQV8xazNFdHZ1RWI1bThpSTZXWllobUxhNGpZOGtmX0R6TERDUlhtbGkxS0EzaEpoMUpJY2tsVEkxUnFWSU5Ob04ycW91TnZHMVRfZzJxeGZOdF80WUp3YWdTS3dHOURfcFUtWUNIU0Q4Z0ZDd9IBrwFBVV95cUxOcGpQMDFFSWhNdjljeVM0XzMzMWJnYmNDNk9Rek9zRzROSkp1MFdJa2dJNFUwdkM3VEJXTlM2QkVlbXdHcFhEY2ZITHBSbE9rYnJOMUNudkhkRnhUNTdvQzdOaFpNaDRqRzcyT29DTE85ajhmUVlycjdOcTFJY01fY01qQUE0ZUpRVWJuVmZDeC1rLWNhNENjQTBuRjhQa1pVN1JubDUyMzByVFcwSGU0?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3R3ZDZKQjdIdmNydWp6ektTVmxoaS1DT0VnZVQtZXNHc1psbll4X240TXFCc2RKVmk5a1QwQV8xazNFdHZ1RWI1bThpSTZXWllobUxhNGpZOGtmX0R6TERDUlhtbGkxS0EzaEpoMUpJY2tsVEkxUnFWSU5Ob04ycW91TnZHMVRfZzJxeGZOdF80WUp3YWdTS3dHOURfcFUtWUNIU0Q4Z0ZDd9IBrwFBVV95cUxOcGpQMDFFSWhNdjljeVM0XzMzMWJnYmNDNk9Rek9zRzROSkp1MFdJa2dJNFUwdkM3VEJXTlM2QkVlbXdHcFhEY2ZITHBSbE9rYnJOMUNudkhkRnhUNTdvQzdOaFpNaDRqRzcyT29DTE85ajhmUVlycjdOcTFJY01fY01qQUE0ZUpRVWJuVmZDeC1rLWNhNENjQTBuRjhQa1pVN1JubDUyMzByVFcwSGU0?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T13:37:11Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-us",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "matched": "美国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "美国批发商预计2027年烈酒出货量将下降3.58% - Vinetur",
+      "excerpt_zh": "美国批发商预计2027年烈酒出货量将下降3.58% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：美国批发商预计2027年烈酒出货量将下降3.58% - Vinetur\n美国批发商预计2027年烈酒出货量将下降3.58% Vinetur\n（发布时间 2026-12-28 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-9817b4e37cde27a4",
+      "content_hash": "9817b4e37cde27a48b64960070964bdb412e6778870455bc05672fb4b82a6a75",
+      "source_id": "src-gnews-france-wine",
       "publisher": "Vinetur",
       "title": "French Wine Producers’ Inventories Fell 9% in a Year - Vinetur",
       "summary_excerpt": "French Wine Producers’ Inventories Fell 9% in a Year Vinetur",
@@ -5206,7 +6609,7 @@
       "event_at": null,
       "event_at_confidence": null,
       "published_at": "2026-12-28T13:33:15Z",
-      "captured_at": "2026-12-29T17:14:33Z",
+      "captured_at": "2026-12-29T23:34:46Z",
       "language": "en",
       "entities": [
         {
@@ -5220,8 +6623,8 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "法国葡萄酒生产商的库存一年内下降了9% - Vinetur",
-      "excerpt_zh": "法国葡萄酒生产商的库存一年内下降了9% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：法国葡萄酒生产商的库存一年内下降了9% - Vinetur\n法国葡萄酒生产商的库存一年内下降了9% Vinetur\n（发布时间 2026-12-28 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "excerpt_zh": "法国葡萄酒生产商的库存量在一年内下降了9% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：法国葡萄酒生产商的库存一年内下降了9% - Vinetur\n法国葡萄酒生产商的库存量在一年内下降了9% Vinetur\n（发布时间 2026-12-28 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-a057581780dbb914",
@@ -5330,6 +6733,35 @@
       "summary_zh": "【内容摘要】据Vinetur报道：U.K. Trade Group Expects Nearly 20 Million Pints of No- and Low-Alcohol Beer to Be Poured in January 2027 - Vinetur\nU.K. Trade Group Expects Nearly 20 Million Pints of No- and Low-Alcohol Beer to Be Poured in January 2027 Vinetur\n（发布\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-7e6321cb98ba7e03",
+      "content_hash": "7e6321cb98ba7e03860bd267c7b238e5cbef1f6ba7c78bbd6608460246077db1",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "圣诞节前一周美国啤酒销售额下滑6.4% - Vinetur",
+      "summary_excerpt": "圣诞节前一周美国啤酒销售额下滑6.4% Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzNNeEdvVXhOV2RmeVRnWmRwMkxWODRQbWxEMzlyeG9rZ3lkaG4yRjNfYXhVWTQxRTZTa1JHUkVHMjdWNmw1RVNSaUs2Z1NqS29lU3JaZjJ1cl9NUVVHQW81aVNoTkUyWW9vcGpXVTNFMXRGY3loT3daRDhRZEdhOFhNQW5LeWl1aGs3NFlESXB4ZU1lcGo2dndqM3B5QdIBowFBVV95cUxPS0x5MC1ncnQ5V09ZdFY4WXZVZTVWSDdIZTJMYVdjdVc3Zk04YklYZmZlR3haVlYxaWp6aW9PeldfR01uZjJNZTVSNWdOc3BuSEhPd3J5bVQzVTZkbkw2bk16UmhJYXpzRUgxcXJkcnNiSTBTNHh2bkRJbXlhaFZQM3NfY2ZzZi1SN0RUbkxDakhxcURMQm9tWXJlYUd0UVFkX2hZ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzNNeEdvVXhOV2RmeVRnWmRwMkxWODRQbWxEMzlyeG9rZ3lkaG4yRjNfYXhVWTQxRTZTa1JHUkVHMjdWNmw1RVNSaUs2Z1NqS29lU3JaZjJ1cl9NUVVHQW81aVNoTkUyWW9vcGpXVTNFMXRGY3loT3daRDhRZEdhOFhNQW5LeWl1aGs3NFlESXB4ZU1lcGo2dndqM3B5QdIBowFBVV95cUxPS0x5MC1ncnQ5V09ZdFY4WXZVZTVWSDdIZTJMYVdjdVc3Zk04YklYZmZlR3haVlYxaWp6aW9PeldfR01uZjJNZTVSNWdOc3BuSEhPd3J5bVQzVTZkbkw2bk16UmhJYXpzRUgxcXJkcnNiSTBTNHh2bkRJbXlhaFZQM3NfY2ZzZi1SN0RUbkxDakhxcURMQm9tWXJlYUd0UVFkX2hZ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T13:29:08Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-us",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "matched": "美国"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "圣诞节前一周美国啤酒销售额下滑6.4% - Vinetur",
+      "excerpt_zh": "圣诞节前一周美国啤酒销售额下滑6.4% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：圣诞节前一周美国啤酒销售额下滑6.4% - Vinetur\n圣诞节前一周美国啤酒销售额下滑6.4% Vinetur\n（发布时间 2026-12-28 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-09d56d3576106006",
       "content_hash": "09d56d357610600687d243eb4a03589c179ff9410120a11a4a94ab52895ba56c",
       "source_id": "src-gnews-cn-winery",
@@ -5350,6 +6782,35 @@
       "title_zh": "LiSignori将2025年份维蒙蒂诺定为酒庄旗舰酒款 - Vinetur",
       "excerpt_zh": "LiSignori将2025年份维蒙蒂诺定为酒庄旗舰酒款 Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：LiSignori将2025年份维蒙蒂诺定为酒庄旗舰酒款 - Vinetur\nLiSignori将2025年份维蒙蒂诺定为酒庄旗舰酒款 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-7168500e915d8029",
+      "content_hash": "7168500e915d80299b63b751cc07535c92010898904fc787d5c4aa3476211d34",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "日本温泉住宿跨年夜报价较普通周六高出53% - Vinetur",
+      "summary_excerpt": "日本温泉住宿跨年夜报价较普通周六高出53% Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ0ZSQ3JNTWhfcWV4U0lTcWRNRzN0bUNGdVcxZjNPTm93M3dRY2FhWmFpNXZOeXNJa0RzNEJoLXZqbUd5eFRBUkEwX096UjREV3lmQ3VUZVZwdzRHZGZqYldsRHc5Q2hHOGhNSGdvU1g0NXV1cnVEMzIzeUhEUFdNVDlfUk5ycmhINFlpVG5ud1FCN1hGQkVEbHo4dGVIUDZ6Sml4bzhqSDZRWFBtdDJsRV9YajVyd3dZMmcyeEpuTTc4c1JzRTY1NEdWSdIB0AFBVV95cUxNdWt3T2dvcm1mVE8weGZweXU3ZGpvRzdxc3NZVHZmUXB3YXRFeGQ1ZXZUSlU0M3FxZVdjMmYwZkpONzJmQ19HbUhsTUI5ZTQtc0tiSUI4VGRhbFN3RXlkbG9xc0R1WXBKM1RhbUZmdEpQc2JwRUl6OENoVG02MWhPLWVLM09RTXB2cnhkM1NwOE1BZVpuRFE4T2tIZWlHdGdGMV9ZaTNydUpCWWh1ZkJIVTZqVjNIcXhxTTRWYmM4cWhtUlpQbDJzYzNvSVdxY0hZ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ0ZSQ3JNTWhfcWV4U0lTcWRNRzN0bUNGdVcxZjNPTm93M3dRY2FhWmFpNXZOeXNJa0RzNEJoLXZqbUd5eFRBUkEwX096UjREV3lmQ3VUZVZwdzRHZGZqYldsRHc5Q2hHOGhNSGdvU1g0NXV1cnVEMzIzeUhEUFdNVDlfUk5ycmhINFlpVG5ud1FCN1hGQkVEbHo4dGVIUDZ6Sml4bzhqSDZRWFBtdDJsRV9YajVyd3dZMmcyeEpuTTc4c1JzRTY1NEdWSdIB0AFBVV95cUxNdWt3T2dvcm1mVE8weGZweXU3ZGpvRzdxc3NZVHZmUXB3YXRFeGQ1ZXZUSlU0M3FxZVdjMmYwZkpONzJmQ19HbUhsTUI5ZTQtc0tiSUI4VGRhbFN3RXlkbG9xc0R1WXBKM1RhbUZmdEpQc2JwRUl6OENoVG02MWhPLWVLM09RTXB2cnhkM1NwOE1BZVpuRFE4T2tIZWlHdGdGMV9ZaTNydUpCWWh1ZkJIVTZqVjNIcXhxTTRWYmM4cWhtUlpQbDJzYzNvSVdxY0hZ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T13:25:06Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [
+        {
+          "id": "country-japan",
+          "name_zh": "日本",
+          "name_en": "Japan",
+          "matched": "日本"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "日本温泉住宿跨年夜报价较普通周六高出53% - Vinetur",
+      "excerpt_zh": "日本温泉住宿跨年夜报价较普通周六高出53% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：日本温泉住宿跨年夜报价较普通周六高出53% - Vinetur\n日本温泉住宿跨年夜报价较普通周六高出53% Vinetur\n（发布时间 2026-12-28 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-51cff8ea787f5fc5",
@@ -5416,6 +6877,34 @@
       "summary_zh": "【内容摘要】据Vinetur报道：Restaurant Prices in Tokyo’s 23 Wards Rose 4.5% in December From a Year Earlier - Vinetur\nRestaurant Prices in Tokyo’s 23 Wards Rose 4.5% in December From a Year Earlier Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-6c6f08d137dbfc62",
+      "content_hash": "6c6f08d137dbfc627b2f7a80e52d1ae003f016285522df150eed1a96254cb732",
+      "source_id": "src-gnews-napa",
+      "publisher": "The Napa Valley Register",
+      "title": "Teeing Up for Wishes with Topgolf - The Napa Valley Register",
+      "summary_excerpt": "Teeing Up for Wishes with Topgolf The Napa Valley Register",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMFdWZXRvNDd2aDdPRmhha1dtcHZ0eWpBQTdnSE0xQnNBeHVVSjgtQ3BLUlh3cGVQRG1MV3RKelZpX2tYcmhPMW9CX1pNZjVJM3o4YXpYLVRlMXVGbjR4NlVKUThEeUh3SDlUSnIxVVVmMUpPLTJJQnZoQmpOYWg4aExENnlDX015akZjYXJldXNaMzJHQXNZYU1WcExtQ3lnWjV0Sjc1UFNBUlBPNlpkYkFlQmZZWGJhMGdDMGdXQk14d3RWc1YyUTlCOVNNelNxUVh2a3hB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMFdWZXRvNDd2aDdPRmhha1dtcHZ0eWpBQTdnSE0xQnNBeHVVSjgtQ3BLUlh3cGVQRG1MV3RKelZpX2tYcmhPMW9CX1pNZjVJM3o4YXpYLVRlMXVGbjR4NlVKUThEeUh3SDlUSnIxVVVmMUpPLTJJQnZoQmpOYWg4aExENnlDX015akZjYXJldXNaMzJHQXNZYU1WcExtQ3lnWjV0Sjc1UFNBUlBPNlpkYkFlQmZZWGJhMGdDMGdXQk14d3RWc1YyUTlCOVNNelNxUVh2a3hB?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T13:01:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-napa-valley",
+          "name_zh": "纳帕谷",
+          "name_en": "Napa Valley",
+          "matched": "Napa Valley"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "Teeing Up for Wishes with Topgolf - The Napa Valley Register",
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Teeing Up for Wishes with Topgolf - The Napa Valley Register\nTeeing Up for Wishes with Topgolf The Napa Valley Register\n（发布时间 2026-12-28 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-8b676fdccbdf87f1",
       "content_hash": "8b676fdccbdf87f18e554e962376c77bf987e095f268e997e97995e9ad49b477",
       "source_id": "src-gnews-napa",
@@ -5464,6 +6953,28 @@
       "sample": false,
       "title_zh": "India Agrees to Cut Tariffs on European Union Wine to 20% or 30% - Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：India Agrees to Cut Tariffs on European Union Wine to 20% or 30% - Vinetur\nIndia Agrees to Cut Tariffs on European Union Wine to 20% or 30% Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-2ba772eb44fe4620",
+      "content_hash": "2ba772eb44fe46202699efa6d512c51e50c40b69d3868bb490029cb5db8e7dd6",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "Vinetur",
+      "title": "四星级和五星级酒店在俄罗斯国内跟团游预订中的占比升至39.3% - Vinetur",
+      "summary_excerpt": "四星级和五星级酒店在俄罗斯国内跟团游预订中的占比升至39.3% Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSlZZUE5RbENDdzJHRkdqSjZJQ042aVRSOXJkU0pTdEpyTHRGd1NJamw4eHYzUFF1NktlTklieURncV9fYmN6ZEtJbG1XNk5iaTktdTJKT2poc3o2V21ad056eDRnUE16bGxWcHROdGNHTndxMXFwV1JZYkFnRVVPUFo4UGhEazBRZzBuTHh1bTFqbW53cEtTVXNCU1Y4UTBLenJlbWxvMm5JaGlCRjNVVHFkZmJTZ2lsREJhQ2xwU1B4VFV4LW85XzV4WVB3SUZWMFd4eNIB2gFBVV95cUxNWnRMWml6NnR6YnQwRUx3RnNyZTRqRkxyWTZqSnVEUzBoNWM3V1Y3N3RjZFMzT240WFVjUC1rLUlMNXU5Y0didzhwNHB3YjJpNUVVYUlzZWtvLTRpbFc2d1E4LUtlQlI2VEg3ZUw1S0VnYjZTOWowU2t5UDJHQTdNMFgtRE9fbFZvaG9RMmtBTkhqR3hNcVU0Q1NfVUxjVjVxZ2FNZS1jZ2t3ak4zcjJLZTRBZHhfNUFRNUdSd3BySFdvMHlpT1VKSE9ackZaLXJiSTloaHhuR0hmQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSlZZUE5RbENDdzJHRkdqSjZJQ042aVRSOXJkU0pTdEpyTHRGd1NJamw4eHYzUFF1NktlTklieURncV9fYmN6ZEtJbG1XNk5iaTktdTJKT2poc3o2V21ad056eDRnUE16bGxWcHROdGNHTndxMXFwV1JZYkFnRVVPUFo4UGhEazBRZzBuTHh1bTFqbW53cEtTVXNCU1Y4UTBLenJlbWxvMm5JaGlCRjNVVHFkZmJTZ2lsREJhQ2xwU1B4VFV4LW85XzV4WVB3SUZWMFd4eNIB2gFBVV95cUxNWnRMWml6NnR6YnQwRUx3RnNyZTRqRkxyWTZqSnVEUzBoNWM3V1Y3N3RjZFMzT240WFVjUC1rLUlMNXU5Y0didzhwNHB3YjJpNUVVYUlzZWtvLTRpbFc2d1E4LUtlQlI2VEg3ZUw1S0VnYjZTOWowU2t5UDJHQTdNMFgtRE9fbFZvaG9RMmtBTkhqR3hNcVU0Q1NfVUxjVjVxZ2FNZS1jZ2t3ak4zcjJLZTRBZHhfNUFRNUdSd3BySFdvMHlpT1VKSE9ackZaLXJiSTloaHhuR0hmQQ?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T12:59:03Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "四星级和五星级酒店在俄罗斯国内跟团游预订中的占比升至39.3% - Vinetur",
+      "excerpt_zh": "四星级和五星级酒店在俄罗斯国内跟团游预订中的占比升至39.3% Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：四星级和五星级酒店在俄罗斯国内跟团游预订中的占比升至39.3% - Vinetur\n四星级和五星级酒店在俄罗斯国内跟团游预订中的占比升至39.3% Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-1361315df8fa5a68",
@@ -6126,6 +7637,28 @@
       "summary_zh": "【内容摘要】据L'Unione Sarda报道：The British wine critic in Gallura: \"The wines here are extraordinary; they need better promotion.\" - L'Unione Sarda\nThe British wine critic in Gallura: \"The wines here are extraordinary; they need better promotion.\" L'Unione\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-dd15265836748745",
+      "content_hash": "dd15265836748745c9cc8e1590e3453ea678992d63f34c29881118e5bb258850",
+      "source_id": "src-gnews-france-wine",
+      "publisher": "The New York Times",
+      "title": "A Top Chef on a Giant Corn Festival and an ‘Underrated’ Wine Region - The New York Times",
+      "summary_excerpt": "A Top Chef on a Giant Corn Festival and an ‘Underrated’ Wine Region The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU2o4Z3lxd0Z2aWluUkFkWDdqSEw0MlphQWpydXM2Q2o2bWNUYkJIQUNsYTB1eDJtdTZQdHgtdENmVENqMFVzbWY4YjJLMUxrTFNmdGFOcVFmM014ek1SSll1NTBqZk9lRlNXc092RExSSjhSRW1kQU82VHJUQXNDbnd3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU2o4Z3lxd0Z2aWluUkFkWDdqSEw0MlphQWpydXM2Q2o2bWNUYkJIQUNsYTB1eDJtdTZQdHgtdENmVENqMFVzbWY4YjJLMUxrTFNmdGFOcVFmM014ek1SSll1NTBqZk9lRlNXc092RExSSjhSRW1kQU82VHJUQXNDbnd3?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T10:01:24Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "一位顶级大厨参加巨型玉米节和“被低估”的葡萄酒产区——《纽约时报》",
+      "excerpt_zh": "一位顶级大厨谈论巨型玉米节和“被低估”的葡萄酒产区《纽约时报》",
+      "summary_zh": "【内容摘要】据The New York Times报道：一位顶级大厨参加巨型玉米节和“被低估”的葡萄酒产区——《纽约时报》\n一位顶级大厨谈论巨型玉米节和“被低估”的葡萄酒产区《纽约时报》\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-5fb4990eb9795e51",
       "content_hash": "5fb4990eb9795e515598acae5da18d3fd952aa5d63e9f663005e5122ed10d30d",
       "source_id": "src-gnews-italy-wine",
@@ -6257,9 +7790,9 @@
       "summary_zh": "【内容摘要】据Jancis Robinson报道：2023 年巴罗洛葡萄酒预览 – 出乎意料的美妙\nSurprising and impressive Barolo from a challenging year in Italy.\n（发布时间 2026-12-28 · 涉及 巴罗洛、皮埃蒙特、意大利）\n\n【uWine 专业分析】来源背景：葡萄酒大师（MW）意见领袖，评论以严谨和专业见长。 涉及产区：巴罗洛, 皮埃蒙特, 意大利。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-78859e29081049e4",
-      "content_hash": "78859e29081049e465e6bdaf25588c39f7e6c58a02ff0dfb2e4a2d07cf0deb2c",
-      "source_id": "src-gnews-champagne",
+      "item_id": "intel-e2b3894dbdd1fafa",
+      "content_hash": "e2b3894dbdd1fafae6071e56d84afeadb7bbba767a6f163a5cdbd6e81e2708f1",
+      "source_id": "src-gnews-wine-export",
       "publisher": "Vinetur",
       "title": "A Magnum of 1964 Salon Champagne Fetches $4,220 in a Quiet Christmas Week for Wine Auctions - Vinetur",
       "summary_excerpt": "A Magnum of 1964 Salon Champagne Fetches $4,220 in a Quiet Christmas Week for Wine Auctions Vinetur",
@@ -6268,7 +7801,7 @@
       "event_at": null,
       "event_at_confidence": null,
       "published_at": "2026-12-28T08:38:45Z",
-      "captured_at": "2026-12-29T17:14:33Z",
+      "captured_at": "2026-12-29T23:34:46Z",
       "language": "en",
       "entities": [
         {
@@ -6281,9 +7814,9 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "title_zh": "在葡萄酒拍卖的安静圣诞周，一瓶 1964 年沙龙香槟大瓶装拍出 4220 美元——Vinetur",
-      "excerpt_zh": "在葡萄酒拍卖会 Vinetur 的圣诞周期间，一瓶 1964 年份沙龙香槟大瓶装以 4,220 美元的价格成交",
-      "summary_zh": "【内容摘要】据Vinetur报道：在葡萄酒拍卖的安静圣诞周，一瓶 1964 年沙龙香槟大瓶装拍出 4220 美元——Vinetur\n在葡萄酒拍卖会 Vinetur 的圣诞周期间，一瓶 1964 年份沙龙香槟大瓶装以 4,220 美元的价格成交\n（发布时间 2026-12-28 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "title_zh": "在葡萄酒拍卖的平静圣诞周，一瓶 1964 年沙龙香槟大瓶装拍出 4220 美元高价 - Vinetur",
+      "excerpt_zh": "在葡萄酒拍卖会 Vinetur 的圣诞周期间，一瓶 1964 年沙龙香槟大瓶装以 4220 美元的价格成交",
+      "summary_zh": "【内容摘要】据Vinetur报道：在葡萄酒拍卖的平静圣诞周，一瓶 1964 年沙龙香槟大瓶装拍出 4220 美元高价 - Vinetur\n在葡萄酒拍卖会 Vinetur 的圣诞周期间，一瓶 1964 年沙龙香槟大瓶装以 4220 美元的价格成交\n（发布时间 2026-12-28 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-429ad0faa7e330e7",
@@ -6350,6 +7883,35 @@
       "summary_zh": "【内容摘要】据Vinetur报道：圣龙香槟1964年份大瓶装拍出4,220美元，圣诞周葡萄酒拍卖市场平淡 - Vinetur\n圣龙香槟1964年份大瓶装拍出4,220美元，圣诞周葡萄酒拍卖市场平淡 Vinetur\n（发布时间 2026-12-28 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
+      "item_id": "intel-0c1b971214c89c99",
+      "content_hash": "0c1b971214c89c99abec45a1cf273629e73606226ee9dbbdbbf1e5c210864873",
+      "source_id": "src-gnews-champagne",
+      "publisher": "Vinetur",
+      "title": "24 Spanish Wine Producers Use the Corpinnat Label to Distinguish Their Sparkling Wines From Cava - Vinetur",
+      "summary_excerpt": "24 Spanish Wine Producers Use the Corpinnat Label to Distinguish Their Sparkling Wines From Cava Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZmhOZ3hGREhzc3k0UjZ1djB0UElKQmpMY2VsMS0zelBETHA5OHlhclJLclBlUEdwbmNQS3ptdnE1bkY1a2thRzZwbWlXRHc4UC1TeWVFclc2d2NaTDVtb1NxbjRIT0lFeEpqYVViM1lfemJIamtFWVBiSXhkemMwa0tHa2Z6Zk1qU00zNkFyelFkLV9UUmlDU19icnQ4TjNMaDh5dkFnc1k2OWwtNDRwbXJjNnc5QXBQMG9tOW5ubzVzOUVQdm8xZ19JVXdJdGRUUW1mc3F5M1RLT1XSAeABQVVfeXFMTmdKWHBFWGgtajhXbEVzbUlSZnRpSHpFX2M1cDdCSzJzMC1kMDczdlgzd1U1WFBFRzdCZ3R0YzZfV2dfUHFpTGIyRkFTWmZRT2pxLUVPQ3FoRWpKbVkxaTFOa09WeUQzQkVleWRDUkNPQzc4TUNIcDVTdlNiRDE3Wi1WdXpyLWpKUWJVS1dpc1AtdGpQNUhqVmU5Ui1nVmpUMl9MTFJ3WkhnLWJMLUJWenNJdm14QWJGZXFXRS1feXJRbWN2Nm41NWY3YThvMENnSUhqdHpsLVAxZncxbTBPVEo?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZmhOZ3hGREhzc3k0UjZ1djB0UElKQmpMY2VsMS0zelBETHA5OHlhclJLclBlUEdwbmNQS3ptdnE1bkY1a2thRzZwbWlXRHc4UC1TeWVFclc2d2NaTDVtb1NxbjRIT0lFeEpqYVViM1lfemJIamtFWVBiSXhkemMwa0tHa2Z6Zk1qU00zNkFyelFkLV9UUmlDU19icnQ4TjNMaDh5dkFnc1k2OWwtNDRwbXJjNnc5QXBQMG9tOW5ubzVzOUVQdm8xZ19JVXdJdGRUUW1mc3F5M1RLT1XSAeABQVVfeXFMTmdKWHBFWGgtajhXbEVzbUlSZnRpSHpFX2M1cDdCSzJzMC1kMDczdlgzd1U1WFBFRzdCZ3R0YzZfV2dfUHFpTGIyRkFTWmZRT2pxLUVPQ3FoRWpKbVkxaTFOa09WeUQzQkVleWRDUkNPQzc4TUNIcDVTdlNiRDE3Wi1WdXpyLWpKUWJVS1dpc1AtdGpQNUhqVmU5Ui1nVmpUMl9MTFJ3WkhnLWJMLUJWenNJdm14QWJGZXFXRS1feXJRbWN2Nm41NWY3YThvMENnSUhqdHpsLVAxZncxbTBPVEo?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T08:00:00Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-spain",
+          "name_zh": "西班牙",
+          "name_en": "Spain",
+          "matched": "Spanish"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "24 家西班牙葡萄酒酿造商使用 Corpinnat 标签将他们的起泡酒与卡瓦酒区分开来 - Vinetur",
+      "excerpt_zh": "24 家西班牙葡萄酒生产商使用 Corpinnat 标签来区分其起泡酒与卡瓦酒 Vinetur",
+      "summary_zh": "【内容摘要】据Vinetur报道：24 家西班牙葡萄酒酿造商使用 Corpinnat 标签将他们的起泡酒与卡瓦酒区分开来 - Vinetur\n24 家西班牙葡萄酒生产商使用 Corpinnat 标签来区分其起泡酒与卡瓦酒 Vinetur\n（发布时间 2026-12-28 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
       "item_id": "intel-30e44992771eb91d",
       "content_hash": "30e44992771eb91d24bfe291749938b51fda1e7f2e3b836abe1ed92fa69fc0ce",
       "source_id": "src-gnews-natural-wine",
@@ -6370,35 +7932,6 @@
       "title_zh": "一项研究发现，去除葡萄酒中的酒精会削弱其香气 - Vinetur",
       "excerpt_zh": "一项研究发现，去除葡萄酒中的酒精会带走其香气 Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：一项研究发现，去除葡萄酒中的酒精会削弱其香气 - Vinetur\n一项研究发现，去除葡萄酒中的酒精会带走其香气 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-00cf876fbb52d8eb",
-      "content_hash": "00cf876fbb52d8ebc7882001908546547bee1c96af502849a6bf93f3125cc768",
-      "source_id": "src-gnews-wine-market",
-      "publisher": "Vinetur",
-      "title": "24 Spanish Wine Producers Use the Corpinnat Label to Distinguish Their Sparkling Wines From Cava - Vinetur",
-      "summary_excerpt": "24 Spanish Wine Producers Use the Corpinnat Label to Distinguish Their Sparkling Wines From Cava Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZmhOZ3hGREhzc3k0UjZ1djB0UElKQmpMY2VsMS0zelBETHA5OHlhclJLclBlUEdwbmNQS3ptdnE1bkY1a2thRzZwbWlXRHc4UC1TeWVFclc2d2NaTDVtb1NxbjRIT0lFeEpqYVViM1lfemJIamtFWVBiSXhkemMwa0tHa2Z6Zk1qU00zNkFyelFkLV9UUmlDU19icnQ4TjNMaDh5dkFnc1k2OWwtNDRwbXJjNnc5QXBQMG9tOW5ubzVzOUVQdm8xZ19JVXdJdGRUUW1mc3F5M1RLT1XSAeABQVVfeXFMTmdKWHBFWGgtajhXbEVzbUlSZnRpSHpFX2M1cDdCSzJzMC1kMDczdlgzd1U1WFBFRzdCZ3R0YzZfV2dfUHFpTGIyRkFTWmZRT2pxLUVPQ3FoRWpKbVkxaTFOa09WeUQzQkVleWRDUkNPQzc4TUNIcDVTdlNiRDE3Wi1WdXpyLWpKUWJVS1dpc1AtdGpQNUhqVmU5Ui1nVmpUMl9MTFJ3WkhnLWJMLUJWenNJdm14QWJGZXFXRS1feXJRbWN2Nm41NWY3YThvMENnSUhqdHpsLVAxZncxbTBPVEo?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZmhOZ3hGREhzc3k0UjZ1djB0UElKQmpMY2VsMS0zelBETHA5OHlhclJLclBlUEdwbmNQS3ptdnE1bkY1a2thRzZwbWlXRHc4UC1TeWVFclc2d2NaTDVtb1NxbjRIT0lFeEpqYVViM1lfemJIamtFWVBiSXhkemMwa0tHa2Z6Zk1qU00zNkFyelFkLV9UUmlDU19icnQ4TjNMaDh5dkFnc1k2OWwtNDRwbXJjNnc5QXBQMG9tOW5ubzVzOUVQdm8xZ19JVXdJdGRUUW1mc3F5M1RLT1XSAeABQVVfeXFMTmdKWHBFWGgtajhXbEVzbUlSZnRpSHpFX2M1cDdCSzJzMC1kMDczdlgzd1U1WFBFRzdCZ3R0YzZfV2dfUHFpTGIyRkFTWmZRT2pxLUVPQ3FoRWpKbVkxaTFOa09WeUQzQkVleWRDUkNPQzc4TUNIcDVTdlNiRDE3Wi1WdXpyLWpKUWJVS1dpc1AtdGpQNUhqVmU5Ui1nVmpUMl9MTFJ3WkhnLWJMLUJWenNJdm14QWJGZXFXRS1feXJRbWN2Nm41NWY3YThvMENnSUhqdHpsLVAxZncxbTBPVEo?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-28T08:00:00Z",
-      "captured_at": "2026-12-29T17:14:33Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-spain",
-          "name_zh": "西班牙",
-          "name_en": "Spain",
-          "matched": "Spanish"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "24 家西班牙葡萄酒酿造商使用 Corpinnat 标签来区分其起泡酒与卡瓦酒 - Vinetur",
-      "excerpt_zh": "24 家西班牙葡萄酒生产商使用 Corpinnat 标签来区分其起泡酒与卡瓦酒 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：24 家西班牙葡萄酒酿造商使用 Corpinnat 标签来区分其起泡酒与卡瓦酒 - Vinetur\n24 家西班牙葡萄酒生产商使用 Corpinnat 标签来区分其起泡酒与卡瓦酒 Vinetur\n（发布时间 2026-12-28 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-0f2c62ee24008f6a",
@@ -6513,6 +8046,28 @@
       "sample": false,
       "title_zh": "Hunter Valley Beyond Wine: Craft Beer, Gin and Food - Travel Dudes",
       "summary_zh": "【内容摘要】据Travel Dudes报道：Hunter Valley Beyond Wine: Craft Beer, Gin and Food - Travel Dudes\nHunter Valley Beyond Wine: Craft Beer, Gin and Food Travel Dudes\n（发布时间 2026-12-28 · 涉及 猎人谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：猎人谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-ed32ff45a7714f5c",
+      "content_hash": "ed32ff45a7714f5c12bfc8ae122217054b4ea90a78b591f5bd2148ab2aab5b37",
+      "source_id": "src-gnews-cn-wine",
+      "publisher": "QQ News",
+      "title": "安徽推动酒类供应链协同推广；茅台葡萄酒主力产品价格回升 - QQ News",
+      "summary_excerpt": "安徽推动酒类供应链协同推广；茅台葡萄酒主力产品价格回升 QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Wai1Ob3FZVFY2R1lSUTM4MmhjOTQzV1duaGZhTWdBVHBMckM1dDloQXFuN1lMYmNvaWNsZHRsV3BSN1ZvbHNPZDFNTHBLaVAzaTNTbnd3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Wai1Ob3FZVFY2R1lSUTM4MmhjOTQzV1duaGZhTWdBVHBMckM1dDloQXFuN1lMYmNvaWNsZHRsV3BSN1ZvbHNPZDFNTHBLaVAzaTNTbnd3?oc=5",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-28T06:17:08Z",
+      "captured_at": "2026-12-29T23:34:46Z",
+      "language": "zh",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "安徽推动酒类供应链协同推广；茅台葡萄酒主力产品价格回升 - QQ News",
+      "excerpt_zh": "安徽推动酒类供应链协同推广；茅台葡萄酒主力产品价格回升 QQ News",
+      "summary_zh": "【内容摘要】据QQ News报道：安徽推动酒类供应链协同推广；茅台葡萄酒主力产品价格回升 - QQ News\n安徽推动酒类供应链协同推广；茅台葡萄酒主力产品价格回升 QQ News\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-d529522d7c7958f0",
