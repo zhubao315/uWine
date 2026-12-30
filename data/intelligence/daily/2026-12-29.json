@@ -444,35 +444,6 @@
       "summary_zh": "【内容摘要】据Wine Industry Advisor报道：Castle Rock Winery 逆势而上，预计 2026 年其品牌组合的销售量将增长约 33% - 葡萄酒行业顾问\nCastle Rock Winery 逆势而上，2026 年其品牌组合的销售量预计将增长约 33% Wine Industry Advisor\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-79db071ccae85b46",
-      "content_hash": "79db071ccae85b46b3e885e191c8114211e644311fafbc019f438fe523d2c46c",
-      "source_id": "src-gnews-wine-awards",
-      "publisher": "Business in Vancouver",
-      "title": "Okanagan wine producer wants end to retaliatory tariffs against the U.S. - Business in Vancouver",
-      "summary_excerpt": "Okanagan wine producer wants end to retaliatory tariffs against the U.S. Business in Vancouver",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSE9SOGlwT3Rqa2czWU1wLWhLRWQydnhDRVVUel92LU5udEFrRncwcGNuX1VOazhHWlgyVUF0UzdMaWZKTFJjRHRHVUVGYkFfLTVDMGxrQkVBRzRtOE14TUd4QkY3NjhsNXNEWFRwNTR2V3V4UTRvU3NTODBoTHdjQnNsV2hWc2x4NWVxYXBndVhRMDNNWDR6dzlxSVFveWFzQnZGRmhLUHZfSHZFM1R2SGlfTk9OMEQ0SDh0Y0ZUUkJtMXc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSE9SOGlwT3Rqa2czWU1wLWhLRWQydnhDRVVUel92LU5udEFrRncwcGNuX1VOazhHWlgyVUF0UzdMaWZKTFJjRHRHVUVGYkFfLTVDMGxrQkVBRzRtOE14TUd4QkY3NjhsNXNEWFRwNTR2V3V4UTRvU3NTODBoTHdjQnNsV2hWc2x4NWVxYXBndVhRMDNNWDR6dzlxSVFveWFzQnZGRmhLUHZfSHZFM1R2SGlfTk9OMEQ0SDh0Y0ZUUkJtMXc?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T23:00:00Z",
-      "captured_at": "2026-12-29T23:34:46Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-us",
-          "name_zh": "美国",
-          "name_en": "United States",
-          "matched": "U.S."
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "欧肯纳根葡萄酒生产商希望结束针对美国的报复性关税 - 温哥华商业",
-      "excerpt_zh": "欧肯纳根葡萄酒生产商希望结束针对美国企业的报复性关税《温哥华商业》",
-      "summary_zh": "【内容摘要】据Business in Vancouver报道：欧肯纳根葡萄酒生产商希望结束针对美国的报复性关税 - 温哥华商业\n欧肯纳根葡萄酒生产商希望结束针对美国企业的报复性关税《温哥华商业》\n（发布时间 2026-12-29 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-29fe58b371249f3b",
       "content_hash": "29fe58b371249f3be5d3c5c4c5b5449c80e22b3ae709e582662e755dbab29d46",
       "source_id": "src-gnews-spain-wine",
@@ -768,41 +739,6 @@
       "summary_zh": "【内容摘要】据Vinetur报道：波兰酒厂再度挂牌出售，最低价下调至7000万兹罗提 - Vinetur\n波兰酒厂再度挂牌出售，最低价下调至7000万兹罗提 Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-7f42fb32708560d2",
-      "content_hash": "7f42fb32708560d21b019f315b2246a8a1afb436bf998b31ad3e3e3c017e6a12",
-      "source_id": "src-gnews-wine-export",
-      "publisher": "Vinetur",
-      "title": "Cuba Overtook Portugal as the Biggest Buyer of Spanish Nonalcoholic Beer by Volume - Vinetur",
-      "summary_excerpt": "Cuba Overtook Portugal as the Biggest Buyer of Spanish Nonalcoholic Beer by Volume Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkVMbDBDbkFjYzNDa1JoZGJpNXpGNW8wdnktME9ybkY5RDZvay1TYnpyeXpoYmFNYThBOUdwUk5XaHhzT2JteGItS0pBb1ZKTkxiYXJqV3lVZGRUYWwxWDRkRk91Nm5CSmRDeF9qVkgyM3hHTDRlWGlSeGtnVTBHRFlJeVdMaVZUdjI1c2xCT2IyQWpLcUlmczcxV3pjZDNIQVp0TW9hTkFteENfWm1ub0lGaXc4aENpUkxGTmY4dGlwb3ljQktrY9IBzgFBVV95cUxPdVFSQ2tFVXdCM2QyTGJqakJxT1R0cTlFSkhuR1Z2OVNJXzREY0V4QTJlTWVJZDNQSHVDTElhX0pMQTJsMmFSUGZORzlfa0w1c0NncnhvalZ2ai1OZzg3UjRURDhpN0J5TE1XRk4ybGk3SzZUbDRHczBLenR4T2VIaVN6b01YUGlldnQ4b3BHTTNxbnJFdU1JeDZOZHFRMGdwNXllb1ZjMVdZTDVHamxsNHc1aWJtYl91S01PM2FJaXdleHl1eXpqUXFMUTBhQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkVMbDBDbkFjYzNDa1JoZGJpNXpGNW8wdnktME9ybkY5RDZvay1TYnpyeXpoYmFNYThBOUdwUk5XaHhzT2JteGItS0pBb1ZKTkxiYXJqV3lVZGRUYWwxWDRkRk91Nm5CSmRDeF9qVkgyM3hHTDRlWGlSeGtnVTBHRFlJeVdMaVZUdjI1c2xCT2IyQWpLcUlmczcxV3pjZDNIQVp0TW9hTkFteENfWm1ub0lGaXc4aENpUkxGTmY4dGlwb3ljQktrY9IBzgFBVV95cUxPdVFSQ2tFVXdCM2QyTGJqakJxT1R0cTlFSkhuR1Z2OVNJXzREY0V4QTJlTWVJZDNQSHVDTElhX0pMQTJsMmFSUGZORzlfa0w1c0NncnhvalZ2ai1OZzg3UjRURDhpN0J5TE1XRk4ybGk3SzZUbDRHczBLenR4T2VIaVN6b01YUGlldnQ4b3BHTTNxbnJFdU1JeDZOZHFRMGdwNXllb1ZjMVdZTDVHamxsNHc1aWJtYl91S01PM2FJaXdleHl1eXpqUXFMUTBhQQ?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T20:17:13Z",
-      "captured_at": "2026-12-29T23:34:46Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-portugal",
-          "name_zh": "葡萄牙",
-          "name_en": "Portugal",
-          "matched": "Portugal"
-        },
-        {
-          "id": "country-spain",
-          "name_zh": "西班牙",
-          "name_en": "Spain",
-          "matched": "Spanish"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "古巴超越葡萄牙，成为西班牙无醇啤酒的最大买家（按销量计）- Vinetur",
-      "excerpt_zh": "古巴超越葡萄牙成为西班牙无醇啤酒的最大买家（按销量计）Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：古巴超越葡萄牙，成为西班牙无醇啤酒的最大买家（按销量计）- Vinetur\n古巴超越葡萄牙成为西班牙无醇啤酒的最大买家（按销量计）Vinetur\n（发布时间 2026-12-29 · 涉及 葡萄牙、西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：葡萄牙, 西班牙。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-33470cf84c8cb00e",
       "content_hash": "33470cf84c8cb00eda632b3eb2f921b0e04a70c7ea35cbb2e93fa422e5d6fb20",
       "source_id": "src-gnews-spain-wine",
@@ -923,28 +859,6 @@
       "title_zh": "中国将对符合条件的日本威士忌下调关税至4.5% - Vinetur",
       "excerpt_zh": "中国将对符合条件的日本威士忌下调关税至4.5% Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：中国将对符合条件的日本威士忌下调关税至4.5% - Vinetur\n中国将对符合条件的日本威士忌下调关税至4.5% Vinetur\n（发布时间 2026-12-29 · 涉及 日本、中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本, 中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-08c0d962439a396f",
-      "content_hash": "08c0d962439a396f0c4592402edc0b8758d6aa34aeb53b8a07eb6625f35e1b6d",
-      "source_id": "src-gnews-chile-wine",
-      "publisher": "Vinetur",
-      "title": "India Says It Reviewed 93 Shipments of Scotch Whisky Concentrate in Tariff Dispute - Vinetur",
-      "summary_excerpt": "India Says It Reviewed 93 Shipments of Scotch Whisky Concentrate in Tariff Dispute Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMFZQYmRtS0dLVTBOQlBZOEZfamxTeEVEeWpycVBadWw2dGl5UkNuTklFZ3pNVThoaHgtd19jRUttR1BLSUNTcEZzb1pEbEFIa2JNWVJhQ3M4Wkd2eUNwYkp0N3Q5MFg2akNMVmdFekVaRmtoMjlCTk9aM3FtUWp1d2N6OVBaZnF5MTBsMXczWW5vU0tNLVZSVktGZVFERlpCSkJhNmlsV0FXdTV1emlZeldCd0tnRkZRN203ZjNRSVRVQWtuMER0StIBzgFBVV95cUxQcWhIMlhUXzItU1lzV2NaZEJMUjhhNHdpbTlRWi1IWS1kNUFTQU95bkl3OWpCejRPVHF0dFpsWGxNQ1RjZFRXRjZ6MUNEdTRpOG15ZFU2Ym1WYzhRZkMzQ0FReXhQcFNWbkM0RkVmZlNDVEpjdHp4a2FHeUc2OXRxdmRsWElUS2VWU1hCaG9NUy1YVU9KMmd4RkVncFdFa1ZfQ0htdUhZLURNUUNCUHNnSXVtaWJyNGdBdzFjZXdNTUp0UlZ0b296N3AyWTFUdw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMFZQYmRtS0dLVTBOQlBZOEZfamxTeEVEeWpycVBadWw2dGl5UkNuTklFZ3pNVThoaHgtd19jRUttR1BLSUNTcEZzb1pEbEFIa2JNWVJhQ3M4Wkd2eUNwYkp0N3Q5MFg2akNMVmdFekVaRmtoMjlCTk9aM3FtUWp1d2N6OVBaZnF5MTBsMXczWW5vU0tNLVZSVktGZVFERlpCSkJhNmlsV0FXdTV1emlZeldCd0tnRkZRN203ZjNRSVRVQWtuMER0StIBzgFBVV95cUxQcWhIMlhUXzItU1lzV2NaZEJMUjhhNHdpbTlRWi1IWS1kNUFTQU95bkl3OWpCejRPVHF0dFpsWGxNQ1RjZFRXRjZ6MUNEdTRpOG15ZFU2Ym1WYzhRZkMzQ0FReXhQcFNWbkM0RkVmZlNDVEpjdHp4a2FHeUc2OXRxdmRsWElUS2VWU1hCaG9NUy1YVU9KMmd4RkVncFdFa1ZfQ0htdUhZLURNUUNCUHNnSXVtaWJyNGdBdzFjZXdNTUp0UlZ0b296N3AyWTFUdw?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T19:31:28Z",
-      "captured_at": "2026-12-29T23:34:46Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "印度称已在关税争端中审查了93批苏格兰威士忌原液——Vinetur",
-      "excerpt_zh": "印度表示，在关税争端中已审查了93批苏格兰威士忌浓缩液——Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：印度称已在关税争端中审查了93批苏格兰威士忌原液——Vinetur\n印度表示，在关税争端中已审查了93批苏格兰威士忌浓缩液——Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-cd022bf3fd7ce069",
@@ -1534,28 +1448,6 @@
       "title_zh": "香槟触手可及：《Vogue》评选出最优雅的美甲，迎接2027年——NEWS.am Style",
       "excerpt_zh": "香槟触手可及：《Vogue》评选出最优雅的美甲，迎接2027年 NEWS.am Style",
       "summary_zh": "【内容摘要】据NEWS.am Style报道：香槟触手可及：《Vogue》评选出最优雅的美甲，迎接2027年——NEWS.am Style\n香槟触手可及：《Vogue》评选出最优雅的美甲，迎接2027年 NEWS.am Style\n（发布时间 2026-12-29 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-1c371e5274ca18b9",
-      "content_hash": "1c371e5274ca18b9e99615600781e06d308fa81599397c9807567802291f5bb0",
-      "source_id": "src-gnews-wine-market",
-      "publisher": "Vinetur",
-      "title": "Global Cabernet Franc Plantings Fell 12% From 2016 to 2025 - Vinetur",
-      "summary_excerpt": "Global Cabernet Franc Plantings Fell 12% From 2016 to 2025 Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWVSaWtOUXFKNXlvM2VTVTJoeWRPeHVZMXljSGhNelBIcFlRbkNjc2tldGlyazN3UjdzXzB0OEhPLXYtVHZpSnoxQW1MeXBDWE0tVjM3RHEwcUNHanR3VTg4RkFUSm56SkVsZVRJTDI0bUxabHdtbXBKMXNMZ2E0N2Rkcm9kSHhnb0Z0eEhGTzBGdVVOX1BNVngzSWlzbDhpYk5mckhhVdIBrAFBVV95cUxPZVVZSXo4WVA1aVdGRzRkbkZSanpJbmYyajhjMWFaR1I1MGhwSEVFS0hBaTVEcXVMZU5MY0NLa3FpNHBuSlFiV3NQMzI3LXV0enl0dEhHSHBPUlRLMDYxNXFKRWZZUVF3VVdhelRfRDFPRFp1Z0IxRURGVlYtTlg3VVZiN29KRzFUY1BEb3lhM29GbU1heUIxaVJwa19YYk44TVhrckhmS3h0Nm5K?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWVSaWtOUXFKNXlvM2VTVTJoeWRPeHVZMXljSGhNelBIcFlRbkNjc2tldGlyazN3UjdzXzB0OEhPLXYtVHZpSnoxQW1MeXBDWE0tVjM3RHEwcUNHanR3VTg4RkFUSm56SkVsZVRJTDI0bUxabHdtbXBKMXNMZ2E0N2Rkcm9kSHhnb0Z0eEhGTzBGdVVOX1BNVngzSWlzbDhpYk5mckhhVdIBrAFBVV95cUxPZVVZSXo4WVA1aVdGRzRkbkZSanpJbmYyajhjMWFaR1I1MGhwSEVFS0hBaTVEcXVMZU5MY0NLa3FpNHBuSlFiV3NQMzI3LXV0enl0dEhHSHBPUlRLMDYxNXFKRWZZUVF3VVdhelRfRDFPRFp1Z0IxRURGVlYtTlg3VVZiN29KRzFUY1BEb3lhM29GbU1heUIxaVJwa19YYk44TVhrckhmS3h0Nm5K?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T15:21:14Z",
-      "captured_at": "2026-12-29T17:14:33Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "2016年至2025年，全球赤霞珠弗朗种植面积下降12% - Vinetur",
-      "excerpt_zh": "2016年至2025年，全球赤霞珠弗朗种植面积下降12% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：2016年至2025年，全球赤霞珠弗朗种植面积下降12% - Vinetur\n2016年至2025年，全球赤霞珠弗朗种植面积下降12% Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-3ba850b74b36672a",
@@ -2253,35 +2145,6 @@
       "summary_zh": "【内容摘要】据Vinetur报道：Russian Wines Rise to 30% of Supermarket Selections in Russia - Vinetur\nRussian Wines Rise to 30% of Supermarket Selections in Russia Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-721c6299d24e833b",
-      "content_hash": "721c6299d24e833b90267d06e271a57bd43c90700a6165b00d563d9cdace350a",
-      "source_id": "src-gnews-natural-wine",
-      "publisher": "Caspian Post",
-      "title": "Georgia Tightens Rules for Natural Wine Production - Caspian Post",
-      "summary_excerpt": "Georgia Tightens Rules for Natural Wine Production Caspian Post",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa0N6YXZ2VnZmUlY1VXN5djFGT0k2MFYwQXJ5X2lGdVQ2WjBJMlJOaWhoMy1zaDJXRTFTdmlDVzF3VDVKNDRTRDdOWFlVTzBLZ0JUUV91OGpjVmNjOS1wVmNwMHFxQWkxMFRmWDUyRkoyVnRYN0FCamp3Z3U5TWZRckdyTHhIY0REb2c?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa0N6YXZ2VnZmUlY1VXN5djFGT0k2MFYwQXJ5X2lGdVQ2WjBJMlJOaWhoMy1zaDJXRTFTdmlDVzF3VDVKNDRTRDdOWFlVTzBLZ0JUUV91OGpjVmNjOS1wVmNwMHFxQWkxMFRmWDUyRkoyVnRYN0FCamp3Z3U5TWZRckdyTHhIY0REb2c?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T13:24:31Z",
-      "captured_at": "2026-12-29T17:14:33Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-georgia",
-          "name_zh": "格鲁吉亚",
-          "name_en": "Georgia",
-          "matched": "Georgia"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "格鲁吉亚收紧天然葡萄酒生产的规定 - Caspian Post",
-      "excerpt_zh": "格鲁吉亚收紧天然葡萄酒生产的规定 Caspian Post",
-      "summary_zh": "【内容摘要】据Caspian Post报道：格鲁吉亚收紧天然葡萄酒生产的规定 - Caspian Post\n格鲁吉亚收紧天然葡萄酒生产的规定 Caspian Post\n（发布时间 2026-12-29 · 涉及 格鲁吉亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：格鲁吉亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-8242815fee471d13",
       "content_hash": "8242815fee471d130cc43e424c36f429b4d152eb86ce7791edb6771ff17e3bd6",
       "source_id": "src-gnews-southafrica-wine",
@@ -2835,35 +2698,6 @@
       "sample": false,
       "title_zh": "Okanagan wine producer wants end to retaliatory tariffs after Canadian alcohol exports to the U.S. plummet - Castanet",
       "summary_zh": "【内容摘要】据Castanet报道：Okanagan wine producer wants end to retaliatory tariffs after Canadian alcohol exports to the U.S. plummet - Castanet\nOkanagan wine producer wants end to retaliatory tariffs after Canadian alcohol exports to the U.S. plummet Castane\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：加拿大, 美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-22b7a2273b5fac99",
-      "content_hash": "22b7a2273b5fac99d5b410aa1f5190facd14b10328231f282f248bd6cfa2698a",
-      "source_id": "src-gnews-nz-wine",
-      "publisher": "Decanter",
-      "title": "19 US box wines for tailgating and game-day watch parties - Decanter",
-      "summary_excerpt": "19 US box wines for tailgating and game-day watch parties Decanter",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2Z0WUQ0OHVGSWFsQzNndG1WQkJUOEloMUhlLTMtb1oydEtkUno4OVlxWUZ0Tk90RjRBOFI5cTBiaDVjUE9wUE96T3kwX0JBYURYdXlVWXdOcFlma0UxbllqR2swRlFwQmpCVjdMVlpMWUgwZER2RmtXdEpRbDVYeVhiN2xXck9KR2huMzBNaFhJYjlvdHc4?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2Z0WUQ0OHVGSWFsQzNndG1WQkJUOEloMUhlLTMtb1oydEtkUno4OVlxWUZ0Tk90RjRBOFI5cTBiaDVjUE9wUE96T3kwX0JBYURYdXlVWXdOcFlma0UxbllqR2swRlFwQmpCVjdMVlpMWUgwZER2RmtXdEpRbDVYeVhiN2xXck9KR2huMzBNaFhJYjlvdHc4?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T11:15:03Z",
-      "captured_at": "2026-12-29T17:14:33Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-us",
-          "name_zh": "美国",
-          "name_en": "United States",
-          "matched": "US"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "适合在车尾派对和比赛日观赛派对上饮用的 19 款美国盒装葡萄酒 - Decanter",
-      "excerpt_zh": "适合尾门派对和比赛日观赛派对的 19 款美国盒装葡萄酒 Decanter",
-      "summary_zh": "【内容摘要】据Decanter报道：适合在车尾派对和比赛日观赛派对上饮用的 19 款美国盒装葡萄酒 - Decanter\n适合尾门派对和比赛日观赛派对的 19 款美国盒装葡萄酒 Decanter\n（发布时间 2026-12-29 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-9cfda01c0485261a",

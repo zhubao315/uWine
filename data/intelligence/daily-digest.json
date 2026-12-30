@@ -2,108 +2,109 @@
   "date": "2026-12-30",
   "recommended": [
     {
-      "item_id": "intel-baa55ceabe6ea17f",
-      "title": "Gaffy & Neal Mornington Peninsula ‘The Peninsula’ Chardonnay 2025",
-      "title_zh": "Gaffy & Neal 莫宁顿半岛“半岛”霞多丽 2025",
-      "publisher": "Wine Pilot",
+      "item_id": "intel-06c32284d94064a1",
+      "title": "Vintage Roots, vintage 1986",
+      "title_zh": "Vintage Roots, vintage 1986",
+      "publisher": "Jancis Robinson",
+      "grade": "C",
+      "score": 60,
+      "url": "https://www.jancisrobinson.com/articles/vintage-roots-vintage-1986"
+    },
+    {
+      "item_id": "intel-8cd48e1d6b7078b7",
+      "title": "19 US box wines for tailgating and game-day watch parties",
+      "title_zh": "适合尾门派对和比赛日观赛派对的19款美国盒装葡萄酒",
+      "publisher": "Decanter",
+      "grade": "C",
+      "score": 55,
+      "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/"
+    },
+    {
+      "item_id": "intel-6494d2b60f0558e6",
+      "title": "British Columbia Winery Owner Urges Canada to Drop Retaliatory Tariffs on U.S. Goods - Vinetur",
+      "title_zh": "不列颠哥伦比亚省酒庄业主敦促加拿大取消对美国商品的报复性关税 - Vinetur",
+      "publisher": "Vinetur",
       "grade": "D",
       "score": 51,
-      "url": "https://winepilot.com/gaffy-neal-mornington-peninsula-the-peninsula-chardonnay-2025/"
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWC10bm0tRVkzRWZBVnJjb1BZRFB5NVYzSkpmaXNSWTg3dlEyVUZxRDBDakw5N2ZNSklTZUVJd1Y2endUaURzTHNYaFM3UGpJNkg2S3hKUjQzRnB3bG1YZ2FvMm1QRmVLVEhMcUZJUDJzNVBvbW5mVTYtODVETkE2ZGtmeGIzOGlVUEdsNEVEaHpvd05nbTdVX2lWajBqM0laYVhWUkQzODE4SGhvNHlQNXduc183dXVKTW84Nkl3dFlrRHB5bTR0a9IBzgFBVV95cUxPVmZjdGg3SmF0Q1FUMTRSYWwtM1N1eU44UW1FTVZOc1VkRXRra09hdDlNUEc4Wl9hbDl5c1QxcGdPRFVPRlo4VFJDdWg1SlZCeXZ2cG80VkpicGMyb2x3X204RzVFRnZQaklSWHpybzE4dUZvTGZCMU1kMm56Yk9JZGxOUmVDd29GUkNsVXdhcElKb0hHNmRPbFVFelppcWJpdGlNRmNnWEdOQkl6XzRnQXphblBFV09KbHI0cG5aMGZEU3VQS0Y5a21iOGlrZw?oc=5"
     },
     {
-      "item_id": "intel-46a5f216e3355e82",
-      "title": "第五届(宁夏)贺兰山东麓葡萄酒大赛暨TOP100 CMB十年金典葡萄酒、第三届布鲁塞尔马瑟兰葡萄酒大赛 - 中国日报网",
-      "title_zh": "第五届(宁夏)贺兰山东麓葡萄酒大赛暨TOP100 CMB十年金典葡萄酒、第三届布鲁塞尔马瑟兰葡萄酒大赛 - 中国日报网",
-      "publisher": "中国日报网",
+      "item_id": "intel-9515fe5953504b80",
+      "title": "California Accounts for 37% of U.S. Winery Websites in a New Tally - Vinetur",
+      "title_zh": "最新统计显示，加利福尼亚州占美国酿酒厂网站的 37% - Vinetur",
+      "publisher": "Vinetur",
+      "grade": "D",
+      "score": 51,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2p4bFZ1RTVHWTQ2UWkzU2JBYVctUEE3RXZUcnkzU3UyMnA0VG5TYjNwRjBiOE0zSzlXX0RMRFE5QU9lVFVNWW5HR2NYdDAwdzZRVm9rdDViU3lEaDFWalctM2hadEFORW4tMEZPdUNEbjhGYkdmUHAyYVJoX3ZfRFJIcUFxMHpaWkx6T2xnUVMtZF83R1VJemZwMVg1dTBfSWs3bm0xXzR6dVFaU3I00gG0AUFVX3lxTE9BY3BaaHhBdjJjM2gyandWYm1OY09rYUx4MjZMMTB0MXplbS1rdTFLU3c1MWd2eC1KVGs1WFB6bEJzd2VRcEJnNG5XbnM1QUVBM1ZndW5JOUk3azJQUnRZSlJOeURaVzNSanhBa1FsaUpOZnRFYU9QX1pkZXFYSlJSSk1LcFpfWjByWlBoclpFNzFlcDVESlYydWpIRlMzNTN1eW9SZndVckszV2ZLcEpOR2ZXTw?oc=5"
+    },
+    {
+      "item_id": "intel-d0b819c65667be3d",
+      "title": "I Just Learned I've Been Storing Champagne Incorrectly For Years - HuffPost UK",
+      "title_zh": "我刚刚才知道自己多年来一直错误地储存香槟 - HuffPost UK",
+      "publisher": "HuffPost UK",
+      "grade": "D",
+      "score": 51,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjlydGdWS0k3cHlxVXpkV3doOThvRUlKaVdlR0IyLUlYZE1TbC1MeEVtekQ4eWQwNjFEQ1FDNWtSOTF3YmpzSWpDY1p6TXNzSzhVUjNKYnVJdTFyTnlXdjdkSmdBUWpfU3d1Mk9oeTNkYlRqYl9GYWNYR0xwNm5wdEQ5aWdpeE5oSDUyb0JTV212Yzc0RDBwRC05OGpPRFE?oc=5"
+    },
+    {
+      "item_id": "intel-583c9df2770b7314",
+      "title": "Is expensive champagne worth the extra money? What wine experts say - USA Today",
+      "title_zh": "昂贵的香槟是否物有所值？葡萄酒专家怎么说 - 《今日美国》",
+      "publisher": "USA Today",
+      "grade": "D",
+      "score": 51,
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUUdkbGoxTUVCMFBvWGJVU296ZEhoU2lVSHotbE1HM3cwdXB0WUNZek1Hc2paYzVIQ2QyMTFlLUhteV9GeklOc1EzVWdPeDl0LUlfcDJUOG1DMG9hbHhCMTJ4dmNGbUREd05iOXAtS3h1d2tYd2ZNbEh5MElVZEhZTkJzeXI1V25pb01CblUtLVN3VjFCSU5yVEtuQzcwUHFpWENoUHdGc29pam5zeENSYUttbUJIUUp5US1DdnhZcktxRGlCUEh0ZHFJeWFJemlqc1ZzTzBZSVhmNDF0Q2p3NDVubEhBaksxRE1rU1R6WmZ0OFBfdlJ3?oc=5"
+    },
+    {
+      "item_id": "intel-ecfb0369c05ef09d",
+      "title": "Investment Agency Chair: Georgian wine accounts for approximately 0.65% of wine imports into China - 1TV.GE",
+      "title_zh": "投资机构主席：格鲁吉亚葡萄酒约占中国葡萄酒进口量的0.65% - 1TV.GE",
+      "publisher": "1TV.GE",
       "grade": "D",
       "score": 50,
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yN2F1ZGlfc211emd5LVFLQzA2bnV0ZFo0SG9lb3NsWDdtenF0MHd2eXJkM1FIZmlLZ3QxOGM1Q05lc3BMaHNkY3dJN0d0LV9JeDNwVjNyTWQ4WTBpSlhQRmVvY2M5dl96MHBhbXFvS3kyTm9EcEV4SXh3RDc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDlOWlMyWTNLb3hxcEgwVjlQV2YyTTRIZnZFQTlrS09BeTluS0tKaWIyVGNUVU5fYjBIUHRYR250TDQ0aFMxYlRmOGhMSUFaNVNVZWxfRjl6ZlNyTmxEWS0taGhhaHE2YldzRHhReVN6VGpnVTVYV0Q5Qnp3UDNFVlVRbjlCVVR0OHRkU2l5VEZETnNNdXY2VWU0dHNaUlVXMnRudDlBNXZzZjB0U0M4d3lrUVVlZ0NYemQ3V1ZGU0VRX0U?oc=5"
     },
     {
-      "item_id": "intel-616e9f3f65e7da95",
-      "title": "The Marlborough Wine Trail in Summer: 30-Plus Cellar Doors, One Valley, and a Tasting-Fee Rule Worth Knowing - stupidDOPE",
-      "title_zh": "夏季的马尔堡葡萄酒之路：30多家酒庄、一个山谷，以及值得了解的一项品酒费规则 - stupidDOPE",
-      "publisher": "stupidDOPE",
+      "item_id": "intel-ed558768baffb52b",
+      "title": "Stellenbosch beyond the vineyards: the coolest things to do in South Africa’s wine country - CN Traveller",
+      "title_zh": "Stellenbosch beyond the vineyards: the coolest things to do in South Africa’s wine country - CN Traveller",
+      "publisher": "CN Traveller",
+      "grade": "D",
+      "score": 50,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02MTVtQmtSdFh6TXJFQUJEOExra2NhWUhSTHdfd01YWU9UMFNOV2VMdHUxaHFET3pLX1E5STVWODNncy0tOERDWkRRVzVSWV8tZjM4ZC15MjdqN2ozVWh1b1JTS2k5ZngxOWRUbERVZklsZw?oc=5"
+    },
+    {
+      "item_id": "intel-8cf0acb621c941d6",
+      "title": "Puglia Igp Bianco 2025 Baccarara, Torrevento",
+      "title_zh": "Puglia Igp Bianco 2025 Baccarara, Torrevento",
+      "publisher": "WineMag Italia",
+      "grade": "D",
+      "score": 50,
+      "url": "https://www.winemag.it/puglia-igp-bianco-2025-baccarara-torrevento/"
+    },
+    {
+      "item_id": "intel-9c953b74a550772d",
+      "title": "Vigneti delle Dolomiti Igt Bianco 2022 Cuvée Adamantis, Cantina Valle Isarco",
+      "title_zh": "Vigneti delle Dolomiti Igt Bianco 2022 Cuvée Adamantis, Cantina Valle Isarco",
+      "publisher": "WineMag Italia",
       "grade": "D",
       "score": 49,
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUwxb3ZhekIzMnc2T1ZaR1I0Qm1xSGFDT2pBUTUxeXlRLVA3VGtJME00ZGJxYzVOWXlxNGtMbmdNS1ctV2lFNzd0bXdSaGV3Q1RNalFYNXZ1ZUFDYTA0LU15dzB3ZkNudERNRjJYdUJqUnRILVJhV1BZZEkxS1VkYk5qUEJDRU80cExENmxXRWo0TVNady1sN3NhQ2NNN3FjdW9ONVNpaGl0NFp3TF9FUUFCcDhpWXNtcVFNeUJ0WjNaQ1FXQ3RTbVprcFBPNF9va3dv?oc=5"
-    },
-    {
-      "item_id": "intel-e88a46366acc2346",
-      "title": "Napa County closes Oxbow Commons floodgates to reduce Napa River flood risk as storm intensifies - The Napa Valley Register",
-      "title_zh": "随着风暴加剧，纳帕县关闭Oxbow Commons泄洪闸，以降低纳帕河的洪涝风险 - 《纳帕谷纪事报》",
-      "publisher": "The Napa Valley Register",
-      "grade": "D",
-      "score": 49,
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzNuUUJlczNWT2FtVHpaaGdQVjR0dkFsTlRvbFBrT1JJWlh2VzVvQ2N3bklmMHVRb3pPdmZjLTVsYk1ORFR5Sm5wWXRHeVpOVHhrSDdYeUhwVl80cjFEclVrZjJ2eC1yN2lVVjJRNzZnQmJOSDJ5SDdLZi1EOFNLaXZLODlVazBQbDRxRFJDbFJvaWEtT0FiTEFHanhRNjdjcVU2QVlMdmRyMENsRnAtUklTMkVZM3FzNGY4Y2x6Z05UVEtQTkR5b09wWmc?oc=5"
-    },
-    {
-      "item_id": "intel-c4a9182da79128ef",
-      "title": "Wine, etc.: Chardonnay is a blank canvas, which leads us to Chablis | COMMENTARY - Baltimore Sun",
-      "title_zh": "葡萄酒等：霞多丽是一种空白的画布，它将我们引向夏布利 | 评论——《巴尔的摩太阳报》",
-      "publisher": "Baltimore Sun",
-      "grade": "D",
-      "score": 49,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1daRlVOQ09yWEkwa2FhT1p5YWhyRHlFZmhkbU5fbTNBeGRUMVl4a2h2S3NrdDBYMndVSmYycGVrbEdNZ3JINlJEMTVnTHNROHV1dUg3Vmh0MjdNdWJrWjJ1SFprRXIwVlNKWG5fZ0FlQ19HcHpHMmtNNG9wcFpVdzdYMVRDYVJIT0ZjU1ctU3dHZTRTNWpmWnFpRXl6dG1waXJTaDgzUXBpWk9NWVNmaTRKZ1kzUQ?oc=5"
-    },
-    {
-      "item_id": "intel-ba93f598094c3d08",
-      "title": "Champagne myths: That spoon in the bottle does nothing, experts say - Yahoo",
-      "title_zh": "香槟迷思：专家表示，瓶子里的勺子毫无用处 - Yahoo",
-      "publisher": "Yahoo",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOblIzYzd6aGJEVFJTY1k3YjNhSUU5enYtaGtOSjZqVEM1WGQ5WlRhWXM4UDlXUkFwaTRYMm4zODBKREVldm9tSEIweXROSy1FU2RMQ0YzZkU3QVUwOUphZVRHWV9Fa09GYVQ1WGdoNHpRZ2lNMXdvWGxBWmcwRHdmZERZYVpRbjg0X1BuZmFSY01MbWdvdm5rX01Nd3dwQ1doTUE?oc=5"
-    },
-    {
-      "item_id": "intel-7df371f51bfafef8",
-      "title": "Letter: Loving those Christmas lights - The Napa Valley Register",
-      "title_zh": "读者来信：喜欢这些圣诞彩灯 - 《纳帕谷纪事报》",
-      "publisher": "The Napa Valley Register",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVEIycHkwcjNrUzdQbG9VZjR2czQ3N3k1bUNTSU93UkFlM2gxZXBVbmx4VDVhZENHQTNlMVpZSEZybEtUUDZacHNQajBQM01JdlFRdloyWHNkZmFEajhKQW5yanpiYjNteUthYnVLLVNUVDRGdVE4OVRLV2phUXpLZ2NDMkZfUVRsTUdqNS14ako2WkJ6bkJsT3gtRlltVEJQNkZZV3NfaEhGUF92RFEwTVJPNHhxRmFRZks2a2xJQW1xeTZZcUNFZUx3?oc=5"
-    },
-    {
-      "item_id": "intel-7f129be806287be9",
-      "title": "Letter: Affirm the rights of all immigrants - The Napa Valley Register",
-      "title_zh": "信函：维护所有移民的权利 - 《纳帕谷纪事报》",
-      "publisher": "The Napa Valley Register",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1BKY2I1TU41elBNc3RFLXBLUFFPUEdNUzZLZW1Mbm8wX3VNTVBsZm5uS3QzUkJoQWZpanNyaC1OTDhkVW5vZ3oxM244MnJPSndsTVMwTzUyOFM4enVzRVVkS3pqU2FjMERwWjBTdUI3Q1JYdmVhT2o3ZUpPWjZwLVN2ZExwMDZoMllIYnlOV2dlN0wtQ0VsVlpkaFJkbWstanpTb3B6TV9mWFJjZjR5eHlKMGl6OXFGbmwtWTFVcGRwTEVFMXc4d2NPQlB3N1ZIRnc?oc=5"
-    },
-    {
-      "item_id": "intel-5592ab001b8c8ec0",
-      "title": "Series of storms hits St. Helena, but no problems reported - The Napa Valley Register",
-      "title_zh": "一系列风暴袭击圣赫勒拿岛，但未有事故报告 - 《纳帕谷纪事报》",
-      "publisher": "The Napa Valley Register",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeE0taVVfdUU3bXk5cGpXREhqQmdSMVdFV2ZuVXJaYk9Zc1hKcGk4alhEZ1Z1NE8xczJkN2tVcXlrR1ZfWUdyRjYyR3BKRTNLZ1VOVk12Wmp4dGhUY2cxa2ttUHp2RkRZc3hzMV9QLV9lSUc1TnFqekVIeGZYYXdmWlBuUnFUUk1YS2JuQ2UtMjc1MzB1SVhqTjlrWktJenpWOFNtNU1HQTVxUQ?oc=5"
-    },
-    {
-      "item_id": "intel-e4d17e6e40f785c5",
-      "title": "12 Great Champagnes For New Year’s Eve At Every Price Point - Maxim",
-      "title_zh": "适合跨年夜的12款优质香槟，覆盖各种价位 - Maxim",
-      "publisher": "Maxim",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ01oQURoUzZCSzdyaTFMMU1lMHB3c2Nub2M2QTBYYjVUSjMxek1aUV80Rnh5WlZwT2lxc2IwV3lERC1QbGI2UXE3a0UzNk5uV2M5TjdrTkYzUnktbGdVUjlEQjgyN2sySC00TVpTT1JYM2xlUTdlQ3N4eUhkeE9CVTV5alRpdWtqWW4wSFBMa2V6VS05MVFZ?oc=5"
+      "url": "https://www.winemag.it/vigneti-delle-dolomiti-igt-bianco-2022-cuvee-adamantis-cantina-valle-isarco/"
     }
   ],
   "stats": {
-    "total_items": 95,
+    "total_items": 151,
     "grade_distribution": {
-      "D": 95
+      "C": 2,
+      "D": 149
     },
-    "unique_entities": 20,
+    "unique_entities": 29,
     "top_sources": [
-      "Business Upturn",
-      "TOM",
-      "Outlook Traveller",
-      "Yahoo",
-      "Santa Barbara Independent"
+      "Daily Herald",
+      "stupidDOPE",
+      "Patch",
+      "Global Agriculture",
+      "Good Housekeeping"
     ]
   }
 }
