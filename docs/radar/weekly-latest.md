@@ -1,7 +1,7 @@
 # Wine Radar 周报汇总（近 7 天滚动）
 
-> Generated: 2026-12-30T16:58:55Z · 条目为采集线索（S1），引用前请打开原文核验。
-> 本周窗口条目: 1035
+> Generated: 2026-12-30T23:37:16Z · 条目为采集线索（S1），引用前请打开原文核验。
+> 本周窗口条目: 1047
 
 ## src-decanter（10 条）
 
@@ -1114,8 +1114,19 @@
 
 - [2026-12-30] Why Cabernet Sauvignon Isn’t Always the Best Wine to Order at a Steakhouse — Wine Enthusiast
 
-## src-wine-pilot（1 条）
+## src-wine-pilot（12 条）
 
+- [2026-12-30] 皮兹尼普罗塞克青柠气泡酒（无年份） — Wine Pilot
+- [2026-12-30] 皮奇尼酒庄桑娇维塞餐酒 2024 — Wine Pilot
+- [2026-12-30] 皮奇尼酒庄福尔扎·迪·费罗桑娇维塞葡萄酒 2023 — Wine Pilot
+- [2026-12-30] 皮齐尼桑娇维塞和设拉子 2024 — Wine Pilot
+- [2026-12-30] 皮齐尼酒庄内比奥罗葡萄酒 2021 — Wine Pilot
+- [2026-12-30] 皮齐尼酒庄男爵葡萄酒 2023 — Wine Pilot
+- [2026-12-30] 皮奇尼酒庄阿奎拉内比奥罗葡萄酒 2023 — Wine Pilot
+- [2026-12-30] 皮齐尼酒庄拉沃尔佩内比奥罗葡萄酒 2025 — Wine Pilot
+- [2026-12-30] 皮齐尼酒庄红宝石桑娇维塞葡萄酒 2024 — Wine Pilot
+- [2026-12-30] 皮齐尼酒庄 Attento 灰皮诺 2024 — Wine Pilot
+- [2026-12-30] 皮齐尼灰皮诺 2026 — Wine Pilot
 - [2026-12-30] Gaffy & Neal 莫宁顿半岛“半岛”霞多丽 2025 — Wine Pilot
 
 ## src-winemag（5 条）
@@ -1126,8 +1137,9 @@
 - [2026-12-24] The Coziest Winter Spirits to Sip This Season — Wine Magazine (US)
 - [2026-12-23] These Are the Wine Industry’s Top Dogs — Wine Magazine (US)
 
-## src-winemag-italy（26 条）
+## src-winemag-italy（27 条）
 
+- [2026-12-30] 皮奇尼集团从Prosit手中收购蒙塔奇诺酒庄。从布鲁奈罗到普罗塞克，集团的收购行动 — WineMag Italia
 - [2026-12-30] Vigneti delle Dolomiti Igt Bianco 2022 Cuvée Adamantis, Cantina Valle Isarco — WineMag Italia
 - [2026-12-30] 阿尔托·阿迪杰·瓦莱·伊萨尔科 DOC 格律纳·韦特利纳 2025 Aristos，瓦莱·伊萨尔科酒庄 — WineMag Italia
 - [2026-12-30] Puglia Igp Bianco 2025 Baccarara, Torrevento — WineMag Italia

@@ -1,17 +1,17 @@
 {
   "schema": "uwine.radar-quality.v1",
-  "generated_at": "2026-12-30T16:59:43Z",
+  "generated_at": "2026-12-30T23:38:31Z",
   "based_on": {
-    "latest_generated_at": "2026-12-30T16:58:55Z",
+    "latest_generated_at": "2026-12-30T23:37:16Z",
     "window_days": 7,
     "window_start": "2026-12-23",
     "window_end": "2026-12-30"
   },
   "totals": {
-    "items": 1035,
+    "items": 1047,
     "active_sources": 39,
-    "entities_tagged": 581,
-    "entity_coverage": 0.561
+    "entities_tagged": 586,
+    "entity_coverage": 0.56
   },
   "checks": {
     "duplicates": "pass",
@@ -30,7 +30,7 @@
     "threshold": 0.72
   },
   "dates": {
-    "valid": 1035,
+    "valid": 1047,
     "missing": 0,
     "invalid": 0,
     "future": 0,
@@ -38,7 +38,7 @@
     "issue_item_ids": []
   },
   "summaries": {
-    "complete": 1035,
+    "complete": 1047,
     "incomplete": 0,
     "completion_rate": 1.0,
     "min_length": 137,
@@ -51,10 +51,10 @@
   },
   "status_tier": {
     "status_distribution": {
-      "pending": 1035
+      "pending": 1047
     },
     "tier_distribution": {
-      "S1": 1035
+      "S1": 1047
     },
     "allowed_statuses": [
       "pending",
@@ -602,7 +602,7 @@
       "type_label": "专业媒体",
       "authority_level": "B",
       "domain": "winepilot.com",
-      "items": 1
+      "items": 12
     },
     "src-wine-searcher": {
       "source_id": "src-wine-searcher",
@@ -647,7 +647,7 @@
       "type_label": "专业媒体",
       "authority_level": "B",
       "domain": "winemag.it",
-      "items": 26
+      "items": 27
     },
     "src-zenato-official": {
       "source_id": "src-zenato-official",

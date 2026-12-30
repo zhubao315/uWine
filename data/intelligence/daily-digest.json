@@ -2,109 +2,106 @@
   "date": "2026-12-30",
   "recommended": [
     {
-      "item_id": "intel-06c32284d94064a1",
-      "title": "Vintage Roots, vintage 1986",
-      "title_zh": "Vintage Roots, vintage 1986",
-      "publisher": "Jancis Robinson",
-      "grade": "C",
-      "score": 60,
-      "url": "https://www.jancisrobinson.com/articles/vintage-roots-vintage-1986"
-    },
-    {
-      "item_id": "intel-8cd48e1d6b7078b7",
-      "title": "19 US box wines for tailgating and game-day watch parties",
-      "title_zh": "适合尾门派对和比赛日观赛派对的19款美国盒装葡萄酒",
-      "publisher": "Decanter",
-      "grade": "C",
-      "score": 55,
-      "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/"
-    },
-    {
-      "item_id": "intel-6494d2b60f0558e6",
-      "title": "British Columbia Winery Owner Urges Canada to Drop Retaliatory Tariffs on U.S. Goods - Vinetur",
-      "title_zh": "不列颠哥伦比亚省酒庄业主敦促加拿大取消对美国商品的报复性关税 - Vinetur",
-      "publisher": "Vinetur",
-      "grade": "D",
-      "score": 51,
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWC10bm0tRVkzRWZBVnJjb1BZRFB5NVYzSkpmaXNSWTg3dlEyVUZxRDBDakw5N2ZNSklTZUVJd1Y2endUaURzTHNYaFM3UGpJNkg2S3hKUjQzRnB3bG1YZ2FvMm1QRmVLVEhMcUZJUDJzNVBvbW5mVTYtODVETkE2ZGtmeGIzOGlVUEdsNEVEaHpvd05nbTdVX2lWajBqM0laYVhWUkQzODE4SGhvNHlQNXduc183dXVKTW84Nkl3dFlrRHB5bTR0a9IBzgFBVV95cUxPVmZjdGg3SmF0Q1FUMTRSYWwtM1N1eU44UW1FTVZOc1VkRXRra09hdDlNUEc4Wl9hbDl5c1QxcGdPRFVPRlo4VFJDdWg1SlZCeXZ2cG80VkpicGMyb2x3X204RzVFRnZQaklSWHpybzE4dUZvTGZCMU1kMm56Yk9JZGxOUmVDd29GUkNsVXdhcElKb0hHNmRPbFVFelppcWJpdGlNRmNnWEdOQkl6XzRnQXphblBFV09KbHI0cG5aMGZEU3VQS0Y5a21iOGlrZw?oc=5"
-    },
-    {
-      "item_id": "intel-9515fe5953504b80",
-      "title": "California Accounts for 37% of U.S. Winery Websites in a New Tally - Vinetur",
-      "title_zh": "最新统计显示，加利福尼亚州占美国酿酒厂网站的 37% - Vinetur",
-      "publisher": "Vinetur",
-      "grade": "D",
-      "score": 51,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2p4bFZ1RTVHWTQ2UWkzU2JBYVctUEE3RXZUcnkzU3UyMnA0VG5TYjNwRjBiOE0zSzlXX0RMRFE5QU9lVFVNWW5HR2NYdDAwdzZRVm9rdDViU3lEaDFWalctM2hadEFORW4tMEZPdUNEbjhGYkdmUHAyYVJoX3ZfRFJIcUFxMHpaWkx6T2xnUVMtZF83R1VJemZwMVg1dTBfSWs3bm0xXzR6dVFaU3I00gG0AUFVX3lxTE9BY3BaaHhBdjJjM2gyandWYm1OY09rYUx4MjZMMTB0MXplbS1rdTFLU3c1MWd2eC1KVGs1WFB6bEJzd2VRcEJnNG5XbnM1QUVBM1ZndW5JOUk3azJQUnRZSlJOeURaVzNSanhBa1FsaUpOZnRFYU9QX1pkZXFYSlJSSk1LcFpfWjByWlBoclpFNzFlcDVESlYydWpIRlMzNTN1eW9SZndVckszV2ZLcEpOR2ZXTw?oc=5"
-    },
-    {
-      "item_id": "intel-d0b819c65667be3d",
-      "title": "I Just Learned I've Been Storing Champagne Incorrectly For Years - HuffPost UK",
-      "title_zh": "我刚刚才知道自己多年来一直错误地储存香槟 - HuffPost UK",
-      "publisher": "HuffPost UK",
-      "grade": "D",
-      "score": 51,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjlydGdWS0k3cHlxVXpkV3doOThvRUlKaVdlR0IyLUlYZE1TbC1MeEVtekQ4eWQwNjFEQ1FDNWtSOTF3YmpzSWpDY1p6TXNzSzhVUjNKYnVJdTFyTnlXdjdkSmdBUWpfU3d1Mk9oeTNkYlRqYl9GYWNYR0xwNm5wdEQ5aWdpeE5oSDUyb0JTV212Yzc0RDBwRC05OGpPRFE?oc=5"
-    },
-    {
-      "item_id": "intel-583c9df2770b7314",
-      "title": "Is expensive champagne worth the extra money? What wine experts say - USA Today",
-      "title_zh": "昂贵的香槟是否物有所值？葡萄酒专家怎么说 - 《今日美国》",
-      "publisher": "USA Today",
-      "grade": "D",
-      "score": 51,
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUUdkbGoxTUVCMFBvWGJVU296ZEhoU2lVSHotbE1HM3cwdXB0WUNZek1Hc2paYzVIQ2QyMTFlLUhteV9GeklOc1EzVWdPeDl0LUlfcDJUOG1DMG9hbHhCMTJ4dmNGbUREd05iOXAtS3h1d2tYd2ZNbEh5MElVZEhZTkJzeXI1V25pb01CblUtLVN3VjFCSU5yVEtuQzcwUHFpWENoUHdGc29pam5zeENSYUttbUJIUUp5US1DdnhZcktxRGlCUEh0ZHFJeWFJemlqc1ZzTzBZSVhmNDF0Q2p3NDVubEhBaksxRE1rU1R6WmZ0OFBfdlJ3?oc=5"
-    },
-    {
-      "item_id": "intel-ecfb0369c05ef09d",
-      "title": "Investment Agency Chair: Georgian wine accounts for approximately 0.65% of wine imports into China - 1TV.GE",
-      "title_zh": "投资机构主席：格鲁吉亚葡萄酒约占中国葡萄酒进口量的0.65% - 1TV.GE",
-      "publisher": "1TV.GE",
-      "grade": "D",
-      "score": 50,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDlOWlMyWTNLb3hxcEgwVjlQV2YyTTRIZnZFQTlrS09BeTluS0tKaWIyVGNUVU5fYjBIUHRYR250TDQ0aFMxYlRmOGhMSUFaNVNVZWxfRjl6ZlNyTmxEWS0taGhhaHE2YldzRHhReVN6VGpnVTVYV0Q5Qnp3UDNFVlVRbjlCVVR0OHRkU2l5VEZETnNNdXY2VWU0dHNaUlVXMnRudDlBNXZzZjB0U0M4d3lrUVVlZ0NYemQ3V1ZGU0VRX0U?oc=5"
-    },
-    {
-      "item_id": "intel-ed558768baffb52b",
-      "title": "Stellenbosch beyond the vineyards: the coolest things to do in South Africa’s wine country - CN Traveller",
-      "title_zh": "Stellenbosch beyond the vineyards: the coolest things to do in South Africa’s wine country - CN Traveller",
-      "publisher": "CN Traveller",
-      "grade": "D",
-      "score": 50,
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02MTVtQmtSdFh6TXJFQUJEOExra2NhWUhSTHdfd01YWU9UMFNOV2VMdHUxaHFET3pLX1E5STVWODNncy0tOERDWkRRVzVSWV8tZjM4ZC15MjdqN2ozVWh1b1JTS2k5ZngxOWRUbERVZklsZw?oc=5"
-    },
-    {
-      "item_id": "intel-8cf0acb621c941d6",
-      "title": "Puglia Igp Bianco 2025 Baccarara, Torrevento",
-      "title_zh": "Puglia Igp Bianco 2025 Baccarara, Torrevento",
+      "item_id": "intel-42cc734faf60b4db",
+      "title": "Piccini compra cantina di Montalcino da Prosit. Dal Brunello al Prosecco, le acquisizioni del gruppo",
+      "title_zh": "皮奇尼集团从Prosit手中收购蒙塔奇诺酒庄。从布鲁奈罗到普罗塞克，集团的收购行动",
       "publisher": "WineMag Italia",
       "grade": "D",
       "score": 50,
-      "url": "https://www.winemag.it/puglia-igp-bianco-2025-baccarara-torrevento/"
+      "url": "https://www.winemag.it/piccini-cantina-montalcino-prosit-acquisizioni/"
     },
     {
-      "item_id": "intel-9c953b74a550772d",
-      "title": "Vigneti delle Dolomiti Igt Bianco 2022 Cuvée Adamantis, Cantina Valle Isarco",
-      "title_zh": "Vigneti delle Dolomiti Igt Bianco 2022 Cuvée Adamantis, Cantina Valle Isarco",
+      "item_id": "intel-db42b2356214499a",
+      "title": "Pizzini Il Barone 2023",
+      "title_zh": "皮齐尼酒庄男爵葡萄酒 2023",
+      "publisher": "Wine Pilot",
+      "grade": "D",
+      "score": 48,
+      "url": "https://winepilot.com/pizzini-il-barone-2023/"
+    },
+    {
+      "item_id": "intel-9c93772fb65be981",
+      "title": "Pizzini Prosecco Spritzzini Lime NV",
+      "title_zh": "皮兹尼普罗塞克青柠气泡酒（无年份）",
+      "publisher": "Wine Pilot",
+      "grade": "D",
+      "score": 47,
+      "url": "https://winepilot.com/pizzini-prosecco-spritzzini-lime-nv/"
+    },
+    {
+      "item_id": "intel-e4603febe9469552",
+      "title": "Pizzini Sangiovese & Shiraz 2024",
+      "title_zh": "皮齐尼桑娇维塞和设拉子 2024",
+      "publisher": "Wine Pilot",
+      "grade": "D",
+      "score": 47,
+      "url": "https://winepilot.com/pizzini-sangiovese-shiraz-2024/"
+    },
+    {
+      "item_id": "intel-59a762f3c7a44208",
+      "title": "Pizzini Coronamento Nebbiolo 2021",
+      "title_zh": "皮齐尼酒庄内比奥罗葡萄酒 2021",
+      "publisher": "Wine Pilot",
+      "grade": "D",
+      "score": 47,
+      "url": "https://winepilot.com/pizzini-coronamento-nebbiolo-2021/"
+    },
+    {
+      "item_id": "intel-814dc6836077dd14",
+      "title": "Alto Adige Valle Isarco Doc Sylvaner 2025 Aristos, Cantina Valle Isarco",
+      "title_zh": "阿尔托·阿迪杰瓦勒·伊萨尔科 DOC 西万尼 2025 Aristos，瓦勒·伊萨尔科酒庄",
       "publisher": "WineMag Italia",
       "grade": "D",
-      "score": 49,
-      "url": "https://www.winemag.it/vigneti-delle-dolomiti-igt-bianco-2022-cuvee-adamantis-cantina-valle-isarco/"
+      "score": 47,
+      "url": "https://www.winemag.it/alto-adige-valle-isarco-doc-sylvaner-2025-aristos-cantina-valle-isarco/"
+    },
+    {
+      "item_id": "intel-6d3623df881f8077",
+      "title": "Why Cabernet Sauvignon Isn’t Always the Best Wine to Order at a Steakhouse",
+      "title_zh": "为什么赤霞珠并不总是牛排馆的最佳点酒选择",
+      "publisher": "Wine Magazine (US)",
+      "grade": "D",
+      "score": 46,
+      "url": "https://www.wineenthusiast.com/basics/how-to-pair/cabernet-sauvignon-steak-alternatives/"
+    },
+    {
+      "item_id": "intel-fd1d42b9a5a9aeec",
+      "title": "Pizzini A Tavola Sangiovese 2024",
+      "title_zh": "皮奇尼酒庄桑娇维塞餐酒 2024",
+      "publisher": "Wine Pilot",
+      "grade": "D",
+      "score": 44,
+      "url": "https://winepilot.com/pizzini-a-tavola-sangiovese-2024/"
+    },
+    {
+      "item_id": "intel-392a420b4b510a28",
+      "title": "Pizzini Forza di Ferro Sangiovese 2023",
+      "title_zh": "皮奇尼酒庄福尔扎·迪·费罗桑娇维塞葡萄酒 2023",
+      "publisher": "Wine Pilot",
+      "grade": "D",
+      "score": 44,
+      "url": "https://winepilot.com/pizzini-forza-di-ferro-sangiovese-2023/"
+    },
+    {
+      "item_id": "intel-ac2917f2776315a5",
+      "title": "Pizzini L’Aquila Nebbiolo 2023",
+      "title_zh": "皮奇尼酒庄阿奎拉内比奥罗葡萄酒 2023",
+      "publisher": "Wine Pilot",
+      "grade": "D",
+      "score": 44,
+      "url": "https://winepilot.com/pizzini-laquila-nebbiolo-2023/"
     }
   ],
   "stats": {
-    "total_items": 151,
+    "total_items": 14,
     "grade_distribution": {
-      "C": 2,
-      "D": 149
+      "D": 14
     },
-    "unique_entities": 29,
+    "unique_entities": 5,
     "top_sources": [
-      "Daily Herald",
-      "stupidDOPE",
-      "Patch",
-      "Global Agriculture",
-      "Good Housekeeping"
+      "WineMag Italia",
+      "Wine Pilot",
+      "Wine Magazine (US)"
     ]
   }
 }

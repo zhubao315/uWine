@@ -1,7 +1,7 @@
 {
   "analysis_date": "2026-12-30",
   "period_days": 7,
-  "total_items_analyzed": 1207,
+  "total_items_analyzed": 1219,
   "entity_trends": {
     "top_entities": [
       {
@@ -10,7 +10,7 @@
       },
       {
         "entity": "意大利",
-        "count": 78
+        "count": 79
       },
       {
         "entity": "纳帕谷",
@@ -26,7 +26,7 @@
       },
       {
         "entity": "中国",
-        "count": 47
+        "count": 48
       },
       {
         "entity": "日本",
@@ -49,12 +49,12 @@
         "count": 22
       },
       {
-        "entity": "波尔多",
+        "entity": "澳大利亚",
         "count": 20
       },
       {
-        "entity": "澳大利亚",
-        "count": 19
+        "entity": "波尔多",
+        "count": 20
       },
       {
         "entity": "贺兰山东麓（宁夏）",
@@ -68,7 +68,7 @@
     "emerging_topics": [
       {
         "entity": "意大利",
-        "recent_count": 37,
+        "recent_count": 38,
         "older_count": 19,
         "trend": "emerging"
       },
@@ -85,19 +85,19 @@
         "trend": "emerging"
       }
     ],
-    "total_unique_entities": 81
+    "total_unique_entities": 82
   },
   "source_diversity": {
     "source_distribution": [
       {
         "source_id": "src-gnews-champagne",
         "count": 132,
-        "percentage": 10.9
+        "percentage": 10.8
       },
       {
         "source_id": "src-gnews-cn-wine",
         "count": 121,
-        "percentage": 10.0
+        "percentage": 9.9
       },
       {
         "source_id": "src-gnews-france-wine",
@@ -112,7 +112,7 @@
       {
         "source_id": "src-gnews-wine-export",
         "count": 71,
-        "percentage": 5.9
+        "percentage": 5.8
       },
       {
         "source_id": "src-gnews-italy-wine",
@@ -122,12 +122,12 @@
       {
         "source_id": "src-gnews-us-wine",
         "count": 61,
-        "percentage": 5.1
+        "percentage": 5.0
       },
       {
         "source_id": "src-gnews-wine-market",
         "count": 54,
-        "percentage": 4.5
+        "percentage": 4.4
       },
       {
         "source_id": "src-gnews-cn-winery",
@@ -147,7 +147,7 @@
       {
         "source_id": "src-gnews-natural-wine",
         "count": 37,
-        "percentage": 3.1
+        "percentage": 3.0
       },
       {
         "source_id": "src-gnews-cn-wine-market",
@@ -155,12 +155,12 @@
         "percentage": 2.9
       },
       {
-        "source_id": "src-gnews-spain-wine",
-        "count": 33,
-        "percentage": 2.7
+        "source_id": "src-winemag-italy",
+        "count": 34,
+        "percentage": 2.8
       },
       {
-        "source_id": "src-winemag-italy",
+        "source_id": "src-gnews-spain-wine",
         "count": 33,
         "percentage": 2.7
       },
@@ -175,6 +175,11 @@
         "percentage": 2.1
       },
       {
+        "source_id": "src-wine-pilot",
+        "count": 23,
+        "percentage": 1.9
+      },
+      {
         "source_id": "src-gnews-burgundy",
         "count": 23,
         "percentage": 1.9
@@ -187,7 +192,7 @@
       {
         "source_id": "src-gnews-japan-wine",
         "count": 20,
-        "percentage": 1.7
+        "percentage": 1.6
       },
       {
         "source_id": "src-gnews-southafrica-wine",
@@ -213,11 +218,6 @@
         "source_id": "src-google-news-ningxia",
         "count": 13,
         "percentage": 1.1
-      },
-      {
-        "source_id": "src-wine-pilot",
-        "count": 12,
-        "percentage": 1.0
       },
       {
         "source_id": "src-decanter",
@@ -301,7 +301,11 @@
       },
       {
         "publisher": "WineMag Italia",
-        "count": 33
+        "count": 34
+      },
+      {
+        "publisher": "Wine Pilot",
+        "count": 23
       },
       {
         "publisher": "Decanter",
@@ -324,10 +328,6 @@
         "count": 13
       },
       {
-        "publisher": "Wine Pilot",
-        "count": 12
-      },
-      {
         "publisher": "NewsBreak: Local News & Alerts",
         "count": 10
       }
@@ -340,8 +340,8 @@
     "grade_distribution": {},
     "average_confidence": 0,
     "average_entities_per_item": 0.7,
-    "items_with_entities": 669,
-    "items_without_entities": 538
+    "items_with_entities": 674,
+    "items_without_entities": 545
   },
   "coverage_gaps": {
     "missing_major_regions": [
@@ -365,9 +365,9 @@
       "贺兰山东麓（宁夏）": 17,
       "托罗": 7,
       "勃艮第": 7,
+      "托斯卡纳": 6,
       "索诺玛": 5,
       "皮埃蒙特": 5,
-      "托斯卡纳": 5,
       "斯泰伦博斯": 3,
       "猎人谷": 3,
       "帕索罗布尔斯": 3,
@@ -380,15 +380,15 @@
       "罗讷河谷": 2
     },
     "country_coverage": {
-      "意大利": 78,
+      "意大利": 79,
       "美国": 59,
       "法国": 57,
-      "中国": 47,
+      "中国": 48,
       "日本": 30,
       "西班牙": 27,
       "阿根廷": 25,
       "英国": 22,
-      "澳大利亚": 19,
+      "澳大利亚": 20,
       "加拿大": 14,
       "德国": 14,
       "巴西": 11,

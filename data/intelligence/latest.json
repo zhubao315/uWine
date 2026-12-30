@@ -1,309 +1,309 @@
 {
-  "generated_at": "2026-12-30T16:58:55Z",
+  "generated_at": "2026-12-30T23:37:16Z",
   "window_days": 7,
   "sources": [
     {
       "source_id": "src-decanter",
       "ok": true,
       "fetched": 50,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 36,
       "dropped_date": 36
     },
     {
       "source_id": "src-gnews-argentina-wine",
-      "ok": true,
-      "fetched": 1,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-australia-wine",
-      "ok": true,
-      "fetched": 29,
-      "kept": 2,
-      "error": null,
-      "filtered": 18,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-bordeaux",
-      "ok": true,
-      "fetched": 22,
-      "kept": 6,
-      "error": null,
-      "filtered": 7,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-burgundy",
-      "ok": true,
-      "fetched": 20,
-      "kept": 5,
-      "error": null,
-      "filtered": 9,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-champagne",
-      "ok": true,
-      "fetched": 65,
-      "kept": 20,
-      "error": null,
-      "filtered": 12,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-chile-wine",
-      "ok": true,
-      "fetched": 12,
-      "kept": 8,
-      "error": null,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-cn-ningxia",
-      "ok": true,
-      "fetched": 4,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": null,
-      "filtered": 2,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-cn-wine",
-      "ok": true,
-      "fetched": 40,
-      "kept": 8,
-      "error": null,
-      "filtered": 15,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-cn-wine-market",
-      "ok": true,
-      "fetched": 12,
-      "kept": 6,
-      "error": null,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-cn-winery",
-      "ok": true,
-      "fetched": 18,
-      "kept": 8,
-      "error": null,
-      "filtered": 1,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-cn-xinjiang",
-      "ok": true,
-      "fetched": 3,
-      "kept": 1,
-      "error": null,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-france-wine",
-      "ok": true,
-      "fetched": 22,
-      "kept": 5,
-      "error": null,
-      "filtered": 2,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-germany-wine",
-      "ok": true,
-      "fetched": 3,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": null,
-      "filtered": 1,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-italy-wine",
-      "ok": true,
-      "fetched": 59,
-      "kept": 8,
-      "error": null,
-      "filtered": 42,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-japan-wine",
-      "ok": true,
-      "fetched": 30,
-      "kept": 4,
-      "error": null,
-      "filtered": 23,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-napa",
-      "ok": true,
-      "fetched": 31,
-      "kept": 10,
-      "error": null,
-      "filtered": 2,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-natural-wine",
-      "ok": true,
-      "fetched": 39,
-      "kept": 7,
-      "error": null,
-      "filtered": 22,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-nz-wine",
-      "ok": true,
-      "fetched": 32,
-      "kept": 8,
-      "error": null,
-      "filtered": 7,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-portugal-wine",
-      "ok": true,
-      "fetched": 10,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": null,
-      "filtered": 5,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-southafrica-wine",
-      "ok": true,
-      "fetched": 22,
-      "kept": 3,
-      "error": null,
-      "filtered": 16,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-spain-wine",
-      "ok": true,
-      "fetched": 40,
-      "kept": 13,
-      "error": null,
-      "filtered": 11,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-us-wine",
-      "ok": true,
-      "fetched": 63,
-      "kept": 4,
-      "error": null,
-      "filtered": 44,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-awards",
-      "ok": true,
-      "fetched": 9,
-      "kept": 1,
-      "error": null,
-      "filtered": 5,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-climate",
-      "ok": true,
-      "fetched": 3,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-es",
-      "ok": true,
+      "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-export",
-      "ok": true,
-      "fetched": 22,
-      "kept": 5,
-      "error": null,
-      "filtered": 3,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-harvest",
-      "ok": true,
-      "fetched": 9,
-      "kept": 2,
-      "error": null,
-      "filtered": 1,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-market",
-      "ok": true,
-      "fetched": 29,
-      "kept": 2,
-      "error": null,
-      "filtered": 10,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-pt",
-      "ok": true,
-      "fetched": 2,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": null,
-      "filtered": 1,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-gnews-wine-tech",
-      "ok": true,
-      "fetched": 4,
-      "kept": 1,
-      "error": null,
-      "filtered": 1,
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-google-news-china-wine",
-      "ok": true,
-      "fetched": 40,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": null,
-      "filtered": 38,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-google-news-ningxia",
-      "ok": true,
-      "fetched": 4,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": null,
-      "filtered": 2,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "filtered": 0,
       "dropped_date": 0
     },
     {
       "source_id": "src-jancis-robinson",
       "ok": true,
       "fetched": 25,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 17,
       "dropped_date": 17
@@ -312,7 +312,7 @@
       "source_id": "src-just-drinks",
       "ok": true,
       "fetched": 10,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 4,
       "dropped_date": 4
@@ -339,7 +339,7 @@
       "source_id": "src-wine-anorak",
       "ok": true,
       "fetched": 10,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 4,
       "dropped_date": 4
@@ -357,17 +357,17 @@
       "source_id": "src-wine-enthusiast",
       "ok": true,
       "fetched": 10,
-      "kept": 1,
+      "kept": 0,
       "error": null,
       "filtered": 4,
       "dropped_date": 4
     },
     {
       "source_id": "src-wine-pilot",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "ok": true,
+      "fetched": 12,
+      "kept": 11,
+      "error": null,
       "filtered": 0,
       "dropped_date": 0
     },
@@ -384,7 +384,7 @@
       "source_id": "src-winemag",
       "ok": true,
       "fetched": 10,
-      "kept": 0,
+      "kept": 1,
       "error": null,
       "filtered": 4,
       "dropped_date": 4
@@ -393,13 +393,312 @@
       "source_id": "src-winemag-italy",
       "ok": true,
       "fetched": 10,
-      "kept": 9,
+      "kept": 2,
       "error": null,
       "filtered": 0,
       "dropped_date": 0
     }
   ],
   "items": [
+    {
+      "item_id": "intel-9c93772fb65be981",
+      "content_hash": "9c93772fb65be98191885ea7e43bc36ce6fa02eb86bd4086875f99288c12c9e1",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini Prosecco Spritzzini Lime NV",
+      "summary_excerpt": "It’s fun at first sight, pardon me, at first smell, with kaffir lime and freshly crushed mint like a mojito, then lemon zest, cedrata (that Italian citron soda), blossom and icing sugar. On the palate, it’s very spritzy, with big, cheeky bubbles: very sweet, very aromatic and ver",
+      "url": "https://winepilot.com/pizzini-prosecco-spritzzini-lime-nv/",
+      "canonical_url": "https://winepilot.com/pizzini-prosecco-spritzzini-lime-nv",
+      "event_at": null,
+      "event_at_confidence": "seasonal-only",
+      "published_at": "2026-12-30T23:32:59Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-italy",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "matched": "Italian"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮兹尼普罗塞克青柠气泡酒（无年份）",
+      "excerpt_zh": "初见之下，不，初闻之下，它就令人愉悦，散发着像莫吉托一样的青柠和新鲜碾碎的薄荷的香气，然后是柠檬皮、雪达拉（一种意大利香橼苏打水）、花香和糖霜的香气。入口时，酒液非常活泼，气泡大而俏皮：非常甜美，非常芳香，非常……",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮兹尼普罗塞克青柠气泡酒（无年份）\n初见之下，不，初闻之下，它就令人愉悦，散发着像莫吉托一样的青柠和新鲜碾碎的薄荷的香气，然后是柠檬皮、雪达拉（一种意大利香橼苏打水）、花香和糖霜的香气。入口时，酒液非常活泼，气泡大而俏皮：非常甜美，非常芳香，非常……\n（发布时间 2026-12-30 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-fd1d42b9a5a9aeec",
+      "content_hash": "fd1d42b9a5a9aeec12833befe5c10310c25684516195b91b9dfbc712087a4ca1",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini A Tavola Sangiovese 2024",
+      "summary_excerpt": "A cheerful, joyful and moreish Sangio, lifted by a kiss of VA, which I really like in Sangiovese. It belongs there, just in moderation, giving the red-fruited profile that initial floral lift. The palate follows suit: super refreshing and playful, with gravelly, chalky tannins. T",
+      "url": "https://winepilot.com/pizzini-a-tavola-sangiovese-2024/",
+      "canonical_url": "https://winepilot.com/pizzini-a-tavola-sangiovese-2024",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:32:12Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮奇尼酒庄桑娇维塞餐酒 2024",
+      "excerpt_zh": "一款欢快、愉悦且令人回味的桑娇维塞葡萄酒，略带挥发酸的气息，这是我非常喜欢桑娇维塞葡萄酒的一个特点。它理应如此，但要适度，为红色果香的酒体赋予最初的花香提升。口感也同样出色：超级清新怡人，俏皮活泼，带有砾石和白垩质的单宁。T",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮奇尼酒庄桑娇维塞餐酒 2024\n一款欢快、愉悦且令人回味的桑娇维塞葡萄酒，略带挥发酸的气息，这是我非常喜欢桑娇维塞葡萄酒的一个特点。它理应如此，但要适度，为红色果香的酒体赋予最初的花香提升。口感也同样出色：超级清新怡人，俏皮活泼，带有砾石和白垩质的单宁。T\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-392a420b4b510a28",
+      "content_hash": "392a420b4b510a2865954f3ff584d735967f3d2f0be677ec00228e013de3d8c8",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini Forza di Ferro Sangiovese 2023",
+      "summary_excerpt": "Unmistakably Sangiovese from the get-go, with a little kiss of VA, Morello cherries, juicy red plums, wild cranberries and cocoa nibs, plus a touch of vanilla and cloves from the oak and a sprinkle of dried herbs. Very typical. On the palate, it’s uber refreshing, so much so that",
+      "url": "https://winepilot.com/pizzini-forza-di-ferro-sangiovese-2023/",
+      "canonical_url": "https://winepilot.com/pizzini-forza-di-ferro-sangiovese-2023",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:31:25Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮奇尼酒庄福尔扎·迪·费罗桑娇维塞葡萄酒 2023",
+      "excerpt_zh": "从一开始就明显是桑娇维塞，带有淡淡的挥发性酸味、莫雷洛樱桃、多汁的红李子、野生蔓越莓和可可碎粒的气息，还有一丝来自橡木的香草和丁香气息，以及少许干香草的芬芳。非常典型。在口感上，它极为清新，以至于",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮奇尼酒庄福尔扎·迪·费罗桑娇维塞葡萄酒 2023\n从一开始就明显是桑娇维塞，带有淡淡的挥发性酸味、莫雷洛樱桃、多汁的红李子、野生蔓越莓和可可碎粒的气息，还有一丝来自橡木的香草和丁香气息，以及少许干香草的芬芳。非常典型。在口感上，它极为清新，以至于\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-e4603febe9469552",
+      "content_hash": "e4603febe9469552419d60bde78f9b503364125d89e0356611596e7623f61f24",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini Sangiovese & Shiraz 2024",
+      "summary_excerpt": "A very Australian take: where you’d normally see Cabernet Shiraz, here it’s Sangiovese Shiraz, which makes sense, as the Pizzini family are among the pioneers of Sangiovese in Australia. On the nose, though, it’s the darker fruit that comes through, with blackberries, black plums",
+      "url": "https://winepilot.com/pizzini-sangiovese-shiraz-2024/",
+      "canonical_url": "https://winepilot.com/pizzini-sangiovese-shiraz-2024",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:30:29Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-australia",
+          "name_zh": "澳大利亚",
+          "name_en": "Australia",
+          "matched": "Australian"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮齐尼桑娇维塞和设拉子 2024",
+      "excerpt_zh": "一款非常具有澳大利亚特色的葡萄酒：通常您会看到赤霞珠-设拉子，而这里却是桑娇维塞-设拉子，这合情合理，因为皮齐尼家族是澳大利亚桑娇维塞的先驱之一。然而，在酒香中，散发出来的是深色水果的香气，带有黑莓、黑李子的气息。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮齐尼桑娇维塞和设拉子 2024\n一款非常具有澳大利亚特色的葡萄酒：通常您会看到赤霞珠-设拉子，而这里却是桑娇维塞-设拉子，这合情合理，因为皮齐尼家族是澳大利亚桑娇维塞的先驱之一。然而，在酒香中，散发出来的是深色水果的香气，带有黑莓、黑李子的气息。\n（发布时间 2026-12-30 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-59a762f3c7a44208",
+      "content_hash": "59a762f3c7a442081c3c520cae649dccd2d43c6ef3c799582b0b9810dd2c9f1a",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini Coronamento Nebbiolo 2021",
+      "summary_excerpt": "The label shows Roberto Pizzini, circa 1950, with his fisarmonica (accordion), and fittingly, this wine plays harmoniously. Plenty of depth and concentration to the fruit, with a touch more alcohol, seamlessly carried, plus Chinese five-spice. There are layers of red and dark ber",
+      "url": "https://winepilot.com/pizzini-coronamento-nebbiolo-2021/",
+      "canonical_url": "https://winepilot.com/pizzini-coronamento-nebbiolo-2021",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:26:24Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "country-china",
+          "name_zh": "中国",
+          "name_en": "China",
+          "matched": "Chinese"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮齐尼酒庄内比奥罗葡萄酒 2021",
+      "excerpt_zh": "酒标上是罗伯托·皮齐尼（Roberto Pizzini）大约在 1950 年与他的手风琴（fisarmonica）的合影，这款葡萄酒的口感也恰如其分地和谐悦耳。果香饱满浓郁，酒精度略高，但完美融合，并带有中国五香的香气。层次分明的红色和深色浆果风味。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮齐尼酒庄内比奥罗葡萄酒 2021\n酒标上是罗伯托·皮齐尼（Roberto Pizzini）大约在 1950 年与他的手风琴（fisarmonica）的合影，这款葡萄酒的口感也恰如其分地和谐悦耳。果香饱满浓郁，酒精度略高，但完美融合，并带有中国五香的香气。层次分明的红色和深色…\n（发布时间 2026-12-30 · 涉及 中国）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-42cc734faf60b4db",
+      "content_hash": "42cc734faf60b4db262389a2363ff6902e8348283fe992a2b8c8cb1e39247167",
+      "source_id": "src-winemag-italy",
+      "publisher": "WineMag Italia",
+      "title": "Piccini compra cantina di Montalcino da Prosit. Dal Brunello al Prosecco, le acquisizioni del gruppo",
+      "summary_excerpt": "Gruppo Piccini acquisisce da Prosit Group gli impianti produttivi della storica Cantina di Montalcino, fondata nel 1970. L’operazione rafforza la posizione della famiglia toscana nella patria del Brunello, dove opera dal 2000 con Villa al Cortile. Il marchio «Cantina di Montalcin",
+      "url": "https://www.winemag.it/piccini-cantina-montalcino-prosit-acquisizioni/",
+      "canonical_url": "https://www.winemag.it/piccini-cantina-montalcino-prosit-acquisizioni",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:20:00Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-tuscany",
+          "name_zh": "托斯卡纳",
+          "name_en": "Tuscany",
+          "matched": "Toscana"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮奇尼集团从Prosit手中收购蒙塔奇诺酒庄。从布鲁奈罗到普罗塞克，集团的收购行动",
+      "excerpt_zh": "皮奇尼集团（Gruppo Piccini）从Prosit集团收购了成立于1970年的历史悠久的蒙塔尔奇诺酒庄（Cantina di Montalcino）的生产设施。此项收购巩固了托斯卡纳家族在布鲁奈罗产区的地位，该家族自2000年起便在此经营Villa al Cortile酒庄。“蒙塔尔奇诺酒庄”品牌",
+      "summary_zh": "【内容摘要】据WineMag Italia报道：皮奇尼集团从Prosit手中收购蒙塔奇诺酒庄。从布鲁奈罗到普罗塞克，集团的收购行动\n皮奇尼集团（Gruppo Piccini）从Prosit集团收购了成立于1970年的历史悠久的蒙塔尔奇诺酒庄（Cantina di Montalcino）的生产设施。此项收购巩固了托斯卡纳家族在布鲁奈罗产区的地位，该家族自2000年起便在此…\n（发布时间 2026-12-30 · 涉及 托斯卡纳）\n\n【uWine 专业分析】来源背景：WineMag Italia 发布的行业报道线索，引用前需核对原文。 涉及产区：托斯卡纳。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-db42b2356214499a",
+      "content_hash": "db42b2356214499a83727a98f42653b5a7a7dd913053e653c970f94101282cbc",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini Il Barone 2023",
+      "summary_excerpt": "A blend of 53% Cabernet Sauvignon, 22% Sangiovese, 15% Shiraz and 10% Nebbiolo. This looks like a nod to the classic red blends of Trentino-Alto Adige, where the Pizzini family hails from. The Cabernet Sauvignon speaks first, with punchy black and red fruit, cassis, black plums a",
+      "url": "https://winepilot.com/pizzini-il-barone-2023/",
+      "canonical_url": "https://winepilot.com/pizzini-il-barone-2023",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:12:58Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [
+        {
+          "id": "region-trentino",
+          "name_zh": "特伦蒂诺-上阿迪杰",
+          "name_en": "Trentino-Alto Adige",
+          "matched": "Trentino-Alto Adige"
+        }
+      ],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮齐尼酒庄男爵葡萄酒 2023",
+      "excerpt_zh": "由 53% 的赤霞珠、22% 的桑娇维塞、15% 的设拉子和 10% 的内比奥罗混酿而成。这款葡萄酒似乎是对特伦蒂诺-上阿迪杰大区经典红葡萄酒混酿的致敬，皮齐尼家族就来自该大区。首先是赤霞珠的香气，带有浓郁的黑色和红色浆果、黑醋栗和黑李子的气息。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮齐尼酒庄男爵葡萄酒 2023\n由 53% 的赤霞珠、22% 的桑娇维塞、15% 的设拉子和 10% 的内比奥罗混酿而成。这款葡萄酒似乎是对特伦蒂诺-上阿迪杰大区经典红葡萄酒混酿的致敬，皮齐尼家族就来自该大区。首先是赤霞珠的香气，带有浓郁的黑色和红色浆果、黑醋栗和黑李子的…\n（发布时间 2026-12-30 · 涉及 特伦蒂诺-上阿迪杰）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 涉及产区：特伦蒂诺-上阿迪杰。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-ac2917f2776315a5",
+      "content_hash": "ac2917f2776315a5ab0f7a18a4fabd96312b628e4df6d926e191d1c55d54091f",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini L’Aquila Nebbiolo 2023",
+      "summary_excerpt": "True to its name, this eagle flies higher than its sibling, La Volpe (the fox) Nebbiolo. True to its colour, the nose shows a more ethereal character, with rose petals again and fruit that is neither dried nor fresh but right in between: polished, serious and with its own presenc",
+      "url": "https://winepilot.com/pizzini-laquila-nebbiolo-2023/",
+      "canonical_url": "https://winepilot.com/pizzini-laquila-nebbiolo-2023",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:12:18Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮奇尼酒庄阿奎拉内比奥罗葡萄酒 2023",
+      "excerpt_zh": "正如其名，这款“鹰”比其姊妹款 La Volpe（狐狸）Nebbiolo 飞得更高。正如其色泽所示，酒香呈现出更加飘逸的特质，再次散发出玫瑰花瓣的芬芳，以及既非干果也非鲜果，而是介于两者之间的果香：圆润、醇厚，并具有独特的存在感。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮奇尼酒庄阿奎拉内比奥罗葡萄酒 2023\n正如其名，这款“鹰”比其姊妹款 La Volpe（狐狸）Nebbiolo 飞得更高。正如其色泽所示，酒香呈现出更加飘逸的特质，再次散发出玫瑰花瓣的芬芳，以及既非干果也非鲜果，而是介于两者之间的果香：圆润、醇厚，并具有独特的存在感。\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-5667500b58e96fab",
+      "content_hash": "5667500b58e96fab5800ca6456e73114622fcb451325d02164c1d37567de5f05",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini La Volpe Nebbiolo 2025",
+      "summary_excerpt": "Very interesting on the nose, recalling Nebbiolo’s classic tar and pepper, with dried rose petals and red berries: cranberries and redcurrants, almost like those freeze-dried berries you’d sprinkle on your yoghurt in the morning. Funnily enough, the first impression on the palate",
+      "url": "https://winepilot.com/pizzini-la-volpe-nebbiolo-2025/",
+      "canonical_url": "https://winepilot.com/pizzini-la-volpe-nebbiolo-2025",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:11:00Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮齐尼酒庄拉沃尔佩内比奥罗葡萄酒 2025",
+      "excerpt_zh": "酒香非常迷人，让人联想到内比奥罗的经典焦油和胡椒气息，伴有干玫瑰花瓣和红色浆果的香气：蔓越莓和红醋栗，几乎就像您早上撒在酸奶上的那些冻干浆果。有趣的是，在口感上的第一印象",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮齐尼酒庄拉沃尔佩内比奥罗葡萄酒 2025\n酒香非常迷人，让人联想到内比奥罗的经典焦油和胡椒气息，伴有干玫瑰花瓣和红色浆果的香气：蔓越莓和红醋栗，几乎就像您早上撒在酸奶上的那些冻干浆果。有趣的是，在口感上的第一印象\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-9a339989d044fc9a",
+      "content_hash": "9a339989d044fc9a55c6b41acacb1b2116dc259eb22b1bca672297839c0f89f5",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini Pietra Rossa Sangiovese 2024",
+      "summary_excerpt": "Real concentration, depth and layering on the nose, with the fruit wearing some serious clothes. Uber varietal and polished. You still have those Morello cherries, but also red plums and cranberries, then sweet vanilla oak spice, cedar, new leather, and red berry tea. On the pala",
+      "url": "https://winepilot.com/pizzini-pietra-rossa-sangiovese-2024-2/",
+      "canonical_url": "https://winepilot.com/pizzini-pietra-rossa-sangiovese-2024-2",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:09:27Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮齐尼酒庄红宝石桑娇维塞葡萄酒 2024",
+      "excerpt_zh": "酒香浓郁、深邃且层次分明，果香略显内敛。极具品种特色，口感细腻。您仍然可以感受到莫雷洛樱桃的香气，还有红李子和蔓越莓的香气，接着是甜美的香草橡木香料、雪松、新皮革和红莓茶的香气。在口感上，",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮齐尼酒庄红宝石桑娇维塞葡萄酒 2024\n酒香浓郁、深邃且层次分明，果香略显内敛。极具品种特色，口感细腻。您仍然可以感受到莫雷洛樱桃的香气，还有红李子和蔓越莓的香气，接着是甜美的香草橡木香料、雪松、新皮革和红莓茶的香气。在口感上，\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-99c5d76de02c1e44",
+      "content_hash": "99c5d76de02c1e445e3067bdd8ba10107a96352a5e421aee20c77c461c93ba08",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini Attento Pinot Grigio 2024",
+      "summary_excerpt": "Grown at 800 metres above sea level on rich volcanic soils, whole-bunch pressed, then fermented and aged in barrel. The nose is multi-layered: preserved lemon, tangerine and a touch of jasmine for floral lift, alongside vanilla-bean cream and a hint of apple. The palate is differ",
+      "url": "https://winepilot.com/pizzini-attento-pinot-grigio-2024-2/",
+      "canonical_url": "https://winepilot.com/pizzini-attento-pinot-grigio-2024-2",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:08:03Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮齐尼酒庄 Attento 灰皮诺 2024",
+      "excerpt_zh": "葡萄种植于海拔 800 米的肥沃火山土壤中，采用整串压榨，随后在橡木桶中发酵和陈酿。酒香层次丰富：腌柠檬、柑橘和一丝茉莉花香带来花香气息，伴有香草豆奶油和一丝苹果香。口感各不相同。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮齐尼酒庄 Attento 灰皮诺 2024\n葡萄种植于海拔 800 米的肥沃火山土壤中，采用整串压榨，随后在橡木桶中发酵和陈酿。酒香层次丰富：腌柠檬、柑橘和一丝茉莉花香带来花香气息，伴有香草豆奶油和一丝苹果香。口感各不相同。\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：今日发布，建议优先关注。"
+    },
+    {
+      "item_id": "intel-100f05830b563621",
+      "content_hash": "100f05830b5636219f0c2cf92d30d5b52c389961ef67aeee60a75ca74c45eaf5",
+      "source_id": "src-wine-pilot",
+      "publisher": "Wine Pilot",
+      "title": "Pizzini Pinot Grigio 2026",
+      "summary_excerpt": "Tonic, vibrant and zingy, with crunchy Granny Smith apple and Bosc pear, a sweet juiciness to it, with that squeeze of lemon and just a pinch of mandarin peel. The same can be said of the palate: very refreshing and crisp and, while lightish, it has a certain creaminess on the mi",
+      "url": "https://winepilot.com/pizzini-pinot-grigio-2026/",
+      "canonical_url": "https://winepilot.com/pizzini-pinot-grigio-2026",
+      "event_at": null,
+      "event_at_confidence": null,
+      "published_at": "2026-12-30T23:05:52Z",
+      "captured_at": "2026-12-30T23:37:16Z",
+      "language": "en",
+      "entities": [],
+      "status": "pending",
+      "tier": "S1",
+      "sample": false,
+      "title_zh": "皮齐尼灰皮诺 2026",
+      "excerpt_zh": "清新、活力四射、爽口，带有脆爽的青苹和波士梨的香气，口感甜美多汁，并带有柠檬汁和一丝橘皮的香气。口感也是如此：非常清新爽脆，虽然略显轻盈，但在中段却呈现出一定的奶油质感。",
+      "summary_zh": "【内容摘要】据Wine Pilot报道：皮齐尼灰皮诺 2026\n清新、活力四射、爽口，带有脆爽的青苹和波士梨的香气，口感甜美多汁，并带有柠檬汁和一丝橘皮的香气。口感也是如此：非常清新爽脆，虽然略显轻盈，但在中段却呈现出一定的奶油质感。\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：今日发布，建议优先关注。"
+    },
     {
       "item_id": "intel-7f23cca39ae35a13",
       "content_hash": "7f23cca39ae35a13f78759ce0abf174dc452bcd991ec33abeacb0d359a74d3f1",
@@ -7284,7 +7583,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "[Today's New Product] \"World's Most Expensive Non-Alcoholic Wine\"... A Young FBC, 'French Bloom' - 아시아경제",
-      "summary_zh": "【内容摘要】据아시아경제报道：[Today's New Product] \"World's Most Expensive Non-Alcoholic Wine\"... A Young FBC, 'French Bloom' - 아시아경제\n[Today's New Product] \"World's Most Expensive Non-Alcoholic Wine\"... A Young FBC, 'French Bloom' 아시아경제\n（发布时间 2026-12-28 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据아시아경제报道：[Today's New Product] \"World's Most Expensive Non-Alcoholic Wine\"... A Young FBC, 'French Bloom' - 아시아경제\n[Today's New Product] \"World's Most Expensive Non-Alcoholic Wine\"... A Young FBC, 'French Bloom' 아시아경제\n（发布时间 2026-12-28 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-249a4a578961f0d7",
@@ -7306,7 +7605,7 @@
       "sample": false,
       "title_zh": "Asgard Alcobev 将其在 CMJ Breweries 的持股比例提高至 81.67% - Vinetur",
       "excerpt_zh": "Asgard Alcobev 将其在 CMJ Breweries 的持股比例提高至 81.67% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Asgard Alcobev 将其在 CMJ Breweries 的持股比例提高至 81.67% - Vinetur\nAsgard Alcobev 将其在 CMJ Breweries 的持股比例提高至 81.67% Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Asgard Alcobev 将其在 CMJ Breweries 的持股比例提高至 81.67% - Vinetur\nAsgard Alcobev 将其在 CMJ Breweries 的持股比例提高至 81.67% Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-aa47527a8030d9d1",
@@ -7352,7 +7651,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "«Io, fatto fuori dal Consorzio». Matteo Ascheri e le verità su Grandi Langhe",
-      "summary_zh": "【内容摘要】据WineMag Italia报道：«Io, fatto fuori dal Consorzio». Matteo Ascheri e le verità su Grandi Langhe\n«Mi hanno fatto fuori come presidente del Consorzio». Matteo Ascheri non usa giri di parole per raccontare la fine della…\n（发布时间 2026-12-28 · 涉及 巴巴莱斯科\n\n【uWine 专业分析】来源背景：WineMag Italia 发布的行业报道线索，引用前需核对原文。 涉及产区：巴巴莱斯科, 皮埃蒙特, 巴罗洛。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据WineMag Italia报道：«Io, fatto fuori dal Consorzio». Matteo Ascheri e le verità su Grandi Langhe\n«Mi hanno fatto fuori come presidente del Consorzio». Matteo Ascheri non usa giri di parole per raccontare la fine della…\n（发布时间 2026-12-28 · 涉及 巴巴莱斯科\n\n【uWine 专业分析】来源背景：WineMag Italia 发布的行业报道线索，引用前需核对原文。 涉及产区：巴巴莱斯科, 皮埃蒙特, 巴罗洛。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-1aee209f35ae05fb",
@@ -7374,7 +7673,7 @@
       "sample": false,
       "title_zh": "经济实惠的起泡酒：不会让您钱包大出血的绝佳新年除夕葡萄酒 - WCPO 9 辛辛那提",
       "excerpt_zh": "经济实惠的起泡酒：不会让您钱包大出血的绝佳新年除夕葡萄酒 WCPO 9 辛辛那提",
-      "summary_zh": "【内容摘要】据WCPO 9 Cincinnati报道：经济实惠的起泡酒：不会让您钱包大出血的绝佳新年除夕葡萄酒 - WCPO 9 辛辛那提\n经济实惠的起泡酒：不会让您钱包大出血的绝佳新年除夕葡萄酒 WCPO 9 辛辛那提\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据WCPO 9 Cincinnati报道：经济实惠的起泡酒：不会让您钱包大出血的绝佳新年除夕葡萄酒 - WCPO 9 辛辛那提\n经济实惠的起泡酒：不会让您钱包大出血的绝佳新年除夕葡萄酒 WCPO 9 辛辛那提\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-5d727ef117951bb5",
@@ -7396,7 +7695,7 @@
       "sample": false,
       "title_zh": "宾夕法尼亚州的葡萄酒和烈酒商店在除夕和元旦是否营业？- NewsBreak：本地新闻和提醒",
       "excerpt_zh": "宾夕法尼亚州的葡萄酒和烈酒商店在除夕和元旦是否营业？NewsBreak：本地新闻和提醒",
-      "summary_zh": "【内容摘要】据NewsBreak: Local News & Alerts报道：宾夕法尼亚州的葡萄酒和烈酒商店在除夕和元旦是否营业？- NewsBreak：本地新闻和提醒\n宾夕法尼亚州的葡萄酒和烈酒商店在除夕和元旦是否营业？NewsBreak：本地新闻和提醒\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据NewsBreak: Local News & Alerts报道：宾夕法尼亚州的葡萄酒和烈酒商店在除夕和元旦是否营业？- NewsBreak：本地新闻和提醒\n宾夕法尼亚州的葡萄酒和烈酒商店在除夕和元旦是否营业？NewsBreak：本地新闻和提醒\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-dddd0829d959af3d",
@@ -7417,7 +7716,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "What To Know About Temecula's Annual New Year's Grape Drop - Patch",
-      "summary_zh": "【内容摘要】据Patch报道：What To Know About Temecula's Annual New Year's Grape Drop - Patch\nWhat To Know About Temecula's Annual New Year's Grape Drop Patch\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Patch报道：What To Know About Temecula's Annual New Year's Grape Drop - Patch\nWhat To Know About Temecula's Annual New Year's Grape Drop Patch\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-d9ad46ebac3e0730",
@@ -7439,7 +7738,7 @@
       "sample": false,
       "title_zh": "518地区的5个全新美食目的地 - 《首都地区生活》杂志",
       "excerpt_zh": "《518首都地区生活杂志》评选的5个全新美食目的地",
-      "summary_zh": "【内容摘要】据Capital Region Living Magazine报道：518地区的5个全新美食目的地 - 《首都地区生活》杂志\n《518首都地区生活杂志》评选的5个全新美食目的地\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Capital Region Living Magazine报道：518地区的5个全新美食目的地 - 《首都地区生活》杂志\n《518首都地区生活杂志》评选的5个全新美食目的地\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-9191009a40a4dc34",
@@ -7468,7 +7767,7 @@
       "sample": false,
       "title_zh": "英国有多少家酒吧正在关门？ - Vinetur",
       "excerpt_zh": "英国有多少家酒吧正在关门？ Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：英国有多少家酒吧正在关门？ - Vinetur\n英国有多少家酒吧正在关门？ Vinetur\n（发布时间 2026-12-28 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：英国有多少家酒吧正在关门？ - Vinetur\n英国有多少家酒吧正在关门？ Vinetur\n（发布时间 2026-12-28 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-2380bda3aa8430bd",
@@ -7497,7 +7796,7 @@
       "sample": false,
       "title_zh": "澳大利亚还有多少葡萄酒库存？ - Vinetur",
       "excerpt_zh": "澳大利亚还有多少葡萄酒库存？ Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：澳大利亚还有多少葡萄酒库存？ - Vinetur\n澳大利亚还有多少葡萄酒库存？ Vinetur\n（发布时间 2026-12-28 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：澳大利亚还有多少葡萄酒库存？ - Vinetur\n澳大利亚还有多少葡萄酒库存？ Vinetur\n（发布时间 2026-12-28 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-03296a78b41a5209",
@@ -7526,7 +7825,7 @@
       "sample": false,
       "title_zh": "美国人在啤酒上花多少钱？ - Vinetur",
       "excerpt_zh": "美国人在啤酒上花多少钱？ Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：美国人在啤酒上花多少钱？ - Vinetur\n美国人在啤酒上花多少钱？ Vinetur\n（发布时间 2026-12-28 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：美国人在啤酒上花多少钱？ - Vinetur\n美国人在啤酒上花多少钱？ Vinetur\n（发布时间 2026-12-28 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-06e8ed42d001553b",
@@ -7555,7 +7854,7 @@
       "sample": false,
       "title_zh": "美国人花多少钱在啤酒上？- Vinetur",
       "excerpt_zh": "美国人花多少钱在啤酒上？Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：美国人花多少钱在啤酒上？- Vinetur\n美国人花多少钱在啤酒上？Vinetur\n（发布时间 2026-12-28 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：美国人花多少钱在啤酒上？- Vinetur\n美国人花多少钱在啤酒上？Vinetur\n（发布时间 2026-12-28 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-8607fb2b19ce361e",
@@ -7576,7 +7875,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Kyoto’s Average Hotel Room Rate Hit a Record 32,753 Yen in November - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Kyoto’s Average Hotel Room Rate Hit a Record 32,753 Yen in November - Vinetur\nKyoto’s Average Hotel Room Rate Hit a Record 32,753 Yen in November Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Kyoto’s Average Hotel Room Rate Hit a Record 32,753 Yen in November - Vinetur\nKyoto’s Average Hotel Room Rate Hit a Record 32,753 Yen in November Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a966b97c6e56c628",
@@ -7604,7 +7903,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "How many pubs is the UK losing? - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：How many pubs is the UK losing? - Vinetur\nHow many pubs is the UK losing? Vinetur\n（发布时间 2026-12-28 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：How many pubs is the UK losing? - Vinetur\nHow many pubs is the UK losing? Vinetur\n（发布时间 2026-12-28 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-4e9416ad4237c1ff",
@@ -7626,7 +7925,7 @@
       "sample": false,
       "title_zh": "哥伦比亚烈酒将有何变化？ - Vinetur",
       "excerpt_zh": "哥伦比亚烈酒将有何变化？ Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：哥伦比亚烈酒将有何变化？ - Vinetur\n哥伦比亚烈酒将有何变化？ Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：哥伦比亚烈酒将有何变化？ - Vinetur\n哥伦比亚烈酒将有何变化？ Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-59c3a6c1e22e966d",
@@ -7647,7 +7946,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "What’s happening with spirits this Christmas? - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：What’s happening with spirits this Christmas? - Vinetur\nWhat’s happening with spirits this Christmas? Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：What’s happening with spirits this Christmas? - Vinetur\nWhat’s happening with spirits this Christmas? Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-9b92d01046f45db3",
@@ -7669,7 +7968,7 @@
       "sample": false,
       "title_zh": "今年圣诞节，烈酒的情况如何？ - Vinetur",
       "excerpt_zh": "今年圣诞节，烈酒的情况如何？ Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：今年圣诞节，烈酒的情况如何？ - Vinetur\n今年圣诞节，烈酒的情况如何？ Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。 内容类型：实用指南，适合操作参考。"
+      "summary_zh": "【内容摘要】据Vinetur报道：今年圣诞节，烈酒的情况如何？ - Vinetur\n今年圣诞节，烈酒的情况如何？ Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。"
     },
     {
       "item_id": "intel-02a5ffa18b77611f",
@@ -7704,7 +8003,7 @@
       "sample": false,
       "title_zh": "湾区国会议员称美国对古巴的空袭“鲁莽且非法” - 《纳帕谷纪事报》",
       "excerpt_zh": "湾区国会议员称美国对古巴的空袭“鲁莽且非法”《纳帕谷纪事报》",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：湾区国会议员称美国对古巴的空袭“鲁莽且非法” - 《纳帕谷纪事报》\n湾区国会议员称美国对古巴的空袭“鲁莽且非法”《纳帕谷纪事报》\n（发布时间 2026-12-28 · 涉及 纳帕谷、美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 美国。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：湾区国会议员称美国对古巴的空袭“鲁莽且非法” - 《纳帕谷纪事报》\n湾区国会议员称美国对古巴的空袭“鲁莽且非法”《纳帕谷纪事报》\n（发布时间 2026-12-28 · 涉及 纳帕谷、美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 美国。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-1c72eb790e7aad99",
@@ -7732,7 +8031,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "How much wine is still in storage in Australia? - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：How much wine is still in storage in Australia? - Vinetur\nHow much wine is still in storage in Australia? Vinetur\n（发布时间 2026-12-28 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：How much wine is still in storage in Australia? - Vinetur\nHow much wine is still in storage in Australia? Vinetur\n（发布时间 2026-12-28 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-afabbd7561a8f7d6",
@@ -7753,7 +8052,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "South Korea’s Hospitality Sector Shrinks by 29,000 Establishments Over Five Years - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：South Korea’s Hospitality Sector Shrinks by 29,000 Establishments Over Five Years - Vinetur\nSouth Korea’s Hospitality Sector Shrinks by 29,000 Establishments Over Five Years Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：South Korea’s Hospitality Sector Shrinks by 29,000 Establishments Over Five Years - Vinetur\nSouth Korea’s Hospitality Sector Shrinks by 29,000 Establishments Over Five Years Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-782fb9d44e91a4c7",
@@ -7782,7 +8081,7 @@
       "sample": false,
       "title_zh": "中国将2025年酒店业增长预期上调至6.5% - Vinetur",
       "excerpt_zh": "中国将2025年酒店业增长预期上调至6.5% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：中国将2025年酒店业增长预期上调至6.5% - Vinetur\n中国将2025年酒店业增长预期上调至6.5% Vinetur\n（发布时间 2026-12-28 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：中国将2025年酒店业增长预期上调至6.5% - Vinetur\n中国将2025年酒店业增长预期上调至6.5% Vinetur\n（发布时间 2026-12-28 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-f09cc09ff3924619",
@@ -7811,7 +8110,7 @@
       "sample": false,
       "title_zh": "英国预计1月份将售出近2000万品脱低度和无酒精啤酒 - Vinetur",
       "excerpt_zh": "英国预计1月份将售出近2000万品脱低度和无酒精啤酒 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：英国预计1月份将售出近2000万品脱低度和无酒精啤酒 - Vinetur\n英国预计1月份将售出近2000万品脱低度和无酒精啤酒 Vinetur\n（发布时间 2026-12-28 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：英国预计1月份将售出近2000万品脱低度和无酒精啤酒 - Vinetur\n英国预计1月份将售出近2000万品脱低度和无酒精啤酒 Vinetur\n（发布时间 2026-12-28 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-658efaa5fc17f5cd",
@@ -7833,7 +8132,7 @@
       "sample": false,
       "title_zh": "12月28日下午简报 - 葡萄酒行业顾问",
       "excerpt_zh": "午间简报，12月28日葡萄酒行业顾问",
-      "summary_zh": "【内容摘要】据Wine Industry Advisor报道：12月28日下午简报 - 葡萄酒行业顾问\n午间简报，12月28日葡萄酒行业顾问\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Wine Industry Advisor报道：12月28日下午简报 - 葡萄酒行业顾问\n午间简报，12月28日葡萄酒行业顾问\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-269503c2ce66954a",
@@ -7862,7 +8161,7 @@
       "sample": false,
       "title_zh": "中国将2025年住宿和餐饮业增长预期上调至6.5% - Vinetur",
       "excerpt_zh": "中国将2025年住宿和餐饮业增长预期上调至6.5% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：中国将2025年住宿和餐饮业增长预期上调至6.5% - Vinetur\n中国将2025年住宿和餐饮业增长预期上调至6.5% Vinetur\n（发布时间 2026-12-28 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：中国将2025年住宿和餐饮业增长预期上调至6.5% - Vinetur\n中国将2025年住宿和餐饮业增长预期上调至6.5% Vinetur\n（发布时间 2026-12-28 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-eae0feb7f506bcec",
@@ -7884,7 +8183,7 @@
       "sample": false,
       "title_zh": "京都11月酒店平均房价创纪录，达32,753日元 - Vinetur",
       "excerpt_zh": "京都11月酒店平均房价创纪录，达32,753日元 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：京都11月酒店平均房价创纪录，达32,753日元 - Vinetur\n京都11月酒店平均房价创纪录，达32,753日元 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：京都11月酒店平均房价创纪录，达32,753日元 - Vinetur\n京都11月酒店平均房价创纪录，达32,753日元 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-5db210d5abdd8ac6",
@@ -7906,7 +8205,7 @@
       "sample": false,
       "title_zh": "韩国住宿餐饮业五年减少2.9万家经营场所 - Vinetur",
       "excerpt_zh": "韩国住宿餐饮业五年减少2.9万家经营场所 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：韩国住宿餐饮业五年减少2.9万家经营场所 - Vinetur\n韩国住宿餐饮业五年减少2.9万家经营场所 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：韩国住宿餐饮业五年减少2.9万家经营场所 - Vinetur\n韩国住宿餐饮业五年减少2.9万家经营场所 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-57af4c2d25a90163",
@@ -7928,7 +8227,7 @@
       "sample": false,
       "title_zh": "俄罗斯餐饮门店数量预计2026年减少3%至5% - Vinetur",
       "excerpt_zh": "俄罗斯餐饮门店数量预计2026年减少3%至5% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：俄罗斯餐饮门店数量预计2026年减少3%至5% - Vinetur\n俄罗斯餐饮门店数量预计2026年减少3%至5% Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：俄罗斯餐饮门店数量预计2026年减少3%至5% - Vinetur\n俄罗斯餐饮门店数量预计2026年减少3%至5% Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a6a7c9d82e65e980",
@@ -7956,7 +8255,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Spain Buys 3% More Peruvian Pisco - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Spain Buys 3% More Peruvian Pisco - Vinetur\nSpain Buys 3% More Peruvian Pisco Vinetur\n（发布时间 2026-12-28 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Spain Buys 3% More Peruvian Pisco - Vinetur\nSpain Buys 3% More Peruvian Pisco Vinetur\n（发布时间 2026-12-28 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-243606c1b5c4402f",
@@ -7977,7 +8276,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Marie Brizard Wine & Spirits S.A. (LSE: 0DQP) Stock Price, News & Analysis - kalkine.ca",
-      "summary_zh": "【内容摘要】据kalkine.ca报道：Marie Brizard Wine & Spirits S.A. (LSE: 0DQP) Stock Price, News & Analysis - kalkine.ca\nMarie Brizard Wine & Spirits S.A. (LSE: 0DQP) Stock Price, News & Analysis kalkine.ca\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据kalkine.ca报道：Marie Brizard Wine & Spirits S.A. (LSE: 0DQP) Stock Price, News & Analysis - kalkine.ca\nMarie Brizard Wine & Spirits S.A. (LSE: 0DQP) Stock Price, News & Analysis kalkine.ca\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-dd843e4f7a018d2a",
@@ -8011,7 +8310,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Higher premiums, tax credit loss hamper Covered California enrollment for 2027 - The Napa Valley Register",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Higher premiums, tax credit loss hamper Covered California enrollment for 2027 - The Napa Valley Register\nHigher premiums, tax credit loss hamper Covered California enrollment for 2027 The Napa Valley Register\n（发布时间\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Higher premiums, tax credit loss hamper Covered California enrollment for 2027 - The Napa Valley Register\nHigher premiums, tax credit loss hamper Covered California enrollment for 2027 The Napa Valley Register\n（发布时间\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-c483ae7066dcd3f4",
@@ -8039,7 +8338,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Sensational Sonoma Valley: Wonderful Wine, First-Rate Food, And The Most Huggable Town Ever - Open Jaw",
-      "summary_zh": "【内容摘要】据Open Jaw报道：Sensational Sonoma Valley: Wonderful Wine, First-Rate Food, And The Most Huggable Town Ever - Open Jaw\nSensational Sonoma Valley: Wonderful Wine, First-Rate Food, And The Most Huggable Town Ever Open Jaw\n（发布时间 2026-12-28 · 涉及 索诺玛）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：索诺玛。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Open Jaw报道：Sensational Sonoma Valley: Wonderful Wine, First-Rate Food, And The Most Huggable Town Ever - Open Jaw\nSensational Sonoma Valley: Wonderful Wine, First-Rate Food, And The Most Huggable Town Ever Open Jaw\n（发布时间 2026-12-28 · 涉及 索诺玛）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：索诺玛。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-bb7a9cf04bfde810",
@@ -8067,7 +8366,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Season of Giving: Profiles of Napa Valley nonprofits making a difference in our community - The Napa Valley Register",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Season of Giving: Profiles of Napa Valley nonprofits making a difference in our community - The Napa Valley Register\nSeason of Giving: Profiles of Napa Valley nonprofits making a difference in our community The Napa\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Season of Giving: Profiles of Napa Valley nonprofits making a difference in our community - The Napa Valley Register\nSeason of Giving: Profiles of Napa Valley nonprofits making a difference in our community The Napa\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a8099f8e17bbc092",
@@ -8089,7 +8388,7 @@
       "sample": false,
       "title_zh": "贵州茅台2027年将按季度审查酱香酒配额 - Vinetur",
       "excerpt_zh": "贵州茅台2027年将按季度审查酱香酒配额 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：贵州茅台2027年将按季度审查酱香酒配额 - Vinetur\n贵州茅台2027年将按季度审查酱香酒配额 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：贵州茅台2027年将按季度审查酱香酒配额 - Vinetur\n贵州茅台2027年将按季度审查酱香酒配额 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-f58238e887d44dae",
@@ -8110,7 +8409,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Kweichow Moutai Will Review Jiangxiang Baijiu Allotments Quarterly in 2027 - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Kweichow Moutai Will Review Jiangxiang Baijiu Allotments Quarterly in 2027 - Vinetur\nKweichow Moutai Will Review Jiangxiang Baijiu Allotments Quarterly in 2027 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Kweichow Moutai Will Review Jiangxiang Baijiu Allotments Quarterly in 2027 - Vinetur\nKweichow Moutai Will Review Jiangxiang Baijiu Allotments Quarterly in 2027 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a00dfe621f0c3a81",
@@ -8139,7 +8438,7 @@
       "sample": false,
       "title_zh": "阿根廷葡萄酒贸易集团计划要求国会取消强制性费用 - Vinetur",
       "excerpt_zh": "阿根廷葡萄酒贸易集团计划要求国会取消强制性费用 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：阿根廷葡萄酒贸易集团计划要求国会取消强制性费用 - Vinetur\n阿根廷葡萄酒贸易集团计划要求国会取消强制性费用 Vinetur\n（发布时间 2026-12-28 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：阿根廷葡萄酒贸易集团计划要求国会取消强制性费用 - Vinetur\n阿根廷葡萄酒贸易集团计划要求国会取消强制性费用 Vinetur\n（发布时间 2026-12-28 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-0dc6126636e5f625",
@@ -8160,7 +8459,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Russia Will Raise Wine Taxes in 2027 Beyond Previously Scheduled Levels - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Russia Will Raise Wine Taxes in 2027 Beyond Previously Scheduled Levels - Vinetur\nRussia Will Raise Wine Taxes in 2027 Beyond Previously Scheduled Levels Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Russia Will Raise Wine Taxes in 2027 Beyond Previously Scheduled Levels - Vinetur\nRussia Will Raise Wine Taxes in 2027 Beyond Previously Scheduled Levels Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-30ba4d1df34ed9bf",
@@ -8194,7 +8493,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Russia Overtakes Germany in Italian Prosecco Purchases by Value - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Russia Overtakes Germany in Italian Prosecco Purchases by Value - Vinetur\nRussia Overtakes Germany in Italian Prosecco Purchases by Value Vinetur\n（发布时间 2026-12-28 · 涉及 德国、意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：德国, 意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Russia Overtakes Germany in Italian Prosecco Purchases by Value - Vinetur\nRussia Overtakes Germany in Italian Prosecco Purchases by Value Vinetur\n（发布时间 2026-12-28 · 涉及 德国、意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：德国, 意大利。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-c7c81f22dadc4fec",
@@ -8223,7 +8522,7 @@
       "sample": false,
       "title_zh": "巴西设定2027年亚硫酸化红葡萄汁最低价：每升4.50雷亚尔 - Vinetur",
       "excerpt_zh": "巴西设定2027年亚硫酸化红葡萄汁最低价：每升4.50雷亚尔 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：巴西设定2027年亚硫酸化红葡萄汁最低价：每升4.50雷亚尔 - Vinetur\n巴西设定2027年亚硫酸化红葡萄汁最低价：每升4.50雷亚尔 Vinetur\n（发布时间 2026-12-28 · 涉及 巴西）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：巴西设定2027年亚硫酸化红葡萄汁最低价：每升4.50雷亚尔 - Vinetur\n巴西设定2027年亚硫酸化红葡萄汁最低价：每升4.50雷亚尔 Vinetur\n（发布时间 2026-12-28 · 涉及 巴西）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-31192686194ee38c",
@@ -8244,7 +8543,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "The Prisoner Wine Company is offering 10% off sitewide for New Year's Eve - Las Cruces Sun-News",
-      "summary_zh": "【内容摘要】据Las Cruces Sun-News报道：The Prisoner Wine Company is offering 10% off sitewide for New Year's Eve - Las Cruces Sun-News\nThe Prisoner Wine Company is offering 10% off sitewide for New Year's Eve Las Cruces Sun-News\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Las Cruces Sun-News报道：The Prisoner Wine Company is offering 10% off sitewide for New Year's Eve - Las Cruces Sun-News\nThe Prisoner Wine Company is offering 10% off sitewide for New Year's Eve Las Cruces Sun-News\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-72d328336fee79a7",
@@ -8273,7 +8572,7 @@
       "sample": false,
       "title_zh": "阿根廷葡萄酒行业组织拟请国会取消强制缴费 - Vinetur",
       "excerpt_zh": "阿根廷葡萄酒行业组织拟请国会取消强制缴费 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：阿根廷葡萄酒行业组织拟请国会取消强制缴费 - Vinetur\n阿根廷葡萄酒行业组织拟请国会取消强制缴费 Vinetur\n（发布时间 2026-12-28 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：阿根廷葡萄酒行业组织拟请国会取消强制缴费 - Vinetur\n阿根廷葡萄酒行业组织拟请国会取消强制缴费 Vinetur\n（发布时间 2026-12-28 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-2a9a586a27327c89",
@@ -8302,7 +8601,7 @@
       "sample": false,
       "title_zh": "意大利传统法起泡酒在本国超市销量按量增长14% - Vinetur",
       "excerpt_zh": "意大利传统法起泡酒在本国超市销量按量增长14% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：意大利传统法起泡酒在本国超市销量按量增长14% - Vinetur\n意大利传统法起泡酒在本国超市销量按量增长14% Vinetur\n（发布时间 2026-12-28 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：意大利传统法起泡酒在本国超市销量按量增长14% - Vinetur\n意大利传统法起泡酒在本国超市销量按量增长14% Vinetur\n（发布时间 2026-12-28 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-1e1d6e9a8ed36e29",
@@ -8323,7 +8622,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "The Best Natural Wines of 2026 - Wine-Searcher",
-      "summary_zh": "【内容摘要】据Wine-Searcher报道：The Best Natural Wines of 2026 - Wine-Searcher\nThe Best Natural Wines of 2026 Wine-Searcher\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Wine-Searcher报道：The Best Natural Wines of 2026 - Wine-Searcher\nThe Best Natural Wines of 2026 Wine-Searcher\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-ce722329e621ca29",
@@ -8345,7 +8644,7 @@
       "sample": false,
       "title_zh": "俄罗斯2027年将上调葡萄酒税，税率高于此前计划 - Vinetur",
       "excerpt_zh": "俄罗斯2027年将上调葡萄酒税，税率高于此前计划 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：俄罗斯2027年将上调葡萄酒税，税率高于此前计划 - Vinetur\n俄罗斯2027年将上调葡萄酒税，税率高于此前计划 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Vinetur报道：俄罗斯2027年将上调葡萄酒税，税率高于此前计划 - Vinetur\n俄罗斯2027年将上调葡萄酒税，税率高于此前计划 Vinetur\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-37a8a6715a8d1af7",
@@ -8367,7 +8666,7 @@
       "sample": false,
       "title_zh": "戈登·拉姆齐餐厅的葡萄酒加价1006% - cwibc.co.id",
       "excerpt_zh": "戈登·拉姆齐餐厅的葡萄酒加价1006% cwibc.co.id",
-      "summary_zh": "【内容摘要】据cwibc.co.id报道：戈登·拉姆齐餐厅的葡萄酒加价1006% - cwibc.co.id\n戈登·拉姆齐餐厅的葡萄酒加价1006% cwibc.co.id\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据cwibc.co.id报道：戈登·拉姆齐餐厅的葡萄酒加价1006% - cwibc.co.id\n戈登·拉姆齐餐厅的葡萄酒加价1006% cwibc.co.id\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-677ad7f7484e22ce",
@@ -8395,7 +8694,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Napa offers free sandbags as 4 to 6 inches of rain could fall Tuesday; Calistoga, St. Helena could see flooding - The Napa Valley Register",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Napa offers free sandbags as 4 to 6 inches of rain could fall Tuesday; Calistoga, St. Helena could see flooding - Th…\nNapa offers free sandbags as 4 to 6 inches of rain could fall Tuesday; Calistoga, St. Helena could\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Napa offers free sandbags as 4 to 6 inches of rain could fall Tuesday; Calistoga, St. Helena could see flooding - Th…\nNapa offers free sandbags as 4 to 6 inches of rain could fall Tuesday; Calistoga, St. Helena could\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-b3d769796393f12d",
@@ -8417,7 +8716,7 @@
       "sample": false,
       "title_zh": "上州美食：Eminence Road酒庄 - NewsBreak：本地新闻和资讯",
       "excerpt_zh": "上州美食：Eminence Road酒庄 NewsBreak：本地新闻和提醒",
-      "summary_zh": "【内容摘要】据NewsBreak: Local News & Alerts报道：上州美食：Eminence Road酒庄 - NewsBreak：本地新闻和资讯\n上州美食：Eminence Road酒庄 NewsBreak：本地新闻和提醒\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据NewsBreak: Local News & Alerts报道：上州美食：Eminence Road酒庄 - NewsBreak：本地新闻和资讯\n上州美食：Eminence Road酒庄 NewsBreak：本地新闻和提醒\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-972ef819d32fa1ba",
@@ -8446,7 +8745,7 @@
       "sample": false,
       "title_zh": "葡萄酒之乡的“无酒一月”：纳帕谷10处供应无酒精饮品的场所 - 《纳帕谷纪事报》",
       "excerpt_zh": "葡萄酒之乡的“干性一月”：纳帕谷10处供应无酒精饮品的场所《纳帕谷纪事报》",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：葡萄酒之乡的“无酒一月”：纳帕谷10处供应无酒精饮品的场所 - 《纳帕谷纪事报》\n葡萄酒之乡的“干性一月”：纳帕谷10处供应无酒精饮品的场所《纳帕谷纪事报》\n（发布时间 2026-12-28 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：葡萄酒之乡的“无酒一月”：纳帕谷10处供应无酒精饮品的场所 - 《纳帕谷纪事报》\n葡萄酒之乡的“干性一月”：纳帕谷10处供应无酒精饮品的场所《纳帕谷纪事报》\n（发布时间 2026-12-28 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-648c3a82ac9d1626",
@@ -8467,7 +8766,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Wine and whisky buyers broaden horizons - Bangkok Post",
-      "summary_zh": "【内容摘要】据Bangkok Post报道：Wine and whisky buyers broaden horizons - Bangkok Post\nWine and whisky buyers broaden horizons Bangkok Post\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据Bangkok Post报道：Wine and whisky buyers broaden horizons - Bangkok Post\nWine and whisky buyers broaden horizons Bangkok Post\n（发布时间 2026-12-28）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a615d6c5eb1d7da8",
@@ -8496,7 +8795,7 @@
       "sample": false,
       "title_zh": "加州餐厅强烈反对修改酒驾法律的提案 - 《纽约邮报》",
       "excerpt_zh": "加州餐厅强烈反对修改酒驾法律的提案《纽约邮报》",
-      "summary_zh": "【内容摘要】据New York Post报道：加州餐厅强烈反对修改酒驾法律的提案 - 《纽约邮报》\n加州餐厅强烈反对修改酒驾法律的提案《纽约邮报》\n（发布时间 2026-12-28 · 涉及 加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据New York Post报道：加州餐厅强烈反对修改酒驾法律的提案 - 《纽约邮报》\n加州餐厅强烈反对修改酒驾法律的提案《纽约邮报》\n（发布时间 2026-12-28 · 涉及 加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-4fbd544d713b016e",
@@ -8525,7 +8824,7 @@
       "sample": false,
       "title_zh": "将水果冷冻，调制出浓郁欢庆的香槟潘趣酒 - ABC News - 最新消息、头条新闻和视频",
       "excerpt_zh": "将水果冷冻，调制出浓郁喜庆的香槟潘趣酒 ABC News - 最新新闻、头条新闻和视频",
-      "summary_zh": "【内容摘要】据ABC News - Breaking News, Latest News and Videos报道：将水果冷冻，调制出浓郁欢庆的香槟潘趣酒 - ABC News - 最新消息、头条新闻和视频\n将水果冷冻，调制出浓郁喜庆的香槟潘趣酒 ABC News - 最新新闻、头条新闻和视频\n（发布时间 2026-12-28 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据ABC News - Breaking News, Latest News and Videos报道：将水果冷冻，调制出浓郁欢庆的香槟潘趣酒 - ABC News - 最新消息、头条新闻和视频\n将水果冷冻，调制出浓郁喜庆的香槟潘趣酒 ABC News - 最新新闻、头条新闻和视频\n（发布时间 2026-12-28 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-60e5899097484b70",
@@ -8560,7 +8859,7 @@
       "sample": false,
       "title_zh": "加利福尼亚州新法生效，禁止童婚，历时十年的推动终于取得成果——《纳帕谷纪事报》",
       "excerpt_zh": "随着新法律的生效，加利福尼亚州禁止童婚，这是长达十年的推动运动的巅峰之作。《纳帕谷纪事报》",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：加利福尼亚州新法生效，禁止童婚，历时十年的推动终于取得成果——《纳帕谷纪事报》\n随着新法律的生效，加利福尼亚州禁止童婚，这是长达十年的推动运动的巅峰之作。《纳帕谷纪事报》\n（发布时间 2026-12-28 · 涉及 纳帕谷、加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：加利福尼亚州新法生效，禁止童婚，历时十年的推动终于取得成果——《纳帕谷纪事报》\n随着新法律的生效，加利福尼亚州禁止童婚，这是长达十年的推动运动的巅峰之作。《纳帕谷纪事报》\n（发布时间 2026-12-28 · 涉及 纳帕谷、加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-b45add6d16f1f073",
@@ -12108,7 +12407,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "The tiny California town just 20 minutes from Sacramento, with a population of just over 400 and more than 10 wineries in an old factory - El Cronista",
-      "summary_zh": "【内容摘要】据El Cronista报道：The tiny California town just 20 minutes from Sacramento, with a population of just over 400 and more than 10 wineries in an old…\nThe tiny California town just 20 minutes from Sacramento, with a population of just over 400 and mo\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据El Cronista报道：The tiny California town just 20 minutes from Sacramento, with a population of just over 400 and more than 10 wineries in an old…\nThe tiny California town just 20 minutes from Sacramento, with a population of just over 400 and mo\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-2105eb0929fe50f9",
@@ -12137,7 +12436,7 @@
       "sample": false,
       "title_zh": "人文经济学探路者｜宁夏银川：西夏故都的人文经济账 - ThePaper.cn",
       "excerpt_zh": "人文经济学探路者｜宁夏银川：西夏故都的人文经济账 ThePaper.cn",
-      "summary_zh": "【内容摘要】据ThePaper.cn报道：人文经济学探路者｜宁夏银川：西夏故都的人文经济账 - ThePaper.cn\n人文经济学探路者｜宁夏银川：西夏故都的人文经济账 ThePaper.cn\n（发布时间 2026-12-27 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据ThePaper.cn报道：人文经济学探路者｜宁夏银川：西夏故都的人文经济账 - ThePaper.cn\n人文经济学探路者｜宁夏银川：西夏故都的人文经济账 ThePaper.cn\n（发布时间 2026-12-27 · 涉及 贺兰山东麓（宁夏））\n\n【uWine 专业分析】来源背景：宁夏产区新闻聚合，反映中国贺兰山东麓动态。 涉及产区：贺兰山东麓（宁夏）。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-7d5780613c1df898",
@@ -12159,7 +12458,7 @@
       "sample": false,
       "title_zh": "农场的十二月：保罗·克卢弗家族酒庄的葡萄园故事和节日时刻 - wine.co.za",
       "excerpt_zh": "农场的十二月：Paul Cluver Family Wines的葡萄园故事和节日时刻 wine.co.za",
-      "summary_zh": "【内容摘要】据wine.co.za报道：农场的十二月：保罗·克卢弗家族酒庄的葡萄园故事和节日时刻 - wine.co.za\n农场的十二月：Paul Cluver Family Wines的葡萄园故事和节日时刻 wine.co.za\n（发布时间 2026-12-27）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据wine.co.za报道：农场的十二月：保罗·克卢弗家族酒庄的葡萄园故事和节日时刻 - wine.co.za\n农场的十二月：Paul Cluver Family Wines的葡萄园故事和节日时刻 wine.co.za\n（发布时间 2026-12-27）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-285d660d597f7c09",
@@ -12188,7 +12487,7 @@
       "sample": false,
       "title_zh": "前外交官的坦白：一瓶来自拉霍韦茨的葡萄酒如何在安理会引发日本与俄罗斯之间的“外交冲突” - Bota Sot",
       "excerpt_zh": "前外交官的坦白：一瓶来自拉霍韦茨的葡萄酒如何在联合国安理会引发日本与俄罗斯之间的“外交冲突”Bota Sot",
-      "summary_zh": "【内容摘要】据Bota Sot报道：前外交官的坦白：一瓶来自拉霍韦茨的葡萄酒如何在安理会引发日本与俄罗斯之间的“外交冲突” - Bota Sot\n前外交官的坦白：一瓶来自拉霍韦茨的葡萄酒如何在联合国安理会引发日本与俄罗斯之间的“外交冲突”Bota Sot\n（发布时间 2026-12-27 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Bota Sot报道：前外交官的坦白：一瓶来自拉霍韦茨的葡萄酒如何在安理会引发日本与俄罗斯之间的“外交冲突” - Bota Sot\n前外交官的坦白：一瓶来自拉霍韦茨的葡萄酒如何在联合国安理会引发日本与俄罗斯之间的“外交冲突”Bota Sot\n（发布时间 2026-12-27 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a9c7da98d0b1264e",
@@ -12222,7 +12521,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Some classic cars no longer need smog checks under a new California law. Thank Jay Leno. - The Napa Valley Register",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Some classic cars no longer need smog checks under a new California law. Thank Jay Leno. - The Napa Valley Register\nSome classic cars no longer need smog checks under a new California law. Thank Jay Leno. The Napa Va\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Some classic cars no longer need smog checks under a new California law. Thank Jay Leno. - The Napa Valley Register\nSome classic cars no longer need smog checks under a new California law. Thank Jay Leno. The Napa Va\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-357bed32df778a16",
@@ -12251,7 +12550,7 @@
       "sample": false,
       "title_zh": "嗅觉敏锐：松露犬在纳帕谷活动中寻找美味佳肴——《纳帕谷纪事报》",
       "excerpt_zh": "嗅觉敏锐：松露犬在纳帕谷活动中寻觅美食《纳帕谷纪事报》",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：嗅觉敏锐：松露犬在纳帕谷活动中寻找美味佳肴——《纳帕谷纪事报》\n嗅觉敏锐：松露犬在纳帕谷活动中寻觅美食《纳帕谷纪事报》\n（发布时间 2026-12-27 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：嗅觉敏锐：松露犬在纳帕谷活动中寻找美味佳肴——《纳帕谷纪事报》\n嗅觉敏锐：松露犬在纳帕谷活动中寻觅美食《纳帕谷纪事报》\n（发布时间 2026-12-27 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-cdca0f1fd39aff65",
@@ -12272,7 +12571,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Reliable Cork Solutions Makes Technical Guides to Natural Wine Corks Available in 27 Languages - Wine Industry Advisor",
-      "summary_zh": "【内容摘要】据Wine Industry Advisor报道：Reliable Cork Solutions Makes Technical Guides to Natural Wine Corks Available in 27 Languages - Wine Industry Advisor\nReliable Cork Solutions Makes Technical Guides to Natural Wine Corks Available in 27 Languages Wine\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：2 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。"
+      "summary_zh": "【内容摘要】据Wine Industry Advisor报道：Reliable Cork Solutions Makes Technical Guides to Natural Wine Corks Available in 27 Languages - Wine Industry Advisor\nReliable Cork Solutions Makes Technical Guides to Natural Wine Corks Available in 27 Languages Wine\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。"
     },
     {
       "item_id": "intel-1ee93b1f00a27ed0",
@@ -12300,7 +12599,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "博德加·科洛梅酒庄是阿根廷著名高海拔萨尔塔产区的领先酿酒商",
-      "summary_zh": "【内容摘要】据The Wine Anorak报道：博德加·科洛梅酒庄是阿根廷著名高海拔萨尔塔产区的领先酿酒商\nWebsite: https://bodegacolome.com/en/homepage/ Colomé is located in the Upper Calchaquí Valley in the Salta region of no…\n（发布时间 2026-12-27 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：The Wine Anorak 发布的行业报道线索，引用前需核对原文。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Wine Anorak报道：博德加·科洛梅酒庄是阿根廷著名高海拔萨尔塔产区的领先酿酒商\nWebsite: https://bodegacolome.com/en/homepage/ Colomé is located in the Upper Calchaquí Valley in the Salta region of no…\n（发布时间 2026-12-27 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：The Wine Anorak 发布的行业报道线索，引用前需核对原文。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-aeed7dc4bf9456f5",
@@ -12334,7 +12633,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "New law lets Californians direct data brokers to delete info - The Napa Valley Register",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：New law lets Californians direct data brokers to delete info - The Napa Valley Register\nNew law lets Californians direct data brokers to delete info The Napa Valley Register\n（发布时间 2026-12-27 · 涉及 纳帕谷、加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：New law lets Californians direct data brokers to delete info - The Napa Valley Register\nNew law lets Californians direct data brokers to delete info The Napa Valley Register\n（发布时间 2026-12-27 · 涉及 纳帕谷、加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-64bb9354ccd8c76a",
@@ -12362,7 +12661,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "The 11 Best Champagnes to Ring in the New Year - Robb Report",
-      "summary_zh": "【内容摘要】据Robb Report报道：The 11 Best Champagnes to Ring in the New Year - Robb Report\nThe 11 Best Champagnes to Ring in the New Year Robb Report\n（发布时间 2026-12-27 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
+      "summary_zh": "【内容摘要】据Robb Report报道：The 11 Best Champagnes to Ring in the New Year - Robb Report\nThe 11 Best Champagnes to Ring in the New Year Robb Report\n（发布时间 2026-12-27 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
     },
     {
       "item_id": "intel-4e1f8b4e9d8999d4",
@@ -12390,7 +12689,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Sommeliers Agree: These Are the Best Bottles of “Champagne” Starting at $14 - AOL.com",
-      "summary_zh": "【内容摘要】据AOL.com报道：Sommeliers Agree: These Are the Best Bottles of “Champagne” Starting at $14 - AOL.com\nSommeliers Agree: These Are the Best Bottles of “Champagne” Starting at $14 AOL.com\n（发布时间 2026-12-27 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据AOL.com报道：Sommeliers Agree: These Are the Best Bottles of “Champagne” Starting at $14 - AOL.com\nSommeliers Agree: These Are the Best Bottles of “Champagne” Starting at $14 AOL.com\n（发布时间 2026-12-27 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-35587179d47e7722",
@@ -12425,7 +12724,7 @@
       "sample": false,
       "title_zh": "意大利阿布鲁佐大区11月葡萄酒库存同比增长29.7% - Vinetur",
       "excerpt_zh": "意大利阿布鲁佐大区11月葡萄酒库存同比增长29.7% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：意大利阿布鲁佐大区11月葡萄酒库存同比增长29.7% - Vinetur\n意大利阿布鲁佐大区11月葡萄酒库存同比增长29.7% Vinetur\n（发布时间 2026-12-27 · 涉及 阿布鲁佐、意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：阿布鲁佐, 意大利。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：意大利阿布鲁佐大区11月葡萄酒库存同比增长29.7% - Vinetur\n意大利阿布鲁佐大区11月葡萄酒库存同比增长29.7% Vinetur\n（发布时间 2026-12-27 · 涉及 阿布鲁佐、意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：阿布鲁佐, 意大利。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-de7e3ed6b56384e5",
@@ -12453,7 +12752,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "What Does Sunset Rollercoaster’s “Burgundy Red” Mean? The Viral Song Explained - RouteNote",
-      "summary_zh": "【内容摘要】据RouteNote报道：What Does Sunset Rollercoaster’s “Burgundy Red” Mean? The Viral Song Explained - RouteNote\nWhat Does Sunset Rollercoaster’s “Burgundy Red” Mean? The Viral Song Explained RouteNote\n（发布时间 2026-12-27 · 涉及 勃艮第）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：2 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据RouteNote报道：What Does Sunset Rollercoaster’s “Burgundy Red” Mean? The Viral Song Explained - RouteNote\nWhat Does Sunset Rollercoaster’s “Burgundy Red” Mean? The Viral Song Explained RouteNote\n（发布时间 2026-12-27 · 涉及 勃艮第）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-d59c6bcfa03f9739",
@@ -12730,7 +13029,7 @@
       "sample": false,
       "title_zh": "年末派对该买哪些起泡酒 - 《日本时报》",
       "excerpt_zh": "年末派对该买哪些起泡酒《日本时报》",
-      "summary_zh": "【内容摘要】据The Japan Times报道：年末派对该买哪些起泡酒 - 《日本时报》\n年末派对该买哪些起泡酒《日本时报》\n（发布时间 2026-12-26 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Japan Times报道：年末派对该买哪些起泡酒 - 《日本时报》\n年末派对该买哪些起泡酒《日本时报》\n（发布时间 2026-12-26 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-3f3c797db3a8c1e9",
@@ -12759,7 +13058,7 @@
       "sample": false,
       "title_zh": "这座法国村庄拥有百年葡萄园、历史悠久的庄园和普罗旺斯的魅力，却鲜有游客光顾 - 《悦游》",
       "excerpt_zh": "这座法国村庄拥有百年葡萄园、历史悠久的庄园和普罗旺斯风情，却鲜有游客光顾《Travel + Leisure》",
-      "summary_zh": "【内容摘要】据Travel + Leisure报道：这座法国村庄拥有百年葡萄园、历史悠久的庄园和普罗旺斯的魅力，却鲜有游客光顾 - 《悦游》\n这座法国村庄拥有百年葡萄园、历史悠久的庄园和普罗旺斯风情，却鲜有游客光顾《Travel + Leisure》\n（发布时间 2026-12-26 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Travel + Leisure报道：这座法国村庄拥有百年葡萄园、历史悠久的庄园和普罗旺斯的魅力，却鲜有游客光顾 - 《悦游》\n这座法国村庄拥有百年葡萄园、历史悠久的庄园和普罗旺斯风情，却鲜有游客光顾《Travel + Leisure》\n（发布时间 2026-12-26 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-2b4ba343a691cec5",
@@ -12788,7 +13087,7 @@
       "sample": false,
       "title_zh": "扇贝、渔夫炖菜和厨师的免费小食让这个葡萄牙葡萄酒产区的隐秘餐厅值得驱车前来——Fast Food Club",
       "excerpt_zh": "扇贝、渔夫炖菜和厨师的免费小食让这个葡萄牙葡萄酒产区的隐秘餐厅值得驱车前来 Fast Food Club",
-      "summary_zh": "【内容摘要】据Fast Food Club报道：扇贝、渔夫炖菜和厨师的免费小食让这个葡萄牙葡萄酒产区的隐秘餐厅值得驱车前来——Fast Food Club\n扇贝、渔夫炖菜和厨师的免费小食让这个葡萄牙葡萄酒产区的隐秘餐厅值得驱车前来 Fast Food Club\n（发布时间 2026-12-26 · 涉及 葡萄牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：葡萄牙。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Fast Food Club报道：扇贝、渔夫炖菜和厨师的免费小食让这个葡萄牙葡萄酒产区的隐秘餐厅值得驱车前来——Fast Food Club\n扇贝、渔夫炖菜和厨师的免费小食让这个葡萄牙葡萄酒产区的隐秘餐厅值得驱车前来 Fast Food Club\n（发布时间 2026-12-26 · 涉及 葡萄牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：葡萄牙。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-6b0aa130b62d2499",
@@ -12817,7 +13116,7 @@
       "sample": false,
       "title_zh": "纳帕谷葡萄园工人的收入——WorldAtlas",
       "excerpt_zh": "纳帕谷葡萄园工人的收入——WorldAtlas",
-      "summary_zh": "【内容摘要】据WorldAtlas报道：纳帕谷葡萄园工人的收入——WorldAtlas\n（发布时间 2026-12-26 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据WorldAtlas报道：纳帕谷葡萄园工人的收入——WorldAtlas\n（发布时间 2026-12-26 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-37db26760b52e4c1",
@@ -12846,7 +13145,7 @@
       "sample": false,
       "title_zh": "意大利发生重大葡萄酒盗窃案：谁从一家知名酒庄偷走了 3 万瓶葡萄酒？- vijesti.me",
       "excerpt_zh": "意大利发生重大葡萄酒盗窃案：谁从一家知名酒庄偷走了 3 万瓶葡萄酒？vijesti.me",
-      "summary_zh": "【内容摘要】据vijesti.me报道：意大利发生重大葡萄酒盗窃案：谁从一家知名酒庄偷走了 3 万瓶葡萄酒？- vijesti.me\n意大利发生重大葡萄酒盗窃案：谁从一家知名酒庄偷走了 3 万瓶葡萄酒？vijesti.me\n（发布时间 2026-12-26 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据vijesti.me报道：意大利发生重大葡萄酒盗窃案：谁从一家知名酒庄偷走了 3 万瓶葡萄酒？- vijesti.me\n意大利发生重大葡萄酒盗窃案：谁从一家知名酒庄偷走了 3 万瓶葡萄酒？vijesti.me\n（发布时间 2026-12-26 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-76f0608a4c4fe602",
@@ -12875,7 +13174,7 @@
       "sample": false,
       "title_zh": "《穿普拉达的恶魔》将在麦克拉伦谷酒庄露天放映 - Glam Adelaide",
       "excerpt_zh": "《穿普拉达的恶魔》将在麦克拉伦谷酒庄的星空下放映 Glam Adelaide",
-      "summary_zh": "【内容摘要】据Glam Adelaide报道：《穿普拉达的恶魔》将在麦克拉伦谷酒庄露天放映 - Glam Adelaide\n《穿普拉达的恶魔》将在麦克拉伦谷酒庄的星空下放映 Glam Adelaide\n（发布时间 2026-12-26 · 涉及 麦克拉伦谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：麦克拉伦谷。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Glam Adelaide报道：《穿普拉达的恶魔》将在麦克拉伦谷酒庄露天放映 - Glam Adelaide\n《穿普拉达的恶魔》将在麦克拉伦谷酒庄的星空下放映 Glam Adelaide\n（发布时间 2026-12-26 · 涉及 麦克拉伦谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：麦克拉伦谷。建议关注该产区的最新法规和市场动态。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-baf5c6d4309f475a",
@@ -12904,7 +13203,7 @@
       "sample": false,
       "title_zh": "Napa Bookmine文学基金会拓展其使命——《纳帕谷纪事报》",
       "excerpt_zh": "Napa Bookmine文学基金会拓展其使命《纳帕谷纪事报》",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Napa Bookmine文学基金会拓展其使命——《纳帕谷纪事报》\nNapa Bookmine文学基金会拓展其使命《纳帕谷纪事报》\n（发布时间 2026-12-26 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Napa Bookmine文学基金会拓展其使命——《纳帕谷纪事报》\nNapa Bookmine文学基金会拓展其使命《纳帕谷纪事报》\n（发布时间 2026-12-26 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-9e3407d47b51c4b8",
@@ -12926,7 +13225,7 @@
       "sample": false,
       "title_zh": "23年后，Toonami的传奇科幻动漫像陈酿佳酿一样历久弥新 - FandomWire",
       "excerpt_zh": "23年后，Toonami的传奇科幻动漫像陈酿佳酿一样历久弥新FandomWire",
-      "summary_zh": "【内容摘要】据FandomWire报道：23年后，Toonami的传奇科幻动漫像陈酿佳酿一样历久弥新 - FandomWire\n23年后，Toonami的传奇科幻动漫像陈酿佳酿一样历久弥新FandomWire\n（发布时间 2026-12-26）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据FandomWire报道：23年后，Toonami的传奇科幻动漫像陈酿佳酿一样历久弥新 - FandomWire\n23年后，Toonami的传奇科幻动漫像陈酿佳酿一样历久弥新FandomWire\n（发布时间 2026-12-26）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-7b5e3745fcf8e872",
@@ -12954,7 +13253,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Frosted blush and burgundy mascara: 5 winter makeup trends to try now - Ynetnews",
-      "summary_zh": "【内容摘要】据Ynetnews报道：Frosted blush and burgundy mascara: 5 winter makeup trends to try now - Ynetnews\nFrosted blush and burgundy mascara: 5 winter makeup trends to try now Ynetnews\n（发布时间 2026-12-26 · 涉及 勃艮第）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Ynetnews报道：Frosted blush and burgundy mascara: 5 winter makeup trends to try now - Ynetnews\nFrosted blush and burgundy mascara: 5 winter makeup trends to try now Ynetnews\n（发布时间 2026-12-26 · 涉及 勃艮第）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：勃艮第。建议关注该产区的最新法规和市场动态。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-4c835622595dd1e3",
@@ -12982,7 +13281,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "This Lesser-known Spanish Coast Has Chic Hotels, Basque Wine, and One of Spain’s Best Beaches - Travel + Leisure",
-      "summary_zh": "【内容摘要】据Travel + Leisure报道：This Lesser-known Spanish Coast Has Chic Hotels, Basque Wine, and One of Spain’s Best Beaches - Travel + Leisure\nThis Lesser-known Spanish Coast Has Chic Hotels, Basque Wine, and One of Spain’s Best Beaches Travel + Leisure\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：3 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Travel + Leisure报道：This Lesser-known Spanish Coast Has Chic Hotels, Basque Wine, and One of Spain’s Best Beaches - Travel + Leisure\nThis Lesser-known Spanish Coast Has Chic Hotels, Basque Wine, and One of Spain’s Best Beaches Travel + Leisure\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-0169505e5cbb61db",
@@ -15950,7 +16249,7 @@
       "sample": false,
       "title_zh": "Vincent Dell'Osso讣告 - 《新闻民主报》",
       "excerpt_zh": "Vincent Dell'Osso讣告《新闻民主报》",
-      "summary_zh": "【内容摘要】据The Press Democrat报道：Vincent Dell'Osso讣告 - 《新闻民主报》\nVincent Dell'Osso讣告《新闻民主报》\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Press Democrat报道：Vincent Dell'Osso讣告 - 《新闻民主报》\nVincent Dell'Osso讣告《新闻民主报》\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-5d82d45921ac0f01",
@@ -15971,7 +16270,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "'Ha Jung-woo wine' draws long lines in Seongsu-dong, with art and merchandise on display [Real Log M] - 머니투데이",
-      "summary_zh": "【内容摘要】据머니투데이报道：'Ha Jung-woo wine' draws long lines in Seongsu-dong, with art and merchandise on display [Real Log M] - 머니투데이\n'Ha Jung-woo wine' draws long lines in Seongsu-dong, with art and merchandise on display [Real Log M] 머니투데이\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据머니투데이报道：'Ha Jung-woo wine' draws long lines in Seongsu-dong, with art and merchandise on display [Real Log M] - 머니투데이\n'Ha Jung-woo wine' draws long lines in Seongsu-dong, with art and merchandise on display [Real Log M] 머니투데이\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-9df8c77db4b0d159",
@@ -16000,7 +16299,7 @@
       "sample": false,
       "title_zh": "Gosset 特级干型香槟彰显了香槟从静止葡萄酒到奢华酒品的演变历程 - 朝鲜日报",
       "excerpt_zh": "高雪香槟特级干型香槟彰显了香槟从静止葡萄酒到奢华香槟的演变历程 Chosunbiz",
-      "summary_zh": "【内容摘要】据Chosunbiz报道：Gosset 特级干型香槟彰显了香槟从静止葡萄酒到奢华酒品的演变历程 - 朝鲜日报\n高雪香槟特级干型香槟彰显了香槟从静止葡萄酒到奢华香槟的演变历程 Chosunbiz\n（发布时间 2026-12-25 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Chosunbiz报道：Gosset 特级干型香槟彰显了香槟从静止葡萄酒到奢华酒品的演变历程 - 朝鲜日报\n高雪香槟特级干型香槟彰显了香槟从静止葡萄酒到奢华香槟的演变历程 Chosunbiz\n（发布时间 2026-12-25 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a790401cbb732798",
@@ -16022,7 +16321,7 @@
       "sample": false,
       "title_zh": "俄勒冈州葡萄酒产区这片被低估的区域拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - Yahoo",
       "excerpt_zh": "俄勒冈州葡萄酒产区这片被低估的土地拥有地中海气候、薰衣草小径和20个值得探索的葡萄园 Yahoo",
-      "summary_zh": "【内容摘要】据Yahoo报道：俄勒冈州葡萄酒产区这片被低估的区域拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - Yahoo\n俄勒冈州葡萄酒产区这片被低估的土地拥有地中海气候、薰衣草小径和20个值得探索的葡萄园 Yahoo\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Yahoo报道：俄勒冈州葡萄酒产区这片被低估的区域拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - Yahoo\n俄勒冈州葡萄酒产区这片被低估的土地拥有地中海气候、薰衣草小径和20个值得探索的葡萄园 Yahoo\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-875885f3f1d7523e",
@@ -16044,7 +16343,7 @@
       "sample": false,
       "title_zh": "俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - 《悦游》",
       "excerpt_zh": "俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20座葡萄园，值得探索《Travel + Leisure》",
-      "summary_zh": "【内容摘要】据Travel + Leisure报道：俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - 《悦游》\n俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20座葡萄园，值得探索《Travel + Leisure》\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Travel + Leisure报道：俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - 《悦游》\n俄勒冈州阿普尔盖特谷拥有地中海气候、薰衣草步道和20座葡萄园，值得探索《Travel + Leisure》\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-2cc15b29a2e0f025",
@@ -16066,7 +16365,7 @@
       "sample": false,
       "title_zh": "我们放弃了欧洲的大城市，选择了在国内找不到的城堡、洞穴和葡萄酒——以下是我们如何做出这一选择的——《Travel + Leisure》",
       "excerpt_zh": "我们放弃了欧洲的大城市，选择了在国内找不到的城堡、洞穴和葡萄酒——以下是我们如何规划行程的Travel + Leisure",
-      "summary_zh": "【内容摘要】据Travel + Leisure报道：我们放弃了欧洲的大城市，选择了在国内找不到的城堡、洞穴和葡萄酒——以下是我们如何做出这一选择的——《Travel + Leisure》\n我们放弃了欧洲的大城市，选择了在国内找不到的城堡、洞穴和葡萄酒——以下是我们如何规划行程的Travel + Leisure\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。"
+      "summary_zh": "【内容摘要】据Travel + Leisure报道：我们放弃了欧洲的大城市，选择了在国内找不到的城堡、洞穴和葡萄酒——以下是我们如何做出这一选择的——《Travel + Leisure》\n我们放弃了欧洲的大城市，选择了在国内找不到的城堡、洞穴和葡萄酒——以下是我们如何规划行程的Travel + Leisure\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。"
     },
     {
       "item_id": "intel-c4f61e136d2aabed",
@@ -16088,7 +16387,7 @@
       "sample": false,
       "title_zh": "北湾失业率下降，但这主要是因为人们正在退出劳动力队伍 - 《新闻民主报》",
       "excerpt_zh": "北湾失业率下降，但这主要是因为人们正在退出劳动力市场。《新闻民主报》",
-      "summary_zh": "【内容摘要】据The Press Democrat报道：北湾失业率下降，但这主要是因为人们正在退出劳动力队伍 - 《新闻民主报》\n北湾失业率下降，但这主要是因为人们正在退出劳动力市场。《新闻民主报》\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Press Democrat报道：北湾失业率下降，但这主要是因为人们正在退出劳动力队伍 - 《新闻民主报》\n北湾失业率下降，但这主要是因为人们正在退出劳动力市场。《新闻民主报》\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-25f5add13507ad08",
@@ -16109,7 +16408,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Chocolate, wine and whiskey festival with unlimited tastings coming to Philly suburbs - PhillyVoice",
-      "summary_zh": "【内容摘要】据PhillyVoice报道：Chocolate, wine and whiskey festival with unlimited tastings coming to Philly suburbs - PhillyVoice\nChocolate, wine and whiskey festival with unlimited tastings coming to Philly suburbs PhillyVoice\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据PhillyVoice报道：Chocolate, wine and whiskey festival with unlimited tastings coming to Philly suburbs - PhillyVoice\nChocolate, wine and whiskey festival with unlimited tastings coming to Philly suburbs PhillyVoice\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-ad6c3aaa7958b888",
@@ -16138,7 +16437,7 @@
       "sample": false,
       "title_zh": "200个潘纳托尼蛋糕、400瓶葡萄酒……加图索送给拉齐奥员工的礼物 - 法国足球周刊",
       "excerpt_zh": "200 个潘妮托尼面包、400 瓶葡萄酒……加图索送给拉齐奥员工的礼物《法国足球周刊》",
-      "summary_zh": "【内容摘要】据French Football Weekly报道：200个潘纳托尼蛋糕、400瓶葡萄酒……加图索送给拉齐奥员工的礼物 - 法国足球周刊\n200 个潘妮托尼面包、400 瓶葡萄酒……加图索送给拉齐奥员工的礼物《法国足球周刊》\n（发布时间 2026-12-25 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据French Football Weekly报道：200个潘纳托尼蛋糕、400瓶葡萄酒……加图索送给拉齐奥员工的礼物 - 法国足球周刊\n200 个潘妮托尼面包、400 瓶葡萄酒……加图索送给拉齐奥员工的礼物《法国足球周刊》\n（发布时间 2026-12-25 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-c51be957e0dfe0a2",
@@ -16159,7 +16458,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Hong Kong Restaurants Expect Christmas Sales to Rise About 10% - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Hong Kong Restaurants Expect Christmas Sales to Rise About 10% - Vinetur\nHong Kong Restaurants Expect Christmas Sales to Rise About 10% Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Hong Kong Restaurants Expect Christmas Sales to Rise About 10% - Vinetur\nHong Kong Restaurants Expect Christmas Sales to Rise About 10% Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-edf9d40e4dcdd679",
@@ -16181,7 +16480,7 @@
       "sample": false,
       "title_zh": "嘉士伯印度公司在股市首秀中股价上涨18.5% - Vinetur",
       "excerpt_zh": "嘉士伯印度公司在股市首秀中股价上涨18.5% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：嘉士伯印度公司在股市首秀中股价上涨18.5% - Vinetur\n嘉士伯印度公司在股市首秀中股价上涨18.5% Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：嘉士伯印度公司在股市首秀中股价上涨18.5% - Vinetur\n嘉士伯印度公司在股市首秀中股价上涨18.5% Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-08ef8f73746eb69b",
@@ -16203,7 +16502,7 @@
       "sample": false,
       "title_zh": "密歇根州的最低工资将于2027年1月1日上调至每小时15美元 - Vinetur",
       "excerpt_zh": "密歇根州的最低工资将于2027年1月1日上调至每小时15美元 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：密歇根州的最低工资将于2027年1月1日上调至每小时15美元 - Vinetur\n密歇根州的最低工资将于2027年1月1日上调至每小时15美元 Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：密歇根州的最低工资将于2027年1月1日上调至每小时15美元 - Vinetur\n密歇根州的最低工资将于2027年1月1日上调至每小时15美元 Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-2130981d98628831",
@@ -16232,7 +16531,7 @@
       "sample": false,
       "title_zh": "纳帕野生动物救援：35年的第二次机会 - 《纳帕谷纪事报》",
       "excerpt_zh": "纳帕野生动物救援：35年为动物提供第二次机会《纳帕谷纪事报》",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：纳帕野生动物救援：35年的第二次机会 - 《纳帕谷纪事报》\n纳帕野生动物救援：35年为动物提供第二次机会《纳帕谷纪事报》\n（发布时间 2026-12-25 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：纳帕野生动物救援：35年的第二次机会 - 《纳帕谷纪事报》\n纳帕野生动物救援：35年为动物提供第二次机会《纳帕谷纪事报》\n（发布时间 2026-12-25 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a511a3d14efc5782",
@@ -16254,7 +16553,7 @@
       "sample": false,
       "title_zh": "Kevin Warren Albritton - 《新闻民主报》",
       "excerpt_zh": "Kevin Warren Albritton，《新闻民主报》",
-      "summary_zh": "【内容摘要】据The Press Democrat报道：Kevin Warren Albritton - 《新闻民主报》\nKevin Warren Albritton，《新闻民主报》\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Press Democrat报道：Kevin Warren Albritton - 《新闻民主报》\nKevin Warren Albritton，《新闻民主报》\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-184d3783ad8ef524",
@@ -16276,7 +16575,7 @@
       "sample": false,
       "title_zh": "嘉士伯印度上市首日股价上涨18.5% - Vinetur",
       "excerpt_zh": "嘉士伯印度上市首日股价上涨18.5% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：嘉士伯印度上市首日股价上涨18.5% - Vinetur\n嘉士伯印度上市首日股价上涨18.5% Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：嘉士伯印度上市首日股价上涨18.5% - Vinetur\n嘉士伯印度上市首日股价上涨18.5% Vinetur\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-7f79977d82475d56",
@@ -16304,7 +16603,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Federdoc's Vino & Arte Pairs Italian Wine and Contemporary Art During Miami Art Week - Resident Magazine",
-      "summary_zh": "【内容摘要】据Resident Magazine报道：Federdoc's Vino & Arte Pairs Italian Wine and Contemporary Art During Miami Art Week - Resident Magazine\nFederdoc's Vino & Arte Pairs Italian Wine and Contemporary Art During Miami Art Week Resident Magazine\n（发布时间 2026-12-2\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Resident Magazine报道：Federdoc's Vino & Arte Pairs Italian Wine and Contemporary Art During Miami Art Week - Resident Magazine\nFederdoc's Vino & Arte Pairs Italian Wine and Contemporary Art During Miami Art Week Resident Magazine\n（发布时间 2026-12-2\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-dd9aad1234246e88",
@@ -16326,7 +16625,7 @@
       "sample": false,
       "title_zh": "在生机勃勃的山丘环绕的圣莱昂纳多酒庄——Apollo——国际艺术杂志",
       "excerpt_zh": "在圣莱奥纳多酒庄，群山生机勃勃 – 《阿波罗》国际艺术杂志",
-      "summary_zh": "【内容摘要】据Apollo – The International Art Magazine报道：在生机勃勃的山丘环绕的圣莱昂纳多酒庄——Apollo——国际艺术杂志\n在圣莱奥纳多酒庄，群山生机勃勃 – 《阿波罗》国际艺术杂志\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：4 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Apollo – The International Art Magazine报道：在生机勃勃的山丘环绕的圣莱昂纳多酒庄——Apollo——国际艺术杂志\n在圣莱奥纳多酒庄，群山生机勃勃 – 《阿波罗》国际艺术杂志\n（发布时间 2026-12-25）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-0767829851b0ace9",
@@ -18642,7 +18941,7 @@
       "sample": false,
       "title_zh": "抽奖活动：这款葡萄酒圣诞倒数日历是终极节日倒数神器 - Vancouver Is Awesome",
       "excerpt_zh": "有奖活动：这款葡萄酒圣诞倒数日历是终极节日倒数日历 Vancouver Is Awesome",
-      "summary_zh": "【内容摘要】据Vancouver Is Awesome报道：抽奖活动：这款葡萄酒圣诞倒数日历是终极节日倒数神器 - Vancouver Is Awesome\n有奖活动：这款葡萄酒圣诞倒数日历是终极节日倒数日历 Vancouver Is Awesome\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vancouver Is Awesome报道：抽奖活动：这款葡萄酒圣诞倒数日历是终极节日倒数神器 - Vancouver Is Awesome\n有奖活动：这款葡萄酒圣诞倒数日历是终极节日倒数日历 Vancouver Is Awesome\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-d930cb4c39d22b9b",
@@ -18670,7 +18969,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Legendary wine writer Philip White passes away - Australia’s Wine Business Magazine",
-      "summary_zh": "【内容摘要】据Australia’s Wine Business Magazine报道：Legendary wine writer Philip White passes away - Australia’s Wine Business Magazine\nLegendary wine writer Philip White passes away Australia’s Wine Business Magazine\n（发布时间 2026-12-24 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Australia’s Wine Business Magazine报道：Legendary wine writer Philip White passes away - Australia’s Wine Business Magazine\nLegendary wine writer Philip White passes away Australia’s Wine Business Magazine\n（发布时间 2026-12-24 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-46a0912d072fab8d",
@@ -18699,7 +18998,7 @@
       "sample": false,
       "title_zh": "每年300万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 - Agenzia Nova",
       "excerpt_zh": "每年 300 万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 Agenzia Nova",
-      "summary_zh": "【内容摘要】据Agenzia Nova报道：每年300万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 - Agenzia Nova\n每年 300 万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 Agenzia Nova\n（发布时间 2026-12-24 · 涉及 撒丁岛）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：撒丁岛。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Agenzia Nova报道：每年300万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 - Agenzia Nova\n每年 300 万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 Agenzia Nova\n（发布时间 2026-12-24 · 涉及 撒丁岛）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：撒丁岛。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-58bc7e77db554481",
@@ -18728,7 +19027,7 @@
       "sample": false,
       "title_zh": "Constance McMillan博士在《奶奶的宝贵智慧珍珠》一书中将奶奶的厨房餐桌智慧带给读者，这是一本关于爱、失去和永恒信仰的回忆录——《纳帕谷纪事报》",
       "excerpt_zh": "康斯坦斯·麦克米伦博士在《奶奶的宝贵智慧珍珠》一书中将奶奶在厨房餐桌旁传授的智慧带给读者，这是一本关于爱、失去和永恒信仰的回忆录《纳帕谷纪事报》",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Constance McMillan博士在《奶奶的宝贵智慧珍珠》一书中将奶奶的厨房餐桌智慧带给读者，这是一本关于爱、失去和永恒信仰的回忆录——《纳帕谷纪事报》\n康斯坦斯·麦克米伦博士在《奶奶的宝贵智慧珍珠》一书中将奶奶在厨房餐桌旁传授的智慧带给读者，这是一本关于爱、失去和永恒信仰的回忆录《纳帕谷纪事报》\n（发布时间 2026-12-24 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Constance McMillan博士在《奶奶的宝贵智慧珍珠》一书中将奶奶的厨房餐桌智慧带给读者，这是一本关于爱、失去和永恒信仰的回忆录——《纳帕谷纪事报》\n康斯坦斯·麦克米伦博士在《奶奶的宝贵智慧珍珠》一书中将奶奶在厨房餐桌旁传授的智慧带给读者，这是一本关于爱、失去和永恒信仰的回忆录《纳帕谷纪事报》\n（发布时间 2026-12-24 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-7c741259a839a479",
@@ -18757,7 +19056,7 @@
       "sample": false,
       "title_zh": "栗子和香槟：Jacques Pepin的圣诞传统 - NPR",
       "excerpt_zh": "栗子和香槟：雅克·佩平的圣诞传统 NPR",
-      "summary_zh": "【内容摘要】据NPR报道：栗子和香槟：Jacques Pepin的圣诞传统 - NPR\n栗子和香槟：雅克·佩平的圣诞传统 NPR\n（发布时间 2026-12-24 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据NPR报道：栗子和香槟：Jacques Pepin的圣诞传统 - NPR\n栗子和香槟：雅克·佩平的圣诞传统 NPR\n（发布时间 2026-12-24 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-aa426881e4df5372",
@@ -18785,7 +19084,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "The Wolfpack Leadership Initiative Founder Dr. Joel D. Smith to Keynote The Leadership Experience Tour in Troy, Michigan - The Napa Valley Register",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：The Wolfpack Leadership Initiative Founder Dr. Joel D. Smith to Keynote The Leadership Experience Tour in Troy, Mich…\nThe Wolfpack Leadership Initiative Founder Dr. Joel D. Smith to Keynote The Leadership Experience\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：The Wolfpack Leadership Initiative Founder Dr. Joel D. Smith to Keynote The Leadership Experience Tour in Troy, Mich…\nThe Wolfpack Leadership Initiative Founder Dr. Joel D. Smith to Keynote The Leadership Experience\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-61a602b4b50e6274",
@@ -18813,7 +19112,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "BOOKS-BOOK-BEST-FICTION-NONFICTION-FILEPIC-2-MCT - The Napa Valley Register",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：BOOKS-BOOK-BEST-FICTION-NONFICTION-FILEPIC-2-MCT - The Napa Valley Register\nBOOKS-BOOK-BEST-FICTION-NONFICTION-FILEPIC-2-MCT The Napa Valley Register\n（发布时间 2026-12-24 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：BOOKS-BOOK-BEST-FICTION-NONFICTION-FILEPIC-2-MCT - The Napa Valley Register\nBOOKS-BOOK-BEST-FICTION-NONFICTION-FILEPIC-2-MCT The Napa Valley Register\n（发布时间 2026-12-24 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-fe0fe4266a5c2b42",
@@ -18841,7 +19140,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Wine cabinet has independently controlled upper and lower temperatures - Japan Today",
-      "summary_zh": "【内容摘要】据Japan Today报道：Wine cabinet has independently controlled upper and lower temperatures - Japan Today\nWine cabinet has independently controlled upper and lower temperatures Japan Today\n（发布时间 2026-12-24 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Japan Today报道：Wine cabinet has independently controlled upper and lower temperatures - Japan Today\nWine cabinet has independently controlled upper and lower temperatures Japan Today\n（发布时间 2026-12-24 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-194d0d964341dae4",
@@ -18869,7 +19168,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "This Under-$20 Sparkling Wine for Mimosas Is Better Than Champagne or Prosecco - AOL.ca",
-      "summary_zh": "【内容摘要】据AOL.ca报道：This Under-$20 Sparkling Wine for Mimosas Is Better Than Champagne or Prosecco - AOL.ca\nThis Under-$20 Sparkling Wine for Mimosas Is Better Than Champagne or Prosecco AOL.ca\n（发布时间 2026-12-24 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据AOL.ca报道：This Under-$20 Sparkling Wine for Mimosas Is Better Than Champagne or Prosecco - AOL.ca\nThis Under-$20 Sparkling Wine for Mimosas Is Better Than Champagne or Prosecco AOL.ca\n（发布时间 2026-12-24 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-8893e3fed7f6df1e",
@@ -18898,7 +19197,7 @@
       "sample": false,
       "title_zh": "阿根廷酒店工会与酒店、餐厅和餐饮业雇主达成2027年薪资协议 - Vinetur",
       "excerpt_zh": "阿根廷酒店工会与酒店、餐厅和餐饮业雇主达成2027年薪资协议 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：阿根廷酒店工会与酒店、餐厅和餐饮业雇主达成2027年薪资协议 - Vinetur\n阿根廷酒店工会与酒店、餐厅和餐饮业雇主达成2027年薪资协议 Vinetur\n（发布时间 2026-12-24 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：阿根廷酒店工会与酒店、餐厅和餐饮业雇主达成2027年薪资协议 - Vinetur\n阿根廷酒店工会与酒店、餐厅和餐饮业雇主达成2027年薪资协议 Vinetur\n（发布时间 2026-12-24 · 涉及 阿根廷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：阿根廷。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-0c234faf93180aab",
@@ -18926,7 +19225,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Overseas Visitors Lift New Zealand’s Commercial Lodging Stays by 0.5% in November - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Overseas Visitors Lift New Zealand’s Commercial Lodging Stays by 0.5% in November - Vinetur\nOverseas Visitors Lift New Zealand’s Commercial Lodging Stays by 0.5% in November Vinetur\n（发布时间 2026-12-24 · 涉及 新西兰）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：新西兰。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Overseas Visitors Lift New Zealand’s Commercial Lodging Stays by 0.5% in November - Vinetur\nOverseas Visitors Lift New Zealand’s Commercial Lodging Stays by 0.5% in November Vinetur\n（发布时间 2026-12-24 · 涉及 新西兰）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：新西兰。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-f5b5382d586b3698",
@@ -18955,7 +19254,7 @@
       "sample": false,
       "title_zh": "在日本，37.5% 的受访餐厅报告称节日派对预订量有所下降 - Vinetur",
       "excerpt_zh": "在日本，37.5% 的受访餐厅报告称节日派对预订量有所下降 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：在日本，37.5% 的受访餐厅报告称节日派对预订量有所下降 - Vinetur\n在日本，37.5% 的受访餐厅报告称节日派对预订量有所下降 Vinetur\n（发布时间 2026-12-24 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
+      "summary_zh": "【内容摘要】据Vinetur报道：在日本，37.5% 的受访餐厅报告称节日派对预订量有所下降 - Vinetur\n在日本，37.5% 的受访餐厅报告称节日派对预订量有所下降 Vinetur\n（发布时间 2026-12-24 · 涉及 日本）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：日本。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
     },
     {
       "item_id": "intel-6933f43610df2b09",
@@ -18983,7 +19282,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "WineInk: Italy is a gift - AspenTimes.com",
-      "summary_zh": "【内容摘要】据AspenTimes.com报道：WineInk: Italy is a gift - AspenTimes.com\nWineInk: Italy is a gift AspenTimes.com\n（发布时间 2026-12-24 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据AspenTimes.com报道：WineInk: Italy is a gift - AspenTimes.com\nWineInk: Italy is a gift AspenTimes.com\n（发布时间 2026-12-24 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-32ab1592b2c69da1",
@@ -19011,7 +19310,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Restaurants and Hotels Led the Rise in U.S. Consumer Spending in November - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Restaurants and Hotels Led the Rise in U.S. Consumer Spending in November - Vinetur\nRestaurants and Hotels Led the Rise in U.S. Consumer Spending in November Vinetur\n（发布时间 2026-12-24 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Restaurants and Hotels Led the Rise in U.S. Consumer Spending in November - Vinetur\nRestaurants and Hotels Led the Rise in U.S. Consumer Spending in November Vinetur\n（发布时间 2026-12-24 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-e5c0c488c2ddcd32",
@@ -19032,7 +19331,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "India Reviews Whether Whisky Labels That Highlight Scotch Must Say How Much They Contain - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：India Reviews Whether Whisky Labels That Highlight Scotch Must Say How Much They Contain - Vinetur\nIndia Reviews Whether Whisky Labels That Highlight Scotch Must Say How Much They Contain Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：India Reviews Whether Whisky Labels That Highlight Scotch Must Say How Much They Contain - Vinetur\nIndia Reviews Whether Whisky Labels That Highlight Scotch Must Say How Much They Contain Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-478d08d20f678fcd",
@@ -19053,7 +19352,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Carlsberg India Shares Debut 20% Above Their Offering Price - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Carlsberg India Shares Debut 20% Above Their Offering Price - Vinetur\nCarlsberg India Shares Debut 20% Above Their Offering Price Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Carlsberg India Shares Debut 20% Above Their Offering Price - Vinetur\nCarlsberg India Shares Debut 20% Above Their Offering Price Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-7de4e94586cd3d98",
@@ -19075,7 +19374,7 @@
       "sample": false,
       "title_zh": "Aldo Sohm最喜爱的节日季起泡酒——《罗博报告》",
       "excerpt_zh": "Aldo Sohm 最喜爱的节日季起泡酒 Robb Report",
-      "summary_zh": "【内容摘要】据Robb Report报道：Aldo Sohm最喜爱的节日季起泡酒——《罗博报告》\nAldo Sohm 最喜爱的节日季起泡酒 Robb Report\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
+      "summary_zh": "【内容摘要】据Robb Report报道：Aldo Sohm最喜爱的节日季起泡酒——《罗博报告》\nAldo Sohm 最喜爱的节日季起泡酒 Robb Report\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
     },
     {
       "item_id": "intel-8fb75a5dadb1dbb9",
@@ -19096,7 +19395,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Jilly Wines brings cellar door experience to the Byron Bay hinterland - Times News Group",
-      "summary_zh": "【内容摘要】据Times News Group报道：Jilly Wines brings cellar door experience to the Byron Bay hinterland - Times News Group\nJilly Wines brings cellar door experience to the Byron Bay hinterland Times News Group\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Times News Group报道：Jilly Wines brings cellar door experience to the Byron Bay hinterland - Times News Group\nJilly Wines brings cellar door experience to the Byron Bay hinterland Times News Group\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-b7628dfb7406c1bb",
@@ -19124,7 +19423,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "This Whiskey Owned By A Popular California Winery Is A Budget-Friendly Pick That Goes Down Smoothly - Tasting Table",
-      "summary_zh": "【内容摘要】据Tasting Table报道：This Whiskey Owned By A Popular California Winery Is A Budget-Friendly Pick That Goes Down Smoothly - Tasting Table\nThis Whiskey Owned By A Popular California Winery Is A Budget-Friendly Pick That Goes Down Smoothly Tasting Tab\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Tasting Table报道：This Whiskey Owned By A Popular California Winery Is A Budget-Friendly Pick That Goes Down Smoothly - Tasting Table\nThis Whiskey Owned By A Popular California Winery Is A Budget-Friendly Pick That Goes Down Smoothly Tasting Tab\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-961c319a9ce92687",
@@ -19152,7 +19451,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Boys & Girls Clubs of Napa Valley marks 70 years of serving local youth - The Napa Valley Register",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Boys & Girls Clubs of Napa Valley marks 70 years of serving local youth - The Napa Valley Register\nBoys & Girls Clubs of Napa Valley marks 70 years of serving local youth The Napa Valley Register\n（发布时间 2026-12-24 · 涉\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Boys & Girls Clubs of Napa Valley marks 70 years of serving local youth - The Napa Valley Register\nBoys & Girls Clubs of Napa Valley marks 70 years of serving local youth The Napa Valley Register\n（发布时间 2026-12-24 · 涉\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-c8da7fe279fbde71",
@@ -19174,7 +19473,7 @@
       "sample": false,
       "title_zh": "印度审查突出标注苏格兰威士忌的产品是否须注明含量 - Vinetur",
       "excerpt_zh": "印度审查突出标注苏格兰威士忌的产品是否须注明含量 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：印度审查突出标注苏格兰威士忌的产品是否须注明含量 - Vinetur\n印度审查突出标注苏格兰威士忌的产品是否须注明含量 Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：印度审查突出标注苏格兰威士忌的产品是否须注明含量 - Vinetur\n印度审查突出标注苏格兰威士忌的产品是否须注明含量 Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-28f9e54a042f61de",
@@ -19196,7 +19495,7 @@
       "sample": false,
       "title_zh": "2025年二手波本桶价格将下跌约40% - Vinetur",
       "excerpt_zh": "2025 年二手波本桶价格将下跌约 40% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：2025年二手波本桶价格将下跌约40% - Vinetur\n2025 年二手波本桶价格将下跌约 40% Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：2025年二手波本桶价格将下跌约40% - Vinetur\n2025 年二手波本桶价格将下跌约 40% Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-72af0f4583a1bb77",
@@ -19217,7 +19516,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "India Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：India Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute - Vinetur\nIndia Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：India Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute - Vinetur\nIndia Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-672a467f051953e0",
@@ -19245,7 +19544,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Three German Chains Cut the Same Christmas Beer Crate to €7.49 for Loyalty Shoppers - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Three German Chains Cut the Same Christmas Beer Crate to €7.49 for Loyalty Shoppers - Vinetur\nThree German Chains Cut the Same Christmas Beer Crate to €7.49 for Loyalty Shoppers Vinetur\n（发布时间 2026-12-24 · 涉及 德国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：德国。这可能反映国家级市场趋势或政策变化。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Three German Chains Cut the Same Christmas Beer Crate to €7.49 for Loyalty Shoppers - Vinetur\nThree German Chains Cut the Same Christmas Beer Crate to €7.49 for Loyalty Shoppers Vinetur\n（发布时间 2026-12-24 · 涉及 德国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：德国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-07e78060e69dfabe",
@@ -19267,7 +19566,7 @@
       "sample": false,
       "title_zh": "印度放行被扣押的散装苏格兰威士忌货物，关税争议仍未解决 - Vinetur",
       "excerpt_zh": "印度放行被扣押的散装苏格兰威士忌货物，关税争议仍未解决 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：印度放行被扣押的散装苏格兰威士忌货物，关税争议仍未解决 - Vinetur\n印度放行被扣押的散装苏格兰威士忌货物，关税争议仍未解决 Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：印度放行被扣押的散装苏格兰威士忌货物，关税争议仍未解决 - Vinetur\n印度放行被扣押的散装苏格兰威士忌货物，关税争议仍未解决 Vinetur\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-dc5ee69feeb8abd4",
@@ -19295,7 +19594,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Napa Hotel Occupancy Rises As Taxable Sales And Home Prices Decline - Patch",
-      "summary_zh": "【内容摘要】据Patch报道：Napa Hotel Occupancy Rises As Taxable Sales And Home Prices Decline - Patch\nNapa Hotel Occupancy Rises As Taxable Sales And Home Prices Decline Patch\n（发布时间 2026-12-24 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Patch报道：Napa Hotel Occupancy Rises As Taxable Sales And Home Prices Decline - Patch\nNapa Hotel Occupancy Rises As Taxable Sales And Home Prices Decline Patch\n（发布时间 2026-12-24 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-24505c06b84f276a",
@@ -19323,7 +19622,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Should You Chill Champagne In The Fridge Or Freezer? Experts Weigh In - Southern Living",
-      "summary_zh": "【内容摘要】据Southern Living报道：Should You Chill Champagne In The Fridge Or Freezer? Experts Weigh In - Southern Living\nShould You Chill Champagne In The Fridge Or Freezer? Experts Weigh In Southern Living\n（发布时间 2026-12-24 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Southern Living报道：Should You Chill Champagne In The Fridge Or Freezer? Experts Weigh In - Southern Living\nShould You Chill Champagne In The Fridge Or Freezer? Experts Weigh In Southern Living\n（发布时间 2026-12-24 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-1d6b6df1eddc29d7",
@@ -19351,7 +19650,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Vegan Wine Meets Dairy-Free Cheese at This Family-Owned California Winery - VegNews.com",
-      "summary_zh": "【内容摘要】据VegNews.com报道：Vegan Wine Meets Dairy-Free Cheese at This Family-Owned California Winery - VegNews.com\nVegan Wine Meets Dairy-Free Cheese at This Family-Owned California Winery VegNews.com\n（发布时间 2026-12-24 · 涉及 加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：5 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据VegNews.com报道：Vegan Wine Meets Dairy-Free Cheese at This Family-Owned California Winery - VegNews.com\nVegan Wine Meets Dairy-Free Cheese at This Family-Owned California Winery VegNews.com\n（发布时间 2026-12-24 · 涉及 加利福尼亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-39c6c2ae3bb09418",
@@ -22239,7 +22538,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据아시아경제报道：[Today's New Products] 7-Eleven Launches Two New 'Makiki Wine' Products in Collaboration with Ha Jungwoo - 아시아경제\n[Today's New Products] 7-Eleven Launches Two New 'Makiki Wine' Products in Collaboration with Ha Jungwoo 아시아경제\n（发布时间 2026-\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据아시아경제报道：[Today's New Products] 7-Eleven Launches Two New 'Makiki Wine' Products in Collaboration with Ha Jungwoo - 아시아경제\n[Today's New Products] 7-Eleven Launches Two New 'Makiki Wine' Products in Collaboration with Ha Jungwoo 아시아경제\n（发布时间 2026-\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "[Today's New Products] 7-Eleven Launches Two New 'Makiki Wine' Products in Collaboration with Ha Jungwoo - 아시아경제"
     },
     {
@@ -22260,7 +22559,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Heraldo USA报道：Wine Nails: Ángela Aguilar, Fátima Bosch Set Christmas Trend - Heraldo USA\nWine Nails: Ángela Aguilar, Fátima Bosch Set Christmas Trend Heraldo USA\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Heraldo USA报道：Wine Nails: Ángela Aguilar, Fátima Bosch Set Christmas Trend - Heraldo USA\nWine Nails: Ángela Aguilar, Fátima Bosch Set Christmas Trend Heraldo USA\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Wine Nails: Ángela Aguilar, Fátima Bosch Set Christmas Trend - Heraldo USA"
     },
     {
@@ -22288,7 +22587,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据WJAR报道：Salt cod, wine bring shoppers to Portugalia Marketplace for Christmas - WJAR\nSalt cod, wine bring shoppers to Portugalia Marketplace for Christmas WJAR\n（发布时间 2026-12-23 · 涉及 葡萄牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：葡萄牙。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据WJAR报道：Salt cod, wine bring shoppers to Portugalia Marketplace for Christmas - WJAR\nSalt cod, wine bring shoppers to Portugalia Marketplace for Christmas WJAR\n（发布时间 2026-12-23 · 涉及 葡萄牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：葡萄牙。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Salt cod, wine bring shoppers to Portugalia Marketplace for Christmas - WJAR"
     },
     {
@@ -22328,7 +22627,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Dealroom报道：Concha y Toro buys Argentine premium winery Zorzal via Trivento - Dealroom\nConcha y Toro buys Argentine premium winery Zorzal via Trivento Dealroom\n（发布时间 2026-12-23 · 涉及 干露酒庄、阿根廷、托罗）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：干露酒庄, 阿根廷, 托罗。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Dealroom报道：Concha y Toro buys Argentine premium winery Zorzal via Trivento - Dealroom\nConcha y Toro buys Argentine premium winery Zorzal via Trivento Dealroom\n（发布时间 2026-12-23 · 涉及 干露酒庄、阿根廷、托罗）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：干露酒庄, 阿根廷, 托罗。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Concha y Toro buys Argentine premium winery Zorzal via Trivento - Dealroom"
     },
     {
@@ -22351,7 +22650,7 @@
       "sample": false,
       "title_zh": "中央谷地ABC报告：酿酒厂、餐厅跻身新酒类执照持有者之列 - 《商业日报》",
       "excerpt_zh": "中央谷地ABC报告：酿酒厂、餐厅跻身新酒类许可证持有者之列《商业日报》",
-      "summary_zh": "【内容摘要】据The Business Journal报道：中央谷地ABC报告：酿酒厂、餐厅跻身新酒类执照持有者之列 - 《商业日报》\n中央谷地ABC报告：酿酒厂、餐厅跻身新酒类许可证持有者之列《商业日报》\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
+      "summary_zh": "【内容摘要】据The Business Journal报道：中央谷地ABC报告：酿酒厂、餐厅跻身新酒类执照持有者之列 - 《商业日报》\n中央谷地ABC报告：酿酒厂、餐厅跻身新酒类许可证持有者之列《商业日报》\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
     },
     {
       "item_id": "intel-be57e456fc837171",
@@ -22380,7 +22679,7 @@
       "sample": false,
       "title_zh": "波尔多机场指南：葡萄酒之乡的低成本门户 - 航空枢纽",
       "excerpt_zh": "波尔多机场指南：葡萄酒之乡的低成本门户，航空枢纽",
-      "summary_zh": "【内容摘要】据The Aviation Hub报道：波尔多机场指南：葡萄酒之乡的低成本门户 - 航空枢纽\n波尔多机场指南：葡萄酒之乡的低成本门户，航空枢纽\n（发布时间 2026-12-23 · 涉及 波尔多）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。"
+      "summary_zh": "【内容摘要】据The Aviation Hub报道：波尔多机场指南：葡萄酒之乡的低成本门户 - 航空枢纽\n波尔多机场指南：葡萄酒之乡的低成本门户，航空枢纽\n（发布时间 2026-12-23 · 涉及 波尔多）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。"
     },
     {
       "item_id": "intel-84b13f25d7a475df",
@@ -22400,7 +22699,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据NorthBay biz报道：Higher Wine Spending Masks Ongoing Industry Challenges - NorthBay biz\nHigher Wine Spending Masks Ongoing Industry Challenges NorthBay biz\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据NorthBay biz报道：Higher Wine Spending Masks Ongoing Industry Challenges - NorthBay biz\nHigher Wine Spending Masks Ongoing Industry Challenges NorthBay biz\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Higher Wine Spending Masks Ongoing Industry Challenges - NorthBay biz"
     },
     {
@@ -22442,7 +22741,7 @@
       "sample": false,
       "title_zh": "康佳·托罗收购阿根廷酒庄Zorzal Wines - La Tercera",
       "excerpt_zh": "康佳·托罗收购阿根廷酒庄Zorzal Wines La Tercera",
-      "summary_zh": "【内容摘要】据La Tercera报道：康佳·托罗收购阿根廷酒庄Zorzal Wines - La Tercera\n康佳·托罗收购阿根廷酒庄Zorzal Wines La Tercera\n（发布时间 2026-12-23 · 涉及 干露酒庄、阿根廷、托罗）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：干露酒庄, 阿根廷, 托罗。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据La Tercera报道：康佳·托罗收购阿根廷酒庄Zorzal Wines - La Tercera\n康佳·托罗收购阿根廷酒庄Zorzal Wines La Tercera\n（发布时间 2026-12-23 · 涉及 干露酒庄、阿根廷、托罗）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：干露酒庄, 阿根廷, 托罗。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-92daa0a62d89cebf",
@@ -22469,7 +22768,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Patch报道：Manhunt For Fugitive Last Seen Outside Napa Valley Hotel Ends - Patch\nManhunt For Fugitive Last Seen Outside Napa Valley Hotel Ends Patch\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Patch报道：Manhunt For Fugitive Last Seen Outside Napa Valley Hotel Ends - Patch\nManhunt For Fugitive Last Seen Outside Napa Valley Hotel Ends Patch\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Manhunt For Fugitive Last Seen Outside Napa Valley Hotel Ends - Patch"
     },
     {
@@ -22490,7 +22789,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Editing NPR3 Favors Symbiosis Between Grapevines and a Beneficial Fungus in a Trial - Vinetur\nEditing NPR3 Favors Symbiosis Between Grapevines and a Beneficial Fungus in a Trial Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Editing NPR3 Favors Symbiosis Between Grapevines and a Beneficial Fungus in a Trial - Vinetur\nEditing NPR3 Favors Symbiosis Between Grapevines and a Beneficial Fungus in a Trial Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Editing NPR3 Favors Symbiosis Between Grapevines and a Beneficial Fungus in a Trial - Vinetur"
     },
     {
@@ -22511,7 +22810,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Beer Sales Revenue Falls 2.2% at U.S. Retailers Tracked by Circana in the Week Ended Dec. 13 - Vinetur\nBeer Sales Revenue Falls 2.2% at U.S. Retailers Tracked by Circana in the Week Ended Dec. 13 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Beer Sales Revenue Falls 2.2% at U.S. Retailers Tracked by Circana in the Week Ended Dec. 13 - Vinetur\nBeer Sales Revenue Falls 2.2% at U.S. Retailers Tracked by Circana in the Week Ended Dec. 13 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Beer Sales Revenue Falls 2.2% at U.S. Retailers Tracked by Circana in the Week Ended Dec. 13 - Vinetur"
     },
     {
@@ -22533,7 +22832,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Taiwan’s Food Service Revenue Fell 1.0% in November, Ending Nine Months of Growth - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Taiwan’s Food Service Revenue Fell 1.0% in November, Ending Nine Months of Growth - Vinetur\nTaiwan’s Food Service Revenue Fell 1.0% in November, Ending Nine Months of Growth Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Taiwan’s Food Service Revenue Fell 1.0% in November, Ending Nine Months of Growth - Vinetur\nTaiwan’s Food Service Revenue Fell 1.0% in November, Ending Nine Months of Growth Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-bb199347277cc1df",
@@ -22561,7 +22860,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Dining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Dining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years - Vinetur\nDining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years Vinetur\n（发布时间 2026-12-23 · 涉及 巴西）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Dining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years - Vinetur\nDining Out in Brazil Cost 1.10% More in December, the Sharpest Monthly Rise in Two Years Vinetur\n（发布时间 2026-12-23 · 涉及 巴西）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-e8a9f08a50ad34bf",
@@ -22588,7 +22887,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Real Simple报道：Italian Chefs Share the Best Wine Pairings for Every Type of Pasta Sauce - Real Simple\nItalian Chefs Share the Best Wine Pairings for Every Type of Pasta Sauce Real Simple\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Real Simple报道：Italian Chefs Share the Best Wine Pairings for Every Type of Pasta Sauce - Real Simple\nItalian Chefs Share the Best Wine Pairings for Every Type of Pasta Sauce Real Simple\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Italian Chefs Share the Best Wine Pairings for Every Type of Pasta Sauce - Real Simple"
     },
     {
@@ -22609,7 +22908,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Tasting Table报道：The 12 Best Sparkling Wines To Buy At Costco For Your New Year's Party - Tasting Table\nThe 12 Best Sparkling Wines To Buy At Costco For Your New Year's Party Tasting Table\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Tasting Table报道：The 12 Best Sparkling Wines To Buy At Costco For Your New Year's Party - Tasting Table\nThe 12 Best Sparkling Wines To Buy At Costco For Your New Year's Party Tasting Table\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "The 12 Best Sparkling Wines To Buy At Costco For Your New Year's Party - Tasting Table"
     },
     {
@@ -22637,7 +22936,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：British Households Spent 6% More on Restaurants and Hotels in the Third Quarter - Vinetur\nBritish Households Spent 6% More on Restaurants and Hotels in the Third Quarter Vinetur\n（发布时间 2026-12-23 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：British Households Spent 6% More on Restaurants and Hotels in the Third Quarter - Vinetur\nBritish Households Spent 6% More on Restaurants and Hotels in the Third Quarter Vinetur\n（发布时间 2026-12-23 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "British Households Spent 6% More on Restaurants and Hotels in the Third Quarter - Vinetur"
     },
     {
@@ -22666,7 +22965,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Christmas lights across Napa Valley: See them, share them - The Napa Valley Register",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Christmas lights across Napa Valley: See them, share them - The Napa Valley Register\nChristmas lights across Napa Valley: See them, share them The Napa Valley Register\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Christmas lights across Napa Valley: See them, share them - The Napa Valley Register\nChristmas lights across Napa Valley: See them, share them The Napa Valley Register\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-50f99237b034cfc4",
@@ -22694,7 +22993,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "U.S. Holiday Restaurant Spending Rose 6% From a Year Earlier - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：U.S. Holiday Restaurant Spending Rose 6% From a Year Earlier - Vinetur\nU.S. Holiday Restaurant Spending Rose 6% From a Year Earlier Vinetur\n（发布时间 2026-12-23 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：U.S. Holiday Restaurant Spending Rose 6% From a Year Earlier - Vinetur\nU.S. Holiday Restaurant Spending Rose 6% From a Year Earlier Vinetur\n（发布时间 2026-12-23 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-0d8c9a88784771fe",
@@ -22721,7 +23020,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Substack报道：Former Napa Valley winemaker says move to New York was rooted in ‘a chance to create a new vision’ - Substack\nFormer Napa Valley winemaker says move to New York was rooted in ‘a chance to create a new vision’ Substack\n（发布时间 2026-12-\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Substack报道：Former Napa Valley winemaker says move to New York was rooted in ‘a chance to create a new vision’ - Substack\nFormer Napa Valley winemaker says move to New York was rooted in ‘a chance to create a new vision’ Substack\n（发布时间 2026-12-\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Former Napa Valley winemaker says move to New York was rooted in ‘a chance to create a new vision’ - Substack"
     },
     {
@@ -22743,7 +23042,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Turkey Will Raise Beer Permit Fees by 27.83% in 2027 - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Turkey Will Raise Beer Permit Fees by 27.83% in 2027 - Vinetur\nTurkey Will Raise Beer Permit Fees by 27.83% in 2027 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Turkey Will Raise Beer Permit Fees by 27.83% in 2027 - Vinetur\nTurkey Will Raise Beer Permit Fees by 27.83% in 2027 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-cd28bb264c424f7f",
@@ -22764,7 +23063,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Denmark’s Brewery Company Count Falls to 193 in Fourth Straight Year of Decline - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Denmark’s Brewery Company Count Falls to 193 in Fourth Straight Year of Decline - Vinetur\nDenmark’s Brewery Company Count Falls to 193 in Fourth Straight Year of Decline Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Denmark’s Brewery Company Count Falls to 193 in Fourth Straight Year of Decline - Vinetur\nDenmark’s Brewery Company Count Falls to 193 in Fourth Straight Year of Decline Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-b47472dafa8e1896",
@@ -22791,7 +23090,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据The Business Journals报道：In Oregon vineyards, Spanish is a language of its own - The Business Journals\nIn Oregon vineyards, Spanish is a language of its own The Business Journals\n（发布时间 2026-12-23 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据The Business Journals报道：In Oregon vineyards, Spanish is a language of its own - The Business Journals\nIn Oregon vineyards, Spanish is a language of its own The Business Journals\n（发布时间 2026-12-23 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "In Oregon vineyards, Spanish is a language of its own - The Business Journals"
     },
     {
@@ -22820,7 +23119,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "China’s Online Restaurant Sales Rose 13.1% From January Through November - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：China’s Online Restaurant Sales Rose 13.1% From January Through November - Vinetur\nChina’s Online Restaurant Sales Rose 13.1% From January Through November Vinetur\n（发布时间 2026-12-23 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：China’s Online Restaurant Sales Rose 13.1% From January Through November - Vinetur\nChina’s Online Restaurant Sales Rose 13.1% From January Through November Vinetur\n（发布时间 2026-12-23 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-041640ab2463af46",
@@ -22849,7 +23148,7 @@
       "sample": false,
       "title_zh": "中国餐饮服务线上销售额1至11月增长13.1% - Vinetur",
       "excerpt_zh": "中国餐饮服务线上销售额1至11月增长13.1% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：中国餐饮服务线上销售额1至11月增长13.1% - Vinetur\n中国餐饮服务线上销售额1至11月增长13.1% Vinetur\n（发布时间 2026-12-23 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：中国餐饮服务线上销售额1至11月增长13.1% - Vinetur\n中国餐饮服务线上销售额1至11月增长13.1% Vinetur\n（发布时间 2026-12-23 · 涉及 中国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：中国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-2a5df0da03defa24",
@@ -22876,7 +23175,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Water Audit questions Napa appeals hearings fairness - The Napa Valley Register\nWater Audit questions Napa appeals hearings fairness The Napa Valley Register\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：Water Audit questions Napa appeals hearings fairness - The Napa Valley Register\nWater Audit questions Napa appeals hearings fairness The Napa Valley Register\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Water Audit questions Napa appeals hearings fairness - The Napa Valley Register"
     },
     {
@@ -22897,7 +23196,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Turkey Will Raise Its Minimum Fee for Distributing Distilled Spirits by 27.83% - Vinetur\nTurkey Will Raise Its Minimum Fee for Distributing Distilled Spirits by 27.83% Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Turkey Will Raise Its Minimum Fee for Distributing Distilled Spirits by 27.83% - Vinetur\nTurkey Will Raise Its Minimum Fee for Distributing Distilled Spirits by 27.83% Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Turkey Will Raise Its Minimum Fee for Distributing Distilled Spirits by 27.83% - Vinetur"
     },
     {
@@ -22918,7 +23217,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Lost Coast Brewery Signs Deal to Sell Its Recipes and Labels to Ackley Brands - Vinetur\nLost Coast Brewery Signs Deal to Sell Its Recipes and Labels to Ackley Brands Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Lost Coast Brewery Signs Deal to Sell Its Recipes and Labels to Ackley Brands - Vinetur\nLost Coast Brewery Signs Deal to Sell Its Recipes and Labels to Ackley Brands Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Lost Coast Brewery Signs Deal to Sell Its Recipes and Labels to Ackley Brands - Vinetur"
     },
     {
@@ -22946,7 +23245,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Toronto.com报道：Drinking more at the holidays? Pick up one of the best lower alcohol wines at the LCBO - Toronto.com\nDrinking more at the holidays? Pick up one of the best lower alcohol wines at the LCBO Toronto.com\n（发布时间 2026-12-23 · 涉及 托罗）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：托罗。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Toronto.com报道：Drinking more at the holidays? Pick up one of the best lower alcohol wines at the LCBO - Toronto.com\nDrinking more at the holidays? Pick up one of the best lower alcohol wines at the LCBO Toronto.com\n（发布时间 2026-12-23 · 涉及 托罗）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：托罗。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Drinking more at the holidays? Pick up one of the best lower alcohol wines at the LCBO - Toronto.com"
     },
     {
@@ -22974,7 +23273,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Patch报道：Napa Outlines Two-Year Priorities For Small Businesses And Commercial Districts - Patch\nNapa Outlines Two-Year Priorities For Small Businesses And Commercial Districts Patch\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Patch报道：Napa Outlines Two-Year Priorities For Small Businesses And Commercial Districts - Patch\nNapa Outlines Two-Year Priorities For Small Businesses And Commercial Districts Patch\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Napa Outlines Two-Year Priorities For Small Businesses And Commercial Districts - Patch"
     },
     {
@@ -22997,7 +23296,7 @@
       "sample": false,
       "title_zh": "2026年前11个月俄罗斯进口伏特加零售销量增长13.2% - Vinetur",
       "excerpt_zh": "2026年前11个月俄罗斯进口伏特加零售销量增长13.2% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：2026年前11个月俄罗斯进口伏特加零售销量增长13.2% - Vinetur\n2026年前11个月俄罗斯进口伏特加零售销量增长13.2% Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：2026年前11个月俄罗斯进口伏特加零售销量增长13.2% - Vinetur\n2026年前11个月俄罗斯进口伏特加零售销量增长13.2% Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-22734e0286850d04",
@@ -23017,7 +23316,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Polish Brewers’ Sales of Alcoholic Beer Fell 15.6% in November - Vinetur\nPolish Brewers’ Sales of Alcoholic Beer Fell 15.6% in November Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Polish Brewers’ Sales of Alcoholic Beer Fell 15.6% in November - Vinetur\nPolish Brewers’ Sales of Alcoholic Beer Fell 15.6% in November Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Polish Brewers’ Sales of Alcoholic Beer Fell 15.6% in November - Vinetur"
     },
     {
@@ -23038,7 +23337,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Russia’s Retail Sales of Imported Vodka Rose 13.2% in the First 11 Months of 2026 - Vinetur\nRussia’s Retail Sales of Imported Vodka Rose 13.2% in the First 11 Months of 2026 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Russia’s Retail Sales of Imported Vodka Rose 13.2% in the First 11 Months of 2026 - Vinetur\nRussia’s Retail Sales of Imported Vodka Rose 13.2% in the First 11 Months of 2026 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Russia’s Retail Sales of Imported Vodka Rose 13.2% in the First 11 Months of 2026 - Vinetur"
     },
     {
@@ -23059,7 +23358,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：South Korea’s Baijiu Imports Reached $17.47 Million, the Highest January-to-November Total in Records Dating to 2000 - Vinetur\nSouth Korea’s Baijiu Imports Reached $17.47 Million, the Highest January-to-November Total in Records Dati\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：South Korea’s Baijiu Imports Reached $17.47 Million, the Highest January-to-November Total in Records Dating to 2000 - Vinetur\nSouth Korea’s Baijiu Imports Reached $17.47 Million, the Highest January-to-November Total in Records Dati\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "South Korea’s Baijiu Imports Reached $17.47 Million, the Highest January-to-November Total in Records Dating to 2000 - Vinetur"
     },
     {
@@ -23087,7 +23386,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Spain Posts a Provisional €5.64 Million Beer Trade Surplus for January Through October 2026 - Vinetur\nSpain Posts a Provisional €5.64 Million Beer Trade Surplus for January Through October 2026 Vinetur\n（发布时间 2026-12-23 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Spain Posts a Provisional €5.64 Million Beer Trade Surplus for January Through October 2026 - Vinetur\nSpain Posts a Provisional €5.64 Million Beer Trade Surplus for January Through October 2026 Vinetur\n（发布时间 2026-12-23 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Spain Posts a Provisional €5.64 Million Beer Trade Surplus for January Through October 2026 - Vinetur"
     },
     {
@@ -23117,7 +23416,7 @@
       "sample": false,
       "title_zh": "西班牙2026年1月至10月啤酒贸易暂录得564万欧元顺差 - Vinetur",
       "excerpt_zh": "西班牙2026年1月至10月啤酒贸易暂录得564万欧元顺差 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：西班牙2026年1月至10月啤酒贸易暂录得564万欧元顺差 - Vinetur\n西班牙2026年1月至10月啤酒贸易暂录得564万欧元顺差 Vinetur\n（发布时间 2026-12-23 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：西班牙2026年1月至10月啤酒贸易暂录得564万欧元顺差 - Vinetur\n西班牙2026年1月至10月啤酒贸易暂录得564万欧元顺差 Vinetur\n（发布时间 2026-12-23 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a78088a54e857416",
@@ -23146,7 +23445,7 @@
       "sample": false,
       "title_zh": "意大利的度假过夜住宿预计将下降0.4%至1920万次 - Vinetur",
       "excerpt_zh": "意大利的度假过夜住宿预计将下降0.4%至1920万人次",
-      "summary_zh": "【内容摘要】据Vinetur报道：意大利的度假过夜住宿预计将下降0.4%至1920万次 - Vinetur\n意大利的度假过夜住宿预计将下降0.4%至1920万人次\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：意大利的度假过夜住宿预计将下降0.4%至1920万次 - Vinetur\n意大利的度假过夜住宿预计将下降0.4%至1920万人次\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-0034882b9381b2ef",
@@ -23173,7 +23472,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Operating Margins at Small Italian Wineries Fell to 0.35% in 2025, Study Finds - Vinetur\nOperating Margins at Small Italian Wineries Fell to 0.35% in 2025, Study Finds Vinetur\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Operating Margins at Small Italian Wineries Fell to 0.35% in 2025, Study Finds - Vinetur\nOperating Margins at Small Italian Wineries Fell to 0.35% in 2025, Study Finds Vinetur\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Operating Margins at Small Italian Wineries Fell to 0.35% in 2025, Study Finds - Vinetur"
     },
     {
@@ -23196,7 +23495,7 @@
       "sample": false,
       "title_zh": "韩国白酒进口额达1,747万美元，创2000年以来1月至11月同期新高 - Vinetur",
       "excerpt_zh": "韩国白酒进口额达1,747万美元，创2000年以来1月至11月同期新高 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：韩国白酒进口额达1,747万美元，创2000年以来1月至11月同期新高 - Vinetur\n韩国白酒进口额达1,747万美元，创2000年以来1月至11月同期新高 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：韩国白酒进口额达1,747万美元，创2000年以来1月至11月同期新高 - Vinetur\n韩国白酒进口额达1,747万美元，创2000年以来1月至11月同期新高 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-c00a849c7bfa3e29",
@@ -23223,7 +23522,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据NewsGhana报道：Six Italian wines to pair with jollof, waakye and banku - NewsGhana\nSix Italian wines to pair with jollof, waakye and banku NewsGhana\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据NewsGhana报道：Six Italian wines to pair with jollof, waakye and banku - NewsGhana\nSix Italian wines to pair with jollof, waakye and banku NewsGhana\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Six Italian wines to pair with jollof, waakye and banku - NewsGhana"
     },
     {
@@ -23245,7 +23544,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Hotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Hotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October - Vinetur\nHotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Hotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October - Vinetur\nHotel Occupancy Fell to 54.5% Across 70 Mexican Destinations in October Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-554d03eb0098aed8",
@@ -23272,7 +23571,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Revenue in France’s Commercial Restaurant Sector Fell 1% From January Through November - Vinetur\nRevenue in France’s Commercial Restaurant Sector Fell 1% From January Through November Vinetur\n（发布时间 2026-12-23 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Revenue in France’s Commercial Restaurant Sector Fell 1% From January Through November - Vinetur\nRevenue in France’s Commercial Restaurant Sector Fell 1% From January Through November Vinetur\n（发布时间 2026-12-23 · 涉及 法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：法国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Revenue in France’s Commercial Restaurant Sector Fell 1% From January Through November - Vinetur"
     },
     {
@@ -23300,7 +23599,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Italy Extends Deadline for Tourism Worker Housing Projects to June 30, 2027 - Vinetur\nItaly Extends Deadline for Tourism Worker Housing Projects to June 30, 2027 Vinetur\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Italy Extends Deadline for Tourism Worker Housing Projects to June 30, 2027 - Vinetur\nItaly Extends Deadline for Tourism Worker Housing Projects to June 30, 2027 Vinetur\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Italy Extends Deadline for Tourism Worker Housing Projects to June 30, 2027 - Vinetur"
     },
     {
@@ -23321,7 +23620,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据CoStar报道：News | Wine logistics firm takes Vacaville industrial space - CoStar\nNews | Wine logistics firm takes Vacaville industrial space CoStar\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据CoStar报道：News | Wine logistics firm takes Vacaville industrial space - CoStar\nNews | Wine logistics firm takes Vacaville industrial space CoStar\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "News | Wine logistics firm takes Vacaville industrial space - CoStar"
     },
     {
@@ -23349,7 +23648,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Brazil Delays Its New Wine Tax Until March 1, 2027 - Vinetur\nBrazil Delays Its New Wine Tax Until March 1, 2027 Vinetur\n（发布时间 2026-12-23 · 涉及 巴西）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Brazil Delays Its New Wine Tax Until March 1, 2027 - Vinetur\nBrazil Delays Its New Wine Tax Until March 1, 2027 Vinetur\n（发布时间 2026-12-23 · 涉及 巴西）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Brazil Delays Its New Wine Tax Until March 1, 2027 - Vinetur"
     },
     {
@@ -23378,7 +23677,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Hotel Stays in Spain Fell 4.1% in November - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Hotel Stays in Spain Fell 4.1% in November - Vinetur\nHotel Stays in Spain Fell 4.1% in November Vinetur\n（发布时间 2026-12-23 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Hotel Stays in Spain Fell 4.1% in November - Vinetur\nHotel Stays in Spain Fell 4.1% in November Vinetur\n（发布时间 2026-12-23 · 涉及 西班牙）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：西班牙。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-2627b45bfb26692f",
@@ -23407,7 +23706,7 @@
       "sample": false,
       "title_zh": "研究发现：意大利小型酒庄2025年营业利润率降至0.35% - Vinetur",
       "excerpt_zh": "研究发现：意大利小型酒庄2025年营业利润率降至0.35% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：研究发现：意大利小型酒庄2025年营业利润率降至0.35% - Vinetur\n研究发现：意大利小型酒庄2025年营业利润率降至0.35% Vinetur\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
+      "summary_zh": "【内容摘要】据Vinetur报道：研究发现：意大利小型酒庄2025年营业利润率降至0.35% - Vinetur\n研究发现：意大利小型酒庄2025年营业利润率降至0.35% Vinetur\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。 内容类型：研究报告或数据分析，适合深度阅读。"
     },
     {
       "item_id": "intel-f27ee7b02808bd61",
@@ -23436,7 +23735,7 @@
       "sample": false,
       "title_zh": "巴西将葡萄酒新税推迟至2027年3月1日实施 - Vinetur",
       "excerpt_zh": "巴西将葡萄酒新税推迟至2027年3月1日实施 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：巴西将葡萄酒新税推迟至2027年3月1日实施 - Vinetur\n巴西将葡萄酒新税推迟至2027年3月1日实施 Vinetur\n（发布时间 2026-12-23 · 涉及 巴西）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：巴西将葡萄酒新税推迟至2027年3月1日实施 - Vinetur\n巴西将葡萄酒新税推迟至2027年3月1日实施 Vinetur\n（发布时间 2026-12-23 · 涉及 巴西）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：巴西。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-a8e3f5b0e0640148",
@@ -23464,7 +23763,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "U.S. Retail Wine Sales Fell 5.5% in the Four Weeks Through Dec. 12, Deepening the Decline - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：U.S. Retail Wine Sales Fell 5.5% in the Four Weeks Through Dec. 12, Deepening the Decline - Vinetur\nU.S. Retail Wine Sales Fell 5.5% in the Four Weeks Through Dec. 12, Deepening the Decline Vinetur\n（发布时间 2026-12-23 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：U.S. Retail Wine Sales Fell 5.5% in the Four Weeks Through Dec. 12, Deepening the Decline - Vinetur\nU.S. Retail Wine Sales Fell 5.5% in the Four Weeks Through Dec. 12, Deepening the Decline Vinetur\n（发布时间 2026-12-23 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-57b7a3e567c9ca03",
@@ -23491,7 +23790,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Food & Wine报道：This Is Officially America’s New No. 1 Cheese for 2026, According to the American Cheese Society - Food & Wine\nThis Is Officially America’s New No. 1 Cheese for 2026, According to the American Cheese Society Food & Wine\n（发布时间 202\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Food & Wine报道：This Is Officially America’s New No. 1 Cheese for 2026, According to the American Cheese Society - Food & Wine\nThis Is Officially America’s New No. 1 Cheese for 2026, According to the American Cheese Society Food & Wine\n（发布时间 202\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "This Is Officially America’s New No. 1 Cheese for 2026, According to the American Cheese Society - Food & Wine"
     },
     {
@@ -23512,7 +23811,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据London Evening Standard报道：12 best Waitrose wines for Christmas, chosen by experts - London Evening Standard\n12 best Waitrose wines for Christmas, chosen by experts London Evening Standard\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据London Evening Standard报道：12 best Waitrose wines for Christmas, chosen by experts - London Evening Standard\n12 best Waitrose wines for Christmas, chosen by experts London Evening Standard\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "12 best Waitrose wines for Christmas, chosen by experts - London Evening Standard"
     },
     {
@@ -23534,7 +23833,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "The Netherlands Will Raise Beer Excise Duties by 2.6% on Jan. 1, 2027 - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：The Netherlands Will Raise Beer Excise Duties by 2.6% on Jan. 1, 2027 - Vinetur\nThe Netherlands Will Raise Beer Excise Duties by 2.6% on Jan. 1, 2027 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：The Netherlands Will Raise Beer Excise Duties by 2.6% on Jan. 1, 2027 - Vinetur\nThe Netherlands Will Raise Beer Excise Duties by 2.6% on Jan. 1, 2027 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-b4b34ee50ec73f0f",
@@ -23563,7 +23862,7 @@
       "sample": false,
       "title_zh": "截至12月12日的四周内，美国葡萄酒零售额下滑5.5%，跌势加深 - Vinetur",
       "excerpt_zh": "截至12月12日的四周内，美国葡萄酒零售额下滑5.5%，跌势加深 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：截至12月12日的四周内，美国葡萄酒零售额下滑5.5%，跌势加深 - Vinetur\n截至12月12日的四周内，美国葡萄酒零售额下滑5.5%，跌势加深 Vinetur\n（发布时间 2026-12-23 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：截至12月12日的四周内，美国葡萄酒零售额下滑5.5%，跌势加深 - Vinetur\n截至12月12日的四周内，美国葡萄酒零售额下滑5.5%，跌势加深 Vinetur\n（发布时间 2026-12-23 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-28288d607315367d",
@@ -23591,7 +23890,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "U.S. Soju Sales by Volume Rose 133% From 2019 to 2025 - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：U.S. Soju Sales by Volume Rose 133% From 2019 to 2025 - Vinetur\nU.S. Soju Sales by Volume Rose 133% From 2019 to 2025 Vinetur\n（发布时间 2026-12-23 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：U.S. Soju Sales by Volume Rose 133% From 2019 to 2025 - Vinetur\nU.S. Soju Sales by Volume Rose 133% From 2019 to 2025 Vinetur\n（发布时间 2026-12-23 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-1f7b1f02a35b2e92",
@@ -23611,7 +23910,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据The Press Democrat报道：‘Only Murders in the Building’ jokes about fictional Sonoma Flavor Flav Wine Festival — and the rapper approves - The Pres…\n‘Only Murders in the Building’ jokes about fictional Sonoma Flavor Flav Wine Festival — and the ra\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据The Press Democrat报道：‘Only Murders in the Building’ jokes about fictional Sonoma Flavor Flav Wine Festival — and the rapper approves - The Pres…\n‘Only Murders in the Building’ jokes about fictional Sonoma Flavor Flav Wine Festival — and the ra\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "‘Only Murders in the Building’ jokes about fictional Sonoma Flavor Flav Wine Festival — and the rapper approves - The Press Democrat"
     },
     {
@@ -23632,7 +23931,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：European Commission Cuts E.U. Wine Production Forecast for 2035 to 132 Million Hectoliters - Vinetur\nEuropean Commission Cuts E.U. Wine Production Forecast for 2035 to 132 Million Hectoliters Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：European Commission Cuts E.U. Wine Production Forecast for 2035 to 132 Million Hectoliters - Vinetur\nEuropean Commission Cuts E.U. Wine Production Forecast for 2035 to 132 Million Hectoliters Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "European Commission Cuts E.U. Wine Production Forecast for 2035 to 132 Million Hectoliters - Vinetur"
     },
     {
@@ -23655,7 +23954,7 @@
       "sample": false,
       "title_zh": "欧盟委员会下调2035年欧盟葡萄酒产量预期至1.32亿百升 - Vinetur",
       "excerpt_zh": "欧盟委员会下调2035年欧盟葡萄酒产量预期至1.32亿百升 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：欧盟委员会下调2035年欧盟葡萄酒产量预期至1.32亿百升 - Vinetur\n欧盟委员会下调2035年欧盟葡萄酒产量预期至1.32亿百升 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：欧盟委员会下调2035年欧盟葡萄酒产量预期至1.32亿百升 - Vinetur\n欧盟委员会下调2035年欧盟葡萄酒产量预期至1.32亿百升 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-9494cfb1fd2a6d98",
@@ -23683,7 +23982,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "From Ancient Heritage to Collectible Assets: Georgian Fine Wines Enter the International Auction Market - Georgia Today",
-      "summary_zh": "【内容摘要】据Georgia Today报道：From Ancient Heritage to Collectible Assets: Georgian Fine Wines Enter the International Auction Market - Georgia Today\nFrom Ancient Heritage to Collectible Assets: Georgian Fine Wines Enter the International Auction Market Geo\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：格鲁吉亚。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Georgia Today报道：From Ancient Heritage to Collectible Assets: Georgian Fine Wines Enter the International Auction Market - Georgia Today\nFrom Ancient Heritage to Collectible Assets: Georgian Fine Wines Enter the International Auction Market Geo\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：格鲁吉亚。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-d7778a56d553764e",
@@ -23711,7 +24010,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Germany Will Raise Its Tax on Spirits by About 20% in January - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Germany Will Raise Its Tax on Spirits by About 20% in January - Vinetur\nGermany Will Raise Its Tax on Spirits by About 20% in January Vinetur\n（发布时间 2026-12-23 · 涉及 德国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：德国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Germany Will Raise Its Tax on Spirits by About 20% in January - Vinetur\nGermany Will Raise Its Tax on Spirits by About 20% in January Vinetur\n（发布时间 2026-12-23 · 涉及 德国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：德国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-dfba806cfd3be917",
@@ -23738,7 +24037,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据The Australian报道：Among the vines: 15 best winery restaurants in Australia - The Australian\nAmong the vines: 15 best winery restaurants in Australia The Australian\n（发布时间 2026-12-23 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据The Australian报道：Among the vines: 15 best winery restaurants in Australia - The Australian\nAmong the vines: 15 best winery restaurants in Australia The Australian\n（发布时间 2026-12-23 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Among the vines: 15 best winery restaurants in Australia - The Australian"
     },
     {
@@ -23766,7 +24065,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Glam Adelaide报道：McLaren Vale winery named SA’s best wedding reception venue at 2026 ABIA Awards - Glam Adelaide\nMcLaren Vale winery named SA’s best wedding reception venue at 2026 ABIA Awards Glam Adelaide\n（发布时间 2026-12-23 · 涉及 麦克拉伦谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：麦克拉伦谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Glam Adelaide报道：McLaren Vale winery named SA’s best wedding reception venue at 2026 ABIA Awards - Glam Adelaide\nMcLaren Vale winery named SA’s best wedding reception venue at 2026 ABIA Awards Glam Adelaide\n（发布时间 2026-12-23 · 涉及 麦克拉伦谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：麦克拉伦谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "McLaren Vale winery named SA’s best wedding reception venue at 2026 ABIA Awards - Glam Adelaide"
     },
     {
@@ -23788,7 +24087,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Washington winery receives carbon neutral certification two years in a row - NWPB",
-      "summary_zh": "【内容摘要】据NWPB报道：Washington winery receives carbon neutral certification two years in a row - NWPB\nWashington winery receives carbon neutral certification two years in a row NWPB\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据NWPB报道：Washington winery receives carbon neutral certification two years in a row - NWPB\nWashington winery receives carbon neutral certification two years in a row NWPB\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-4334f8c9dca20e2d",
@@ -23808,7 +24107,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：The European Commission Expects Wine Consumption in the E.U. to Fall About 10% by 2035 - Vinetur\nThe European Commission Expects Wine Consumption in the E.U. to Fall About 10% by 2035 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：The European Commission Expects Wine Consumption in the E.U. to Fall About 10% by 2035 - Vinetur\nThe European Commission Expects Wine Consumption in the E.U. to Fall About 10% by 2035 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "The European Commission Expects Wine Consumption in the E.U. to Fall About 10% by 2035 - Vinetur"
     },
     {
@@ -23831,7 +24130,7 @@
       "sample": false,
       "title_zh": "一款特别的新款阿德莱德山霞多丽向帕拉科姆酒庄背后的女性致敬 - Glam Adelaide",
       "excerpt_zh": "一款全新的阿德莱德山霞多丽佳酿，向帕拉科姆酒庄 (Paracombe Wines) 背后的一位女性致敬——阿德莱德魅力节 (Glam Adelaide)",
-      "summary_zh": "【内容摘要】据Glam Adelaide报道：一款特别的新款阿德莱德山霞多丽向帕拉科姆酒庄背后的女性致敬 - Glam Adelaide\n一款全新的阿德莱德山霞多丽佳酿，向帕拉科姆酒庄 (Paracombe Wines) 背后的一位女性致敬——阿德莱德魅力节 (Glam Adelaide)\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Glam Adelaide报道：一款特别的新款阿德莱德山霞多丽向帕拉科姆酒庄背后的女性致敬 - Glam Adelaide\n一款全新的阿德莱德山霞多丽佳酿，向帕拉科姆酒庄 (Paracombe Wines) 背后的一位女性致敬——阿德莱德魅力节 (Glam Adelaide)\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-461f0d8fae179fce",
@@ -23851,7 +24150,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：European Parliament Approves Trade Deal That Would Protect 221 European Product Names in Indonesia - Vinetur\nEuropean Parliament Approves Trade Deal That Would Protect 221 European Product Names in Indonesia Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：European Parliament Approves Trade Deal That Would Protect 221 European Product Names in Indonesia - Vinetur\nEuropean Parliament Approves Trade Deal That Would Protect 221 European Product Names in Indonesia Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "European Parliament Approves Trade Deal That Would Protect 221 European Product Names in Indonesia - Vinetur"
     },
     {
@@ -23873,7 +24172,7 @@
       "tier": "S1",
       "sample": false,
       "title_zh": "Piccini Buys Cantina di Montalcino’s Winemaking Facilities - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Piccini Buys Cantina di Montalcino’s Winemaking Facilities - Vinetur\nPiccini Buys Cantina di Montalcino’s Winemaking Facilities Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Piccini Buys Cantina di Montalcino’s Winemaking Facilities - Vinetur\nPiccini Buys Cantina di Montalcino’s Winemaking Facilities Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-aaf1b16735d5cd72",
@@ -23902,7 +24201,7 @@
       "sample": false,
       "title_zh": "2026 年巴贝拉·达斯蒂：值得等待的年份酒 - 葡萄酒行业顾问",
       "excerpt_zh": "巴贝拉·达斯蒂 2026：一款值得等待的年份酒《葡萄酒行业顾问》",
-      "summary_zh": "【内容摘要】据Wine Industry Advisor报道：2026 年巴贝拉·达斯蒂：值得等待的年份酒 - 葡萄酒行业顾问\n巴贝拉·达斯蒂 2026：一款值得等待的年份酒《葡萄酒行业顾问》\n（发布时间 2026-12-23 · 涉及 阿斯蒂巴贝拉）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Wine Industry Advisor报道：2026 年巴贝拉·达斯蒂：值得等待的年份酒 - 葡萄酒行业顾问\n巴贝拉·达斯蒂 2026：一款值得等待的年份酒《葡萄酒行业顾问》\n（发布时间 2026-12-23 · 涉及 阿斯蒂巴贝拉）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-158aa017c3871f48",
@@ -23922,7 +24221,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Sacramento Bee报道：Ring in the holiday season with these Sacramento-area sparkling wines - Sacramento Bee\nRing in the holiday season with these Sacramento-area sparkling wines Sacramento Bee\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Sacramento Bee报道：Ring in the holiday season with these Sacramento-area sparkling wines - Sacramento Bee\nRing in the holiday season with these Sacramento-area sparkling wines Sacramento Bee\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Ring in the holiday season with these Sacramento-area sparkling wines - Sacramento Bee"
     },
     {
@@ -23950,7 +24249,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Germany Will Require Many Businesses to Record Sales Electronically Starting in 2028 - Vinetur\nGermany Will Require Many Businesses to Record Sales Electronically Starting in 2028 Vinetur\n（发布时间 2026-12-23 · 涉及 德国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：德国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Germany Will Require Many Businesses to Record Sales Electronically Starting in 2028 - Vinetur\nGermany Will Require Many Businesses to Record Sales Electronically Starting in 2028 Vinetur\n（发布时间 2026-12-23 · 涉及 德国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：德国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Germany Will Require Many Businesses to Record Sales Electronically Starting in 2028 - Vinetur"
     },
     {
@@ -23984,7 +24283,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：Two Wine Cooperatives in Southern France Merge to Form a Major Picpoul de Pinet Producer - Vinetur\nTwo Wine Cooperatives in Southern France Merge to Form a Major Picpoul de Pinet Producer Vinetur\n（发布时间 2026-12-23 · 涉及 皮诺葡萄酒（皮克普勒）、法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：皮诺葡萄酒（皮克普勒）, 法国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：Two Wine Cooperatives in Southern France Merge to Form a Major Picpoul de Pinet Producer - Vinetur\nTwo Wine Cooperatives in Southern France Merge to Form a Major Picpoul de Pinet Producer Vinetur\n（发布时间 2026-12-23 · 涉及 皮诺葡萄酒（皮克普勒）、法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：皮诺葡萄酒（皮克普勒）, 法国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Two Wine Cooperatives in Southern France Merge to Form a Major Picpoul de Pinet Producer - Vinetur"
     },
     {
@@ -24007,7 +24306,7 @@
       "sample": false,
       "title_zh": "Piccini收购Cantina di Montalcino酿酒设施 - Vinetur",
       "excerpt_zh": "Piccini收购Cantina di Montalcino酿酒设施 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Piccini收购Cantina di Montalcino酿酒设施 - Vinetur\nPiccini收购Cantina di Montalcino酿酒设施 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：Piccini收购Cantina di Montalcino酿酒设施 - Vinetur\nPiccini收购Cantina di Montalcino酿酒设施 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-507c1dc57f2cbe1d",
@@ -24034,7 +24333,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据AOL.com报道：The Hidden-Gem Costco Red Wine That Rivals the Fancy Stuff You’ll Find in Northern Italy - AOL.com\nThe Hidden-Gem Costco Red Wine That Rivals the Fancy Stuff You’ll Find in Northern Italy AOL.com\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据AOL.com报道：The Hidden-Gem Costco Red Wine That Rivals the Fancy Stuff You’ll Find in Northern Italy - AOL.com\nThe Hidden-Gem Costco Red Wine That Rivals the Fancy Stuff You’ll Find in Northern Italy AOL.com\n（发布时间 2026-12-23 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "The Hidden-Gem Costco Red Wine That Rivals the Fancy Stuff You’ll Find in Northern Italy - AOL.com"
     },
     {
@@ -24057,7 +24356,7 @@
       "sample": false,
       "title_zh": "欧洲议会批准与印尼的贸易协议，将保护221个欧洲产品名称 - Vinetur",
       "excerpt_zh": "欧洲议会批准与印尼的贸易协议，将保护221个欧洲产品名称 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：欧洲议会批准与印尼的贸易协议，将保护221个欧洲产品名称 - Vinetur\n欧洲议会批准与印尼的贸易协议，将保护221个欧洲产品名称 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：欧洲议会批准与印尼的贸易协议，将保护221个欧洲产品名称 - Vinetur\n欧洲议会批准与印尼的贸易协议，将保护221个欧洲产品名称 Vinetur\n（发布时间 2026-12-23）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-bbd744d9607e7763",
@@ -24086,7 +24385,7 @@
       "sample": false,
       "title_zh": "12款值得在除夕夜购买的平价香槟杯 - Daily Meal",
       "excerpt_zh": "12款值得在除夕夜购买的平价香槟杯 Daily Meal",
-      "summary_zh": "【内容摘要】据Daily Meal报道：12款值得在除夕夜购买的平价香槟杯 - Daily Meal\n12款值得在除夕夜购买的平价香槟杯 Daily Meal\n（发布时间 2026-12-23 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Daily Meal报道：12款值得在除夕夜购买的平价香槟杯 - Daily Meal\n12款值得在除夕夜购买的平价香槟杯 Daily Meal\n（发布时间 2026-12-23 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-79f358e217bf1b4a",
@@ -24113,7 +24412,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Decanter报道：Lech: A wine lover's paradise\nSet high in the Austrian alps, it’s time to put the village of Lech on your bucket list...\n（发布时间 2026-12-23 · 涉及 奥地利）\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：奥地利。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Decanter报道：Lech: A wine lover's paradise\nSet high in the Austrian alps, it’s time to put the village of Lech on your bucket list...\n（发布时间 2026-12-23 · 涉及 奥地利）\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：奥地利。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Lech: A wine lover's paradise"
     },
     {
@@ -24141,7 +24440,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：The Napa Valley Wine Exchange: The common threads of all great wines - The Napa Valley Register\nThe Napa Valley Wine Exchange: The common threads of all great wines The Napa Valley Register\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据The Napa Valley Register报道：The Napa Valley Wine Exchange: The common threads of all great wines - The Napa Valley Register\nThe Napa Valley Wine Exchange: The common threads of all great wines The Napa Valley Register\n（发布时间 2026-12-23 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "The Napa Valley Wine Exchange: The common threads of all great wines - The Napa Valley Register"
     },
     {
@@ -24175,7 +24474,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Vinetur报道：France Authorizes White Wines in 11 Côtes-du-Rhône-Villages Appellations - Vinetur\nFrance Authorizes White Wines in 11 Côtes-du-Rhône-Villages Appellations Vinetur\n（发布时间 2026-12-23 · 涉及 法国、罗讷河谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：法国, 罗讷河谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据Vinetur报道：France Authorizes White Wines in 11 Côtes-du-Rhône-Villages Appellations - Vinetur\nFrance Authorizes White Wines in 11 Côtes-du-Rhône-Villages Appellations Vinetur\n（发布时间 2026-12-23 · 涉及 法国、罗讷河谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：法国, 罗讷河谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "France Authorizes White Wines in 11 Côtes-du-Rhône-Villages Appellations - Vinetur"
     },
     {
@@ -24203,7 +24502,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据Splash Magazines Worldwide报道：The Art of Champagne: How to Choose It, Chill It, Open It and Toast Like an Expert - Splash Magazines Worldwide\nThe Art of Champagne: How to Choose It, Chill It, Open It and Toast Like an Expert Splash Magazines Wo\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。",
+      "summary_zh": "【内容摘要】据Splash Magazines Worldwide报道：The Art of Champagne: How to Choose It, Chill It, Open It and Toast Like an Expert - Splash Magazines Worldwide\nThe Art of Champagne: How to Choose It, Chill It, Open It and Toast Like an Expert Splash Magazines Wo\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。 内容类型：实用指南，适合操作参考。",
       "title_zh": "The Art of Champagne: How to Choose It, Chill It, Open It and Toast Like an Expert - Splash Magazines Worldwide"
     },
     {
@@ -24231,7 +24530,7 @@
       "status": "pending",
       "tier": "S1",
       "sample": false,
-      "summary_zh": "【内容摘要】据NewsBreak: Local News & Alerts报道：Ember & Vine Brings Napa Valley-Inspired Dining to Coral Springs - NewsBreak: Local News & Alerts\nEmber & Vine Brings Napa Valley-Inspired Dining to Coral Springs NewsBreak: Local News & Alerts\n（发布时间 2026-12-23\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：6 天内发布，仍具参考价值。",
+      "summary_zh": "【内容摘要】据NewsBreak: Local News & Alerts报道：Ember & Vine Brings Napa Valley-Inspired Dining to Coral Springs - NewsBreak: Local News & Alerts\nEmber & Vine Brings Napa Valley-Inspired Dining to Coral Springs NewsBreak: Local News & Alerts\n（发布时间 2026-12-23\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：7 天内发布，仍具参考价值。",
       "title_zh": "Ember & Vine Brings Napa Valley-Inspired Dining to Coral Springs - NewsBreak: Local News & Alerts"
     },
     {
@@ -24267,7 +24566,7 @@
       "sample": false,
       "title_zh": "法国南部两家葡萄酒合作社合并，打造大型 Picpoul de Pinet 生产商 - Vinetur",
       "excerpt_zh": "法国南部两家葡萄酒合作社合并，打造大型 Picpoul de Pinet 生产商 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：法国南部两家葡萄酒合作社合并，打造大型 Picpoul de Pinet 生产商 - Vinetur\n法国南部两家葡萄酒合作社合并，打造大型 Picpoul de Pinet 生产商 Vinetur\n（发布时间 2026-12-23 · 涉及 皮诺葡萄酒（皮克普勒）、法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：皮诺葡萄酒（皮克普勒）, 法国。这可能反映国家级市场趋势或政策变化。 时效性：6 天内发布，仍具参考价值。"
+      "summary_zh": "【内容摘要】据Vinetur报道：法国南部两家葡萄酒合作社合并，打造大型 Picpoul de Pinet 生产商 - Vinetur\n法国南部两家葡萄酒合作社合并，打造大型 Picpoul de Pinet 生产商 Vinetur\n（发布时间 2026-12-23 · 涉及 皮诺葡萄酒（皮克普勒）、法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：皮诺葡萄酒（皮克普勒）, 法国。这可能反映国家级市场趋势或政策变化。 时效性：7 天内发布，仍具参考价值。"
     },
     {
       "item_id": "intel-aee3dc70df606a79",
