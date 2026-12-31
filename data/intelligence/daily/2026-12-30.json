@@ -678,35 +678,6 @@
       "summary_zh": "【内容摘要】据Wine Pilot报道：皮齐尼酒庄 Attento 灰皮诺 2024\n葡萄种植于海拔 800 米的肥沃火山土壤中，采用整串压榨，随后在橡木桶中发酵和陈酿。酒香层次丰富：腌柠檬、柑橘和一丝茉莉花香带来花香气息，伴有香草豆奶油和一丝苹果香。口感各不相同。\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-7f23cca39ae35a13",
-      "content_hash": "7f23cca39ae35a13f78759ce0abf174dc452bcd991ec33abeacb0d359a74d3f1",
-      "source_id": "src-gnews-napa",
-      "publisher": "The Press Democrat",
-      "title": "Audra McDonald to headline 2027 Festival Napa Valley gala - The Press Democrat",
-      "summary_excerpt": "Audra McDonald to headline 2027 Festival Napa Valley gala The Press Democrat",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SZ0ZQVWhoMHpVaFVyZWVuSkNyRjVTblFFWUVuc0dNeEVnQU1tRnhadFN1c1dIMlBRR0Q5RzMxNG5KUWdLazZURDJna0VpV1phOTd1T0oxZEFoN1liMWxRWGNlY1RENmdJMkR5V0NWTE9HVFIx?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SZ0ZQVWhoMHpVaFVyZWVuSkNyRjVTblFFWUVuc0dNeEVnQU1tRnhadFN1c1dIMlBRR0Q5RzMxNG5KUWdLazZURDJna0VpV1phOTd1T0oxZEFoN1liMWxRWGNlY1RENmdJMkR5V0NWTE9HVFIx?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T16:43:27Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-napa-valley",
-          "name_zh": "纳帕谷",
-          "name_en": "Napa Valley",
-          "matched": "Napa Valley"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "奥德拉·麦克唐纳将领衔2027年纳帕谷音乐节晚会 - 《新闻民主报》",
-      "excerpt_zh": "奥德拉·麦克唐纳将领衔2027年纳帕谷音乐节晚会《新闻民主报》",
-      "summary_zh": "【内容摘要】据The Press Democrat报道：奥德拉·麦克唐纳将领衔2027年纳帕谷音乐节晚会 - 《新闻民主报》\n奥德拉·麦克唐纳将领衔2027年纳帕谷音乐节晚会《新闻民主报》\n（发布时间 2026-12-30 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-17fb187df9abf7fb",
       "content_hash": "17fb187df9abf7fbe8f414b143c4405c6ed7b3e2e7ae2d86cb62cf54b0e9b146",
       "source_id": "src-gnews-cn-wine-market",
@@ -778,35 +749,6 @@
       "title_zh": "2025年末卡瓦起泡酒进口量超过香槟，成为荷兰进口量最大的起泡酒 - Vinetur",
       "excerpt_zh": "2025年末卡瓦起泡酒进口量超过香槟，成为荷兰进口量最大的起泡酒 Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：2025年末卡瓦起泡酒进口量超过香槟，成为荷兰进口量最大的起泡酒 - Vinetur\n2025年末卡瓦起泡酒进口量超过香槟，成为荷兰进口量最大的起泡酒 Vinetur\n（发布时间 2026-12-30 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-0fea341014470b9a",
-      "content_hash": "0fea341014470b9a60b8cf197295ad10b1bdb191207f35391a82772994f18784",
-      "source_id": "src-gnews-champagne",
-      "publisher": "Business Post",
-      "title": "Discover the €40 Champagne which beats €270 Dom Pérignon premium blend - Business Post",
-      "summary_excerpt": "Discover the €40 Champagne which beats €270 Dom Pérignon premium blend Business Post",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWRvNXFaenoyY2kza29CWk9ZajBmWm5jR24zWC1wR2hUNWpGOEVJMEZ4NXBmaWhsVGJGc0pwNkptYklJUGhaOUk5NHR4NHVCWGIwX2FrUlpvTjFZbHFTbnZSbzJjTk1GMVRVYmxHLVI1Wm5OMEczVVJfNjdEcFZSMXNvNVB6UW1NbHBUVHJuVGdnUWNmcUdNV2FaZHZZUHBDd1d5Y1JWLVVQYUNYZHlodw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWRvNXFaenoyY2kza29CWk9ZajBmWm5jR24zWC1wR2hUNWpGOEVJMEZ4NXBmaWhsVGJGc0pwNkptYklJUGhaOUk5NHR4NHVCWGIwX2FrUlpvTjFZbHFTbnZSbzJjTk1GMVRVYmxHLVI1Wm5OMEczVVJfNjdEcFZSMXNvNVB6UW1NbHBUVHJuVGdnUWNmcUdNV2FaZHZZUHBDd1d5Y1JWLVVQYUNYZHlodw?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T16:11:39Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-champagne",
-          "name_zh": "香槟",
-          "name_en": "Champagne",
-          "matched": "Champagne"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "探索一款售价 40 欧元的香槟，其品质超越了售价 270 欧元的唐·裴里侬顶级混酿——《商业邮报》",
-      "excerpt_zh": "探索一款售价 40 欧元的香槟，其品质超越售价 270 欧元的唐培里侬顶级混酿香槟 Business Post",
-      "summary_zh": "【内容摘要】据Business Post报道：探索一款售价 40 欧元的香槟，其品质超越了售价 270 欧元的唐·裴里侬顶级混酿——《商业邮报》\n探索一款售价 40 欧元的香槟，其品质超越售价 270 欧元的唐培里侬顶级混酿香槟 Business Post\n（发布时间 2026-12-30 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-6228341891f8093a",
@@ -964,35 +906,6 @@
       "sample": false,
       "title_zh": "Zero Dosage Became the Ultimate Champagne Flex. But Who’s It Really For? - VinePair",
       "summary_zh": "【内容摘要】据VinePair报道：Zero Dosage Became the Ultimate Champagne Flex. But Who’s It Really For? - VinePair\nZero Dosage Became the Ultimate Champagne Flex. But Who’s It Really For? VinePair\n（发布时间 2026-12-30 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-83e37aa74995c4ca",
-      "content_hash": "83e37aa74995c4ca8173aa3f4be1c858c809c81d2f27f644db95a5a1c894edca",
-      "source_id": "src-gnews-spain-wine",
-      "publisher": "Vinetur",
-      "title": "Nearly 500 U.S. Craft Breweries Are Likely to Have Closed in 2026 - Vinetur",
-      "summary_excerpt": "Nearly 500 U.S. Craft Breweries Are Likely to Have Closed in 2026 Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUF9lWF9LYTQ1NEUzaGJyZXpFeW9NMFZvcUt3M01VYThGaVZZdEdHSXdreDF3dDFBMzNxc1ZudEFjSFMxV0ZhdnBjeG9qRzVHaFhlelU0QUJ1aVVIckVUbDlRbXVsc2REU0ZvMG1MQTUyaUExV21Zd0FDc0gzZ0VSZ3k1NEtpUWJiSGNJOFZmOE13R0ZWUkdxYlhrbEpKUW9tZFRha0dmYWxIZHJqUHpF0gG0AUFVX3lxTFBmd2JRdkE3Z3c5OVZVZ084TjlKaEIxdXp2M2NZYmNJd2xWVUxSVU5VX2F6Mk1xUGU4SFZpTGZyTDRJS2F2WlNpUWNDUTBfU2VSc05wbVVVUzYxRElyTjYwX3RXbW85eWxyaFVtUWZIckJEM0dGRTh1Vlg1YngwT0pzX0dNREkwLWc2azJqZjl0Sy16VC1pMlFPYlQxOVdIODEtODNvV3FSN3duS1RjdEV0Tl9lQg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUF9lWF9LYTQ1NEUzaGJyZXpFeW9NMFZvcUt3M01VYThGaVZZdEdHSXdreDF3dDFBMzNxc1ZudEFjSFMxV0ZhdnBjeG9qRzVHaFhlelU0QUJ1aVVIckVUbDlRbXVsc2REU0ZvMG1MQTUyaUExV21Zd0FDc0gzZ0VSZ3k1NEtpUWJiSGNJOFZmOE13R0ZWUkdxYlhrbEpKUW9tZFRha0dmYWxIZHJqUHpF0gG0AUFVX3lxTFBmd2JRdkE3Z3c5OVZVZ084TjlKaEIxdXp2M2NZYmNJd2xWVUxSVU5VX2F6Mk1xUGU4SFZpTGZyTDRJS2F2WlNpUWNDUTBfU2VSc05wbVVVUzYxRElyTjYwX3RXbW85eWxyaFVtUWZIckJEM0dGRTh1Vlg1YngwT0pzX0dNREkwLWc2azJqZjl0Sy16VC1pMlFPYlQxOVdIODEtODNvV3FSN3duS1RjdEV0Tl9lQg?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T15:18:48Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-us",
-          "name_zh": "美国",
-          "name_en": "United States",
-          "matched": "U.S."
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "到2026年，美国将有近500家精酿啤酒厂可能关门 - Vinetur",
-      "excerpt_zh": "到2026年，美国将有近500家精酿啤酒厂可能关门 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：到2026年，美国将有近500家精酿啤酒厂可能关门 - Vinetur\n到2026年，美国将有近500家精酿啤酒厂可能关门 Vinetur\n（发布时间 2026-12-30 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-48ac8fbe897b5d6a",
@@ -1258,35 +1171,6 @@
       "title_zh": "充满活泼气息的开创性斯泰伦博斯酒庄 Delheim - 开普敦杂志",
       "excerpt_zh": "Delheim，充满活泼气息的开创性斯泰伦博斯酒庄《开普敦杂志》",
       "summary_zh": "【内容摘要】据Cape Town Magazine报道：充满活泼气息的开创性斯泰伦博斯酒庄 Delheim - 开普敦杂志\nDelheim，充满活泼气息的开创性斯泰伦博斯酒庄《开普敦杂志》\n（发布时间 2026-12-30 · 涉及 斯泰伦博斯）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：斯泰伦博斯。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-13013f358fc70c55",
-      "content_hash": "13013f358fc70c5576df7c047ba045300c29c1110f65c9e440b9502613886f7f",
-      "source_id": "src-gnews-bordeaux",
-      "publisher": "Vinetur",
-      "title": "Gironde Officials Plan a €20 Million Land Company to Reshape Bordeaux’s Vineyards - Vinetur",
-      "summary_excerpt": "Gironde Officials Plan a €20 Million Land Company to Reshape Bordeaux’s Vineyards Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzl1QUZCMmRVWjRDWU91eWlXMnJ6d2lVTkZ6YUh2M1M4Z05reGxRZm9KNlhYblhYejZjVHpqSy1tcFA0dGwtMGRHU214eUNuSFpiYWdzRmtBNHNHdHMzbElzYWktSXE4VkxVcGtXNThTU09pNm0yZElGaTVxcUNyZHU0d0s3cENHcW1jQi1mNXBjRjgxUDhPMkhPS2NGWHhaRXRlM214MHpRU1JFcWN5UUJYNWIybmVRQ3VTSG5xd1VOMzZkNE54SG5R0gHPAUFVX3lxTFBZNjBsT2I3Snl4NWN5ZVEydTliaGNva0xHNzQ5Q2RPMHl0OUJmR0VhN3J6b3dqNktMVDhhYUhIRHgxTGZQd2hpUWJfS0NjbUlKb3REZXVHWUpETWdZd1hHa3Nxb093aUpEYmRud3k1TVFJWlB5SUdIUEdXd0t3UWtqU1FZdnVYdnJwaW40N0dSMFFYT1h4ZDNtcFpya3BOUTJQTDhMam9qNVhYcTZyejdWc2JLb29aT1RuS29vMHZDMUNlZnJ3Z2pGZk9VTG9kdw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzl1QUZCMmRVWjRDWU91eWlXMnJ6d2lVTkZ6YUh2M1M4Z05reGxRZm9KNlhYblhYejZjVHpqSy1tcFA0dGwtMGRHU214eUNuSFpiYWdzRmtBNHNHdHMzbElzYWktSXE4VkxVcGtXNThTU09pNm0yZElGaTVxcUNyZHU0d0s3cENHcW1jQi1mNXBjRjgxUDhPMkhPS2NGWHhaRXRlM214MHpRU1JFcWN5UUJYNWIybmVRQ3VTSG5xd1VOMzZkNE54SG5R0gHPAUFVX3lxTFBZNjBsT2I3Snl4NWN5ZVEydTliaGNva0xHNzQ5Q2RPMHl0OUJmR0VhN3J6b3dqNktMVDhhYUhIRHgxTGZQd2hpUWJfS0NjbUlKb3REZXVHWUpETWdZd1hHa3Nxb093aUpEYmRud3k1TVFJWlB5SUdIUEdXd0t3UWtqU1FZdnVYdnJwaW40N0dSMFFYT1h4ZDNtcFpya3BOUTJQTDhMam9qNVhYcTZyejdWc2JLb29aT1RuS29vMHZDMUNlZnJ3Z2pGZk9VTG9kdw?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T13:31:20Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-bordeaux",
-          "name_zh": "波尔多",
-          "name_en": "Bordeaux",
-          "matched": "Bordeaux"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "吉伦特省官员计划成立一家价值2000万欧元的土地公司，以重塑波尔多的葡萄园 - Vinetur",
-      "excerpt_zh": "吉伦特省官员计划成立一家价值 2000 万欧元的土地公司，以重塑波尔多葡萄园 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：吉伦特省官员计划成立一家价值2000万欧元的土地公司，以重塑波尔多的葡萄园 - Vinetur\n吉伦特省官员计划成立一家价值 2000 万欧元的土地公司，以重塑波尔多葡萄园 Vinetur\n（发布时间 2026-12-30 · 涉及 波尔多）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：波尔多。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-9ed6715044826e44",
@@ -1772,28 +1656,6 @@
       "sample": false,
       "title_zh": "The wine trade trains palates. It should train decisions too. - The-Buyer.net",
       "summary_zh": "【内容摘要】据The-Buyer.net报道：The wine trade trains palates. It should train decisions too. - The-Buyer.net\nThe wine trade trains palates. It should train decisions too. The-Buyer.net\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-4dd42683fa9cab69",
-      "content_hash": "4dd42683fa9cab694135b789536596f78c64ea6f00e9f303352cdd8e40e26c16",
-      "source_id": "src-gnews-japan-wine",
-      "publisher": "Food & Wine",
-      "title": "3 Bright Lemon Cocktails to Get You Through the Rest of Winter - Food & Wine",
-      "summary_excerpt": "3 Bright Lemon Cocktails to Get You Through the Rest of Winter Food & Wine",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxWEV2TXBST3pESHB0Yk5ERzNhcGJzVHBWOVdocW11N2FzNW1Pc2FOZV9zbndzS21laG4wTTdjMGY0cUhjM1hWaXY2cFpnODNGQ2owb3ZFRHRqal9ydlVLSURUaWlGWDhKOVdYVHl0VVo?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxWEV2TXBST3pESHB0Yk5ERzNhcGJzVHBWOVdocW11N2FzNW1Pc2FOZV9zbndzS21laG4wTTdjMGY0cUhjM1hWaXY2cFpnODNGQ2owb3ZFRHRqal9ydlVLSURUaWlGWDhKOVdYVHl0VVo?oc=5",
-      "event_at": null,
-      "event_at_confidence": "seasonal-only",
-      "published_at": "2026-12-30T11:30:00Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "3款清新柠檬鸡尾酒，陪您度过余下的寒冬 - 美食与葡萄酒",
-      "excerpt_zh": "3款清新柠檬鸡尾酒，陪你度过余下的寒冬美食与美酒",
-      "summary_zh": "【内容摘要】据Food & Wine报道：3款清新柠檬鸡尾酒，陪您度过余下的寒冬 - 美食与葡萄酒\n3款清新柠檬鸡尾酒，陪你度过余下的寒冬美食与美酒\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-9c953b74a550772d",
@@ -2781,35 +2643,6 @@
       "summary_zh": "【内容摘要】据BeverageDaily.com报道：新饮品上市：Buzzed Beans、Cook's Champagne、SOFTY等 - BeverageDaily.com\n新饮品上市：Buzzed Beans、Cook's Champagne、SOFTY等 BeverageDaily.com\n（发布时间 2026-12-30 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-75f2af2730e1a40b",
-      "content_hash": "75f2af2730e1a40b91ae4b3cfd9adb9d354d2ab0036e1859f23738f0661be708",
-      "source_id": "src-gnews-champagne",
-      "publisher": "Modesto Bee",
-      "title": "Is expensive champagne really worth it? Here's what wine experts say - Modesto Bee",
-      "summary_excerpt": "Is expensive champagne really worth it? Here's what wine experts say Modesto Bee",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tM2JpenR4WVEwNDFnVi1LREZ2SVhCVHc2ZHZJSGc0cDFuR1dZakhTSlJVMUZKUGU5b3JSNmRQVng0M0E0MTNnNnJCN21hdkIxUWpVbkpFQ0hlY3VKRXdkU1M3c3FSVFFIdVczUFJkTUZOdTNpdXpzbDZvOA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tM2JpenR4WVEwNDFnVi1LREZ2SVhCVHc2ZHZJSGc0cDFuR1dZakhTSlJVMUZKUGU5b3JSNmRQVng0M0E0MTNnNnJCN21hdkIxUWpVbkpFQ0hlY3VKRXdkU1M3c3FSVFFIdVczUFJkTUZOdTNpdXpzbDZvOA?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T06:51:06Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-champagne",
-          "name_zh": "香槟",
-          "name_en": "Champagne",
-          "matched": "Champagne"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "昂贵的香槟真的物有所值吗？葡萄酒专家这样说——《莫德斯托蜜蜂报》",
-      "excerpt_zh": "昂贵的香槟真的物有所值吗？以下是葡萄酒专家们的看法《莫德斯托蜜蜂报》",
-      "summary_zh": "【内容摘要】据Modesto Bee报道：昂贵的香槟真的物有所值吗？葡萄酒专家这样说——《莫德斯托蜜蜂报》\n昂贵的香槟真的物有所值吗？以下是葡萄酒专家们的看法《莫德斯托蜜蜂报》\n（发布时间 2026-12-30 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-583c9df2770b7314",
       "content_hash": "583c9df2770b7314a6755cfe3e8590bd0de8a5416949a34075bd671e26d7c651",
       "source_id": "src-gnews-burgundy",
@@ -2900,35 +2733,6 @@
       "title_zh": "Gaffy & Neal 莫宁顿半岛“半岛”霞多丽 2025",
       "excerpt_zh": "M.P. 热情奔放、华丽张扬，而“半岛”则略显内敛和精致，尚未真正向我们展示其全部风采——但它目前所呈现的已经堪称出色。香气特征与 M.P 相似（柠檬、青柠、油桃、茉莉花、海浪气息）。",
       "summary_zh": "【内容摘要】据Wine Pilot报道：Gaffy & Neal 莫宁顿半岛“半岛”霞多丽 2025\nM.P. 热情奔放、华丽张扬，而“半岛”则略显内敛和精致，尚未真正向我们展示其全部风采——但它目前所呈现的已经堪称出色。香气特征与 M.P 相似（柠檬、青柠、油桃、茉莉花、海浪气息）。\n（发布时间 2026-12-30 · 涉及 莫宁顿半岛、美国）\n\n【uWine 专业分析】来源背景：Wine Pilot 发布的行业报道线索，引用前需核对原文。 涉及国家：莫宁顿半岛, 美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-ba93f598094c3d08",
-      "content_hash": "ba93f598094c3d08daf6b8d0684acb4b9271cfef23aabf7e96f9d10b973c86a5",
-      "source_id": "src-gnews-champagne",
-      "publisher": "Yahoo",
-      "title": "Champagne myths: That spoon in the bottle does nothing, experts say - Yahoo",
-      "summary_excerpt": "Champagne myths: That spoon in the bottle does nothing, experts say Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOblIzYzd6aGJEVFJTY1k3YjNhSUU5enYtaGtOSjZqVEM1WGQ5WlRhWXM4UDlXUkFwaTRYMm4zODBKREVldm9tSEIweXROSy1FU2RMQ0YzZkU3QVUwOUphZVRHWV9Fa09GYVQ1WGdoNHpRZ2lNMXdvWGxBWmcwRHdmZERZYVpRbjg0X1BuZmFSY01MbWdvdm5rX01Nd3dwQ1doTUE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOblIzYzd6aGJEVFJTY1k3YjNhSUU5enYtaGtOSjZqVEM1WGQ5WlRhWXM4UDlXUkFwaTRYMm4zODBKREVldm9tSEIweXROSy1FU2RMQ0YzZkU3QVUwOUphZVRHWV9Fa09GYVQ1WGdoNHpRZ2lNMXdvWGxBWmcwRHdmZERZYVpRbjg0X1BuZmFSY01MbWdvdm5rX01Nd3dwQ1doTUE?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T05:03:00Z",
-      "captured_at": "2026-12-30T06:19:20Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-champagne",
-          "name_zh": "香槟",
-          "name_en": "Champagne",
-          "matched": "Champagne"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "香槟迷思：专家表示，瓶子里的勺子毫无用处 - Yahoo",
-      "excerpt_zh": "香槟迷思：专家表示，瓶子里的勺子毫无作用——雅虎",
-      "summary_zh": "【内容摘要】据Yahoo报道：香槟迷思：专家表示，瓶子里的勺子毫无用处 - Yahoo\n香槟迷思：专家表示，瓶子里的勺子毫无作用——雅虎\n（发布时间 2026-12-30 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-7faffe9c7d15c205",
@@ -3233,101 +3037,6 @@
       "summary_zh": "【内容摘要】据华夏酒报报道：仁怀酒庄集群入选文旅品牌案例 - 华夏酒报\n仁怀酒庄集群入选文旅品牌案例 华夏酒报\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-ac4f6323c3e07741",
-      "content_hash": "ac4f6323c3e0774155ff775c1bd7acc531b70ec7ba9beddaeba89f340b09c110",
-      "source_id": "src-gnews-wine-awards",
-      "publisher": "Great British Life",
-      "title": "Lyme Bay Winery looks to an earlier harvest after an award-winning 2026 year - Great British Life",
-      "summary_excerpt": "Lyme Bay Winery looks to an earlier harvest after an award-winning 2026 year Great British Life",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUmFoc2VReUF6MWs4c21GTFZzQVQ4QXMxSUo2OXVnX2taMGdTU0tsTkxoam1zLVEyQTVfbmJoR01WbnJ1TlBHVTZiQ2lhSUh3XzNuTEdIQzJhYlVEWHdFaEpKRTVXLTB5dGtndDVrVTNCWWlEMTItTUR0ckFBUUozYUtiX0p5ZHpGLTJXczU0OUhyYU11OTVtOG9FRTNZZ2hvUzh2MHU5VGhzeklm?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUmFoc2VReUF6MWs4c21GTFZzQVQ4QXMxSUo2OXVnX2taMGdTU0tsTkxoam1zLVEyQTVfbmJoR01WbnJ1TlBHVTZiQ2lhSUh3XzNuTEdIQzJhYlVEWHdFaEpKRTVXLTB5dGtndDVrVTNCWWlEMTItTUR0ckFBUUozYUtiX0p5ZHpGLTJXczU0OUhyYU11OTVtOG9FRTNZZ2hvUzh2MHU5VGhzeklm?oc=5",
-      "event_at": null,
-      "event_at_confidence": "seasonal-only",
-      "published_at": "2026-12-30T00:30:00Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-uk",
-          "name_zh": "英国",
-          "name_en": "United Kingdom",
-          "matched": "British"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "莱姆湾酒庄在屡获殊荣的 2023 年之后，有望提前收获 - Great British Life",
-      "excerpt_zh": "在屡获殊荣的2026年份之后，莱姆湾酒庄期待更早的收获《英国生活》",
-      "summary_zh": "【内容摘要】据Great British Life报道：莱姆湾酒庄在屡获殊荣的 2023 年之后，有望提前收获 - Great British Life\n在屡获殊荣的2026年份之后，莱姆湾酒庄期待更早的收获《英国生活》\n（发布时间 2026-12-30 · 涉及 英国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：英国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-8c582f1c3b6e6483",
-      "content_hash": "8c582f1c3b6e64831b3abfad07cd2d425791ba157718ebfd3e0171e4665e15bf",
-      "source_id": "src-gnews-wine-harvest",
-      "publisher": "Midweek Herald",
-      "title": "East Devon winery celebrates 2026 success and prepares for its next chapter - Midweek Herald",
-      "summary_excerpt": "East Devon winery celebrates 2026 success and prepares for its next chapter Midweek Herald",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTzF2QWl2RmJvNXp1Mnp0dm1IOHhjRERSa2JEYnE3YmlxTUF5RHNSUU0zbmZ4QzFCNlhlX1lGMmdPLXp1eXN0c3hwTVFLUnhiZk5QSThHTXdSdmVCMWRCYklCX0pHOEhKb1RLUzloM1RwS0hvTFgtN05sN2kzRjdtNUo5dm5LSlhWNUoxMjlLVDdTdjVqZzZNRHVn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTzF2QWl2RmJvNXp1Mnp0dm1IOHhjRERSa2JEYnE3YmlxTUF5RHNSUU0zbmZ4QzFCNlhlX1lGMmdPLXp1eXN0c3hwTVFLUnhiZk5QSThHTXdSdmVCMWRCYklCX0pHOEhKb1RLUzloM1RwS0hvTFgtN05sN2kzRjdtNUo5dm5LSlhWNUoxMjlLVDdTdjVqZzZNRHVn?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T00:30:00Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "东德文酒庄庆祝 2026 年的成功，并为下一个篇章做好准备 - 《周中先驱报》",
-      "excerpt_zh": "东德文酒庄庆祝 2026 年的成功，并为下一篇章做好准备《Midweek Herald》",
-      "summary_zh": "【内容摘要】据Midweek Herald报道：东德文酒庄庆祝 2026 年的成功，并为下一个篇章做好准备 - 《周中先驱报》\n东德文酒庄庆祝 2026 年的成功，并为下一篇章做好准备《Midweek Herald》\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-4a90357dbcdf453a",
-      "content_hash": "4a90357dbcdf453a432864d1e04fb61209b3ccaa8bdfeab628de4b8f018067cf",
-      "source_id": "src-gnews-wine-awards",
-      "publisher": "Sidmouth Herald",
-      "title": "Hot summer brings an early harvest and new ambitions for Lyme Bay Winery - Sidmouth Herald",
-      "summary_excerpt": "Hot summer brings an early harvest and new ambitions for Lyme Bay Winery Sidmouth Herald",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYU5aakZucTF3Z01BRkN1RHNJcDFVSFRYRE5zQkhUN2JWNW5XMTNOYjBDZXVTR1prMDg2VlNPRk1xTHFscUdGTy1LeDE3SzZzdF8yZnNIOGV1UnR6ejNheFJrQkNjcWlUdHF5OXpiYUcxOXBudTZ0U1ptQmtvbjI5RUg5eGhkXzB1d0poNWRpYkJRbG1RdVVtY3ZfOA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYU5aakZucTF3Z01BRkN1RHNJcDFVSFRYRE5zQkhUN2JWNW5XMTNOYjBDZXVTR1prMDg2VlNPRk1xTHFscUdGTy1LeDE3SzZzdF8yZnNIOGV1UnR6ejNheFJrQkNjcWlUdHF5OXpiYUcxOXBudTZ0U1ptQmtvbjI5RUg5eGhkXzB1d0poNWRpYkJRbG1RdVVtY3ZfOA?oc=5",
-      "event_at": null,
-      "event_at_confidence": "seasonal-only",
-      "published_at": "2026-12-30T00:30:00Z",
-      "captured_at": "2026-12-30T06:19:20Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "炎热的夏季让莱姆湾酒庄提前收获，并激发了新的雄心壮志 - Sidmouth Herald",
-      "excerpt_zh": "炎热的夏季带来早熟的葡萄和莱姆湾酒庄的新目标《锡德茅斯先驱报》",
-      "summary_zh": "【内容摘要】据Sidmouth Herald报道：炎热的夏季让莱姆湾酒庄提前收获，并激发了新的雄心壮志 - Sidmouth Herald\n炎热的夏季带来早熟的葡萄和莱姆湾酒庄的新目标《锡德茅斯先驱报》\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-07f97f504c167f2c",
-      "content_hash": "07f97f504c167f2cd1084b11d7f56f16c01bd34d183a11f4a67a7853e6259c68",
-      "source_id": "src-gnews-us-wine",
-      "publisher": "NorthBay biz",
-      "title": "Meet the Winemaker Matt Taylor Mascarin Wines - NorthBay biz",
-      "summary_excerpt": "Meet the Winemaker Matt Taylor Mascarin Wines NorthBay biz",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObkZLV1JWdndDUTY4c2FZTk92RXR1Y19NeXgyb053RGdoV3U3TmVzYjZKZ214WEZpeW5KeHFYQURNbmcxSmMzaW1ZOTRRTWxtd0xaSHdlUXNTVE9LdFQ5NGpMWDNhdlU3RGxRNGNINU44bjAxTlQzQUYxYlRjTmUyM3FYS3hkYThQX2tqdnN30gGTAUFVX3lxTE8tNGZwUmFhbEswUFRTRVNSY1lTWUZjTllWeW51YzNReVdhb3JyTFN4WDd2T2lWanphNF9KWkFOVF9qbWhWZloydFpua0t1YllUajU2ak9pb2pKU1RQS1ZsbTBNVk5TUjQyWlpQN1JWdWVlcmxtS1lxUXpDTC1YX2dhaWNtZkxWRzdDS0FLVFNKb3Rtaw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObkZLV1JWdndDUTY4c2FZTk92RXR1Y19NeXgyb053RGdoV3U3TmVzYjZKZ214WEZpeW5KeHFYQURNbmcxSmMzaW1ZOTRRTWxtd0xaSHdlUXNTVE9LdFQ5NGpMWDNhdlU3RGxRNGNINU44bjAxTlQzQUYxYlRjTmUyM3FYS3hkYThQX2tqdnN30gGTAUFVX3lxTE8tNGZwUmFhbEswUFRTRVNSY1lTWUZjTllWeW51YzNReVdhb3JyTFN4WDd2T2lWanphNF9KWkFOVF9qbWhWZloydFpua0t1YllUajU2ak9pb2pKU1RQS1ZsbTBNVk5TUjQyWlpQN1JWdWVlcmxtS1lxUXpDTC1YX2dhaWNtZkxWRzdDS0FLVFNKb3Rtaw?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T00:29:37Z",
-      "captured_at": "2026-12-30T06:19:20Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "认识酿酒师 Matt Taylor Mascarin Wines - NorthBay biz",
-      "excerpt_zh": "认识酿酒师 Matt Taylor Mascarin Wines NorthBay biz",
-      "summary_zh": "【内容摘要】据NorthBay biz报道：认识酿酒师 Matt Taylor Mascarin Wines - NorthBay biz\n认识酿酒师 Matt Taylor Mascarin Wines NorthBay biz\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-bfe7a529a2e4b928",
       "content_hash": "bfe7a529a2e4b928472d61d7ba43b67c0db05bce31284478b4a2d963c3d93d3a",
       "source_id": "src-gnews-australia-wine",
@@ -3449,49 +3158,6 @@
       "sample": false,
       "title_zh": "Okanagan wine producer wants end to retaliatory tariffs against the U.S. - Business in Vancouver",
       "summary_zh": "【内容摘要】据Business in Vancouver报道：Okanagan wine producer wants end to retaliatory tariffs against the U.S. - Business in Vancouver\nOkanagan wine producer wants end to retaliatory tariffs against the U.S. Business in Vancouver\n（发布时间 2026-12-29 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-c1339f03c6f9a1db",
-      "content_hash": "c1339f03c6f9a1db6a50cbd1fadc4661f9d44d5f809bd77da855657ca8aa9241",
-      "source_id": "src-gnews-nz-wine",
-      "publisher": "Vinetur",
-      "title": "Oregon’s Craft Brewery Count Falls Below 300 for the First Time Since 2018 - Vinetur",
-      "summary_excerpt": "Oregon’s Craft Brewery Count Falls Below 300 for the First Time Since 2018 Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzRfWjQyU1NRUlAwZk9weFdGN0tWUzJ6aWZGSzV4NkRNRkNEOG55Z0dwaWhtY1BJQlkxc2paZ2VsbzhsbENqQ0FEQXpRQ19VVGdXejM2UllIZTlTZ0hETzJnRmJ6ZEZ5N01GODg4elRLQzY4VnJDTDhKNFJ1dndJWlFmcEFTRHpfNzJYcVZFQlZQejB6cW1QaTdrdE9xaHdUXy1sUFhMS3hEOV92UjZlTE9qcm1iTnA1cEhMbdIBwgFBVV95cUxOWFllSkFIaHpjRmRtZDNuVHp4VjNHUkE5ZTlWUkRlQm16QkFackFuLW1qbFVzVFVBRDA5VlRNRHE0bUdwRUpaWEg0X24tVVU5UjZEOXZ4QW1xaTFmMWFybFdmRGZncHVPNlJ6RW52OUktZENNRk85YXFwOWo4ZkpOakJpYzZ5bVhIaldOa3ljVzBhX2hJRlhScDZsYXRhay05aHVKR0lnUVVWS3NtSlhjU2RYVG9ueFE0Wkhpc1ZwMnNDZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzRfWjQyU1NRUlAwZk9weFdGN0tWUzJ6aWZGSzV4NkRNRkNEOG55Z0dwaWhtY1BJQlkxc2paZ2VsbzhsbENqQ0FEQXpRQ19VVGdXejM2UllIZTlTZ0hETzJnRmJ6ZEZ5N01GODg4elRLQzY4VnJDTDhKNFJ1dndJWlFmcEFTRHpfNzJYcVZFQlZQejB6cW1QaTdrdE9xaHdUXy1sUFhMS3hEOV92UjZlTE9qcm1iTnA1cEhMbdIBwgFBVV95cUxOWFllSkFIaHpjRmRtZDNuVHp4VjNHUkE5ZTlWUkRlQm16QkFackFuLW1qbFVzVFVBRDA5VlRNRHE0bUdwRUpaWEg0X24tVVU5UjZEOXZ4QW1xaTFmMWFybFdmRGZncHVPNlJ6RW52OUktZENNRk85YXFwOWo4ZkpOakJpYzZ5bVhIaldOa3ljVzBhX2hJRlhScDZsYXRhay05aHVKR0lnUVVWS3NtSlhjU2RYVG9ueFE0Wkhpc1ZwMnNDZw?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T21:31:42Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "Oregon’s Craft Brewery Count Falls Below 300 for the First Time Since 2018 - Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：Oregon’s Craft Brewery Count Falls Below 300 for the First Time Since 2018 - Vinetur\nOregon’s Craft Brewery Count Falls Below 300 for the First Time Since 2018 Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-0e2f055d29ee017b",
-      "content_hash": "0e2f055d29ee017bff8a7e70f8e228133142a9fcfc58fc1e54c5d1c312401e4b",
-      "source_id": "src-gnews-nz-wine",
-      "publisher": "Vinetur",
-      "title": "Kazakhstan Will Require Digital Tracking Codes on Beer Cans Starting Jan. 1 - Vinetur",
-      "summary_excerpt": "Kazakhstan Will Require Digital Tracking Codes on Beer Cans Starting Jan. 1 Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb09kWFdiX3JzXzN3bmdNNnRUTGJvNHc2RTI0OVM4Q3pPRGd5Nkc4dV9BZjNQcC1OZ2dyb2pfRzBCVUFVQ0ZVT1g3MlRWS01XbjUtczhoeDhKNGppNzYtLWNYUXJkOU44UzF3MnoydXBPSnNzTlZrd1U4RXlBdVhsQ1hiM2xkWmNxdUY4VEoxRWl4Q0NUblZoTmcteEtmOGZMOTRuUTU0RHJRemlzcG9SZXh4aTR6RkFDcVAzSEd30gHDAUFVX3lxTE1hRk1FLUN0VFdCQkJhMklsWUpfUnQ5TmRyZ0xaeWx4Mk5xN2J4bExrZ0tPZVZVd3V6LW9tMThBcVFnZjNVeTBMUmNjT04ybHVfYm8wUW1nMUQ5eXlZYnFjX0ZJeHlVb1lRbzJhQy1HRGFjN2FPMDFpQVpsNG01ZmNSNVd2dTAzNS1JZ2VmbDViLTJpR0ttN1NjbFpveUo2OXRSTWZLcHUzUEMzOHpDNnpreF85eXFpS1lKVDA1SjJOdXdaWQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb09kWFdiX3JzXzN3bmdNNnRUTGJvNHc2RTI0OVM4Q3pPRGd5Nkc4dV9BZjNQcC1OZ2dyb2pfRzBCVUFVQ0ZVT1g3MlRWS01XbjUtczhoeDhKNGppNzYtLWNYUXJkOU44UzF3MnoydXBPSnNzTlZrd1U4RXlBdVhsQ1hiM2xkWmNxdUY4VEoxRWl4Q0NUblZoTmcteEtmOGZMOTRuUTU0RHJRemlzcG9SZXh4aTR6RkFDcVAzSEd30gHDAUFVX3lxTE1hRk1FLUN0VFdCQkJhMklsWUpfUnQ5TmRyZ0xaeWx4Mk5xN2J4bExrZ0tPZVZVd3V6LW9tMThBcVFnZjNVeTBMUmNjT04ybHVfYm8wUW1nMUQ5eXlZYnFjX0ZJeHlVb1lRbzJhQy1HRGFjN2FPMDFpQVpsNG01ZmNSNVd2dTAzNS1JZ2VmbDViLTJpR0ttN1NjbFpveUo2OXRSTWZLcHUzUEMzOHpDNnpreF85eXFpS1lKVDA1SjJOdXdaWQ?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T21:31:42Z",
-      "captured_at": "2026-12-30T16:58:55Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "哈萨克斯坦将于 1 月 1 日起要求在啤酒罐上加贴数字追溯码 - Vinetur",
-      "excerpt_zh": "哈萨克斯坦将从1月1日起要求在啤酒罐上加贴数字追踪码 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：哈萨克斯坦将于 1 月 1 日起要求在啤酒罐上加贴数字追溯码 - Vinetur\n哈萨克斯坦将从1月1日起要求在啤酒罐上加贴数字追踪码 Vinetur\n（发布时间 2026-12-29）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-19cece09c29567a6",

@@ -4171,34 +4171,6 @@
       "summary_zh": "【内容摘要】据Pan African Visions报道：DUTY ZERO by cdf与VinoBuzz在香港国际机场推出人工智能葡萄酒服务 - 非洲泛览\ncdf免税店与VinoBuzz在香港国际机场推出人工智能葡萄酒服务 Pan African Visions\n（发布时间 2026-12-24）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-7886357ed07bf376",
-      "content_hash": "7886357ed07bf37690c192e4413bc42ae78676ca430ca8d79cd0f0e94ed79f13",
-      "source_id": "src-gnews-wine-climate",
-      "publisher": "Geelong Independent",
-      "title": "Discover the best of Australian summer wines - Geelong Independent",
-      "summary_excerpt": "Discover the best of Australian summer wines Geelong Independent",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTUV5a0w4X2NHUVlIaHgyazhBa3ptSUEyNW0yT2Q2ZmxSODRLSXFSc25scm03Uk1VNEdtSmY2cmRwTnZuSkhaclZfcDZUMW5wTmpfMHlLWHJua0JhSWdxYUZtcmFTTDlVZk1adWgwNzZ5MmM3dDA0Y0pkaV9vOENSQk5kdHJ4Q0ctUUJtZGt3eWRmb1NCUTZwNG90MHN6dmNxS1g1X2NRdjRlMlpQcnlBblRhZlZjYy10?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTUV5a0w4X2NHUVlIaHgyazhBa3ptSUEyNW0yT2Q2ZmxSODRLSXFSc25scm03Uk1VNEdtSmY2cmRwTnZuSkhaclZfcDZUMW5wTmpfMHlLWHJua0JhSWdxYUZtcmFTTDlVZk1adWgwNzZ5MmM3dDA0Y0pkaV9vOENSQk5kdHJ4Q0ctUUJtZGt3eWRmb1NCUTZwNG90MHN6dmNxS1g1X2NRdjRlMlpQcnlBblRhZlZjYy10?oc=5",
-      "event_at": null,
-      "event_at_confidence": "seasonal-only",
-      "published_at": "2026-12-24T00:00:41Z",
-      "captured_at": "2026-12-25T16:37:01Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-australia",
-          "name_zh": "澳大利亚",
-          "name_en": "Australia",
-          "matched": "Australian"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "Discover the best of Australian summer wines - Geelong Independent",
-      "summary_zh": "【内容摘要】据Geelong Independent报道：Discover the best of Australian summer wines - Geelong Independent\nDiscover the best of Australian summer wines Geelong Independent\n（发布时间 2026-12-24 · 涉及 澳大利亚）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：澳大利亚。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-75368fc0ecdaf1ee",
       "content_hash": "75368fc0ecdaf1ee11c8a181bc549889e46dffe6ddd783f0223098665d50d495",
       "source_id": "src-gnews-us-wine",
