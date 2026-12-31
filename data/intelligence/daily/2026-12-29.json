@@ -1554,35 +1554,6 @@
       "summary_zh": "【内容摘要】据The Napa Valley Register报道：Napa County Farm Bureau named California’s 2026 County of the Year - The Napa Valley Register\nNapa County Farm Bureau named California’s 2026 County of the Year The Napa Valley Register\n（发布时间 2026-12-29 · 涉及 纳帕谷、加利福尼\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷, 加利福尼亚。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-d16542043b617522",
-      "content_hash": "d16542043b617522319a5f5717821abf41733ca0160c08c575be87e3645edf6b",
-      "source_id": "src-gnews-us-wine",
-      "publisher": "The Napa Valley Register",
-      "title": "Discovery of devastating vineyard pest in Napa shakes up wine industry - The Napa Valley Register",
-      "summary_excerpt": "Discovery of devastating vineyard pest in Napa shakes up wine industry The Napa Valley Register",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamU5Q1FGT3lJbEFsZ005V3JtTy12Sm04ZlU4Zl8xUEtFd2NNZGFLZTlCZm9rdE9TcW12WDhIUFA3SERad1ZaeHVGM09QU1hGdzFCOWNOYkdBRzdMSFV1NWs0ZlU1UmgxNE9aRnZSa1NURWxIbVJsUjFWQ3NpYWpVRU40SlFLOXRKSVVkd29TMWpWZ0hLRjlxRGJ6bHNraW9kVl9pQVUxdy01MDV4bXJ0TkZfT2pfSFBHbXdzUzZHUXAwXzZTSkRNdEZTeFpNZzI5UXc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamU5Q1FGT3lJbEFsZ005V3JtTy12Sm04ZlU4Zl8xUEtFd2NNZGFLZTlCZm9rdE9TcW12WDhIUFA3SERad1ZaeHVGM09QU1hGdzFCOWNOYkdBRzdMSFV1NWs0ZlU1UmgxNE9aRnZSa1NURWxIbVJsUjFWQ3NpYWpVRU40SlFLOXRKSVVkd29TMWpWZ0hLRjlxRGJ6bHNraW9kVl9pQVUxdy01MDV4bXJ0TkZfT2pfSFBHbXdzUzZHUXAwXzZTSkRNdEZTeFpNZzI5UXc?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-29T15:00:00Z",
-      "captured_at": "2026-12-29T17:14:33Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-napa-valley",
-          "name_zh": "纳帕谷",
-          "name_en": "Napa Valley",
-          "matched": "Napa Valley"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "纳帕发现毁灭性葡萄园害虫，震动葡萄酒行业 - 《纳帕谷纪事报》",
-      "excerpt_zh": "纳帕发现毁灭性葡萄园害虫，震动葡萄酒行业《纳帕谷纪事报》",
-      "summary_zh": "【内容摘要】据The Napa Valley Register报道：纳帕发现毁灭性葡萄园害虫，震动葡萄酒行业 - 《纳帕谷纪事报》\n纳帕发现毁灭性葡萄园害虫，震动葡萄酒行业《纳帕谷纪事报》\n（发布时间 2026-12-29 · 涉及 纳帕谷）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：纳帕谷。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-c27c827725df315e",
       "content_hash": "c27c827725df315ea0379f528a2332c0930b82738fd65a7300bc2d279dd4d3a9",
       "source_id": "src-winemag",

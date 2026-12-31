@@ -1,107 +1,109 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "recommended": [
     {
-      "item_id": "intel-42cc734faf60b4db",
-      "title": "Piccini compra cantina di Montalcino da Prosit. Dal Brunello al Prosecco, le acquisizioni del gruppo",
-      "title_zh": "皮奇尼集团从Prosit手中收购蒙塔奇诺酒庄。从布鲁奈罗到普罗塞克，集团的收购行动",
-      "publisher": "WineMag Italia",
+      "item_id": "intel-69eeabc0c31e94a3",
+      "title": "20 Best Wedding Venues in New Zealand for 2027 as Dream Destination Weddings Head to Vineyards and Mountains - International Business Times Australia",
+      "title_zh": "2027年新西兰20大最佳婚礼场地：梦想中的目的地婚礼将移师葡萄园和山脉——《国际财经时报》澳大利亚版",
+      "publisher": "International Business Times Australia",
       "grade": "D",
       "score": 50,
-      "url": "https://www.winemag.it/piccini-cantina-montalcino-prosit-acquisizioni/"
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DYVNZZ2ZrbE1vZWdQR0Uzd3U5MGc2TXNINldaVmRjWExLRnZpSEVwWlB6WkUzZjMtaGpvYlNvTXRBa0NOUy1FOTR0amxBOWhjSHhfa2tORWc3b1JUQl9JOFAtYS03Z0UtRVdpMWVEVGM4TXgtS1JQR1hISQ?oc=5"
     },
     {
-      "item_id": "intel-db42b2356214499a",
-      "title": "Pizzini Il Barone 2023",
-      "title_zh": "皮齐尼酒庄男爵葡萄酒 2023",
-      "publisher": "Wine Pilot",
+      "item_id": "intel-07345f130518d08d",
+      "title": "How To Make A Pear Hugo Spritz, Which Will Have You Skipping The Champagne For New Year's Eve - Chip Chick",
+      "title_zh": "如何调制梨子雨果气泡酒，让您在除夕夜舍弃香槟——Chip Chick",
+      "publisher": "Chip Chick",
+      "grade": "D",
+      "score": 49,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Gd0JSbG8ydU9EdkFrRW1BeEw1al83VTk3bU9pNDNBeDBUdDI4ZkVIVW9UUFpPQUJfZFROaWNUU3NwYjNDWi1pWGJHTnJrRXNudjFOd3VYc2I4UGY1T0E?oc=5"
+    },
+    {
+      "item_id": "intel-1accc4d24bf5bed3",
+      "title": "Spain Ranks Third With 609 Active Wine Importers in the United States - Vinetur",
+      "title_zh": "西班牙以609家活跃葡萄酒进口商的规模位居美国第三——Vinetur",
+      "publisher": "Vinetur",
+      "grade": "D",
+      "score": 49,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzVyRkFva21rY3BQbjIxRjVvb2M2bWQtQTdTeENyY0stRFYwQWoyT3FZT1VSdTlsbnhvMU81ekJOYnRDc1lqZ0h5bVpWUFdoVTR3U2F2YkNCaW1JVWRyQlFsY1R2amRPMWlJZlg1UUtHSkVTaF92VDFCSzMzM0pIRzZSVGU1XzVYX3Z1SFJQaFZzN21zMjVWRWpYMkM2RlRTbmVjWUNVT3IyZENwVUFzcEVRTENwdkXSAbwBQVVfeXFMTXBUTTZwUWRfRW5xNERtUVVaMTNSazlBcmltMWJtdmEyTzhfWE5PX0pjb2tTaTdFd0NzV09sZmRiWVd5TWpwMTg0THZyQ1JkeXNXQ2JTeTRRTUs2RFRpSnFsQTlEWEhxMHVPVVlmaktMbi1USWFqWUpxV05vLVY0dnFkOGJjVnFaMGw0UFNpM2ZvQXRqckZ4cGstNTlBazlMQ1k0RDRKUldOeDl3WjlVWUxRdXpCNVZraUZnUDQ?oc=5"
+    },
+    {
+      "item_id": "intel-585fee4cbddb5e32",
+      "title": "Orders for Japanese and Korean Restaurants on China’s Douyin Rose 115% in December - Vinetur",
+      "title_zh": "12月中国抖音上的日韩餐厅订单量增长115% - Vinetur",
+      "publisher": "Vinetur",
+      "grade": "D",
+      "score": 49,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRi1GcXcxU2tfTnZMTWxxMkduZmFkeWhyS3ZSVi0yamNjeVkyek9peTZibGI4eU11dWh4dm91bEVnVXRVYTVUa0FhUUdJQktPbGhlN3BRWXZ1RHM5Y0NlNlIzM1RuaURGQ2lhNzJwckZKal9MaE9BN2JtdTVKSnlzVnQ3eHVQaW03dlJLY2EyWjJwcXN2SFliMWlVdWxNOVlrUGxVTnFyOTRwMnZRaC1TSkE5M3Z3MW9lOUE4VGE3ejkwbC14QVHSAcsBQVVfeXFMTTFFaG5GNVFnaTc5VFZUZFhxM0lLTGtJdVpENVRyN0ZVVWxnck5aaGowbGEwcW1Eb2IyU3dFOFRORWZFYmpaSWFLSFRwRnc5MXNrMEpSR2F2TGhLN1MydTZNRVZsSHAtQWVza1FnSDloSDJnblhLaVhMeExkQUppRjBWUXNXQ2lVN0d0OGFldmt6bjJzdjNOQ0t0eGpsNVFGaE0zbHNYemVmUHowSjdOUDZabFdlT0wtaXpLZTZtUEFpRUJ3Vm82M1VPTmc?oc=5"
+    },
+    {
+      "item_id": "intel-31dff29e7e6a9272",
+      "title": "Languedoc-Roussillon Wine Council Approves Renaming the Region’s Wine Basin Sud de France - Vinetur",
+      "title_zh": "朗格多克-鲁西永葡萄酒委员会批准将该产区的葡萄酒产区更名为“南法” - Vinetur",
+      "publisher": "Vinetur",
+      "grade": "D",
+      "score": 49,
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLWM3Nmd0S2xCOC1kTUhIQXdCSF9uaXBPTERERU9qZDFmZ09sQ0Fkb3dqZmg5RmtoWEtuZHpZdGNYa3QxWTRTdkJ5Ty1FMGNOX0ltZC1KdUp0Y1FaX1pUSUU3NlBVcURkX1UtOUUwZ0k2VHVRa2dWM2Z4VzRXWktZYjY5WG5UYXh5V0xiSExzUHVpSGRLSFBDLVNTTmlIeTVBS2dwS24wR3JVLWNSMWY1MG5ZN28yZDl3cnpwb09ISjJzTFFPdzlubl9ZbEgwbjg30gHWAUFVX3lxTE1xZmFDQk9lcGJpWXRDaURWbHVVY2lmYWtkcVd3UFJuZW5vcTF6ODJhZmxPaFFnSUpjOVgwRnNJaGlFemY1eDViTEVNdHdweXlYWmExTWxqdFJsbjRaNHIyY0VWc2FzT1l3bTE5SEtnMFZ5WnNnWUxvTUkzV0s0RFNldkRqTXFnOTc4MUhBZHpGMzhTbkpBYUpRRjMxYnVuS09BeGZBME9vdVJ2ZTNCVzFDMkwxNGo4eER3VzNvUU4yZlhKWllIZGZCcDRfeWhIV2pMMS1NNWc?oc=5"
+    },
+    {
+      "item_id": "intel-ddaa5499b722dbe0",
+      "title": "Champagne's bubbles began as a weather mistake in France - Yahoo",
+      "title_zh": "香槟的气泡源于法国的一次天气失误 - 雅虎",
+      "publisher": "Yahoo",
+      "grade": "D",
+      "score": 49,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUlwcE5yWkNuVVpJLUNGeTY0SWo4Q1pzZ1FPcGVwU25TVVhHM3lJWEF0VGIzenNlUldaei1rWHh6SVVQcVNzLWpKUzlEMVRfY2ZHSFB6UUZKOG9FYXI2MXE1cFNuOXprbVUyM25yLUgzeXRIS3JRSV8zTkprTGJ2NFVsV2xVMkJBSnpKY2VhNlZFQV9GNER1Vm1RM3pMcTBiNzc0UkVUUGlDXzg?oc=5"
+    },
+    {
+      "item_id": "intel-312b5aa5d06f1163",
+      "title": "Is expensive champagne worth the extra money? What wine experts say - USA Today",
+      "title_zh": "昂贵的香槟是否物有所值？葡萄酒专家怎么说——《今日美国》",
+      "publisher": "USA Today",
+      "grade": "D",
+      "score": 49,
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUUdkbGoxTUVCMFBvWGJVU296ZEhoU2lVSHotbE1HM3cwdXB0WUNZek1Hc2paYzVIQ2QyMTFlLUhteV9GeklOc1EzVWdPeDl0LUlfcDJUOG1DMG9hbHhCMTJ4dmNGbUREd05iOXAtS3h1d2tYd2ZNbEh5MElVZEhZTkJzeXI1V25pb01CblUtLVN3VjFCSU5yVEtuQzcwUHFpWENoUHdGc29pam5zeENSYUttbUJIUUp5US1DdnhZcktxRGlCUEh0ZHFJeWFJemlqc1ZzTzBZSVhmNDF0Q2p3NDVubEhBaksxRE1rU1R6WmZ0OFBfdlJ3?oc=5"
+    },
+    {
+      "item_id": "intel-29bcb98d48153865",
+      "title": "20 Best Wedding Venues in Australia for 2027: Vineyards, Heritage Estates and Coastal Escapes Couples Love - International Business Times Australia",
+      "title_zh": "2027年澳大利亚20大最佳婚礼场地：情侣们喜爱的葡萄园、历史庄园和海滨胜地 - 《国际财经时报》澳大利亚版",
+      "publisher": "International Business Times Australia",
       "grade": "D",
       "score": 48,
-      "url": "https://winepilot.com/pizzini-il-barone-2023/"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43Sm9uc2ZyMnR3UWxrSmIwUFBxZEV0UDNlV09Pa1BRZmZxWnRmMUN6bURmT3lfV2dPNFlUS0p4eXMxTWtKUDROUnNnbng2WW9ITE51aVZJVGVLcS1VUmJ6cEdLaG5lMXlZOGM0SGFQakxCenl6UWU3aw?oc=5"
     },
     {
-      "item_id": "intel-9c93772fb65be981",
-      "title": "Pizzini Prosecco Spritzzini Lime NV",
-      "title_zh": "皮兹尼普罗塞克青柠气泡酒（无年份）",
-      "publisher": "Wine Pilot",
+      "item_id": "intel-4d4d87fc4a55daeb",
+      "title": "The 9 Best Champagne Cocktails to Mix for New Year's Eve This Year - Robb Report",
+      "title_zh": "今年跨年夜最值得调制品尝的9款香槟鸡尾酒 - Robb Report",
+      "publisher": "Robb Report",
       "grade": "D",
-      "score": 47,
-      "url": "https://winepilot.com/pizzini-prosecco-spritzzini-lime-nv/"
+      "score": 48,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMDNQbzIzT3g4NlZ6QWY5NXFzZnBCbTZFNkJsSVhDNEhoc1ROUWJMb0FPNG93SmlfRnZvVHlZNlEzQVh3dHdMZmRfdGJ0eGdDS0tZZ1JBSUhxRWJjWlozTTdOUzkwd2VfZlNYMUtVYXdvbUpicDBIMkJqWkV4RTRNNXlYY3ZIM3ZLdU9nN0tWY1YyTEk?oc=5"
     },
     {
-      "item_id": "intel-e4603febe9469552",
-      "title": "Pizzini Sangiovese & Shiraz 2024",
-      "title_zh": "皮齐尼桑娇维塞和设拉子 2024",
-      "publisher": "Wine Pilot",
+      "item_id": "intel-34a1a8a8910bfd29",
+      "title": "Forget Champagne. This Limited-Edition Bourbon Was Made For New Year’s Eve - Yahoo",
+      "title_zh": "别再喝香槟了。这款限量版波本威士忌专为跨年夜酿造——雅虎",
+      "publisher": "Yahoo",
       "grade": "D",
-      "score": 47,
-      "url": "https://winepilot.com/pizzini-sangiovese-shiraz-2024/"
-    },
-    {
-      "item_id": "intel-59a762f3c7a44208",
-      "title": "Pizzini Coronamento Nebbiolo 2021",
-      "title_zh": "皮齐尼酒庄内比奥罗葡萄酒 2021",
-      "publisher": "Wine Pilot",
-      "grade": "D",
-      "score": 47,
-      "url": "https://winepilot.com/pizzini-coronamento-nebbiolo-2021/"
-    },
-    {
-      "item_id": "intel-814dc6836077dd14",
-      "title": "Alto Adige Valle Isarco Doc Sylvaner 2025 Aristos, Cantina Valle Isarco",
-      "title_zh": "阿尔托·阿迪杰瓦勒·伊萨尔科 DOC 西万尼 2025 Aristos，瓦勒·伊萨尔科酒庄",
-      "publisher": "WineMag Italia",
-      "grade": "D",
-      "score": 47,
-      "url": "https://www.winemag.it/alto-adige-valle-isarco-doc-sylvaner-2025-aristos-cantina-valle-isarco/"
-    },
-    {
-      "item_id": "intel-6d3623df881f8077",
-      "title": "Why Cabernet Sauvignon Isn’t Always the Best Wine to Order at a Steakhouse",
-      "title_zh": "为什么赤霞珠并不总是牛排馆的最佳点酒选择",
-      "publisher": "Wine Magazine (US)",
-      "grade": "D",
-      "score": 46,
-      "url": "https://www.wineenthusiast.com/basics/how-to-pair/cabernet-sauvignon-steak-alternatives/"
-    },
-    {
-      "item_id": "intel-fd1d42b9a5a9aeec",
-      "title": "Pizzini A Tavola Sangiovese 2024",
-      "title_zh": "皮奇尼酒庄桑娇维塞餐酒 2024",
-      "publisher": "Wine Pilot",
-      "grade": "D",
-      "score": 44,
-      "url": "https://winepilot.com/pizzini-a-tavola-sangiovese-2024/"
-    },
-    {
-      "item_id": "intel-392a420b4b510a28",
-      "title": "Pizzini Forza di Ferro Sangiovese 2023",
-      "title_zh": "皮奇尼酒庄福尔扎·迪·费罗桑娇维塞葡萄酒 2023",
-      "publisher": "Wine Pilot",
-      "grade": "D",
-      "score": 44,
-      "url": "https://winepilot.com/pizzini-forza-di-ferro-sangiovese-2023/"
-    },
-    {
-      "item_id": "intel-ac2917f2776315a5",
-      "title": "Pizzini L’Aquila Nebbiolo 2023",
-      "title_zh": "皮奇尼酒庄阿奎拉内比奥罗葡萄酒 2023",
-      "publisher": "Wine Pilot",
-      "grade": "D",
-      "score": 44,
-      "url": "https://winepilot.com/pizzini-laquila-nebbiolo-2023/"
+      "score": 48,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS0J5VHExM2ozalRXOUpXaWltRTdyc2RQczRCdHk1QUtXWi15dV9JSng4SFJubWhUczVQNHFnN0tyRTFrWUJFZTQwV1JzRkxmdXFGbUdxandaZ21jZUxhbG1BaU1oUUVTR2xPV0hqcUhENy0tejZMUmNOamdqcDlueWJTVU9pQncwVlpCS1VSWFM4dUJyOFh2TGxGNTk1czloaGpJSw?oc=5"
     }
   ],
   "stats": {
-    "total_items": 14,
+    "total_items": 111,
     "grade_distribution": {
-      "D": 14
+      "D": 111
     },
-    "unique_entities": 5,
+    "unique_entities": 20,
     "top_sources": [
-      "WineMag Italia",
-      "Wine Pilot",
-      "Wine Magazine (US)"
+      "Scout Magazine",
+      "International Business Times Australia",
+      "The Sun",
+      "Colorado Springs Gazette",
+      "Lelezard"
     ]
   }
 }
