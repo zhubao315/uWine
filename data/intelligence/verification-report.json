@@ -1,12 +1,12 @@
 {
   "date": "2026-12-31",
   "stats": {
-    "total_verified": 195,
+    "total_verified": 127,
     "status_distribution": {
-      "needs_review": 186,
-      "verified": 9
+      "needs_review": 123,
+      "verified": 4
     },
-    "average_confidence": 72.3,
+    "average_confidence": 72.0,
     "flagged_count": 0
   },
   "flagged_items": []
