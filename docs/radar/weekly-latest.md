@@ -1,9 +1,9 @@
 # Wine Radar 周报汇总（近 7 天滚动）
 
-> Generated: 2026-12-31T23:34:24Z · 条目为采集线索（S1），引用前请打开原文核验。
-> 本周窗口条目: 1069
+> Generated: 2027-01-01T06:50:08Z · 条目为采集线索（S1），引用前请打开原文核验。
+> 本周窗口条目: 953
 
-## src-decanter（7 条）
+## src-decanter（6 条）
 
 - [2026-12-31] 美国超市不到25美元的六款临时起泡酒精选 — Decanter
 - [2026-12-29] 适合尾门派对和比赛日观赛派对的19款美国盒装葡萄酒 — Decanter
@@ -11,14 +11,13 @@
 - [2026-12-28] Northern soul: The white wines of Hermitage and Crozes-Hermitage — Decanter
 - [2026-12-28] Gérard Bertrand: Handing over the reins to the next generation — Decanter
 - [2026-12-26] 在罗讷河谷 2025 年的酷暑之年，白葡萄酒和桃红葡萄酒能否大放异彩？ — Decanter
-- [2026-12-24] From Galilee to Bethlehem: The Palestinian winemakers preserving ancient roots — Decanter
 
 ## src-gnews-argentina-wine（2 条）
 
+- [2027-01-01] 引领葡萄酒发展方向的标杆酒款——《观察家报》 — The Observer
 - [2026-12-29] Wine, etc.: Chardonnay is a blank canvas, which leads us to Chablis | COMMENTARY - Baltimore Sun — Baltimore Sun
-- [2026-12-24] Delicious ‘wines of the year’ to drink again and again - Ireland Live News — Ireland Live News
 
-## src-gnews-australia-wine（20 条）
+## src-gnews-australia-wine（18 条）
 
 - [2026-12-31] Treasury Wine Estates（ASX：TWE）的股价涨势能否在2027年持续？- Kalkine — Kalkine
 - [2026-12-31] Trade agreements are gifts that keep on giving: thousands of tariffs fall for Australian exporters - Minister for Trade and Tourism — Minister for Trade and Tourism
@@ -38,10 +37,8 @@
 - [2026-12-27] 2026年度回顾：值得细细品味的美味佳肴和葡萄酒故事 - 关于Regional — About Regional
 - [2026-12-26] 《穿普拉达的恶魔》将在麦克拉伦谷酒庄露天放映 - Glam Adelaide — Glam Adelaide
 - [2026-12-25] Bordeaux to Bollywood? French wine makers target India - IOL — IOL
-- [2026-12-24] Jilly Wines brings cellar door experience to the Byron Bay hinterland - Times News Group — Times News Group
-- [2026-12-24] What Does Australian Vintage’s (ASX:AVG) Board Renewal Reveal About Its Strategic Direction? - Kalkine — Kalkine
 
-## src-gnews-bordeaux（26 条）
+## src-gnews-bordeaux（22 条）
 
 - [2026-12-31] Harmony Vineyards in St. James, NY: the 1690 Farmhouse Winery Over Stony Brook Harbor - stupidDOPE — stupidDOPE
 - [2026-12-31] Matt Dukes - Usual Wines 联合创始人兼前首席执行官 - yespress.io — yespress.io
@@ -65,12 +62,8 @@
 - [2026-12-25] China’s Imports of French Wine Rose 66.17% in September From a Year Earlier - Vinetur — Vinetur
 - [2026-12-25] 在迈克尔·伯里的推动下，优质葡萄酒价格四年以来首次上涨 - Oninvest — Oninvest
 - [2026-12-25] Fine Wine Is Being Transformed By Climate Change. A Third-Generation Merchant Explains What Collectors Should Know - Inc.com — Inc.com
-- [2026-12-24] 抽奖活动：这款葡萄酒圣诞倒数日历是终极节日倒数神器 - Vancouver Is Awesome — Vancouver Is Awesome
-- [2026-12-24] Spirits have a future, but not all of them - Vinetur — Vinetur
-- [2026-12-24] France’s Association of Elected Officials for Vine and Wine Expands Its Board From 24 to 30 Seats - Vinetur — Vinetur
-- [2026-12-24] 波尔多日记，第2部分：葡萄园、射击孔和慢速音乐 - 《纽约阿姆斯特丹新闻》 — New York Amsterdam News
 
-## src-gnews-burgundy（27 条）
+## src-gnews-burgundy（25 条）
 
 - [2026-12-31] Diners question Gordon Ramsay’s eye watering prices after staggering £5,750 wine bottle - The Express Tribune — The Express Tribune
 - [2026-12-31] €175 dinner at Ballymaloe House Hotel will include a 1964 Vintage Port - TheCork.ie — TheCork.ie
@@ -97,12 +90,13 @@
 - [2026-12-25] Investments in wine have generated a return for the first time in four years. Short seller Michael Burry played a key role. - Oninvest — Oninvest
 - [2026-12-25] Can solar panels help European wines retain their flavor? - krib.bg — krib.bg
 - [2026-12-25] 凯特·米德尔顿的枣红色牛仔裤和2026年圣诞风格 - HOLR杂志 — HOLR Magazine
-- [2026-12-24] Tasting Domaine du Castel and Razi’el Wines With Eli Ben-Zaken - The Jewish Link — The Jewish Link
-- [2026-12-24] The 12 Wines of Christmas: Redux - Wine-Searcher — Wine-Searcher
 
-## src-gnews-champagne（130 条）
+## src-gnews-champagne（108 条）
 
+- [2027-01-01] Bollinger证实了开瓶后的香槟在元旦过后能保存多久 - Wales Online — Wales Online
+- [2027-01-01] 眼科医生警告称，香槟酒瓶塞可能造成严重的眼部损伤 - qz.com — qz.com
 - [2026-12-31] Why You Shouldn’t Pop Champagne Like a NASCAR Driver (It’s More Than Just Safety) - CNET — CNET
+- [2026-12-31] Marella Cruises 将用 8,500 只香槟杯迎接 2027 年 - Cruise Addicts — Cruise Addicts
 - [2026-12-31] 堪萨斯城香槟酒吧歇业，新年食谱备受关注 - cwibc.co.id — cwibc.co.id
 - [2026-12-31] The ‘sudden and extraordinary’ injuries of popping a champagne bottle - KMVT — KMVT
 - [2026-12-31] 医生警告：香槟酒瓶塞可能造成严重眼部损伤 - cwibc.co.id — cwibc.co.id
@@ -131,7 +125,7 @@
 - [2026-12-30] 用新年夜的剩香槟烹饪的12种方法，从烩饭和清蒸贻贝到香槟法式吐司、可丽饼和萨巴雍 - NewsBreak：本地新闻和提醒 — NewsBreak: Local News & Alerts
 - [2026-12-30] English sparkling wine reaches 31 US states as Americans rethink the New Year toast - WFMZ.com — WFMZ.com
 - [2026-12-30] 香槟对您有益吗？-雅虎健康 — Yahoo Health
-- [2026-12-30] 最适合在除夕夜饮用的香槟和起泡酒 - fox5sandiego.com — fox5sandiego.com
+- [2026-12-30] 最适合跨年夜的香槟和起泡酒 - NewsBreak：本地新闻和资讯 — NewsBreak: Local News & Alerts
 - [2026-12-30] 2025年末，卡瓦酒在进口量上超越香槟，成为荷兰进口量最大的起泡酒——Vinetur — Vinetur
 - [2026-12-30] Zero Dosage Became the Ultimate Champagne Flex. But Who’s It Really For? - VinePair — VinePair
 - [2026-12-30] 眼科医生警告：新年夜避免香槟瓶塞造成严重眼部损伤 - AOL.com — AOL.com
@@ -141,7 +135,7 @@
 - [2026-12-30] The Secret to Your Favorite Champagne Is in the Blend - Food & Wine — Food & Wine
 - [2026-12-30] Your champagne shouldn't 'pop.' Here's how to safely open it - USA Today — USA Today
 - [2026-12-30] Your champagne shouldn't 'pop.' Here's how to open a bottle - San Luis Obispo Tribune — San Luis Obispo Tribune
-- [2026-12-30] 香槟的气泡源于法国的一次天气失误 - 天气频道 — The Weather Channel
+- [2026-12-30] 香槟的气泡源于法国的一次天气失误 - Yahoo新闻英国 — Yahoo News UK
 - [2026-12-30] 2026 年跨年夜： “魔鬼之酒”如何成为午夜祝酒的佳酿 - Slurrp — Slurrp
 - [2026-12-30] St Ives 除夕夜，JOHNS 提供 25 英镑的座位和香槟 - CornishStuff — CornishStuff
 - [2026-12-30] 我刚刚才知道自己多年来一直错误地储存香槟 - HuffPost UK — HuffPost UK
@@ -207,33 +201,8 @@
 - [2026-12-25] Raise a glass to the sparkling wines outshining Champagne - The Observer — The Observer
 - [2026-12-25] 精彩气泡酒：适合新年庆祝的绝佳起泡酒 - Kent Online — Kent Online
 - [2026-12-25] Wine with Leslie: Alcohol-free alternatives for Dry January - Irish Examiner — Irish Examiner
-- [2026-12-24] 栗子和香槟：Jacques Pepin的圣诞传统 - NPR — NPR
-- [2026-12-24] Carlsberg India Shares Debut 20% Above Their Offering Price - Vinetur — Vinetur
-- [2026-12-24] Aldo Sohm最喜爱的节日季起泡酒——《罗博报告》 — Robb Report
-- [2026-12-24] 2025年二手波本桶价格将下跌约40% - Vinetur — Vinetur
-- [2026-12-24] Three German Chains Cut the Same Christmas Beer Crate to €7.49 for Loyalty Shoppers - Vinetur — Vinetur
-- [2026-12-24] Should You Chill Champagne In The Fridge Or Freezer? Experts Weigh In - Southern Living — Southern Living
-- [2026-12-24] Britain Has No Plans to Adopt New E.U. Rules for Wine and Spirits - Vinetur — Vinetur
-- [2026-12-24] DoorDash Says Its U.S. Alcohol Delivery Business Is Still Growing - Vinetur — Vinetur
-- [2026-12-24] Treasury Wine Estates Will Move Its New York Distribution to Manhattan Beer & Beverage - Vinetur — Vinetur
-- [2026-12-24] Fladgate Will Shift Fonseca Port Distribution to Hallgarten - Vinetur — Vinetur
-- [2026-12-24] Britain Announces a Push to Boost Food and Drink Exports to Europe - Vinetur — Vinetur
-- [2026-12-24] Piedmont’s Appellation Reds Fetched 8.2% Less on Average in Export Markets - Vinetur — Vinetur
-- [2026-12-24] Expert tips on how to choose great festive wines from Spain to try this Christmas - Olive Press News Spain — Olive Press News Spain
-- [2026-12-24] Seafood, champagne and bûche de Noël: A look at France’s traditional Christmas feast - France 24 — France 24
-- [2026-12-24] We Asked 11 Sommeliers: What’s the Best Under-$70 Champagne? (2026) - VinePair — VinePair
-- [2026-12-24] Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’ - Financial Times — Financial Times
-- [2026-12-24] 新年夜的香槟祝酒，伴随着一丝尴尬的谈话——《卑尔根记录报》 — Bergen Record
-- [2026-12-24] 12 Sparkling Wines for Celebrations and More - The New York Times — The New York Times
-- [2026-12-24] It’s the holidays. Splurge on a bottle of true Champagne. - Inquirer.com — Inquirer.com
-- [2026-12-24] Upcoming: Winter Bites and Champagne Nights - Houston Press — Houston Press
-- [2026-12-24] Our wine critic shares her favourite bubbly and red wines to serve at parties, plus the most important rule - Toronto Star — Toronto Star
-- [2026-12-24] Wine Cellar: Champagne beyond the toast - The Inquirer and Mirror — The Inquirer and Mirror
-- [2026-12-24] Why is cognac revenue falling? - Vinetur — Vinetur
-- [2026-12-24] Tulips Champagne Bar Offers an Intimate Space for Exploring Champagne & Building Community - Towne Post Network - — Towne Post Network -
-- [2026-12-24] Summer series: Is this the most underrated blanc de blancs champagne? - Drinks Trade — Drinks Trade
 
-## src-gnews-chile-wine（43 条）
+## src-gnews-chile-wine（41 条）
 
 - [2026-12-31] 智利寻求美国对包括葡萄酒在内的出口产品给予更广泛的关税豁免 - Vinetur — Vinetur
 - [2026-12-31] Air Premia 为新年更新高端舱位葡萄酒 - 헤럴드경제 — 헤럴드경제
@@ -276,8 +245,6 @@
 - [2026-12-25] Nigeria’s Counterfeit Alcohol Market Is Valued at 859 Billion Naira, Report Says - Vinetur — Vinetur
 - [2026-12-25] Jeremy Clarkson-Backed Hawkstone Expands Into More Than 4,000 British Pubs - Vinetur — Vinetur
 - [2026-12-25] Colombia Approves a Tax Increase to 19% From 5% on Wine and Spirits - Vinetur — Vinetur
-- [2026-12-24] Growing Demand for Low- and No-Alcohol Wine Is Spurring Research, Review Says - Vinetur — Vinetur
-- [2026-12-24] 法国葡萄园试验发现，在冬季覆盖作物刈割和萌芽期浅耕后，产量未见损失 - Vinetur — Vinetur
 
 ## src-gnews-cn-ningxia（5 条）
 
@@ -287,23 +254,30 @@
 - [2026-12-25] 中国酿酒商推介佐火锅、烧烤的葡萄酒 - Vinetur — Vinetur
 - [2026-12-25] 【好评中国】贺兰山网评：深挖塞上冬日特色 让冰雪阳光催生文旅热经济 - 凤凰网 — 凤凰网
 
-## src-gnews-cn-wine（115 条）
+## src-gnews-cn-wine（112 条）
 
 - [2026-12-31] 官方调查显示，中国餐饮业12月收缩 - Vinetur — Vinetur
 - [2026-12-31] 阿根廷圣胡安省前11个月葡萄酒内销量下降43.8% - Vinetur — Vinetur
 - [2026-12-31] 非酒精葡萄酒成为德国唯一仍在增长的葡萄酒品类 - Vinetur — Vinetur
+- [2026-12-31] Chemnitz五家Splendid Drinks公司申请破产 - Vinetur — Vinetur
 - [2026-12-31] 智利寻求扩大美国关税豁免范围，葡萄酒等出口产品在列 - Vinetur — Vinetur
 - [2026-12-31] 欧盟委员会预计欧盟葡萄酒消费和出口将持续下滑至2035年 - Vinetur — Vinetur
 - [2026-12-31] 葡萄酒研究综述汇总五项研究：微生物如何调节酒精含量 - Vinetur — Vinetur
 - [2026-12-31] 西班牙10月葡萄酒出口额下降5.5%，出口量减少9.2% - Vinetur — Vinetur
+- [2026-12-31] 2026年意大利起泡酒销量接近10.4亿瓶 - Vinetur — Vinetur
 - [2026-12-31] 无酒精葡萄酒：为什么味道不一样？ - Vinetur — Vinetur
+- [2026-12-31] 一桶波本威士忌多少钱？ - Vinetur — Vinetur
 - [2026-12-31] 日本：啤酒销量说明了什么？ - Vinetur — Vinetur
+- [2026-12-30] 图林根州啤酒价格11月同比上涨3.5% - Vinetur — Vinetur
 - [2026-12-30] 2025年法国品丽珠葡萄酒消费者较2022年增加180万人 - Vinetur — Vinetur
 - [2026-12-30] 12月抖音日本料理和韩国料理订单增长115% - Vinetur — Vinetur
+- [2026-12-30] 今年至少60家美国餐饮特许经营商申请破产保护，数量超过新冠封控期间 - Vinetur — Vinetur
 - [2026-12-30] 茅台将提高超额寄售销售佣金，最高可达8% - Vinetur — Vinetur
 - [2026-12-30] 意大利以522种受保护名称葡萄酒居欧盟之首 - Vinetur — Vinetur
+- [2026-12-30] 意大利葡萄园地价创新高，2025年仅上涨0.2% - Vinetur — Vinetur
 - [2026-12-30] 朗格多克-鲁西永葡萄酒产区委员会批准将产区更名为 Sud de France - Vinetur — Vinetur
 - [2026-12-30] Selfridges半瓶装葡萄酒销量翻倍有余 - Vinetur — Vinetur
+- [2026-12-30] 吉伦特省官员计划设立2000万欧元土地公司，重塑波尔多葡萄园格局 - Vinetur — Vinetur
 - [2026-12-30] 葡萄梗提取物提升新西兰白葡萄酒的抗氧化能力 - Vinetur — Vinetur
 - [2026-12-30] Wilson Daniels Wholesale将在纽约新增四家高端葡萄酒供应商 - Vinetur — Vinetur
 - [2026-12-30] 苏格兰的威士忌产量会下降吗？ - Vinetur — Vinetur
@@ -394,18 +368,8 @@
 - [2026-12-25] 投资级葡萄酒结束三年下跌，重回上涨 - Vinetur — Vinetur
 - [2026-12-25] 中国为什么酿不出优质葡萄酒？ #科普 - 网易新闻客户端 — 网易新闻客户端
 - [2026-12-25] 智利葡萄酒对华出口量额双降 - 华夏酒报 — 华夏酒报
-- [2026-12-24] Treasury Wine Estates将于2027年1月把纽约分销业务转至Manhattan Beer & Beverage - Vinetur — Vinetur
-- [2026-12-24] 新《农场法》要求美国在贸易谈判中捍卫食品和葡萄酒名称 - Vinetur — Vinetur
-- [2026-12-24] 看好文：好酒趣｜雪山之巅 飘来葡萄酒香 - China Press — China Press
-- [2026-12-24] 截至2026年9月，中国进口智利葡萄酒量下降44.2% - Vinetur — Vinetur
-- [2026-12-24] 皮埃蒙特原产地红酒在出口市场的平均售价下跌8.2% - Vinetur — Vinetur
-- [2026-12-24] Empire Merchants计划于2月28日前停止在纽约州的葡萄酒和烈酒分销业务 - Vinetur — Vinetur
-- [2026-12-24] 干邑销售额为何下滑？ - Vinetur — Vinetur
-- [2026-12-24] 如何让无酒精葡萄酒重现入口时的温热感？ - Vinetur — Vinetur
-- [2026-12-24] 日本拟对“日本威士忌”正式立法，“伪日威”空间将进一步被压缩 - 葡萄酒商业观察 — 葡萄酒商业观察
-- [2026-12-24] 法国葡萄与葡萄酒民选官员协会扩大理事会席位：从24席增至30席 - Vinetur — Vinetur
 
-## src-gnews-cn-wine-market（29 条）
+## src-gnews-cn-wine-market（22 条）
 
 - [2026-12-31] 美国自1月1日起取消南非和卢旺达的AGOA贸易优惠 - Vinetur — Vinetur
 - [2026-12-31] 印度将从1月1日起下调英国酒类进口关税 - Vinetur — Vinetur
@@ -429,15 +393,8 @@
 - [2026-12-26] 越南将于1月1日上调烈酒税，开启连续五年的加税周期 - Vinetur — Vinetur
 - [2026-12-26] 印度拟为加拿大黑麦威士忌提供关税优惠 - Vinetur — Vinetur
 - [2026-12-25] 中国9月法国葡萄酒进口量同比增长66.17% - Vinetur — Vinetur
-- [2026-12-24] 印度审查突出标注苏格兰威士忌的产品是否须注明含量 - Vinetur — Vinetur
-- [2026-12-24] 印度放行被扣押的散装苏格兰威士忌货物，关税争议仍未解决 - Vinetur — Vinetur
-- [2026-12-24] 2026年前10个月法国对美葡萄酒出口量增长10% - Vinetur — Vinetur
-- [2026-12-24] 美国国际贸易法院下令向部分进口商退还关税 - Vinetur — Vinetur
-- [2026-12-24] 印度拟在贸易协议下下调加拿大黑麦威士忌关税 - Vinetur — Vinetur
-- [2026-12-24] Fladgate将把Fonseca波特酒的分销业务转交Hallgarten - Vinetur — Vinetur
-- [2026-12-24] 年会用酒市场整体“降档缩量”，但科创企业喜欢备葡萄酒 - 葡萄酒商业观察 — 葡萄酒商业观察
 
-## src-gnews-cn-winery（37 条）
+## src-gnews-cn-winery（34 条）
 
 - [2026-12-31] 法国葡萄酒业扩大瓶装重复使用，走出地方试点 - Vinetur — Vinetur
 - [2026-12-31] 纳滤试验使保加利亚桃红葡萄酒酒精度最多降低2.37个百分点 - Vinetur — Vinetur
@@ -473,16 +430,13 @@
 - [2026-12-26] 年末葡萄酒杯碰撞声渐稀……酒庄大批挂牌出售[周末理财] - 아시아경제 — 아시아경제
 - [2026-12-25] 意大利超四成超市起泡酒以折扣价销售 - Vinetur — Vinetur
 - [2026-12-25] 占领者在克里米亚又侵占了三家酒厂和葡萄园 - UA.NEWS — UA.NEWS
-- [2026-12-24] 苏尔奇斯葡萄酒之王安东内洛·皮洛尼去世了。 - L'Unione Sarda — L'Unione Sarda
-- [2026-12-24] 意大利将过夜住宿纳入葡萄酒旅游法规 - Vinetur — Vinetur
-- [2026-12-24] 澳大利亚葡萄酒产量降至2000年以来最低水平 - Vinetur — Vinetur
 
-## src-gnews-france-wine（64 条）
+## src-gnews-france-wine（56 条）
 
-- [2026-12-31] 想在美国以不到 25 美元的价格买到适合节日饮用的起泡酒吗？不妨品尝这 6 款起泡酒 - Decanter — Decanter
 - [2026-12-31] Happy New Year, wine friends! - Substack — Substack
 - [2026-12-31] France Standardizes Deposits on Returnable Beverage Bottles Starting Jan. 1 - Vinetur — Vinetur
 - [2026-12-31] France’s Wine Industry Expands Bottle Reuse Beyond Local Trials - Vinetur — Vinetur
+- [2026-12-31] 2026年意大利起泡酒销量将增至近10.4亿瓶 - Vinetur — Vinetur
 - [2026-12-31] Why does alcohol-free wine taste different? - Vinetur — Vinetur
 - [2026-12-31] The 9 Best Champagne Cocktails to Mix for New Year's Eve This Year - Robb Report — Robb Report
 - [2026-12-30] Aldi 英国在圣诞节前夕售出的起泡酒瓶数增加了 16.4% - Vinetur — Vinetur
@@ -493,6 +447,7 @@
 - [2026-12-30] Aldi报告称，在英国的圣诞购物季期间，交易量创下6500万笔的纪录 - Vinetur — Vinetur
 - [2026-12-30] Wickliffe winery launches 2027 Chef’s Table series with Chef Eric Wells - Cleveland.com — Cleveland.com
 - [2026-12-30] Georgia Approves Stricter Rules for Natural Wine Production - Vinetur — Vinetur
+- [2026-12-30] Pernia，阿斯卡斯：拥有自家葡萄酒的山区餐厅 -  塞浦路斯资讯 — Cyprus Inform
 - [2026-12-30] What awaits Spanish wine in 2027? - Vinetur — Vinetur
 - [2026-12-30] 最新统计显示，加利福尼亚州占美国酿酒厂网站的 37% - Vinetur — Vinetur
 - [2026-12-30] Is expensive champagne really worth it? Here's what wine experts say - Fresno Bee — Fresno Bee
@@ -534,27 +489,16 @@
 - [2026-12-25] Falling Demand for Bordeaux’s Signature Reds Prompts Growers to Remove Vines - Vinetur — Vinetur
 - [2026-12-25] Bordeaux Wine Paid En Primeur and Never Delivered: Claim Your Bottles or Your Money From the French Merchant - Hassan KOHEN — Hassan KOHEN
 - [2026-12-25] Chinese winemakers keen on expanding affinity for wine - China Daily Global Edition — China Daily Global Edition
-- [2026-12-24] 阿根廷酒店工会与酒店、餐厅和餐饮业雇主达成2027年薪资协议 - Vinetur — Vinetur
-- [2026-12-24] Restaurants and Hotels Led the Rise in U.S. Consumer Spending in November - Vinetur — Vinetur
-- [2026-12-24] Effervescent Elegance: Kosher Champagne and Sparkling Wines - Washington Jewish Week — Washington Jewish Week
-- [2026-12-24] Warming Is Opening New Areas to Winegrowing in Northern France - Vinetur — Vinetur
-- [2026-12-24] Vineyards, châteaux or clifftop pools: which French escape is more your style? - The Telegraph — The Telegraph
-- [2026-12-24] Josh Cellars Reserve Sonoma County Sauvignon Blanc Arrives Nationwide as an Accessible California Alternative to Sancerre - Wine Business — Wine Business
-- [2026-12-24] Château Le Fantôme Collaborates with (RED) in Its Fight to End AIDS as a Public Health Crisis. - Wine Business — Wine Business
-- [2026-12-24] Q&A: Chef Big Arttasit on what connects a California vineyard to his Bangkok kitchen - Lifestyle Asia Hong Kong — Lifestyle Asia Hong Kong
-- [2026-12-24] Boundary Breaks酒庄的Mary-Kate Badalamenti谈“葡萄酒的艺术” - Finger Lakes Daily News — Finger Lakes Daily News
 
-## src-gnews-germany-wine（7 条）
+## src-gnews-germany-wine（5 条）
 
 - [2026-12-30] 德国将于1月1日起将烈酒税提高20% - Vinetur — Vinetur
 - [2026-12-29] 今年除夕夜，别再喝香槟了。葡萄酒怎么样？-《倡导者》 — The Advocate
 - [2026-12-28] 佳酿：德国葡萄园是世界上最好的葡萄园 - 《旅游业今日》 — Travel Industry Today
 - [2026-12-26] German winemakers expand alcohol-free sales as wine demand falls - Traders Union — Traders Union
 - [2026-12-26] 德国酿酒商转向无酒精饮料，因为饮酒者对酒精望而却步——《金融时报》 — Financial Times
-- [2026-12-24] The Libération Tardive movement and why wine ageing is a dying art - The-Buyer.net — The-Buyer.net
-- [2026-12-24] Apollo's Praise酿酒师荣获“2026年度新星酿酒师”称号 - Wine Business — Wine Business
 
-## src-gnews-italy-wine（63 条）
+## src-gnews-italy-wine（52 条）
 
 - [2026-12-31] 《Go Wine 2027 指南》中推荐的十五家卡拉布里亚酒庄 - inITALY — inITALY
 - [2026-12-31] Piccini 收购 Cantina di Montalcino 的酿酒设施 - Vinetur — Vinetur
@@ -608,19 +552,8 @@
 - [2026-12-25] Nexi报告涉及支付卡的盗窃数据 - italien.news — italien.news
 - [2026-12-25] Italian wines for traditional dishes at Christmas and New Year - la Repubblica — la Repubblica
 - [2026-12-25] ‘Brilliance on a budget’ wines to bid farewell to 2026 - Lynn News — Lynn News
-- [2026-12-24] 每年300万瓶起泡酒：撒丁岛酒庄专注于本土葡萄品种 - Agenzia Nova — Agenzia Nova
-- [2026-12-24] WineInk: Italy is a gift - AspenTimes.com — AspenTimes.com
-- [2026-12-24] India Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute - Vinetur — Vinetur
-- [2026-12-24] Cashmere costing thousands of euros and wine for a select few: Brunello Cucinelli’s new luxury venture - NEWS.am Style — NEWS.am Style
-- [2026-12-24] New Farm Law Directs the U.S. to Defend Food and Wine Names in Trade Talks - Vinetur — Vinetur
-- [2026-12-24] 瓜迪奥拉向克洛普发语音消息，称自己“仍然非常生气”，并计划与他见面喝啤酒和葡萄酒 - 足球新闻 | All Football — Football News | All Football
-- [2026-12-24] WineNews confirms among Italian wine voices to be followed worldwide for FeedSpot - WineNews — WineNews
-- [2026-12-24] 大型零售和消费：意大利葡萄酒期待“圣诞奇迹”以遏制销售下滑 - WineNews — WineNews
-- [2026-12-24] Wines Export Presents Its Selection of Italian Wines and Wineries to U.S. Distributors - FinancialContent — FinancialContent
-- [2026-12-24] La Ponca Looks Back on 2026: A Year of Encounters, Accolades and New Projects - Wine Business — Wine Business
-- [2026-12-24] Christmas, it’s time to open your favorite bottles. The 27 favorites of WineNews followers - WineNews — WineNews
 
-## src-gnews-japan-wine（18 条）
+## src-gnews-japan-wine（15 条）
 
 - [2026-12-31] Of All the New Whiskeys I Tried in 2026, These 9 Were Worth the Hype - Food & Wine — Food & Wine
 - [2026-12-30] These Bright Lemon Cocktails Will Get You Through the Rest of Winter - Food & Wine — Food & Wine
@@ -637,11 +570,8 @@
 - [2026-12-26] 23年后，Toonami的传奇科幻动漫像陈酿佳酿一样历久弥新 - FandomWire — FandomWire
 - [2026-12-26] 360° Reportage - Japanese Sake: Rice Wine of the Gods - Watch the full documentary | ARTE in English - ARTE.tv — ARTE.tv
 - [2026-12-25] Krug Champagne Carried a Bigger Premium Over Retail on Sampled Menus in Japan Than in the U.S. - Vinetur — Vinetur
-- [2026-12-24] Wine cabinet has independently controlled upper and lower temperatures - Japan Today — Japan Today
-- [2026-12-24] 在日本，37.5% 的受访餐厅报告称节日派对预订量有所下降 - Vinetur — Vinetur
-- [2026-12-24] Two hours from Bulgaria: The wine revolution of Thessaloniki - Капитал — Капитал
 
-## src-gnews-napa（69 条）
+## src-gnews-napa（59 条）
 
 - [2026-12-31] 图说纳帕谷2026年（第2部分）：夏季和秋季 - 纳帕谷专题 | Substack — Napa Valley Features | Substack
 - [2026-12-31] 纳帕地检署：男子在警方追捕中撞倒电线杆后被判入狱 - Patch — Patch
@@ -702,19 +632,10 @@
 - [2026-12-25] Axahel Ruelas - The Napa Valley Register — The Napa Valley Register
 - [2026-12-25] High School Girls Basketball: Calistoga expects to battle Grace, like in volleyball - The Napa Valley Register — The Napa Valley Register
 - [2026-12-25] Sale of Napa's Queen of the Valley Medical Center to Northbay 'conditionally approved' - The Napa Valley Register — The Napa Valley Register
-- [2026-12-24] Constance McMillan博士在《奶奶的宝贵智慧珍珠》一书中将奶奶的厨房餐桌智慧带给读者，这是一本关于爱、失去和永恒信仰的回忆录——《纳帕谷纪事报》 — The Napa Valley Register
-- [2026-12-24] The Wolfpack Leadership Initiative Founder Dr. Joel D. Smith to Keynote The Leadership Experience Tour in Troy, Michigan - The Napa Valley Register — The Napa Valley Register
-- [2026-12-24] BOOKS-BOOK-BEST-FICTION-NONFICTION-FILEPIC-2-MCT - The Napa Valley Register — The Napa Valley Register
-- [2026-12-24] Boys & Girls Clubs of Napa Valley marks 70 years of serving local youth - The Napa Valley Register — The Napa Valley Register
-- [2026-12-24] Napa Hotel Occupancy Rises As Taxable Sales And Home Prices Decline - Patch — Patch
-- [2026-12-24] Napa Valley to Welcome a New Autograph Collection Hotel in 2027 - Rus Tourism News — Rus Tourism News
-- [2026-12-24] Season of Giving: Napa’s Ripple Effect Animal Project helps pets and their people - The Napa Valley Register — The Napa Valley Register
-- [2026-12-24] 社区日历：纳帕谷的精彩活动 - 《纳帕谷纪事报》 — The Napa Valley Register
-- [2026-12-24] Best of Class Winners of the 2026 Sunset International Wine Competition - Sunset Magazine — Sunset Magazine
-- [2026-12-24] Newly passed Farm Bill approves relief for California wine growers - Northern California Public Media — Northern California Public Media
 
-## src-gnews-natural-wine（31 条）
+## src-gnews-natural-wine（28 条）
 
+- [2027-01-01] 想在不戒酒的情况下减少饮酒量吗？有一种法国替代方案可以取代“无酒一月”——美食与葡萄酒 — Food & Wine
 - [2026-12-31] Wine Guy: The top 3 wines of 2026 - The Province — The Province
 - [2026-12-31] Golden Hill高层公寓ALÜM增设会员专属黑胶酒吧，月费100美元 - Hoodline — Hoodline
 - [2026-12-31] 加州葡萄酒行业的一位叛逆者找到了酿造优质无酒精葡萄酒的方法 - 旧金山纪事报 — San Francisco Chronicle
@@ -742,15 +663,14 @@
 - [2026-12-25] I tested 14 wine subscriptions and found 3 that were perfect for expanding my palate - CNN — CNN
 - [2026-12-25] The occupiers have seized three more wineries and vineyards in Crimea - UA.NEWS — UA.NEWS
 - [2026-12-25] 俄罗斯占领当局“国有化”克里米亚的三家酿酒厂、葡萄园和一座未完工的生产设施 - Mena FN — Mena FN
-- [2026-12-24] Babylonstoren wine tasting comes to The Tank Room in Walmer this Saturday - Daily Dispatch — Daily Dispatch
-- [2026-12-24] Family-run winery captures Yeongdong terroir in award-winning Korean wines - The Korea Times — The Korea Times
-- [2026-12-24] How can we bring back the warmth of alcohol-free wines on the palate? - Vinetur — Vinetur
-- [2026-12-24] Video: GABRIELA PEACOCK: Drinking red wine for your health? Think again! - Daily Mail — Daily Mail
 
 ## src-gnews-nz-wine（48 条）
 
+- [2027-01-01] 美国运通将取消2027年白金卡的400新元葡萄酒消费金 - The MileLion — The MileLion
+- [2026-12-31] 想在美国以不到 25 美元的价格买到适合节日饮用的起泡酒？不妨品尝这 6 款起泡酒 - Decanter — Decanter
 - [2026-12-31] Select cars, whisky, wine to get cheaper as India cuts duties under three FTAs - Livemint — Livemint
 - [2026-12-31] Wine Research Editorial Synthesizes Five Studies on How Microbes Can Adjust Alcohol Levels - Vinetur — Vinetur
+- [2026-12-31] 节日季选酒指南 - 《商业日报》 — Business Daily
 - [2026-12-31] India notifies fresh duty concessions on wine, honey and fruits under New Zealand trade deal - ANI News — ANI News
 - [2026-12-31] Roger Jones remembers the wines that put a bit of fizz into 2026 - The-Buyer.net — The-Buyer.net
 - [2026-12-31] How much does a bourbon barrel cost? - Vinetur — Vinetur
@@ -794,11 +714,8 @@
 - [2026-12-26] Ask a GP: Can the odd glass of wine contribute to pre-diabetes? - Stuff — Stuff
 - [2026-12-25] The best wine and fizz for New Year’s Eve — from £5.49 - The Times — The Times
 - [2026-12-25] “有一个美洲原住民保留地，那里的单身男人会从一瓶名为Cracklin’ Rose的廉价葡萄酒中找到慰藉。那款葡萄酒成了他们的女人。我必须写一首关于这个主题的歌”：尼尔·戴蒙德谈论他的经典金曲和歌曲创作的艺术——MusicRadar — MusicRadar
-- [2026-12-24] Overseas Visitors Lift New Zealand’s Commercial Lodging Stays by 0.5% in November - Vinetur — Vinetur
-- [2026-12-24] Empire Merchants Plans to End New York Wine and Spirits Distribution by February 28 - Vinetur — Vinetur
-- [2026-12-24] New Year wine quiz: Are you ready to ring in 2027? - Decanter — Decanter
 
-## src-gnews-portugal-wine（9 条）
+## src-gnews-portugal-wine（8 条）
 
 - [2026-12-31] Wine and Wanderlust: India’s Evolving Wine Culture - Travel Trade Journal — Travel Trade Journal
 - [2026-12-31] I Worked at Anthropologie — Here’s How to Shop There and Spend No More Than $50 - Food & Wine — Food & Wine
@@ -808,9 +725,8 @@
 - [2026-12-29] 在Berkley全新开业的葡萄酒吧塔帕斯餐厅“尝试新事物” - Taunton Daily Gazette — Taunton Daily Gazette
 - [2026-12-29] Portugal’s Heritage Stays Connect Travellers With Rural Culture, Food and Wine - Travel And Tour World — Travel And Tour World
 - [2026-12-25] Kaolin Coatings Can Cool Grapevines During Heat Waves, a Review Finds - Vinetur — Vinetur
-- [2026-12-24] Family, tradition and loyal customers keep New Bedford butcher thriving - SouthCoastToday.com — SouthCoastToday.com
 
-## src-gnews-southafrica-wine（14 条）
+## src-gnews-southafrica-wine（11 条）
 
 - [2026-12-31] Trump Signs Proclamation Removing South Africa, Rwanda From US-Africa Trade Preference Programme - Sahara Reporters — Sahara Reporters
 - [2026-12-30] 充满活泼气息的开创性斯泰伦博斯酒庄 Delheim - 开普敦杂志 — Cape Town Magazine
@@ -823,11 +739,8 @@
 - [2026-12-25] The Best Chenin Blancs of 2026 - Wine-Searcher — Wine-Searcher
 - [2026-12-25] Bonang’s House of BNG brings festive sparkle and summer sipping together - wine.co.za — wine.co.za
 - [2026-12-25] 厨师Kwame Onwuachi将在南海滩葡萄酒与美食节上举办非裔加勒比美食盛会 - 加勒比国家周刊 — Caribbean National Weekly
-- [2026-12-24] India Reviews Whether Whisky Labels That Highlight Scotch Must Say How Much They Contain - Vinetur — Vinetur
-- [2026-12-24] Pinotage to Franschhoek: South Africa's wine story began in 1659 - Briefly News — Briefly News
-- [2026-12-24] DUTY ZERO by cdf与VinoBuzz在香港国际机场推出人工智能葡萄酒服务 - 非洲泛览 — Pan African Visions
 
-## src-gnews-spain-wine（55 条）
+## src-gnews-spain-wine（52 条）
 
 - [2026-12-31] European Commission Projects Declines in EU Wine Consumption and Exports Through 2035 - Vinetur — Vinetur
 - [2026-12-31] Why do we eat 12 grapes on New Year's? How the joke became a tradition - USA Today — USA Today
@@ -835,10 +748,10 @@
 - [2026-12-30] “提升您的岁末餐桌”……从羊年限量版到无酒精“葡萄酒” - 아시아경제 — 아시아경제
 - [2026-12-30] Why We Eat Grapes On New Year’s Eve - Sporked — Sporked
 - [2026-12-30] 图林根州啤酒价格在11月同比上涨3.5% - Vinetur — Vinetur
-- [2026-12-30] 喀麦隆将于 2027 年对啤酒瓶和啤酒罐征收 5 非洲法郎的税费 - Vinetur — Vinetur
 - [2026-12-30] Spending at Saudi Restaurants and Cafes Rose 8.9% From a Year Earlier - Vinetur — Vinetur
 - [2026-12-30] 截至11月，匈牙利五大酿酒商的出口量下降了约80% - Vinetur — Vinetur
 - [2026-12-30] Insolvency Notices Triple in 30 Days for a Tracked Group of French Distillers - Vinetur — Vinetur
+- [2026-12-30] 2026年福门特拉岛葡萄酒产量将增长58.8%，伊比萨岛将增长2.9% - 伊比萨岛每日新闻 — Ibiza Daily News
 - [2026-12-30] Spain’s Nightlife Sector Expects to Take In €219.17 Million on New Year’s Eve - Vinetur — Vinetur
 - [2026-12-30] South Korea’s Hospitality Output Fell 5.5% in November - Vinetur — Vinetur
 - [2026-12-30] Oregon’s Craft Brewery Count Fell Below 300 in 2025 for the First Time Since 2018 - Vinetur — Vinetur
@@ -881,11 +794,8 @@
 - [2026-12-25] Workers Renovating a House in Southern Spain Uncovered a Roman Tomb, and One Urn Inside Held 5 Liters of 2,000-Year-Old Wine... Still Liquid - The Daily Galaxy — The Daily Galaxy
 - [2026-12-25] Agrivoltaic system increases grape production at Spanish vineyard - pv magazine Global — pv magazine Global
 - [2026-12-25] 布尔诺圣诞市场将热红酒换成忏悔室——Foro3D — Foro3D
-- [2026-12-24] This Under-$20 Sparkling Wine for Mimosas Is Better Than Champagne or Prosecco - AOL.ca — AOL.ca
-- [2026-12-24] DLA Piper为西班牙主要贷款机构就标志性葡萄酒集团González Byass的重组提供咨询 - Capital-Riesgo.es — Capital-Riesgo.es
-- [2026-12-24] FutureLog and Loisium Wine & Spa Hotel: centralised procurement put to the test on the ground - Hospitality ON — Hospitality ON
 
-## src-gnews-us-wine（55 条）
+## src-gnews-us-wine（51 条）
 
 - [2026-12-31] Cook's 无酒精起泡干型香槟：$9.99 无酒精加州香槟，酒精度低于 0.5%，2027 年 1 月全国上市 - 绝对超赞 — Totally The Bomb
 - [2026-12-31] Opinion | Why You Should Still Drink Wine, Despite Everything - The New York Times — The New York Times
@@ -894,6 +804,7 @@
 - [2026-12-31] Wine Country deli closing after 41 years but its rooftop plastic cow will stay - San Francisco Chronicle — San Francisco Chronicle
 - [2026-12-31] 庆祝2027年跨年夜：女性引领潮流的纳帕谷 - Patch — Patch
 - [2026-12-30] Kevin Thomas MURNANE - The Press Democrat — The Press Democrat
+- [2026-12-30] 加文·纽瑟姆被迫出租价值750万美元的豪宅 - 《每日邮报》 — Daily Mail
 - [2026-12-30] Wine Guy: Consider these elite Napa Valley cabs - Colorado Springs Gazette — Colorado Springs Gazette
 - [2026-12-30] 从葡萄藤上采摘：历久弥新的葡萄酒藏品 - 《山地民主报》 — Mountain Democrat
 - [2026-12-30] 10款超便宜的香槟酒，适合用来庆祝新年 - Yahoo财经 — Yahoo Finance
@@ -937,23 +848,19 @@
 - [2026-12-25] Kevin Warren Albritton - 《新闻民主报》 — The Press Democrat
 - [2026-12-25] A 500-acre Napa Valley estate co-owned by chef Thomas Keller has been listed for $39 million; bought for - The Times of India — The Times of India
 - [2026-12-25] Laurie Jervis：Rincon Wine Group创始人推出霞多丽基酒品牌的第三个年份酒 - Noozhawk — Noozhawk
-- [2026-12-24] This Whiskey Owned By A Popular California Winery Is A Budget-Friendly Pick That Goes Down Smoothly - Tasting Table — Tasting Table
-- [2026-12-24] Vegan Wine Meets Dairy-Free Cheese at This Family-Owned California Winery - VegNews.com — VegNews.com
-- [2026-12-24] Corby Spirit and Wine Limited Sets Its Next Catalyst as the S&P/TSX Composite Turns Higher (TSX:CSW.A) - kalkine.ca — kalkine.ca
-- [2026-12-24] Believe it or not, there was some good news this year for California wine - San Francisco Chronicle — San Francisco Chronicle
-- [2026-12-24] Sip & Swirl: Beyond Napa Cabernet, where California delivers value - The Bakersfield Californian — The Bakersfield Californian
 
-## src-gnews-wine-awards（5 条）
+## src-gnews-wine-awards（4 条）
 
 - [2026-12-31] 愉悦的回味：是什么让2026年成为亚美尼亚酿酒业难忘的一年 - NEWS.am Style — NEWS.am Style
 - [2026-12-31] 柏林设计专业的学生重新设计了葡萄酒杯，以遏制过量饮酒——Dezeen — Dezeen
 - [2026-12-29] 拉蒙·哈内 (Ramon Jané)：“白葡萄酒是全球趋势，而复杂型白葡萄酒更是如此” - Diari ARA — Diari ARA
 - [2026-12-29] 厨师安成宰在葡萄酒争议后重回公众视野，亮相《黑白大厨》第三季 - 朝鲜日报 — 조선일보
-- [2026-12-24] Fortunati Vineyards Named Best Boutique Winery in Press Democrat's Best of Napa County for Second Year in a Row - Wine Business — Wine Business
 
-## src-gnews-wine-climate（25 条）
+## src-gnews-wine-climate（22 条）
 
+- [2026-12-31] 开瓶与分叉：无酒精葡萄酒是否已经成熟？- 从60岁开始 — Starts at 60
 - [2026-12-31] 宾夕法尼亚州葡萄酒协会正处于繁忙时期，该协会正着手填补空缺已久的执行董事职位 - Substack — Substack
+- [2026-12-31] Peconic Landing以迄今为止北福克最昂贵的单栋物业交易价格收购Kontokosta酒庄 - East End Beacon — East End Beacon
 - [2026-12-31] Hotter summers put Germany’s sparkling wine at risk - www.dukagjini.com — www.dukagjini.com
 - [2026-12-31] DO Cava: winegrowers appeal against wineries leaving the appellation - Winemag.it — Winemag.it
 - [2026-12-30] Italy’s wine regions quiz – 10 picture questions - italien.news — italien.news
@@ -962,6 +869,7 @@
 - [2026-12-30] Gironde Officials Plan a €20 Million Land Company to Reshape Bordeaux’s Vineyards - Vinetur — Vinetur
 - [2026-12-30] “酿酒厂是一个持续的投资项目。” 斯塔霍夫斯基谈葡萄酒、错误和板网球。- LIGA.net — LIGA.net
 - [2026-12-30] 430万座葡萄园的气候变化数据发布：到2050年气温将升高多少——全球农业 — Global Agriculture
+- [2026-12-30] 纽约州卡奇奥格的Sannino葡萄园：葡萄酒课程、从葡萄到葡萄酒之旅以及住宿加早餐——stupidDOPE — stupidDOPE
 - [2026-12-30] Discover the best of Australian summer wines - Ranges Trader Star Mail — Ranges Trader Star Mail
 - [2026-12-30] Lyme Bay Winery looks to an earlier harvest after an award-winning 2026 year - Great British Life — Great British Life
 - [2026-12-30] From cider roots to wine awards, Lyme Bay Winery plans its next chapter - Bridport News — Bridport News
@@ -972,17 +880,12 @@
 - [2026-12-26] North Yorkshire vineyard celebrates first Christmas and award-winning start - The York Press — The York Press
 - [2026-12-25] 俄勒冈州葡萄酒产区这片被低估的区域拥有地中海气候、薰衣草步道和20个值得探索的葡萄园 - Yahoo — Yahoo
 - [2026-12-25] 德国的啤酒花种植者正在逐步转向更耐高温和干旱的品种 - Vinetur — Vinetur
-- [2026-12-24] Two French Vine Removal Campaigns Affect Nearly 64,000 Hectares - Vinetur — Vinetur
-- [2026-12-24] Italy Adds Overnight Stays to Its Wine Tourism Laws - Vinetur — Vinetur
-- [2026-12-24] Rural Means grants almost 2.4 million to reconvert vineyards belonging to 139 Galician winegrowers - Demócrata — Demócrata
-- [2026-12-24] Chile’s Concha y Toro Acquires Argentina’s Zorzal Wines - Vinetur — Vinetur
-- [2026-12-24] Clos Rougeard 在 Vinous Icons：大师班（2026 年 12 月）- Vinous — Vinous
-- [2026-12-24] To join the European Union, Moldova brings out… Six sparkling wines - Winemag.it — Winemag.it
 
-## src-gnews-wine-export（45 条）
+## src-gnews-wine-export（41 条）
 
 - [2026-12-31] U.S. Ends AGOA Trade Preferences for South Africa and Rwanda Starting Jan. 1 - Vinetur — Vinetur
 - [2026-12-31] Spain’s Wine Exports Fell 5.5% in Value and 9.2% in Volume in October - Vinetur — Vinetur
+- [2026-12-30] 喀麦隆将于 2027 年对啤酒瓶和啤酒罐征收 5 非洲金融共同体法郎的税费 - Vinetur — Vinetur
 - [2026-12-30] 投资机构主席：格鲁吉亚葡萄酒约占中国葡萄酒进口量的0.65% - 1TV.GE — 1TV.GE
 - [2026-12-30] 不列颠哥伦比亚省酒庄业主敦促加拿大取消对美国商品的报复性关税 - Vinetur — Vinetur
 - [2026-12-29] Okanagan wine producer wants end to retaliatory tariffs against the U.S. - Business in Vancouver — Business in Vancouver
@@ -1021,11 +924,6 @@
 - [2026-12-25] Guinness Sales Rose About 25% in the U.S. Over a Decade - Vinetur — Vinetur
 - [2026-12-25] Russia Will Raise Minimum Prices for Spirits Above 28% Alcohol on Jan. 1, 2027 - Vinetur — Vinetur
 - [2026-12-25] Chinese Winemakers Pitch Their Bottles for Hotpot and Barbecue - Vinetur — Vinetur
-- [2026-12-24] 英国陷入财务困境的酒店和休闲公司数量增加 28.8% - Vinetur — Vinetur
-- [2026-12-24] French Wine Shipments to the U.S. Rose 10% by Volume in the First 10 Months of 2026 - Vinetur — Vinetur
-- [2026-12-24] 印度同意根据拟议的贸易协定下调加拿大黑麦威士忌的关税 - Vinetur — Vinetur
-- [2026-12-24] 美国贸易法院下令向部分进口商退还关税 - Vinetur — Vinetur
-- [2026-12-24] 欧盟暂时免除对小批量跨境卖家的包装代表规定 - Vinetur — Vinetur
 
 ## src-gnews-wine-harvest（6 条）
 
@@ -1036,7 +934,7 @@
 - [2026-12-29] 11款平价香槟，是昂贵香槟的绝佳替代品 - Tasting Table — Tasting Table
 - [2026-12-29] 纽约州伯德特的达米亚尼酒窖：东岸红酒、营业时间和品酒室 - stupidDOPE — stupidDOPE
 
-## src-gnews-wine-market（37 条）
+## src-gnews-wine-market（32 条）
 
 - [2026-12-31] ANSA 为消费者提供有关选择和供应起泡酒的建议 - logos-pres — logos-pres
 - [2026-12-31] TREASURY WINE EST ORD (TSRYF) 股价和数据 - Business Insider — Business Insider
@@ -1070,11 +968,6 @@
 - [2026-12-25] Italian Wine Brands S.p.A. A (MR3.DU) 2025财年上半年财报电话会议纪要 - 雅虎财经 — Yahoo Finance
 - [2026-12-25] From investment 'bubble' to recovery for fine wines - Ink.com — Ink.com
 - [2026-12-25] Wine investors toast gains after three years in the red - Financial Times — Financial Times
-- [2026-12-24] Legendary wine writer Philip White passes away - Australia’s Wine Business Magazine — Australia’s Wine Business Magazine
-- [2026-12-24] China’s Imports of Chilean Wine Fell 44.2% by Volume Through September 2026 - Vinetur — Vinetur
-- [2026-12-24] 2026年展望：是什么推动着印度的家电市场？- 印度零售商 — Indian Retailer
-- [2026-12-24] Australia’s Wine Production Falls to Its Lowest Level Since 2000 - Vinetur — Vinetur
-- [2026-12-24] (ASX:TWE) Treasury Wine Estates Welcomes Olivier Goudet to Board - Kalkine Media — Kalkine Media
 
 ## src-gnews-wine-pt（1 条）
 
@@ -1084,7 +977,7 @@
 
 - [2026-12-31] 圣胡安在阿根廷境内的葡萄酒出货量在前11个月下降了43.8% - Vinetur — Vinetur
 
-## src-google-news-ningxia（14 条）
+## src-google-news-ningxia（12 条）
 
 - [2026-12-31] 宁夏擘画“十五五”文旅蓝图 打造国际旅游目的地 - 中国新闻网 — 中国新闻网
 - [2026-12-31] 塞上江南何以走向世界？宁夏擘画 “十五五” 文旅新图景 - 央广网 — 央广网
@@ -1098,10 +991,8 @@
 - [2026-12-25] 【宁夏研究院】宁夏特色农业科技成果及创新团队供需对接活动举行 - 西北农林科技大学 — 西北农林科技大学
 - [2026-12-25] “山海联动·融合赋能”跨区域文旅消费交流活动在宁夏银川举办 - 央广网 — 央广网
 - [2026-12-25] 宁夏大学两人捧回全国技术市场领域最高奖项 - 中国科技网 — 中国科技网
-- [2026-12-24] 小店大国|反转产销思路！宁夏茶饮小店走出本土风物破圈新路径 - 凤凰网 — 凤凰网
-- [2026-12-24] 西北农林科技大学“五色成果”链起宁夏特色农业 - 中国科技网 — 中国科技网
 
-## src-jancis-robinson（9 条）
+## src-jancis-robinson（7 条）
 
 - [2026-12-31] Our 2026 in wine – a look back — Jancis Robinson
 - [2026-12-31] 2026 年回顾 – Alder 最难忘的葡萄酒 — Jancis Robinson
@@ -1110,21 +1001,18 @@
 - [2026-12-28] 2023 年巴罗洛葡萄酒预览 – 出乎意料的美妙 — Jancis Robinson
 - [2026-12-27] Nick's new year message to the hospitality industry — Jancis Robinson
 - [2026-12-26] 2026 年每周精选葡萄酒 – 回顾 — Jancis Robinson
-- [2026-12-24] 与 Dermot Sugrue 共进爱尔兰午餐 — Jancis Robinson
-- [2026-12-24] Ukrainian wine history, rewritten — Jancis Robinson
 
 ## src-just-drinks（1 条）
 
 - [2026-12-30] The drinks industry stories that defined 2026 — Just Drinks
 
-## src-wine-anorak（6 条）
+## src-wine-anorak（5 条）
 
 - [2026-12-31] Alheit 酿酒厂，南非最优秀的酿酒商之一 — The Wine Anorak
 - [2026-12-30] 亮点：1996 年份阿尔萨斯罗利·加斯曼酒庄灰皮诺晚收葡萄酒 — The Wine Anorak
 - [2026-12-29] 贝灵翰酒庄：南非一家重要的酿酒厂，产品涵盖高档葡萄酒和低价葡萄酒（已更新新酿葡萄酒） — The Wine Anorak
 - [2026-12-29] Vinho Verde mini-study: five wines illustrating the diversity and potential of this important Portuguese wine region — The Wine Anorak
 - [2026-12-27] 博德加·科洛梅酒庄是阿根廷著名高海拔萨尔塔产区的领先酿酒商 — The Wine Anorak
-- [2026-12-24] Hogan Wines，来自一家卓越的南非酒庄的迷人系列 — The Wine Anorak
 
 ## src-wine-enthusiast（2 条）
 
@@ -1146,14 +1034,13 @@
 - [2026-12-30] 皮齐尼酒庄帕沃纳灰皮诺葡萄酒 2026 — Wine Pilot
 - [2026-12-30] Gaffy & Neal 莫宁顿半岛“半岛”霞多丽 2025 — Wine Pilot
 
-## src-winemag（4 条）
+## src-winemag（3 条）
 
 - [2026-12-29] These Bars Want You to Roll the Dice on Your Next Drink — Wine Magazine (US)
 - [2026-12-28] How to Buy a Wine Fridge for Your Garage — Wine Magazine (US)
 - [2026-12-25] This Aromatized Aperitif Is One of France’s Best Kept Secrets — Wine Magazine (US)
-- [2026-12-24] The Coziest Winter Spirits to Sip This Season — Wine Magazine (US)
 
-## src-winemag-italy（27 条）
+## src-winemag-italy（24 条）
 
 - [2026-12-31] DO Cava, appello viticoltori contro fuga cantine dalla denominazione — WineMag Italia
 - [2026-12-30] 皮奇尼集团从Prosit手中收购蒙塔奇诺酒庄。从布鲁奈罗到普罗塞克，集团的收购行动 — WineMag Italia
@@ -1179,9 +1066,6 @@
 - [2026-12-28] 托斯卡纳海岸 IGT 安索尼卡 2025 圣卢西亚，圣卢西亚 — WineMag Italia
 - [2026-12-26] 皮埃朗杰洛·博阿蒂（Pierangelo Boatti）突然去世，他是蒙苏佩洛（Monsupello）的灵魂人物 — WineMag Italia
 - [2026-12-25] Morettino推出“Aziza”：咖啡成为一件艺术品和和平的讯息 — WineMag Italia
-- [2026-12-24] 香槟！约会：香槟公园化身为露天舞台 — WineMag Italia
-- [2026-12-24] 福尔泰代伊马尔米王子酒店的新年夜：由大厨 Valentino Cassanelli 亲自操刀的除夕大餐 — WineMag Italia
-- [2026-12-24] Per entrare nell’Unione europea, la Moldova sfodera… Sei spumanti — WineMag Italia
 
 ---
 

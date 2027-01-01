@@ -1,110 +1,109 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "recommended": [
     {
-      "item_id": "intel-7cf77b3b3f49d796",
-      "title": "Six last-minute US supermarket sparkling wine picks for less than $25",
-      "title_zh": "美国超市不到25美元的六款临时起泡酒精选",
+      "item_id": "intel-95de68cd8935a1b0",
+      "title": "Bollinger confirms how long opened Champagne lasts after New Year's Eve - Wales Online",
+      "title_zh": "Bollinger证实了开瓶后的香槟在元旦过后能保存多久 - Wales Online",
+      "publisher": "Wales Online",
+      "grade": "D",
+      "score": 51,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOazY2Z0xRQ2V0ZnEyUGdhdTl0Y0pSSWlMclQ2VXhrVHhvOHNkVmgyUHhnVS1BTFIyeE1FWU9vbW1qaWpQR3BzM1dDSDU1Q2IteVMzSTJ6QTJGcHFacUN1T19QTVlVdFAtM18zRWpmb0M4LWFjd0RyZHhDQTJpZkRWRVVZTzNLb2xDUHJsV1lsUldJbENCMDVMclM0YXc0UEnSAaQBQVVfeXFMTUhWNVd4a24tNnRUYzlpSVhBbDRHN19vVUZ0bEJXTnFVbnB1OXpfS1J2U1hWRzB2M2VxX05jMUo2WUpEREFvNHRKSmRYbDlldEphZkR0RDJXT0ZIcFA0SThacF9ZUnJoU2RNb0t1LV8tQU54MVR4ZlBhWlhubWl1RU5sTnZxTzUtSmttRTdfSWR4SFlNeHc2WnZhMjV1QWZWeHlmRDg?oc=5"
+    },
+    {
+      "item_id": "intel-9776d2f351a74376",
+      "title": "宁夏：打造国内知名葡萄酒旅游目的地 - 证券日报",
+      "title_zh": "宁夏：打造国内知名葡萄酒旅游目的地 - 证券日报",
+      "publisher": "证券日报",
+      "grade": "D",
+      "score": 49,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fUDhPSFZFYVdJd2pNMGhtY3JTTDktbmh1WkdyOW5SSU9VU0ZMZ0lGSWU4UkRlSE5iU2Z5TTBieHlOUUkwQWZzaWRVQ2FWcmFyTF96ZVhWTG1lN3pnVWNOSXI5YVRXS2FBNXdhVXVfMWdNXzRaZjBV?oc=5"
+    },
+    {
+      "item_id": "intel-80d97c1f11d00ad3",
+      "title": "Ophthalmologists are warning that champagne corks can cause serious eye injuries - qz.com",
+      "title_zh": "眼科医生警告称，香槟酒瓶塞可能造成严重的眼部损伤 - qz.com",
+      "publisher": "qz.com",
+      "grade": "D",
+      "score": 48,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoSF9ZVlRkZ19NNDBjN3VBRnBidGJKMDFrRWtybi0tanNvWmZ5dlo0ZUZwQVJWMEFSd0tpRElIVUFKaXljQXNhREt0MkZzM2tTOGd2cERrcEZDb29lWGZyU2tINXFwOFZ6Yzg5ZGpwVlpmanIyTzBpM2pOQzU?oc=5"
+    },
+    {
+      "item_id": "intel-63a785b81451283a",
+      "title": "Marella Cruises Rings In 2027 With 8,500 Champagne Glasses - Cruise Addicts",
+      "title_zh": "Marella Cruises 将用 8,500 只香槟杯迎接 2027 年 - Cruise Addicts",
+      "publisher": "Cruise Addicts",
+      "grade": "D",
+      "score": 48,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsQ0k5RFhEZ01iSmNkYnA5Uk1RUlRMU3FRRmRMNVpxWmlYSFppekRLX05BdkRqZkIyU0t0UzFCajBOSldVTW5DNjdxSWF5dWIyN1A4MExzaFprT013ZjVzanlKbXZfalk?oc=5"
+    },
+    {
+      "item_id": "intel-36a0302a03222364",
+      "title": "Champagne's bubbles began as a weather mistake in France - Yahoo News UK",
+      "title_zh": "香槟的气泡源于法国的一次天气失误 - Yahoo新闻英国",
+      "publisher": "Yahoo News UK",
+      "grade": "D",
+      "score": 48,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXFOVUJuNk9ZU3ZpTjc2TFh1X1pRSk1ISl9sSDFYb0o0SVJEeS1uc2VGMXRQcFI4VUplSFgzUVBMeWh0WEZEVkh0YjhEMEpiWjdNVFZlN0ZVdjNJRThSQXk2U1k5THhCSnF0emFlMWxyVWxheVFDeVZJNnFwNnZabWE5a0FrN3Fu?oc=5"
+    },
+    {
+      "item_id": "intel-45a44b69d71573fd",
+      "title": "Want to Drink Less Without Giving Up Wine? There’s a French Alternative to Dry January - Food & Wine",
+      "title_zh": "想在不戒酒的情况下减少饮酒量吗？有一种法国替代方案可以取代“无酒一月”——美食与葡萄酒",
+      "publisher": "Food & Wine",
+      "grade": "D",
+      "score": 47,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kNGVFMUx4X2VVcURSNjlEb3lRWmZ4aUlmcE9FbHhpWTJiU2dRZnNhck5JZFBiYVNEWmFyQUtQcktWQkxjZGpEdXphT1ZVMGV6SXo5RUpUczEzMHFkSEtoUVVhSE5hRXJxR0hj?oc=5"
+    },
+    {
+      "item_id": "intel-e5760a7ca4ae929d",
+      "title": "American Express axes The Platinum Card’s S$400 wine credit for 2027 - The MileLion",
+      "title_zh": "美国运通将取消2027年白金卡的400新元葡萄酒消费金 - The MileLion",
+      "publisher": "The MileLion",
+      "grade": "D",
+      "score": 47,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOU95YWJRYVJBbXVIXzVyT0hvcXo5eE5yNFZla3ZHWEFLVHlsSzJIWDF0M1dKZUxLOU5SYXd5Q1VpelhZSF84dDdGdkxVN0RqaUJGSHFhOWx3QWx0Q2xTS2drNDBuenFwdkp1U19jdFExN1RjN0pmdDJtQ0JhY0JiWkRvcEowSC14TV9SNUp3SGJwX0FtWm1lSnFOcDFxMFFs?oc=5"
+    },
+    {
+      "item_id": "intel-8e613aef33df60fd",
+      "title": "Need festive fizz for under $25 in the US? Try these 6 sparkling wines - Decanter",
+      "title_zh": "想在美国以不到 25 美元的价格买到适合节日饮用的起泡酒？不妨品尝这 6 款起泡酒 - Decanter",
       "publisher": "Decanter",
-      "grade": "C",
-      "score": 64,
-      "url": "https://www.decanter.com/wine/sparkling-wine/six-last-minute-us-supermarket-sparkling-wine-picks-for-less-than-usd25/"
-    },
-    {
-      "item_id": "intel-d2c5b4e46ef05458",
-      "title": "Archaeologists Are Rebuilding Italy’s Oldest Wine",
-      "title_zh": "考古学家正在重制意大利最古老的葡萄酒",
-      "publisher": "Wine Magazine (US)",
       "grade": "D",
-      "score": 54,
-      "url": "https://www.wineenthusiast.com/culture/wine/chianti-ancient-grapes/"
+      "score": 47,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWNTQWJrdm00UC0tZTdhdHhQQ08xcHF2NDBxb295eFNmWUNieG1JUldYdnc3UzY2dFdHaVhiaUYzNG55UWhEYklHWWNuQnl4Z1l1bUt5VEJCU3dUNjlJbmdJSzlmcjJmQmVlaTVqbTlhNEtXTjluOW5PODFoZUFzTm80ZHJXME9aNkhDX3lUVndaUGRuWWZaRGhDWHh3ZGVXYXEtSGw3ZG42eC1CUzdaUnY3YWVFMi02?oc=5"
     },
     {
-      "item_id": "intel-ae29a8316f4b375e",
-      "title": "San Juan’s Wine Shipments Within Argentina Fell 43.8% in the First 11 Months - Vinetur",
-      "title_zh": "圣胡安在阿根廷境内的葡萄酒出货量在前11个月下降了43.8% - Vinetur",
-      "publisher": "Vinetur",
-      "grade": "D",
-      "score": 51,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHNLY1dRYlBYOTFxdjBkODg3SHFwQXAxZTV4cjFVWnBVZnl3NkR6MGI4UkNtc1FuWjEwZXJrWmt5OWtlVlR3bF9Rdmo4a3JQcUowVHdnX3ljcEZ0T3RRT0F3YWRXWW9ac1JkVHN3c2U5OWFCNkpRNEkwUGhvbW5zcktHRUpZQ2N5NG85Qlc5VEc5aG9sVTVfZEE3dkhlNXEyUWN5ZmlSWDhtT3NUQVlZb0RyLUVQMWlXa05JedIBwgFBVV95cUxPTzN6THRlbElhSEJCck1JWl85NW1QWE8xZ3VVVFhtbFJNLTFfOTNwT2NkUnhzTlR6cTh4OFc1aEZ4bWR0WXFMbnJkQW5pYmx3OW9oUFBtUGRzTlctRGtQLVh5YzFERmlETmdYVHE4SVVJOFVCaDJWLWFpVHZCb2RMb3RPSE9HYVJqVU9wY0kzblJERWczcjltZUNBXzlRQW5ORUYtYmxGdHFXZ1FfYkZQelZCN00xVFByclRKa01GOVFmUQ?oc=5"
-    },
-    {
-      "item_id": "intel-7afcaf47b39c8ae6",
-      "title": "Cook's Alcohol Removed Sparkling Brut: $9.99 Nonalcoholic California Champagne, Under 0.5% ABV, Nationwide January 2027 - Totally The Bomb",
-      "title_zh": "Cook's 无酒精起泡干型香槟：$9.99 无酒精加州香槟，酒精度低于 0.5%，2027 年 1 月全国上市 - 绝对超赞",
-      "publisher": "Totally The Bomb",
-      "grade": "D",
-      "score": 51,
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80RlRnTmFpM3ZOWmxFbEtBamFqLVMyZW9TY01VZjF4NkVfUkZneTZYbVFvTVBQRkphQ1pWdzVpWVI2MWE4T3Ntd2gwYWduQy1vcDVqRXRnakV6WHBDcVFKUWFBa2dRNFg2bFNSWm5vckh1QQ?oc=5"
-    },
-    {
-      "item_id": "intel-73223fb6cc6b366f",
-      "title": "第五届(宁夏)贺兰山东麓葡萄酒大赛暨TOP100 CMB十年金典葡萄酒、第三届布鲁塞尔马瑟兰葡萄酒大赛 - 中国日报网",
-      "title_zh": "第五届(宁夏)贺兰山东麓葡萄酒大赛暨TOP100 CMB十年金典葡萄酒、第三届布鲁塞尔马瑟兰葡萄酒大赛 - 中国日报网",
-      "publisher": "中国日报网",
-      "grade": "D",
-      "score": 50,
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yN2F1ZGlfc211emd5LVFLQzA2bnV0ZFo0SG9lb3NsWDdtenF0MHd2eXJkM1FIZmlLZ3QxOGM1Q05lc3BMaHNkY3dJN0d0LV9JeDNwVjNyTWQ4WTBpSlhQRmVvY2M5dl96MHBhbXFvS3kyTm9EcEV4SXh3RDc?oc=5"
-    },
-    {
-      "item_id": "intel-5f5a9cdfe882933a",
+      "item_id": "intel-60f94ab02c6cb74a",
       "title": "Chile Seeks Wider U.S. Tariff Exemptions for Exports Including Wine - Vinetur",
       "title_zh": "智利寻求美国对包括葡萄酒在内的出口产品给予更广泛的关税豁免 - Vinetur",
       "publisher": "Vinetur",
       "grade": "D",
-      "score": 49,
+      "score": 47,
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGVJQjZUUkRaVkVMU29vaVNlWFNoRFJqUHJVRTNiM1VJS3RLbnFQc1kxRFhuNGw5SkZETmxqQnFERy1UMjkzU0RuTnhsMWJ2Tzl1bVh6cGppSXlrbWpKMmdGZHNsb3FCVVJ4a1A5WnRIVmJNU3J4NlpLTXVkY0p6MzhlWjNDeXY4a284MlpBc3pDSUhSM1RWQmNWVTNSLU1Bb3BUUE5oMXRqcWFOaXBvWFFn0gG3AUFVX3lxTE1GM3B3bDZZUXJudlNlZVpOQlIwdHp1bVpOOUx1R3Z6dmJtRFdSTTVWM1VQeGFsY1RzUWkyWVk1OHBLVVN0X3gycnpqV0pYSlBJclVqYmYxTkJsc2FtdTJYSGVHazhBODd1N2dGZXlSc3cyUHMtY0NmdXk0d0xnd1VDZTBXRkFPRlAxNkMtX3RmSGNzMy1lTkZORGNLeUotTDVGWGRNdGw5dmM2VHAxOFNOM1h2alc1OA?oc=5"
     },
     {
-      "item_id": "intel-dac7bf35adc0a823",
+      "item_id": "intel-ef2e9eef3865b16c",
       "title": "A California wine industry renegade has figured out how to make good nonalcoholic wine - San Francisco Chronicle",
-      "title_zh": "加州葡萄酒业的叛逆者找到了酿造优质无醇葡萄酒的方法 - 旧金山纪事报",
+      "title_zh": "加州葡萄酒行业的一位叛逆者找到了酿造优质无酒精葡萄酒的方法 - 旧金山纪事报",
       "publisher": "San Francisco Chronicle",
       "grade": "D",
-      "score": 49,
+      "score": 47,
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMmJuOGlmMWVPZ0g4cGVTTXRRTVBIbUs3OTJ5MjhPbGVXbmlid1NOS0duSU9sZFVETGp5d1NGMHBESzVyMnduU3dyU2JaTks2d3BadXZOc3ZJUVB3Yl9rX1c4VG9kWWJad3RzZHlucE1EOFJZdEphUy1Tb0g4ZTRxN3phUnFLaDROMDZHRjRBVlZrdWc?oc=5"
-    },
-    {
-      "item_id": "intel-4c263aef437cd6d5",
-      "title": "Napa Valley 2026 in Pictures, Part 2: Summer and Fall - Napa Valley Features | Substack",
-      "title_zh": "图说纳帕谷2026年（第2部分）：夏季和秋季 - 纳帕谷专题 | Substack",
-      "publisher": "Napa Valley Features | Substack",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWdDZV9CTy1xMTBiZnFSMWFGbDlLdzZERngtUVYwZnZRLWQ2dGd3NC1EZWNhQjdkZEVyV2J4ZFRRY3k3QzZzUF8tT2pKZFlYS3NBeWI3NkV2UE4yUlE0SkJycEVYQVczX0xLWFQwQWNsTVFDemZZdXZZU1N2YnQyMVEwNzZSSDhYQ3JIVkpOREw4eWpn?oc=5"
-    },
-    {
-      "item_id": "intel-6f301c29e81711a8",
-      "title": "Man Gets Prison After Knocking Down Pole In Police Chase: Napa DA - Patch",
-      "title_zh": "纳帕地检署：男子在警方追捕中撞倒电线杆后被判入狱 - Patch",
-      "publisher": "Patch",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRFhscnBjeEpHU2ItWEp2UWF1ZGRnckRXcjhKUTFVUC1ndF9hQ1ZreTdHdm5fSElxNW81YVdjQ2lhSHJVM1o3ZUE1UUVUZ09pWDdFMzBCRlB5OWpramxzb1REd1kwQWhZTVNDbi1YQUNqZkp0WDVqZVlLZGo1RERYaWpqTWQwcnBFeHhGWlFBUklodXNhQWJkVXoweWh2UFFXVF9j0gG4AUFVX3lxTFBJZTRZN1dKMjdDMllGbHNiV1V6TlFVLTllVmNtMUVoS3FvNUNObE1tT0l2QlhYN1BxYlhjeDE3bUJXQmpqUE5OX25ZTmdtaXZMSmR2bEZybXRNT00xQmdGdV9NeExjRlhqeXV5dTVubDNBa2lqNkdzMV9XdjlSZ2tmLXJIQkZsdmR1Y2VkOGNWTEsxdkRPMmpMQjZSdDhQYzgtVVZFdHRCbDNiOFl1UVc3Ty0wVGlNQWw?oc=5"
-    },
-    {
-      "item_id": "intel-b71916a0b7561912",
-      "title": "Kansas City Champagne Bar Closes as New Year Recipes Gain Attention - cwibc.co.id",
-      "title_zh": "堪萨斯城香槟酒吧歇业，新年食谱备受关注 - cwibc.co.id",
-      "publisher": "cwibc.co.id",
-      "grade": "D",
-      "score": 48,
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10Y3plcjJVdnNOLXNFX244bklCWFdZczBSX1VDdnFYN3ktME0wcHJhalVRYW5tRDZRejBrazNWQ0ZxM1VWUEluNXY0QlVDZzZQd2s2a3o5RnJxZEE5SFJKQ2p0UQ?oc=5"
     }
   ],
   "stats": {
-    "total_items": 127,
+    "total_items": 66,
     "grade_distribution": {
-      "C": 1,
-      "D": 126
+      "D": 66
     },
-    "unique_entities": 23,
+    "unique_entities": 16,
     "top_sources": [
-      "Food & Wine",
-      "The Business Times",
-      "NEWS.am Style",
-      "Kalkine Media",
-      "Inquirer.com"
+      "Ibiza Daily News",
+      "qz.com",
+      "Bloomberg.com",
+      "Cruise Addicts",
+      "italien.news"
     ]
   }
 }

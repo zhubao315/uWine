@@ -588,35 +588,6 @@
       "summary_zh": "【内容摘要】据Decanter报道：美国超市不到25美元的六款临时起泡酒精选\n如果您想以实惠的价格享受新年佳节的欢愉，不妨选择Costco的Kirkland Signature系列或美国独家普罗塞克起泡酒。\n（发布时间 2026-12-31 · 涉及 美国）\n\n【uWine 专业分析】来源背景：国际权威葡萄酒媒体，以盲品评分和深度产区报道著称。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-a092258480ef644d",
-      "content_hash": "a092258480ef644de32300df89f06760863a1ee815cbe20a0f611357e1799e09",
-      "source_id": "src-gnews-france-wine",
-      "publisher": "Decanter",
-      "title": "Need festive fizz for under $25 in the US? Try these 6 sparkling wines - Decanter",
-      "summary_excerpt": "Need festive fizz for under $25 in the US? Try these 6 sparkling wines Decanter",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWNTQWJrdm00UC0tZTdhdHhQQ08xcHF2NDBxb295eFNmWUNieG1JUldYdnc3UzY2dFdHaVhiaUYzNG55UWhEYklHWWNuQnl4Z1l1bUt5VEJCU3dUNjlJbmdJSzlmcjJmQmVlaTVqbTlhNEtXTjluOW5PODFoZUFzTm80ZHJXME9aNkhDX3lUVndaUGRuWWZaRGhDWHh3ZGVXYXEtSGw3ZG42eC1CUzdaUnY3YWVFMi02?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWNTQWJrdm00UC0tZTdhdHhQQ08xcHF2NDBxb295eFNmWUNieG1JUldYdnc3UzY2dFdHaVhiaUYzNG55UWhEYklHWWNuQnl4Z1l1bUt5VEJCU3dUNjlJbmdJSzlmcjJmQmVlaTVqbTlhNEtXTjluOW5PODFoZUFzTm80ZHJXME9aNkhDX3lUVndaUGRuWWZaRGhDWHh3ZGVXYXEtSGw3ZG42eC1CUzdaUnY3YWVFMi02?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-31T20:24:58Z",
-      "captured_at": "2026-12-31T23:34:24Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-us",
-          "name_zh": "美国",
-          "name_en": "United States",
-          "matched": "US"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "想在美国以不到 25 美元的价格买到适合节日饮用的起泡酒吗？不妨品尝这 6 款起泡酒 - Decanter",
-      "excerpt_zh": "想在美国以不到 25 美元的价格买到适合节日气氛的起泡酒？不妨试试这 6 款起泡酒 Decanter",
-      "summary_zh": "【内容摘要】据Decanter报道：想在美国以不到 25 美元的价格买到适合节日饮用的起泡酒吗？不妨品尝这 6 款起泡酒 - Decanter\n想在美国以不到 25 美元的价格买到适合节日气氛的起泡酒？不妨试试这 6 款起泡酒 Decanter\n（发布时间 2026-12-31 · 涉及 美国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：美国。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-195b46117dde525c",
       "content_hash": "195b46117dde525c8b45ecb0514892a22563b47270c772b2bb9b03a4957893ff",
       "source_id": "src-gnews-napa",
@@ -3949,28 +3920,6 @@
       "summary_zh": "【内容摘要】据Vinetur报道：图林根州啤酒价格在11月同比上涨3.5% - Vinetur\n图林根州啤酒价格在11月同比上涨3.5% Vinetur\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-03b7d9f52c48dc2e",
-      "content_hash": "03b7d9f52c48dc2ef14ebfc4f23ae3e215d81f3ac72e4f2dfdad2d9e2e1cd64d",
-      "source_id": "src-gnews-spain-wine",
-      "publisher": "Vinetur",
-      "title": "Cameroon Adopts a 5 CFA Franc Tax on Beer Bottles and Cans for 2027 - Vinetur",
-      "summary_excerpt": "Cameroon Adopts a 5 CFA Franc Tax on Beer Bottles and Cans for 2027 Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNekN5VXg0SGJRVUNMT3c5UXhmSTZrX2NlT2ZaUWhUeFpXdkZlMWpkVFlMOHU5YXdnS2pzN3E0X0daLVFYVVp4U3I0SHotMmFLdDRSLUtBMU8wN2UxMkt3TGUzMWl2T3hXM05oVURTeVdfdV83OWVLemszSHl2TW5VYWMwbTRQODVnOGtoZEs2a2t1dEhFT2wwZU5Lb3BJUDY2TTBVb0VMQklURExLcjRyM1hXTmTSAboBQVVfeXFMUEVPV1lJdmhGYkJpODZuem1xWTZmRlhXeUVZLUExY25qWlE3RVVxZHBQOVJFS1NjdmpRNlljMHVVcUpKQ2Fja1RRZVUzQjFMX0NqTTNENjVQM2lvUWN0Und6dF81UEZSQlU5WkpCcVYydUtoQ1J5MVJoY0Q5ZUVzVC1IWHBrdjVFWlFIMnc0Wkp2WlNQdUpsY0J0YTdWMTg0Z0FoWTFSSHhsOXpuUnFaRlN3alFUNWQybWtB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNekN5VXg0SGJRVUNMT3c5UXhmSTZrX2NlT2ZaUWhUeFpXdkZlMWpkVFlMOHU5YXdnS2pzN3E0X0daLVFYVVp4U3I0SHotMmFLdDRSLUtBMU8wN2UxMkt3TGUzMWl2T3hXM05oVURTeVdfdV83OWVLemszSHl2TW5VYWMwbTRQODVnOGtoZEs2a2t1dEhFT2wwZU5Lb3BJUDY2TTBVb0VMQklURExLcjRyM1hXTmTSAboBQVVfeXFMUEVPV1lJdmhGYkJpODZuem1xWTZmRlhXeUVZLUExY25qWlE3RVVxZHBQOVJFS1NjdmpRNlljMHVVcUpKQ2Fja1RRZVUzQjFMX0NqTTNENjVQM2lvUWN0Und6dF81UEZSQlU5WkpCcVYydUtoQ1J5MVJoY0Q5ZUVzVC1IWHBrdjVFWlFIMnc0Wkp2WlNQdUpsY0J0YTdWMTg0Z0FoWTFSSHhsOXpuUnFaRlN3alFUNWQybWtB?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T21:31:08Z",
-      "captured_at": "2026-12-31T06:16:13Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "喀麦隆将于 2027 年对啤酒瓶和啤酒罐征收 5 非洲法郎的税费 - Vinetur",
-      "excerpt_zh": "喀麦隆将对啤酒瓶和啤酒罐征收5西非法郎的税费，自2027年起实施 Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：喀麦隆将于 2027 年对啤酒瓶和啤酒罐征收 5 非洲法郎的税费 - Vinetur\n喀麦隆将对啤酒瓶和啤酒罐征收5西非法郎的税费，自2027年起实施 Vinetur\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-d054d1304dee8471",
       "content_hash": "d054d1304dee8471aeb110011caf48aab2a56bcdc58417e5566d2b58253d1c94",
       "source_id": "src-gnews-italy-wine",
@@ -4979,35 +4928,6 @@
       "title_zh": "新西兰葡萄酒出口量增长6.05%，收入仅增0.48% - Vinetur",
       "excerpt_zh": "新西兰葡萄酒出口量增长6.05%，收入仅增0.48% Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：新西兰葡萄酒出口量增长6.05%，收入仅增0.48% - Vinetur\n新西兰葡萄酒出口量增长6.05%，收入仅增0.48% Vinetur\n（发布时间 2026-12-30 · 涉及 新西兰）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：新西兰。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-678a8baca171ed34",
-      "content_hash": "678a8baca171ed340e55edd84e61954c4e2745cca71373e7360b2f20156175cd",
-      "source_id": "src-gnews-champagne",
-      "publisher": "fox5sandiego.com",
-      "title": "Best Champagne and sparkling wines for New Year’s Eve - fox5sandiego.com",
-      "summary_excerpt": "Best Champagne and sparkling wines for New Year’s Eve fox5sandiego.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGUtemRQbWJEVC1aVi1aOWkzaHZ6NklhTVFObVNyd1FPWmR6aFpFa1pmXzVXenlPcEdwa1BxbV9PX1Qzd3FFc2RlVDR1ZzFLMm5GeUVWaGdCX0RhZGRHVXFXamNOMzNXN01JX3VJb05NT0p4TUlQM1RtX3A5OWctM0dpcG50QUdHVUVOS0laWmV0YmlsdnNFVQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGUtemRQbWJEVC1aVi1aOWkzaHZ6NklhTVFObVNyd1FPWmR6aFpFa1pmXzVXenlPcEdwa1BxbV9PX1Qzd3FFc2RlVDR1ZzFLMm5GeUVWaGdCX0RhZGRHVXFXamNOMzNXN01JX3VJb05NT0p4TUlQM1RtX3A5OWctM0dpcG50QUdHVUVOS0laWmV0YmlsdnNFVQ?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T18:45:17Z",
-      "captured_at": "2026-12-31T17:10:20Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-champagne",
-          "name_zh": "香槟",
-          "name_en": "Champagne",
-          "matched": "Champagne"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "最适合在除夕夜饮用的香槟和起泡酒 - fox5sandiego.com",
-      "excerpt_zh": "最适合在除夕夜饮用的香槟和起泡酒 fox5sandiego.com",
-      "summary_zh": "【内容摘要】据fox5sandiego.com报道：最适合在除夕夜饮用的香槟和起泡酒 - fox5sandiego.com\n最适合在除夕夜饮用的香槟和起泡酒 fox5sandiego.com\n（发布时间 2026-12-30 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-316b6ff46056b2c1",
@@ -6169,41 +6089,6 @@
       "title_zh": "430万座葡萄园的气候变化数据发布：到2050年气温将升高多少——全球农业",
       "excerpt_zh": "针对430万座葡萄园发布的气候变化数据：到2050年全球农业气温将上升的幅度如下",
       "summary_zh": "【内容摘要】据Global Agriculture报道：430万座葡萄园的气候变化数据发布：到2050年气温将升高多少——全球农业\n针对430万座葡萄园发布的气候变化数据：到2050年全球农业气温将上升的幅度如下\n（发布时间 2026-12-30）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-c41a3b694696d279",
-      "content_hash": "c41a3b694696d2790b46724d2edc8bf118c84c5bdcaacc4898a5e03f5d0b9dfb",
-      "source_id": "src-gnews-champagne",
-      "publisher": "The Weather Channel",
-      "title": "Champagne's bubbles began as a weather mistake in France - The Weather Channel",
-      "summary_excerpt": "Champagne's bubbles began as a weather mistake in France The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWV6WUFKZmwyLU8xb2FmamxfWkt1OWRhVFBHelJGUFRrNzljWTc3SzRGNEh4V0dnLXpqeDRDM2lfb01Lc2Rid0dEbmpzMjhiOTFRYXBuTHZFYjNjZWNUZ3RzUmV6NnJCaWQwNWFXdmtmbFliZW0zWnpaTEx1U2VwcnJlR0kxSHBWalRoWGR5dXNIdGNTQ0RfVWZ3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWV6WUFKZmwyLU8xb2FmamxfWkt1OWRhVFBHelJGUFRrNzljWTc3SzRGNEh4V0dnLXpqeDRDM2lfb01Lc2Rid0dEbmpzMjhiOTFRYXBuTHZFYjNjZWNUZ3RzUmV6NnJCaWQwNWFXdmtmbFliZW0zWnpaTEx1U2VwcnJlR0kxSHBWalRoWGR5dXNIdGNTQ0RfVWZ3?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-30T10:00:00Z",
-      "captured_at": "2026-12-31T23:34:24Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-champagne",
-          "name_zh": "香槟",
-          "name_en": "Champagne",
-          "matched": "Champagne"
-        },
-        {
-          "id": "country-france",
-          "name_zh": "法国",
-          "name_en": "France",
-          "matched": "France"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "香槟的气泡源于法国的一次天气失误 - 天气频道",
-      "excerpt_zh": "香槟的气泡源于法国的一次天气失误——气象频道",
-      "summary_zh": "【内容摘要】据The Weather Channel报道：香槟的气泡源于法国的一次天气失误 - 天气频道\n香槟的气泡源于法国的一次天气失误——气象频道\n（发布时间 2026-12-30 · 涉及 香槟、法国）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟, 法国。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-d461b35eee36e1ae",
