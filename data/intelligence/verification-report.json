@@ -1,24 +1,12 @@
 {
   "date": "2027-01-01",
   "stats": {
-    "total_verified": 104,
+    "total_verified": 74,
     "status_distribution": {
-      "needs_review": 102,
-      "verified": 1,
-      "flagged": 1
+      "needs_review": 74
     },
-    "average_confidence": 71.8,
-    "flagged_count": 1
+    "average_confidence": 70.9,
+    "flagged_count": 0
   },
-  "flagged_items": [
-    {
-      "item_id": "intel-74b81018c2ad44de",
-      "title": "Brad Pitt’s nasty legal battle over Angelina Jolie’s Miraval winery sale takes shocking new turn - AOL.com",
-      "confidence": 55,
-      "flags": [
-        "suspicious_pattern:shocking",
-        "suspicious_pattern:(?!^)[A-Z]{5,}"
-      ]
-    }
-  ]
+  "flagged_items": []
 }

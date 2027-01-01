@@ -2651,34 +2651,6 @@
       "summary_zh": "【内容摘要】据Electronics360报道：This 3D-printable robotic hand pours wine with remarkable precision - Electronics360\nThis 3D-printable robotic hand pours wine with remarkable precision Electronics360\n（发布时间 2026-12-31）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-75faf92a4da1900a",
-      "content_hash": "75faf92a4da1900ade5684f34b1ab7947a64a73c39b4bfc845585baf97ec981c",
-      "source_id": "src-gnews-champagne",
-      "publisher": "CNN",
-      "title": "How to safely open a champagne bottle - CNN",
-      "summary_excerpt": "How to safely open a champagne bottle CNN",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWGNKQkFJZWNjVmNWaGJ3UXBPdHd2Q3NTUzdJNmsxSFhqU3hqcFd1WTNQd2J2M0NocGtlVGVDdy1QdzNpaFNFeEJFZldGVnRackpPQ29CRkQzMjRRM2JXSHpaQzJBdmJSd0sxN3daVTIwQTMxQjItY2VRaEpNbmt3YzhWTUthekxRcHpBNHd5UzMzdVBG?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWGNKQkFJZWNjVmNWaGJ3UXBPdHd2Q3NTUzdJNmsxSFhqU3hqcFd1WTNQd2J2M0NocGtlVGVDdy1QdzNpaFNFeEJFZldGVnRackpPQ29CRkQzMjRRM2JXSHpaQzJBdmJSd0sxN3daVTIwQTMxQjItY2VRaEpNbmt3YzhWTUthekxRcHpBNHd5UzMzdVBG?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2026-12-31T09:00:23Z",
-      "captured_at": "2026-12-31T17:10:20Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-champagne",
-          "name_zh": "香槟",
-          "name_en": "Champagne",
-          "matched": "Champagne"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "How to safely open a champagne bottle - CNN",
-      "summary_zh": "【内容摘要】据CNN报道：How to safely open a champagne bottle - CNN\nHow to safely open a champagne bottle CNN\n（发布时间 2026-12-31 · 涉及 香槟）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：香槟。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。 内容类型：实用指南，适合操作参考。"
-    },
-    {
       "item_id": "intel-72e4bd9fa08c1b2e",
       "content_hash": "72e4bd9fa08c1b2e44a91c9716bae25e10de444bbd03dd1f0b9d40a38a009937",
       "source_id": "src-gnews-italy-wine",
