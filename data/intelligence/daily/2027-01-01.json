@@ -487,28 +487,6 @@
       "summary_zh": "【内容摘要】据The Wine Anorak报道：亮点：杰罗姆·布兰香槟酒庄拉普瓦洛特香槟 2019\n杰罗姆·布兰拉普伊洛特香槟 2019 年，法国，酒精度 20%。2020 年 3 月装瓶，2024 年 6 月吐泥。这款香槟含有 80% 的莫尼耶黑葡萄。\n（发布时间 2027-01-01 · 涉及 香槟、法国）\n\n【uWine 专业分析】来源背景：The Wine Anorak 发布的行业报道线索，引用前需核对原文。 涉及产区：香槟, 法国。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-024f0f87d2295c4c",
-      "content_hash": "024f0f87d2295c4c59c1398872f289edf70e28f9ac5f9a3d28780349aba3e869",
-      "source_id": "src-gnews-spain-wine",
-      "publisher": "Vinetur",
-      "title": "Codorníu Relies More on Still Wine, Which Reached 44% of Net Sales in 2025 - Vinetur",
-      "summary_excerpt": "Codorníu Relies More on Still Wine, Which Reached 44% of Net Sales in 2025 Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHZMWmlWUFNXSkFsaVRHUUZaZkF5OV9XRElfR19hSlF0NEsyR1l4UnRST0xUNnNjZjMyRXFXejlNcWxIQ2JSaklVTHpiU0Z6ODJjWDc4dkZRMjg4Y01sTWZVUjRkUnVrMi1XZWQ1QU4xbWRwOFpVM29Dd2N4bUk2dElYejU0Z1BMaVQ2dEpES3Q5UTRTeExwYzlqRE5TSF9FQVB4ZERWTW9nZXgxZ3JCdW93SlBHcFpiOXR30gHAAUFVX3lxTE5RX1JoNExjM0lQWXdUVFZuWm5Xd3NmVFBXMlVkWFlYWHp6YUY3dGx5M1NvY0dHa09sOW9GU1BWN0NnMU1qQ3ZqdE15bWxBVXE2QVFmdEhYWTcwR2h3XzRERl9vN2tCeFdyLVBLMFRaWWxfYnFMdlJEQnNMSjEzS3pjbnh1R3R4RUdUS1B0RnIwVUlBYWhLbWNnelozVzdMaWxYNndtaDgxSGNERi1PV0d4X3daZlFuaHN4S3hfQWpBcQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHZMWmlWUFNXSkFsaVRHUUZaZkF5OV9XRElfR19hSlF0NEsyR1l4UnRST0xUNnNjZjMyRXFXejlNcWxIQ2JSaklVTHpiU0Z6ODJjWDc4dkZRMjg4Y01sTWZVUjRkUnVrMi1XZWQ1QU4xbWRwOFpVM29Dd2N4bUk2dElYejU0Z1BMaVQ2dEpES3Q5UTRTeExwYzlqRE5TSF9FQVB4ZERWTW9nZXgxZ3JCdW93SlBHcFpiOXR30gHAAUFVX3lxTE5RX1JoNExjM0lQWXdUVFZuWm5Xd3NmVFBXMlVkWFlYWHp6YUY3dGx5M1NvY0dHa09sOW9GU1BWN0NnMU1qQ3ZqdE15bWxBVXE2QVFmdEhYWTcwR2h3XzRERl9vN2tCeFdyLVBLMFRaWWxfYnFMdlJEQnNMSjEzS3pjbnh1R3R4RUdUS1B0RnIwVUlBYWhLbWNnelozVzdMaWxYNndtaDgxSGNERi1PV0d4X3daZlFuaHN4S3hfQWpBcQ?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2027-01-01T18:37:42Z",
-      "captured_at": "2027-01-01T23:34:54Z",
-      "language": "en",
-      "entities": [],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "科多纽更倚重非起泡酒，2025年非起泡酒将占净销售额的44% - Vinetur",
-      "excerpt_zh": "柯多纽更倚重非起泡酒，2025年非起泡酒占净销售额的44% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：科多纽更倚重非起泡酒，2025年非起泡酒将占净销售额的44% - Vinetur\n柯多纽更倚重非起泡酒，2025年非起泡酒占净销售额的44% Vinetur\n（发布时间 2027-01-01）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-c1d04c4eb4dfbdd2",
       "content_hash": "c1d04c4eb4dfbdd2f0deb1836a40504c288fe1dc0501c602e8dd7ae52b3e9c7e",
       "source_id": "src-gnews-cn-wine",
@@ -1212,35 +1190,6 @@
       "summary_zh": "【内容摘要】据Vinetur报道：波兰将于2027年将啤酒消费税提高20.5% - Vinetur\n波兰将于 2027 年将啤酒消费税上调 20.5% Vinetur\n（发布时间 2027-01-01）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 时效性：今日发布，建议优先关注。"
     },
     {
-      "item_id": "intel-c6a097d538cf2066",
-      "content_hash": "c6a097d538cf20662e95d53115395010678012cf16f4fd0190813f31ed9322c3",
-      "source_id": "src-gnews-italy-wine",
-      "publisher": "Vinetur",
-      "title": "Study Finds Cholesterol Changes Differed Between Adults Who Drank Two Tokaj White Wines and Those Who Abstained - Vinetur",
-      "summary_excerpt": "Study Finds Cholesterol Changes Differed Between Adults Who Drank Two Tokaj White Wines and Those Who Abstained Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa2o5RDlpZHFRRnBmaDg4RWZ6bjhJdGlPbWVkcjhmY1JndVlOb0tDRXV5UVc0Q2FGT0p3M0NfZEp0c05WRVZQSG1qWjdVUXZWd2xPaDdISXdRZ3F0OU5UWm13WVVMVEU1cC1aOHFRcEk4c3V1UG9hX3YtUkVLSWlyNWF6V1d1OTNlcExQbUgzZkYtQnIwUHVxWEpqMGFkVUgtM1d0bDJyS3V4MnNXOUpTR3BsRVFQMUQxOXVlSENwUDlpUmFUbDU3N1RTTmhFa2VTc2s4UHVLXzVIOHdod1pVZDNsc19PZFJhcUVQa2VBa9IB9AFBVV95cUxOYXQxWlR5VGVvcFBxSVBJamExZlVIMURyRVd2VVN2WVAwckpNaGpvenRqdUlaSHkxTDVzdWMwWk1pR3FfbkV3THBVcG5Ud3ZMUDlMUlBMRHFyeHphdDFNUjVKdlNPR2VvSGN3UmRiZlJ1UkdJUjM1RFl1Vk5lV0hTQ0IzM1BhTlBZNGJzM0NDbTYzS08yVWJ3dFVnR203cXJJNkNIendZcHlfUzhaTGk1QXNwd1RDUVBpNFJTWnR1Y1VoUWIwUkdTV3UxaWJnRWx3U3o5c2ZXYWw1a3Q3SVd5TXJ6QU5jTWYtVEdpRGhJTEd1TFJP?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa2o5RDlpZHFRRnBmaDg4RWZ6bjhJdGlPbWVkcjhmY1JndVlOb0tDRXV5UVc0Q2FGT0p3M0NfZEp0c05WRVZQSG1qWjdVUXZWd2xPaDdISXdRZ3F0OU5UWm13WVVMVEU1cC1aOHFRcEk4c3V1UG9hX3YtUkVLSWlyNWF6V1d1OTNlcExQbUgzZkYtQnIwUHVxWEpqMGFkVUgtM1d0bDJyS3V4MnNXOUpTR3BsRVFQMUQxOXVlSENwUDlpUmFUbDU3N1RTTmhFa2VTc2s4UHVLXzVIOHdod1pVZDNsc19PZFJhcUVQa2VBa9IB9AFBVV95cUxOYXQxWlR5VGVvcFBxSVBJamExZlVIMURyRVd2VVN2WVAwckpNaGpvenRqdUlaSHkxTDVzdWMwWk1pR3FfbkV3THBVcG5Ud3ZMUDlMUlBMRHFyeHphdDFNUjVKdlNPR2VvSGN3UmRiZlJ1UkdJUjM1RFl1Vk5lV0hTQ0IzM1BhTlBZNGJzM0NDbTYzS08yVWJ3dFVnR203cXJJNkNIendZcHlfUzhaTGk1QXNwd1RDUVBpNFJTWnR1Y1VoUWIwUkdTV3UxaWJnRWx3U3o5c2ZXYWw1a3Q3SVd5TXJ6QU5jTWYtVEdpRGhJTEd1TFJP?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2027-01-01T14:11:39Z",
-      "captured_at": "2027-01-01T17:22:16Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "region-tokaj",
-          "name_zh": "托卡伊",
-          "name_en": "Tokaj",
-          "matched": "Tokaj"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "研究发现，饮用两杯托卡伊白葡萄酒的成年人与不饮酒的成年人之间胆固醇变化存在差异 - Vinetur",
-      "excerpt_zh": "研究发现，饮用两杯托卡伊白葡萄酒的成年人与不饮酒的成年人之间胆固醇变化存在差异Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：研究发现，饮用两杯托卡伊白葡萄酒的成年人与不饮酒的成年人之间胆固醇变化存在差异 - Vinetur\n研究发现，饮用两杯托卡伊白葡萄酒的成年人与不饮酒的成年人之间胆固醇变化存在差异Vinetur\n（发布时间 2027-01-01 · 涉及 托卡伊）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及产区：托卡伊。建议关注该产区的最新法规和市场动态。 时效性：今日发布，建议优先关注。"
-    },
-    {
       "item_id": "intel-11396f5bd6183103",
       "content_hash": "11396f5bd6183103770527fdd07fc6e6974f26126cd23d4b349b08e3ddb5aa7d",
       "source_id": "src-gnews-napa",
@@ -1578,35 +1527,6 @@
       "title_zh": "意大利葡萄酒行业预计节假日期间将开启 3.73 亿瓶意大利起泡酒 - Vinetur",
       "excerpt_zh": "意大利葡萄酒行业预计节假日期间将开启 3.73 亿瓶意大利起泡酒 Vinetur",
       "summary_zh": "【内容摘要】据Vinetur报道：意大利葡萄酒行业预计节假日期间将开启 3.73 亿瓶意大利起泡酒 - Vinetur\n意大利葡萄酒行业预计节假日期间将开启 3.73 亿瓶意大利起泡酒 Vinetur\n（发布时间 2027-01-01 · 涉及 意大利）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：意大利。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
-    },
-    {
-      "item_id": "intel-5428e3308827bf7a",
-      "content_hash": "5428e3308827bf7ae5300e91cc23213235c3b4ebfe978174151ab1c570fe2cff",
-      "source_id": "src-gnews-nz-wine",
-      "publisher": "Vinetur",
-      "title": "India Cuts Its Basic Tariff on Qualifying New Zealand Wine to 15% From 20% - Vinetur",
-      "summary_excerpt": "India Cuts Its Basic Tariff on Qualifying New Zealand Wine to 15% From 20% Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTJPYWF1dGlDT2pYQmJ3MktFS0JfQUd1Tnh0eHY3Zjdnc2lLVUFZdVhSQVUydWRpelBMYkowUGowRy1iV0loSjhGQ1l1cTJYN1RjWVNVRThVVGc0cGx1Skc3YzVmUW9KYTl0d1ZoNWtxX2ZBQkxDZm85d19GWmJGakhLYzh1NzNTanVkQjNTWTFZRmU5SGJEa0VfSnNqYl9RRG5PRThKb2V4SEhGcmNkTTZKbVFkR0ZwV2hj0gHAAUFVX3lxTE5OLVI4cG53eHo0NUR0M01VRjJ5MzlqeUVBVENwcHU1SGhzRGF5RFlSNXpvcWN4dUwzSi1kTjZ4NFRQejB4ejlfTExuR3NQUnZfclR1Tm1MVVUwM2MxRjFPdXZKeU1BX1kzcnJ6Rk5kTzF3SWMxZ3dPalljSmVOX0tPT2xucGY3b1dhT0VNOVlLcFdaOEIxSUV1Y3FNSng3azVxRnc3MHoyVE5lcnFWbU9jRUxXanl3QU1HeEl2Yl9WeA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTJPYWF1dGlDT2pYQmJ3MktFS0JfQUd1Tnh0eHY3Zjdnc2lLVUFZdVhSQVUydWRpelBMYkowUGowRy1iV0loSjhGQ1l1cTJYN1RjWVNVRThVVGc0cGx1Skc3YzVmUW9KYTl0d1ZoNWtxX2ZBQkxDZm85d19GWmJGakhLYzh1NzNTanVkQjNTWTFZRmU5SGJEa0VfSnNqYl9RRG5PRThKb2V4SEhGcmNkTTZKbVFkR0ZwV2hj0gHAAUFVX3lxTE5OLVI4cG53eHo0NUR0M01VRjJ5MzlqeUVBVENwcHU1SGhzRGF5RFlSNXpvcWN4dUwzSi1kTjZ4NFRQejB4ejlfTExuR3NQUnZfclR1Tm1MVVUwM2MxRjFPdXZKeU1BX1kzcnJ6Rk5kTzF3SWMxZ3dPalljSmVOX0tPT2xucGY3b1dhT0VNOVlLcFdaOEIxSUV1Y3FNSng3azVxRnc3MHoyVE5lcnFWbU9jRUxXanl3QU1HeEl2Yl9WeA?oc=5",
-      "event_at": null,
-      "event_at_confidence": null,
-      "published_at": "2027-01-01T12:48:51Z",
-      "captured_at": "2027-01-01T17:22:16Z",
-      "language": "en",
-      "entities": [
-        {
-          "id": "country-newzealand",
-          "name_zh": "新西兰",
-          "name_en": "New Zealand",
-          "matched": "New Zealand"
-        }
-      ],
-      "status": "pending",
-      "tier": "S1",
-      "sample": false,
-      "title_zh": "印度将符合条件的新西兰葡萄酒基本关税从20%下调至15% - Vinetur",
-      "excerpt_zh": "印度将对符合条件的新西兰葡萄酒的基本关税从20%下调至15% Vinetur",
-      "summary_zh": "【内容摘要】据Vinetur报道：印度将符合条件的新西兰葡萄酒基本关税从20%下调至15% - Vinetur\n印度将对符合条件的新西兰葡萄酒的基本关税从20%下调至15% Vinetur\n（发布时间 2027-01-01 · 涉及 新西兰）\n\n【uWine 专业分析】来源背景：定向主题新闻线索，属于发现层信息，引用前需核对原始报道。 涉及国家：新西兰。这可能反映国家级市场趋势或政策变化。 时效性：今日发布，建议优先关注。"
     },
     {
       "item_id": "intel-2ce4a4616306e366",
